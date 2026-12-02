@@ -4,6 +4,34 @@
   "attribution": "© OpenStreetMap contributors",
   "datasets": [
     {
+      "path": "osm/2026-12-02/38.7,-9.15,38.71,-9.14.json",
+      "day": "2026-12-02",
+      "bounds": {
+        "south": 38.7,
+        "west": -9.15,
+        "north": 38.71,
+        "east": -9.14
+      },
+      "count": 80,
+      "bytes": 19475,
+      "sha256": "f75c63e776fff095ed6ad3fda7817e6d31542faf898c62ad26e74bbe9cdfb1db",
+      "at": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "path": "osm/2026-12-02/38.71,-9.15,38.72,-9.14.json",
+      "day": "2026-12-02",
+      "bounds": {
+        "south": 38.71,
+        "west": -9.15,
+        "north": 38.72,
+        "east": -9.14
+      },
+      "count": 51,
+      "bytes": 11821,
+      "sha256": "1e16a30503dc76814b868f9bdccf03329570cba3fd98f284abc8c6b75c330204",
+      "at": "2026-12-02T00:00:00.000Z"
+    },
+    {
       "path": "osm/2026-12-02/41.148,-8.612,41.152,-8.606.json",
       "day": "2026-12-02",
       "bounds": {
