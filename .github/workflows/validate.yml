@@ -1,9 +1,9 @@
 name: Validate datasets
 
-# This repository is data only. The workflow's single job is the one a
-# dataset repository needs: prove that index.json and the files agree, that
-# ODbL's licence and attribution travel with every document, and that no
-# private field ever reached a file.
+# This repository is data only. Positions arrive from the Worker as one file
+# per cell per day, and the Worker never spends a request on the index, so the
+# workflow keeps the index: it rebuilds `index.json` from the files, commits it
+# only when it changed, then proves the whole repository is consistent.
 
 on:
   push:
@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: validate-${{ github.ref }}
@@ -29,10 +29,31 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "20"
+
+      - name: Rebuild the index
+        run: node scripts/build-index.mjs
+
+      - name: Commit the index when it changed
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- index.json; then
+            echo "index already current"
+            exit 0
+          fi
+          git config user.name "DaoExpression"
+          git config user.email "ofmz@autistici.org"
+          git add index.json
+          git commit -m "Index the datasets"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git pull --rebase --autostash || true
+            sleep 3
+          done
+          echo "the index could not be pushed after three attempts" >&2
+          exit 1
+
       - name: Index and files agree
         run: node scripts/validate-datasets.mjs
