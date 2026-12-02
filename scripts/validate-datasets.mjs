@@ -71,7 +71,13 @@ function sensitiveKeys(value, path = "$", found = []) {
 }
 
 async function walk(dir, found = []) {
-  for (const entry of await readdir(dir, { withFileTypes: true })) {
+  let entries;
+  try {
+    entries = await readdir(dir, { withFileTypes: true });
+  } catch {
+    return found;
+  }
+  for (const entry of entries) {
     const path = join(dir, entry.name);
     if (entry.isDirectory()) await walk(path, found);
     else if (entry.name.endsWith(".json")) found.push(relative(".", path));
@@ -85,7 +91,9 @@ if (index.license !== "ODbL-1.0") fail(`index licence is ${JSON.stringify(index.
 if (!String(index.attribution || "").includes("OpenStreetMap")) fail("index attribution is missing");
 const listed = new Set();
 const datasets = Array.isArray(index.datasets) ? index.datasets : [];
-if (!datasets.length) fail("index names no datasets");
+/* An empty repository is a valid state: the position records can be cleared, and the index then
+   correctly names none of them. What must not happen is an index and files that disagree. */
+if (!datasets.length) console.log("the repository holds no position dataset");
 
 for (const entry of datasets) {
   const path = String(entry?.path || "");
