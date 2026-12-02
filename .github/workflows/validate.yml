@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - "osm/**"
+      - "world/**"
       - "index.json"
       - "scripts/**"
       - ".github/workflows/**"
@@ -57,3 +58,6 @@ jobs:
 
       - name: Index and files agree
         run: node scripts/validate-datasets.mjs
+
+      - name: The world list is complete
+        run: node scripts/validate-world.mjs
