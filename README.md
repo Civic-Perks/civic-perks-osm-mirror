@@ -40,6 +40,24 @@ No phone, email, website, street address, postcode, opening contact, mapper name
 account, presence count or token ever reaches a document. The writer refuses a document whose keys
 name any of them, so a mistake fails loudly instead of publishing.
 
+## What runs here
+
+`.github/workflows/validate.yml` runs `scripts/validate-datasets.mjs` on every push and pull
+request — the one job a data repository needs:
+
+- `index.json` parses and still carries `license: ODbL-1.0` and the OpenStreetMap attribution;
+- every dataset the index names exists, with the byte count and the sha256 the index recorded;
+- every file under `osm/` is named by the index;
+- each document carries its own licence and attribution, its `count` matches its elements, and its
+  bounds are a real box;
+- no key names a private field.
+
+The check is dependency-free Node, so the same command runs on a laptop:
+
+```
+node scripts/validate-datasets.mjs
+```
+
 ## Reading it
 
 `https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-mirror/main/<path>` — no token, no
