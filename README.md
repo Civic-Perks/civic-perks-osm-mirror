@@ -11,6 +11,7 @@ an API key, and can be checked against what the map showed.
 ```
 index.json                                  every dataset, with its bounds, size and sha256
 osm/<YYYY-MM-DD>/<south>,<west>,<north>,<east>.json
+world/places.json                           the most known cities and landmarks, in 17 languages
 ```
 
 Each dataset is one view: the Overpass answer for that rectangle, the day it was read, and the
@@ -29,6 +30,30 @@ licence and attribution the data travels with.
   "elements": [{ "type": "node", "id": 123, "lat": 41.15, "lon": -8.61, "tags": { "name": "…" } }]
 }
 ```
+
+## World places
+
+`world/places.json` is the other kind of data: not what one map view returned, but the places a
+person anywhere is likely to recognise — 207 entries, 170 cities and 37 landmarks, across 114
+countries. Every entry carries a point, an OSM-free Wikidata id, its country with an ISO code, and
+the name in all 17 languages the app speaks (`en`, `pt`, `pt-br`, `es`, `es-419`, `fr`, `fr-ca`, `de`,
+`it`, `nl`, `ru`, `ar`, `he`, `hi`, `ja`, `zh-Hans`, `vi`).
+
+```json
+{
+  "id": "lisbon", "qid": "Q597", "kind": "city",
+  "point": { "lat": 38.708, "lon": -9.139 },
+  "country": { "qid": "Q45", "code": "PT", "names": { "en": "Portugal", "pt": "Portugal", "…": "…" } },
+  "names": { "en": "Lisbon", "pt": "Lisboa", "fr": "Lisbonne", "…": "…" },
+  "fallback": []
+}
+```
+
+The names are Wikidata labels, not typed here, and the file is CC0 with the attribution inside it.
+`fallback` lists the languages whose label Wikidata did not have; those entries use the base language
+or English, and the list is short enough to read (`3` of 207 entries). Rebuild it with
+`node scripts/world-places.mjs` in the app repository; `scripts/validate-world.mjs` checks the
+published file.
 
 ## What is not in here, deliberately
 
