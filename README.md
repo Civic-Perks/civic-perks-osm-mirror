@@ -42,8 +42,10 @@ name any of them, so a mistake fails loudly instead of publishing.
 
 ## What runs here
 
-`.github/workflows/validate.yml` runs `scripts/validate-datasets.mjs` on every push and pull
-request — the one job a data repository needs:
+`.github/workflows/validate.yml` keeps this repository honest on every push and pull request. Positions
+arrive from the Worker one file per cell per day and the Worker never spends a request on the index, so
+the workflow first rebuilds `index.json` from the files (`scripts/build-index.mjs`) and commits it only
+when it changed, then proves the whole repository is consistent (`scripts/validate-datasets.mjs`):
 
 - `index.json` parses and still carries `license: ODbL-1.0` and the OpenStreetMap attribution;
 - every dataset the index names exists, with the byte count and the sha256 the index recorded;
@@ -52,9 +54,10 @@ request — the one job a data repository needs:
   bounds are a real box;
 - no key names a private field.
 
-The check is dependency-free Node, so the same command runs on a laptop:
+Both scripts are dependency-free Node, so the same commands run on a laptop:
 
 ```
+node scripts/build-index.mjs
 node scripts/validate-datasets.mjs
 ```
 
