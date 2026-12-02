@@ -1,0 +1,83 @@
+{
+  "code": "RU",
+  "qid": "Q159",
+  "continent": "europe",
+  "names": {
+    "en": "Russia",
+    "pt": "Rússia",
+    "pt-br": "Rússia",
+    "es": "Rusia",
+    "es-419": "Rusia",
+    "fr": "Russie",
+    "fr-ca": "Russie",
+    "de": "Russland",
+    "it": "Russia",
+    "nl": "Rusland",
+    "ru": "Россия",
+    "ar": "روسيا",
+    "he": "רוסיה",
+    "hi": "रूस",
+    "ja": "ロシア",
+    "zh-Hans": "俄罗斯",
+    "vi": "Nga"
+  },
+  "count": 2,
+  "places": [
+    {
+      "id": "moscow",
+      "qid": "Q649",
+      "kind": "city",
+      "point": {
+        "lat": 55.75056,
+        "lon": 37.6175
+      },
+      "names": {
+        "en": "Moscow",
+        "pt": "Moscovo",
+        "pt-br": "Moscou",
+        "es": "Moscú",
+        "es-419": "Moscú",
+        "fr": "Moscou",
+        "fr-ca": "Moscou",
+        "de": "Moskau",
+        "it": "Mosca",
+        "nl": "Moskou",
+        "ru": "Москва",
+        "ar": "موسكو",
+        "he": "מוסקבה",
+        "hi": "मास्को",
+        "ja": "モスクワ",
+        "zh-Hans": "莫斯科",
+        "vi": "Moskva"
+      }
+    },
+    {
+      "id": "saint-petersburg",
+      "qid": "Q656",
+      "kind": "city",
+      "point": {
+        "lat": 59.95,
+        "lon": 30.31667
+      },
+      "names": {
+        "en": "Saint Petersburg",
+        "pt": "São Petersburgo",
+        "pt-br": "São Petersburgo",
+        "es": "San Petersburgo",
+        "es-419": "San Petersburgo",
+        "fr": "Saint-Pétersbourg",
+        "fr-ca": "Saint-Pétersbourg",
+        "de": "Sankt Petersburg",
+        "it": "San Pietroburgo",
+        "nl": "Sint-Petersburg",
+        "ru": "Санкт-Петербург",
+        "ar": "سانت بطرسبرغ",
+        "he": "סנקט פטרבורג",
+        "hi": "सेंट पीटर्सबर्ग",
+        "ja": "サンクトペテルブルク",
+        "zh-Hans": "圣彼得堡",
+        "vi": "Sankt-Peterburg"
+      }
+    }
+  ]
+}

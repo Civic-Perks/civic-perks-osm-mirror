@@ -1,0 +1,111 @@
+{
+  "code": "JO",
+  "qid": "Q810",
+  "continent": "asia",
+  "names": {
+    "en": "Jordan",
+    "pt": "Jordânia",
+    "pt-br": "Jordânia",
+    "es": "Jordania",
+    "es-419": "Jordania",
+    "fr": "Jordanie",
+    "fr-ca": "Jordanie",
+    "de": "Jordanien",
+    "it": "Giordania",
+    "nl": "Jordanië",
+    "ru": "Иордания",
+    "ar": "الأردن",
+    "he": "ירדן",
+    "hi": "जॉर्डन",
+    "ja": "ヨルダン",
+    "zh-Hans": "约旦",
+    "vi": "Jordan"
+  },
+  "count": 3,
+  "places": [
+    {
+      "id": "amman",
+      "qid": "Q3805",
+      "kind": "city",
+      "point": {
+        "lat": 31.95,
+        "lon": 35.93333
+      },
+      "names": {
+        "en": "Amman",
+        "pt": "Amã",
+        "pt-br": "Amã",
+        "es": "Amán",
+        "es-419": "Amán",
+        "fr": "Amman",
+        "fr-ca": "Amman",
+        "de": "Amman",
+        "it": "Amman",
+        "nl": "Amman",
+        "ru": "Амман",
+        "ar": "عَمَّان",
+        "he": "עמאן",
+        "hi": "अम्मान",
+        "ja": "アンマン",
+        "zh-Hans": "安曼",
+        "vi": "Amman"
+      }
+    },
+    {
+      "id": "dead-sea",
+      "qid": "Q23883",
+      "kind": "landmark",
+      "point": {
+        "lat": 31.5207,
+        "lon": 35.4845
+      },
+      "names": {
+        "en": "Dead Sea",
+        "pt": "Mar Morto",
+        "pt-br": "Mar Morto",
+        "es": "mar Muerto",
+        "es-419": "mar Muerto",
+        "fr": "mer Morte",
+        "fr-ca": "mer Morte",
+        "de": "Totes Meer",
+        "it": "mar Morto",
+        "nl": "Dode Zee",
+        "ru": "Мёртвое море",
+        "ar": "البحر الميت",
+        "he": "ים המלח",
+        "hi": "मृत सागर",
+        "ja": "死海",
+        "zh-Hans": "死海",
+        "vi": "Biển Chết"
+      }
+    },
+    {
+      "id": "petra",
+      "qid": "Q5788",
+      "kind": "landmark",
+      "point": {
+        "lat": 30.32889,
+        "lon": 35.44028
+      },
+      "names": {
+        "en": "Petra",
+        "pt": "Petra",
+        "pt-br": "Petra",
+        "es": "Petra",
+        "es-419": "Petra",
+        "fr": "Pétra",
+        "fr-ca": "Pétra",
+        "de": "Petra",
+        "it": "Petra",
+        "nl": "Petra",
+        "ru": "Петра",
+        "ar": "البتراء",
+        "he": "פטרה",
+        "hi": "पेत्रा",
+        "ja": "ペトラ",
+        "zh-Hans": "佩特拉",
+        "vi": "Petra"
+      }
+    }
+  ]
+}

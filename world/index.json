@@ -1,0 +1,641 @@
+{
+  "version": 1,
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "attribution": "Wikidata, CC0 1.0",
+  "generated": "2026-12-02",
+  "languages": [
+    "en",
+    "pt",
+    "pt-br",
+    "es",
+    "es-419",
+    "fr",
+    "fr-ca",
+    "de",
+    "it",
+    "nl",
+    "ru",
+    "ar",
+    "he",
+    "hi",
+    "ja",
+    "zh-Hans",
+    "vi"
+  ],
+  "count": 207,
+  "continents": [
+    {
+      "id": "africa",
+      "qid": "Q15",
+      "count": 27,
+      "countries": [
+        {
+          "code": "AO",
+          "qid": "Q916",
+          "count": 1
+        },
+        {
+          "code": "CD",
+          "qid": "Q974",
+          "count": 1
+        },
+        {
+          "code": "DZ",
+          "qid": "Q262",
+          "count": 1
+        },
+        {
+          "code": "EG",
+          "qid": "Q79",
+          "count": 3
+        },
+        {
+          "code": "ET",
+          "qid": "Q115",
+          "count": 1
+        },
+        {
+          "code": "GH",
+          "qid": "Q117",
+          "count": 1
+        },
+        {
+          "code": "KE",
+          "qid": "Q114",
+          "count": 1
+        },
+        {
+          "code": "LY",
+          "qid": "Q1016",
+          "count": 1
+        },
+        {
+          "code": "MA",
+          "qid": "Q1028",
+          "count": 2
+        },
+        {
+          "code": "MZ",
+          "qid": "Q1029",
+          "count": 1
+        },
+        {
+          "code": "NG",
+          "qid": "Q1033",
+          "count": 2
+        },
+        {
+          "code": "RW",
+          "qid": "Q1037",
+          "count": 1
+        },
+        {
+          "code": "SN",
+          "qid": "Q1041",
+          "count": 1
+        },
+        {
+          "code": "TN",
+          "qid": "Q948",
+          "count": 1
+        },
+        {
+          "code": "TZ",
+          "qid": "Q924",
+          "count": 1
+        },
+        {
+          "code": "UG",
+          "qid": "Q1036",
+          "count": 1
+        },
+        {
+          "code": "ZA",
+          "qid": "Q258",
+          "count": 5
+        },
+        {
+          "code": "ZM",
+          "qid": "Q953",
+          "count": 1
+        },
+        {
+          "code": "ZW",
+          "qid": "Q954",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "qid": "Q48",
+      "count": 67,
+      "countries": [
+        {
+          "code": "AE",
+          "qid": "Q878",
+          "count": 3
+        },
+        {
+          "code": "AF",
+          "qid": "Q889",
+          "count": 1
+        },
+        {
+          "code": "AM",
+          "qid": "Q399",
+          "count": 1
+        },
+        {
+          "code": "AZ",
+          "qid": "Q227",
+          "count": 1
+        },
+        {
+          "code": "BD",
+          "qid": "Q902",
+          "count": 1
+        },
+        {
+          "code": "CN",
+          "qid": "Q148",
+          "count": 7
+        },
+        {
+          "code": "CY",
+          "qid": "Q229",
+          "count": 1
+        },
+        {
+          "code": "GE",
+          "qid": "Q230",
+          "count": 1
+        },
+        {
+          "code": "ID",
+          "qid": "Q252",
+          "count": 1
+        },
+        {
+          "code": "IL",
+          "qid": "Q801",
+          "count": 2
+        },
+        {
+          "code": "IN",
+          "qid": "Q668",
+          "count": 6
+        },
+        {
+          "code": "IQ",
+          "qid": "Q796",
+          "count": 1
+        },
+        {
+          "code": "IR",
+          "qid": "Q794",
+          "count": 1
+        },
+        {
+          "code": "JO",
+          "qid": "Q810",
+          "count": 3
+        },
+        {
+          "code": "JP",
+          "qid": "Q17",
+          "count": 4
+        },
+        {
+          "code": "KH",
+          "qid": "Q424",
+          "count": 2
+        },
+        {
+          "code": "KR",
+          "qid": "Q884",
+          "count": 1
+        },
+        {
+          "code": "KW",
+          "qid": "Q817",
+          "count": 1
+        },
+        {
+          "code": "KZ",
+          "qid": "Q232",
+          "count": 2
+        },
+        {
+          "code": "LA",
+          "qid": "Q819",
+          "count": 1
+        },
+        {
+          "code": "LB",
+          "qid": "Q822",
+          "count": 1
+        },
+        {
+          "code": "LK",
+          "qid": "Q854",
+          "count": 1
+        },
+        {
+          "code": "MM",
+          "qid": "Q836",
+          "count": 1
+        },
+        {
+          "code": "MN",
+          "qid": "Q711",
+          "count": 1
+        },
+        {
+          "code": "MY",
+          "qid": "Q833",
+          "count": 1
+        },
+        {
+          "code": "NP",
+          "qid": "Q837",
+          "count": 2
+        },
+        {
+          "code": "OM",
+          "qid": "Q842",
+          "count": 1
+        },
+        {
+          "code": "PH",
+          "qid": "Q928",
+          "count": 1
+        },
+        {
+          "code": "PK",
+          "qid": "Q843",
+          "count": 3
+        },
+        {
+          "code": "QA",
+          "qid": "Q846",
+          "count": 1
+        },
+        {
+          "code": "SA",
+          "qid": "Q851",
+          "count": 2
+        },
+        {
+          "code": "SG",
+          "qid": "Q334",
+          "count": 1
+        },
+        {
+          "code": "SY",
+          "qid": "Q858",
+          "count": 1
+        },
+        {
+          "code": "TH",
+          "qid": "Q869",
+          "count": 1
+        },
+        {
+          "code": "TR",
+          "qid": "Q43",
+          "count": 4
+        },
+        {
+          "code": "TW",
+          "qid": "Q865",
+          "count": 1
+        },
+        {
+          "code": "UZ",
+          "qid": "Q265",
+          "count": 1
+        },
+        {
+          "code": "VN",
+          "qid": "Q881",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "qid": "Q46",
+      "count": 61,
+      "countries": [
+        {
+          "code": "AL",
+          "qid": "Q222",
+          "count": 1
+        },
+        {
+          "code": "AT",
+          "qid": "Q40",
+          "count": 1
+        },
+        {
+          "code": "BA",
+          "qid": "Q225",
+          "count": 1
+        },
+        {
+          "code": "BE",
+          "qid": "Q31",
+          "count": 1
+        },
+        {
+          "code": "BG",
+          "qid": "Q219",
+          "count": 1
+        },
+        {
+          "code": "CH",
+          "qid": "Q39",
+          "count": 2
+        },
+        {
+          "code": "CZ",
+          "qid": "Q213",
+          "count": 2
+        },
+        {
+          "code": "DE",
+          "qid": "Q183",
+          "count": 4
+        },
+        {
+          "code": "DK",
+          "qid": "Q35",
+          "count": 1
+        },
+        {
+          "code": "EE",
+          "qid": "Q191",
+          "count": 1
+        },
+        {
+          "code": "ES",
+          "qid": "Q29",
+          "count": 4
+        },
+        {
+          "code": "FI",
+          "qid": "Q33",
+          "count": 1
+        },
+        {
+          "code": "FR",
+          "qid": "Q142",
+          "count": 3
+        },
+        {
+          "code": "GB",
+          "qid": "Q145",
+          "count": 6
+        },
+        {
+          "code": "GR",
+          "qid": "Q41",
+          "count": 2
+        },
+        {
+          "code": "HR",
+          "qid": "Q224",
+          "count": 1
+        },
+        {
+          "code": "HU",
+          "qid": "Q28",
+          "count": 1
+        },
+        {
+          "code": "IE",
+          "qid": "Q27",
+          "count": 1
+        },
+        {
+          "code": "IS",
+          "qid": "Q189",
+          "count": 1
+        },
+        {
+          "code": "IT",
+          "qid": "Q38",
+          "count": 7
+        },
+        {
+          "code": "LT",
+          "qid": "Q37",
+          "count": 1
+        },
+        {
+          "code": "LU",
+          "qid": "Q32",
+          "count": 1
+        },
+        {
+          "code": "LV",
+          "qid": "Q211",
+          "count": 1
+        },
+        {
+          "code": "MC",
+          "qid": "Q235",
+          "count": 1
+        },
+        {
+          "code": "MK",
+          "qid": "Q221",
+          "count": 1
+        },
+        {
+          "code": "MT",
+          "qid": "Q233",
+          "count": 1
+        },
+        {
+          "code": "NL",
+          "qid": "Q55",
+          "count": 1
+        },
+        {
+          "code": "NO",
+          "qid": "Q20",
+          "count": 1
+        },
+        {
+          "code": "PL",
+          "qid": "Q36",
+          "count": 1
+        },
+        {
+          "code": "PT",
+          "qid": "Q45",
+          "count": 2
+        },
+        {
+          "code": "RO",
+          "qid": "Q218",
+          "count": 1
+        },
+        {
+          "code": "RS",
+          "qid": "Q403",
+          "count": 1
+        },
+        {
+          "code": "RU",
+          "qid": "Q159",
+          "count": 2
+        },
+        {
+          "code": "SE",
+          "qid": "Q34",
+          "count": 1
+        },
+        {
+          "code": "SI",
+          "qid": "Q215",
+          "count": 1
+        },
+        {
+          "code": "SK",
+          "qid": "Q214",
+          "count": 1
+        },
+        {
+          "code": "UA",
+          "qid": "Q212",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "north-america",
+      "qid": "Q49",
+      "count": 25,
+      "countries": [
+        {
+          "code": "CA",
+          "qid": "Q16",
+          "count": 4
+        },
+        {
+          "code": "CU",
+          "qid": "Q241",
+          "count": 1
+        },
+        {
+          "code": "DO",
+          "qid": "Q786",
+          "count": 1
+        },
+        {
+          "code": "GT",
+          "qid": "Q774",
+          "count": 1
+        },
+        {
+          "code": "JM",
+          "qid": "Q766",
+          "count": 1
+        },
+        {
+          "code": "MX",
+          "qid": "Q96",
+          "count": 1
+        },
+        {
+          "code": "PA",
+          "qid": "Q804",
+          "count": 1
+        },
+        {
+          "code": "US",
+          "qid": "Q30",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": "oceania",
+      "qid": "Q55643",
+      "count": 12,
+      "countries": [
+        {
+          "code": "AU",
+          "qid": "Q408",
+          "count": 7
+        },
+        {
+          "code": "FJ",
+          "qid": "Q712",
+          "count": 1
+        },
+        {
+          "code": "NZ",
+          "qid": "Q664",
+          "count": 3
+        },
+        {
+          "code": "PG",
+          "qid": "Q691",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "south-america",
+      "qid": "Q18",
+      "count": 15,
+      "countries": [
+        {
+          "code": "AR",
+          "qid": "Q414",
+          "count": 1
+        },
+        {
+          "code": "BR",
+          "qid": "Q155",
+          "count": 7
+        },
+        {
+          "code": "CL",
+          "qid": "Q298",
+          "count": 1
+        },
+        {
+          "code": "CO",
+          "qid": "Q739",
+          "count": 1
+        },
+        {
+          "code": "EC",
+          "qid": "Q736",
+          "count": 1
+        },
+        {
+          "code": "PE",
+          "qid": "Q419",
+          "count": 2
+        },
+        {
+          "code": "UY",
+          "qid": "Q77",
+          "count": 1
+        },
+        {
+          "code": "VE",
+          "qid": "Q717",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "code": "US",
+  "qid": "Q30",
+  "continent": "north-america",
+  "names": {
+    "en": "United States",
+    "pt": "Estados Unidos",
+    "pt-br": "Estados Unidos",
+    "es": "Estados Unidos",
+    "es-419": "Estados Unidos",
+    "fr": "États-Unis",
+    "fr-ca": "États-Unis",
+    "de": "Vereinigte Staaten",
+    "it": "Stati Uniti d'America",
+    "nl": "Verenigde Staten",
+    "ru": "США",
+    "ar": "الولايات المتحدة",
+    "he": "ארצות הברית",
+    "hi": "संयुक्त राज्य",
+    "ja": "アメリカ合衆国",
+    "zh-Hans": "美国",
+    "vi": "Hoa Kỳ"
+  },
+  "count": 15,
+  "places": [
+    {
+      "id": "boston",
+      "qid": "Q100",
+      "kind": "city",
+      "point": {
+        "lat": 42.36028,
+        "lon": -71.05778
+      },
+      "names": {
+        "en": "Boston",
+        "pt": "Boston",
+        "pt-br": "Boston",
+        "es": "Boston",
+        "es-419": "Boston",
+        "fr": "Boston",
+        "fr-ca": "Boston",
+        "de": "Boston",
+        "it": "Boston",
+        "nl": "Boston",
+        "ru": "Бостон",
+        "ar": "بوسطن",
+        "he": "בוסטון",
+        "hi": "बोस्टन",
+        "ja": "ボストン",
+        "zh-Hans": "波士顿",
+        "vi": "Boston"
+      }
+    },
+    {
+      "id": "chicago",
+      "qid": "Q1297",
+      "kind": "city",
+      "point": {
+        "lat": 41.88194,
+        "lon": -87.62778
+      },
+      "names": {
+        "en": "Chicago",
+        "pt": "Chicago",
+        "pt-br": "Chicago",
+        "es": "Chicago",
+        "es-419": "Chicago",
+        "fr": "Chicago",
+        "fr-ca": "Chicago",
+        "de": "Chicago",
+        "it": "Chicago",
+        "nl": "Chicago",
+        "ru": "Чикаго",
+        "ar": "شيكاغو",
+        "he": "שיקגו",
+        "hi": "शिकागो",
+        "ja": "シカゴ",
+        "zh-Hans": "芝加哥",
+        "vi": "Chicago"
+      }
+    },
+    {
+      "id": "golden-gate-bridge",
+      "qid": "Q44440",
+      "kind": "landmark",
+      "point": {
+        "lat": 37.81972,
+        "lon": -122.47861
+      },
+      "names": {
+        "en": "Golden Gate Bridge",
+        "pt": "Ponte Golden Gate",
+        "pt-br": "Ponte Golden Gate",
+        "es": "puente Golden Gate",
+        "es-419": "puente Golden Gate",
+        "fr": "pont du Golden Gate",
+        "fr-ca": "pont du Golden Gate",
+        "de": "Golden Gate Bridge",
+        "it": "Golden Gate Bridge",
+        "nl": "Golden Gate Bridge",
+        "ru": "Золотые Ворота",
+        "ar": "جسر البوابة الذهبية",
+        "he": "גשר שער הזהב",
+        "hi": "गोल्डन गेट सेतु",
+        "ja": "ゴールデンゲートブリッジ",
+        "zh-Hans": "金门大桥",
+        "vi": "Cầu Cổng Vàng"
+      }
+    },
+    {
+      "id": "grand-canyon",
+      "qid": "Q118841",
+      "kind": "landmark",
+      "point": {
+        "lat": 36.0975,
+        "lon": -112.09528
+      },
+      "names": {
+        "en": "Grand Canyon",
+        "pt": "Grand Canyon",
+        "pt-br": "Grand Canyon",
+        "es": "Gran Cañón",
+        "es-419": "Gran Cañón",
+        "fr": "Grand Canyon",
+        "fr-ca": "Grand Canyon",
+        "de": "Grand Canyon",
+        "it": "Grand Canyon",
+        "nl": "Grand Canyon",
+        "ru": "Большой каньон",
+        "ar": "الخانق العظيم",
+        "he": "גרנד קניון",
+        "hi": "ग्रैन्ड कैन्यन",
+        "ja": "グランド・キャニオン",
+        "zh-Hans": "科罗拉多大峡谷",
+        "vi": "Grand Canyon"
+      }
+    },
+    {
+      "id": "honolulu",
+      "qid": "Q18094",
+      "kind": "city",
+      "point": {
+        "lat": 21.30472,
+        "lon": -157.85722
+      },
+      "names": {
+        "en": "Honolulu",
+        "pt": "Honolulu",
+        "pt-br": "Honolulu",
+        "es": "Honolulu",
+        "es-419": "Honolulu",
+        "fr": "Honolulu",
+        "fr-ca": "Honolulu",
+        "de": "Honolulu",
+        "it": "Honolulu",
+        "nl": "Honolulu",
+        "ru": "Гонолулу",
+        "ar": "هونولولو",
+        "he": "הונולולו",
+        "hi": "होनोलूलू",
+        "ja": "ホノルル",
+        "zh-Hans": "火奴鲁鲁",
+        "vi": "Honolulu"
+      }
+    },
+    {
+      "id": "las-vegas",
+      "qid": "Q23768",
+      "kind": "city",
+      "point": {
+        "lat": 36.16722,
+        "lon": -115.14861
+      },
+      "names": {
+        "en": "Las Vegas",
+        "pt": "Las Vegas",
+        "pt-br": "Las Vegas",
+        "es": "Las Vegas",
+        "es-419": "Las Vegas",
+        "fr": "Las Vegas",
+        "fr-ca": "Las Vegas",
+        "de": "Las Vegas",
+        "it": "Las Vegas",
+        "nl": "Las Vegas",
+        "ru": "Лас-Вегас",
+        "ar": "لاس فيغاس",
+        "he": "לאס וגאס",
+        "hi": "लास वेगास",
+        "ja": "ラスベガス",
+        "zh-Hans": "拉斯维加斯",
+        "vi": "Las Vegas"
+      }
+    },
+    {
+      "id": "los-angeles",
+      "qid": "Q65",
+      "kind": "city",
+      "point": {
+        "lat": 34.05223,
+        "lon": -118.24368
+      },
+      "names": {
+        "en": "Los Angeles",
+        "pt": "Los Angeles",
+        "pt-br": "Los Angeles",
+        "es": "Los Ángeles",
+        "es-419": "Los Ángeles",
+        "fr": "Los Angeles",
+        "fr-ca": "Los Angeles",
+        "de": "Los Angeles",
+        "it": "Los Angeles",
+        "nl": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "ar": "لوس أنجلوس",
+        "he": "לוס אנג'לס",
+        "hi": "लॉस एंजेलिस",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "vi": "Los Angeles"
+      }
+    },
+    {
+      "id": "miami",
+      "qid": "Q8652",
+      "kind": "city",
+      "point": {
+        "lat": 25.77417,
+        "lon": -80.19361
+      },
+      "names": {
+        "en": "Miami",
+        "pt": "Miami",
+        "pt-br": "Miami",
+        "es": "Miami",
+        "es-419": "Miami",
+        "fr": "Miami",
+        "fr-ca": "Miami",
+        "de": "Miami",
+        "it": "Miami",
+        "nl": "Miami",
+        "ru": "Майами",
+        "ar": "ميامي",
+        "he": "מיאמי",
+        "hi": "मियामी",
+        "ja": "マイアミ",
+        "zh-Hans": "迈阿密",
+        "vi": "Miami"
+      }
+    },
+    {
+      "id": "new-york-city",
+      "qid": "Q60",
+      "kind": "city",
+      "point": {
+        "lat": 40.71278,
+        "lon": -74.00611
+      },
+      "names": {
+        "en": "New York City",
+        "pt": "Nova Iorque",
+        "pt-br": "Nova Iorque",
+        "es": "Nueva York",
+        "es-419": "Nueva York",
+        "fr": "New York",
+        "fr-ca": "New York",
+        "de": "New York City",
+        "it": "New York",
+        "nl": "New York",
+        "ru": "Нью-Йорк",
+        "ar": "نيويورك",
+        "he": "ניו יורק",
+        "hi": "न्यूयॉर्क नगर",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "vi": "Thành phố New York"
+      }
+    },
+    {
+      "id": "san-francisco",
+      "qid": "Q62",
+      "kind": "city",
+      "point": {
+        "lat": 37.775,
+        "lon": -122.41944
+      },
+      "names": {
+        "en": "San Francisco",
+        "pt": "São Francisco",
+        "pt-br": "São Francisco",
+        "es": "San Francisco",
+        "es-419": "San Francisco",
+        "fr": "San Francisco",
+        "fr-ca": "San Francisco",
+        "de": "San Francisco",
+        "it": "San Francisco",
+        "nl": "San Francisco",
+        "ru": "Сан-Франциско",
+        "ar": "سان فرانسيسكو",
+        "he": "סן פרנסיסקו",
+        "hi": "सैन फ्रांसिस्को",
+        "ja": "サンフランシスコ",
+        "zh-Hans": "旧金山",
+        "vi": "San Francisco"
+      }
+    },
+    {
+      "id": "san-juan",
+      "qid": "Q41211",
+      "kind": "city",
+      "point": {
+        "lat": 18.46528,
+        "lon": -66.11667
+      },
+      "names": {
+        "en": "San Juan",
+        "pt": "San Juan",
+        "pt-br": "San Juan",
+        "es": "San Juan",
+        "es-419": "San Juan",
+        "fr": "San Juan",
+        "fr-ca": "San Juan",
+        "de": "San Juan",
+        "it": "San Juan",
+        "nl": "San Juan",
+        "ru": "Сан-Хуан",
+        "ar": "سان خوان",
+        "he": "סן חואן",
+        "hi": "सैन जुआन",
+        "ja": "サン・フアン",
+        "zh-Hans": "圣胡安",
+        "vi": "San Juan"
+      }
+    },
+    {
+      "id": "seattle",
+      "qid": "Q5083",
+      "kind": "city",
+      "point": {
+        "lat": 47.605,
+        "lon": -122.33
+      },
+      "names": {
+        "en": "Seattle",
+        "pt": "Seattle",
+        "pt-br": "Seattle",
+        "es": "Seattle",
+        "es-419": "Seattle",
+        "fr": "Seattle",
+        "fr-ca": "Seattle",
+        "de": "Seattle",
+        "it": "Seattle",
+        "nl": "Seattle",
+        "ru": "Сиэтл",
+        "ar": "سياتل",
+        "he": "סיאטל",
+        "hi": "सीऐटल",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "vi": "Seattle"
+      }
+    },
+    {
+      "id": "statue-of-liberty",
+      "qid": "Q9202",
+      "kind": "landmark",
+      "point": {
+        "lat": 40.68921,
+        "lon": -74.04443
+      },
+      "names": {
+        "en": "Statue of Liberty",
+        "pt": "Estátua da Liberdade",
+        "pt-br": "Estátua da Liberdade",
+        "es": "Estatua de la Libertad",
+        "es-419": "Estatua de la Libertad",
+        "fr": "statue de la Liberté",
+        "fr-ca": "statue de la Liberté",
+        "de": "Freiheitsstatue",
+        "it": "Statua della Libertà",
+        "nl": "Vrijheidsbeeld",
+        "ru": "Статуя Свободы",
+        "ar": "تمثال الحرية",
+        "he": "פסל החירות",
+        "hi": "स्टैचू ऑफ़ लिबर्टी",
+        "ja": "自由の女神像",
+        "zh-Hans": "自由女神像",
+        "vi": "Tượng Nữ thần Tự do"
+      }
+    },
+    {
+      "id": "times-square",
+      "qid": "Q11259",
+      "kind": "landmark",
+      "point": {
+        "lat": 40.7575,
+        "lon": -73.98583
+      },
+      "names": {
+        "en": "Times Square",
+        "pt": "Times Square",
+        "pt-br": "Times Square",
+        "es": "Times Square",
+        "es-419": "Times Square",
+        "fr": "Times Square",
+        "fr-ca": "Times Square",
+        "de": "Times Square",
+        "it": "Times Square",
+        "nl": "Times Square",
+        "ru": "Таймс-сквер",
+        "ar": "ميدان التايمز",
+        "he": "כיכר טיימס",
+        "hi": "टाइम्स स्क्वायर",
+        "ja": "タイムズスクエア",
+        "zh-Hans": "时报广场",
+        "vi": "Quảng trường Thời đại"
+      }
+    },
+    {
+      "id": "washington-d-c",
+      "qid": "Q61",
+      "kind": "city",
+      "point": {
+        "lat": 38.895,
+        "lon": -77.03667
+      },
+      "names": {
+        "en": "Washington, D.C.",
+        "pt": "Washington, D.C.",
+        "pt-br": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "es-419": "Washington D. C.",
+        "fr": "Washington",
+        "fr-ca": "Washington",
+        "de": "Washington, D.C.",
+        "it": "Washington D.C.",
+        "nl": "Washington D.C.",
+        "ru": "Вашингтон",
+        "ar": "واشنطن العاصمة",
+        "he": "וושינגטון די. סי.",
+        "hi": "वॉशिंगटन डी॰ सी॰",
+        "ja": "ワシントンD.C.",
+        "zh-Hans": "华盛顿哥伦比亚特区",
+        "vi": "Washington, D.C."
+      }
+    }
+  ]
+}
