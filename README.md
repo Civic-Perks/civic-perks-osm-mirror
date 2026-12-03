@@ -18,6 +18,9 @@ index.json                     every capture: day, count, sha256, coverage and l
 This repository used to carry a byte-identical copy of the world list. It was removed so a reader never has to
 ask which file is canonical; the copy stays in this repository's history.
 
+`index.json` is generated here: the repository's `validate.yml` workflow rebuilds it from `osm/` on every push
+(day, count, bytes, sha256), so this publisher leaves it alone and only writes the captures and this page.
+
 ## Licence
 
 Data © OpenStreetMap contributors, **ODbL-1.0**, read through the Overpass API. Every file repeats the licence
