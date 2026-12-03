@@ -1,0 +1,4090 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "reykjavik",
+ "point": {
+  "lat": 64.1475,
+  "lon": -21.935
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:14:27.375Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:13:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/3019308698",
+   "lat": 64.143852,
+   "lon": -21.920117,
+   "kind": "shop/gift",
+   "name": "& þó",
+   "tags": {
+    "name": "& þó",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4506905903",
+   "lat": 64.144587,
+   "lon": -21.922607,
+   "kind": "office/company",
+   "name": "+ arkitektar",
+   "tags": {
+    "name": "+ arkitektar",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/13898253967",
+   "lat": 64.14303,
+   "lon": -21.915358,
+   "kind": "shop/convenience",
+   "name": "10-11",
+   "tags": {
+    "name": "10-11",
+    "shop": "convenience",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "116",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík",
+    "opening_hours": "24/7",
+    "contact:phone": "+354 578 1006",
+    "website": "https://www.10-11.is"
+   }
+  },
+  {
+   "id": "node/316138190",
+   "lat": 64.147572,
+   "lon": -21.937874,
+   "kind": "shop/convenience",
+   "name": "10-11",
+   "tags": {
+    "name": "10-11",
+    "shop": "convenience",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "17",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "24/7",
+    "contact:phone": "+354 552 1011"
+   }
+  },
+  {
+   "id": "node/448541787",
+   "lat": 64.142816,
+   "lon": -21.928424,
+   "kind": "shop/convenience",
+   "name": "10-11",
+   "tags": {
+    "name": "10-11",
+    "shop": "convenience",
+    "addr:street": "Skólavörðustígur",
+    "addr:housenumber": "42",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 08:00-23:30; Sa-Su,PH 09:00-23:30",
+    "website": "https://www.10-11.is"
+   }
+  },
+  {
+   "id": "node/9906743517",
+   "lat": 64.146613,
+   "lon": -21.933164,
+   "kind": "shop/convenience",
+   "name": "10-11",
+   "tags": {
+    "name": "10-11",
+    "shop": "convenience",
+    "addr:street": "Bankastræti",
+    "addr:housenumber": "11",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Su-Th 09:00-23:00; Fr-Sa 09:00-27:00",
+    "website": "https://www.10-11.is"
+   }
+  },
+  {
+   "id": "node/5005801316",
+   "lat": 64.143175,
+   "lon": -21.916761,
+   "kind": "tourism/hotel",
+   "name": "100 Iceland Hotel",
+   "tags": {
+    "name": "100 Iceland Hotel",
+    "tourism": "hotel",
+    "addr:street": "Snorrabraut",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/2076135241",
+   "lat": 64.148007,
+   "lon": -21.940521,
+   "kind": "amenity/restaurant",
+   "name": "101 Bistro",
+   "tags": {
+    "name": "101 Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "3",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+354 588 0015",
+    "website": "https://101bistro.is"
+   }
+  },
+  {
+   "id": "node/3660153700",
+   "lat": 64.144882,
+   "lon": -21.93077,
+   "kind": "shop/music",
+   "name": "12 Tónar",
+   "tags": {
+    "name": "12 Tónar",
+    "shop": "music",
+    "addr:street": "Skólavörðustígur",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo 10:00-18:00; Tu-Th 10:00-23:00; Fr-Sa 10:00-01:00; Su 12:00-18:00",
+    "website": "https://12tonar.is/"
+   }
+  },
+  {
+   "id": "node/4342278976",
+   "lat": 64.153502,
+   "lon": -21.949145,
+   "kind": "shop/pastry",
+   "name": "17 Sortir",
+   "tags": {
+    "name": "17 Sortir",
+    "shop": "pastry",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/3019218395",
+   "lat": 64.143428,
+   "lon": -21.915851,
+   "kind": "amenity/cafe",
+   "name": "1st floor Kaffi Bar",
+   "tags": {
+    "name": "1st floor Kaffi Bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13714161397",
+   "lat": 64.145628,
+   "lon": -21.929167,
+   "kind": "amenity/pub",
+   "name": "22",
+   "tags": {
+    "name": "22",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/14101211819",
+   "lat": 64.144813,
+   "lon": -21.929731,
+   "kind": "shop/bakery",
+   "name": "280 Bakerí",
+   "tags": {
+    "name": "280 Bakerí",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 07:00-17:00",
+    "contact:website": "https://www.280.is/"
+   }
+  },
+  {
+   "id": "node/9514057217",
+   "lat": 64.143187,
+   "lon": -21.914902,
+   "kind": "amenity/restaurant",
+   "name": "2Guys",
+   "tags": {
+    "name": "2Guys",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3028803070",
+   "lat": 64.144832,
+   "lon": -21.924464,
+   "kind": "shop/shoes",
+   "name": "38 þrep",
+   "tags": {
+    "name": "38 þrep",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/3642084293",
+   "lat": 64.143412,
+   "lon": -21.915741,
+   "kind": "tourism/hotel",
+   "name": "4th floor hotel",
+   "tags": {
+    "name": "4th floor hotel",
+    "tourism": "hotel",
+    "website": "https://www.4thfloorhotel.is/"
+   }
+  },
+  {
+   "id": "node/3888419381",
+   "lat": 64.146846,
+   "lon": -21.93417,
+   "kind": "shop/clothes",
+   "name": "66° Norður",
+   "tags": {
+    "name": "66° Norður",
+    "shop": "clothes",
+    "addr:street": "Bankastræti",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Tu-Sa 09:00-19:00; Su 10:00-18:00",
+    "phone": "+354 535 6680",
+    "website": "https://www.66nordur.is"
+   }
+  },
+  {
+   "id": "node/9895697888",
+   "lat": 64.149089,
+   "lon": -21.93573,
+   "kind": "shop/clothes",
+   "name": "66° North",
+   "tags": {
+    "name": "66° North",
+    "shop": "clothes",
+    "addr:street": "Reykjastræti"
+   }
+  },
+  {
+   "id": "node/4342452718",
+   "lat": 64.141082,
+   "lon": -21.940788,
+   "kind": "tourism/artwork",
+   "name": "Á heimleið",
+   "tags": {
+    "name": "Á heimleið",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/102665332",
+   "lat": 64.147836,
+   "lon": -21.942136,
+   "kind": "tourism/museum",
+   "name": "Aðalstræti 10",
+   "tags": {
+    "name": "Aðalstræti 10",
+    "tourism": "museum",
+    "addr:street": "Aðalstræti",
+    "addr:housenumber": "10",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "website": "https://borgarsogusafn.is/is/borgarsogusafn-reykjavikur/um-borgarsogusafn/frettir/adalstraeti-10-elsta-hus-midborgarinnar-opnad"
+   }
+  },
+  {
+   "id": "node/2639188182",
+   "lat": 64.144858,
+   "lon": -21.929685,
+   "kind": "shop/video",
+   "name": "Aðalvideoleigan",
+   "tags": {
+    "name": "Aðalvideoleigan",
+    "shop": "video",
+    "addr:street": "Klapparstígur",
+    "addr:housenumber": "37A",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 15:00-23:30"
+   }
+  },
+  {
+   "id": "way/124712340",
+   "lat": 64.145285,
+   "lon": -21.934377,
+   "kind": "amenity/place_of_worship",
+   "name": "Adventkirkjan",
+   "tags": {
+    "name": "Adventkirkjan",
+    "amenity": "place_of_worship",
+    "addr:street": "Ingólfsstræti",
+    "addr:housenumber": "19",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/448541811",
+   "lat": 64.146392,
+   "lon": -21.932784,
+   "kind": "amenity/pub",
+   "name": "Ægir",
+   "tags": {
+    "name": "Ægir",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2022953501",
+   "lat": 64.145151,
+   "lon": -21.92673,
+   "kind": "shop/interior_decoration",
+   "name": "AFF Concept Store",
+   "tags": {
+    "name": "AFF Concept Store",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "way/106511084",
+   "lat": 64.145873,
+   "lon": -21.91925,
+   "kind": "amenity/fast_food",
+   "name": "Aktu Taktu",
+   "tags": {
+    "name": "Aktu Taktu",
+    "amenity": "fast_food",
+    "addr:street": "Skúlagata",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-We 08:00-00:00; Th 08:00-01:00; Fr 08:00-04:00; Sa 10:00-04:00; Su 11:00-00:00",
+    "website": "https://www.aktutaktu.is/"
+   }
+  },
+  {
+   "id": "node/6812982243",
+   "lat": 64.146304,
+   "lon": -21.932323,
+   "kind": "shop/clothes",
+   "name": "Álafoss",
+   "tags": {
+    "name": "Álafoss",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4652154908",
+   "lat": 64.141934,
+   "lon": -21.929618,
+   "kind": "tourism/artwork",
+   "name": "Alda Aldanna",
+   "tags": {
+    "name": "Alda Aldanna",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3019308699",
+   "lat": 64.143972,
+   "lon": -21.921134,
+   "kind": "tourism/hotel",
+   "name": "Alda Hotel Reykjavik",
+   "tags": {
+    "name": "Alda Hotel Reykjavik",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/7242684497",
+   "lat": 64.149634,
+   "lon": -21.941909,
+   "kind": "amenity/cafe",
+   "name": "Aleppo Cafe",
+   "tags": {
+    "name": "Aleppo Cafe",
+    "amenity": "cafe",
+    "addr:street": "Tryggvagata",
+    "addr:housenumber": "13",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/9997028749",
+   "lat": 64.149481,
+   "lon": -21.945027,
+   "kind": "tourism/hostel",
+   "name": "Alfholl Guesthouse",
+   "tags": {
+    "name": "Alfholl Guesthouse",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/6565217378",
+   "lat": 64.145179,
+   "lon": -21.931123,
+   "kind": "office/company",
+   "name": "Alfreð",
+   "tags": {
+    "name": "Alfreð",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/3675304694",
+   "lat": 64.143943,
+   "lon": -21.921867,
+   "kind": "tourism/hotel",
+   "name": "Alfred's Apartments",
+   "tags": {
+    "name": "Alfred's Apartments",
+    "tourism": "hotel",
+    "addr:street": "Vitastígur",
+    "addr:postcode": "101",
+    "opening_hours": "24/7",
+    "phone": "+354 694 8118",
+    "website": "https://www.alfreds-apartments.com"
+   }
+  },
+  {
+   "id": "node/3674184206",
+   "lat": 64.145921,
+   "lon": -21.924174,
+   "kind": "tourism/hotel",
+   "name": "Alfred's Studios",
+   "tags": {
+    "name": "Alfred's Studios",
+    "tourism": "hotel",
+    "addr:street": "Frakkastígur",
+    "addr:housenumber": "6A",
+    "addr:postcode": "101",
+    "phone": "+354 771 9985",
+    "website": "https://www.alfreds-apartments.com"
+   }
+  },
+  {
+   "id": "node/3009373772",
+   "lat": 64.150546,
+   "lon": -21.943985,
+   "kind": "office/association",
+   "name": "Alliance française de Reykjavík",
+   "tags": {
+    "name": "Alliance française de Reykjavík",
+    "office": "association"
+   }
+  },
+  {
+   "id": "node/4506905898",
+   "lat": 64.144637,
+   "lon": -21.92253,
+   "kind": "office/company",
+   "name": "Alma sálfræðiráðgjöf",
+   "tags": {
+    "name": "Alma sálfræðiráðgjöf",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/9907446828",
+   "lat": 64.145649,
+   "lon": -21.932281,
+   "kind": "shop/clothes",
+   "name": "Alparnir",
+   "tags": {
+    "name": "Alparnir",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9437495103",
+   "lat": 64.146758,
+   "lon": -21.940168,
+   "kind": "office/government",
+   "name": "Alþingi",
+   "tags": {
+    "name": "Alþingi",
+    "office": "government",
+    "opening_hours": "\"Alþingi\"",
+    "website": "https://www.althingi.is/"
+   }
+  },
+  {
+   "id": "node/3007770876",
+   "lat": 64.147634,
+   "lon": -21.940245,
+   "kind": "office/government",
+   "name": "Alþingi - nefndasvið",
+   "tags": {
+    "name": "Alþingi - nefndasvið",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/3007770877",
+   "lat": 64.147602,
+   "lon": -21.939008,
+   "kind": "office/government",
+   "name": "Alþingi - skrifstofur þingmanna",
+   "tags": {
+    "name": "Alþingi - skrifstofur þingmanna",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/3007770878",
+   "lat": 64.147636,
+   "lon": -21.940256,
+   "kind": "office/government",
+   "name": "Alþingi - skrifstofur þingmanna",
+   "tags": {
+    "name": "Alþingi - skrifstofur þingmanna",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/84324800",
+   "lat": 64.146541,
+   "lon": -21.940343,
+   "kind": "leisure/park",
+   "name": "Alþingisgarðurinn",
+   "tags": {
+    "name": "Alþingisgarðurinn",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/74080779",
+   "lat": 64.147751,
+   "lon": -21.9401,
+   "kind": "amenity/pub",
+   "name": "American Bar",
+   "tags": {
+    "name": "American Bar",
+    "amenity": "pub",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "8-10",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/4342452717",
+   "lat": 64.146097,
+   "lon": -21.937525,
+   "kind": "tourism/artwork",
+   "name": "Andlit Sólar",
+   "tags": {
+    "name": "Andlit Sólar",
+    "tourism": "artwork",
+    "website": "https://safneign.listasafnreykjavikur.is/is/verk/H-064"
+   }
+  },
+  {
+   "id": "node/9907451218",
+   "lat": 64.146133,
+   "lon": -21.932515,
+   "kind": "shop/jewelry",
+   "name": "Anna María Design",
+   "tags": {
+    "name": "Anna María Design",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/14203645202",
+   "lat": 64.154356,
+   "lon": -21.944979,
+   "kind": "amenity/fast_food",
+   "name": "Annapurna",
+   "tags": {
+    "name": "Annapurna",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3019308700",
+   "lat": 64.143944,
+   "lon": -21.919811,
+   "kind": "shop/yes",
+   "name": "Annaranna",
+   "tags": {
+    "name": "Annaranna",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4185290490",
+   "lat": 64.146631,
+   "lon": -21.934972,
+   "kind": "tourism/hotel",
+   "name": "Apartment K",
+   "tags": {
+    "name": "Apartment K",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/3767441543",
+   "lat": 64.147427,
+   "lon": -21.938504,
+   "kind": "amenity/restaurant",
+   "name": "Apotek",
+   "tags": {
+    "name": "Apotek",
+    "amenity": "restaurant",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "16",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "contact:phone": "+354 551 0011",
+    "contact:website": "https://www.apotek.is"
+   }
+  },
+  {
+   "id": "node/3029306354",
+   "lat": 64.147281,
+   "lon": -21.938532,
+   "kind": "tourism/hotel",
+   "name": "Apótek Hótel",
+   "tags": {
+    "name": "Apótek Hótel",
+    "tourism": "hotel",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "16",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 460 2050",
+    "website": "https://www.keahotels.is/apotek-hotel"
+   }
+  },
+  {
+   "id": "node/11848703280",
+   "lat": 64.143654,
+   "lon": -21.918171,
+   "kind": "amenity/restaurant",
+   "name": "Arabian Taste",
+   "tags": {
+    "name": "Arabian Taste",
+    "amenity": "restaurant",
+    "opening_hours": "Sa 11:00-02:00, Su 11:00-23:00, Fr 10:00-02:00, Mo-Th 10:00-23:00"
+   }
+  },
+  {
+   "id": "node/13714031571",
+   "lat": 64.148116,
+   "lon": -21.940658,
+   "kind": "shop/psychic",
+   "name": "Arca",
+   "tags": {
+    "name": "Arca",
+    "shop": "psychic"
+   }
+  },
+  {
+   "id": "node/9907454019",
+   "lat": 64.1468,
+   "lon": -21.933962,
+   "kind": "shop/clothes",
+   "name": "Arctic Explorer",
+   "tags": {
+    "name": "Arctic Explorer",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1341412783",
+   "lat": 64.144168,
+   "lon": -21.921719,
+   "kind": "tourism/gallery",
+   "name": "Arctic Photo",
+   "tags": {
+    "name": "Arctic Photo",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "way/720383792",
+   "lat": 64.148093,
+   "lon": -21.93329,
+   "kind": "leisure/park",
+   "name": "Arnarhóll",
+   "tags": {
+    "name": "Arnarhóll",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/3028801912",
+   "lat": 64.144352,
+   "lon": -21.92194,
+   "kind": "shop/art",
+   "name": "Art 67",
+   "tags": {
+    "name": "Art 67",
+    "shop": "art",
+    "tourism": "gallery",
+    "addr:street": "Laugavegur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/5009973251",
+   "lat": 64.142924,
+   "lon": -21.928082,
+   "kind": "tourism/gallery",
+   "name": "Art Ceramic Studio Gallery",
+   "tags": {
+    "name": "Art Ceramic Studio Gallery",
+    "tourism": "gallery",
+    "addr:street": "Skólavörðustígur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/4236613094",
+   "lat": 64.144758,
+   "lon": -21.924788,
+   "kind": "tourism/gallery",
+   "name": "Art Gallery 101",
+   "tags": {
+    "name": "Art Gallery 101",
+    "tourism": "gallery",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 12:00-16:00; Su 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/13957803588",
+   "lat": 64.148043,
+   "lon": -21.936977,
+   "kind": "shop/clothes",
+   "name": "As We Grow",
+   "tags": {
+    "name": "As We Grow",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1668552658",
+   "lat": 64.149511,
+   "lon": -21.943634,
+   "kind": "shop/clothes",
+   "name": "As We Grow",
+   "tags": {
+    "name": "As We Grow",
+    "shop": "clothes",
+    "addr:street": "Garðastræti",
+    "addr:housenumber": "2",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/3009373771",
+   "lat": 64.150492,
+   "lon": -21.943166,
+   "kind": "office/company",
+   "name": "ASK Arkitektar",
+   "tags": {
+    "name": "ASK Arkitektar",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/13714161394",
+   "lat": 64.145687,
+   "lon": -21.92884,
+   "kind": "shop/travel_agency",
+   "name": "Atlantsflug",
+   "tags": {
+    "name": "Atlantsflug",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/293536733",
+   "lat": 64.145733,
+   "lon": -21.918838,
+   "kind": "amenity/fuel",
+   "name": "Atlantsolía",
+   "tags": {
+    "name": "Atlantsolía",
+    "amenity": "fuel",
+    "addr:street": "Skúlagata",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "24/7",
+    "phone": "+354 591 3100",
+    "website": "https://www.atlantsolia.is"
+   }
+  },
+  {
+   "id": "node/8805317046",
+   "lat": 64.148946,
+   "lon": -21.930025,
+   "kind": "office/government",
+   "name": "Atvinnuvega- og nýsköpunarráðuneytið",
+   "tags": {
+    "name": "Atvinnuvega- og nýsköpunarráðuneytið",
+    "office": "government",
+    "addr:street": "Skúlagata",
+    "addr:housenumber": "4",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+354 545 9700"
+   }
+  },
+  {
+   "id": "node/13758760976",
+   "lat": 64.155732,
+   "lon": -21.944561,
+   "kind": "amenity/car_rental",
+   "name": "Auro ICE Car Rental",
+   "tags": {
+    "name": "Auro ICE Car Rental",
+    "amenity": "car_rental",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "30",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "24/7",
+    "phone": "+354 760 7015",
+    "website": "https://auroicecarrental.com"
+   }
+  },
+  {
+   "id": "node/4998692684",
+   "lat": 64.156384,
+   "lon": -21.944686,
+   "kind": "tourism/museum",
+   "name": "Aurora Reykjavik Northern Lights Center",
+   "tags": {
+    "name": "Aurora Reykjavik Northern Lights Center",
+    "tourism": "museum",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "53",
+    "addr:postcode": "101",
+    "opening_hours": "Mar-Oct: Mo-Su 09:00-20:00; Nov-Feb: Mo-Su 09:00-18:00",
+    "phone": "+354 780-4500",
+    "website": "https://aurorareykjavik.is/"
+   }
+  },
+  {
+   "id": "node/3888419374",
+   "lat": 64.146839,
+   "lon": -21.935058,
+   "kind": "shop/interior_decoration",
+   "name": "aurum",
+   "tags": {
+    "name": "aurum",
+    "shop": "interior_decoration",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/3840573090",
+   "lat": 64.145664,
+   "lon": -21.925646,
+   "kind": "amenity/restaurant",
+   "name": "Austur Indíafélagið",
+   "tags": {
+    "name": "Austur Indíafélagið",
+    "amenity": "restaurant",
+    "addr:street": "Hverfisgata",
+    "addr:housenumber": "56",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Su-Th 18:00-22:00; Fr,Sa 18:00-23:00",
+    "phone": "+354 552 1630",
+    "website": "https://www.austurindia.is/"
+   }
+  },
+  {
+   "id": "way/118683739",
+   "lat": 64.142074,
+   "lon": -21.923425,
+   "kind": "amenity/school",
+   "name": "Austurbæjarskóli",
+   "tags": {
+    "name": "Austurbæjarskóli",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/107575656",
+   "lat": 64.142222,
+   "lon": -21.916891,
+   "kind": "amenity/theatre",
+   "name": "Austurbær",
+   "tags": {
+    "name": "Austurbær",
+    "amenity": "theatre",
+    "addr:street": "Snorrabraut",
+    "addr:housenumber": "37",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/11166725433",
+   "lat": 64.14691,
+   "lon": -21.937246,
+   "kind": "amenity/nightclub",
+   "name": "Auto",
+   "tags": {
+    "name": "Auto",
+    "amenity": "nightclub",
+    "website": "https://www.autoclub.is/"
+   }
+  },
+  {
+   "id": "way/102902640",
+   "lat": 64.149128,
+   "lon": -21.941777,
+   "kind": "amenity/restaurant",
+   "name": "B bar Iþta",
+   "tags": {
+    "name": "B bar Iþta",
+    "amenity": "restaurant",
+    "addr:housenumber": "1",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/9907446831",
+   "lat": 64.146022,
+   "lon": -21.93313,
+   "kind": "amenity/cafe",
+   "name": "Baboo Tea",
+   "tags": {
+    "name": "Baboo Tea",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 12:30-19:30"
+   }
+  },
+  {
+   "id": "node/9907447019",
+   "lat": 64.147193,
+   "lon": -21.93866,
+   "kind": "amenity/bar",
+   "name": "Bad Mickey",
+   "tags": {
+    "name": "Bad Mickey",
+    "amenity": "bar",
+    "website": "https://www.instagram.com/badmickeybar"
+   }
+  },
+  {
+   "id": "node/12394095970",
+   "lat": 64.142982,
+   "lon": -21.915292,
+   "kind": "amenity/fast_food",
+   "name": "Bæjarins Beztu Pylsur",
+   "tags": {
+    "name": "Bæjarins Beztu Pylsur",
+    "amenity": "fast_food",
+    "opening_hours": "24/7",
+    "phone": "+354 511 1566",
+    "website": "https://bbp.is"
+   }
+  },
+  {
+   "id": "node/13914834476",
+   "lat": 64.147586,
+   "lon": -21.937784,
+   "kind": "amenity/fast_food",
+   "name": "Bæjarins Beztu Pylsur",
+   "tags": {
+    "name": "Bæjarins Beztu Pylsur",
+    "amenity": "fast_food",
+    "opening_hours": "24/7",
+    "phone": "+354 511 1566",
+    "website": "https://bbp.is"
+   }
+  },
+  {
+   "id": "way/774604662",
+   "lat": 64.148156,
+   "lon": -21.937839,
+   "kind": "amenity/fast_food",
+   "name": "Bæjarins Beztu Pylsur",
+   "tags": {
+    "name": "Bæjarins Beztu Pylsur",
+    "amenity": "fast_food",
+    "tourism": "attraction",
+    "opening_hours": "Su-We 09:00-25:00; Th 09:00-26:00; Fr-Sa 09:00-30:00",
+    "phone": "+354 511 1566",
+    "website": "https://bbp.is/"
+   }
+  },
+  {
+   "id": "node/13902667774",
+   "lat": 64.137566,
+   "lon": -21.934392,
+   "kind": "amenity/left_luggage",
+   "name": "BagBee",
+   "tags": {
+    "name": "BagBee",
+    "amenity": "left_luggage",
+    "opening_hours": "Jun-Aug Mo-Su 06:45-17:00",
+    "phone": "+354 578 5900",
+    "website": "https://www.bagbee.is/"
+   }
+  },
+  {
+   "id": "node/1229343215",
+   "lat": 64.146912,
+   "lon": -21.935771,
+   "kind": "amenity/restaurant",
+   "name": "BakaBaka",
+   "tags": {
+    "name": "BakaBaka",
+    "amenity": "restaurant",
+    "shop": "bakery",
+    "addr:street": "Bankastræti",
+    "addr:housenumber": "2",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 07:30-17:00,17:30-21:00",
+    "contact:phone": "+354 551 4430",
+    "website": "https://www.bakabaka.is/"
+   }
+  },
+  {
+   "id": "way/37679717",
+   "lat": 64.146755,
+   "lon": -21.936444,
+   "kind": "leisure/park",
+   "name": "Bakarabrekkan",
+   "tags": {
+    "name": "Bakarabrekkan",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9907446922",
+   "lat": 64.145203,
+   "lon": -21.924554,
+   "kind": "amenity/bar",
+   "name": "Bakken Rvk",
+   "tags": {
+    "name": "Bakken Rvk",
+    "amenity": "bar",
+    "addr:street": "Frakkastígur",
+    "addr:housenumber": "7",
+    "opening_hours": "Su-We 10:00-23:00; Th 10:00-00:00; Fr-Sa 10:00-01:00",
+    "website": "https://bakkenrvk.is/"
+   }
+  },
+  {
+   "id": "node/1241939542",
+   "lat": 64.141856,
+   "lon": -21.936911,
+   "kind": "tourism/guest_house",
+   "name": "Baldursbrá",
+   "tags": {
+    "name": "Baldursbrá",
+    "tourism": "guest_house",
+    "addr:street": "Laufasvegur",
+    "addr:housenumber": "41"
+   }
+  },
+  {
+   "id": "node/13279026518",
+   "lat": 64.14089,
+   "lon": -21.922344,
+   "kind": "tourism/hostel",
+   "name": "Baron's Hostel",
+   "tags": {
+    "name": "Baron's Hostel",
+    "tourism": "hostel",
+    "phone": "3545188500"
+   }
+  },
+  {
+   "id": "way/767316693",
+   "lat": 64.142266,
+   "lon": -21.920101,
+   "kind": "amenity/kindergarten",
+   "name": "Barónsborg",
+   "tags": {
+    "name": "Barónsborg",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/11049372911",
+   "lat": 64.141588,
+   "lon": -21.921133,
+   "kind": "amenity/charging_station",
+   "name": "Barónsstígur - Sundhöllin Hverfahleðsla",
+   "tags": {
+    "name": "Barónsstígur - Sundhöllin Hverfahleðsla",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/448541793",
+   "lat": 64.145742,
+   "lon": -21.930747,
+   "kind": "amenity/restaurant",
+   "name": "Bastard",
+   "tags": {
+    "name": "Bastard",
+    "amenity": "restaurant",
+    "addr:street": "Vegamótastígur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 11:45-01:00; Fr 11:45-04:00; Sa 12:00-04:00; Su 12:00-01:00",
+    "website": "https://bastard.is/"
+   }
+  },
+  {
+   "id": "node/4023697012",
+   "lat": 64.154241,
+   "lon": -21.945123,
+   "kind": "amenity/cafe",
+   "name": "Bergsson RE",
+   "tags": {
+    "name": "Bergsson RE",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "website": "https://bergsson.is/"
+   }
+  },
+  {
+   "id": "way/108370299",
+   "lat": 64.145516,
+   "lon": -21.932934,
+   "kind": "amenity/parking",
+   "name": "Bergstaðir",
+   "tags": {
+    "name": "Bergstaðir",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/14416507695",
+   "lat": 64.151123,
+   "lon": -21.946668,
+   "kind": "tourism/hotel",
+   "name": "Berjaya Reykjavik Marina Hotel",
+   "tags": {
+    "name": "Berjaya Reykjavik Marina Hotel",
+    "tourism": "hotel",
+    "addr:street": "Mýrargata",
+    "addr:housenumber": "2",
+    "addr:city": "Reykjavík",
+    "website": "https://www.icelandhotelcollectionbyberjaya.com/en/hotels/reykjavik/reykjavik-marina"
+   }
+  },
+  {
+   "id": "node/1243838205",
+   "lat": 64.143106,
+   "lon": -21.937406,
+   "kind": "tourism/artwork",
+   "name": "Berliner Bär",
+   "tags": {
+    "name": "Berliner Bär",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3929762003",
+   "lat": 64.147923,
+   "lon": -21.926777,
+   "kind": "shop/bakery",
+   "name": "Bernhöftsbakarí",
+   "tags": {
+    "name": "Bernhöftsbakarí",
+    "shop": "bakery",
+    "opening_hours": "07:30-17:30",
+    "phone": "+354 561 1433"
+   }
+  },
+  {
+   "id": "node/5784044590",
+   "lat": 64.149656,
+   "lon": -21.942012,
+   "kind": "amenity/restaurant",
+   "name": "Biang Reykjavík",
+   "tags": {
+    "name": "Biang Reykjavík",
+    "amenity": "restaurant",
+    "addr:street": "Tryggvagata",
+    "addr:housenumber": "13",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:30-21:30",
+    "website": "https://www.instagram.com/biang.reykjavik"
+   }
+  },
+  {
+   "id": "node/4888482240",
+   "lat": 64.156653,
+   "lon": -21.940751,
+   "kind": "shop/car_repair",
+   "name": "Bifreiðaskoðun",
+   "tags": {
+    "name": "Bifreiðaskoðun",
+    "shop": "car_repair",
+    "addr:street": "Hólmaslóð",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 08:00-16:30; Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/107496595",
+   "lat": 64.145742,
+   "lon": -21.936318,
+   "kind": "amenity/parking",
+   "name": "Bílastæði kennara",
+   "tags": {
+    "name": "Bílastæði kennara",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/1282054211",
+   "lat": 64.14571,
+   "lon": -21.926005,
+   "kind": "amenity/cinema",
+   "name": "Bíó Paradís",
+   "tags": {
+    "name": "Bíó Paradís",
+    "amenity": "cinema",
+    "addr:street": "Hverfisgata",
+    "addr:housenumber": "54",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 05:00-01:00, Sa,Su 05:00-01:00",
+    "phone": "+354 412 7711",
+    "website": "https://bioparadis.is/"
+   }
+  },
+  {
+   "id": "node/13957803589",
+   "lat": 64.14801,
+   "lon": -21.936709,
+   "kind": "shop/nutrition_supplements",
+   "name": "BioEffect",
+   "tags": {
+    "name": "BioEffect",
+    "shop": "nutrition_supplements"
+   }
+  },
+  {
+   "id": "node/75973298",
+   "lat": 64.148644,
+   "lon": -21.939856,
+   "kind": "amenity/pub",
+   "name": "Bird",
+   "tags": {
+    "name": "Bird",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/11048684228",
+   "lat": 64.142843,
+   "lon": -21.952221,
+   "kind": "amenity/charging_station",
+   "name": "Birkimelur - Hverfahleðsla",
+   "tags": {
+    "name": "Birkimelur - Hverfahleðsla",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/1620366920",
+   "lat": 64.143955,
+   "lon": -21.950892,
+   "kind": "shop/bakery",
+   "name": "Björnsbakarí",
+   "tags": {
+    "name": "Björnsbakarí",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/3676719625",
+   "lat": 64.149414,
+   "lon": -21.942222,
+   "kind": "tourism/hotel",
+   "name": "Black Pearl",
+   "tags": {
+    "name": "Black Pearl",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/6926652910",
+   "lat": 64.137494,
+   "lon": -21.934881,
+   "kind": "amenity/car_rental",
+   "name": "Black Sheep Campers",
+   "tags": {
+    "name": "Black Sheep Campers",
+    "amenity": "car_rental",
+    "shop": "caravan",
+    "phone": "+354 863 5593",
+    "website": "https://blacksheepcampers.is/"
+   }
+  },
+  {
+   "id": "node/10947635005",
+   "lat": 64.144069,
+   "lon": -21.935744,
+   "kind": "shop/convenience",
+   "name": "Bláhornið",
+   "tags": {
+    "name": "Bláhornið",
+    "shop": "convenience",
+    "addr:street": "Grundarstígur",
+    "addr:housenumber": "12",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Sa 11:00-23:30; Su 12:00-23:30",
+    "phone": "+354 571 0449"
+   }
+  },
+  {
+   "id": "way/118683744",
+   "lat": 64.140242,
+   "lon": -21.920585,
+   "kind": "healthcare/blood_donation",
+   "name": "Blóðbankinn",
+   "tags": {
+    "name": "Blóðbankinn",
+    "healthcare": "blood_donation",
+    "addr:street": "Snorrabraut",
+    "addr:housenumber": "60",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík",
+    "phone": "+354 543 5500"
+   }
+  },
+  {
+   "id": "node/1620366923",
+   "lat": 64.143622,
+   "lon": -21.950645,
+   "kind": "shop/florist",
+   "name": "Blómatorgið",
+   "tags": {
+    "name": "Blómatorgið",
+    "shop": "florist",
+    "addr:street": "Birkimelur",
+    "addr:housenumber": "3",
+    "addr:postcode": "107",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 10:00-18:30"
+   }
+  },
+  {
+   "id": "node/13089015185",
+   "lat": 64.152661,
+   "lon": -21.950112,
+   "kind": "shop/pastry",
+   "name": "Blue Cafe",
+   "tags": {
+    "name": "Blue Cafe",
+    "shop": "pastry",
+    "addr:street": "Mýrargata",
+    "addr:housenumber": "26",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-We 08:00-21:00; Th-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/4975202821",
+   "lat": 64.155255,
+   "lon": -21.946386,
+   "kind": "amenity/car_rental",
+   "name": "Blue Car Rental",
+   "tags": {
+    "name": "Blue Car Rental",
+    "amenity": "car_rental",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "22",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "website": "https://bluecarrental.is/"
+   }
+  },
+  {
+   "id": "node/13758760980",
+   "lat": 64.156618,
+   "lon": -21.943974,
+   "kind": "leisure/fitness_centre",
+   "name": "Body Moving Pilates",
+   "tags": {
+    "name": "Body Moving Pilates",
+    "leisure": "fitness_centre",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "61",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 840 9139",
+    "website": "https://www.bodymovingpilates.com"
+   }
+  },
+  {
+   "id": "node/3816051414",
+   "lat": 64.145288,
+   "lon": -21.932319,
+   "kind": "shop/books",
+   "name": "Bókabúð Sjónarlind",
+   "tags": {
+    "name": "Bókabúð Sjónarlind",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 12:00-18:00",
+    "phone": "+354 551 2030"
+   }
+  },
+  {
+   "id": "node/3030668957",
+   "lat": 64.145721,
+   "lon": -21.927628,
+   "kind": "shop/books",
+   "name": "Bókakjallarinn",
+   "tags": {
+    "name": "Bókakjallarinn",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/3030668958",
+   "lat": 64.14573,
+   "lon": -21.927675,
+   "kind": "office/yes",
+   "name": "Bókamiðstöðin",
+   "tags": {
+    "name": "Bókamiðstöðin",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/3028801913",
+   "lat": 64.144863,
+   "lon": -21.924628,
+   "kind": "office/company",
+   "name": "Bókhald og þjónusta ehf.",
+   "tags": {
+    "name": "Bókhald og þjónusta ehf.",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/3654444745",
+   "lat": 64.146264,
+   "lon": -21.928726,
+   "kind": "shop/books",
+   "name": "Bókin",
+   "tags": {
+    "name": "Bókin",
+    "shop": "books",
+    "addr:street": "Klapparstígur",
+    "addr:postcode": "101",
+    "opening_hours": "Tu-Th 13:00-18:00; Fr 13:00-19:00; Sa 13:00-17:00",
+    "phone": "5521710",
+    "website": "https://www.bokin.is/"
+   }
+  },
+  {
+   "id": "node/1404529507",
+   "lat": 64.139894,
+   "lon": -21.950499,
+   "kind": "shop/books",
+   "name": "Bóksala stúdenta",
+   "tags": {
+    "name": "Bóksala stúdenta",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+354 570 0777",
+    "website": "https://boksala.is"
+   }
+  },
+  {
+   "id": "node/4506905893",
+   "lat": 64.144572,
+   "lon": -21.922825,
+   "kind": "shop/supermarket",
+   "name": "Bónus",
+   "tags": {
+    "name": "Bónus",
+    "shop": "supermarket",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "59",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "website": "https://www.bonus.is/"
+   }
+  },
+  {
+   "id": "node/9286812370",
+   "lat": 64.153627,
+   "lon": -21.951466,
+   "kind": "shop/supermarket",
+   "name": "Bónus",
+   "tags": {
+    "name": "Bónus",
+    "shop": "supermarket",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "2-8",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "contact:website": "https://www.bonus.is/"
+   }
+  },
+  {
+   "id": "node/3005750473",
+   "lat": 64.146941,
+   "lon": -21.938791,
+   "kind": "amenity/restaurant",
+   "name": "Borg Restaurant",
+   "tags": {
+    "name": "Borg Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/676956842",
+   "lat": 64.149392,
+   "lon": -21.94147,
+   "kind": "amenity/library",
+   "name": "Borgarbókasafn Reykjavíkur",
+   "tags": {
+    "name": "Borgarbókasafn Reykjavíkur",
+    "amenity": "library",
+    "addr:street": "Tryggvagata",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 10:00-19:00; Fr 11:00-18:00; Sa-Su 11:00-17:00",
+    "phone": "+354 411 6100",
+    "contact:phone": "+354 411 6100",
+    "website": "https://www.borgarbokasafn.is/"
+   }
+  },
+  {
+   "id": "node/13957803591",
+   "lat": 64.147849,
+   "lon": -21.936869,
+   "kind": "shop/gift",
+   "name": "Bræðurnir Eyjólfsson",
+   "tags": {
+    "name": "Bræðurnir Eyjólfsson",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/13878771400",
+   "lat": 64.144075,
+   "lon": -21.921334,
+   "kind": "amenity/restaurant",
+   "name": "Brass Kitchen & Bar",
+   "tags": {
+    "name": "Brass Kitchen & Bar",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "66",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 14:00-22:00",
+    "phone": "+354 519 6566",
+    "website": "https://www.brass.is/"
+   }
+  },
+  {
+   "id": "node/4307024700",
+   "lat": 64.147923,
+   "lon": -21.942907,
+   "kind": "tourism/guest_house",
+   "name": "Brattagata Guesthouse",
+   "tags": {
+    "name": "Brattagata Guesthouse",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/12702210700",
+   "lat": 64.147536,
+   "lon": -21.937648,
+   "kind": "shop/bakery",
+   "name": "Brauð & Co",
+   "tags": {
+    "name": "Brauð & Co",
+    "shop": "bakery",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "17",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 07:00-17:00",
+    "phone": "+354 456 7777",
+    "website": "https://braudogco.is/"
+   }
+  },
+  {
+   "id": "node/4076112790",
+   "lat": 64.14399,
+   "lon": -21.926073,
+   "kind": "shop/bakery",
+   "name": "Brauð & Co",
+   "tags": {
+    "name": "Brauð & Co",
+    "shop": "bakery",
+    "addr:street": "Frakkastígur",
+    "addr:housenumber": "16",
+    "addr:postcode": "101",
+    "opening_hours": "Mo-Su 06:30-17:00",
+    "phone": "+354 456 7777",
+    "website": "https://braudogco.is/"
+   }
+  },
+  {
+   "id": "node/11503104131",
+   "lat": 64.14517,
+   "lon": -21.950673,
+   "kind": "amenity/charging_station",
+   "name": "Brávallargata - Hverfahleðsla",
+   "tags": {
+    "name": "Brávallargata - Hverfahleðsla",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/4327821668",
+   "lat": 64.146083,
+   "lon": -21.934779,
+   "kind": "tourism/artwork",
+   "name": "Bríetarbrekka",
+   "tags": {
+    "name": "Bríetarbrekka",
+    "tourism": "artwork",
+    "website": "http://lukrskjol.reykjavik.is/utilistaverk/bvs/pdf/H-127.pdf"
+   }
+  },
+  {
+   "id": "way/118720694",
+   "lat": 64.138506,
+   "lon": -21.922236,
+   "kind": "leisure/park",
+   "name": "Bringan",
+   "tags": {
+    "name": "Bringan",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9893250036",
+   "lat": 64.153243,
+   "lon": -21.950453,
+   "kind": "amenity/restaurant",
+   "name": "Bríó Nr. 1",
+   "tags": {
+    "name": "Bríó Nr. 1",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/616765679",
+   "lat": 64.151196,
+   "lon": -21.933094,
+   "kind": "leisure/marina",
+   "name": "Brokey",
+   "tags": {
+    "name": "Brokey",
+    "leisure": "marina",
+    "website": "https://www.brokey.is/"
+   }
+  },
+  {
+   "id": "way/91593492",
+   "lat": 64.148685,
+   "lon": -21.941029,
+   "kind": "amenity/restaurant",
+   "name": "Bryggjuhúsið",
+   "tags": {
+    "name": "Bryggjuhúsið",
+    "amenity": "restaurant",
+    "addr:street": "Vesturgata",
+    "addr:housenumber": "2",
+    "addr:postcode": "101",
+    "website": "https://bryggjuhusid.is/"
+   }
+  },
+  {
+   "id": "way/91602695",
+   "lat": 64.137515,
+   "lon": -21.934607,
+   "kind": "amenity/bus_station",
+   "name": "BSÍ",
+   "tags": {
+    "name": "BSÍ",
+    "amenity": "bus_station",
+    "addr:street": "Vatnsmýrarvegur",
+    "addr:housenumber": "10",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/441787603",
+   "lat": 64.1468,
+   "lon": -21.93677,
+   "kind": "amenity/taxi",
+   "name": "BSR",
+   "tags": {
+    "name": "BSR",
+    "amenity": "taxi",
+    "phone": "+354 561 0000"
+   }
+  },
+  {
+   "id": "node/3705945317",
+   "lat": 64.137678,
+   "lon": -21.935887,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental",
+    "addr:street": "Vatnsmýrarvegur",
+    "addr:housenumber": "10",
+    "addr:postcode": "101",
+    "phone": "+354 562 6060"
+   }
+  },
+  {
+   "id": "node/14058698301",
+   "lat": 64.148026,
+   "lon": -21.945817,
+   "kind": "office/diplomatic",
+   "name": "Bundesrepublik Deutschland Residenz",
+   "tags": {
+    "name": "Bundesrepublik Deutschland Residenz",
+    "office": "diplomatic",
+    "addr:street": "Túngata",
+    "addr:housenumber": "18"
+   }
+  },
+  {
+   "id": "node/9487994860",
+   "lat": 64.153919,
+   "lon": -21.947755,
+   "kind": "shop/cheese",
+   "name": "Burið",
+   "tags": {
+    "name": "Burið",
+    "shop": "cheese",
+    "phone": "+354 551 8400",
+    "website": "https://buridljufmetisverslun.tumblr.com/"
+   }
+  },
+  {
+   "id": "node/9997028747",
+   "lat": 64.149502,
+   "lon": -21.945177,
+   "kind": "tourism/hostel",
+   "name": "Butterfly Guesthouse",
+   "tags": {
+    "name": "Butterfly Guesthouse",
+    "tourism": "hostel",
+    "phone": "+354 894 1864",
+    "website": "https://butterfly.is/"
+   }
+  },
+  {
+   "id": "node/1128700919",
+   "lat": 64.155826,
+   "lon": -21.950609,
+   "kind": "shop/doityourself",
+   "name": "Byko",
+   "tags": {
+    "name": "Byko",
+    "shop": "doityourself",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "15-21",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-18:00; Su 11:00-17:00",
+    "phone": "+354 535 9400",
+    "website": "https://byko.is"
+   }
+  },
+  {
+   "id": "node/1282030466",
+   "lat": 64.144078,
+   "lon": -21.930163,
+   "kind": "amenity/cafe",
+   "name": "Café Babalú",
+   "tags": {
+    "name": "Café Babalú",
+    "amenity": "cafe",
+    "addr:street": "Skólavörðustígur",
+    "addr:housenumber": "22a",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/3009373773",
+   "lat": 64.150739,
+   "lon": -21.943376,
+   "kind": "amenity/cafe",
+   "name": "Café Haiti",
+   "tags": {
+    "name": "Café Haiti",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1234088893",
+   "lat": 64.142431,
+   "lon": -21.92885,
+   "kind": "amenity/cafe",
+   "name": "Café Loki",
+   "tags": {
+    "name": "Café Loki",
+    "amenity": "cafe",
+    "addr:street": "Lokastígur",
+    "addr:housenumber": "28",
+    "addr:postcode": "101",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 11:00-21:00",
+    "phone": "+354 466 2828",
+    "website": "https://loki.is/"
+   }
+  },
+  {
+   "id": "way/460007564",
+   "lat": 64.146346,
+   "lon": -21.930371,
+   "kind": "tourism/hotel",
+   "name": "Canopy by Hilton Reykjavik City Centre",
+   "tags": {
+    "name": "Canopy by Hilton Reykjavik City Centre",
+    "tourism": "hotel",
+    "addr:street": "Smiðjustígur",
+    "addr:housenumber": "4",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.hilton.com/en/hotels/rekcapy-canopy-reykjavik-city-centre/"
+   }
+  },
+  {
+   "id": "node/4332460947",
+   "lat": 64.144331,
+   "lon": -21.93854,
+   "kind": "tourism/hotel",
+   "name": "Castle House Luxury Apartments",
+   "tags": {
+    "name": "Castle House Luxury Apartments",
+    "tourism": "hotel",
+    "website": "https://4.is/"
+   }
+  },
+  {
+   "id": "node/815799526",
+   "lat": 64.143393,
+   "lon": -21.91655,
+   "kind": "amenity/car_rental",
+   "name": "CC Car Rental",
+   "tags": {
+    "name": "CC Car Rental",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/817319543",
+   "lat": 64.145951,
+   "lon": -21.930712,
+   "kind": "tourism/hotel",
+   "name": "Center Hotel Skjaldbreið",
+   "tags": {
+    "name": "Center Hotel Skjaldbreið",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1246003204",
+   "lat": 64.146444,
+   "lon": -21.934434,
+   "kind": "tourism/hotel",
+   "name": "Center Hotel Þingholt",
+   "tags": {
+    "name": "Center Hotel Þingholt",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5052065322",
+   "lat": 64.143309,
+   "lon": -21.916599,
+   "kind": "tourism/hotel",
+   "name": "Center Hotels Laugevegur",
+   "tags": {
+    "name": "Center Hotels Laugevegur",
+    "tourism": "hotel",
+    "addr:street": "Laugavegur",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/365712610",
+   "lat": 64.149192,
+   "lon": -21.930725,
+   "kind": "tourism/hotel",
+   "name": "Centerhotel Arnarhvoll",
+   "tags": {
+    "name": "Centerhotel Arnarhvoll",
+    "tourism": "hotel",
+    "addr:street": "Ingólfsstræti",
+    "addr:housenumber": "1",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/845205854",
+   "lat": 64.146311,
+   "lon": -21.929052,
+   "kind": "tourism/hotel",
+   "name": "CenterHotel Klöpp",
+   "tags": {
+    "name": "CenterHotel Klöpp",
+    "tourism": "hotel",
+    "addr:street": "Klapparstígur",
+    "addr:housenumber": "26",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 595 8520"
+   }
+  },
+  {
+   "id": "way/109160030",
+   "lat": 64.142542,
+   "lon": -21.91339,
+   "kind": "tourism/hotel",
+   "name": "CenterHotel Miðgarður",
+   "tags": {
+    "name": "CenterHotel Miðgarður",
+    "tourism": "hotel",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "120",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/1470755460",
+   "lat": 64.148291,
+   "lon": -21.941746,
+   "kind": "tourism/hotel",
+   "name": "CenterHotel Plaza",
+   "tags": {
+    "name": "CenterHotel Plaza",
+    "tourism": "hotel",
+    "addr:street": "Aðalstræti",
+    "addr:housenumber": "4",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 595 8550"
+   }
+  },
+  {
+   "id": "node/3005750474",
+   "lat": 64.146591,
+   "lon": -21.937952,
+   "kind": "tourism/guest_house",
+   "name": "Centric Guesthouse",
+   "tags": {
+    "name": "Centric Guesthouse",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/2071975899",
+   "lat": 64.141082,
+   "lon": -21.921608,
+   "kind": "amenity/car_rental",
+   "name": "Cheap Jeep",
+   "tags": {
+    "name": "Cheap Jeep",
+    "amenity": "car_rental",
+    "addr:street": "Barónsstígur",
+    "addr:housenumber": "47",
+    "addr:postcode": "101",
+    "contact:phone": "+354 562 6555"
+   }
+  },
+  {
+   "id": "node/8417692399",
+   "lat": 64.145696,
+   "lon": -21.934099,
+   "kind": "amenity/fast_food",
+   "name": "Chickpea",
+   "tags": {
+    "name": "Chickpea",
+    "amenity": "fast_food",
+    "addr:street": "Hallveigarstígur",
+    "addr:housenumber": "1",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+354 778 8757",
+    "website": "http://www.chickpea.is/"
+   }
+  },
+  {
+   "id": "node/6703804790",
+   "lat": 64.146439,
+   "lon": -21.933915,
+   "kind": "amenity/fast_food",
+   "name": "Chikin",
+   "tags": {
+    "name": "Chikin",
+    "amenity": "fast_food",
+    "addr:street": "Ingólfsstræti",
+    "addr:housenumber": "2",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "website": "https://www.chikin.is/"
+   }
+  },
+  {
+   "id": "node/1376096677",
+   "lat": 64.147815,
+   "lon": -21.94045,
+   "kind": "tourism/hotel",
+   "name": "CityCenter Hotel",
+   "tags": {
+    "name": "CityCenter Hotel",
+    "tourism": "hotel",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/9907451217",
+   "lat": 64.148601,
+   "lon": -21.936263,
+   "kind": "shop/clothes",
+   "name": "Collections",
+   "tags": {
+    "name": "Collections",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-17:00; Su 13:00-17:00"
+   }
+  },
+  {
+   "id": "node/3654229025",
+   "lat": 64.153571,
+   "lon": -21.948736,
+   "kind": "amenity/cafe",
+   "name": "Coocoo's Nest",
+   "tags": {
+    "name": "Coocoo's Nest",
+    "amenity": "cafe",
+    "addr:street": "Grandagarður",
+    "addr:housenumber": "23",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo off; Tu-Sa 11:00-22:00; Su 11:00-16:00",
+    "phone": "+354 552 5454",
+    "website": "https://www.coocoosnest.is/"
+   }
+  },
+  {
+   "id": "node/817319640",
+   "lat": 64.145656,
+   "lon": -21.929431,
+   "kind": "shop/convenience",
+   "name": "Corner Market",
+   "tags": {
+    "name": "Corner Market",
+    "shop": "convenience",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "20b",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9907457617",
+   "lat": 64.14794,
+   "lon": -21.941981,
+   "kind": "shop/convenience",
+   "name": "Corner Market",
+   "tags": {
+    "name": "Corner Market",
+    "shop": "convenience",
+    "addr:street": "Aðalstræti",
+    "addr:housenumber": "8",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Su-We 06:00-03:00, Th-Sa 00:00+"
+   }
+  },
+  {
+   "id": "node/3019254687",
+   "lat": 64.143456,
+   "lon": -21.918058,
+   "kind": "shop/clothes",
+   "name": "Couture",
+   "tags": {
+    "name": "Couture",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/75973561",
+   "lat": 64.148797,
+   "lon": -21.940404,
+   "kind": "amenity/pub",
+   "name": "Crystal Champagne Bar",
+   "tags": {
+    "name": "Crystal Champagne Bar",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/5804867375",
+   "lat": 64.146302,
+   "lon": -21.934077,
+   "kind": "amenity/bar",
+   "name": "Daisy",
+   "tags": {
+    "name": "Daisy",
+    "amenity": "bar",
+    "addr:street": "Ingólfsstræti",
+    "addr:housenumber": "8",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/11166725430",
+   "lat": 64.145552,
+   "lon": -21.930547,
+   "kind": "amenity/restaurant",
+   "name": "Dass Reykjavík",
+   "tags": {
+    "name": "Dass Reykjavík",
+    "amenity": "restaurant",
+    "addr:street": "Vegamótastígur",
+    "addr:housenumber": "7",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Su-Th 17:00-22:00; Fr,Sa 17:00-02:00",
+    "website": "https://www.dassreykjavik.is"
+   }
+  },
+  {
+   "id": "node/1282030471",
+   "lat": 64.142836,
+   "lon": -21.928632,
+   "kind": "tourism/guest_house",
+   "name": "Day Dream L23 Guesthouse",
+   "tags": {
+    "name": "Day Dream L23 Guesthouse",
+    "tourism": "guest_house",
+    "addr:street": "Lokastígur",
+    "addr:housenumber": "23",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/410522760",
+   "lat": 64.149679,
+   "lon": -21.943942,
+   "kind": "tourism/hostel",
+   "name": "Day Dream Vesturgata 17",
+   "tags": {
+    "name": "Day Dream Vesturgata 17",
+    "tourism": "hostel",
+    "addr:street": "Vesturgata",
+    "addr:housenumber": "17",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/8614930617",
+   "lat": 64.150035,
+   "lon": -21.943303,
+   "kind": "shop/bakery",
+   "name": "Deig",
+   "tags": {
+    "name": "Deig",
+    "shop": "bakery",
+    "addr:street": "Tryggvagata",
+    "addr:housenumber": "14",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 07:00-16:00",
+    "phone": "+354 571 1555",
+    "website": "https://www.lekock.is"
+   }
+  },
+  {
+   "id": "node/3741515708",
+   "lat": 64.15125,
+   "lon": -21.947183,
+   "kind": "amenity/cafe",
+   "name": "Deli",
+   "tags": {
+    "name": "Deli",
+    "amenity": "cafe",
+    "addr:street": "Mýrargata",
+    "addr:housenumber": "12",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.icelandairhotels.com/hotels/reykjavikmarina"
+   }
+  },
+  {
+   "id": "node/491115634",
+   "lat": 64.146382,
+   "lon": -21.933662,
+   "kind": "amenity/pub",
+   "name": "Den Danske Kro",
+   "tags": {
+    "name": "Den Danske Kro",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/5907178185",
+   "lat": 64.144536,
+   "lon": -21.922476,
+   "kind": "amenity/restaurant",
+   "name": "Dill",
+   "tags": {
+    "name": "Dill",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "59",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 552 1522",
+    "website": "https://www.dillrestaurant.is/"
+   }
+  },
+  {
+   "id": "node/71620303",
+   "lat": 64.14527,
+   "lon": -21.927473,
+   "kind": "amenity/bar",
+   "name": "Dillon",
+   "tags": {
+    "name": "Dillon",
+    "amenity": "bar",
+    "website": "https://www.dillon.is/"
+   }
+  },
+  {
+   "id": "node/2964106464",
+   "lat": 64.14526,
+   "lon": -21.927378,
+   "kind": "amenity/restaurant",
+   "name": "Dillon Kjallarinn",
+   "tags": {
+    "name": "Dillon Kjallarinn",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "30",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/3028801914",
+   "lat": 64.144659,
+   "lon": -21.923426,
+   "kind": "shop/clothes",
+   "name": "Dimmalimm",
+   "tags": {
+    "name": "Dimmalimm",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13947469001",
+   "lat": 64.146253,
+   "lon": -21.931546,
+   "kind": "amenity/restaurant",
+   "name": "Dímon 11",
+   "tags": {
+    "name": "Dímon 11",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "11",
+    "addr:postcode": "101",
+    "website": "https://dimon11.is/"
+   }
+  },
+  {
+   "id": "node/3007770885",
+   "lat": 64.147705,
+   "lon": -21.939801,
+   "kind": "amenity/restaurant",
+   "name": "Dirty Burger & Ribs",
+   "tags": {
+    "name": "Dirty Burger & Ribs",
+    "amenity": "restaurant",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "10",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo,Tu,We,Th,Fr,Sa,Su 11:00-22:00",
+    "website": "https://dbr.is/"
+   }
+  },
+  {
+   "id": "node/4422126024",
+   "lat": 64.157142,
+   "lon": -21.93988,
+   "kind": "amenity/dive_centre",
+   "name": "DIVE.IS - PADI 5 Star Dive Center Iceland",
+   "tags": {
+    "name": "DIVE.IS - PADI 5 Star Dive Center Iceland",
+    "amenity": "dive_centre",
+    "addr:street": "Hólmaslóð",
+    "addr:housenumber": "2",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "website": "https://www.dive.is/"
+   }
+  },
+  {
+   "id": "node/6485838854",
+   "lat": 64.146925,
+   "lon": -21.937238,
+   "kind": "shop/electronics",
+   "name": "DJI Reykjavík",
+   "tags": {
+    "name": "DJI Reykjavík",
+    "shop": "electronics",
+    "opening_hours": "Mo-Fr 11:00-18:00, Sa 12:00-17:00"
+   }
+  },
+  {
+   "id": "node/7242648950",
+   "lat": 64.148148,
+   "lon": -21.938061,
+   "kind": "amenity/bar",
+   "name": "Djúpið",
+   "tags": {
+    "name": "Djúpið",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13758760977",
+   "lat": 64.155653,
+   "lon": -21.94512,
+   "kind": "shop/seafood",
+   "name": "Djúpið fiskvinnsla",
+   "tags": {
+    "name": "Djúpið fiskvinnsla",
+    "shop": "seafood",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "28",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "phone": "+354 419 1550"
+   }
+  },
+  {
+   "id": "node/11266685731",
+   "lat": 64.147651,
+   "lon": -21.938138,
+   "kind": "amenity/restaurant",
+   "name": "Djúsi Sushi",
+   "tags": {
+    "name": "Djúsi Sushi",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/2541162152",
+   "lat": 64.151166,
+   "lon": -21.957789,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food",
+    "addr:street": "Ánanaust",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Tu-Su 16:00-22:00",
+    "phone": "+354 581 2345",
+    "website": "https://www.dominos.is/"
+   }
+  },
+  {
+   "id": "node/293536727",
+   "lat": 64.145505,
+   "lon": -21.917678,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food",
+    "addr:street": "Skúlagata",
+    "addr:housenumber": "17",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 11:00-24:00; Fr-Sa 11:00-01:00; Su 11:00-24:00",
+    "phone": "+354 581 2345",
+    "website": "https://www.dominos.is"
+   }
+  },
+  {
+   "id": "way/87377712",
+   "lat": 64.146644,
+   "lon": -21.939331,
+   "kind": "amenity/place_of_worship",
+   "name": "Dómkirkjan",
+   "tags": {
+    "name": "Dómkirkjan",
+    "amenity": "place_of_worship",
+    "addr:street": "Kirkjustræti",
+    "addr:housenumber": "16",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/1229343259",
+   "lat": 64.146337,
+   "lon": -21.934577,
+   "kind": "amenity/bar",
+   "name": "Domo",
+   "tags": {
+    "name": "Domo",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1229343262",
+   "lat": 64.146292,
+   "lon": -21.934612,
+   "kind": "amenity/restaurant",
+   "name": "Domo",
+   "tags": {
+    "name": "Domo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5009973243",
+   "lat": 64.148725,
+   "lon": -21.931166,
+   "kind": "office/government",
+   "name": "Dómsmálaráðuneytið",
+   "tags": {
+    "name": "Dómsmálaráðuneytið",
+    "office": "government",
+    "addr:street": "Sölvhólsgata",
+    "addr:housenumber": "7",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+354 545 9000"
+   }
+  },
+  {
+   "id": "node/1239241390",
+   "lat": 64.139948,
+   "lon": -21.921637,
+   "kind": "amenity/doctors",
+   "name": "Domus Medica",
+   "tags": {
+    "name": "Domus Medica",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "way/818726921",
+   "lat": 64.150285,
+   "lon": -21.952604,
+   "kind": "amenity/kindergarten",
+   "name": "Drafnarborg",
+   "tags": {
+    "name": "Drafnarborg",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/194823795",
+   "lat": 64.151355,
+   "lon": -21.955402,
+   "kind": "amenity/kindergarten",
+   "name": "Drafnarsteinn",
+   "tags": {
+    "name": "Drafnarsteinn",
+    "amenity": "kindergarten",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/3009373780",
+   "lat": 64.150434,
+   "lon": -21.943038,
+   "kind": "amenity/restaurant",
+   "name": "Dragon Dim Sum",
+   "tags": {
+    "name": "Dragon Dim Sum",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9129949554",
+   "lat": 64.145915,
+   "lon": -21.931854,
+   "kind": "amenity/restaurant",
+   "name": "Dragon Dim Sum",
+   "tags": {
+    "name": "Dragon Dim Sum",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1229343228",
+   "lat": 64.143899,
+   "lon": -21.926174,
+   "kind": "amenity/fast_food",
+   "name": "Drekinn",
+   "tags": {
+    "name": "Drekinn",
+    "amenity": "fast_food",
+    "shop": "convenience",
+    "opening_hours": "Mo-Fr 09:30-23:30; Sa,Su 11:00-23:30"
+   }
+  },
+  {
+   "id": "node/11266685729",
+   "lat": 64.147748,
+   "lon": -21.938154,
+   "kind": "amenity/bar",
+   "name": "Drykk",
+   "tags": {
+    "name": "Drykk",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/3019254688",
+   "lat": 64.143486,
+   "lon": -21.918211,
+   "kind": "shop/bed",
+   "name": "Dún & fiður",
+   "tags": {
+    "name": "Dún & fiður",
+    "shop": "bed",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/4236613092",
+   "lat": 64.144831,
+   "lon": -21.925242,
+   "kind": "amenity/restaurant",
+   "name": "Durum",
+   "tags": {
+    "name": "Durum",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/112887583",
+   "lat": 64.143445,
+   "lon": -21.928492,
+   "kind": "amenity/veterinary",
+   "name": "Dýralæknastofa Dagfinns",
+   "tags": {
+    "name": "Dýralæknastofa Dagfinns",
+    "amenity": "veterinary",
+    "addr:street": "Skólavörðustígur",
+    "addr:housenumber": "35A",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 07:50-17:00",
+    "phone": "+354 552 3621",
+    "website": "https://dagfinnur.is"
+   }
+  },
+  {
+   "id": "node/9907446822",
+   "lat": 64.145353,
+   "lon": -21.913349,
+   "kind": "office/company",
+   "name": "Efling",
+   "tags": {
+    "name": "Efling",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/114035972",
+   "lat": 64.138552,
+   "lon": -21.932413,
+   "kind": "leisure/park",
+   "name": "Einarsgarður",
+   "tags": {
+    "name": "Einarsgarður",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9129949555",
+   "lat": 64.146109,
+   "lon": -21.931428,
+   "kind": "amenity/bar",
+   "name": "Einstök Bar",
+   "tags": {
+    "name": "Einstök Bar",
+    "amenity": "bar",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "10",
+    "opening_hours": "Su-Th 12:00-01:00, Fr,Sa 12:00-03:00"
+   }
+  },
+  {
+   "id": "node/6425530728",
+   "lat": 64.143854,
+   "lon": -21.919232,
+   "kind": "amenity/restaurant",
+   "name": "Eiriksson Brasserie",
+   "tags": {
+    "name": "Eiriksson Brasserie",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-24:00+"
+   }
+  },
+  {
+   "id": "node/14203645303",
+   "lat": 64.154415,
+   "lon": -21.944855,
+   "kind": "amenity/fast_food",
+   "name": "Eldhús Iru",
+   "tags": {
+    "name": "Eldhús Iru",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2932326760",
+   "lat": 64.151426,
+   "lon": -21.94444,
+   "kind": "shop/travel_agency",
+   "name": "Elding Whale Watching",
+   "tags": {
+    "name": "Elding Whale Watching",
+    "shop": "travel_agency",
+    "addr:street": "Ægisgarður",
+    "addr:housenumber": "5c",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+354 519 5000",
+    "website": "https://elding.is/"
+   }
+  },
+  {
+   "id": "way/289682005",
+   "lat": 64.15202,
+   "lon": -21.941682,
+   "kind": "tourism/attraction",
+   "name": "Elding’s Whale Watching Centre",
+   "tags": {
+    "name": "Elding’s Whale Watching Centre",
+    "tourism": "attraction",
+    "opening_hours": "Jun-Aug 08:00-17:00; Sep-May 12:00-13:00",
+    "website": "http://www.whalewatching.is/"
+   }
+  },
+  {
+   "id": "node/817319688",
+   "lat": 64.146287,
+   "lon": -21.933134,
+   "kind": "amenity/cafe",
+   "name": "Eldur og Ís",
+   "tags": {
+    "name": "Eldur og Ís",
+    "amenity": "cafe",
+    "addr:street": "Skólavörðustígur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 10:00-21:30; Fr,Sa 10:00-22:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/6375733136",
+   "lat": 64.155701,
+   "lon": -21.950412,
+   "kind": "shop/electronics",
+   "name": "Elko",
+   "tags": {
+    "name": "Elko",
+    "shop": "electronics",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "15",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-18:00; Su 12:00-18:00",
+    "phone": "+354 544 4000",
+    "website": "https://elko.is/"
+   }
+  },
+  {
+   "id": "node/6691774253",
+   "lat": 64.141926,
+   "lon": -21.929993,
+   "kind": "tourism/artwork",
+   "name": "Elli of Þór",
+   "tags": {
+    "name": "Elli of Þór",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8479250984",
+   "lat": 64.154154,
+   "lon": -21.952434,
+   "kind": "shop/outdoor",
+   "name": "Ellingsen",
+   "tags": {
+    "name": "Ellingsen",
+    "shop": "outdoor",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "1",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/12048095507",
+   "lat": 64.146045,
+   "lon": -21.931176,
+   "kind": "amenity/bar",
+   "name": "Ellý",
+   "tags": {
+    "name": "Ellý",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/9393931704",
+   "lat": 64.146343,
+   "lon": -21.945846,
+   "kind": "office/diplomatic",
+   "name": "Embassy of China - Commercial Office",
+   "tags": {
+    "name": "Embassy of China - Commercial Office",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/11136741538",
+   "lat": 64.145768,
+   "lon": -21.926262,
+   "kind": "shop/piercing",
+   "name": "Emma Body Art",
+   "tags": {
+    "name": "Emma Body Art",
+    "shop": "piercing"
+   }
+  },
+  {
+   "id": "node/14406523180",
+   "lat": 64.146585,
+   "lon": -21.938686,
+   "kind": "amenity/bar",
+   "name": "EN",
+   "tags": {
+    "name": "EN",
+    "amenity": "bar",
+    "addr:street": "Pósthússtræti",
+    "addr:housenumber": "17",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 16:00-00:00; Tu off; Fr,Sa 16:00-01:00; Su 16:00-24:00",
+    "phone": "+354 761 7770",
+    "website": "https://www.birch.is/en"
+   }
+  },
+  {
+   "id": "node/11266685725",
+   "lat": 64.147664,
+   "lon": -21.937995,
+   "kind": "amenity/restaurant",
+   "name": "Enoteca",
+   "tags": {
+    "name": "Enoteca",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/4209436693",
+   "lat": 64.13742,
+   "lon": -21.934864,
+   "kind": "amenity/car_rental",
+   "name": "Enterprise",
+   "tags": {
+    "name": "Enterprise",
+    "amenity": "car_rental",
+    "addr:postcode": "101",
+    "opening_hours": "Mo-Su 08:00-19:00",
+    "phone": "+354 519 9300",
+    "website": "https://enterpriserentacar.is/"
+   }
+  },
+  {
+   "id": "node/3028803054",
+   "lat": 64.144413,
+   "lon": -21.922954,
+   "kind": "shop/clothes",
+   "name": "ep!c",
+   "tags": {
+    "name": "ep!c",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/114037227",
+   "lat": 64.140487,
+   "lon": -21.926973,
+   "kind": "tourism/hostel",
+   "name": "Eric the Red Guesthouse",
+   "tags": {
+    "name": "Eric the Red Guesthouse",
+    "tourism": "hostel",
+    "addr:street": "Eiríksgata",
+    "addr:housenumber": "6",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/3030668972",
+   "lat": 64.14544,
+   "lon": -21.928198,
+   "kind": "shop/clothes",
+   "name": "eva",
+   "tags": {
+    "name": "eva",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/102902651",
+   "lat": 64.15012,
+   "lon": -21.943499,
+   "kind": "tourism/hotel",
+   "name": "Exeter Hotel",
+   "tags": {
+    "name": "Exeter Hotel",
+    "tourism": "hotel",
+    "addr:street": "Tryggvagata",
+    "addr:housenumber": "12",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.keahotels.is/en/hotels/exeter-hotel/location_exeter"
+   }
+  },
+  {
+   "id": "node/3007770882",
+   "lat": 64.148091,
+   "lon": -21.940679,
+   "kind": "amenity/nightclub",
+   "name": "Exit",
+   "tags": {
+    "name": "Exit",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/1239755147",
+   "lat": 64.145201,
+   "lon": -21.931104,
+   "kind": "shop/books",
+   "name": "Eymundsson",
+   "tags": {
+    "name": "Eymundsson",
+    "shop": "books",
+    "addr:street": "Skólavörðustígur",
+    "addr:housenumber": "11",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/1470766363",
+   "lat": 64.147416,
+   "lon": -21.938072,
+   "kind": "shop/books",
+   "name": "Eymundsson",
+   "tags": {
+    "name": "Eymundsson",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/3029815622",
+   "lat": 64.145217,
+   "lon": -21.92632,
+   "kind": "shop/yes",
+   "name": "Fakó verslun",
+   "tags": {
+    "name": "Fakó verslun",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4223621093",
+   "lat": 64.156808,
+   "lon": -21.940176,
+   "kind": "shop/clothes",
+   "name": "Farmers & Friends",
+   "tags": {
+    "name": "Farmers & Friends",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-16:00",
+    "website": "https://www.farmersmarket.is/"
+   }
+  },
+  {
+   "id": "node/5012703889",
+   "lat": 64.145232,
+   "lon": -21.926425,
+   "kind": "shop/clothes",
+   "name": "Farmers & Friends",
+   "tags": {
+    "name": "Farmers & Friends",
+    "shop": "clothes",
+    "addr:street": "Laugavegur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/13758760947",
+   "lat": 64.15418,
+   "lon": -21.949907,
+   "kind": "office/company",
+   "name": "Faxaflóahafnir",
+   "tags": {
+    "name": "Faxaflóahafnir",
+    "office": "company",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "12",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.faxafloahafnir.is"
+   }
+  },
+  {
+   "id": "node/5005801319",
+   "lat": 64.140797,
+   "lon": -21.919468,
+   "kind": "shop/clothes",
+   "name": "Feldur Verkstæði",
+   "tags": {
+    "name": "Feldur Verkstæði",
+    "shop": "clothes",
+    "addr:street": "Snorrabraut",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/3009373774",
+   "lat": 64.15049,
+   "lon": -21.943162,
+   "kind": "office/government",
+   "name": "Ferðamálastofa",
+   "tags": {
+    "name": "Ferðamálastofa",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10901628449",
+   "lat": 64.145247,
+   "lon": -21.916446,
+   "kind": "office/association",
+   "name": "FÍB - Félag íslenskra bifreiðaeigenda",
+   "tags": {
+    "name": "FÍB - Félag íslenskra bifreiðaeigenda",
+    "office": "association",
+    "addr:street": "Skúlagata",
+    "addr:housenumber": "19",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Th 08:30-16:30",
+    "phone": "+354 414 9999",
+    "website": "https://www.fib.is/"
+   }
+  },
+  {
+   "id": "node/11266685733",
+   "lat": 64.147623,
+   "lon": -21.938164,
+   "kind": "amenity/restaurant",
+   "name": "Finsen",
+   "tags": {
+    "name": "Finsen",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/12319188872",
+   "lat": 64.148541,
+   "lon": -21.942639,
+   "kind": "shop/perfumery",
+   "name": "Fischersund",
+   "tags": {
+    "name": "Fischersund",
+    "shop": "perfumery",
+    "addr:street": "Fischersund",
+    "addr:housenumber": "3",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Tu 12:00-18:00; We-Fr 12:00-18:00; Sa 12:00-17:00; Su off",
+    "website": "https://www.fischersund.com/"
+   }
+  },
+  {
+   "id": "node/3705814512",
+   "lat": 64.152466,
+   "lon": -21.946865,
+   "kind": "amenity/fast_food",
+   "name": "Fish and Chips Vagninn",
+   "tags": {
+    "name": "Fish and Chips Vagninn",
+    "amenity": "fast_food",
+    "addr:street": "Hlésgata",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "phone": "+354 840 4100"
+   }
+  },
+  {
+   "id": "node/3838117673",
+   "lat": 64.144202,
+   "lon": -21.918364,
+   "kind": "shop/beauty",
+   "name": "Fish Spa Iceland",
+   "tags": {
+    "name": "Fish Spa Iceland",
+    "shop": "beauty",
+    "phone": "+354 547 7770",
+    "website": "http://fishspa.is/"
+   }
+  },
+  {
+   "id": "node/4998700142",
+   "lat": 64.156405,
+   "lon": -21.943048,
+   "kind": "office/yes",
+   "name": "Fisk Kaupine",
+   "tags": {
+    "name": "Fisk Kaupine",
+    "office": "yes",
+    "addr:street": "Fiskislóð",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/1906835209",
+   "lat": 64.148923,
+   "lon": -21.941537,
+   "kind": "amenity/restaurant",
+   "name": "Fiskfélagið",
+   "tags": {
+    "name": "Fiskfélagið",
+    "amenity": "restaurant",
+    "addr:street": "Vesturgata",
+    "addr:housenumber": "2a",
+    "addr:postcode": "101",
+    "contact:phone": "+354 552 5300",
+    "website": "https://www.fiskfelagid.is/"
+   }
+  },
+  {
+   "id": "node/3009373775",
+   "lat": 64.150247,
+   "lon": -21.943639,
+   "kind": "tourism/gallery",
+   "name": "Fiskhöllin",
+   "tags": {
+    "name": "Fiskhöllin",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/1213739967",
+   "lat": 64.147731,
+   "lon": -21.94226,
+   "kind": "amenity/restaurant",
+   "name": "Fiskmarkaðurinn",
+   "tags": {
+    "name": "Fiskmarkaðurinn",
+    "amenity": "restaurant",
+    "addr:street": "Aðalstræti",
+    "addr:housenumber": "12",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Su-Th 18:00-22:30; Fr-Sa 18:00-23:35",
+    "phone": "+354 578 8877",
+    "website": "https://fiskmarkadurinn.is/"
+   }
+  },
+  {
+   "id": "node/1264717775",
+   "lat": 64.147487,
+   "lon": -21.942435,
+   "kind": "amenity/restaurant",
+   "name": "Fjalakötturinn",
+   "tags": {
+    "name": "Fjalakötturinn",
+    "amenity": "restaurant",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/8856354025",
+   "lat": 64.148424,
+   "lon": -21.94085,
+   "kind": "amenity/restaurant",
+   "name": "Fjallkonan",
+   "tags": {
+    "name": "Fjallkonan",
+    "amenity": "restaurant",
+    "addr:street": "Hafnarstræti",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+354 555 0950",
+    "website": "https://fjallkona.is"
+   }
+  },
+  {
+   "id": "node/14203618445",
+   "lat": 64.15434,
+   "lon": -21.944601,
+   "kind": "amenity/fast_food",
+   "name": "Fjárhúsið",
+   "tags": {
+    "name": "Fjárhúsið",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6721070888",
+   "lat": 64.14327,
+   "lon": -21.914323,
+   "kind": "amenity/restaurant",
+   "name": "Fjárhúsið",
+   "tags": {
+    "name": "Fjárhúsið",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "website": "https://fjarhusid.com"
+   }
+  },
+  {
+   "id": "node/8805317051",
+   "lat": 64.147939,
+   "lon": -21.93177,
+   "kind": "office/government",
+   "name": "Fjármála- og efnahagsráðuneytið",
+   "tags": {
+    "name": "Fjármála- og efnahagsráðuneytið",
+    "office": "government",
+    "addr:street": "Lindargata",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+354 545 9200"
+   }
+  },
+  {
+   "id": "node/9907454018",
+   "lat": 64.14613,
+   "lon": -21.914616,
+   "kind": "tourism/artwork",
+   "name": "Fjöruverk",
+   "tags": {
+    "name": "Fjöruverk",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8738822016",
+   "lat": 64.149136,
+   "lon": -21.941076,
+   "kind": "tourism/gallery",
+   "name": "Flæði",
+   "tags": {
+    "name": "Flæði",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/3028801915",
+   "lat": 64.144467,
+   "lon": -21.923334,
+   "kind": "shop/clothes",
+   "name": "Flash",
+   "tags": {
+    "name": "Flash",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1295178562",
+   "lat": 64.153283,
+   "lon": -21.950101,
+   "kind": "amenity/restaurant",
+   "name": "Flatey",
+   "tags": {
+    "name": "Flatey",
+    "amenity": "restaurant",
+    "addr:street": "Grandagarður",
+    "addr:housenumber": "11",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:30-22:00",
+    "phone": "+354 588 2666",
+    "website": "https://www.flateypizza.is/"
+   }
+  },
+  {
+   "id": "node/5066909356",
+   "lat": 64.143173,
+   "lon": -21.914387,
+   "kind": "amenity/fast_food",
+   "name": "Flatey Pizza",
+   "tags": {
+    "name": "Flatey Pizza",
+    "amenity": "fast_food",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 11:30-22:00"
+   }
+  },
+  {
+   "id": "node/1298287080",
+   "lat": 64.137607,
+   "lon": -21.934969,
+   "kind": "amenity/fast_food",
+   "name": "Fljótt & Gott",
+   "tags": {
+    "name": "Fljótt & Gott",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 07:30-21:00"
+   }
+  },
+  {
+   "id": "node/5012703893",
+   "lat": 64.144731,
+   "lon": -21.930124,
+   "kind": "shop/shoes",
+   "name": "Fló & Fransí",
+   "tags": {
+    "name": "Fló & Fransí",
+    "shop": "shoes",
+    "addr:street": "Klapparstígur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/5613601122",
+   "lat": 64.146131,
+   "lon": -21.93078,
+   "kind": "shop/variety_store",
+   "name": "Flying Tiger Copenhagen",
+   "tags": {
+    "name": "Flying Tiger Copenhagen",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-17:00",
+    "phone": "+354 660 8202"
+   }
+  },
+  {
+   "id": "node/13957803593",
+   "lat": 64.147838,
+   "lon": -21.936053,
+   "kind": "tourism/attraction",
+   "name": "FlyOver Iceland",
+   "tags": {
+    "name": "FlyOver Iceland",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/6996837085",
+   "lat": 64.156463,
+   "lon": -21.948318,
+   "kind": "tourism/attraction",
+   "name": "FlyOver Iceland",
+   "tags": {
+    "name": "FlyOver Iceland",
+    "tourism": "attraction",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+354 527 6700",
+    "website": "https://www.flyovericeland.com"
+   }
+  },
+  {
+   "id": "way/965730310",
+   "lat": 64.14737,
+   "lon": -21.94202,
+   "kind": "leisure/park",
+   "name": "Fógetagarðurinn",
+   "tags": {
+    "name": "Fógetagarðurinn",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13758760978",
+   "lat": 64.155582,
+   "lon": -21.945737,
+   "kind": "shop/greengrocer",
+   "name": "Foodcoop",
+   "tags": {
+    "name": "Foodcoop",
+    "shop": "greengrocer",
+    "addr:street": "Fiskislóð",
+    "addr:housenumber": "26",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Fr 11:30-18:00",
+    "phone": "+354 888 2900",
+    "website": "https://www.food-coop.is"
+   }
+  },
+  {
+   "id": "node/1722852395",
+   "lat": 64.150795,
+   "lon": -21.946257,
+   "kind": "amenity/restaurant",
+   "name": "Forréttabarinn",
+   "tags": {
+    "name": "Forréttabarinn",
+    "amenity": "restaurant",
+    "addr:street": "Nýlendugata",
+    "addr:housenumber": "14",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 16:00-23:00",
+    "phone": "+354 517 1800",
+    "website": "https://www.forrettabarinn.is/"
+   }
+  },
+  {
+   "id": "node/6000844397",
+   "lat": 64.14547,
+   "lon": -21.924629,
+   "kind": "amenity/pub",
+   "name": "Fórréttabarinn",
+   "tags": {
+    "name": "Fórréttabarinn",
+    "amenity": "pub",
+    "website": "https://www.forrettabarinn.is/"
+   }
+  },
+  {
+   "id": "node/8805317053",
+   "lat": 64.147311,
+   "lon": -21.935321,
+   "kind": "office/government",
+   "name": "Forsætisráðuneytið",
+   "tags": {
+    "name": "Forsætisráðuneytið",
+    "office": "government",
+    "addr:street": "Lækjargata",
+    "addr:housenumber": "1",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+354 545 8400"
+   }
+  },
+  {
+   "id": "node/3028803037",
+   "lat": 64.144733,
+   "lon": -21.923929,
+   "kind": "amenity/pub",
+   "name": "Forsetinn",
+   "tags": {
+    "name": "Forsetinn",
+    "amenity": "pub",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/11049418139",
+   "lat": 64.145087,
+   "lon": -21.917917,
+   "kind": "amenity/charging_station",
+   "name": "Fosshótel - Barón",
+   "tags": {
+    "name": "Fosshótel - Barón",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/293536724",
+   "lat": 64.145013,
+   "lon": -21.918132,
+   "kind": "tourism/hotel",
+   "name": "Fosshótel Barón",
+   "tags": {
+    "name": "Fosshótel Barón",
+    "tourism": "hotel",
+    "addr:street": "Barónsstígur",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "101",
+    "phone": "+354 562 3204",
+    "website": "https://fosshotel.is/"
+   }
+  },
+  {
+   "id": "node/1282022080",
+   "lat": 64.141857,
+   "lon": -21.914922,
+   "kind": "tourism/hotel",
+   "name": "Fosshotel Lind",
+   "tags": {
+    "name": "Fosshotel Lind",
+    "tourism": "hotel",
+    "addr:street": "Rauðarárstígur",
+    "addr:housenumber": "18",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík",
+    "phone": "+354 562 3350",
+    "website": "https://www.islandshotel.is/hotels-in-iceland/fosshotel-lind"
+   }
+  },
+  {
+   "id": "node/4342452707",
+   "lat": 64.144087,
+   "lon": -21.939431,
+   "kind": "tourism/artwork",
+   "name": "Fótboltamaðurinn",
+   "tags": {
+    "name": "Fótboltamaðurinn",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/121719098",
+   "lat": 64.144173,
+   "lon": -21.930271,
+   "kind": "shop/photo",
+   "name": "Fotografi",
+   "tags": {
+    "name": "Fotografi",
+    "shop": "photo",
+    "addr:street": "Skólavörðustígur",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "way/182892521",
+   "lat": 64.142897,
+   "lon": -21.926641,
+   "kind": "leisure/park",
+   "name": "Frakkland",
+   "tags": {
+    "name": "Frakkland",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11503104128",
+   "lat": 64.15082,
+   "lon": -21.953693,
+   "kind": "amenity/charging_station",
+   "name": "Framnesvegur - Hverfahleðsla",
+   "tags": {
+    "name": "Framnesvegur - Hverfahleðsla",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/9393931700",
+   "lat": 64.148211,
+   "lon": -21.946792,
+   "kind": "office/diplomatic",
+   "name": "Franska sendiráðið",
+   "tags": {
+    "name": "Franska sendiráðið",
+    "office": "diplomatic",
+    "phone": "+354 575 9600",
+    "website": "https://is.ambafrance.org"
+   }
+  },
+  {
+   "id": "node/5750214584",
+   "lat": 64.146097,
+   "lon": -21.923164,
+   "kind": "tourism/attraction",
+   "name": "Franski spítalinn",
+   "tags": {
+    "name": "Franski spítalinn",
+    "tourism": "attraction",
+    "addr:street": "Lindargata",
+    "addr:housenumber": "51",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://borgarsogusafn.is/sites/borgarsogusafn.is/files/atoms/files/skilti_2015_franski_spitalinn_web.pdf"
+   }
+  },
+  {
+   "id": "node/5009820143",
+   "lat": 64.147134,
+   "lon": -21.935751,
+   "kind": "leisure/amusement_arcade",
+   "name": "Freddi",
+   "tags": {
+    "name": "Freddi",
+    "leisure": "amusement_arcade",
+    "addr:street": "Bankastræti",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/9907446925",
+   "lat": 64.144678,
+   "lon": -21.930858,
+   "kind": "shop/jewelry",
+   "name": "Fríða",
+   "tags": {
+    "name": "Fríða",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3028801916",
+   "lat": 64.144329,
+   "lon": -21.922511,
+   "kind": "amenity/restaurant",
+   "name": "Friðrik V",
+   "tags": {
+    "name": "Friðrik V",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "60",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/3009373776",
+   "lat": 64.150688,
+   "lon": -21.943507,
+   "kind": "shop/travel_agency",
+   "name": "Friend in Iceland",
+   "tags": {
+    "name": "Friend in Iceland",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "way/89661433",
+   "lat": 64.144313,
+   "lon": -21.939155,
+   "kind": "amenity/place_of_worship",
+   "name": "Fríkirkjan í Reykjavík",
+   "tags": {
+    "name": "Fríkirkjan í Reykjavík",
+    "amenity": "place_of_worship",
+    "addr:street": "Fríkirkjuvegur",
+    "addr:housenumber": "5",
+    "addr:postcode": "101"
+   }
+  },
+  {
+   "id": "node/6391230825",
+   "lat": 64.14463,
+   "lon": -21.939438,
+   "kind": "amenity/charging_station",
+   "name": "Fríkirkjuvegur",
+   "tags": {
+    "name": "Fríkirkjuvegur",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/6603373568",
+   "lat": 64.144494,
+   "lon": -21.912732,
+   "kind": "amenity/social_centre",
+   "name": "Frímúrarareglan á Íslandi",
+   "tags": {
+    "name": "Frímúrarareglan á Íslandi",
+    "amenity": "social_centre",
+    "addr:street": "Bríetartún",
+    "addr:housenumber": "3",
+    "addr:postcode": "105",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/4076080513",
+   "lat": 64.156749,
+   "lon": -21.940687,
+   "kind": "amenity/vehicle_inspection",
+   "name": "Frumherji",
+   "tags": {
+    "name": "Frumherji",
+    "amenity": "vehicle_inspection"
+   }
+  },
+  {
+   "id": "node/14203636621",
+   "lat": 64.15432,
+   "lon": -21.944917,
+   "kind": "amenity/fast_food",
+   "name": "Frystihúsið",
+   "tags": {
+    "name": "Frystihúsið",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5066909359",
+   "lat": 64.143113,
+   "lon": -21.914279,
+   "kind": "amenity/fast_food",
+   "name": "Fuego",
+   "tags": {
+    "name": "Fuego",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "website": "https://m.facebook.com/fuegorvk/"
+   }
+  },
+  {
+   "id": "node/11266685726",
+   "lat": 64.147638,
+   "lon": -21.938008,
+   "kind": "amenity/restaurant",
+   "name": "Fuku Mama",
+   "tags": {
+    "name": "Fuku Mama",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/4506905899",
+   "lat": 64.144523,
+   "lon": -21.922596,
+   "kind": "office/yes",
+   "name": "Fulbrigt stofnunin",
+   "tags": {
+    "name": "Fulbrigt stofnunin",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/11266685730",
+   "lat": 64.147747,
+   "lon": -21.938319,
+   "kind": "amenity/restaurant",
+   "name": "Funky Bhangra",
+   "tags": {
+    "name": "Funky Bhangra",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/4342611890",
+   "lat": 64.147778,
+   "lon": -21.94518,
+   "kind": "tourism/artwork",
+   "name": "Fýkur yfir hæðir",
+   "tags": {
+    "name": "Fýkur yfir hæðir",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8479250987",
+   "lat": 64.15424,
+   "lon": -21.952964,
+   "kind": "shop/pet",
+   "name": "gæludýr.is",
+   "tags": {
+    "name": "gæludýr.is",
+    "shop": "pet",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 10:00-18:00; Su 12:00-18:00",
+    "phone": "+354 568 6688",
+    "website": "https://www.gaeludyr.is/"
+   }
+  },
+  {
+   "id": "node/7982215055",
+   "lat": 64.148177,
+   "lon": -21.941831,
+   "kind": "amenity/ice_cream",
+   "name": "Gaeta",
+   "tags": {
+    "name": "Gaeta",
+    "amenity": "ice_cream",
+    "addr:street": "Aðalstræti",
+    "addr:housenumber": "6",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "website": "https://gelato.is/"
+   }
+  },
+  {
+   "id": "node/7984408315",
+   "lat": 64.143326,
+   "lon": -21.914189,
+   "kind": "amenity/ice_cream",
+   "name": "Gaeta",
+   "tags": {
+    "name": "Gaeta",
+    "amenity": "ice_cream",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "107",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "website": "https://gelato.is/"
+   }
+  },
+  {
+   "id": "node/3811527903",
+   "lat": 64.142433,
+   "lon": -21.914285,
+   "kind": "tourism/gallery",
+   "name": "Gallerí Fold",
+   "tags": {
+    "name": "Gallerí Fold",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/11891757887",
+   "lat": 64.144972,
+   "lon": -21.922356,
+   "kind": "tourism/gallery",
+   "name": "Gallerí undirgöng",
+   "tags": {
+    "name": "Gallerí undirgöng",
+    "tourism": "gallery",
+    "addr:street": "Hverfisgata",
+    "addr:housenumber": "76",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.facebook.com/p/Galler%C3%AD-undirg%C3%B6ng-Gallery-Underpass-100071073584734/?locale=ku_TR"
+   }
+  },
+  {
+   "id": "node/5613601221",
+   "lat": 64.145772,
+   "lon": -21.928783,
+   "kind": "shop/gift",
+   "name": "Gallery Port",
+   "tags": {
+    "name": "Gallery Port",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/3994091161",
+   "lat": 64.14133,
+   "lon": -21.937023,
+   "kind": "tourism/guest_house",
+   "name": "Galtafell",
+   "tags": {
+    "name": "Galtafell",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/5830610821",
+   "lat": 64.151669,
+   "lon": -21.942103,
+   "kind": "amenity/ferry_terminal",
+   "name": "Gamla höfnin",
+   "tags": {
+    "name": "Gamla höfnin",
+    "amenity": "ferry_terminal",
+    "addr:street": "Ægisgarður",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/817319545",
+   "lat": 64.143875,
+   "lon": -21.920352,
+   "kind": "amenity/restaurant",
+   "name": "Gamla Ísland",
+   "tags": {
+    "name": "Gamla Ísland",
+    "amenity": "restaurant",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "72",
+    "addr:postcode": "101",
+    "opening_hours": "Mo-Su 11:30-15:30, 17:00-22:00",
+    "phone": "+354 551 6131",
+    "website": "https://oldiceland.is/"
+   }
+  },
+  {
+   "id": "node/3925337294",
+   "lat": 64.147498,
+   "lon": -21.938947,
+   "kind": "amenity/cafe",
+   "name": "Gamla Reykjavik",
+   "tags": {
+    "name": "Gamla Reykjavik",
+    "amenity": "cafe",
+    "addr:street": "Austurstræti",
+    "addr:housenumber": "14",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "website": "https://www.gamlareykjavik.is/"
+   }
+  },
+  {
+   "id": "node/1064179023",
+   "lat": 64.148706,
+   "lon": -21.940127,
+   "kind": "amenity/pub",
+   "name": "Gamli Gaukurinn",
+   "tags": {
+    "name": "Gamli Gaukurinn",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1064179053",
+   "lat": 64.144634,
+   "lon": -21.933025,
+   "kind": "amenity/restaurant",
+   "name": "Gandhi",
+   "tags": {
+    "name": "Gandhi",
+    "amenity": "restaurant",
+    "opening_hours": "Su-Th 16:00-22:00, Fr-Sa 16:00-23:00",
+    "phone": "+354 511 1691",
+    "website": "https://gandhi.is/"
+   }
+  },
+  {
+   "id": "node/5347336421",
+   "lat": 64.146777,
+   "lon": -21.94333,
+   "kind": "tourism/attraction",
+   "name": "Garðahlynur",
+   "tags": {
+    "name": "Garðahlynur",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/3741271921",
+   "lat": 64.1448,
+   "lon": -21.929736,
+   "kind": "amenity/cafe",
+   "name": "Garðurinn",
+   "tags": {
+    "name": "Garðurinn",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Tu,Th-Fr 11:00-20:30; We 11:00-17:00; Sa 12:00-17:00",
+    "phone": "+354 561 2345",
+    "website": "https://kaffigardurinn.is/"
+   }
+  },
+  {
+   "id": "node/9225335257",
+   "lat": 64.146407,
+   "lon": -21.928441,
+   "kind": "amenity/restaurant",
+   "name": "Gardurinn Klappastigur",
+   "tags": {
+    "name": "Gardurinn Klappastigur",
+    "amenity": "restaurant",
+    "opening_hours": "Mo,Tu,Th,Fr 11:00-18:30; We 11:00-17:00; Sa 12:00-17:00; Su off",
+    "phone": "+354 561 2345",
+    "website": "https://kaffigardurinn.is/"
+   }
+  },
+  {
+   "id": "node/5012652133",
+   "lat": 64.14641,
+   "lon": -21.929539,
+   "kind": "amenity/restaurant",
+   "name": "Geiri Smart",
+   "tags": {
+    "name": "Geiri Smart",
+    "amenity": "restaurant",
+    "addr:street": "Hverfisgata",
+    "addr:housenumber": "32",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/5273540493",
+   "lat": 64.144036,
+   "lon": -21.921796,
+   "kind": "shop/music",
+   "name": "Geisladiskabúð Valda",
+   "tags": {
+    "name": "Geisladiskabúð Valda",
+    "shop": "music"
+   }
+  },
+  {
+   "id": "node/13930857845",
+   "lat": 64.143233,
+   "lon": -21.915811,
+   "kind": "shop/e-cigarette",
+   "name": "Genji",
+   "tags": {
+    "name": "Genji",
+    "shop": "e-cigarette"
+   }
+  },
+  {
+   "id": "node/13013588001",
+   "lat": 64.144646,
+   "lon": -21.917885,
+   "kind": "shop/hairdresser",
+   "name": "Genti",
+   "tags": {
+    "name": "Genti",
+    "shop": "hairdresser",
+    "addr:street": "Barónsstígur",
+    "addr:housenumber": "3",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+354 780 6999"
+   }
+  },
+  {
+   "id": "node/4578362113",
+   "lat": 64.141518,
+   "lon": -21.932339,
+   "kind": "tourism/guest_house",
+   "name": "Gest-inn Guesthouse",
+   "tags": {
+    "name": "Gest-inn Guesthouse",
+    "tourism": "guest_house",
+    "addr:street": "Njarðargata",
+    "addr:housenumber": "29",
+    "addr:postcode": "101",
+    "phone": "+354 698 2339",
+    "website": "http://gestinn.is/"
+   }
+  },
+  {
+   "id": "node/3028801918",
+   "lat": 64.144244,
+   "lon": -21.922157,
+   "kind": "shop/watches",
+   "name": "Gilbert úrsmiður",
+   "tags": {
+    "name": "Gilbert úrsmiður",
+    "shop": "watches",
+    "addr:street": "Laugavegur",
+    "addr:housenumber": "62",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík",
+    "contact:phone": "+354 551 4100",
+    "contact:website": "https://www.jswatch.com"
+   }
+  },
+  {
+   "id": "node/9907454017",
+   "lat": 64.145308,
+   "lon": -21.913484,
+   "kind": "office/company",
+   "name": "Gildi",
+   "tags": {
+    "name": "Gildi",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/9907447417",
+   "lat": 64.147499,
+   "lon": -21.939173,
+   "kind": "amenity/bar",
+   "name": "Gilligogg",
+   "tags": {
+    "name": "Gilligogg",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4214149092",
+   "lat": 64.14506,
+   "lon": -21.953108,
+   "kind": "tourism/hostel",
+   "name": "Gistiheimili Norðurstjarnan",
+   "tags": {
+    "name": "Gistiheimili Norðurstjarnan",
+    "tourism": "hostel",
+    "addr:street": "Hringbraut",
+    "addr:housenumber": "53",
+    "addr:postcode": "101",
+    "addr:city": "Reykjavík"
+   }
+  },
+  {
+   "id": "node/4740803885",
+   "lat": 64.144234,
+   "lon": -21.9239,
+   "kind": "tourism/guest_house",
+   "name": "Gistiheimilið Forsæla",
+   "tags": {
+    "name": "Gistiheimilið Forsæla",
+    "tourism": "guest_house",
+    "phone": "+354 551 6046"
+   }
+  }
+ ]
+}

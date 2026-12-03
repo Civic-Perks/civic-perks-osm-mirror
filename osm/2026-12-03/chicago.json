@@ -1,0 +1,4466 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "chicago",
+ "point": {
+  "lat": 41.88194,
+  "lon": -87.62778
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.888Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/1178187728",
+   "lat": 41.88005,
+   "lon": -87.63714,
+   "kind": "tourism/artwork",
+   "name": "100",
+   "tags": {
+    "name": "100",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12470308851",
+   "lat": 41.871867,
+   "lon": -87.629116,
+   "kind": "leisure/fitness_centre",
+   "name": "105F Yoga",
+   "tags": {
+    "name": "105F Yoga",
+    "leisure": "fitness_centre",
+    "addr:street": "West Polk Street",
+    "addr:housenumber": "47",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo 07:00-19:30; Tu 05:30-19:00; We 05:30-20:30; Th 05:30-20:30; Fr 05:30-19:15; Sa 07:00-17:30; Su 08:30-16:00",
+    "phone": "+1-312-922-9642",
+    "website": "https://105f.com/schedule/south-loop-studio/"
+   }
+  },
+  {
+   "id": "node/11819974912",
+   "lat": 41.888528,
+   "lon": -87.628498,
+   "kind": "leisure/bowling_alley",
+   "name": "10pin Bowling Lounge",
+   "tags": {
+    "name": "10pin Bowling Lounge",
+    "leisure": "bowling_alley",
+    "addr:street": "North State Street",
+    "addr:housenumber": "330",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "website": "https://www.10pinchicago.com/"
+   }
+  },
+  {
+   "id": "way/1177445353",
+   "lat": 41.885993,
+   "lon": -87.631313,
+   "kind": "amenity/parking",
+   "name": "110 W Lake",
+   "tags": {
+    "name": "110 W Lake",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1189225971",
+   "lat": 41.87783,
+   "lon": -87.631309,
+   "kind": "amenity/parking",
+   "name": "111 West Jackson",
+   "tags": {
+    "name": "111 West Jackson",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175442363",
+   "lat": 41.88374,
+   "lon": -87.633519,
+   "kind": "amenity/parking",
+   "name": "120 North LaSalle",
+   "tags": {
+    "name": "120 North LaSalle",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/10933483768",
+   "lat": 41.884688,
+   "lon": -87.624749,
+   "kind": "tourism/artwork",
+   "name": "150",
+   "tags": {
+    "name": "150",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/1178187727",
+   "lat": 41.879886,
+   "lon": -87.63714,
+   "kind": "tourism/artwork",
+   "name": "150",
+   "tags": {
+    "name": "150",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12185429898",
+   "lat": 41.880942,
+   "lon": -87.634837,
+   "kind": "office/lawyer",
+   "name": "1818",
+   "tags": {
+    "name": "1818",
+    "office": "lawyer",
+    "addr:street": "West Monroe Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "contact:phone": "+1 312 7791818",
+    "contact:website": "https://1818legal.com/"
+   }
+  },
+  {
+   "id": "way/1176285221",
+   "lat": 41.885558,
+   "lon": -87.636315,
+   "kind": "amenity/parking",
+   "name": "191 N Wacker",
+   "tags": {
+    "name": "191 N Wacker",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1177445352",
+   "lat": 41.88618,
+   "lon": -87.631702,
+   "kind": "amenity/parking",
+   "name": "200 N Clark Self Park",
+   "tags": {
+    "name": "200 N Clark Self Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175783941",
+   "lat": 41.886052,
+   "lon": -87.634514,
+   "kind": "amenity/parking",
+   "name": "210 N Wells Self Park",
+   "tags": {
+    "name": "210 N Wells Self Park",
+    "amenity": "parking",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "210",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "website": "https://www.210nwells.com/"
+   }
+  },
+  {
+   "id": "way/1175442327",
+   "lat": 41.882721,
+   "lon": -87.634534,
+   "kind": "amenity/parking",
+   "name": "217 West Washington",
+   "tags": {
+    "name": "217 West Washington",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175783951",
+   "lat": 41.886513,
+   "lon": -87.632003,
+   "kind": "amenity/parking",
+   "name": "221 La Salle Public Parking",
+   "tags": {
+    "name": "221 La Salle Public Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175783949",
+   "lat": 41.886622,
+   "lon": -87.632857,
+   "kind": "amenity/parking",
+   "name": "222 La Salle Public Parking",
+   "tags": {
+    "name": "222 La Salle Public Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175783943",
+   "lat": 41.885994,
+   "lon": -87.635087,
+   "kind": "amenity/parking",
+   "name": "225 Wacker Self Park",
+   "tags": {
+    "name": "225 Wacker Self Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6250120346",
+   "lat": 41.878914,
+   "lon": -87.626323,
+   "kind": "amenity/pub",
+   "name": "2Twenty2 Tavern",
+   "tags": {
+    "name": "2Twenty2 Tavern",
+    "amenity": "pub",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "222",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "opening_hours": "Su-Fr 15:00-02:00, Sa 15:00-03:00",
+    "phone": "+1-312-878-9994",
+    "website": "https://www.2twenty2tavern.com/"
+   }
+  },
+  {
+   "id": "relation/17499000",
+   "lat": 41.887947,
+   "lon": -87.633004,
+   "kind": "leisure/garden",
+   "name": "300 North LaSalle Garden",
+   "tags": {
+    "name": "300 North LaSalle Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "way/1188678603",
+   "lat": 41.877643,
+   "lon": -87.636093,
+   "kind": "amenity/parking",
+   "name": "311 South Wacker Drive",
+   "tags": {
+    "name": "311 South Wacker Drive",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6250175708",
+   "lat": 41.884334,
+   "lon": -87.632688,
+   "kind": "amenity/restaurant",
+   "name": "312 Chicago",
+   "tags": {
+    "name": "312 Chicago",
+    "amenity": "restaurant",
+    "addr:street": "North LaSalle Street",
+    "addr:housenumber": "136",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "phone": "+1-312-696-2420",
+    "website": "https://312chicago.com/"
+   }
+  },
+  {
+   "id": "way/73748001",
+   "lat": 41.877293,
+   "lon": -87.630005,
+   "kind": "amenity/parking",
+   "name": "318 South Federal",
+   "tags": {
+    "name": "318 South Federal",
+    "amenity": "parking",
+    "addr:street": "South Federal Street",
+    "addr:housenumber": "318",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6260991860",
+   "lat": 41.888089,
+   "lon": -87.630075,
+   "kind": "amenity/restaurant",
+   "name": "320 River Bar",
+   "tags": {
+    "name": "320 River Bar",
+    "amenity": "restaurant",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "320",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+1-312-321-7129",
+    "website": "https://www.320riverbar.com/"
+   }
+  },
+  {
+   "id": "way/1179798227",
+   "lat": 41.880265,
+   "lon": -87.629024,
+   "kind": "amenity/parking",
+   "name": "33 West Monroe",
+   "tags": {
+    "name": "33 West Monroe",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/14346471053",
+   "lat": 41.891752,
+   "lon": -87.631909,
+   "kind": "amenity/veterinary",
+   "name": "4 Paws Imaging Center",
+   "tags": {
+    "name": "4 Paws Imaging Center",
+    "amenity": "veterinary"
+   }
+  },
+  {
+   "id": "way/148164126",
+   "lat": 41.876112,
+   "lon": -87.631058,
+   "kind": "amenity/parking",
+   "name": "430 S Clark Street",
+   "tags": {
+    "name": "430 S Clark Street",
+    "amenity": "parking",
+    "addr:street": "South Clark Street",
+    "addr:housenumber": "430",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/148882912",
+   "lat": 41.874972,
+   "lon": -87.632372,
+   "kind": "amenity/parking",
+   "name": "515 S Financial Pl Parking",
+   "tags": {
+    "name": "515 S Financial Pl Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1175866417",
+   "lat": 41.880177,
+   "lon": -87.625414,
+   "kind": "amenity/parking",
+   "name": "55 East Monroe Self Park",
+   "tags": {
+    "name": "55 East Monroe Self Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/147397542",
+   "lat": 41.886065,
+   "lon": -87.625811,
+   "kind": "amenity/parking",
+   "name": "60 East Lake Self Park",
+   "tags": {
+    "name": "60 East Lake Self Park",
+    "amenity": "parking",
+    "addr:street": "East Lake Street",
+    "addr:housenumber": "60",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1499188786",
+   "lat": 41.874214,
+   "lon": -87.632169,
+   "kind": "amenity/parking",
+   "name": "600 S. LaSalle St. Lot",
+   "tags": {
+    "name": "600 S. LaSalle St. Lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/9971098353",
+   "lat": 41.881804,
+   "lon": -87.634451,
+   "kind": "amenity/restaurant",
+   "name": "65 Express",
+   "tags": {
+    "name": "65 Express",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/11098530196",
+   "lat": 41.885269,
+   "lon": -87.637292,
+   "kind": "shop/beauty",
+   "name": "7 Am",
+   "tags": {
+    "name": "7 Am",
+    "shop": "beauty",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "180",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/10925578811",
+   "lat": 41.881851,
+   "lon": -87.632073,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "135",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1 312-634-0813",
+    "website": "https://www.7-eleven.com/locations/il/chicago/135-w-madison-st-38183"
+   }
+  },
+  {
+   "id": "node/10974152342",
+   "lat": 41.879269,
+   "lon": -87.633584,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "West Adams Street",
+    "addr:housenumber": "191",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1 312-578-0819",
+    "website": "https://www.7-eleven.com/locations/il/chicago/191-w-adams-st-38046"
+   }
+  },
+  {
+   "id": "node/1639964356",
+   "lat": 41.879479,
+   "lon": -87.636112,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "West Adams Street",
+    "addr:housenumber": "318",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "24/7",
+    "phone": "+1 312-896-0119",
+    "website": "https://www.7-eleven.com/locations/il/chicago/318-w-adams-street-33692"
+   }
+  },
+  {
+   "id": "node/2379319493",
+   "lat": 41.871711,
+   "lon": -87.627341,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "South State Street",
+    "addr:housenumber": "801",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1 312-583-1173",
+    "website": "https://www.7-eleven.com/locations/il/chicago/801-s-state-st-36033"
+   }
+  },
+  {
+   "id": "node/2401014862",
+   "lat": 41.885884,
+   "lon": -87.625828,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "East Lake Street",
+    "addr:housenumber": "58",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1 312-263-0156",
+    "website": "https://www.7-eleven.com/locations/il/chicago/58-e.-lake-street-33582",
+    "contact:website": "https://www.7-eleven.com/locations/il/chicago/58-e-lake-street-33582"
+   }
+  },
+  {
+   "id": "node/2778766654",
+   "lat": 41.879404,
+   "lon": -87.626353,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "East Adams Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1 312-922-3418",
+    "website": "https://www.7-eleven.com/locations/il/chicago/33-e-adams-street-33511"
+   }
+  },
+  {
+   "id": "node/2819072960",
+   "lat": 41.886699,
+   "lon": -87.626541,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "East Wacker Drive",
+    "addr:housenumber": "35",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "opening_hours": "24/7",
+    "phone": "+1 312-759-1501",
+    "website": "https://www.7-eleven.com/locations/il/chicago/35-east-wacker-33912"
+   }
+  },
+  {
+   "id": "node/2953447613",
+   "lat": 41.883889,
+   "lon": -87.632655,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4220795298",
+   "lat": 41.883051,
+   "lon": -87.634073,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1 312-332-9262",
+    "website": "https://www.7-eleven.com/locations/il/chicago/48-n-wells-street-32889"
+   }
+  },
+  {
+   "id": "node/5033698159",
+   "lat": 41.885889,
+   "lon": -87.629731,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1 312-606-0352",
+    "website": "https://www.7-eleven.com/locations/il/chicago/200-n-dearborn-33892"
+   }
+  },
+  {
+   "id": "node/5418466191",
+   "lat": 41.874365,
+   "lon": -87.629384,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "South Dearborn Street",
+    "addr:housenumber": "600",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "+1 312-987-1041",
+    "website": "https://www.7-eleven.com/locations/il/chicago/600-s.-dearborn-33909",
+    "contact:website": "https://www.7-eleven.com/locations/il/chicago/600-s-dearborn-33909"
+   }
+  },
+  {
+   "id": "node/5798412053",
+   "lat": 41.890672,
+   "lon": -87.627862,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "North State Street",
+    "addr:housenumber": "451",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1 312-222-0320",
+    "website": "https://www.7-eleven.com/locations/il/chicago/451-n-state-33908"
+   }
+  },
+  {
+   "id": "node/7874385731",
+   "lat": 41.888733,
+   "lon": -87.632297,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "North LaSalle Drive",
+    "addr:housenumber": "343",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1 312-379-1567",
+    "website": "https://www.7-eleven.com/locations/il/chicago/343-north-lasalle-st.-33382",
+    "contact:website": "https://www.7-eleven.com/locations/il/chicago/343-n-la-salle-dr-33382"
+   }
+  },
+  {
+   "id": "node/8118655888",
+   "lat": 41.878375,
+   "lon": -87.626345,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "East Jackson Boulevard",
+    "addr:housenumber": "30",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "phone": "+1 312-583-9093",
+    "website": "https://www.7-eleven.com/locations/il/chicago/30-e-jackson-dr-37152"
+   }
+  },
+  {
+   "id": "node/6256247554",
+   "lat": 41.872947,
+   "lon": -87.624499,
+   "kind": "amenity/bar",
+   "name": "720 South Bar & Grill",
+   "tags": {
+    "name": "720 South Bar & Grill",
+    "amenity": "bar",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "720",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1-312-922-4400",
+    "website": "https://www.hiltonchicagomeetings.com/hotel-information/hotel-amenities/restaurants-bars/720-south-bar-grill/"
+   }
+  },
+  {
+   "id": "node/13461322438",
+   "lat": 41.879685,
+   "lon": -87.630152,
+   "kind": "amenity/restaurant",
+   "name": "82 Kimbap",
+   "tags": {
+    "name": "82 Kimbap",
+    "amenity": "restaurant",
+    "addr:street": "South Clark Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/561886811",
+   "lat": 41.871894,
+   "lon": -87.623349,
+   "kind": "amenity/fountain",
+   "name": "8th Street Fountain",
+   "tags": {
+    "name": "8th Street Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/13333010748",
+   "lat": 41.87841,
+   "lon": -87.632033,
+   "kind": "amenity/restaurant",
+   "name": "90th Meridian Kitchen & Bar",
+   "tags": {
+    "name": "90th Meridian Kitchen & Bar",
+    "amenity": "restaurant",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "230",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11065872992",
+   "lat": 41.872068,
+   "lon": -87.627343,
+   "kind": "leisure/fitness_centre",
+   "name": "9Round",
+   "tags": {
+    "name": "9Round",
+    "leisure": "fitness_centre",
+    "addr:street": "South State Street",
+    "addr:housenumber": "767",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/12650102800",
+   "lat": 41.880556,
+   "lon": -87.634576,
+   "kind": "shop/florist",
+   "name": "A Plus Flowers & Gifts",
+   "tags": {
+    "name": "A Plus Flowers & Gifts",
+    "shop": "florist",
+    "opening_hours": "Tu-Fr 10:30-16:30; Mo 10:00-16:30"
+   }
+  },
+  {
+   "id": "node/3641175126",
+   "lat": 41.890273,
+   "lon": -87.623808,
+   "kind": "shop/watches",
+   "name": "A. Lange & Söhne",
+   "tags": {
+    "name": "A. Lange & Söhne",
+    "shop": "watches",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "435",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11175366176",
+   "lat": 41.872717,
+   "lon": -87.628498,
+   "kind": "leisure/dance",
+   "name": "A&A Ballet Center for Dance",
+   "tags": {
+    "name": "A&A Ballet Center for Dance",
+    "leisure": "dance",
+    "addr:street": "South Plymouth Court",
+    "addr:housenumber": "731",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1 312-545-2142",
+    "website": "https://www.aacenterfordance.org/"
+   }
+  },
+  {
+   "id": "node/2884032862",
+   "lat": 41.887857,
+   "lon": -87.635529,
+   "kind": "tourism/artwork",
+   "name": "Aaron Montgomery Ward",
+   "tags": {
+    "name": "Aaron Montgomery Ward",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/145208573",
+   "lat": 41.885403,
+   "lon": -87.628472,
+   "kind": "amenity/studio",
+   "name": "ABC Building",
+   "tags": {
+    "name": "ABC Building",
+    "amenity": "studio",
+    "addr:street": "North State Street",
+    "addr:housenumber": "190",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1177963192",
+   "lat": 41.885316,
+   "lon": -87.6286,
+   "kind": "amenity/studio",
+   "name": "ABC TV Studios",
+   "tags": {
+    "name": "ABC TV Studios",
+    "amenity": "studio",
+    "addr:street": "North State Street",
+    "addr:housenumber": "190",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13333018903",
+   "lat": 41.883003,
+   "lon": -87.632663,
+   "kind": "amenity/bank",
+   "name": "ABOC",
+   "tags": {
+    "name": "ABOC",
+    "amenity": "bank",
+    "addr:street": "North LaSalle Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6256587729",
+   "lat": 41.885122,
+   "lon": -87.624763,
+   "kind": "amenity/restaurant",
+   "name": "About Last Knife",
+   "tags": {
+    "name": "About Last Knife",
+    "amenity": "restaurant",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "168",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-392-2440",
+    "website": "https://alkchicago.com/"
+   }
+  },
+  {
+   "id": "node/12001715585",
+   "lat": 41.881049,
+   "lon": -87.620261,
+   "kind": "office/guide",
+   "name": "Absolutely Chicago Segway Tours",
+   "tags": {
+    "name": "Absolutely Chicago Segway Tours",
+    "office": "guide"
+   }
+  },
+  {
+   "id": "node/4728238863",
+   "lat": 41.881529,
+   "lon": -87.624671,
+   "kind": "amenity/restaurant",
+   "name": "Acanto",
+   "tags": {
+    "name": "Acanto",
+    "amenity": "restaurant",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "18",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1-312-578-0763",
+    "website": "https://www.acantochicago.com/"
+   }
+  },
+  {
+   "id": "node/6250070145",
+   "lat": 41.886511,
+   "lon": -87.631185,
+   "kind": "amenity/restaurant",
+   "name": "AceBounce",
+   "tags": {
+    "name": "AceBounce",
+    "amenity": "restaurant",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "230",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "opening_hours": "Tu-Th 16:00-22:00, Fr 15:00-24:00, Sa 12:00-24:00",
+    "phone": "+1-773-219-0900",
+    "website": "https://acebounce.com/1901-restaurant"
+   }
+  },
+  {
+   "id": "way/210679598",
+   "lat": 41.89224,
+   "lon": -87.627499,
+   "kind": "tourism/hotel",
+   "name": "ACME Hotel Company",
+   "tags": {
+    "name": "ACME Hotel Company",
+    "tourism": "hotel",
+    "addr:street": "East Ohio Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "phone": "+1 312 894 0800",
+    "website": "https://www.acmehotelcompany.com/"
+   }
+  },
+  {
+   "id": "node/10857072626",
+   "lat": 41.879324,
+   "lon": -87.628302,
+   "kind": "amenity/pub",
+   "name": "Adams Street Brewery",
+   "tags": {
+    "name": "Adams Street Brewery",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/145498709",
+   "lat": 41.879255,
+   "lon": -87.626623,
+   "kind": "amenity/parking",
+   "name": "Adams-Wabash Self Park",
+   "tags": {
+    "name": "Adams-Wabash Self Park",
+    "amenity": "parking",
+    "addr:street": "East Adams Street",
+    "addr:housenumber": "17",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/10925917591",
+   "lat": 41.881561,
+   "lon": -87.626382,
+   "kind": "amenity/bar",
+   "name": "Adamus Lounge",
+   "tags": {
+    "name": "Adamus Lounge",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13482107013",
+   "lat": 41.882406,
+   "lon": -87.629168,
+   "kind": "amenity/university",
+   "name": "Adler University",
+   "tags": {
+    "name": "Adler University",
+    "amenity": "university",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "17",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "website": "https://adler.edu"
+   }
+  },
+  {
+   "id": "node/12563653541",
+   "lat": 41.891503,
+   "lon": -87.624675,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "520",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/3575222994",
+   "lat": 41.890747,
+   "lon": -87.627096,
+   "kind": "shop/books",
+   "name": "After-Words",
+   "tags": {
+    "name": "After-Words",
+    "shop": "books",
+    "addr:street": "East Illinois Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13332981526",
+   "lat": 41.877577,
+   "lon": -87.640506,
+   "kind": "amenity/bar",
+   "name": "AfterBar",
+   "tags": {
+    "name": "AfterBar",
+    "amenity": "bar",
+    "addr:street": "South Canal Street",
+    "addr:housenumber": "320",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1189225981",
+   "lat": 41.877987,
+   "lon": -87.631878,
+   "kind": "tourism/artwork",
+   "name": "Agriculture",
+   "tags": {
+    "name": "Agriculture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3958950098",
+   "lat": 41.885859,
+   "lon": -87.633794,
+   "kind": "amenity/restaurant",
+   "name": "Ajida",
+   "tags": {
+    "name": "Ajida",
+    "amenity": "restaurant",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1177445351",
+   "lat": 41.886248,
+   "lon": -87.631701,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "way/1176473900",
+   "lat": 41.884981,
+   "lon": -87.629933,
+   "kind": "amenity/theatre",
+   "name": "Albert Ivar Goodman Theatre",
+   "tags": {
+    "name": "Albert Ivar Goodman Theatre",
+    "amenity": "theatre",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "170",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1176473912",
+   "lat": 41.884703,
+   "lon": -87.629927,
+   "kind": "office/educational_institution",
+   "name": "Alice Rapoport Center",
+   "tags": {
+    "name": "Alice Rapoport Center",
+    "office": "educational_institution",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "170",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "website": "https://www.goodmantheatre.org/"
+   }
+  },
+  {
+   "id": "node/12920293469",
+   "lat": 41.875855,
+   "lon": -87.628982,
+   "kind": "tourism/artwork",
+   "name": "All Roads Lead Back to the Loop",
+   "tags": {
+    "name": "All Roads Lead Back to the Loop",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11168926802",
+   "lat": 41.892159,
+   "lon": -87.623872,
+   "kind": "shop/shoes",
+   "name": "Allen Edmonds",
+   "tags": {
+    "name": "Allen Edmonds",
+    "shop": "shoes",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "541",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/8015063697",
+   "lat": 41.887912,
+   "lon": -87.616014,
+   "kind": "tourism/artwork",
+   "name": "Allium",
+   "tags": {
+    "name": "Allium",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4132824780",
+   "lat": 41.891466,
+   "lon": -87.630823,
+   "kind": "tourism/hotel",
+   "name": "Aloft Chicago City Center",
+   "tags": {
+    "name": "Aloft Chicago City Center",
+    "tourism": "hotel",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "515",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13461322441",
+   "lat": 41.879734,
+   "lon": -87.630087,
+   "kind": "amenity/fast_food",
+   "name": "Aloha Pokē Co",
+   "tags": {
+    "name": "Aloha Pokē Co",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5460269794",
+   "lat": 41.884038,
+   "lon": -87.640822,
+   "kind": "amenity/fast_food",
+   "name": "Aloha Pokē Co",
+   "tags": {
+    "name": "Aloha Pokē Co",
+    "amenity": "fast_food",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 10:00-19:30; Sa 10:00-17:30",
+    "phone": "+1-312-285-2887",
+    "website": "https://frenchmarketchicago.com/vendor/aloha-poke/"
+   }
+  },
+  {
+   "id": "way/1425661249",
+   "lat": 41.879583,
+   "lon": -87.622684,
+   "kind": "tourism/gallery",
+   "name": "Alsdorf Gallaries",
+   "tags": {
+    "name": "Alsdorf Gallaries",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/9033502385",
+   "lat": 41.874296,
+   "lon": -87.629383,
+   "kind": "amenity/restaurant",
+   "name": "Amarit",
+   "tags": {
+    "name": "Amarit",
+    "amenity": "restaurant",
+    "addr:street": "South Dearborn Street",
+    "addr:housenumber": "600",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "Su-Th 11:00-21:00; Fr,Sa 11:00-21:30",
+    "website": "https://amaritthai.com"
+   }
+  },
+  {
+   "id": "node/9470195453",
+   "lat": 41.885911,
+   "lon": -87.631179,
+   "kind": "amenity/parcel_locker",
+   "name": "Amazon Hub Locker",
+   "tags": {
+    "name": "Amazon Hub Locker",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/5115836538",
+   "lat": 41.883684,
+   "lon": -87.628272,
+   "kind": "amenity/cinema",
+   "name": "AMC Dine-In Block 37",
+   "tags": {
+    "name": "AMC Dine-In Block 37",
+    "amenity": "cinema",
+    "addr:street": "North State Street",
+    "addr:housenumber": "108",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "website": "https://www.amctheatres.com/movie-theatres/chicago/amc-dine-in-block-37"
+   }
+  },
+  {
+   "id": "node/2819245980",
+   "lat": 41.87916,
+   "lon": -87.626345,
+   "kind": "shop/optician",
+   "name": "America's Best Contacts & Eyeglasses",
+   "tags": {
+    "name": "America's Best Contacts & Eyeglasses",
+    "shop": "optician",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "214",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "website": "https://www.americasbest.com/location/il/chicago/downtown-chicago/"
+   }
+  },
+  {
+   "id": "node/12607839708",
+   "lat": 41.881839,
+   "lon": -87.625746,
+   "kind": "shop/repair",
+   "name": "America's Watches",
+   "tags": {
+    "name": "America's Watches",
+    "shop": "repair",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "5",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/14108141201",
+   "lat": 41.884824,
+   "lon": -87.636316,
+   "kind": "office/company",
+   "name": "American Hospital Association Chicago Headquarters",
+   "tags": {
+    "name": "American Hospital Association Chicago Headquarters",
+    "office": "company",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "155"
+   }
+  },
+  {
+   "id": "node/13754704694",
+   "lat": 41.886425,
+   "lon": -87.62411,
+   "kind": "office/association",
+   "name": "American Library Association",
+   "tags": {
+    "name": "American Library Association",
+    "office": "association",
+    "website": "https://www.ala.org/"
+   }
+  },
+  {
+   "id": "way/144126597",
+   "lat": 41.891427,
+   "lon": -87.627336,
+   "kind": "office/association",
+   "name": "American Medical Association",
+   "tags": {
+    "name": "American Medical Association",
+    "office": "association",
+    "addr:street": "North State Street",
+    "addr:housenumber": "515",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/5169949885",
+   "lat": 41.885561,
+   "lon": -87.624991,
+   "kind": "tourism/museum",
+   "name": "American Writers Museum",
+   "tags": {
+    "name": "American Writers Museum",
+    "tourism": "museum",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "180",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1 312-374-8790",
+    "website": "https://americanwritersmuseum.org/"
+   }
+  },
+  {
+   "id": "node/13295001762",
+   "lat": 41.876779,
+   "lon": -87.630916,
+   "kind": "amenity/fast_food",
+   "name": "Americana Submarine",
+   "tags": {
+    "name": "Americana Submarine",
+    "amenity": "fast_food",
+    "addr:street": "South Clark Street",
+    "addr:housenumber": "400",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/12253605016",
+   "lat": 41.880954,
+   "lon": -87.6247,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "38",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://www.amorino.com/"
+   }
+  },
+  {
+   "id": "node/11905866589",
+   "lat": 41.877166,
+   "lon": -87.624595,
+   "kind": "office/financial",
+   "name": "AMP Business Valuations",
+   "tags": {
+    "name": "AMP Business Valuations",
+    "office": "financial",
+    "addr:street": "332 S Michigan Avenue",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1 312-883-6727",
+    "website": "https://ampbusinessvaluations.com"
+   }
+  },
+  {
+   "id": "node/8203155917",
+   "lat": 41.878673,
+   "lon": -87.640352,
+   "kind": "amenity/vending_machine",
+   "name": "Amtrak",
+   "tags": {
+    "name": "Amtrak",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "way/443259144",
+   "lat": 41.878744,
+   "lon": -87.638974,
+   "kind": "amenity/police",
+   "name": "Amtrak Police Department",
+   "tags": {
+    "name": "Amtrak Police Department",
+    "amenity": "police",
+    "addr:street": "South Canal Street",
+    "addr:housenumber": "225",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/8203799128",
+   "lat": 41.87858,
+   "lon": -87.640088,
+   "kind": "shop/ticket",
+   "name": "Amtrak Tickets Passenger Services",
+   "tags": {
+    "name": "Amtrak Tickets Passenger Services",
+    "shop": "ticket",
+    "opening_hours": "Mo-Su 06:00-09:20"
+   }
+  },
+  {
+   "id": "node/12470568648",
+   "lat": 41.887251,
+   "lon": -87.619712,
+   "kind": "amenity/bar",
+   "name": "Amuse",
+   "tags": {
+    "name": "Amuse",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 06:30-22:00"
+   }
+  },
+  {
+   "id": "node/5472138415",
+   "lat": 41.882311,
+   "lon": -87.631074,
+   "kind": "office/lawyer",
+   "name": "Anderson & Boback",
+   "tags": {
+    "name": "Anderson & Boback",
+    "office": "lawyer",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1-312-715-0870",
+    "website": "https://illinoislawforyou.com/"
+   }
+  },
+  {
+   "id": "node/12650119276",
+   "lat": 41.881802,
+   "lon": -87.6355,
+   "kind": "amenity/cafe",
+   "name": "Andis: Cafe and Luncheonette",
+   "tags": {
+    "name": "Andis: Cafe and Luncheonette",
+    "amenity": "cafe",
+    "addr:street": "North Franklin Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/4731205522",
+   "lat": 41.889935,
+   "lon": -87.627363,
+   "kind": "amenity/nightclub",
+   "name": "Andy's Jazz Club & Restaurant",
+   "tags": {
+    "name": "Andy's Jazz Club & Restaurant",
+    "amenity": "nightclub",
+    "addr:street": "East Hubbard Street",
+    "addr:housenumber": "11",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 16:00-01:00",
+    "phone": "+1-312-642-6805",
+    "website": "https://andysjazzclub.com/"
+   }
+  },
+  {
+   "id": "node/2819245982",
+   "lat": 41.882526,
+   "lon": -87.626473,
+   "kind": "shop/clothes",
+   "name": "Ann Taylor",
+   "tags": {
+    "name": "Ann Taylor",
+    "shop": "clothes",
+    "addr:street": "North Wabash Avenue",
+    "addr:housenumber": "12",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://www.anntaylor.com/store/factory/il/chicago/12-n-wabash-ave"
+   }
+  },
+  {
+   "id": "node/7662839838",
+   "lat": 41.886575,
+   "lon": -87.634626,
+   "kind": "office/lawyer",
+   "name": "Ansari & Shapiro, LLC",
+   "tags": {
+    "name": "Ansari & Shapiro, LLC",
+    "office": "lawyer",
+    "addr:street": "West Wacker Drive",
+    "addr:housenumber": "211",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-391-7788",
+    "website": "https://www.ansarishapiro.com"
+   }
+  },
+  {
+   "id": "node/2819355819",
+   "lat": 41.883733,
+   "lon": -87.628192,
+   "kind": "shop/clothes",
+   "name": "Anthropologie",
+   "tags": {
+    "name": "Anthropologie",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/210679604",
+   "lat": 41.891368,
+   "lon": -87.63305,
+   "kind": "amenity/veterinary",
+   "name": "Anti-Cruelty Society",
+   "tags": {
+    "name": "Anti-Cruelty Society",
+    "amenity": "veterinary",
+    "addr:street": "West Grand Avenue",
+    "addr:housenumber": "153",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/210679078",
+   "lat": 41.891347,
+   "lon": -87.633702,
+   "kind": "amenity/parking",
+   "name": "Anti-Cruelty Society Parking",
+   "tags": {
+    "name": "Anti-Cruelty Society Parking",
+    "amenity": "parking",
+    "addr:street": "West Grand Avenue",
+    "addr:housenumber": "169",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6651949788",
+   "lat": 41.879779,
+   "lon": -87.6302,
+   "kind": "amenity/restaurant",
+   "name": "Antique Taco Chiquito",
+   "tags": {
+    "name": "Antique Taco Chiquito",
+    "amenity": "restaurant",
+    "addr:street": "South Clark Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1-773-770-6195",
+    "website": "http://www.antiquetaco.com/"
+   }
+  },
+  {
+   "id": "node/11842221173",
+   "lat": 41.889031,
+   "lon": -87.633319,
+   "kind": "shop/antiques",
+   "name": "Antique Warehouse",
+   "tags": {
+    "name": "Antique Warehouse",
+    "shop": "antiques",
+    "addr:street": "West Kinzie Street",
+    "addr:housenumber": "155",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/12563653540",
+   "lat": 41.891467,
+   "lon": -87.62476,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "520",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/685480593",
+   "lat": 41.889435,
+   "lon": -87.623517,
+   "kind": "shop/electronics",
+   "name": "Apple Store",
+   "tags": {
+    "name": "Apple Store",
+    "shop": "electronics",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "401",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "website": "https://www.apple.com/retail/michiganavenue/"
+   }
+  },
+  {
+   "id": "node/2640272999",
+   "lat": 41.882062,
+   "lon": -87.634502,
+   "kind": "office/Professional_Association",
+   "name": "Appraisal Institute",
+   "tags": {
+    "name": "Appraisal Institute",
+    "office": "Professional_Association",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "08:00-17:00",
+    "phone": "+1-312-335-4100",
+    "website": "https://www.appraisalinstitute.org/"
+   }
+  },
+  {
+   "id": "node/8614903960",
+   "lat": 41.88187,
+   "lon": -87.624758,
+   "kind": "healthcare/alternative",
+   "name": "APS Ketamine",
+   "tags": {
+    "name": "APS Ketamine",
+    "healthcare": "alternative",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "8",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1 630-407-1257",
+    "website": "https://apsketamine.com"
+   }
+  },
+  {
+   "id": "relation/15936703",
+   "lat": 41.886325,
+   "lon": -87.619903,
+   "kind": "leisure/park",
+   "name": "Aqua Lifestyle Garden",
+   "tags": {
+    "name": "Aqua Lifestyle Garden",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/1178503937",
+   "lat": 41.886352,
+   "lon": -87.619911,
+   "kind": "leisure/track",
+   "name": "Aqua Running Track",
+   "tags": {
+    "name": "Aqua Running Track",
+    "leisure": "track"
+   }
+  },
+  {
+   "id": "way/1178533810",
+   "lat": 41.886305,
+   "lon": -87.619923,
+   "kind": "amenity/parking",
+   "name": "Aqua Self Park",
+   "tags": {
+    "name": "Aqua Self Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6261376991",
+   "lat": 41.879765,
+   "lon": -87.633192,
+   "kind": "amenity/restaurant",
+   "name": "Ara On",
+   "tags": {
+    "name": "Ara On",
+    "amenity": "restaurant",
+    "addr:street": "West Adams Street",
+    "addr:housenumber": "160",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1-312-781-7300",
+    "website": "http://www.ara-on.com/"
+   }
+  },
+  {
+   "id": "node/14397455806",
+   "lat": 41.891755,
+   "lon": -87.631766,
+   "kind": "amenity/restaurant",
+   "name": "Arbella",
+   "tags": {
+    "name": "Arbella",
+    "amenity": "restaurant",
+    "addr:street": "West Grand Avenue",
+    "addr:housenumber": "112",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo 17:00-00:00; Tu-Fr 17:00-02:00; Sa 17:00-03:00",
+    "phone": "+1-312-846-6654",
+    "website": "https://arbellachicago.com/"
+   }
+  },
+  {
+   "id": "node/10563323168",
+   "lat": 41.882211,
+   "lon": -87.633668,
+   "kind": "amenity/fast_food",
+   "name": "Arby's",
+   "tags": {
+    "name": "Arby's",
+    "amenity": "fast_food",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "5",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-19:00",
+    "phone": "+1 312-345-1771",
+    "website": "https://www.arbys.com/locations/us/il/chicago/5-n--wells-st/store-8243/"
+   }
+  },
+  {
+   "id": "way/210671685",
+   "lat": 41.885131,
+   "lon": -87.624978,
+   "kind": "tourism/hotel",
+   "name": "Arlo Chicago",
+   "tags": {
+    "name": "Arlo Chicago",
+    "tourism": "hotel",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "168",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "website": "https://arlohotels.com/chicago/"
+   }
+  },
+  {
+   "id": "node/3660898224",
+   "lat": 41.891524,
+   "lon": -87.624777,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2819355830",
+   "lat": 41.88665,
+   "lon": -87.626798,
+   "kind": "shop/art",
+   "name": "Art & Artisans",
+   "tags": {
+    "name": "Art & Artisans",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/6263057251",
+   "lat": 41.879414,
+   "lon": -87.623957,
+   "kind": "shop/bakery",
+   "name": "Art Institute’s Gardens",
+   "tags": {
+    "name": "Art Institute’s Gardens",
+    "shop": "bakery",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "111",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/7980056950",
+   "lat": 41.872396,
+   "lon": -87.627346,
+   "kind": "amenity/restaurant",
+   "name": "Art of Pizza",
+   "tags": {
+    "name": "Art of Pizza",
+    "amenity": "restaurant",
+    "addr:street": "South State Street",
+    "addr:housenumber": "727",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "website": "http://artofpizzaonstate.com/"
+   }
+  },
+  {
+   "id": "relation/10595932",
+   "lat": 41.87652,
+   "lon": -87.621517,
+   "kind": "leisure/garden",
+   "name": "Art on the Farm",
+   "tags": {
+    "name": "Art on the Farm",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/2882749200",
+   "lat": 41.88229,
+   "lon": -87.640168,
+   "kind": "shop/jewelry",
+   "name": "Arts & Artisians",
+   "tags": {
+    "name": "Arts & Artisians",
+    "shop": "jewelry",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "http://artsartisans.com/"
+   }
+  },
+  {
+   "id": "way/765296573",
+   "lat": 41.878919,
+   "lon": -87.622142,
+   "kind": "tourism/gallery",
+   "name": "Arts of the Americas",
+   "tags": {
+    "name": "Arts of the Americas",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "relation/19536647",
+   "lat": 41.879596,
+   "lon": -87.621855,
+   "kind": "tourism/gallery",
+   "name": "Arts of the Greek, Roman, Byzantine Worlds",
+   "tags": {
+    "name": "Arts of the Greek, Roman, Byzantine Worlds",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/6263367205",
+   "lat": 41.879585,
+   "lon": -87.639854,
+   "kind": "amenity/restaurant",
+   "name": "Arturo Express",
+   "tags": {
+    "name": "Arturo Express",
+    "amenity": "restaurant",
+    "addr:street": "South Canal Street",
+    "addr:housenumber": "130",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 06:00-15:00",
+    "phone": "+1-312-474-9289",
+    "website": "https://arturoexpress.com/"
+   }
+  },
+  {
+   "id": "node/11673117985",
+   "lat": 41.882683,
+   "lon": -87.64147,
+   "kind": "amenity/restaurant",
+   "name": "Asadito",
+   "tags": {
+    "name": "Asadito",
+    "amenity": "restaurant",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo 11:00-14:00; Tu-Fr 11:00-20:30",
+    "phone": "+1-312-929-2657",
+    "website": "https://asaditotaco.com/"
+   }
+  },
+  {
+   "id": "way/145080936",
+   "lat": 41.890512,
+   "lon": -87.636369,
+   "kind": "amenity/place_of_worship",
+   "name": "Assumption Roman Catholic Church",
+   "tags": {
+    "name": "Assumption Roman Catholic Church",
+    "amenity": "place_of_worship",
+    "addr:street": "West Illinois Street",
+    "addr:housenumber": "323",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/2819355824",
+   "lat": 41.885043,
+   "lon": -87.628171,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "North State Street",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/4273747456",
+   "lat": 41.880514,
+   "lon": -87.634023,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.att.com/"
+   }
+  },
+  {
+   "id": "node/9398307524",
+   "lat": 41.885372,
+   "lon": -87.621449,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "East Randolph Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/124865474",
+   "lat": 41.882855,
+   "lon": -87.636113,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "West Washington Street",
+    "addr:housenumber": "311",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/124873942",
+   "lat": 41.875181,
+   "lon": -87.630376,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "West Ida B. Wells Drive",
+    "addr:housenumber": "85",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/149215071",
+   "lat": 41.881477,
+   "lon": -87.640205,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "South Canal Street",
+    "addr:housenumber": "10",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/1501532279",
+   "lat": 41.883399,
+   "lon": -87.64021,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "way/150720488",
+   "lat": 41.875007,
+   "lon": -87.629954,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "South Federal Street",
+    "addr:housenumber": "520",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/153291635",
+   "lat": 41.891094,
+   "lon": -87.629169,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "509",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/381270891",
+   "lat": 41.881494,
+   "lon": -87.640735,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/11065849081",
+   "lat": 41.874511,
+   "lon": -87.627366,
+   "kind": "healthcare/physiotherapist",
+   "name": "Athletico Physical Therapy",
+   "tags": {
+    "name": "Athletico Physical Therapy",
+    "healthcare": "physiotherapist",
+    "addr:street": "South State Street",
+    "addr:housenumber": "557",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo,Tu,Th 07:00-19:00; We 07:00-18:30; Fr 07:00-17:00"
+   }
+  },
+  {
+   "id": "node/11997866048",
+   "lat": 41.88558,
+   "lon": -87.635048,
+   "kind": "shop/stationery",
+   "name": "Atlas Stationers",
+   "tags": {
+    "name": "Atlas Stationers",
+    "shop": "stationery",
+    "addr:street": "West Lake Street",
+    "addr:housenumber": "227",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 10:00-17:00,Sa 10:00-14:00",
+    "phone": "+1 312-726-5261",
+    "website": "https://www.atlasstationers.com/"
+   }
+  },
+  {
+   "id": "way/1178213009",
+   "lat": 41.878193,
+   "lon": -87.636296,
+   "kind": "tourism/artwork",
+   "name": "atmospheric Wave Wall",
+   "tags": {
+    "name": "atmospheric Wave Wall",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2819355816",
+   "lat": 41.883055,
+   "lon": -87.62813,
+   "kind": "amenity/restaurant",
+   "name": "Atwood",
+   "tags": {
+    "name": "Atwood",
+    "amenity": "restaurant",
+    "addr:street": "West Washington Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "phone": "+1-312-368-1900",
+    "website": "https://atwoodrestaurant.com/"
+   }
+  },
+  {
+   "id": "node/6271987055",
+   "lat": 41.885354,
+   "lon": -87.621611,
+   "kind": "amenity/fast_food",
+   "name": "Au Bon Pain",
+   "tags": {
+    "name": "Au Bon Pain",
+    "amenity": "fast_food",
+    "addr:street": "East Randolph Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-616-9249",
+    "website": "https://www.aubonpain.com"
+   }
+  },
+  {
+   "id": "way/147077308",
+   "lat": 41.875291,
+   "lon": -87.625527,
+   "kind": "amenity/parking",
+   "name": "Auditorium Parking",
+   "tags": {
+    "name": "Auditorium Parking",
+    "amenity": "parking",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "525",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 00:00-00:00"
+   }
+  },
+  {
+   "id": "way/1269032994",
+   "lat": 41.876048,
+   "lon": -87.625273,
+   "kind": "amenity/theatre",
+   "name": "Auditorium Theatre",
+   "tags": {
+    "name": "Auditorium Theatre",
+    "amenity": "theatre",
+    "addr:street": "East Ida B. Wells Drive",
+    "addr:housenumber": "50",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/14346306918",
+   "lat": 41.885151,
+   "lon": -87.624219,
+   "kind": "amenity/fast_food",
+   "name": "Auntie Anne's",
+   "tags": {
+    "name": "Auntie Anne's",
+    "amenity": "fast_food",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "163",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/9217234406",
+   "lat": 41.878562,
+   "lon": -87.639068,
+   "kind": "amenity/fast_food",
+   "name": "Auntie Anne's",
+   "tags": {
+    "name": "Auntie Anne's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11643631313",
+   "lat": 41.884175,
+   "lon": -87.636558,
+   "kind": "office/diplomatic",
+   "name": "Australian Consulate-General",
+   "tags": {
+    "name": "Australian Consulate-General",
+    "office": "diplomatic",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "123",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-419-1480",
+    "website": "https://usa.embassy.gov.au/"
+   }
+  },
+  {
+   "id": "node/6263487032",
+   "lat": 41.878224,
+   "lon": -87.634241,
+   "kind": "shop/bakery",
+   "name": "Avanti Caffé",
+   "tags": {
+    "name": "Avanti Caffé",
+    "shop": "bakery",
+    "addr:street": "West Jackson Boulevard",
+    "addr:housenumber": "200",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-957-1301",
+    "website": "https://www.avanticaffe.com/"
+   }
+  },
+  {
+   "id": "node/14338904920",
+   "lat": 41.8859,
+   "lon": -87.625758,
+   "kind": "amenity/restaurant",
+   "name": "Ayayay",
+   "tags": {
+    "name": "Ayayay",
+    "amenity": "restaurant",
+    "website": "https://ayayaymex.com/"
+   }
+  },
+  {
+   "id": "node/13322988708",
+   "lat": 41.884146,
+   "lon": -87.640716,
+   "kind": "amenity/cafe",
+   "name": "B.I. Tea & Dim Sum",
+   "tags": {
+    "name": "B.I. Tea & Dim Sum",
+    "amenity": "cafe",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/b-i-tea-and-dim-sum/"
+   }
+  },
+  {
+   "id": "node/13333010749",
+   "lat": 41.87799,
+   "lon": -87.631477,
+   "kind": "amenity/fast_food",
+   "name": "Bagel & Bean",
+   "tags": {
+    "name": "Bagel & Bean",
+    "amenity": "fast_food",
+    "addr:street": "West Jackson Boulevard",
+    "addr:housenumber": "111"
+   }
+  },
+  {
+   "id": "node/4502611092",
+   "lat": 41.879758,
+   "lon": -87.632649,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "190",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+13125419500",
+    "website": "https://www.bain.com/offices/chicago/en_us/index.aspx"
+   }
+  },
+  {
+   "id": "node/6272159727",
+   "lat": 41.887328,
+   "lon": -87.620108,
+   "kind": "amenity/cafe",
+   "name": "Bake For Me",
+   "tags": {
+    "name": "Bake For Me",
+    "amenity": "cafe",
+    "addr:street": "East Wacker Drive",
+    "addr:housenumber": "303",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-228-9676",
+    "website": "http://www.bakeforme.com/bfm-locations-303-east-wacker.html"
+   }
+  },
+  {
+   "id": "node/11163602158",
+   "lat": 41.883897,
+   "lon": -87.628151,
+   "kind": "shop/clothes",
+   "name": "Banana Republic",
+   "tags": {
+    "name": "Banana Republic",
+    "shop": "clothes",
+    "addr:street": "North State Street",
+    "addr:housenumber": "108",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6265067983",
+   "lat": 41.891945,
+   "lon": -87.623573,
+   "kind": "amenity/restaurant",
+   "name": "Bandera Restaurant",
+   "tags": {
+    "name": "Bandera Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "535",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "phone": "+1-312-644-3524",
+    "website": "https://banderarestaurants.com/"
+   }
+  },
+  {
+   "id": "node/10857072630",
+   "lat": 41.879337,
+   "lon": -87.627512,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "South State Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-16330.html"
+   }
+  },
+  {
+   "id": "node/10926002662",
+   "lat": 41.881981,
+   "lon": -87.624688,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-16497.html"
+   }
+  },
+  {
+   "id": "node/11098538513",
+   "lat": 41.883846,
+   "lon": -87.637499,
+   "kind": "office/company",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "office": "company",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "110",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11098538515",
+   "lat": 41.883383,
+   "lon": -87.637494,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "110",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/sales-office-atm-chicago-111002.html"
+   }
+  },
+  {
+   "id": "node/1631359640",
+   "lat": 41.879657,
+   "lon": -87.632127,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "135",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-16446.html"
+   }
+  },
+  {
+   "id": "node/2882733066",
+   "lat": 41.882122,
+   "lon": -87.639101,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/3343162070",
+   "lat": 41.891083,
+   "lon": -87.624501,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "500",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-15805.html"
+   }
+  },
+  {
+   "id": "node/4191703938",
+   "lat": 41.877924,
+   "lon": -87.6371,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "South Wacker Drive",
+    "addr:housenumber": "300",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/sales-office-atm-chicago-107080.html"
+   }
+  },
+  {
+   "id": "node/4196289889",
+   "lat": 41.883026,
+   "lon": -87.629142,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-12922.html"
+   }
+  },
+  {
+   "id": "way/154412230",
+   "lat": 41.891427,
+   "lon": -87.63217,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "North LaSalle Drive",
+    "addr:housenumber": "515",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "website": "https://locators.bankofamerica.com/il/chicago/financial-centers-chicago-16020.html"
+   }
+  },
+  {
+   "id": "node/5460610494",
+   "lat": 41.884278,
+   "lon": -87.633542,
+   "kind": "amenity/bar",
+   "name": "Bar Allegro",
+   "tags": {
+    "name": "Bar Allegro",
+    "amenity": "bar",
+    "addr:street": "West Randolph Street",
+    "addr:housenumber": "171",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Su-Th 16:00-23:00; Fr-Sa 16:00-00:00",
+    "phone": "+1-312-696-2420",
+    "website": "https://www.allegrochicago.com/"
+   }
+  },
+  {
+   "id": "node/5457166292",
+   "lat": 41.890199,
+   "lon": -87.63191,
+   "kind": "amenity/restaurant",
+   "name": "Bar Goa",
+   "tags": {
+    "name": "Bar Goa",
+    "amenity": "restaurant",
+    "addr:street": "West Hubbard Street",
+    "addr:housenumber": "116",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "website": "https://www.bargoachicago.com/"
+   }
+  },
+  {
+   "id": "node/11098535184",
+   "lat": 41.8841,
+   "lon": -87.637292,
+   "kind": "amenity/restaurant",
+   "name": "Bar Mar",
+   "tags": {
+    "name": "Bar Mar",
+    "amenity": "restaurant",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "110",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/14258404806",
+   "lat": 41.886708,
+   "lon": -87.62505,
+   "kind": "amenity/bar",
+   "name": "Bar Pendry",
+   "tags": {
+    "name": "Bar Pendry",
+    "amenity": "bar",
+    "addr:street": "East Wacker Place",
+    "addr:housenumber": "81",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 11:00-01:00",
+    "phone": "+1-312-985-0942",
+    "website": "https://www.pendry.com/chicago/dining/bar-pendry/"
+   }
+  },
+  {
+   "id": "node/12217307931",
+   "lat": 41.880432,
+   "lon": -87.63015,
+   "kind": "amenity/bar",
+   "name": "Bar Sotto",
+   "tags": {
+    "name": "Bar Sotto",
+    "amenity": "bar",
+    "addr:street": "West Monroe Street",
+    "addr:housenumber": "71",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://www.barsotto-chicago.com"
+   }
+  },
+  {
+   "id": "node/13332967127",
+   "lat": 41.883333,
+   "lon": -87.63349,
+   "kind": "amenity/restaurant",
+   "name": "Barangaroo Aussie Pies",
+   "tags": {
+    "name": "Barangaroo Aussie Pies",
+    "amenity": "restaurant",
+    "addr:street": "West Washington Street",
+    "addr:housenumber": "180",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13322988706",
+   "lat": 41.884116,
+   "lon": -87.640921,
+   "kind": "shop/pet",
+   "name": "Barking Spot Bakery",
+   "tags": {
+    "name": "Barking Spot Bakery",
+    "shop": "pet",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/barking-spot-bakery-and-boutique/"
+   }
+  },
+  {
+   "id": "node/310690970",
+   "lat": 41.878016,
+   "lon": -87.627241,
+   "kind": "shop/books",
+   "name": "Barnes & Noble",
+   "tags": {
+    "name": "Barnes & Noble",
+    "shop": "books",
+    "opening_hours": "Mo-Th 08:00-22:00; Fr 08:00-18:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/11778427205",
+   "lat": 41.878014,
+   "lon": -87.627466,
+   "kind": "amenity/cafe",
+   "name": "Barnes & Noble Cafe",
+   "tags": {
+    "name": "Barnes & Noble Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5457442616",
+   "lat": 41.889074,
+   "lon": -87.630635,
+   "kind": "amenity/restaurant",
+   "name": "Barrio",
+   "tags": {
+    "name": "Barrio",
+    "amenity": "restaurant",
+    "addr:street": "West Kinzie Street",
+    "addr:housenumber": "65",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Th 17:00-21:30; Fr 17:00-23:30; Sa 11:00-23:30; Su 11:00-21:30",
+    "phone": "+1-312-940-9900",
+    "website": "https://www.barriochicago.com/"
+   }
+  },
+  {
+   "id": "node/7874385736",
+   "lat": 41.87939,
+   "lon": -87.626419,
+   "kind": "amenity/ice_cream",
+   "name": "Baskin-Robbins",
+   "tags": {
+    "name": "Baskin-Robbins",
+    "amenity": "ice_cream",
+    "addr:street": "East Adams Street",
+    "addr:housenumber": "31",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 05:00-20:00; Sa-Su 06:00-20:00",
+    "phone": "+1 872-873-2925",
+    "website": "https://locations.baskinrobbins.com/il/chicago/31-e-adams-st-307992-br"
+   }
+  },
+  {
+   "id": "node/8455207195",
+   "lat": 41.874227,
+   "lon": -87.62623,
+   "kind": "amenity/ice_cream",
+   "name": "Baskin-Robbins",
+   "tags": {
+    "name": "Baskin-Robbins",
+    "amenity": "ice_cream",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "600",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "24/7",
+    "phone": "+1 872-873-2931",
+    "website": "https://locations.baskinrobbins.com/il/chicago/600-s.-wabash-ave-339728-br"
+   }
+  },
+  {
+   "id": "node/5028929321",
+   "lat": 41.889285,
+   "lon": -87.634892,
+   "kind": "amenity/restaurant",
+   "name": "Bavette's Bar & Boeuf",
+   "tags": {
+    "name": "Bavette's Bar & Boeuf",
+    "amenity": "restaurant",
+    "addr:street": "West Kinzie Street",
+    "addr:housenumber": "218",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Th 16:00-22:30; Fr-Sa 15:00-23:00; Su 15:00-22:30",
+    "phone": "+1-312-624-8154",
+    "website": "https://www.bavettessteakhouse.com/chicago/home"
+   }
+  },
+  {
+   "id": "node/11098535185",
+   "lat": 41.883998,
+   "lon": -87.637311,
+   "kind": "amenity/restaurant",
+   "name": "Bazaar Meat",
+   "tags": {
+    "name": "Bazaar Meat",
+    "amenity": "restaurant",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "110",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/5458040469",
+   "lat": 41.889729,
+   "lon": -87.625647,
+   "kind": "amenity/restaurant",
+   "name": "Beacon Tavern",
+   "tags": {
+    "name": "Beacon Tavern",
+    "amenity": "restaurant",
+    "addr:street": "North Wabash Avenue",
+    "addr:housenumber": "405",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-We 11:00-22:00; Th-Fr 11:00-23:00; Sa 10:00-23:00; Su 10:00-22:00",
+    "phone": "+1-312-955-4226",
+    "website": "http://beacontavern.com/"
+   }
+  },
+  {
+   "id": "node/7025601483",
+   "lat": 41.888495,
+   "lon": -87.624828,
+   "kind": "amenity/restaurant",
+   "name": "Beat Kitchen",
+   "tags": {
+    "name": "Beat Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5794916617",
+   "lat": 41.885439,
+   "lon": -87.637298,
+   "kind": "amenity/restaurant",
+   "name": "Beatnik On The River",
+   "tags": {
+    "name": "Beatnik On The River",
+    "amenity": "restaurant",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "180",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 11:00-22:00",
+    "phone": "+1-312-526-3345",
+    "website": "https://www.beatnikontheriver.com"
+   }
+  },
+  {
+   "id": "node/5457123055",
+   "lat": 41.891472,
+   "lon": -87.630726,
+   "kind": "amenity/restaurant",
+   "name": "Beatrix",
+   "tags": {
+    "name": "Beatrix",
+    "amenity": "restaurant",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "519",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa-Su 08:00-15:00",
+    "phone": "+1-312-284-1377",
+    "website": "http://beatrixrestaurants.com/"
+   }
+  },
+  {
+   "id": "node/6159637957",
+   "lat": 41.884926,
+   "lon": -87.636654,
+   "kind": "amenity/restaurant",
+   "name": "Beatrix Market",
+   "tags": {
+    "name": "Beatrix Market",
+    "amenity": "restaurant",
+    "addr:street": "North Wacker Drive",
+    "addr:housenumber": "155",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-629-0025",
+    "website": "http://beatrixrestaurants.com/beatrix-market/loop/"
+   }
+  },
+  {
+   "id": "node/9217234413",
+   "lat": 41.878128,
+   "lon": -87.626825,
+   "kind": "amenity/restaurant",
+   "name": "Beatrix Market",
+   "tags": {
+    "name": "Beatrix Market",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6265635739",
+   "lat": 41.892206,
+   "lon": -87.629276,
+   "kind": "shop/bakery",
+   "name": "Beautiful Morning Chicago",
+   "tags": {
+    "name": "Beautiful Morning Chicago",
+    "shop": "bakery",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "545",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1-312-637-0077"
+   }
+  },
+  {
+   "id": "node/2819144114",
+   "lat": 41.88589,
+   "lon": -87.625613,
+   "kind": "shop/books",
+   "name": "Beck's Book Store",
+   "tags": {
+    "name": "Beck's Book Store",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/2921480788",
+   "lat": 41.89184,
+   "lon": -87.628341,
+   "kind": "shop/houseware",
+   "name": "Bed Bath & Beyond",
+   "tags": {
+    "name": "Bed Bath & Beyond",
+    "shop": "houseware",
+    "addr:street": "North State Street",
+    "addr:housenumber": "530",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/4534479869",
+   "lat": 41.879429,
+   "lon": -87.625924,
+   "kind": "tourism/information",
+   "name": "Begin Historic Route 66",
+   "tags": {
+    "name": "Begin Historic Route 66",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/5401536922",
+   "lat": 41.879615,
+   "lon": -87.62463,
+   "kind": "tourism/attraction",
+   "name": "Begin Route 66",
+   "tags": {
+    "name": "Begin Route 66",
+    "tourism": "attraction",
+    "addr:street": "East Adams Street"
+   }
+  },
+  {
+   "id": "node/13749212592",
+   "lat": 41.884176,
+   "lon": -87.640776,
+   "kind": "amenity/restaurant",
+   "name": "Bell Heirs BBQ",
+   "tags": {
+    "name": "Bell Heirs BBQ",
+    "amenity": "restaurant",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/bell-heirs-bbq/"
+   }
+  },
+  {
+   "id": "node/3566956627",
+   "lat": 41.890126,
+   "lon": -87.624883,
+   "kind": "tourism/artwork",
+   "name": "Benito Juárez",
+   "tags": {
+    "name": "Benito Juárez",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9917673191",
+   "lat": 41.882614,
+   "lon": -87.640018,
+   "kind": "amenity/fast_food",
+   "name": "Benj Yehuda",
+   "tags": {
+    "name": "Benj Yehuda",
+    "amenity": "fast_food",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13333000057",
+   "lat": 41.884106,
+   "lon": -87.633724,
+   "kind": "amenity/restaurant",
+   "name": "BenjYehuda",
+   "tags": {
+    "name": "BenjYehuda",
+    "amenity": "restaurant",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "145"
+   }
+  },
+  {
+   "id": "node/13333010746",
+   "lat": 41.881386,
+   "lon": -87.632555,
+   "kind": "amenity/restaurant",
+   "name": "BenjYehuda",
+   "tags": {
+    "name": "BenjYehuda",
+    "amenity": "restaurant",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/11098530576",
+   "lat": 41.8772,
+   "lon": -87.635007,
+   "kind": "amenity/restaurant",
+   "name": "Bereket",
+   "tags": {
+    "name": "Bereket",
+    "amenity": "restaurant",
+    "addr:street": "South Franklin Street",
+    "addr:housenumber": "333",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/2560067669",
+   "lat": 41.88193,
+   "lon": -87.624709,
+   "kind": "amenity/arts_centre",
+   "name": "Bert Green Fine Art",
+   "tags": {
+    "name": "Bert Green Fine Art",
+    "amenity": "arts_centre",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "8",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1 312-434-7544",
+    "website": "https://bgfa.us/"
+   }
+  },
+  {
+   "id": "way/210679087",
+   "lat": 41.892174,
+   "lon": -87.631986,
+   "kind": "tourism/hotel",
+   "name": "Best Western River North",
+   "tags": {
+    "name": "Best Western River North",
+    "tourism": "hotel",
+    "addr:street": "West Ohio Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1 312-467-0800",
+    "website": "https://www.bestwestern.com/en_US/book/hotels-in-chicago/best-western-river-north-hotel/propertyCode.14112.html"
+   }
+  },
+  {
+   "id": "node/9217234410",
+   "lat": 41.87835,
+   "lon": -87.626628,
+   "kind": "amenity/restaurant",
+   "name": "BIBIBOP Asian Grill",
+   "tags": {
+    "name": "BIBIBOP Asian Grill",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6267152938",
+   "lat": 41.879404,
+   "lon": -87.626484,
+   "kind": "amenity/restaurant",
+   "name": "BienMeSabe Venezuelan Arepa Bar",
+   "tags": {
+    "name": "BienMeSabe Venezuelan Arepa Bar",
+    "amenity": "restaurant",
+    "addr:street": "East Adams Street",
+    "addr:housenumber": "29",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1-312-285-2911",
+    "website": "https://bienmesabechicago.com"
+   }
+  },
+  {
+   "id": "node/14332259910",
+   "lat": 41.891829,
+   "lon": -87.626488,
+   "kind": "shop/optician",
+   "name": "Big City Optical",
+   "tags": {
+    "name": "Big City Optical",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/14339939702",
+   "lat": 41.881891,
+   "lon": -87.628294,
+   "kind": "shop/optician",
+   "name": "Big City Optical",
+   "tags": {
+    "name": "Big City Optical",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/14346328302",
+   "lat": 41.890317,
+   "lon": -87.623395,
+   "kind": "shop/optician",
+   "name": "Big City Optical",
+   "tags": {
+    "name": "Big City Optical",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/6267257392",
+   "lat": 41.877618,
+   "lon": -87.632537,
+   "kind": "shop/coffee",
+   "name": "Big Shoulders Coffee",
+   "tags": {
+    "name": "Big Shoulders Coffee",
+    "shop": "coffee",
+    "addr:street": "West Jackson Boulevard",
+    "addr:housenumber": "141",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "phone": "+1-312-280-6154",
+    "website": "https://www.bigshoulderscoffee.com/"
+   }
+  },
+  {
+   "id": "node/6831846585",
+   "lat": 41.885602,
+   "lon": -87.634557,
+   "kind": "amenity/cafe",
+   "name": "Big Shoulders Coffee",
+   "tags": {
+    "name": "Big Shoulders Coffee",
+    "amenity": "cafe",
+    "addr:street": "West Lake Street",
+    "addr:housenumber": "213",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 07:00-15:00"
+   }
+  },
+  {
+   "id": "node/13348704931",
+   "lat": 41.885605,
+   "lon": -87.636065,
+   "kind": "amenity/cafe",
+   "name": "Biggby Coffee",
+   "tags": {
+    "name": "Biggby Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13322988705",
+   "lat": 41.884101,
+   "lon": -87.641036,
+   "kind": "shop/deli",
+   "name": "Bill's Olive Oil",
+   "tags": {
+    "name": "Bill's Olive Oil",
+    "shop": "deli",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/bills-olive-oil/"
+   }
+  },
+  {
+   "id": "node/357044250",
+   "lat": 41.890253,
+   "lon": -87.624789,
+   "kind": "amenity/pub",
+   "name": "Billy Goat Tavern",
+   "tags": {
+    "name": "Billy Goat Tavern",
+    "amenity": "pub",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "430",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "phone": "+1-312-222-1525",
+    "website": "https://www.billygoattavern.com/locations/michigan/"
+   }
+  },
+  {
+   "id": "node/6272636603",
+   "lat": 41.888805,
+   "lon": -87.634472,
+   "kind": "amenity/restaurant",
+   "name": "Billy Goat Tavern - at the MART",
+   "tags": {
+    "name": "Billy Goat Tavern - at the MART",
+    "amenity": "restaurant",
+    "addr:street": "West Merchandise Mart Plaza",
+    "addr:housenumber": "222",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1-312-464-1045",
+    "website": "https://www.billygoattavern.com/locations/michigan/"
+   }
+  },
+  {
+   "id": "node/6267298685",
+   "lat": 41.892213,
+   "lon": -87.626009,
+   "kind": "amenity/bar",
+   "name": "Birreria",
+   "tags": {
+    "name": "Birreria",
+    "amenity": "bar",
+    "addr:street": "East Ohio Street",
+    "addr:housenumber": "43",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13634151644",
+   "lat": 41.877457,
+   "lon": -87.629638,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Monadnock",
+   "tags": {
+    "name": "Bistro Monadnock",
+    "amenity": "restaurant",
+    "addr:street": "South Federal Street",
+    "addr:housenumber": "325",
+    "opening_hours": "Tu-Sa 11:30-14:30,16:30-21:00",
+    "phone": "+1-312-945-7040",
+    "website": "https://www.bistromonadnock.com"
+   }
+  },
+  {
+   "id": "node/7025601431",
+   "lat": 41.886033,
+   "lon": -87.637189,
+   "kind": "tourism/artwork",
+   "name": "Black Tiberinus",
+   "tags": {
+    "name": "Black Tiberinus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10974086037",
+   "lat": 41.87926,
+   "lon": -87.634786,
+   "kind": "amenity/restaurant",
+   "name": "Blackwood BBQ",
+   "tags": {
+    "name": "Blackwood BBQ",
+    "amenity": "restaurant",
+    "addr:street": "West Adams Street",
+    "addr:housenumber": "211",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 11:00-15:00",
+    "website": "https://www.blackwoodbbq.com/211-w-adams-st-location"
+   }
+  },
+  {
+   "id": "node/6272851592",
+   "lat": 41.885604,
+   "lon": -87.635926,
+   "kind": "amenity/restaurant",
+   "name": "Blackwood BBQ",
+   "tags": {
+    "name": "Blackwood BBQ",
+    "amenity": "restaurant",
+    "addr:street": "West Lake Street",
+    "addr:housenumber": "307",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-621-9663",
+    "website": "https://www.blackwoodbbq.com/"
+   }
+  },
+  {
+   "id": "node/6273484387",
+   "lat": 41.886967,
+   "lon": -87.623224,
+   "kind": "amenity/restaurant",
+   "name": "Blackwood BBQ - Illinois Center",
+   "tags": {
+    "name": "Blackwood BBQ - Illinois Center",
+    "amenity": "restaurant",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "233",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-487-4802",
+    "website": "https://www.blackwoodbbq.com/"
+   }
+  },
+  {
+   "id": "node/13333000058",
+   "lat": 41.883547,
+   "lon": -87.633687,
+   "kind": "shop/convenience",
+   "name": "Blaze",
+   "tags": {
+    "name": "Blaze",
+    "shop": "convenience",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "103",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/5460616621",
+   "lat": 41.881082,
+   "lon": -87.641376,
+   "kind": "amenity/restaurant",
+   "name": "Blaze Pizza",
+   "tags": {
+    "name": "Blaze Pizza",
+    "amenity": "restaurant",
+    "addr:street": "South Clinton Street",
+    "addr:housenumber": "24",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa-Su 12:00-21:00",
+    "phone": "+1-312-766-1089",
+    "website": "https://www.blazepizza.com/"
+   }
+  },
+  {
+   "id": "node/10007386021",
+   "lat": 41.884636,
+   "lon": -87.628493,
+   "kind": "shop/craft",
+   "name": "Blick Art Materials",
+   "tags": {
+    "name": "Blick Art Materials",
+    "shop": "craft",
+    "addr:street": "West Randolph Street",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 11:00-17:00",
+    "phone": "+1-312-920-0300",
+    "website": "https://www.dickblick.com/stores/illinois/chicago-loop/"
+   }
+  },
+  {
+   "id": "node/2819236837",
+   "lat": 41.883757,
+   "lon": -87.625961,
+   "kind": "amenity/fast_food",
+   "name": "Bliss Bowls Acai",
+   "tags": {
+    "name": "Bliss Bowls Acai",
+    "amenity": "fast_food",
+    "addr:street": "North Wabash Avenue",
+    "addr:housenumber": "115",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "website": "https://www.blissbowls.us/"
+   }
+  },
+  {
+   "id": "node/13882587097",
+   "lat": 41.876723,
+   "lon": -87.633903,
+   "kind": "shop/cannabis",
+   "name": "Bloc",
+   "tags": {
+    "name": "Bloc",
+    "shop": "cannabis",
+    "addr:street": "South Wells Street",
+    "addr:housenumber": "400"
+   }
+  },
+  {
+   "id": "way/124865494",
+   "lat": 41.883863,
+   "lon": -87.628711,
+   "kind": "shop/mall",
+   "name": "Block 37 Shops",
+   "tags": {
+    "name": "Block 37 Shops",
+    "shop": "mall",
+    "addr:street": "North State Street",
+    "addr:housenumber": "108",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11098496752",
+   "lat": 41.873062,
+   "lon": -87.633413,
+   "kind": "amenity/childcare",
+   "name": "Blocks Child Care Center",
+   "tags": {
+    "name": "Blocks Child Care Center",
+    "amenity": "childcare",
+    "addr:street": "South Wells Street",
+    "addr:housenumber": "657",
+    "addr:postcode": "60607",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/9587540617",
+   "lat": 41.887856,
+   "lon": -87.636528,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/210679155",
+   "lat": 41.891959,
+   "lon": -87.631411,
+   "kind": "amenity/bar",
+   "name": "Blue Chicago",
+   "tags": {
+    "name": "Blue Chicago",
+    "amenity": "bar",
+    "leisure": "music_venue",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "536",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Su-Fr 20:00-01:30; Sa 20:00-02:30",
+    "phone": "+1-312-661-0100",
+    "website": "https://www.bluechicago.com/"
+   }
+  },
+  {
+   "id": "relation/10599930",
+   "lat": 41.88265,
+   "lon": -87.619136,
+   "kind": "leisure/park",
+   "name": "Blue Cross Blue Shield of Illinois \"Great Lawn\"",
+   "tags": {
+    "name": "Blue Cross Blue Shield of Illinois \"Great Lawn\"",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13322988709",
+   "lat": 41.884145,
+   "lon": -87.640774,
+   "kind": "amenity/restaurant",
+   "name": "Blue Spot Sushi",
+   "tags": {
+    "name": "Blue Spot Sushi",
+    "amenity": "restaurant",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/blue-spot-sushi/"
+   }
+  },
+  {
+   "id": "way/154079706",
+   "lat": 41.889807,
+   "lon": -87.629347,
+   "kind": "amenity/restaurant",
+   "name": "Blue Sushi Sake Grill",
+   "tags": {
+    "name": "Blue Sushi Sake Grill",
+    "amenity": "restaurant",
+    "addr:street": "North Dearborn Street",
+    "addr:housenumber": "415",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11098503578",
+   "lat": 41.888983,
+   "lon": -87.631247,
+   "kind": "shop/cosmetics",
+   "name": "bluemercury",
+   "tags": {
+    "name": "bluemercury",
+    "shop": "cosmetics",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "356",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/11394519432",
+   "lat": 41.880169,
+   "lon": -87.632057,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "115",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/2953447604",
+   "lat": 41.883091,
+   "lon": -87.630626,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "West Washington Street",
+    "addr:housenumber": "99",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/9928185350",
+   "lat": 41.876936,
+   "lon": -87.639959,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "South Canal Street",
+    "addr:housenumber": "320",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/5617538656",
+   "lat": 41.882711,
+   "lon": -87.641621,
+   "kind": "office/company",
+   "name": "BMW Technology",
+   "tags": {
+    "name": "BMW Technology",
+    "office": "company",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "540",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/4367915668",
+   "lat": 41.883438,
+   "lon": -87.638768,
+   "kind": "office/company",
+   "name": "BMW Technology Corporation",
+   "tags": {
+    "name": "BMW Technology Corporation",
+    "office": "company",
+    "addr:street": "North Riverside Plaza",
+    "addr:housenumber": "100",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/10945121402",
+   "lat": 41.87995,
+   "lon": -87.636586,
+   "kind": "shop/deli",
+   "name": "Boar's Head",
+   "tags": {
+    "name": "Boar's Head",
+    "shop": "deli",
+    "addr:street": "South Wacker Drive",
+    "addr:housenumber": "125",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Th 06:30-16:00; Fr 06:30-15:00"
+   }
+  },
+  {
+   "id": "node/6267410938",
+   "lat": 41.885868,
+   "lon": -87.634397,
+   "kind": "amenity/fast_food",
+   "name": "Boar's Head",
+   "tags": {
+    "name": "Boar's Head",
+    "amenity": "fast_food",
+    "shop": "deli",
+    "addr:street": "West Lake Street",
+    "addr:housenumber": "210",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1-312-759-2233",
+    "website": "https://www.boarsheadcafechicago.com/"
+   }
+  },
+  {
+   "id": "way/149987521",
+   "lat": 41.874829,
+   "lon": -87.618645,
+   "kind": "amenity/ice_cream",
+   "name": "Bobtail Ice Cream & Coffee",
+   "tags": {
+    "name": "Bobtail Ice Cream & Coffee",
+    "amenity": "ice_cream",
+    "addr:street": "South Lake Shore Drive",
+    "addr:housenumber": "462",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/2294719602",
+   "lat": 41.886638,
+   "lon": -87.622106,
+   "kind": "shop/supermarket",
+   "name": "Bockwinkel's",
+   "tags": {
+    "name": "Bockwinkel's",
+    "shop": "supermarket",
+    "addr:street": "North Columbus Drive",
+    "addr:housenumber": "222",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+1-312-228-9920",
+    "website": "http://www.bockwinkels.com/"
+   }
+  },
+  {
+   "id": "node/5455708305",
+   "lat": 41.892294,
+   "lon": -87.627494,
+   "kind": "amenity/bar",
+   "name": "Bodega",
+   "tags": {
+    "name": "Bodega",
+    "amenity": "bar",
+    "addr:street": "East Ohio Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "opening_hours": "Su-Th 16:00-02:00; Sa 16:00-03:00"
+   }
+  },
+  {
+   "id": "node/5912453485",
+   "lat": 41.889037,
+   "lon": -87.63084,
+   "kind": "amenity/nightclub",
+   "name": "Bodega",
+   "tags": {
+    "name": "Bodega",
+    "amenity": "nightclub",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "355",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6273506440",
+   "lat": 41.880845,
+   "lon": -87.631748,
+   "kind": "amenity/restaurant",
+   "name": "Boleo",
+   "tags": {
+    "name": "Boleo",
+    "amenity": "restaurant",
+    "addr:street": "West Monroe Street",
+    "addr:housenumber": "122",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "phone": "+1-312-750-9007",
+    "website": "https://www.boleochicago.com/"
+   }
+  },
+  {
+   "id": "node/3918941297",
+   "lat": 41.889704,
+   "lon": -87.625905,
+   "kind": "amenity/restaurant",
+   "name": "Bongiorno's Cucina Italiana & Pizzeria",
+   "tags": {
+    "name": "Bongiorno's Cucina Italiana & Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "North Wabash Avenue",
+    "addr:housenumber": "405",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 12:00-21:00",
+    "phone": "+1-312-755-1255",
+    "website": "http://www.bongiornoschicago.com/"
+   }
+  },
+  {
+   "id": "node/6269003684",
+   "lat": 41.889821,
+   "lon": -87.62637,
+   "kind": "amenity/restaurant",
+   "name": "Bongiorno’s Italian Deli & Pizzeria",
+   "tags": {
+    "name": "Bongiorno’s Italian Deli & Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "North Wabash Avenue",
+    "addr:housenumber": "405",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "phone": "+1-312-755-1255",
+    "website": "http://www.bongiornoschicago.com/"
+   }
+  },
+  {
+   "id": "node/6176988954",
+   "lat": 41.888296,
+   "lon": -87.633088,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "North LaSalle Drive",
+    "addr:housenumber": "300",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1 312 993 3300",
+    "website": "https://www.bcg.com/offices/chicago/default.aspx"
+   }
+  },
+  {
+   "id": "node/6176988955",
+   "lat": 41.886578,
+   "lon": -87.635075,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "West Wacker Drive",
+    "addr:housenumber": "225",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "phone": "+1 312 871 4500",
+    "website": "https://www.bcg.com/offices/chicago-knowledge-analytics.aspx"
+   }
+  },
+  {
+   "id": "node/10943227108",
+   "lat": 41.885215,
+   "lon": -87.629754,
+   "kind": "shop/ticket",
+   "name": "Box Office",
+   "tags": {
+    "name": "Box Office",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/6269041647",
+   "lat": 41.882351,
+   "lon": -87.640407,
+   "kind": "amenity/restaurant",
+   "name": "Boxcar Betty’s",
+   "tags": {
+    "name": "Boxcar Betty’s",
+    "amenity": "restaurant",
+    "addr:street": "West Madison Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 11:00-15:00",
+    "website": "http://www.boxcarbetty.com/"
+   }
+  },
+  {
+   "id": "way/1041728820",
+   "lat": 41.875866,
+   "lon": -87.629503,
+   "kind": "amenity/fuel",
+   "name": "BP",
+   "tags": {
+    "name": "BP",
+    "amenity": "fuel",
+    "addr:street": "West Ida B. Wells Drive",
+    "addr:housenumber": "50",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/147078400",
+   "lat": 41.875977,
+   "lon": -87.629507,
+   "kind": "shop/convenience",
+   "name": "BP Shop",
+   "tags": {
+    "name": "BP Shop",
+    "shop": "convenience",
+    "addr:street": "West Ida B. Wells Drive",
+    "addr:housenumber": "50",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/4108817592",
+   "lat": 41.888727,
+   "lon": -87.636078,
+   "kind": "office/company",
+   "name": "Braintree",
+   "tags": {
+    "name": "Braintree",
+    "office": "company",
+    "addr:street": "West Merchandise Mart Plaza",
+    "addr:housenumber": "222",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6269042337",
+   "lat": 41.877243,
+   "lon": -87.629116,
+   "kind": "amenity/bar",
+   "name": "Brando’s Speakeasy",
+   "tags": {
+    "name": "Brando’s Speakeasy",
+    "amenity": "bar",
+    "addr:street": "South Dearborn Street",
+    "addr:housenumber": "343",
+    "addr:postcode": "60604",
+    "addr:city": "Chicago",
+    "phone": "+1-773- 216-3213",
+    "website": "https://brandoschicago.com/"
+   }
+  },
+  {
+   "id": "node/13335102922",
+   "lat": 41.887042,
+   "lon": -87.634697,
+   "kind": "amenity/restaurant",
+   "name": "Brews & Bites",
+   "tags": {
+    "name": "Brews & Bites",
+    "amenity": "restaurant",
+    "addr:street": "West Riverwalk South",
+    "addr:housenumber": "201-231",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 12:00-22:00; Sa-Su 11:00-22:00",
+    "phone": "+1-312-291-1075",
+    "website": "https://www.brewsnbites.us/"
+   }
+  },
+  {
+   "id": "node/6269085723",
+   "lat": 41.888033,
+   "lon": -87.625067,
+   "kind": "amenity/bar",
+   "name": "Bridges Lobby Grill at London House",
+   "tags": {
+    "name": "Bridges Lobby Grill at London House",
+    "amenity": "bar",
+    "addr:street": "East Wacker Drive",
+    "addr:housenumber": "85",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/13332981528",
+   "lat": 41.880784,
+   "lon": -87.640867,
+   "kind": "amenity/kindergarten",
+   "name": "Bright Horizons",
+   "tags": {
+    "name": "Bright Horizons",
+    "amenity": "kindergarten",
+    "addr:street": "West Monroe Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/4775993695",
+   "lat": 41.886706,
+   "lon": -87.617799,
+   "kind": "amenity/kindergarten",
+   "name": "Bright Horizons",
+   "tags": {
+    "name": "Bright Horizons",
+    "amenity": "kindergarten",
+    "addr:street": "East South Water Street",
+    "addr:housenumber": "360",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+1-312-565-7300",
+    "website": "https://child-care-preschool.brighthorizons.com/il/chicago/lakeshoreeast"
+   }
+  },
+  {
+   "id": "node/13429593808",
+   "lat": 41.879649,
+   "lon": -87.626726,
+   "kind": "amenity/cafe",
+   "name": "Broadway Café",
+   "tags": {
+    "name": "Broadway Café",
+    "amenity": "cafe",
+    "addr:street": "East Adams Street",
+    "addr:housenumber": "22",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://broadwaycafechicago.com/"
+   }
+  },
+  {
+   "id": "node/5458040762",
+   "lat": 41.892334,
+   "lon": -87.627354,
+   "kind": "amenity/bar",
+   "name": "Broken Shaker Chicago",
+   "tags": {
+    "name": "Broken Shaker Chicago",
+    "amenity": "bar",
+    "addr:street": "East Ohio Street",
+    "addr:housenumber": "19",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 16:00-02:00; Sa 16:00-03:00; Su 18:00-02:00",
+    "phone": "+1-773-303-3419",
+    "website": "https://freehandhotels.com/chicago/broken-shaker/"
+   }
+  },
+  {
+   "id": "node/6269133412",
+   "lat": 41.884847,
+   "lon": -87.618782,
+   "kind": "amenity/restaurant",
+   "name": "Brown Bag Seafood Co.",
+   "tags": {
+    "name": "Brown Bag Seafood Co.",
+    "amenity": "restaurant",
+    "addr:street": "East Randolph Street",
+    "addr:housenumber": "340",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-496-3999",
+    "website": "https://www.brownbagseafood.com/home/"
+   }
+  },
+  {
+   "id": "node/9294100630",
+   "lat": 41.878376,
+   "lon": -87.635762,
+   "kind": "amenity/restaurant",
+   "name": "Brown Bag Seafood Co.",
+   "tags": {
+    "name": "Brown Bag Seafood Co.",
+    "amenity": "restaurant",
+    "addr:street": "West Jackson Boulevard",
+    "addr:housenumber": "233",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/9955170945",
+   "lat": 41.889745,
+   "lon": -87.634408,
+   "kind": "amenity/restaurant",
+   "name": "Brown Bag Seafood Co.",
+   "tags": {
+    "name": "Brown Bag Seafood Co.",
+    "amenity": "restaurant",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "414",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/147398353",
+   "lat": 41.885504,
+   "lon": -87.634122,
+   "kind": "office/lawyer",
+   "name": "Brownstone Law",
+   "tags": {
+    "name": "Brownstone Law",
+    "office": "lawyer",
+    "addr:street": "West Lake Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago",
+    "contact:phone": "+1 312-248-7101",
+    "contact:website": "https://brownstonelaw.com/appellate-lawyer/illinois/"
+   }
+  },
+  {
+   "id": "way/275391882",
+   "lat": 41.890217,
+   "lon": -87.630824,
+   "kind": "amenity/restaurant",
+   "name": "Bub City",
+   "tags": {
+    "name": "Bub City",
+    "amenity": "restaurant",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "435",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 11:00-02:00; Sa 10:00-03:00; Su 10:00-00:00",
+    "phone": "+1-312-610-4200",
+    "website": "http://bub-city.com/"
+   }
+  },
+  {
+   "id": "node/5104210322",
+   "lat": 41.876416,
+   "lon": -87.620351,
+   "kind": "amenity/bicycle_rental",
+   "name": "Buckingham Fountain",
+   "tags": {
+    "name": "Buckingham Fountain",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/561821879",
+   "lat": 41.875802,
+   "lon": -87.618972,
+   "kind": "amenity/fountain",
+   "name": "Buckingham Fountain",
+   "tags": {
+    "name": "Buckingham Fountain",
+    "amenity": "fountain",
+    "tourism": "attraction",
+    "addr:street": "South Columbus Drive",
+    "addr:housenumber": "301",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1 312 742 3918",
+    "website": "https://www.chicagoparkdistrict.com/parks/clarence-f-buckingham-memorial-fountain/"
+   }
+  },
+  {
+   "id": "way/561883768",
+   "lat": 41.876778,
+   "lon": -87.619294,
+   "kind": "amenity/toilets",
+   "name": "Buckingham North Comfort Station",
+   "tags": {
+    "name": "Buckingham North Comfort Station",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "way/149987562",
+   "lat": 41.87482,
+   "lon": -87.619246,
+   "kind": "amenity/toilets",
+   "name": "Buckingham South Comfort Station",
+   "tags": {
+    "name": "Buckingham South Comfort Station",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/14339939704",
+   "lat": 41.881863,
+   "lon": -87.631067,
+   "kind": "shop/cannabis",
+   "name": "Bud & Rita's",
+   "tags": {
+    "name": "Bud & Rita's",
+    "shop": "cannabis"
+   }
+  },
+  {
+   "id": "node/8796106182",
+   "lat": 41.88345,
+   "lon": -87.62481,
+   "kind": "shop/art",
+   "name": "Buddy",
+   "tags": {
+    "name": "Buddy",
+    "shop": "art",
+    "addr:street": "East Washington Street",
+    "addr:housenumber": "78",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "website": "https://hi-buddy.org/"
+   }
+  },
+  {
+   "id": "way/149372353",
+   "lat": 41.872963,
+   "lon": -87.626464,
+   "kind": "amenity/nightclub",
+   "name": "Buddy Guy's Legends",
+   "tags": {
+    "name": "Buddy Guy's Legends",
+    "amenity": "nightclub",
+    "addr:street": "South Wabash Avenue",
+    "addr:housenumber": "700",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1-312-427-1190",
+    "website": "https://buddyguy.com/"
+   }
+  },
+  {
+   "id": "node/4533817110",
+   "lat": 41.88225,
+   "lon": -87.63208,
+   "kind": "office/lawyer",
+   "name": "Budin Law Offices",
+   "tags": {
+    "name": "Budin Law Offices",
+    "office": "lawyer",
+    "addr:street": "North LaSalle Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "phone": "+1-312-377-0700",
+    "website": "https://www.budinlawoffices.com/"
+   }
+  },
+  {
+   "id": "node/13322988701",
+   "lat": 41.884142,
+   "lon": -87.640651,
+   "kind": "amenity/fast_food",
+   "name": "Buen Apetito",
+   "tags": {
+    "name": "Buen Apetito",
+    "amenity": "fast_food",
+    "addr:street": "North Clinton Street",
+    "addr:housenumber": "131",
+    "addr:postcode": "60661",
+    "addr:city": "Chicago",
+    "website": "https://frenchmarketchicago.com/vendor/buen-apetito/"
+   }
+  },
+  {
+   "id": "node/13348686961",
+   "lat": 41.889994,
+   "lon": -87.624433,
+   "kind": "shop/toys",
+   "name": "Build-A-Bear Workshop",
+   "tags": {
+    "name": "Build-A-Bear Workshop",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/11511535971",
+   "lat": 41.88445,
+   "lon": -87.624071,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "151",
+    "addr:postcode": "60601-7506",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Sa 06:00-17:00",
+    "phone": "+1 312-526-3064",
+    "website": "https://www.bk.com/store-locator/store/restaurant_12752"
+   }
+  },
+  {
+   "id": "node/1376828187",
+   "lat": 41.882398,
+   "lon": -87.626773,
+   "kind": "shop/department_store",
+   "name": "Burlington",
+   "tags": {
+    "name": "Burlington",
+    "shop": "department_store",
+    "addr:street": "North State Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "09:00-21:00",
+    "phone": "+1 312-629-1815",
+    "website": "https://stores.burlington.com/il/chicago/838"
+   }
+  },
+  {
+   "id": "node/11336634066",
+   "lat": 41.882908,
+   "lon": -87.631302,
+   "kind": "office/consulting",
+   "name": "Burnham Nationwide",
+   "tags": {
+    "name": "Burnham Nationwide",
+    "office": "consulting",
+    "addr:street": "West Washington Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1 312-407-7990",
+    "website": "https://www.burnhamnationwide.com/"
+   }
+  },
+  {
+   "id": "node/10925578875",
+   "lat": 41.881367,
+   "lon": -87.631897,
+   "kind": "amenity/fast_food",
+   "name": "Burrito Beach",
+   "tags": {
+    "name": "Burrito Beach",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/139013800",
+   "lat": 41.879629,
+   "lon": -87.6191,
+   "kind": "leisure/park",
+   "name": "Butler Field",
+   "tags": {
+    "name": "Butler Field",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/14291056414",
+   "lat": 41.879823,
+   "lon": -87.632842,
+   "kind": "office/lawyer",
+   "name": "Butler Weihmuller Katz Craig, LLP",
+   "tags": {
+    "name": "Butler Weihmuller Katz Craig, LLP",
+    "office": "lawyer",
+    "addr:street": "South LaSalle Street",
+    "addr:housenumber": "190",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+13124560900",
+    "website": "https://www.butler.legal/"
+   }
+  },
+  {
+   "id": "node/4828007222",
+   "lat": 41.881117,
+   "lon": -87.624665,
+   "kind": "shop/gift",
+   "name": "Bye Bye Chicago",
+   "tags": {
+    "name": "Bye Bye Chicago",
+    "shop": "gift",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "30",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/228971614",
+   "lat": 41.884736,
+   "lon": -87.624134,
+   "kind": "shop/clothes",
+   "name": "Bye Bye Chicago",
+   "tags": {
+    "name": "Bye Bye Chicago",
+    "shop": "clothes",
+    "addr:street": "North Michigan Avenue",
+    "addr:housenumber": "155",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/9332235762",
+   "lat": 41.88539,
+   "lon": -87.632947,
+   "kind": "amenity/bank",
+   "name": "Byline Bank",
+   "tags": {
+    "name": "Byline Bank",
+    "amenity": "bank",
+    "addr:street": "North LaSalle Street",
+    "addr:housenumber": "180",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "way/210671540",
+   "lat": 41.884118,
+   "lon": -87.633173,
+   "kind": "amenity/theatre",
+   "name": "Cadillac Palace Theatre",
+   "tags": {
+    "name": "Cadillac Palace Theatre",
+    "amenity": "theatre",
+    "addr:street": "West Randolph Street",
+    "addr:housenumber": "151",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "website": "https://www.broadwayinchicago.com/chicago-theater-guide/cadillac-palace-theatre-chicago/"
+   }
+  },
+  {
+   "id": "node/2361008453",
+   "lat": 41.886314,
+   "lon": -87.635621,
+   "kind": "amenity/restaurant",
+   "name": "Cafe 333",
+   "tags": {
+    "name": "Cafe 333",
+    "amenity": "restaurant",
+    "addr:street": "West Wacker Drive",
+    "addr:housenumber": "333",
+    "addr:postcode": "60606",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/6269525660",
+   "lat": 41.888846,
+   "lon": -87.630355,
+   "kind": "shop/coffee",
+   "name": "Cafe 353",
+   "tags": {
+    "name": "Cafe 353",
+    "shop": "coffee",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "353",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 07:30-14:00; Sa-Su off",
+    "phone": "+1-312-467-4477",
+    "website": "https://portal.353nclark.com/main.cfm?sid=amenities&pid=oamenities"
+   }
+  },
+  {
+   "id": "node/13272299832",
+   "lat": 41.873091,
+   "lon": -87.628963,
+   "kind": "amenity/cafe",
+   "name": "Cafe Deko",
+   "tags": {
+    "name": "Cafe Deko",
+    "amenity": "cafe",
+    "addr:street": "South Dearborn Street",
+    "addr:housenumber": "715",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/6269753786",
+   "lat": 41.879839,
+   "lon": -87.622138,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Moderno",
+   "tags": {
+    "name": "Cafe Moderno",
+    "amenity": "restaurant",
+    "addr:street": "South Michigan Avenue",
+    "addr:housenumber": "111",
+    "addr:postcode": "60603",
+    "addr:city": "Chicago",
+    "website": "https://www.cafe-moderno.com/"
+   }
+  },
+  {
+   "id": "node/14130231641",
+   "lat": 41.872634,
+   "lon": -87.633778,
+   "kind": "amenity/cafe",
+   "name": "Cafe Tabeeb",
+   "tags": {
+    "name": "Cafe Tabeeb",
+    "amenity": "cafe",
+    "addr:street": "South Wells Street",
+    "addr:housenumber": "712"
+   }
+  },
+  {
+   "id": "node/4463574018",
+   "lat": 41.875839,
+   "lon": -87.626423,
+   "kind": "amenity/cafe",
+   "name": "Cafecito",
+   "tags": {
+    "name": "Cafecito",
+    "amenity": "cafe",
+    "addr:street": "East Ida B. Wells Drive",
+    "addr:housenumber": "26",
+    "addr:postcode": "60605",
+    "addr:city": "Chicago",
+    "phone": "+1 312-922-2233",
+    "website": "https://iheartcafecito.com"
+   }
+  },
+  {
+   "id": "node/4567467091",
+   "lat": 41.882319,
+   "lon": -87.633654,
+   "kind": "amenity/cafe",
+   "name": "Cafecito",
+   "tags": {
+    "name": "Cafecito",
+    "amenity": "cafe",
+    "addr:street": "North Wells Street",
+    "addr:housenumber": "7",
+    "addr:postcode": "60602",
+    "addr:city": "Chicago",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-312-263-4750",
+    "website": "https://www.cafecitochicago.com/"
+   }
+  },
+  {
+   "id": "node/2819355828",
+   "lat": 41.885895,
+   "lon": -87.627708,
+   "kind": "amenity/cafe",
+   "name": "Caffè Café",
+   "tags": {
+    "name": "Caffè Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6270050495",
+   "lat": 41.885434,
+   "lon": -87.622594,
+   "kind": "shop/coffee",
+   "name": "Caffè RōM",
+   "tags": {
+    "name": "Caffè RōM",
+    "shop": "coffee",
+    "addr:street": "North Stetson Avenue",
+    "addr:housenumber": "180",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "phone": "+1-312-948-8888",
+    "website": "https://www.cafferom.com/"
+   }
+  },
+  {
+   "id": "node/6270068949",
+   "lat": 41.888808,
+   "lon": -87.631237,
+   "kind": "amenity/cafe",
+   "name": "Caffè Umbria",
+   "tags": {
+    "name": "Caffè Umbria",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "addr:street": "North Clark Street",
+    "addr:housenumber": "346",
+    "addr:postcode": "60654",
+    "addr:city": "Chicago",
+    "phone": "+1-312-877-5166",
+    "website": "https://caffeumbria.com/"
+   }
+  },
+  {
+   "id": "node/2708233534",
+   "lat": 41.892649,
+   "lon": -87.626436,
+   "kind": "amenity/restaurant",
+   "name": "California Pizza Kitchen",
+   "tags": {
+    "name": "California Pizza Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "East Ohio Street",
+    "addr:housenumber": "52",
+    "addr:postcode": "60611",
+    "addr:city": "Chicago",
+    "website": "https://www.cpk.com/"
+   }
+  },
+  {
+   "id": "way/1176482824",
+   "lat": 41.884676,
+   "lon": -87.628862,
+   "kind": "tourism/hotel",
+   "name": "Cambria Chicago Loop - Theatre District",
+   "tags": {
+    "name": "Cambria Chicago Loop - Theatre District",
+    "tourism": "hotel",
+    "addr:street": "West Randolph Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago"
+   }
+  },
+  {
+   "id": "node/12332594211",
+   "lat": 41.884641,
+   "lon": -87.629045,
+   "kind": "tourism/hotel",
+   "name": "Cambria Hotel Chicago Loop - Theatre District",
+   "tags": {
+    "name": "Cambria Hotel Chicago Loop - Theatre District",
+    "tourism": "hotel",
+    "addr:street": "West Randolph Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "60601",
+    "addr:city": "Chicago",
+    "website": "https://www.cambriachicagoloop.com/"
+   }
+  },
+  {
+   "id": "node/2359403018",
+   "lat": 41.879248,
+   "lon": -87.640007,
+   "kind": "amenity/bicycle_rental",
+   "name": "Canal St & Adams St",
+   "tags": {
+    "name": "Canal St & Adams St",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6302502056",
+   "lat": 41.878103,
+   "lon": -87.639962,
+   "kind": "amenity/bicycle_rental",
+   "name": "Canal St & Jackson Blvd",
+   "tags": {
+    "name": "Canal St & Jackson Blvd",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1280391350",
+   "lat": 41.882212,
+   "lon": -87.63989,
+   "kind": "amenity/bicycle_rental",
+   "name": "Canal St & Madison St",
+   "tags": {
+    "name": "Canal St & Madison St",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1280587697",
+   "lat": 41.881654,
+   "lon": -87.639572,
+   "kind": "amenity/bicycle_rental",
+   "name": "Canal St & Madison St",
+   "tags": {
+    "name": "Canal St & Madison St",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  }
+ ]
+}

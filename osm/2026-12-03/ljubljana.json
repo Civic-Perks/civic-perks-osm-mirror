@@ -1,0 +1,4207 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "ljubljana",
+ "point": {
+  "lat": 46.05139,
+  "lon": 14.50611
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:18:27.343Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:17:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/3854337919",
+   "lat": 46.050365,
+   "lon": 14.505308,
+   "kind": "amenity/bar",
+   "name": "...In En Pelin",
+   "tags": {
+    "name": "...In En Pelin",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3373024582",
+   "lat": 46.055795,
+   "lon": 14.508043,
+   "kind": "amenity/pub",
+   "name": "10ka, klub smeha",
+   "tags": {
+    "name": "10ka, klub smeha",
+    "amenity": "pub",
+    "addr:street": "Miklošičeva cesta",
+    "addr:housenumber": "28",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 40 665 576"
+   }
+  },
+  {
+   "id": "node/10047334030",
+   "lat": 46.051604,
+   "lon": 14.505401,
+   "kind": "shop/watches",
+   "name": "1991 Slowatch",
+   "tags": {
+    "name": "1991 Slowatch",
+    "shop": "watches",
+    "addr:street": "Prešernov trg",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/10047334051",
+   "lat": 46.052371,
+   "lon": 14.510018,
+   "kind": "shop/clothes",
+   "name": "2nd Chance",
+   "tags": {
+    "name": "2nd Chance",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 12:00-18:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/4982492188",
+   "lat": 46.051429,
+   "lon": 14.505501,
+   "kind": "shop/mobile_phone;telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "mobile_phone;telecommunication",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00",
+    "phone": "+386 40 929 301",
+    "website": "https://www.a1.si"
+   }
+  },
+  {
+   "id": "node/4534136691",
+   "lat": 46.056105,
+   "lon": 14.509216,
+   "kind": "amenity/bank",
+   "name": "Abanka",
+   "tags": {
+    "name": "Abanka",
+    "amenity": "bank",
+    "addr:street": "Pražakova ulica",
+    "website": "https://www.abanka.si/"
+   }
+  },
+  {
+   "id": "node/3373222500",
+   "lat": 46.05766,
+   "lon": 14.504695,
+   "kind": "office/estate_agent",
+   "name": "ABC nepremičnine - real estate agency",
+   "tags": {
+    "name": "ABC nepremičnine - real estate agency",
+    "office": "estate_agent",
+    "addr:street": "Tivolska cesta",
+    "addr:housenumber": "48",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 40 888 888",
+    "contact:phone": "+386 1 3 000 000",
+    "website": "http://www.abc.si"
+   }
+  },
+  {
+   "id": "node/313396571",
+   "lat": 46.050365,
+   "lon": 14.505939,
+   "kind": "amenity/restaurant",
+   "name": "Abcdarium",
+   "tags": {
+    "name": "Abcdarium",
+    "amenity": "restaurant",
+    "addr:street": "Ribji trg",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "phone": "014269514"
+   }
+  },
+  {
+   "id": "node/3773020696",
+   "lat": 46.052444,
+   "lon": 14.510946,
+   "kind": "amenity/restaurant",
+   "name": "Abi Falafel",
+   "tags": {
+    "name": "Abi Falafel",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "40",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-00:00; Su 10:00-22:00",
+    "phone": "+386 41 640166",
+    "website": "http://www.falafel.si"
+   }
+  },
+  {
+   "id": "node/2614559872",
+   "lat": 46.050592,
+   "lon": 14.491148,
+   "kind": "office/it",
+   "name": "Abraxas d.o.o.",
+   "tags": {
+    "name": "Abraxas d.o.o.",
+    "office": "it",
+    "addr:street": "Štrekljeva ulica",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 421 93 70",
+    "website": "https://www.abraxas.si/"
+   }
+  },
+  {
+   "id": "node/7091759883",
+   "lat": 46.050222,
+   "lon": 14.49975,
+   "kind": "office/government",
+   "name": "ACER",
+   "tags": {
+    "name": "ACER",
+    "office": "government",
+    "addr:street": "Trg republike",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 82053 400",
+    "website": "https://www.acer.europa.eu"
+   }
+  },
+  {
+   "id": "node/5698560222",
+   "lat": 46.05151,
+   "lon": 14.508807,
+   "kind": "tourism/artwork",
+   "name": "Adam in Eva",
+   "tags": {
+    "name": "Adam in Eva",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5154870365",
+   "lat": 46.057467,
+   "lon": 14.509797,
+   "kind": "amenity/atm",
+   "name": "Addiko",
+   "tags": {
+    "name": "Addiko",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4488748090",
+   "lat": 46.057448,
+   "lon": 14.509972,
+   "kind": "amenity/bank",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4083611382",
+   "lat": 46.048541,
+   "lon": 14.505862,
+   "kind": "tourism/hostel",
+   "name": "AdHoc hostel",
+   "tags": {
+    "name": "AdHoc hostel",
+    "tourism": "hostel",
+    "addr:street": "Cankarjevo nabrežje",
+    "addr:housenumber": "27",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 51 268288",
+    "website": "https://adhoc-hostel.com/"
+   }
+  },
+  {
+   "id": "node/9346758246",
+   "lat": 46.050815,
+   "lon": 14.503058,
+   "kind": "tourism/artwork",
+   "name": "Adolf Jenko",
+   "tags": {
+    "name": "Adolf Jenko",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3283001600",
+   "lat": 46.045847,
+   "lon": 14.507881,
+   "kind": "tourism/hotel",
+   "name": "Adora Hotel",
+   "tags": {
+    "name": "Adora Hotel",
+    "tourism": "hotel",
+    "addr:street": "Rožna ulica",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 820-57-240",
+    "website": "https://www.adorahotel.si"
+   }
+  },
+  {
+   "id": "node/11290802611",
+   "lat": 46.049746,
+   "lon": 14.502985,
+   "kind": "shop/beauty",
+   "name": "AFRODITA",
+   "tags": {
+    "name": "AFRODITA",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/8987386217",
+   "lat": 46.052464,
+   "lon": 14.505765,
+   "kind": "amenity/restaurant",
+   "name": "Aftr",
+   "tags": {
+    "name": "Aftr",
+    "amenity": "restaurant",
+    "addr:street": "Nazorjeva ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Sa 12:00-23:00; Su off",
+    "phone": "+38613081907",
+    "website": "https://aftr.si/"
+   }
+  },
+  {
+   "id": "way/177683931",
+   "lat": 46.051923,
+   "lon": 14.506919,
+   "kind": "amenity/university",
+   "name": "AGRFT - Akademija za gledališče, radio, film in televizijo",
+   "tags": {
+    "name": "AGRFT - Akademija za gledališče, radio, film in televizijo",
+    "amenity": "university",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.agrft.uni-lj.si/"
+   }
+  },
+  {
+   "id": "way/819639697",
+   "lat": 46.046155,
+   "lon": 14.498567,
+   "kind": "amenity/university",
+   "name": "AGRFT - Akademija za gledališče, radio, film in televizijo",
+   "tags": {
+    "name": "AGRFT - Akademija za gledališče, radio, film in televizijo",
+    "amenity": "university",
+    "addr:street": "Aškerčeva cesta",
+    "addr:housenumber": "5",
+    "addr:city": "Ljubljana",
+    "website": "https://www.agrft.uni-lj.si/"
+   }
+  },
+  {
+   "id": "node/9595583085",
+   "lat": 46.051889,
+   "lon": 14.505089,
+   "kind": "shop/jewelry",
+   "name": "Ahat",
+   "tags": {
+    "name": "Ahat",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/14129575418",
+   "lat": 46.057456,
+   "lon": 14.503635,
+   "kind": "shop/travel_agency",
+   "name": "Airpass",
+   "tags": {
+    "name": "Airpass",
+    "shop": "travel_agency",
+    "addr:street": "Vošnjakova ulica",
+    "addr:housenumber": "16",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "contact:phone": "+386 1 430 70 00",
+    "website": "https://www.airpass.eu/"
+   }
+  },
+  {
+   "id": "node/4352783032",
+   "lat": 46.057466,
+   "lon": 14.509429,
+   "kind": "amenity/fast_food",
+   "name": "AJDA",
+   "tags": {
+    "name": "AJDA",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9703357786",
+   "lat": 46.050846,
+   "lon": 14.503208,
+   "kind": "amenity/university",
+   "name": "Akademija za glasbo",
+   "tags": {
+    "name": "Akademija za glasbo",
+    "amenity": "university",
+    "addr:street": "Kongresni trg",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.ag.uni-lj.si/akademija-za-glasbo/kje-smo"
+   }
+  },
+  {
+   "id": "way/111584761",
+   "lat": 46.052483,
+   "lon": 14.504862,
+   "kind": "amenity/university",
+   "name": "Akademija za gledališče, radio, film in televizijo",
+   "tags": {
+    "name": "Akademija za gledališče, radio, film in televizijo",
+    "amenity": "university",
+    "addr:street": "Nazorjeva ulica",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "website": "https://www.agrft.uni-lj.si/"
+   }
+  },
+  {
+   "id": "way/1561462559",
+   "lat": 46.049863,
+   "lon": 14.496766,
+   "kind": "amenity/university",
+   "name": "Akademija za likovno umetnost in oblikovanje",
+   "tags": {
+    "name": "Akademija za likovno umetnost in oblikovanje",
+    "amenity": "university",
+    "website": "https://www.aluo.uni-lj.si/"
+   }
+  },
+  {
+   "id": "node/14208096624",
+   "lat": 46.047941,
+   "lon": 14.49201,
+   "kind": "amenity/university",
+   "name": "Akademija za likovno umetnost in oblikovanje - Tobačna",
+   "tags": {
+    "name": "Akademija za likovno umetnost in oblikovanje - Tobačna",
+    "amenity": "university",
+    "addr:street": "Tobačna ulica",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.aluo.uni-lj.si/"
+   }
+  },
+  {
+   "id": "way/974138244",
+   "lat": 46.056566,
+   "lon": 14.516126,
+   "kind": "leisure/pitch",
+   "name": "AKC Metelkova Basketball Court",
+   "tags": {
+    "name": "AKC Metelkova Basketball Court",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "node/5415875970",
+   "lat": 46.056225,
+   "lon": 14.506324,
+   "kind": "amenity/restaurant",
+   "name": "Al Yasmin",
+   "tags": {
+    "name": "Al Yasmin",
+    "amenity": "restaurant",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "56",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 10:00-22:00; Sa 11:00-22:00",
+    "phone": "+386 1 292 60 65",
+    "website": "https://alyasmin.si/"
+   }
+  },
+  {
+   "id": "node/1894287889",
+   "lat": 46.053224,
+   "lon": 14.50688,
+   "kind": "tourism/hostel",
+   "name": "Alibi hostel",
+   "tags": {
+    "name": "Alibi hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/1894578262",
+   "lat": 46.0545,
+   "lon": 14.507437,
+   "kind": "shop/clothes",
+   "name": "Alma ras",
+   "tags": {
+    "name": "Alma ras",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2470539872",
+   "lat": 46.05281,
+   "lon": 14.502206,
+   "kind": "shop/clothes",
+   "name": "Alto",
+   "tags": {
+    "name": "Alto",
+    "shop": "clothes",
+    "addr:street": "Beethovnova ulica",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "node/9777971517",
+   "lat": 46.047214,
+   "lon": 14.506493,
+   "kind": "amenity/restaurant",
+   "name": "Altrokè",
+   "tags": {
+    "name": "Altrokè",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14129575422",
+   "lat": 46.05611,
+   "lon": 14.505676,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Republike Koreje",
+   "tags": {
+    "name": "Ambasada Republike Koreje",
+    "office": "diplomatic",
+    "contact:phone": "+386 1 432 2120",
+    "website": "https://si.mofa.go.kr/"
+   }
+  },
+  {
+   "id": "node/13983271463",
+   "lat": 46.050034,
+   "lon": 14.518624,
+   "kind": "amenity/car_sharing",
+   "name": "Ambrožev trg",
+   "tags": {
+    "name": "Ambrožev trg",
+    "amenity": "car_sharing",
+    "opening_hours": "24/7",
+    "website": "https://avant2go.si/"
+   }
+  },
+  {
+   "id": "way/186332655",
+   "lat": 46.049898,
+   "lon": 14.517666,
+   "kind": "leisure/park",
+   "name": "Ambrožev trg",
+   "tags": {
+    "name": "Ambrožev trg",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4441882308",
+   "lat": 46.044074,
+   "lon": 14.508366,
+   "kind": "amenity/hospital",
+   "name": "Ambulanta Kus",
+   "tags": {
+    "name": "Ambulanta Kus",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Prijateljeva ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/14142963319",
+   "lat": 46.049006,
+   "lon": 14.516509,
+   "kind": "amenity/theatre",
+   "name": "Amfiteater",
+   "tags": {
+    "name": "Amfiteater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/3811079170",
+   "lat": 46.053653,
+   "lon": 14.509397,
+   "kind": "tourism/hostel",
+   "name": "Ana Hostel",
+   "tags": {
+    "name": "Ana Hostel",
+    "tourism": "hostel",
+    "addr:street": "Komenskega ulica",
+    "addr:housenumber": "10",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "09:00-23:00",
+    "contact:phone": "+386 1 2927997",
+    "contact:website": "http://www.ana-hostel.com/"
+   }
+  },
+  {
+   "id": "node/14279887891",
+   "lat": 46.053104,
+   "lon": 14.503098,
+   "kind": "shop/massage",
+   "name": "Ann Thai Massage",
+   "tags": {
+    "name": "Ann Thai Massage",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "node/9992519857",
+   "lat": 46.045457,
+   "lon": 14.505103,
+   "kind": "shop/outdoor",
+   "name": "Annapurna",
+   "tags": {
+    "name": "Annapurna",
+    "shop": "outdoor",
+    "addr:street": "Krakovski nasip",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00",
+    "phone": "+38614263428",
+    "website": "https://annapurna.si/"
+   }
+  },
+  {
+   "id": "node/11731555869",
+   "lat": 46.055606,
+   "lon": 14.509322,
+   "kind": "shop/clothes",
+   "name": "Anselma",
+   "tags": {
+    "name": "Anselma",
+    "shop": "clothes",
+    "addr:street": "Kolodvorska ulica",
+    "addr:housenumber": "6",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu-Fr 10:00-18:00",
+    "phone": "+386 41 249 321",
+    "website": "https://www.anselma.si/"
+   }
+  },
+  {
+   "id": "node/4982510156",
+   "lat": 46.04735,
+   "lon": 14.506437,
+   "kind": "amenity/restaurant",
+   "name": "Antico",
+   "tags": {
+    "name": "Antico",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4982502664",
+   "lat": 46.047368,
+   "lon": 14.506035,
+   "kind": "shop/antiques",
+   "name": "Antikvariat",
+   "tags": {
+    "name": "Antikvariat",
+    "shop": "antiques",
+    "addr:street": "Gallusovo nabrežje",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/4982535776",
+   "lat": 46.047357,
+   "lon": 14.506303,
+   "kind": "shop/books",
+   "name": "Antikvariat Cunjak",
+   "tags": {
+    "name": "Antikvariat Cunjak",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/3654407431",
+   "lat": 46.048021,
+   "lon": 14.504214,
+   "kind": "tourism/hotel",
+   "name": "Antiq Palace Hotel & Spa",
+   "tags": {
+    "name": "Antiq Palace Hotel & Spa",
+    "tourism": "hotel",
+    "addr:street": "Gosposka ulica",
+    "addr:housenumber": "10",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "24/7",
+    "contact:phone": "+386 8 3896700",
+    "website": "https://antiqpalace.com/"
+   }
+  },
+  {
+   "id": "node/8398403255",
+   "lat": 46.046211,
+   "lon": 14.502655,
+   "kind": "tourism/artwork",
+   "name": "Anton Aškerc",
+   "tags": {
+    "name": "Anton Aškerc",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7761801435",
+   "lat": 46.049361,
+   "lon": 14.504415,
+   "kind": "tourism/artwork",
+   "name": "Anton Kuhelj",
+   "tags": {
+    "name": "Anton Kuhelj",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7802206452",
+   "lat": 46.052758,
+   "lon": 14.500993,
+   "kind": "tourism/artwork",
+   "name": "Anton Verovšek",
+   "tags": {
+    "name": "Anton Verovšek",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/177683945",
+   "lat": 46.052717,
+   "lon": 14.508664,
+   "kind": "tourism/motel",
+   "name": "Aparthotel Cross Street 4",
+   "tags": {
+    "name": "Aparthotel Cross Street 4",
+    "tourism": "motel",
+    "addr:street": "Prečna ulica",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/13927161704",
+   "lat": 46.04499,
+   "lon": 14.501335,
+   "kind": "tourism/apartment",
+   "name": "Apartmaji Vila Jakopič",
+   "tags": {
+    "name": "Apartmaji Vila Jakopič",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/3372981089",
+   "lat": 46.056929,
+   "lon": 14.512808,
+   "kind": "tourism/apartment",
+   "name": "Apartment MAM",
+   "tags": {
+    "name": "Apartment MAM",
+    "tourism": "apartment",
+    "addr:street": "Kotnikova ulica",
+    "addr:housenumber": "33",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 31 823 514",
+    "website": "https://www.apartmentsljubljana.com/"
+   }
+  },
+  {
+   "id": "node/4254488389",
+   "lat": 46.049791,
+   "lon": 14.51627,
+   "kind": "amenity/cafe",
+   "name": "APERITIVO",
+   "tags": {
+    "name": "APERITIVO",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7448508686",
+   "lat": 46.053031,
+   "lon": 14.512629,
+   "kind": "shop/honey",
+   "name": "Apiteka Karnika",
+   "tags": {
+    "name": "Apiteka Karnika",
+    "shop": "honey",
+    "addr:street": "Komenskega ulica",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "way/187058688",
+   "lat": 46.048069,
+   "lon": 14.514294,
+   "kind": "office/diplomatic",
+   "name": "Apostolska nunciatura",
+   "tags": {
+    "name": "Apostolska nunciatura",
+    "office": "diplomatic",
+    "addr:street": "Ulica Janeza Pavla II",
+    "addr:housenumber": "21",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/12105187763",
+   "lat": 46.04316,
+   "lon": 14.503261,
+   "kind": "amenity/bar",
+   "name": "Apotheka",
+   "tags": {
+    "name": "Apotheka",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 08:00-01:00"
+   }
+  },
+  {
+   "id": "node/11300086109",
+   "lat": 46.045983,
+   "lon": 14.508051,
+   "kind": "tourism/hotel",
+   "name": "April1550 hotel",
+   "tags": {
+    "name": "April1550 hotel",
+    "tourism": "hotel",
+    "addr:street": "Rožna ulica",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/2964630137",
+   "lat": 46.050887,
+   "lon": 14.511381,
+   "kind": "amenity/cafe",
+   "name": "AREST bar",
+   "tags": {
+    "name": "AREST bar",
+    "amenity": "cafe",
+    "addr:street": "Kapiteljska ulica",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 07:00-24:00",
+    "website": "http://www.facebook.com/pages/Arest-Club-Ljubljana/240095312816167"
+   }
+  },
+  {
+   "id": "node/249335836",
+   "lat": 46.045009,
+   "lon": 14.506724,
+   "kind": "amenity/pub",
+   "name": "Arhiv",
+   "tags": {
+    "name": "Arhiv",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/186923168",
+   "lat": 46.048273,
+   "lon": 14.520708,
+   "kind": "office/government",
+   "name": "Arhiv Republike Slovenije",
+   "tags": {
+    "name": "Arhiv Republike Slovenije",
+    "office": "government",
+    "addr:street": "Poljanska cesta",
+    "addr:housenumber": "40",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/4239221690",
+   "lat": 46.050317,
+   "lon": 14.506209,
+   "kind": "amenity/restaurant",
+   "name": "Aroma",
+   "tags": {
+    "name": "Aroma",
+    "amenity": "restaurant",
+    "addr:street": "Ribji trg",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Su 08:30-00:00",
+    "phone": "+38641777772",
+    "website": "http://www.aroma-restaurant.si"
+   }
+  },
+  {
+   "id": "node/4982535775",
+   "lat": 46.047431,
+   "lon": 14.506274,
+   "kind": "shop/bag",
+   "name": "ARS",
+   "tags": {
+    "name": "ARS",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/13722099747",
+   "lat": 46.055147,
+   "lon": 14.503177,
+   "kind": "shop/travel_agency",
+   "name": "Ars longa",
+   "tags": {
+    "name": "Ars longa",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "website": "https://www.arslonga.si/"
+   }
+  },
+  {
+   "id": "node/10132615298",
+   "lat": 46.047241,
+   "lon": 14.502177,
+   "kind": "shop/craft",
+   "name": "Art",
+   "tags": {
+    "name": "Art",
+    "shop": "craft",
+    "opening_hours": "Mo-Fr 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/10168456799",
+   "lat": 46.04817,
+   "lon": 14.50239,
+   "kind": "tourism/hotel",
+   "name": "Art Hotel Ljubljana",
+   "tags": {
+    "name": "Art Hotel Ljubljana",
+    "tourism": "hotel",
+    "addr:street": "Soteska",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://art.ljubljana-hotel.com/en/"
+   }
+  },
+  {
+   "id": "node/12194332897",
+   "lat": 46.044222,
+   "lon": 14.511148,
+   "kind": "amenity/arts_centre",
+   "name": "Art Postaja - Likovni tečaji",
+   "tags": {
+    "name": "Art Postaja - Likovni tečaji",
+    "amenity": "arts_centre",
+    "addr:street": "Karlovška cesta",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/13828896924",
+   "lat": 46.055535,
+   "lon": 14.513478,
+   "kind": "amenity/fast_food",
+   "name": "Aslan Grillhaus",
+   "tags": {
+    "name": "Aslan Grillhaus",
+    "amenity": "fast_food",
+    "addr:street": "Kotnikova ulica",
+    "addr:housenumber": "12",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 09:00-18:00; Su OFF"
+   }
+  },
+  {
+   "id": "node/9997009117",
+   "lat": 46.056479,
+   "lon": 14.519207,
+   "kind": "tourism/hotel",
+   "name": "Asteria",
+   "tags": {
+    "name": "Asteria",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/11330967369",
+   "lat": 46.056577,
+   "lon": 14.503144,
+   "kind": "tourism/hotel",
+   "name": "Atelier hotel",
+   "tags": {
+    "name": "Atelier hotel",
+    "tourism": "hotel",
+    "addr:street": "Vošnjakova ulica",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/11235867306",
+   "lat": 46.046962,
+   "lon": 14.506082,
+   "kind": "tourism/gallery",
+   "name": "Atelje Galerija",
+   "tags": {
+    "name": "Atelje Galerija",
+    "tourism": "gallery",
+    "phone": "+3861 421 34 50",
+    "website": "https://www.ateljegalerija.si/"
+   }
+  },
+  {
+   "id": "node/12290632403",
+   "lat": 46.050743,
+   "lon": 14.511452,
+   "kind": "shop/piercing",
+   "name": "Aurum by Miss Enea",
+   "tags": {
+    "name": "Aurum by Miss Enea",
+    "shop": "piercing"
+   }
+  },
+  {
+   "id": "node/6022738017",
+   "lat": 46.049375,
+   "lon": 14.506559,
+   "kind": "shop/gift",
+   "name": "Autogram",
+   "tags": {
+    "name": "Autogram",
+    "shop": "gift",
+    "addr:street": "Mestni trg",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-20:00",
+    "website": "https://www.smileconceptstore.si/"
+   }
+  },
+  {
+   "id": "node/3370008484",
+   "lat": 46.055788,
+   "lon": 14.507155,
+   "kind": "amenity/car_rental",
+   "name": "Avant Car - Car Rental Slovenia",
+   "tags": {
+    "name": "Avant Car - Car Rental Slovenia",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "way/1515554779",
+   "lat": 46.055553,
+   "lon": 14.50703,
+   "kind": "amenity/car_sharing",
+   "name": "Avant car - Trdinova",
+   "tags": {
+    "name": "Avant car - Trdinova",
+    "amenity": "car_sharing",
+    "website": "https://avant2go.com/"
+   }
+  },
+  {
+   "id": "node/10974528943",
+   "lat": 46.059904,
+   "lon": 14.504931,
+   "kind": "amenity/car_sharing",
+   "name": "Avant2Go Likozarjeva ulica - Bežigrad",
+   "tags": {
+    "name": "Avant2Go Likozarjeva ulica - Bežigrad",
+    "amenity": "car_sharing",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/10718597673",
+   "lat": 46.047584,
+   "lon": 14.500089,
+   "kind": "shop/travel_agency",
+   "name": "Avioborza",
+   "tags": {
+    "name": "Avioborza",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/9394321618",
+   "lat": 46.053379,
+   "lon": 14.506132,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "way/1552065474",
+   "lat": 46.058031,
+   "lon": 14.514688,
+   "kind": "amenity/bus_station",
+   "name": "Avtobusna postaja Ljubljana",
+   "tags": {
+    "name": "Avtobusna postaja Ljubljana",
+    "amenity": "bus_station",
+    "website": "https://www.ap-ljubljana.si/"
+   }
+  },
+  {
+   "id": "node/3194040430",
+   "lat": 46.057113,
+   "lon": 14.518534,
+   "kind": "amenity/car_wash",
+   "name": "Avtopralnica Zvezda",
+   "tags": {
+    "name": "Avtopralnica Zvezda",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/13064960503",
+   "lat": 46.04784,
+   "lon": 14.505989,
+   "kind": "shop/gift",
+   "name": "Aya",
+   "tags": {
+    "name": "Aya",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/9709966016",
+   "lat": 46.050558,
+   "lon": 14.504471,
+   "kind": "amenity/restaurant",
+   "name": "Azijska restavracija Han",
+   "tags": {
+    "name": "Azijska restavracija Han",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4982504685",
+   "lat": 46.047662,
+   "lon": 14.504538,
+   "kind": "shop/books",
+   "name": "Azil",
+   "tags": {
+    "name": "Azil",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/161736859",
+   "lat": 46.053563,
+   "lon": 14.514808,
+   "kind": "tourism/hotel",
+   "name": "B&B Hotel Park",
+   "tags": {
+    "name": "B&B Hotel Park",
+    "tourism": "hotel",
+    "addr:street": "Tabor",
+    "addr:housenumber": "9",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.hotel-bb.com/en/hotel/ljubljana-park"
+   }
+  },
+  {
+   "id": "node/4271395290",
+   "lat": 46.055621,
+   "lon": 14.503697,
+   "kind": "tourism/guest_house",
+   "name": "B&B Slamič",
+   "tags": {
+    "name": "B&B Slamič",
+    "tourism": "guest_house",
+    "addr:street": "Kersnikova ulica",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "phone": "+386 (0)1 433 82 33",
+    "website": "https://www.slamic.si/"
+   }
+  },
+  {
+   "id": "node/10047323796",
+   "lat": 46.053491,
+   "lon": 14.506991,
+   "kind": "amenity/fast_food",
+   "name": "Babu's",
+   "tags": {
+    "name": "Babu's",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 11:00-02:00, Sa,Su 17:00-02:00"
+   }
+  },
+  {
+   "id": "node/13402672259",
+   "lat": 46.048501,
+   "lon": 14.501864,
+   "kind": "shop/food",
+   "name": "Babu's Asian Market",
+   "tags": {
+    "name": "Babu's Asian Market",
+    "shop": "food"
+   }
+  },
+  {
+   "id": "node/10047334038",
+   "lat": 46.050766,
+   "lon": 14.505394,
+   "kind": "shop/bag",
+   "name": "Bag's",
+   "tags": {
+    "name": "Bag's",
+    "shop": "bag",
+    "addr:street": "Wolfova ulica",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Fr 09:30-13:00,14:30-19:00; Sa 09:30-13:00"
+   }
+  },
+  {
+   "id": "node/13949937902",
+   "lat": 46.052627,
+   "lon": 14.504945,
+   "kind": "amenity/fast_food",
+   "name": "Bagel Embassy",
+   "tags": {
+    "name": "Bagel Embassy",
+    "amenity": "fast_food",
+    "addr:street": "Nazorjeva ulica",
+    "addr:housenumber": "6",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-16:00",
+    "phone": "+386 68 678 670",
+    "website": "https://bagelembassy.com/"
+   }
+  },
+  {
+   "id": "node/9595434404",
+   "lat": 46.051515,
+   "lon": 14.502807,
+   "kind": "shop/bag",
+   "name": "Bags&More",
+   "tags": {
+    "name": "Bags&More",
+    "shop": "bag",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-15:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/6137393458",
+   "lat": 46.054453,
+   "lon": 14.493883,
+   "kind": "tourism/artwork",
+   "name": "Balet",
+   "tags": {
+    "name": "Balet",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/261039443",
+   "lat": 46.050168,
+   "lon": 14.505891,
+   "kind": "amenity/restaurant",
+   "name": "Balthazar",
+   "tags": {
+    "name": "Balthazar",
+    "amenity": "restaurant",
+    "addr:street": "Cankarjevo nabrežje",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Su 09:00-00:00",
+    "phone": "+386 590 13939",
+    "website": "https://m.enjoi.si/balthazar"
+   }
+  },
+  {
+   "id": "node/10047334047",
+   "lat": 46.05251,
+   "lon": 14.509106,
+   "kind": "amenity/restaurant",
+   "name": "Bamboo",
+   "tags": {
+    "name": "Bamboo",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "23"
+   }
+  },
+  {
+   "id": "node/4982505786",
+   "lat": 46.047362,
+   "lon": 14.50515,
+   "kind": "shop/hifi",
+   "name": "Bang & Olufsen",
+   "tags": {
+    "name": "Bang & Olufsen",
+    "shop": "hifi",
+    "addr:street": "Breg",
+    "addr:housenumber": "6",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/9016034005",
+   "lat": 46.054783,
+   "lon": 14.508736,
+   "kind": "amenity/pub",
+   "name": "Bangladeš",
+   "tags": {
+    "name": "Bangladeš",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13374294493",
+   "lat": 46.052832,
+   "lon": 14.503528,
+   "kind": "amenity/bank",
+   "name": "Banka Slovenije",
+   "tags": {
+    "name": "Banka Slovenije",
+    "amenity": "bank",
+    "website": "https://www.bsi.si"
+   }
+  },
+  {
+   "id": "node/8930335617",
+   "lat": 46.051411,
+   "lon": 14.508324,
+   "kind": "amenity/bar",
+   "name": "Bar \"Shakira\"",
+   "tags": {
+    "name": "Bar \"Shakira\"",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3272441100",
+   "lat": 46.046195,
+   "lon": 14.518845,
+   "kind": "amenity/bar",
+   "name": "BAR Calipso No2",
+   "tags": {
+    "name": "BAR Calipso No2",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2564295074",
+   "lat": 46.046468,
+   "lon": 14.50654,
+   "kind": "amenity/pub",
+   "name": "Bar Levstik",
+   "tags": {
+    "name": "Bar Levstik",
+    "amenity": "pub",
+    "addr:street": "Levstikov trg",
+    "addr:housenumber": "9",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/10001265524",
+   "lat": 46.05006,
+   "lon": 14.504895,
+   "kind": "amenity/cafe",
+   "name": "Bar Platana",
+   "tags": {
+    "name": "Bar Platana",
+    "amenity": "cafe",
+    "addr:street": "Kongresni trg",
+    "addr:housenumber": "7a",
+    "contact:phone": "+386 1 251 35 97"
+   }
+  },
+  {
+   "id": "node/9777971317",
+   "lat": 46.053118,
+   "lon": 14.504068,
+   "kind": "amenity/cafe",
+   "name": "Barbarella Juicebar",
+   "tags": {
+    "name": "Barbarella Juicebar",
+    "amenity": "cafe",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "38",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/10727647711",
+   "lat": 46.047258,
+   "lon": 14.505168,
+   "kind": "amenity/restaurant",
+   "name": "Barra",
+   "tags": {
+    "name": "Barra",
+    "amenity": "restaurant",
+    "addr:street": "Breg",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu-Su 11:30-22:30",
+    "phone": "+386 64 199 466",
+    "website": "https://www.barra.si"
+   }
+  },
+  {
+   "id": "node/13437494237",
+   "lat": 46.056638,
+   "lon": 14.505251,
+   "kind": "amenity/restaurant",
+   "name": "BASA",
+   "tags": {
+    "name": "BASA",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5324382521",
+   "lat": 46.052281,
+   "lon": 14.512495,
+   "kind": "amenity/restaurant",
+   "name": "Baščaršija",
+   "tags": {
+    "name": "Baščaršija",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "52",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 11:00-23:00; Su 11:00-22:00",
+    "website": "https://www.bascarsija.si/ljubljanatrubarjeva-slo"
+   }
+  },
+  {
+   "id": "node/4307940123",
+   "lat": 46.052116,
+   "lon": 14.508049,
+   "kind": "shop/cannabis",
+   "name": "Bazaar",
+   "tags": {
+    "name": "Bazaar",
+    "shop": "cannabis",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo,Tu 10:30-18:00; Sa 09:00-14:00",
+    "phone": "+38641294044"
+   }
+  },
+  {
+   "id": "node/4982504684",
+   "lat": 46.047303,
+   "lon": 14.502591,
+   "kind": "amenity/bar",
+   "name": "Bazilika",
+   "tags": {
+    "name": "Bazilika",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3225457854",
+   "lat": 46.054632,
+   "lon": 14.507441,
+   "kind": "amenity/cafe",
+   "name": "Bazilika Café",
+   "tags": {
+    "name": "Bazilika Café",
+    "amenity": "cafe",
+    "addr:street": "Miklošičeva cesta",
+    "addr:housenumber": "22",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "phone": "+386 31 261 785",
+    "website": "http://bazilika.si/cafe"
+   }
+  },
+  {
+   "id": "node/10718561959",
+   "lat": 46.050209,
+   "lon": 14.49881,
+   "kind": "amenity/bar",
+   "name": "Bazilika Idealist",
+   "tags": {
+    "name": "Bazilika Idealist",
+    "amenity": "bar",
+    "addr:street": "Prešernova cesta",
+    "addr:housenumber": "10",
+    "website": "http://www.bazilika.si/idealist"
+   }
+  },
+  {
+   "id": "node/13270058925",
+   "lat": 46.055673,
+   "lon": 14.504918,
+   "kind": "amenity/cafe",
+   "name": "BBIGE & Co",
+   "tags": {
+    "name": "BBIGE & Co",
+    "amenity": "cafe",
+    "shop": "pastry",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-21:00"
+   }
+  },
+  {
+   "id": "node/7471895021",
+   "lat": 46.061276,
+   "lon": 14.502373,
+   "kind": "amenity/restaurant",
+   "name": "Behar",
+   "tags": {
+    "name": "Behar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3194128725",
+   "lat": 46.056932,
+   "lon": 14.510512,
+   "kind": "amenity/restaurant",
+   "name": "Beli Labod",
+   "tags": {
+    "name": "Beli Labod",
+    "amenity": "restaurant",
+    "addr:street": "Kolodvorska ulica",
+    "addr:housenumber": "20",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa,Su 11:00-23:00",
+    "phone": "+386 40 353 567",
+    "website": "https://www.belilabod.com/"
+   }
+  },
+  {
+   "id": "node/29895618",
+   "lat": 46.052564,
+   "lon": 14.503834,
+   "kind": "amenity/bar",
+   "name": "Best Western Premier Hotel Slon",
+   "tags": {
+    "name": "Best Western Premier Hotel Slon",
+    "amenity": "bar",
+    "tourism": "hotel",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "34",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "24/7",
+    "contact:phone": "+386 1 4701100",
+    "website": "http://www.hotelslon.com"
+   }
+  },
+  {
+   "id": "node/1322698421",
+   "lat": 46.049853,
+   "lon": 14.516225,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Ambrožev trg",
+   "tags": {
+    "name": "Bicikelj - Ambrožev trg",
+    "amenity": "bicycle_rental",
+    "addr:street": "Poljanska cesta",
+    "addr:housenumber": "20 c",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "way/1133332513",
+   "lat": 46.052534,
+   "lon": 14.502856,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Cankarjeva",
+   "tags": {
+    "name": "Bicikelj - Cankarjeva",
+    "amenity": "bicycle_rental",
+    "addr:street": "Cankarjeva cesta",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1120198936",
+   "lat": 46.056694,
+   "lon": 14.505367,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Dvorakova",
+   "tags": {
+    "name": "Bicikelj - Dvorakova",
+    "amenity": "bicycle_rental",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "55c",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "node/1292047961",
+   "lat": 46.045741,
+   "lon": 14.506197,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Grudnovo nabrežje",
+   "tags": {
+    "name": "Bicikelj - Grudnovo nabrežje",
+    "amenity": "bicycle_rental",
+    "addr:street": "Grudnovo nabrežje",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1120431571",
+   "lat": 46.05317,
+   "lon": 14.513582,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Ilirska ulica",
+   "tags": {
+    "name": "Bicikelj - Ilirska ulica",
+    "amenity": "bicycle_rental",
+    "addr:street": "Ilirska ulica",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "relation/17259039",
+   "lat": 46.050422,
+   "lon": 14.504454,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Kongresni trg",
+   "tags": {
+    "name": "Bicikelj - Kongresni trg",
+    "amenity": "bicycle_rental",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1180984141",
+   "lat": 46.057595,
+   "lon": 14.51464,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Masarykova cesta",
+   "tags": {
+    "name": "Bicikelj - Masarykova cesta",
+    "amenity": "bicycle_rental",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1097114194",
+   "lat": 46.054141,
+   "lon": 14.507072,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Miklošičeva",
+   "tags": {
+    "name": "Bicikelj - Miklošičeva",
+    "amenity": "bicycle_rental",
+    "addr:street": "Miklošičeva cesta",
+    "addr:housenumber": "20",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1261934285",
+   "lat": 46.051031,
+   "lon": 14.507256,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Pogačarjev trg",
+   "tags": {
+    "name": "Bicikelj - Pogačarjev trg",
+    "amenity": "bicycle_rental",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1121513848",
+   "lat": 46.051372,
+   "lon": 14.506731,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Prešernov trg",
+   "tags": {
+    "name": "Bicikelj - Prešernov trg",
+    "amenity": "bicycle_rental",
+    "addr:street": "Prešernov trg",
+    "addr:housenumber": "6",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "node/12604001223",
+   "lat": 46.044906,
+   "lon": 14.518435,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Roška - Streliška",
+   "tags": {
+    "name": "Bicikelj - Roška - Streliška",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/2365885077",
+   "lat": 46.051398,
+   "lon": 14.49271,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Rožna dolina - Škrabčeva ulica",
+   "tags": {
+    "name": "Bicikelj - Rožna dolina - Škrabčeva ulica",
+    "amenity": "bicycle_rental",
+    "addr:street": "Škrabčeva ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "way/1128570761",
+   "lat": 46.059436,
+   "lon": 14.498258,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Tivoli",
+   "tags": {
+    "name": "Bicikelj - Tivoli",
+    "amenity": "bicycle_rental",
+    "addr:street": "Celovška cesta",
+    "addr:housenumber": "26",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "node/1296214498",
+   "lat": 46.04754,
+   "lon": 14.49576,
+   "kind": "amenity/bicycle_rental",
+   "name": "BicikeLJ - Trg MDB",
+   "tags": {
+    "name": "BicikeLJ - Trg MDB",
+    "amenity": "bicycle_rental",
+    "addr:street": "Trg mladinskih delovnih brigad",
+    "addr:housenumber": "9",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "relation/16116200",
+   "lat": 46.057323,
+   "lon": 14.510259,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Trg OF",
+   "tags": {
+    "name": "Bicikelj - Trg OF",
+    "amenity": "bicycle_rental",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1526187306",
+   "lat": 46.059992,
+   "lon": 14.512914,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Vilharjeva cesta",
+   "tags": {
+    "name": "Bicikelj - Vilharjeva cesta",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/1296214500",
+   "lat": 46.04635,
+   "lon": 14.501327,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj - Zoisova",
+   "tags": {
+    "name": "Bicikelj - Zoisova",
+    "amenity": "bicycle_rental",
+    "addr:street": "Zoisova cesta",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "node/1296214496",
+   "lat": 46.04679,
+   "lon": 14.505262,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj – Breg",
+   "tags": {
+    "name": "Bicikelj – Breg",
+    "amenity": "bicycle_rental",
+    "addr:street": "Breg",
+    "addr:housenumber": "20",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "way/1097109905",
+   "lat": 46.052648,
+   "lon": 14.519288,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bicikelj – Šentpeter",
+   "tags": {
+    "name": "Bicikelj – Šentpeter",
+    "amenity": "bicycle_rental",
+    "addr:street": "Zaloška cesta",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.bicikelj.si"
+   }
+  },
+  {
+   "id": "node/10132615297",
+   "lat": 46.04723,
+   "lon": 14.502275,
+   "kind": "amenity/fast_food",
+   "name": "Bife",
+   "tags": {
+    "name": "Bife",
+    "amenity": "fast_food",
+    "addr:street": "Rimska cesta",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/11609793171",
+   "lat": 46.054843,
+   "lon": 14.508756,
+   "kind": "amenity/restaurant",
+   "name": "Bife",
+   "tags": {
+    "name": "Bife",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9055978331",
+   "lat": 46.055958,
+   "lon": 14.505679,
+   "kind": "tourism/artwork",
+   "name": "Bik",
+   "tags": {
+    "name": "Bik",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11073168069",
+   "lat": 46.056506,
+   "lon": 14.505807,
+   "kind": "amenity/bar",
+   "name": "Biljardna hiša Ljubljana",
+   "tags": {
+    "name": "Biljardna hiša Ljubljana",
+    "amenity": "bar",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "58",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/13722099755",
+   "lat": 46.052988,
+   "lon": 14.503588,
+   "kind": "shop/yes",
+   "name": "Biodesign",
+   "tags": {
+    "name": "Biodesign",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/12435621761",
+   "lat": 46.053822,
+   "lon": 14.507511,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Country club",
+   "tags": {
+    "name": "Bistro Country club",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7105241384",
+   "lat": 46.052507,
+   "lon": 14.504865,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Maha",
+   "tags": {
+    "name": "Bistro Maha",
+    "amenity": "restaurant",
+    "addr:street": "Nazorjeva ulica",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Th 11:30-16:00; Fr 11:30-15:00",
+    "phone": "+386 31 884844",
+    "website": "https://bistromaha.si"
+   }
+  },
+  {
+   "id": "node/6237955731",
+   "lat": 46.05521,
+   "lon": 14.492067,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Švicarija",
+   "tags": {
+    "name": "Bistro Švicarija",
+    "amenity": "restaurant",
+    "addr:street": "Pod turnom",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "phone": "+386 51 350750",
+    "website": "https://www.bistro-svicarija.si/"
+   }
+  },
+  {
+   "id": "node/9228565582",
+   "lat": 46.053371,
+   "lon": 14.508216,
+   "kind": "tourism/apartment",
+   "name": "BIT apartments",
+   "tags": {
+    "name": "BIT apartments",
+    "tourism": "apartment",
+    "addr:street": "Mala ulica",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.booking.com/hotel/si/bit-apartments.html"
+   }
+  },
+  {
+   "id": "node/11387715513",
+   "lat": 46.056219,
+   "lon": 14.506402,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM - Shitcoins.club",
+   "tags": {
+    "name": "Bitcoin ATM - Shitcoins.club",
+    "amenity": "atm",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "56",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "24/7",
+    "phone": "+48 667 818 257",
+    "website": "https://shitcoins.club/lokacije-bitomata/bitcoin-atm-ljubljana"
+   }
+  },
+  {
+   "id": "node/11954365855",
+   "lat": 46.053845,
+   "lon": 14.512384,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM - Shitcoins.club",
+   "tags": {
+    "name": "Bitcoin ATM - Shitcoins.club",
+    "amenity": "atm",
+    "addr:street": "Kotnikova ulica",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 07:00-15:00",
+    "phone": "+48 66 781 8257",
+    "website": "https://shitcoins.club/lokacije-bitomata/Bitcoin-Bankomat-ljubljana-kotnikova"
+   }
+  },
+  {
+   "id": "node/5237837726",
+   "lat": 46.051906,
+   "lon": 14.504995,
+   "kind": "amenity/fast_food",
+   "name": "Bite Me",
+   "tags": {
+    "name": "Bite Me",
+    "amenity": "fast_food",
+    "addr:street": "Čopova ulica",
+    "addr:housenumber": "12",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 40 653 362"
+   }
+  },
+  {
+   "id": "node/13036922663",
+   "lat": 46.056271,
+   "lon": 14.517193,
+   "kind": "amenity/bar",
+   "name": "Bizzarnica pri Mariči",
+   "tags": {
+    "name": "Bizzarnica pri Mariči",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/1092518452",
+   "lat": 46.048523,
+   "lon": 14.509279,
+   "kind": "shop/ticket",
+   "name": "Blagajna",
+   "tags": {
+    "name": "Blagajna",
+    "shop": "ticket",
+    "tourism": "information",
+    "opening_hours": "Oct-Apr: Mo-Su,PH 09:00-19:00; May-Sep: Mo-Su,PH 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/11300086110",
+   "lat": 46.045865,
+   "lon": 14.507908,
+   "kind": "tourism/hotel",
+   "name": "Bloom Boutique Hotel",
+   "tags": {
+    "name": "Bloom Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Rožna ulica",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "way/1475983424",
+   "lat": 46.058514,
+   "lon": 14.498174,
+   "kind": "leisure/park",
+   "name": "Bloudkov park Tivoli",
+   "tags": {
+    "name": "Bloudkov park Tivoli",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/974136776",
+   "lat": 46.05713,
+   "lon": 14.518701,
+   "kind": "amenity/fast_food",
+   "name": "bobu bob",
+   "tags": {
+    "name": "bobu bob",
+    "amenity": "fast_food",
+    "addr:street": "Masarykova cesta",
+    "addr:housenumber": "30",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 10:00-17:30",
+    "contact:phone": "+386 68 947 198"
+   }
+  },
+  {
+   "id": "node/12919589324",
+   "lat": 46.057439,
+   "lon": 14.49729,
+   "kind": "leisure/sports_centre",
+   "name": "Boksarski Klub Tivoli",
+   "tags": {
+    "name": "Boksarski Klub Tivoli",
+    "leisure": "sports_centre",
+    "opening_hours": "Mo-Fr 16:00-22:00"
+   }
+  },
+  {
+   "id": "node/10670687901",
+   "lat": 46.042812,
+   "lon": 14.514309,
+   "kind": "amenity/restaurant",
+   "name": "Bombay Fresh",
+   "tags": {
+    "name": "Bombay Fresh",
+    "amenity": "restaurant",
+    "addr:street": "Karlovška cesta",
+    "addr:housenumber": "19",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 601 20 00"
+   }
+  },
+  {
+   "id": "node/6738691487",
+   "lat": 46.045074,
+   "lon": 14.504228,
+   "kind": "tourism/apartment",
+   "name": "Boutique Camp",
+   "tags": {
+    "name": "Boutique Camp",
+    "tourism": "apartment",
+    "addr:street": "Krakovska ulica",
+    "addr:housenumber": "31",
+    "website": "https://camp-ljubljana.com"
+   }
+  },
+  {
+   "id": "node/10047334044",
+   "lat": 46.052346,
+   "lon": 14.509033,
+   "kind": "shop/bag",
+   "name": "Boutique Jež",
+   "tags": {
+    "name": "Boutique Jež",
+    "shop": "bag",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "26",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/12919589325",
+   "lat": 46.057465,
+   "lon": 14.497297,
+   "kind": "leisure/bowling_alley",
+   "name": "Bowling Club Spider",
+   "tags": {
+    "name": "Bowling Club Spider",
+    "leisure": "bowling_alley",
+    "opening_hours": "Mo-Th 16:00-22:00; Fr 15:00-24:00; Sa 10:00-24:00; Su 14:00-22:00",
+    "phone": "+386 59 012 800",
+    "website": "https://www.bowling-spider.si"
+   }
+  },
+  {
+   "id": "way/1563259029",
+   "lat": 46.043693,
+   "lon": 14.508442,
+   "kind": "amenity/parcel_locker",
+   "name": "BoxNow-paketomat Mercator Prule",
+   "tags": {
+    "name": "BoxNow-paketomat Mercator Prule",
+    "amenity": "parcel_locker",
+    "website": "https://boxnow.si"
+   }
+  },
+  {
+   "id": "node/7761801436",
+   "lat": 46.049397,
+   "lon": 14.504431,
+   "kind": "tourism/artwork",
+   "name": "Božidar Jakac",
+   "tags": {
+    "name": "Božidar Jakac",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8987395323",
+   "lat": 46.046445,
+   "lon": 14.50506,
+   "kind": "amenity/restaurant",
+   "name": "Breg",
+   "tags": {
+    "name": "Breg",
+    "amenity": "restaurant",
+    "addr:street": "Breg",
+    "addr:housenumber": "20",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu-Sa 12:00-23:00; Su 09:00-18:00",
+    "phone": "+38682056005",
+    "website": "http://breg-ljubljana.com"
+   }
+  },
+  {
+   "id": "node/14369461640",
+   "lat": 46.061864,
+   "lon": 14.50897,
+   "kind": "amenity/restaurant",
+   "name": "BREJK",
+   "tags": {
+    "name": "BREJK",
+    "amenity": "restaurant",
+    "addr:street": "Dunajska cesta",
+    "addr:housenumber": "22",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Th 06:45-17:00; Fr 06:45-16:15; Sa,Su,PH off",
+    "phone": "+386 59 040 762",
+    "website": "https://brejk.si"
+   }
+  },
+  {
+   "id": "node/8358917589",
+   "lat": 46.050394,
+   "lon": 14.499832,
+   "kind": "office/diplomatic",
+   "name": "Britansko veleposlaništvo",
+   "tags": {
+    "name": "Britansko veleposlaništvo",
+    "office": "diplomatic",
+    "addr:street": "Trg republike",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-16:00 open \"By appointment only\";PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-embassy-ljubljana"
+   }
+  },
+  {
+   "id": "node/10971035287",
+   "lat": 46.050617,
+   "lon": 14.512689,
+   "kind": "shop/bakery",
+   "name": "Brot Pekarna",
+   "tags": {
+    "name": "Brot Pekarna",
+    "shop": "bakery",
+    "addr:street": "Poljanska cesta",
+    "addr:housenumber": "11",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00; PH closed",
+    "phone": "+386 69 657-188",
+    "website": "https://www.brotpekarna.si/"
+   }
+  },
+  {
+   "id": "node/14314516323",
+   "lat": 46.046035,
+   "lon": 14.505007,
+   "kind": "tourism/museum",
+   "name": "Bullshit Museum",
+   "tags": {
+    "name": "Bullshit Museum",
+    "tourism": "museum",
+    "opening_hours": "Tu-Fr 14:00-20:00; Sa,Su,PH 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/4504129792",
+   "lat": 46.050673,
+   "lon": 14.512019,
+   "kind": "amenity/fast_food",
+   "name": "Burek",
+   "tags": {
+    "name": "Burek",
+    "amenity": "fast_food",
+    "addr:street": "Poljanska cesta",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:30-23:30; Sa 08:30-23:30; Su 14:00-23:30",
+    "website": "http://www.facebook.com/Okrepcevalnica.Burek"
+   }
+  },
+  {
+   "id": "node/4342259589",
+   "lat": 46.056694,
+   "lon": 14.506167,
+   "kind": "amenity/fast_food",
+   "name": "Burek Olimpija",
+   "tags": {
+    "name": "Burek Olimpija",
+    "amenity": "fast_food",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "58",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5775519658",
+   "lat": 46.047459,
+   "lon": 14.499621,
+   "kind": "amenity/fast_food",
+   "name": "Burek Olimpija",
+   "tags": {
+    "name": "Burek Olimpija",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/7447000238",
+   "lat": 46.052562,
+   "lon": 14.511733,
+   "kind": "amenity/restaurant",
+   "name": "Burger Time",
+   "tags": {
+    "name": "Burger Time",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "47",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Su 11:00-21:30",
+    "phone": "+386 40 540 038",
+    "website": "https://www.burgertime.si/"
+   }
+  },
+  {
+   "id": "node/13063875572",
+   "lat": 46.047115,
+   "lon": 14.506382,
+   "kind": "shop/leather",
+   "name": "Butik",
+   "tags": {
+    "name": "Butik",
+    "shop": "leather"
+   }
+  },
+  {
+   "id": "node/4999820621",
+   "lat": 46.04894,
+   "lon": 14.517824,
+   "kind": "tourism/hostel",
+   "name": "C-Punkt Hostel 2",
+   "tags": {
+    "name": "C-Punkt Hostel 2",
+    "tourism": "hostel",
+    "addr:street": "Poljanska cesta",
+    "addr:housenumber": "26",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "24/7",
+    "phone": "+386 64 226126",
+    "website": "https://hostelcpunkt.hotelljubljana.net/en/"
+   }
+  },
+  {
+   "id": "node/3111337064",
+   "lat": 46.051577,
+   "lon": 14.507117,
+   "kind": "amenity/cafe",
+   "name": "Cacao",
+   "tags": {
+    "name": "Cacao",
+    "amenity": "cafe",
+    "addr:street": "Petkovškovo nabrežje",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 430 17 71",
+    "website": "https://cacao.si/"
+   }
+  },
+  {
+   "id": "node/9161163586",
+   "lat": 46.054865,
+   "lon": 14.504218,
+   "kind": "amenity/bar",
+   "name": "Cacao Evropa",
+   "tags": {
+    "name": "Cacao Evropa",
+    "amenity": "bar",
+    "website": "https://cacao.si/"
+   }
+  },
+  {
+   "id": "way/984960118",
+   "lat": 46.052264,
+   "lon": 14.510607,
+   "kind": "amenity/cafe",
+   "name": "Cafe Capri",
+   "tags": {
+    "name": "Cafe Capri",
+    "amenity": "cafe",
+    "addr:street": "Petkovškovo nabrežje",
+    "addr:housenumber": "33",
+    "addr:postcode": "1000",
+    "opening_hours": "08:00-14:00",
+    "phone": "+386 70 187 228",
+    "website": "https://capri.cafe"
+   }
+  },
+  {
+   "id": "node/4322005726",
+   "lat": 46.050533,
+   "lon": 14.509849,
+   "kind": "amenity/cafe",
+   "name": "Cafe Čokl",
+   "tags": {
+    "name": "Cafe Čokl",
+    "amenity": "cafe",
+    "addr:street": "Krekov trg",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 07:00-00:00; Su 09:00-20:00",
+    "website": "https://www.buna.si/kavarna/"
+   }
+  },
+  {
+   "id": "way/1036975585",
+   "lat": 46.050529,
+   "lon": 14.509902,
+   "kind": "leisure/outdoor_seating",
+   "name": "Cafe Čokl",
+   "tags": {
+    "name": "Cafe Čokl",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "node/12291827158",
+   "lat": 46.048271,
+   "lon": 14.505084,
+   "kind": "amenity/cafe",
+   "name": "Café Heritage",
+   "tags": {
+    "name": "Café Heritage",
+    "amenity": "cafe",
+    "addr:street": "Čevljarska ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/3603574507",
+   "lat": 46.046677,
+   "lon": 14.507626,
+   "kind": "amenity/cafe",
+   "name": "Cafe kolaž",
+   "tags": {
+    "name": "Cafe kolaž",
+    "amenity": "cafe",
+    "addr:street": "Gornji trg",
+    "addr:housenumber": "15",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/867379558",
+   "lat": 46.047937,
+   "lon": 14.506004,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Romeo",
+   "tags": {
+    "name": "Cafe Romeo",
+    "amenity": "restaurant",
+    "addr:street": "Gallusovo nabrežje",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "website": "http://www.caferomeo.si/"
+   }
+  },
+  {
+   "id": "node/5021616022",
+   "lat": 46.048225,
+   "lon": 14.506268,
+   "kind": "amenity/cafe",
+   "name": "Cafetino",
+   "tags": {
+    "name": "Cafetino",
+    "amenity": "cafe",
+    "addr:street": "Stari trg",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "node/6670046154",
+   "lat": 46.054723,
+   "lon": 14.493048,
+   "kind": "amenity/cafe",
+   "name": "Caffe Bienale",
+   "tags": {
+    "name": "Caffe Bienale",
+    "amenity": "cafe",
+    "opening_hours": "Tu-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13437498758",
+   "lat": 46.051968,
+   "lon": 14.513297,
+   "kind": "amenity/cafe",
+   "name": "Caffe Charly",
+   "tags": {
+    "name": "Caffe Charly",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14279906391",
+   "lat": 46.053335,
+   "lon": 14.503173,
+   "kind": "amenity/cafe",
+   "name": "Caffé Trieste",
+   "tags": {
+    "name": "Caffé Trieste",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4333572190",
+   "lat": 46.048347,
+   "lon": 14.50624,
+   "kind": "shop/tea",
+   "name": "Čajna hiša CHA",
+   "tags": {
+    "name": "Čajna hiša CHA",
+    "shop": "tea",
+    "addr:street": "Stari trg",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:0"
+   }
+  },
+  {
+   "id": "node/10047334021",
+   "lat": 46.051889,
+   "lon": 14.504578,
+   "kind": "shop/clothes",
+   "name": "Calzedonia",
+   "tags": {
+    "name": "Calzedonia",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-19:30"
+   }
+  },
+  {
+   "id": "node/13722099754",
+   "lat": 46.053042,
+   "lon": 14.503636,
+   "kind": "shop/clothes",
+   "name": "Calzedonia",
+   "tags": {
+    "name": "Calzedonia",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/251358952",
+   "lat": 46.049803,
+   "lon": 14.499179,
+   "kind": "amenity/arts_centre",
+   "name": "Cankarjev dom",
+   "tags": {
+    "name": "Cankarjev dom",
+    "amenity": "arts_centre",
+    "website": "https://www.cd-cc.si/"
+   }
+  },
+  {
+   "id": "node/5274775121",
+   "lat": 46.052865,
+   "lon": 14.50195,
+   "kind": "amenity/cafe",
+   "name": "Cappuccino",
+   "tags": {
+    "name": "Cappuccino",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5648161725",
+   "lat": 46.050441,
+   "lon": 14.50802,
+   "kind": "amenity/restaurant",
+   "name": "Capriccio",
+   "tags": {
+    "name": "Capriccio",
+    "amenity": "restaurant",
+    "addr:street": "Ciril-Metodov trg",
+    "addr:housenumber": "14",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/13718222985",
+   "lat": 46.057181,
+   "lon": 14.512832,
+   "kind": "amenity/car_rental",
+   "name": "Carwiz",
+   "tags": {
+    "name": "Carwiz",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/13722099745",
+   "lat": 46.056144,
+   "lon": 14.502266,
+   "kind": "amenity/casino",
+   "name": "Casino Admiral",
+   "tags": {
+    "name": "Casino Admiral",
+    "amenity": "casino",
+    "website": "https://www.admiral.si/si/ljubljana-center"
+   }
+  },
+  {
+   "id": "node/4222220093",
+   "lat": 46.055741,
+   "lon": 14.507537,
+   "kind": "amenity/casino",
+   "name": "Casino Rio Central",
+   "tags": {
+    "name": "Casino Rio Central",
+    "amenity": "casino"
+   }
+  },
+  {
+   "id": "way/185632563",
+   "lat": 46.051035,
+   "lon": 14.51091,
+   "kind": "office/newspaper",
+   "name": "Časopisna hiša Dnevnik",
+   "tags": {
+    "name": "Časopisna hiša Dnevnik",
+    "office": "newspaper"
+   }
+  },
+  {
+   "id": "node/8306860786",
+   "lat": 46.056233,
+   "lon": 14.513783,
+   "kind": "amenity/cafe",
+   "name": "Čebela bar",
+   "tags": {
+    "name": "Čebela bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/8957809315",
+   "lat": 46.050561,
+   "lon": 14.509567,
+   "kind": "amenity/studio",
+   "name": "Cebram",
+   "tags": {
+    "name": "Cebram",
+    "amenity": "studio",
+    "addr:street": "Študentovska ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+3861 230 23 53",
+    "website": "http://www.cebram.si/"
+   }
+  },
+  {
+   "id": "way/406270566",
+   "lat": 46.056591,
+   "lon": 14.516543,
+   "kind": "tourism/hostel",
+   "name": "Celica Art Hostel",
+   "tags": {
+    "name": "Celica Art Hostel",
+    "tourism": "hostel",
+    "addr:street": "Metelkova ulica",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 2309700",
+    "website": "https://www.hostelcelica.com/"
+   }
+  },
+  {
+   "id": "node/14208096623",
+   "lat": 46.048006,
+   "lon": 14.492263,
+   "kind": "amenity/school",
+   "name": "Center IRIS",
+   "tags": {
+    "name": "Center IRIS",
+    "amenity": "school",
+    "addr:street": "Tobačna ulica",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 70 902 750",
+    "website": "https://center-iris.si/"
+   }
+  },
+  {
+   "id": "node/11886258944",
+   "lat": 46.043725,
+   "lon": 14.511433,
+   "kind": "office/educational_institution",
+   "name": "Center Janesa Levca Ljubljana",
+   "tags": {
+    "name": "Center Janesa Levca Ljubljana",
+    "office": "educational_institution",
+    "addr:street": "Karlovška cesta",
+    "addr:housenumber": "18",
+    "website": "https://www.centerjanezalevca.si/"
+   }
+  },
+  {
+   "id": "way/1013879679",
+   "lat": 46.046503,
+   "lon": 14.507,
+   "kind": "amenity/school",
+   "name": "Center Janeza Levca",
+   "tags": {
+    "name": "Center Janeza Levca",
+    "amenity": "school",
+    "addr:street": "Levstikov trg",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.centerjanezalevca.si/"
+   }
+  },
+  {
+   "id": "node/5557281945",
+   "lat": 46.050996,
+   "lon": 14.510908,
+   "kind": "shop/books",
+   "name": "Center Oxford",
+   "tags": {
+    "name": "Center Oxford",
+    "shop": "books",
+    "addr:street": "Kopitarjeva ulica",
+    "addr:housenumber": "2",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-13:00",
+    "contact:phone": "+386 1 3603786",
+    "contact:website": "http://www.mladinska.com/knjigarne_in_papirnice/center_oxford"
+   }
+  },
+  {
+   "id": "node/11841720379",
+   "lat": 46.051016,
+   "lon": 14.515855,
+   "kind": "amenity/car_sharing",
+   "name": "Center Rog",
+   "tags": {
+    "name": "Center Rog",
+    "amenity": "car_sharing",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/163557919",
+   "lat": 46.04169,
+   "lon": 14.502255,
+   "kind": "amenity/arts_centre",
+   "name": "Center Slovanskih Kultur France Prešeren (CSK FP)",
+   "tags": {
+    "name": "Center Slovanskih Kultur France Prešeren (CSK FP)",
+    "amenity": "arts_centre",
+    "addr:street": "Karunova ulica",
+    "addr:housenumber": "14",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Su 16:00-23:00+; Sa 16:00-01:00+",
+    "phone": "+38670690069",
+    "website": "https://cskfp.si"
+   }
+  },
+  {
+   "id": "node/13165769281",
+   "lat": 46.047207,
+   "lon": 14.495895,
+   "kind": "healthcare/psychotherapist",
+   "name": "Center za psihološke storitve in psihoterapijo",
+   "tags": {
+    "name": "Center za psihološke storitve in psihoterapijo",
+    "healthcare": "psychotherapist",
+    "addr:street": "Trg mladinskih delovnih brigad",
+    "addr:housenumber": "14",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 040 461 066",
+    "website": "https://cpsp.si/"
+   }
+  },
+  {
+   "id": "node/11323090078",
+   "lat": 46.059338,
+   "lon": 14.506147,
+   "kind": "office/employment_agency",
+   "name": "Centerkontura",
+   "tags": {
+    "name": "Centerkontura",
+    "office": "employment_agency",
+    "addr:street": "Dunajska cesta",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 280 34 50;+386 31 749 196",
+    "website": "https://www.centerkontura.si/"
+   }
+  },
+  {
+   "id": "node/3373318794",
+   "lat": 46.053406,
+   "lon": 14.508193,
+   "kind": "tourism/apartment",
+   "name": "Central Apartments Tour As Ljubljana",
+   "tags": {
+    "name": "Central Apartments Tour As Ljubljana",
+    "tourism": "apartment",
+    "addr:street": "Mala ulica",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 43 42 660",
+    "website": "https://www.apartmaji.si/"
+   }
+  },
+  {
+   "id": "node/13895190302",
+   "lat": 46.044578,
+   "lon": 14.501512,
+   "kind": "tourism/apartment",
+   "name": "Central Apartments with Parking",
+   "tags": {
+    "name": "Central Apartments with Parking",
+    "tourism": "apartment",
+    "addr:street": "Mirje",
+    "addr:housenumber": "3a",
+    "addr:postcode": "1000"
+   }
+  },
+  {
+   "id": "node/11964913969",
+   "lat": 46.049368,
+   "lon": 14.505775,
+   "kind": "amenity/restaurant",
+   "name": "Central Burger",
+   "tags": {
+    "name": "Central Burger",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/38832224",
+   "lat": 46.051452,
+   "lon": 14.506567,
+   "kind": "amenity/pharmacy",
+   "name": "Centralna lekarna",
+   "tags": {
+    "name": "Centralna lekarna",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Prešernov trg",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:30-19:30; Sa 08:00-14:00",
+    "contact:phone": "+386 1 2306100",
+    "contact:website": "http://www.lekarnaljubljana.si/si/lokacije-in-kontakti/lekarne/centralna-lekarna"
+   }
+  },
+  {
+   "id": "node/1078282872",
+   "lat": 46.050139,
+   "lon": 14.499692,
+   "kind": "amenity/library",
+   "name": "Centralna tehniška knjižnica Univerze v Ljubljani - CTK",
+   "tags": {
+    "name": "Centralna tehniška knjižnica Univerze v Ljubljani - CTK",
+    "amenity": "library",
+    "addr:street": "Trg republike",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Sep-Jun Mo-Fr 08:00-24:00; Sep-Jun Sa 09:00-17:00; Jul-Aug Mo-Tu 08:00-14:00; Jul-Aug We 08:00-18:00; Jul-Aug Th-Fr 08:0",
+    "phone": "+386012003400",
+    "website": "https://www.ctk.uni-lj.si/"
+   }
+  },
+  {
+   "id": "way/186337108",
+   "lat": 46.054845,
+   "lon": 14.514862,
+   "kind": "amenity/place_of_worship",
+   "name": "Cerkev Srca Jezusovega",
+   "tags": {
+    "name": "Cerkev Srca Jezusovega",
+    "amenity": "place_of_worship",
+    "website": "https://srcejezusovo.si/o-cerkvi/"
+   }
+  },
+  {
+   "id": "way/23190272",
+   "lat": 46.053911,
+   "lon": 14.499364,
+   "kind": "amenity/place_of_worship",
+   "name": "Cerkev svetega Cirila in Metoda",
+   "tags": {
+    "name": "Cerkev svetega Cirila in Metoda",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/1023726466",
+   "lat": 46.046228,
+   "lon": 14.508731,
+   "kind": "amenity/place_of_worship",
+   "name": "Cerkev svetega Florijana",
+   "tags": {
+    "name": "Cerkev svetega Florijana",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/186330317",
+   "lat": 46.05205,
+   "lon": 14.51874,
+   "kind": "amenity/place_of_worship",
+   "name": "Cerkev svetega Petra",
+   "tags": {
+    "name": "Cerkev svetega Petra",
+    "amenity": "place_of_worship",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "80",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/2956245818",
+   "lat": 46.052832,
+   "lon": 14.504074,
+   "kind": "amenity/restaurant",
+   "name": "Čevabdžinica Sarajevo '84",
+   "tags": {
+    "name": "Čevabdžinica Sarajevo '84",
+    "amenity": "restaurant",
+    "addr:street": "Nazorjeva ulica",
+    "addr:housenumber": "12",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 10:00-24:00; Sa 12:00-24:00; Su 12:00-22:00",
+    "phone": "+386 1 425 71 06",
+    "website": "https://sarajevo84.net/"
+   }
+  },
+  {
+   "id": "node/4300340048",
+   "lat": 46.048878,
+   "lon": 14.505028,
+   "kind": "shop/shoes",
+   "name": "Čevljarstvo Piškurić",
+   "tags": {
+    "name": "Čevljarstvo Piškurić",
+    "shop": "shoes",
+    "addr:street": "Židovska ulica",
+    "addr:housenumber": "3",
+    "phone": "+386 1 426 3086"
+   }
+  },
+  {
+   "id": "node/11717350967",
+   "lat": 46.052746,
+   "lon": 14.502483,
+   "kind": "amenity/restaurant",
+   "name": "Cewapi",
+   "tags": {
+    "name": "Cewapi",
+    "amenity": "restaurant",
+    "addr:street": "Cankarjeva cesta",
+    "addr:housenumber": "6",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "website": "https://cewapi.si"
+   }
+  },
+  {
+   "id": "node/12876793430",
+   "lat": 46.050973,
+   "lon": 14.505219,
+   "kind": "shop/tea",
+   "name": "Cha",
+   "tags": {
+    "name": "Cha",
+    "shop": "tea",
+    "addr:street": "Wolfova ulica",
+    "addr:housenumber": "8"
+   }
+  },
+  {
+   "id": "node/9971614891",
+   "lat": 46.052237,
+   "lon": 14.510843,
+   "kind": "tourism/hotel",
+   "name": "Cha Cha Rooms",
+   "tags": {
+    "name": "Cha Cha Rooms",
+    "tourism": "hotel",
+    "addr:street": "Petkovškovo nabrežje",
+    "addr:housenumber": "35"
+   }
+  },
+  {
+   "id": "way/115614160",
+   "lat": 46.057086,
+   "lon": 14.516714,
+   "kind": "amenity/nightclub",
+   "name": "Channel Zero",
+   "tags": {
+    "name": "Channel Zero",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/5121252914",
+   "lat": 46.05628,
+   "lon": 14.506054,
+   "kind": "amenity/pub",
+   "name": "Cherry House lounge bar",
+   "tags": {
+    "name": "Cherry House lounge bar",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/12111573597",
+   "lat": 46.052239,
+   "lon": 14.512334,
+   "kind": "amenity/restaurant",
+   "name": "Chinese Restaurant NiamNiam Garden",
+   "tags": {
+    "name": "Chinese Restaurant NiamNiam Garden",
+    "amenity": "restaurant",
+    "addr:street": "Znamenjska ulica",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Su-Fr 12:00-22:00",
+    "phone": "+38664250084",
+    "website": "https://niamniam-garden.com"
+   }
+  },
+  {
+   "id": "node/12337484948",
+   "lat": 46.053608,
+   "lon": 14.504829,
+   "kind": "tourism/museum",
+   "name": "Chocolarium",
+   "tags": {
+    "name": "Chocolarium",
+    "tourism": "museum",
+    "addr:street": "Ajdovščina",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+    "phone": "+386 51 375 935",
+    "website": "https://chocolarium.si"
+   }
+  },
+  {
+   "id": "node/9035724769",
+   "lat": 46.049669,
+   "lon": 14.502132,
+   "kind": "amenity/restaurant",
+   "name": "Chuty's Slovenska cesta",
+   "tags": {
+    "name": "Chuty's Slovenska cesta",
+    "amenity": "restaurant",
+    "addr:street": "Slovenska cesta",
+    "addr:housenumber": "19",
+    "website": "https://chutys.com"
+   }
+  },
+  {
+   "id": "node/9980637176",
+   "lat": 46.052204,
+   "lon": 14.50754,
+   "kind": "amenity/cafe",
+   "name": "Cielito Lindo",
+   "tags": {
+    "name": "Cielito Lindo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3075543439",
+   "lat": 46.050566,
+   "lon": 14.513743,
+   "kind": "amenity/pub",
+   "name": "Činkole",
+   "tags": {
+    "name": "Činkole",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13794139020",
+   "lat": 46.052284,
+   "lon": 14.512299,
+   "kind": "office/association",
+   "name": "CIPRA Slovenija",
+   "tags": {
+    "name": "CIPRA Slovenija",
+    "office": "association",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "50",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "\"po dogovoru\"",
+    "website": "https://cipra.si"
+   }
+  },
+  {
+   "id": "node/11397887185",
+   "lat": 46.046776,
+   "lon": 14.495396,
+   "kind": "amenity/nightclub",
+   "name": "Cirkus",
+   "tags": {
+    "name": "Cirkus",
+    "amenity": "nightclub",
+    "opening_hours": "Fr,Sa 23:00-05:00"
+   }
+  },
+  {
+   "id": "node/3772983707",
+   "lat": 46.052953,
+   "lon": 14.50923,
+   "kind": "tourism/apartment",
+   "name": "City Apartments Green Oasis",
+   "tags": {
+    "name": "City Apartments Green Oasis",
+    "tourism": "apartment",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "23B",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.booking.com/hotel/si/apartments-pucihar.html"
+   }
+  },
+  {
+   "id": "node/13076009368",
+   "lat": 46.053695,
+   "lon": 14.508051,
+   "kind": "amenity/waiting_area",
+   "name": "City Hotel",
+   "tags": {
+    "name": "City Hotel",
+    "amenity": "waiting_area"
+   }
+  },
+  {
+   "id": "node/56610869",
+   "lat": 46.053817,
+   "lon": 14.50794,
+   "kind": "tourism/hotel",
+   "name": "City Hotel",
+   "tags": {
+    "name": "City Hotel",
+    "tourism": "hotel",
+    "addr:street": "Dalmatinova ulica",
+    "addr:housenumber": "15",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 239 00 00",
+    "website": "https://www.cityhotel.si/"
+   }
+  },
+  {
+   "id": "node/6022737784",
+   "lat": 46.053007,
+   "lon": 14.507865,
+   "kind": "amenity/restaurant",
+   "name": "Club Smeha",
+   "tags": {
+    "name": "Club Smeha",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4278063691",
+   "lat": 46.052242,
+   "lon": 14.512717,
+   "kind": "amenity/restaurant",
+   "name": "Cmočkarna - Dumpling lady",
+   "tags": {
+    "name": "Cmočkarna - Dumpling lady",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "56",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu 16:00-21:30; We,Th 11:00-14:00,16:00-21:30; Fr-Su 11:00-21:30",
+    "phone": "030 435 658"
+   }
+  },
+  {
+   "id": "node/10047323806",
+   "lat": 46.052478,
+   "lon": 14.506636,
+   "kind": "shop/chocolate",
+   "name": "Čokoladnica Cukrček",
+   "tags": {
+    "name": "Čokoladnica Cukrček",
+    "shop": "chocolate",
+    "addr:street": "Miklošičeva cesta",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/10047334048",
+   "lat": 46.050201,
+   "lon": 14.50735,
+   "kind": "shop/chocolate",
+   "name": "Čokoladnica Cukrček",
+   "tags": {
+    "name": "Čokoladnica Cukrček",
+    "shop": "chocolate",
+    "addr:street": "Ciril-Metodov trg",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Sa 09:00-20:30; Su,PH 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/5843311530",
+   "lat": 46.048752,
+   "lon": 14.506353,
+   "kind": "shop/confectionery",
+   "name": "Čokoladnica Ljubljana",
+   "tags": {
+    "name": "Čokoladnica Ljubljana",
+    "shop": "confectionery",
+    "addr:street": "Mestni trg",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/122054854",
+   "lat": 46.052269,
+   "lon": 14.494065,
+   "kind": "amenity/cafe",
+   "name": "Čolnarna Tivoli",
+   "tags": {
+    "name": "Čolnarna Tivoli",
+    "amenity": "cafe",
+    "addr:street": "Cesta 27. aprila",
+    "addr:housenumber": "2a",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Th 09:00-21:00, Fr-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/4128054496",
+   "lat": 46.052439,
+   "lon": 14.511205,
+   "kind": "amenity/restaurant",
+   "name": "Compa",
+   "tags": {
+    "name": "Compa",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Th 19:00-24:00; Fr,Sa 13:00-16:00,19:00-24:00"
+   }
+  },
+  {
+   "id": "node/4063678579",
+   "lat": 46.050229,
+   "lon": 14.513163,
+   "kind": "amenity/cafe",
+   "name": "Cona13",
+   "tags": {
+    "name": "Cona13",
+    "amenity": "cafe",
+    "addr:street": "Strossmayerjeva ulica",
+    "addr:housenumber": "4",
+    "opening_hours": "Mo-Th 06:30-00:00; Fr-Sa 06:30-01:00"
+   }
+  },
+  {
+   "id": "node/13949251174",
+   "lat": 46.050593,
+   "lon": 14.515331,
+   "kind": "shop/copyshop",
+   "name": "Copy & Print Shop",
+   "tags": {
+    "name": "Copy & Print Shop",
+    "shop": "copyshop",
+    "addr:street": "Poljanski nasip",
+    "addr:housenumber": "32",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-14:00; Sa,Su,PH off",
+    "phone": "+38670482424"
+   }
+  },
+  {
+   "id": "node/9022814389",
+   "lat": 46.053809,
+   "lon": 14.520233,
+   "kind": "healthcare/vaccination_centre",
+   "name": "Covid-19 cepilno mesto UKC Ljubljana / Urgenca",
+   "tags": {
+    "name": "Covid-19 cepilno mesto UKC Ljubljana / Urgenca",
+    "healthcare": "vaccination_centre",
+    "website": "https://www.kclj.si/index.php?dir=/pacienti_in_obiskovalci/obvestila&id=6161"
+   }
+  },
+  {
+   "id": "node/9022790654",
+   "lat": 46.056326,
+   "lon": 14.515376,
+   "kind": "healthcare/vaccination_centre",
+   "name": "Covid-19 cepilno mesto ZD Ljubljana Center",
+   "tags": {
+    "name": "Covid-19 cepilno mesto ZD Ljubljana Center",
+    "healthcare": "vaccination_centre",
+    "website": "https://www.zd-lj.si/zdlj/index.php?option=com_content&view=article&id=688&Itemid=2775&lang=sl"
+   }
+  },
+  {
+   "id": "node/2974516192",
+   "lat": 46.044737,
+   "lon": 14.50515,
+   "kind": "shop/alcohol",
+   "name": "Craft Room (Beer Shop)",
+   "tags": {
+    "name": "Craft Room (Beer Shop)",
+    "shop": "alcohol",
+    "opening_hours": "PH,Su-Fr 12:00-20:00; Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/5165151023",
+   "lat": 46.04663,
+   "lon": 14.507756,
+   "kind": "amenity/cafe",
+   "name": "Črno Zrno",
+   "tags": {
+    "name": "Črno Zrno",
+    "amenity": "cafe",
+    "addr:street": "Gornji trg",
+    "addr:housenumber": "17",
+    "website": "https://www.crnozrno.com/"
+   }
+  },
+  {
+   "id": "relation/13270394",
+   "lat": 46.049942,
+   "lon": 14.519819,
+   "kind": "amenity/arts_centre",
+   "name": "Cukrarna",
+   "tags": {
+    "name": "Cukrarna",
+    "amenity": "arts_centre",
+    "opening_hours": "Tu-Su 10:00-19:00; Dec 24, Dec 31 10:00-14:00; Mo, Jan 01, Nov 01, Dec 25 off",
+    "website": "https://cukrarna.art"
+   }
+  },
+  {
+   "id": "way/1528884433",
+   "lat": 46.046703,
+   "lon": 14.50423,
+   "kind": "tourism/information",
+   "name": "Current exhibit display",
+   "tags": {
+    "name": "Current exhibit display",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/10033029606",
+   "lat": 46.051166,
+   "lon": 14.504978,
+   "kind": "amenity/fast_food",
+   "name": "Cutty Food Corner",
+   "tags": {
+    "name": "Cutty Food Corner",
+    "amenity": "fast_food",
+    "addr:street": "Knafljev prehod",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/60927346",
+   "lat": 46.051294,
+   "lon": 14.504702,
+   "kind": "amenity/pub",
+   "name": "Cutty Sark",
+   "tags": {
+    "name": "Cutty Sark",
+    "amenity": "pub",
+    "addr:street": "Knafljev prehod",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Tu 08:00-01:00; We-Sa 08:00-03:00; Su,PH 09:00-01:00",
+    "phone": "+386 51 686 209",
+    "website": "https://www.cuttysarkpub.si"
+   }
+  },
+  {
+   "id": "node/2498540277",
+   "lat": 46.049588,
+   "lon": 14.503696,
+   "kind": "shop/florist",
+   "name": "Cvetličarna Emporia",
+   "tags": {
+    "name": "Cvetličarna Emporia",
+    "shop": "florist",
+    "addr:street": "Vegova ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "contact:phone": "+386 1 2445380",
+    "contact:website": "http://www.facebook.com/emporia.si"
+   }
+  },
+  {
+   "id": "node/7101353849",
+   "lat": 46.054021,
+   "lon": 14.50441,
+   "kind": "tourism/artwork",
+   "name": "Cyanometer",
+   "tags": {
+    "name": "Cyanometer",
+    "tourism": "artwork",
+    "website": "https://www.cyanometer.net/location/slovenia/ljubljana"
+   }
+  },
+  {
+   "id": "node/12811715826",
+   "lat": 46.050868,
+   "lon": 14.501933,
+   "kind": "amenity/restaurant",
+   "name": "DA BU Da",
+   "tags": {
+    "name": "DA BU Da",
+    "amenity": "restaurant",
+    "addr:street": "Šubičeva ulica",
+    "addr:housenumber": "1A",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 11:00-22:00, Sa 12:00-22:00, Su 12:00-18:00",
+    "phone": "+38614253060",
+    "website": "https://www.dabuda.si/"
+   }
+  },
+  {
+   "id": "node/4332014190",
+   "lat": 46.050437,
+   "lon": 14.509775,
+   "kind": "amenity/bar",
+   "name": "Daktari",
+   "tags": {
+    "name": "Daktari",
+    "amenity": "bar",
+    "addr:street": "Krekov trg",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:30-01:00, Sa 08:00-01:00, Su 09:00-00:00",
+    "phone": "059055538"
+   }
+  },
+  {
+   "id": "way/1036975584",
+   "lat": 46.05043,
+   "lon": 14.509828,
+   "kind": "leisure/outdoor_seating",
+   "name": "Daktari",
+   "tags": {
+    "name": "Daktari",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "node/13983100996",
+   "lat": 46.054179,
+   "lon": 14.505318,
+   "kind": "amenity/car_sharing",
+   "name": "Dalmatinova ulica",
+   "tags": {
+    "name": "Dalmatinova ulica",
+    "amenity": "car_sharing",
+    "opening_hours": "24/7",
+    "website": "https://avant2go.si/"
+   }
+  },
+  {
+   "id": "node/10047334039",
+   "lat": 46.052343,
+   "lon": 14.508924,
+   "kind": "shop/houseware",
+   "name": "Damn Plastic",
+   "tags": {
+    "name": "Damn Plastic",
+    "shop": "houseware",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/7761801430",
+   "lat": 46.049343,
+   "lon": 14.504248,
+   "kind": "tourism/artwork",
+   "name": "Danilo Majaron",
+   "tags": {
+    "name": "Danilo Majaron",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12118559996",
+   "lat": 46.048716,
+   "lon": 14.500556,
+   "kind": "shop/clothes",
+   "name": "Dapper",
+   "tags": {
+    "name": "Dapper",
+    "shop": "clothes",
+    "addr:street": "Igriška ulica",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 09:00-12:00",
+    "phone": "+386 41 665 442",
+    "website": "https://www.dapper-store.com"
+   }
+  },
+  {
+   "id": "node/3776174637",
+   "lat": 46.056282,
+   "lon": 14.519253,
+   "kind": "amenity/restaurant",
+   "name": "Das ist Valter",
+   "tags": {
+    "name": "Das ist Valter",
+    "amenity": "restaurant",
+    "addr:street": "Šmartinska cesta",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 10:00-23:00; Sa 11:00-23:00; Su 11:00-21:00",
+    "phone": "+386 1 430 5195",
+    "website": "https://dasistwalter.eu"
+   }
+  },
+  {
+   "id": "node/10316486848",
+   "lat": 46.047803,
+   "lon": 14.499202,
+   "kind": "amenity/restaurant",
+   "name": "Das ist Valter - Ljubljana Center",
+   "tags": {
+    "name": "Das ist Valter - Ljubljana Center",
+    "amenity": "restaurant",
+    "addr:street": "Borštnikov trg",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo 11:00-20:00; Tu-Thu 11:30-20:00; Fr 09:30-23:00; Sa 11:00-18:00; Su 11:30-20:00; PH 11:00-18:00",
+    "phone": "+386 59 018 202",
+    "website": "https://dasistwalter.eu/en/"
+   }
+  },
+  {
+   "id": "node/360309035",
+   "lat": 46.054609,
+   "lon": 14.493711,
+   "kind": "amenity/fountain",
+   "name": "Deček z ribo",
+   "tags": {
+    "name": "Deček z ribo",
+    "amenity": "fountain",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4982505107",
+   "lat": 46.048634,
+   "lon": 14.504564,
+   "kind": "shop/clothes",
+   "name": "Deha",
+   "tags": {
+    "name": "Deha",
+    "shop": "clothes",
+    "addr:street": "Gosposka ulica",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 425 48 31"
+   }
+  },
+  {
+   "id": "node/4083611380",
+   "lat": 46.050256,
+   "lon": 14.506125,
+   "kind": "amenity/fountain",
+   "name": "Dekle z vrčem",
+   "tags": {
+    "name": "Dekle z vrčem",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/443419950",
+   "lat": 46.05345,
+   "lon": 14.506565,
+   "kind": "amenity/bank",
+   "name": "Delavska Hranilica",
+   "tags": {
+    "name": "Delavska Hranilica",
+    "amenity": "bank",
+    "addr:street": "Miklošičeva cesta",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "01 3000 226",
+    "website": "https://www.delavska-hranilnica.si/"
+   }
+  },
+  {
+   "id": "node/12895043741",
+   "lat": 46.053869,
+   "lon": 14.506272,
+   "kind": "amenity/bank",
+   "name": "Delavska hranilnica",
+   "tags": {
+    "name": "Delavska hranilnica",
+    "amenity": "bank",
+    "opening_hours": "Mo-Tu 08:00-12:00,13:00-16:00; We 08:00-12:00,13:00-16:30; Th 08:00-12:00,13:00-16:00; Fr 08:00-12:00,13:00-15:30; Sa-Su",
+    "phone": "+386 1 3000 234"
+   }
+  },
+  {
+   "id": "node/9161007053",
+   "lat": 46.04887,
+   "lon": 14.500132,
+   "kind": "shop/optician",
+   "name": "Della Spina",
+   "tags": {
+    "name": "Della Spina",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "phone": "+386 31 025 021",
+    "website": "https://www.dellaspina.si/"
+   }
+  },
+  {
+   "id": "node/14002216621",
+   "lat": 46.054439,
+   "lon": 14.511142,
+   "kind": "amenity/courthouse",
+   "name": "Delovno in socialno sodišče v Ljubljani",
+   "tags": {
+    "name": "Delovno in socialno sodišče v Ljubljani",
+    "amenity": "courthouse",
+    "addr:street": "Resljeva cesta",
+    "addr:housenumber": "14",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "https://www.sodisce.si/dsslj/"
+   }
+  },
+  {
+   "id": "node/1786856772",
+   "lat": 46.048151,
+   "lon": 14.497766,
+   "kind": "amenity/dentist",
+   "name": "Dentalna medicina Park",
+   "tags": {
+    "name": "Dentalna medicina Park",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Rimska cesta",
+    "addr:housenumber": "24",
+    "addr:city": "Ljubljana",
+    "phone": "+386 1 2511547"
+   }
+  },
+  {
+   "id": "node/10979450575",
+   "lat": 46.044128,
+   "lon": 14.498531,
+   "kind": "amenity/clinic",
+   "name": "Dermatologija Bartenjev",
+   "tags": {
+    "name": "Dermatologija Bartenjev",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Finžgarjeva ulica",
+    "addr:housenumber": "4",
+    "website": "https://www.bartenjev.si/"
+   }
+  },
+  {
+   "id": "node/7271611485",
+   "lat": 46.04852,
+   "lon": 14.504667,
+   "kind": "tourism/museum",
+   "name": "Dessa arhitekturni center",
+   "tags": {
+    "name": "Dessa arhitekturni center",
+    "tourism": "museum",
+    "addr:street": "Židovska steza",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Tu-Fr 12:00-18:00; PH off",
+    "phone": "+386 1 25 16 010",
+    "website": "https://www.dessa.si/"
+   }
+  },
+  {
+   "id": "node/4982498650",
+   "lat": 46.048594,
+   "lon": 14.506307,
+   "kind": "shop/gift",
+   "name": "Devur",
+   "tags": {
+    "name": "Devur",
+    "shop": "gift",
+    "opening_hours": "Mo,Fr,Sa 10:00-18:00; Th 12:00-18:00; Su 10:00-15:00; Tu,We off"
+   }
+  },
+  {
+   "id": "node/11044075703",
+   "lat": 46.04313,
+   "lon": 14.504192,
+   "kind": "amenity/restaurant",
+   "name": "Dežela Okusov",
+   "tags": {
+    "name": "Dežela Okusov",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-22:00; Fr-Sa 12:00-23:00",
+    "website": "https://dezela-okusov.si"
+   }
+  },
+  {
+   "id": "node/11607295772",
+   "lat": 46.055628,
+   "lon": 14.509042,
+   "kind": "amenity/bank",
+   "name": "Deželna Banka Slovenije",
+   "tags": {
+    "name": "Deželna Banka Slovenije",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-12:00,13:00-16:30"
+   }
+  },
+  {
+   "id": "node/11607303769",
+   "lat": 46.0555,
+   "lon": 14.50897,
+   "kind": "amenity/bank",
+   "name": "Deželna Banka Slovenije Leasing",
+   "tags": {
+    "name": "Deželna Banka Slovenije Leasing",
+    "amenity": "bank",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/13065330106",
+   "lat": 46.052269,
+   "lon": 14.5081,
+   "kind": "tourism/hostel",
+   "name": "Deznik",
+   "tags": {
+    "name": "Deznik",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/9997000516",
+   "lat": 46.052118,
+   "lon": 14.509159,
+   "kind": "amenity/ice_cream",
+   "name": "Di Matteo",
+   "tags": {
+    "name": "Di Matteo",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/10982386305",
+   "lat": 46.05085,
+   "lon": 14.512323,
+   "kind": "amenity/clinic",
+   "name": "Diagnostični center Bled, podružnica Ljubljana",
+   "tags": {
+    "name": "Diagnostični center Bled, podružnica Ljubljana",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Barvarska steza",
+    "addr:housenumber": "4",
+    "phone": "+386 1 280 46 60",
+    "website": "https://www.dc-bled.si/si/"
+   }
+  },
+  {
+   "id": "way/187058674",
+   "lat": 46.048146,
+   "lon": 14.516739,
+   "kind": "tourism/hostel",
+   "name": "DIC, C-Punkt Hostel",
+   "tags": {
+    "name": "DIC, C-Punkt Hostel",
+    "tourism": "hostel",
+    "website": "http://c-punkt-hostel.hotelsljubljana.com/"
+   }
+  },
+  {
+   "id": "node/12095683910",
+   "lat": 46.048466,
+   "lon": 14.506251,
+   "kind": "amenity/ice_cream",
+   "name": "DIMATTEO Gelateria",
+   "tags": {
+    "name": "DIMATTEO Gelateria",
+    "amenity": "ice_cream",
+    "addr:street": "Mestni trg",
+    "addr:housenumber": "13",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 11:00-21:30; Sa 10:30-22:00; Su 10:30-21:30",
+    "phone": "+38641444779"
+   }
+  },
+  {
+   "id": "node/14387880586",
+   "lat": 46.046272,
+   "lon": 14.506059,
+   "kind": "amenity/ice_cream",
+   "name": "DIMATTEO gelato&aperitivo",
+   "tags": {
+    "name": "DIMATTEO gelato&aperitivo",
+    "amenity": "ice_cream",
+    "addr:street": "Gallusovo nabrežje",
+    "addr:housenumber": "39",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/12880257115",
+   "lat": 46.05441,
+   "lon": 14.51101,
+   "kind": "amenity/parcel_locker",
+   "name": "Direkt4me paketnik",
+   "tags": {
+    "name": "Direkt4me paketnik",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://manual.direct4.me/takeover-package-si"
+   }
+  },
+  {
+   "id": "node/12787597526",
+   "lat": 46.056859,
+   "lon": 14.50661,
+   "kind": "amenity/parcel_locker",
+   "name": "Direkt4me Paketomat",
+   "tags": {
+    "name": "Direkt4me Paketomat",
+    "amenity": "parcel_locker",
+    "website": "https://manual.direct4.me/takeover-package-si"
+   }
+  },
+  {
+   "id": "way/186332706",
+   "lat": 46.056057,
+   "lon": 14.515886,
+   "kind": "office/government",
+   "name": "Direktorat za kulturno dediščino",
+   "tags": {
+    "name": "Direktorat za kulturno dediščino",
+    "office": "government",
+    "addr:street": "Maistrova ulica",
+    "addr:housenumber": "4",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "website": "http://www.mk.gov.si/si/delovna_podrocja/direktorat_za_kulturno_dediscino/"
+   }
+  },
+  {
+   "id": "node/4504129796",
+   "lat": 46.05012,
+   "lon": 14.505836,
+   "kind": "amenity/cafe",
+   "name": "Divine",
+   "tags": {
+    "name": "Divine",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/529679126",
+   "lat": 46.050028,
+   "lon": 14.505853,
+   "kind": "amenity/bar",
+   "name": "Divine",
+   "tags": {
+    "name": "Divine",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12697142014",
+   "lat": 46.055748,
+   "lon": 14.502048,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/14129575436",
+   "lat": 46.055568,
+   "lon": 14.507202,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/2564293941",
+   "lat": 46.050866,
+   "lon": 14.502017,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Šubičeva ulica",
+    "addr:housenumber": "1a",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana"
+   }
+  },
+  {
+   "id": "node/4095117852",
+   "lat": 46.050129,
+   "lon": 14.506734,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Mestni trg",
+    "addr:housenumber": "26",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "phone": "+386 1 4260520",
+    "website": "https://www.dm.si"
+   }
+  },
+  {
+   "id": "node/4502367589",
+   "lat": 46.060812,
+   "lon": 14.513444,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Železna cesta",
+    "addr:housenumber": "8",
+    "addr:postcode": "1000",
+    "opening_hours": "Mo-Fr 08:00-19:30; Sa 09:00-19:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/7984232139",
+   "lat": 46.052546,
+   "lon": 14.520065,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Zaloška cesta",
+    "addr:housenumber": "1",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 07:30-17:00; PH,Su off"
+   }
+  },
+  {
+   "id": "node/1347901332",
+   "lat": 46.050824,
+   "lon": 14.501506,
+   "kind": "amenity/cafe",
+   "name": "Dobnik",
+   "tags": {
+    "name": "Dobnik",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00",
+    "phone": "01 425 31 41",
+    "website": "https://www.cokoladniatelje.si/"
+   }
+  },
+  {
+   "id": "node/3522457393",
+   "lat": 46.059291,
+   "lon": 14.506172,
+   "kind": "amenity/fast_food",
+   "name": "Dobra Vila Pizzeria",
+   "tags": {
+    "name": "Dobra Vila Pizzeria",
+    "amenity": "fast_food",
+    "addr:street": "Dunajska cesta",
+    "addr:housenumber": "5",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su 12:00-23:00",
+    "phone": "+386 1 505 12 12",
+    "website": "https://www.dobravilapizzeria.si/"
+   }
+  },
+  {
+   "id": "node/12776615101",
+   "lat": 46.052143,
+   "lon": 14.507732,
+   "kind": "amenity/restaurant",
+   "name": "Dobra Vila Sendvičerija - Gourmet Sandwich",
+   "tags": {
+    "name": "Dobra Vila Sendvičerija - Gourmet Sandwich",
+    "amenity": "restaurant",
+    "addr:street": "Trubarjeva cesta",
+    "addr:housenumber": "11",
+    "addr:postcode": "1000"
+   }
+  },
+  {
+   "id": "node/12104792514",
+   "lat": 46.051498,
+   "lon": 14.50867,
+   "kind": "tourism/gallery",
+   "name": "DobraVaga",
+   "tags": {
+    "name": "DobraVaga",
+    "tourism": "gallery",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/12778675301",
+   "lat": 46.049029,
+   "lon": 14.506213,
+   "kind": "shop/deli",
+   "name": "Dobrote Dolenjske",
+   "tags": {
+    "name": "Dobrote Dolenjske",
+    "shop": "deli",
+    "addr:street": "Mestni trg",
+    "addr:housenumber": "17",
+    "addr:postcode": "1000"
+   }
+  },
+  {
+   "id": "node/6431382379",
+   "lat": 46.052895,
+   "lon": 14.51439,
+   "kind": "amenity/fast_food",
+   "name": "Dodo Pizza",
+   "tags": {
+    "name": "Dodo Pizza",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/10247017470",
+   "lat": 46.048501,
+   "lon": 14.500183,
+   "kind": "shop/pastry",
+   "name": "Domača peka",
+   "tags": {
+    "name": "Domača peka",
+    "shop": "pastry",
+    "addr:street": "Igriška ulica",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 08:00-19:00, Sa 08:00-13:00",
+    "phone": "+386 1 432 53 41",
+    "website": "https://www.domačapeka.si/"
+   }
+  },
+  {
+   "id": "node/14129575417",
+   "lat": 46.055646,
+   "lon": 14.502877,
+   "kind": "shop/furniture",
+   "name": "Donar",
+   "tags": {
+    "name": "Donar",
+    "shop": "furniture",
+    "addr:street": "Gosposvetska cesta",
+    "addr:housenumber": "10",
+    "addr:postcode": "1000",
+    "addr:city": "Ljubljana",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "contact:phone": "+386 51 308 743",
+    "website": "https://donar.si/"
+   }
+  },
+  {
+   "id": "node/11641527169",
+   "lat": 46.050505,
+   "lon": 14.508281,
+   "kind": "amenity/cafe",
+   "name": "Donut Tell",
+   "tags": {
+    "name": "Donut Tell",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/10820016367",
+   "lat": 46.047971,
+   "lon": 14.493635,
+   "kind": "craft/photographer",
+   "name": "DOPPS",
+   "tags": {
+    "name": "DOPPS",
+    "craft": "photographer"
+   }
+  },
+  {
+   "id": "node/14060804712",
+   "lat": 46.046939,
+   "lon": 14.495868,
+   "kind": "amenity/parcel_locker",
+   "name": "DPD",
+   "tags": {
+    "name": "DPD",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/12812372263",
+   "lat": 46.057043,
+   "lon": 14.516433,
+   "kind": "amenity/parcel_locker",
+   "name": "DPD Paketnik",
+   "tags": {
+    "name": "DPD Paketnik",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/12771768569",
+   "lat": 46.059777,
+   "lon": 14.497637,
+   "kind": "amenity/parcel_locker",
+   "name": "DPD Parcel Locker",
+   "tags": {
+    "name": "DPD Parcel Locker",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/13042566885",
+   "lat": 46.050856,
+   "lon": 14.509016,
+   "kind": "amenity/parcel_locker",
+   "name": "DPD Parcel Locker",
+   "tags": {
+    "name": "DPD Parcel Locker",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/10047334046",
+   "lat": 46.050428,
+   "lon": 14.507365,
+   "kind": "shop/stationery",
+   "name": "Drago",
+   "tags": {
+    "name": "Drago",
+    "shop": "stationery",
+    "addr:street": "Ciril-Metodov trg",
+    "addr:housenumber": "3",
+    "opening_hours": "Fr 08:00-15:00; Mo-Th 08:00-16:00; Sa,Su,PH off"
+   }
+  },
+  {
+   "id": "node/10047334059",
+   "lat": 46.050519,
+   "lon": 14.508492,
+   "kind": "shop/gift",
+   "name": "Dragon Shop",
+   "tags": {
+    "name": "Dragon Shop",
+    "shop": "gift",
+    "addr:street": "Ciril-Metodov trg",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  }
+ ]
+}

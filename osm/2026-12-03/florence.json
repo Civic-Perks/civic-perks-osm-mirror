@@ -1,0 +1,2656 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "florence",
+ "point": {
+  "lat": 43.77139,
+  "lon": 11.25417
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T22:20:46.290Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:19:06Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/1986154724",
+   "lat": 43.765763,
+   "lon": 11.249337,
+   "kind": "amenity/university",
+   "name": "Accademia Italiana",
+   "tags": {
+    "name": "Accademia Italiana",
+    "amenity": "university",
+    "addr:street": "Piazza dei Pitti",
+    "addr:housenumber": "15",
+    "addr:postcode": "50125",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+39 055 284616",
+    "website": "https://www.accademiaitaliana.com/"
+   }
+  },
+  {
+   "id": "node/1465242719",
+   "lat": 43.771396,
+   "lon": 11.259806,
+   "kind": "shop/leather",
+   "name": "Adam",
+   "tags": {
+    "name": "Adam",
+    "shop": "leather"
+   }
+  },
+  {
+   "id": "node/942605350",
+   "lat": 43.775523,
+   "lon": 11.245757,
+   "kind": "tourism/hotel",
+   "name": "Adler Cavalieri",
+   "tags": {
+    "name": "Adler Cavalieri",
+    "tourism": "hotel",
+    "phone": "+39 055 277810",
+    "website": "https://www.hoteladlercavalieri.com/"
+   }
+  },
+  {
+   "id": "node/2206536418",
+   "lat": 43.76703,
+   "lon": 11.241549,
+   "kind": "amenity/restaurant",
+   "name": "Al Tranvai",
+   "tags": {
+    "name": "Al Tranvai",
+    "amenity": "restaurant",
+    "addr:street": "Piazza Torquato Tasso",
+    "addr:housenumber": "14r",
+    "website": "http://www.altranvai.it"
+   }
+  },
+  {
+   "id": "node/938199512",
+   "lat": 43.776904,
+   "lon": 11.250321,
+   "kind": "tourism/hotel",
+   "name": "Albani",
+   "tags": {
+    "name": "Albani",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/946020178",
+   "lat": 43.770211,
+   "lon": 11.252025,
+   "kind": "tourism/hotel",
+   "name": "Albergo Porta Rossa",
+   "tags": {
+    "name": "Albergo Porta Rossa",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1325999205",
+   "lat": 43.775199,
+   "lon": 11.240428,
+   "kind": "tourism/hotel",
+   "name": "Anglo American Hotel Florence, Curio Collection by Hilton",
+   "tags": {
+    "name": "Anglo American Hotel Florence, Curio Collection by Hilton",
+    "tourism": "hotel",
+    "addr:street": "Via Solferino",
+    "addr:housenumber": "6",
+    "addr:postcode": "50123",
+    "addr:city": "Florence",
+    "phone": "+39 055 0218",
+    "website": "https://www.hilton.com/en/hotels/flrorqq-anglo-american-hotel-florence/"
+   }
+  },
+  {
+   "id": "node/1964736020",
+   "lat": 43.774944,
+   "lon": 11.252676,
+   "kind": "amenity/bar",
+   "name": "Antica Sosta degli Aldobrandini",
+   "tags": {
+    "name": "Antica Sosta degli Aldobrandini",
+    "amenity": "bar",
+    "addr:street": "Piazza Madonna degli Aldobrandini",
+    "addr:housenumber": "5",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 329 226392"
+   }
+  },
+  {
+   "id": "node/2322306345",
+   "lat": 43.769864,
+   "lon": 11.250764,
+   "kind": "tourism/hotel",
+   "name": "Antica Torre di Via Tornabuoni",
+   "tags": {
+    "name": "Antica Torre di Via Tornabuoni",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1715096057",
+   "lat": 43.768657,
+   "lon": 11.249986,
+   "kind": "tourism/artwork",
+   "name": "Autunno",
+   "tags": {
+    "name": "Autunno",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1670743564",
+   "lat": 43.770952,
+   "lon": 11.260719,
+   "kind": "amenity/nightclub",
+   "name": "Babylon",
+   "tags": {
+    "name": "Babylon",
+    "amenity": "nightclub",
+    "addr:street": "Via dei Pandolfini",
+    "addr:housenumber": "26r"
+   }
+  },
+  {
+   "id": "node/2157632090",
+   "lat": 43.77686,
+   "lon": 11.257539,
+   "kind": "amenity/atm",
+   "name": "Banca Sella",
+   "tags": {
+    "name": "Banca Sella",
+    "amenity": "atm",
+    "addr:street": "Via Camillo Cavour",
+    "addr:housenumber": "78r"
+   }
+  },
+  {
+   "id": "node/2157632098",
+   "lat": 43.77674,
+   "lon": 11.25747,
+   "kind": "amenity/bank",
+   "name": "Banca Sella",
+   "tags": {
+    "name": "Banca Sella",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-13:00,14:45-15:30; Sa-Su closed",
+    "phone": "+39 055 291074"
+   }
+  },
+  {
+   "id": "node/1465243908",
+   "lat": 43.771551,
+   "lon": 11.257853,
+   "kind": "amenity/bar",
+   "name": "Bar 16",
+   "tags": {
+    "name": "Bar 16",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1820246445",
+   "lat": 43.7762,
+   "lon": 11.250125,
+   "kind": "amenity/cafe",
+   "name": "Bar Centrale",
+   "tags": {
+    "name": "Bar Centrale",
+    "amenity": "cafe",
+    "addr:street": "Largo Fratelli Alinari",
+    "addr:housenumber": "8",
+    "addr:postcode": "50129"
+   }
+  },
+  {
+   "id": "node/2316377816",
+   "lat": 43.76469,
+   "lon": 11.25012,
+   "kind": "amenity/cafe",
+   "name": "Bar Pitti",
+   "tags": {
+    "name": "Bar Pitti",
+    "amenity": "cafe",
+    "addr:street": "Piazza di Pitti",
+    "addr:housenumber": "1",
+    "addr:postcode": "50125",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1461105090",
+   "lat": 43.771472,
+   "lon": 11.264696,
+   "kind": "amenity/pub",
+   "name": "Bar Plaz",
+   "tags": {
+    "name": "Bar Plaz",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1280001549",
+   "lat": 43.7768,
+   "lon": 11.249467,
+   "kind": "amenity/cafe",
+   "name": "Bar Tonarelli",
+   "tags": {
+    "name": "Bar Tonarelli",
+    "amenity": "cafe",
+    "shop": "tobacco",
+    "addr:street": "Piazza della Stazione",
+    "addr:housenumber": "19-21/R",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1813784140",
+   "lat": 43.77108,
+   "lon": 11.25428,
+   "kind": "tourism/hotel",
+   "name": "BB Repubblica",
+   "tags": {
+    "name": "BB Repubblica",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/271147864",
+   "lat": 43.769133,
+   "lon": 11.251697,
+   "kind": "tourism/hotel",
+   "name": "Berchielli",
+   "tags": {
+    "name": "Berchielli",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1283618248",
+   "lat": 43.772347,
+   "lon": 11.259699,
+   "kind": "amenity/library",
+   "name": "Biblioteca delle Oblate",
+   "tags": {
+    "name": "Biblioteca delle Oblate",
+    "amenity": "library",
+    "addr:street": "Via dell'Oriuolo",
+    "addr:housenumber": "26",
+    "addr:postcode": "50122",
+    "opening_hours": "Mo 14:00-19:00; Tu 09:00-19:00; We-Fr 09:00-23:00; Sa 10:00-23:00; Su off",
+    "contact:website": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine/biblioteca-delle-oblate"
+   }
+  },
+  {
+   "id": "node/1701709643",
+   "lat": 43.773705,
+   "lon": 11.255039,
+   "kind": "shop/ticket",
+   "name": "Biglietteria Opera del Duomo",
+   "tags": {
+    "name": "Biglietteria Opera del Duomo",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/1337315368",
+   "lat": 43.770365,
+   "lon": 11.239755,
+   "kind": "amenity/pub",
+   "name": "Birreria Rione",
+   "tags": {
+    "name": "Birreria Rione",
+    "amenity": "pub",
+    "addr:street": "Via Pisana",
+    "addr:housenumber": "1 R"
+   }
+  },
+  {
+   "id": "node/1762906369",
+   "lat": 43.776764,
+   "lon": 11.254903,
+   "kind": "tourism/hotel",
+   "name": "Botticelli",
+   "tags": {
+    "name": "Botticelli",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1464829246",
+   "lat": 43.775302,
+   "lon": 11.260435,
+   "kind": "amenity/bar",
+   "name": "Brunellesco",
+   "tags": {
+    "name": "Brunellesco",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/660479091",
+   "lat": 43.76844,
+   "lon": 11.254021,
+   "kind": "amenity/restaurant",
+   "name": "Buca dell'Orafo",
+   "tags": {
+    "name": "Buca dell'Orafo",
+    "amenity": "restaurant",
+    "website": "https://bucadellorafo.it/"
+   }
+  },
+  {
+   "id": "node/660479093",
+   "lat": 43.773513,
+   "lon": 11.255102,
+   "kind": "amenity/restaurant",
+   "name": "Buca di San Giovanni",
+   "tags": {
+    "name": "Buca di San Giovanni",
+    "amenity": "restaurant",
+    "addr:street": "Piazza di San Giovanni",
+    "addr:housenumber": "8",
+    "website": "https://www.bucasangiovanni.it/"
+   }
+  },
+  {
+   "id": "node/1465267278",
+   "lat": 43.773503,
+   "lon": 11.25279,
+   "kind": "amenity/cafe",
+   "name": "Caffé Astra",
+   "tags": {
+    "name": "Caffé Astra",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1184195299",
+   "lat": 43.771023,
+   "lon": 11.26641,
+   "kind": "amenity/cafe",
+   "name": "Caffè Cibreo",
+   "tags": {
+    "name": "Caffè Cibreo",
+    "amenity": "cafe",
+    "addr:street": "Via Andrea del Verrocchio",
+    "addr:housenumber": "5 R",
+    "addr:city": "Firenze",
+    "opening_hours": "09:00-24:00",
+    "website": "https://www.cibreo.com"
+   }
+  },
+  {
+   "id": "node/946018387",
+   "lat": 43.771948,
+   "lon": 11.253704,
+   "kind": "amenity/cafe",
+   "name": "Caffè Concerto Paszkowski",
+   "tags": {
+    "name": "Caffè Concerto Paszkowski",
+    "amenity": "cafe",
+    "tourism": "attraction",
+    "addr:street": "Piazza della Repubblica",
+    "addr:housenumber": "35 R",
+    "addr:city": "Firenze",
+    "phone": "+39 055 210236"
+   }
+  },
+  {
+   "id": "node/946018422",
+   "lat": 43.771945,
+   "lon": 11.254283,
+   "kind": "amenity/cafe",
+   "name": "Caffè Gilli",
+   "tags": {
+    "name": "Caffè Gilli",
+    "amenity": "cafe",
+    "addr:street": "Via Roma",
+    "addr:housenumber": "1r",
+    "addr:postcode": "50123",
+    "contact:phone": "+39 055 213896",
+    "contact:website": "https://www.caffegilli.com/"
+   }
+  },
+  {
+   "id": "node/2292273537",
+   "lat": 43.77003,
+   "lon": 11.255361,
+   "kind": "amenity/cafe",
+   "name": "Caffè Perseo",
+   "tags": {
+    "name": "Caffè Perseo",
+    "amenity": "cafe",
+    "addr:street": "Piazza della Signoria",
+    "addr:housenumber": "16r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 2398316"
+   }
+  },
+  {
+   "id": "node/1464818773",
+   "lat": 43.774584,
+   "lon": 11.256695,
+   "kind": "amenity/cafe",
+   "name": "Caffé Ricasoli",
+   "tags": {
+    "name": "Caffé Ricasoli",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1283622347",
+   "lat": 43.77202,
+   "lon": 11.249664,
+   "kind": "amenity/cafe",
+   "name": "Caffè San Pancrazio",
+   "tags": {
+    "name": "Caffè San Pancrazio",
+    "amenity": "cafe",
+    "addr:street": "Via della Spada",
+    "addr:housenumber": "37r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1283619031",
+   "lat": 43.772559,
+   "lon": 11.259479,
+   "kind": "amenity/cafe",
+   "name": "Caffeteria delle Oblate",
+   "tags": {
+    "name": "Caffeteria delle Oblate",
+    "amenity": "cafe",
+    "addr:street": "Via dell'Oriuolo",
+    "addr:housenumber": "26",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "opening_hours": "We-Fr 09:00-22:30; Mo 14:00-19:00; Tu 09:00-20:00; Sa 10:00-22:30",
+    "phone": "+39 035 4284175"
+   }
+  },
+  {
+   "id": "node/1464822469",
+   "lat": 43.774905,
+   "lon": 11.259162,
+   "kind": "amenity/cafe",
+   "name": "Caffetteria Sara",
+   "tags": {
+    "name": "Caffetteria Sara",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/763081042",
+   "lat": 43.77092,
+   "lon": 11.255682,
+   "kind": "amenity/bar",
+   "name": "Cantinetta da Verrazzano",
+   "tags": {
+    "name": "Cantinetta da Verrazzano",
+    "amenity": "bar",
+    "addr:street": "Via dei Tavolini"
+   }
+  },
+  {
+   "id": "node/1172268366",
+   "lat": 43.767934,
+   "lon": 11.256077,
+   "kind": "amenity/police",
+   "name": "Carabinieri - Comando Stazione Firenze Uffizi",
+   "tags": {
+    "name": "Carabinieri - Comando Stazione Firenze Uffizi",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/1014217932",
+   "lat": 43.765876,
+   "lon": 11.250849,
+   "kind": "amenity/police",
+   "name": "Carabinieri - Pitti",
+   "tags": {
+    "name": "Carabinieri - Pitti",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/2292273542",
+   "lat": 43.772529,
+   "lon": 11.25876,
+   "kind": "shop/convenience",
+   "name": "Carrefour Express",
+   "tags": {
+    "name": "Carrefour Express",
+    "shop": "convenience",
+    "addr:street": "Via dell'Oriuolo",
+    "addr:housenumber": "66 rosso",
+    "opening_hours": "Mo-Sa 08:00-23:00; Su 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/1465235209",
+   "lat": 43.771512,
+   "lon": 11.262896,
+   "kind": "shop/curtain",
+   "name": "Centro arredo tessile",
+   "tags": {
+    "name": "Centro arredo tessile",
+    "shop": "curtain"
+   }
+  },
+  {
+   "id": "node/1464813762",
+   "lat": 43.774691,
+   "lon": 11.252444,
+   "kind": "amenity/restaurant",
+   "name": "Ciro & sons",
+   "tags": {
+    "name": "Ciro & sons",
+    "amenity": "restaurant",
+    "addr:street": "Via del Giglio",
+    "addr:housenumber": "28r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "website": "https://www.ciroandsons.com/"
+   }
+  },
+  {
+   "id": "node/1331401263",
+   "lat": 43.765154,
+   "lon": 11.248098,
+   "kind": "tourism/artwork",
+   "name": "Colonna di San Felice",
+   "tags": {
+    "name": "Colonna di San Felice",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/765383571",
+   "lat": 43.775804,
+   "lon": 11.25774,
+   "kind": "office/government",
+   "name": "Consiglio Regionale della Toscana",
+   "tags": {
+    "name": "Consiglio Regionale della Toscana",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1728199111",
+   "lat": 43.769916,
+   "lon": 11.263387,
+   "kind": "amenity/restaurant",
+   "name": "da Que' Ganzi",
+   "tags": {
+    "name": "da Que' Ganzi",
+    "amenity": "restaurant",
+    "addr:street": "Via Ghibellina",
+    "addr:housenumber": "70r",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "phone": "+39 055 2260010",
+    "website": "https://www.daqueiganzi.it/"
+   }
+  },
+  {
+   "id": "node/1715189878",
+   "lat": 43.769125,
+   "lon": 11.24647,
+   "kind": "amenity/restaurant",
+   "name": "Dante",
+   "tags": {
+    "name": "Dante",
+    "amenity": "restaurant",
+    "addr:street": "Piazza Nazario Sauro",
+    "addr:housenumber": "12 R",
+    "opening_hours": "Mo-Su,PH 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/1280727034",
+   "lat": 43.769285,
+   "lon": 11.255903,
+   "kind": "tourism/artwork",
+   "name": "David",
+   "tags": {
+    "name": "David",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2292273541",
+   "lat": 43.771335,
+   "lon": 11.257878,
+   "kind": "shop/perfumery",
+   "name": "De Herbore",
+   "tags": {
+    "name": "De Herbore",
+    "shop": "perfumery",
+    "addr:street": "Via del Proconsolo",
+    "addr:housenumber": "43r",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+39 055 211706"
+   }
+  },
+  {
+   "id": "node/1464862099",
+   "lat": 43.773772,
+   "lon": 11.263624,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia al Canto di Candeli",
+   "tags": {
+    "name": "Farmacia al Canto di Candeli",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1465232086",
+   "lat": 43.771311,
+   "lon": 11.263862,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia del Canto delle Rondini",
+   "tags": {
+    "name": "Farmacia del Canto delle Rondini",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1465244781",
+   "lat": 43.771426,
+   "lon": 11.257435,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia del Corso",
+   "tags": {
+    "name": "Farmacia del Corso",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1464827807",
+   "lat": 43.775499,
+   "lon": 11.260022,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia della Rotonda",
+   "tags": {
+    "name": "Farmacia della Rotonda",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 09:30-13:00, Mo-Fr 15:30-20:00, Sa 15:00-18:00",
+    "phone": "+39 055 211669"
+   }
+  },
+  {
+   "id": "node/1464813782",
+   "lat": 43.774588,
+   "lon": 11.253015,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Roma Universale",
+   "tags": {
+    "name": "Farmacia Roma Universale",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1465250326",
+   "lat": 43.771419,
+   "lon": 11.255622,
+   "kind": "shop/ice_cream",
+   "name": "Festival del gelato",
+   "tags": {
+    "name": "Festival del gelato",
+    "shop": "ice_cream"
+   }
+  },
+  {
+   "id": "node/335926924",
+   "lat": 43.773273,
+   "lon": 11.254059,
+   "kind": "amenity/restaurant",
+   "name": "Fiaschetteria Nuvoli",
+   "tags": {
+    "name": "Fiaschetteria Nuvoli",
+    "amenity": "restaurant",
+    "addr:street": "Piazza dell'Olio",
+    "addr:housenumber": "15/r",
+    "addr:postcode": "50123",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "phone": "+390552396616"
+   }
+  },
+  {
+   "id": "node/1283599989",
+   "lat": 43.773821,
+   "lon": 11.255589,
+   "kind": "amenity/university",
+   "name": "Florence Design Academy",
+   "tags": {
+    "name": "Florence Design Academy",
+    "amenity": "university",
+    "addr:street": "Via Martelli",
+    "addr:housenumber": "4",
+    "website": "https://www.florencedesignacademy.com/"
+   }
+  },
+  {
+   "id": "node/2292273545",
+   "lat": 43.767005,
+   "lon": 11.247599,
+   "kind": "tourism/museum",
+   "name": "Fondazione Salvatore Romano",
+   "tags": {
+    "name": "Fondazione Salvatore Romano",
+    "tourism": "museum",
+    "addr:street": "Piazza Santo Spirito",
+    "addr:housenumber": "29"
+   }
+  },
+  {
+   "id": "node/861471375",
+   "lat": 43.768136,
+   "lon": 11.249837,
+   "kind": "amenity/fountain",
+   "name": "Fontana dello Sprone",
+   "tags": {
+    "name": "Fontana dello Sprone",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/939927462",
+   "lat": 43.777017,
+   "lon": 11.266284,
+   "kind": "tourism/hotel",
+   "name": "Four Seasons Hotel Firenze",
+   "tags": {
+    "name": "Four Seasons Hotel Firenze",
+    "tourism": "hotel",
+    "phone": "+39 055 26261",
+    "website": "https://www.fourseasons.com/florence"
+   }
+  },
+  {
+   "id": "node/1468429068",
+   "lat": 43.769033,
+   "lon": 11.259437,
+   "kind": "amenity/restaurant",
+   "name": "Francesco Vini",
+   "tags": {
+    "name": "Francesco Vini",
+    "amenity": "restaurant",
+    "addr:street": "Borgo die Greci",
+    "addr:housenumber": "7 R",
+    "website": "https://www.francescovini.com/"
+   }
+  },
+  {
+   "id": "node/1536508344",
+   "lat": 43.768772,
+   "lon": 11.256172,
+   "kind": "tourism/museum",
+   "name": "Gabinetto dei Disegni e delle Stampe degli Uffizi",
+   "tags": {
+    "name": "Gabinetto dei Disegni e delle Stampe degli Uffizi",
+    "tourism": "museum",
+    "addr:street": "Via della Ninna",
+    "addr:housenumber": "5",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "phone": "+39 055 2388671",
+    "website": "https://www.uffizi.it/gli-uffizi/disegni-e-stampe"
+   }
+  },
+  {
+   "id": "node/560308250",
+   "lat": 43.776917,
+   "lon": 11.258758,
+   "kind": "tourism/museum",
+   "name": "Galleria dell'Accademia",
+   "tags": {
+    "name": "Galleria dell'Accademia",
+    "tourism": "museum",
+    "addr:street": "Via Ricasoli",
+    "addr:housenumber": "58/60",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "opening_hours": "Tu-Su 08:15-18:50; Mo off; Jan 01 off; Dec 25 off",
+    "phone": "+39 055 098 7100",
+    "website": "https://www.galleriaaccademiafirenze.it"
+   }
+  },
+  {
+   "id": "node/1135808773",
+   "lat": 43.764947,
+   "lon": 11.250018,
+   "kind": "tourism/museum",
+   "name": "Galleria Palatina",
+   "tags": {
+    "name": "Galleria Palatina",
+    "tourism": "museum",
+    "addr:street": "Piazza dei Pitti",
+    "addr:housenumber": "1",
+    "addr:postcode": "50125",
+    "addr:city": "Firenze",
+    "opening_hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
+    "phone": "+39 055 2388611",
+    "website": "https://www.uffizi.it/palazzo-pitti/galleria-palatina"
+   }
+  },
+  {
+   "id": "node/1848323939",
+   "lat": 43.767417,
+   "lon": 11.251773,
+   "kind": "amenity/parking_entrance",
+   "name": "Garage Anglo Americano",
+   "tags": {
+    "name": "Garage Anglo Americano",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/468096517",
+   "lat": 43.764928,
+   "lon": 11.259814,
+   "kind": "amenity/ice_cream",
+   "name": "Gelateria Vivaldi",
+   "tags": {
+    "name": "Gelateria Vivaldi",
+    "amenity": "ice_cream",
+    "addr:street": "Via dei Renai",
+    "addr:housenumber": "15 R",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo,Tu 08:30-19:30; We-Fr 08:30-24:00; Sa,Su 10:00-24:00",
+    "phone": "+39 055 2343185"
+   }
+  },
+  {
+   "id": "node/939932877",
+   "lat": 43.770633,
+   "lon": 11.252031,
+   "kind": "tourism/hotel",
+   "name": "Golden Tower",
+   "tags": {
+    "name": "Golden Tower",
+    "tourism": "hotel",
+    "phone": "+39 055 287860",
+    "website": "https://www.goldentowerhotel.it/"
+   }
+  },
+  {
+   "id": "node/1277940911",
+   "lat": 43.777723,
+   "lon": 11.258222,
+   "kind": "amenity/cafe",
+   "name": "Gran Caffè San Marco",
+   "tags": {
+    "name": "Gran Caffè San Marco",
+    "amenity": "cafe",
+    "contact:phone": "+39 055 215833",
+    "contact:website": "http://www.grancaffesanmarco.it/"
+   }
+  },
+  {
+   "id": "node/939956959",
+   "lat": 43.77219,
+   "lon": 11.245024,
+   "kind": "tourism/hotel",
+   "name": "Grand Hotel",
+   "tags": {
+    "name": "Grand Hotel",
+    "tourism": "hotel",
+    "phone": "+39 055 27161",
+    "website": "www.starwood.com/grandflorence"
+   }
+  },
+  {
+   "id": "node/2292273550",
+   "lat": 43.768533,
+   "lon": 11.253621,
+   "kind": "shop/tobacco",
+   "name": "Guarnieri Andrea rivendita tabacchi n°83",
+   "tags": {
+    "name": "Guarnieri Andrea rivendita tabacchi n°83",
+    "shop": "tobacco",
+    "addr:street": "Via Por Santa Maria",
+    "addr:housenumber": "12r"
+   }
+  },
+  {
+   "id": "node/1312623748",
+   "lat": 43.771214,
+   "lon": 11.251252,
+   "kind": "shop/clothes",
+   "name": "Gucci",
+   "tags": {
+    "name": "Gucci",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 08:30-20:00"
+   }
+  },
+  {
+   "id": "node/1536508482",
+   "lat": 43.769715,
+   "lon": 11.256773,
+   "kind": "tourism/museum",
+   "name": "Gucci Museum",
+   "tags": {
+    "name": "Gucci Museum",
+    "tourism": "museum",
+    "phone": "+39 055 759 270 10",
+    "website": "https://guccigarden.gucci.com/"
+   }
+  },
+  {
+   "id": "node/829334006",
+   "lat": 43.777688,
+   "lon": 11.254775,
+   "kind": "tourism/hotel",
+   "name": "Guelfa",
+   "tags": {
+    "name": "Guelfa",
+    "tourism": "hotel",
+    "addr:street": "Via Guelfa",
+    "addr:housenumber": "28",
+    "addr:postcode": "50129",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/2287779018",
+   "lat": 43.770685,
+   "lon": 11.257974,
+   "kind": "amenity/restaurant",
+   "name": "Gusto Leo",
+   "tags": {
+    "name": "Gusto Leo",
+    "amenity": "restaurant",
+    "addr:street": "Via del Proconsolo",
+    "addr:housenumber": "8r",
+    "website": "http://www.gustoleo.com/"
+   }
+  },
+  {
+   "id": "node/1465260027",
+   "lat": 43.772081,
+   "lon": 11.253448,
+   "kind": "amenity/restaurant",
+   "name": "Hard Rock Cafe",
+   "tags": {
+    "name": "Hard Rock Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Via dei Brunelleschi",
+    "addr:housenumber": "1",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Th 11:00-00:00; Fr-Sa 11:00-01:00; Su 11:00-00:00",
+    "phone": "+39 085277841",
+    "website": "https://www.hardrockcafe.com/location/florence/"
+   }
+  },
+  {
+   "id": "node/939958929",
+   "lat": 43.771727,
+   "lon": 11.252236,
+   "kind": "tourism/hotel",
+   "name": "Helvetia & Bristol",
+   "tags": {
+    "name": "Helvetia & Bristol",
+    "tourism": "hotel",
+    "addr:street": "Via dei Pescioni",
+    "addr:housenumber": "2",
+    "phone": "+39 055 26651",
+    "website": "https://collezione.starhotels.com/it/i-nostri-hotel/helvetia-e-bristol-firenze/?gclid=CjwKCAjws8yUBhA1EiwAi_tpEXlIQX1ARDiTMa2KXPXuj7Me-00hzpSpQ0_FHif4Ajsw84vO5h7tXhoCviEQAvD_BwE"
+   }
+  },
+  {
+   "id": "node/468096513",
+   "lat": 43.765045,
+   "lon": 11.25872,
+   "kind": "amenity/pub",
+   "name": "High Bar",
+   "tags": {
+    "name": "High Bar",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/249264781",
+   "lat": 43.773092,
+   "lon": 11.263708,
+   "kind": "tourism/hotel",
+   "name": "Hotel Ariston",
+   "tags": {
+    "name": "Hotel Ariston",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1758491465",
+   "lat": 43.77338,
+   "lon": 11.251421,
+   "kind": "tourism/hotel",
+   "name": "Hotel Balcony",
+   "tags": {
+    "name": "Hotel Balcony",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/616615660",
+   "lat": 43.771726,
+   "lon": 11.255877,
+   "kind": "tourism/hotel",
+   "name": "Hotel Brunelleschi Firenze",
+   "tags": {
+    "name": "Hotel Brunelleschi Firenze",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1465268482",
+   "lat": 43.773519,
+   "lon": 11.252317,
+   "kind": "tourism/hotel",
+   "name": "Hotel Cerretani",
+   "tags": {
+    "name": "Hotel Cerretani",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1273220064",
+   "lat": 43.781185,
+   "lon": 11.258848,
+   "kind": "tourism/hotel",
+   "name": "Hotel Cimabue",
+   "tags": {
+    "name": "Hotel Cimabue",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1279998659",
+   "lat": 43.776698,
+   "lon": 11.255026,
+   "kind": "tourism/hotel",
+   "name": "Hotel Collodi",
+   "tags": {
+    "name": "Hotel Collodi",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/304977443",
+   "lat": 43.78073,
+   "lon": 11.254887,
+   "kind": "tourism/hotel",
+   "name": "Hotel Donatello Firenze",
+   "tags": {
+    "name": "Hotel Donatello Firenze",
+    "tourism": "hotel",
+    "phone": "+39 055 462 7472",
+    "website": "https://hoteldonatellofirenze.com/"
+   }
+  },
+  {
+   "id": "node/1289104397",
+   "lat": 43.773583,
+   "lon": 11.25629,
+   "kind": "tourism/hotel",
+   "name": "Hotel Duomo",
+   "tags": {
+    "name": "Hotel Duomo",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1289104398",
+   "lat": 43.774792,
+   "lon": 11.256112,
+   "kind": "tourism/hotel",
+   "name": "Hotel Fenice Palace",
+   "tags": {
+    "name": "Hotel Fenice Palace",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1378561366",
+   "lat": 43.771513,
+   "lon": 11.247164,
+   "kind": "tourism/hotel",
+   "name": "Hotel Goldoni",
+   "tags": {
+    "name": "Hotel Goldoni",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/938199329",
+   "lat": 43.779004,
+   "lon": 11.243616,
+   "kind": "tourism/hotel",
+   "name": "Hotel Golf",
+   "tags": {
+    "name": "Hotel Golf",
+    "tourism": "hotel",
+    "addr:street": "Viale Fratelli Rosselli",
+    "addr:housenumber": "56",
+    "addr:postcode": "50123",
+    "phone": "+39 055 281818",
+    "website": "https://www.hotelgolf.it"
+   }
+  },
+  {
+   "id": "node/1302409894",
+   "lat": 43.768476,
+   "lon": 11.253949,
+   "kind": "tourism/hotel",
+   "name": "Hotel Hermitage",
+   "tags": {
+    "name": "Hotel Hermitage",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/938199227",
+   "lat": 43.778113,
+   "lon": 11.244238,
+   "kind": "tourism/hotel",
+   "name": "Hotel Indigo",
+   "tags": {
+    "name": "Hotel Indigo",
+    "tourism": "hotel",
+    "addr:street": "Via Jacopo da Diacceto",
+    "addr:housenumber": "16/20",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 27390",
+    "website": "https://www.ihg.com/hotelindigo/hotels/gb/en/florence/flrvj/hoteldetail"
+   }
+  },
+  {
+   "id": "node/1325999158",
+   "lat": 43.774724,
+   "lon": 11.241268,
+   "kind": "tourism/hotel",
+   "name": "Hotel Kraft",
+   "tags": {
+    "name": "Hotel Kraft",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1340743818",
+   "lat": 43.767926,
+   "lon": 11.251579,
+   "kind": "tourism/hotel",
+   "name": "Hotel Lungarno",
+   "tags": {
+    "name": "Hotel Lungarno",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1575619293",
+   "lat": 43.778302,
+   "lon": 11.250751,
+   "kind": "tourism/hotel",
+   "name": "Hotel Mario's",
+   "tags": {
+    "name": "Hotel Mario's",
+    "tourism": "hotel",
+    "addr:street": "Via Faenza",
+    "addr:housenumber": "89"
+   }
+  },
+  {
+   "id": "node/1464864978",
+   "lat": 43.773039,
+   "lon": 11.262738,
+   "kind": "tourism/hotel",
+   "name": "Hotel Monna Lisa",
+   "tags": {
+    "name": "Hotel Monna Lisa",
+    "tourism": "hotel",
+    "website": "https://www.palazzomonnalisa.com/"
+   }
+  },
+  {
+   "id": "node/1464815093",
+   "lat": 43.775049,
+   "lon": 11.252819,
+   "kind": "tourism/hotel",
+   "name": "Hotel Palazzo Benci",
+   "tags": {
+    "name": "Hotel Palazzo Benci",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/946415604",
+   "lat": 43.779664,
+   "lon": 11.254795,
+   "kind": "tourism/hotel",
+   "name": "Hotel Piccadilly",
+   "tags": {
+    "name": "Hotel Piccadilly",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/660479092",
+   "lat": 43.7674,
+   "lon": 11.252588,
+   "kind": "tourism/hotel",
+   "name": "Hotel Pitti Palace",
+   "tags": {
+    "name": "Hotel Pitti Palace",
+    "tourism": "hotel",
+    "addr:street": "Borgo San Iacopo",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/304977475",
+   "lat": 43.781713,
+   "lon": 11.256998,
+   "kind": "tourism/hotel",
+   "name": "Hotel Royal",
+   "tags": {
+    "name": "Hotel Royal",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/271389932",
+   "lat": 43.764806,
+   "lon": 11.260587,
+   "kind": "tourism/hotel",
+   "name": "Hotel Silla",
+   "tags": {
+    "name": "Hotel Silla",
+    "tourism": "hotel",
+    "addr:street": "Via dei Renai",
+    "addr:housenumber": "5",
+    "addr:postcode": "50125",
+    "addr:city": "Firenze",
+    "phone": "+39 055 2342888",
+    "website": "https://www.hotelsilla.it/"
+   }
+  },
+  {
+   "id": "node/253248707",
+   "lat": 43.771419,
+   "lon": 11.261814,
+   "kind": "amenity/cafe",
+   "name": "I Dolci di Patrizio Cosi",
+   "tags": {
+    "name": "I Dolci di Patrizio Cosi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/935601025",
+   "lat": 43.77062,
+   "lon": 11.255458,
+   "kind": "amenity/fast_food",
+   "name": "I Fratellini",
+   "tags": {
+    "name": "I Fratellini",
+    "amenity": "fast_food",
+    "contact:phone": "+39 055 2396096"
+   }
+  },
+  {
+   "id": "node/1338337267",
+   "lat": 43.771344,
+   "lon": 11.261278,
+   "kind": "amenity/restaurant",
+   "name": "I Ghibellini",
+   "tags": {
+    "name": "I Ghibellini",
+    "amenity": "restaurant",
+    "opening_hours": "12:00-24:00",
+    "phone": "+39 055 214424",
+    "website": "https://www.ighibellini.com"
+   }
+  },
+  {
+   "id": "node/2110577947",
+   "lat": 43.770736,
+   "lon": 11.256094,
+   "kind": "amenity/fast_food",
+   "name": "I Maledetti Toscani",
+   "tags": {
+    "name": "I Maledetti Toscani",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1457997572",
+   "lat": 43.774202,
+   "lon": 11.245465,
+   "kind": "amenity/restaurant",
+   "name": "Ì Vinaino",
+   "tags": {
+    "name": "Ì Vinaino",
+    "amenity": "restaurant",
+    "addr:street": "Via Palazzuolo",
+    "addr:housenumber": "124",
+    "addr:postcode": "50123"
+   }
+  },
+  {
+   "id": "node/1465243197",
+   "lat": 43.771566,
+   "lon": 11.259313,
+   "kind": "amenity/bar",
+   "name": "I visacci",
+   "tags": {
+    "name": "I visacci",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/335930294",
+   "lat": 43.771192,
+   "lon": 11.266431,
+   "kind": "amenity/restaurant",
+   "name": "Il Cibreo",
+   "tags": {
+    "name": "Il Cibreo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1448746865",
+   "lat": 43.777463,
+   "lon": 11.251134,
+   "kind": "tourism/guest_house",
+   "name": "Il Ghiro Guesthouse",
+   "tags": {
+    "name": "Il Ghiro Guesthouse",
+    "tourism": "guest_house",
+    "addr:street": "Via Faenza",
+    "addr:housenumber": "63",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 282086",
+    "website": "https://www.ilghiro.it/"
+   }
+  },
+  {
+   "id": "node/595642611",
+   "lat": 43.77906,
+   "lon": 11.254103,
+   "kind": "amenity/restaurant",
+   "name": "Il giardino di Barbano",
+   "tags": {
+    "name": "Il giardino di Barbano",
+    "amenity": "restaurant",
+    "phone": "+39 055 486752"
+   }
+  },
+  {
+   "id": "node/1283622346",
+   "lat": 43.771604,
+   "lon": 11.249303,
+   "kind": "amenity/restaurant",
+   "name": "Il Latini",
+   "tags": {
+    "name": "Il Latini",
+    "amenity": "restaurant",
+    "addr:street": "Via dei Palchetti",
+    "addr:housenumber": "6/r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Tu-Fr 19:30-22:30; Sa,Su 12:30-14:30,19:30-22:30; PH off",
+    "phone": "+39 055 210916",
+    "website": "https://www.illatini.com/"
+   }
+  },
+  {
+   "id": "node/938196149",
+   "lat": 43.78077,
+   "lon": 11.253969,
+   "kind": "amenity/taxi",
+   "name": "Indipendenza",
+   "tags": {
+    "name": "Indipendenza",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/468096490",
+   "lat": 43.775576,
+   "lon": 11.256267,
+   "kind": "tourism/information",
+   "name": "Informazioni turistiche",
+   "tags": {
+    "name": "Informazioni turistiche",
+    "tourism": "information",
+    "addr:street": "Via Cavour",
+    "addr:housenumber": "1 R",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Sa 08:30-18:30",
+    "contact:phone": "+39 055 290832;+39 055 290833",
+    "website": "https://en.comune.fi.it/city/culture_and_tourism/tourist_information.htm"
+   }
+  },
+  {
+   "id": "node/829319673",
+   "lat": 43.775203,
+   "lon": 11.248979,
+   "kind": "tourism/information",
+   "name": "Informazioni turistiche",
+   "tags": {
+    "name": "Informazioni turistiche",
+    "tourism": "information",
+    "addr:street": "Piazza della Stazione",
+    "addr:housenumber": "4",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1464813685",
+   "lat": 43.77471,
+   "lon": 11.252111,
+   "kind": "amenity/pub",
+   "name": "Irish pub",
+   "tags": {
+    "name": "Irish pub",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1465237711",
+   "lat": 43.771419,
+   "lon": 11.262403,
+   "kind": "amenity/cafe",
+   "name": "John Borno",
+   "tags": {
+    "name": "John Borno",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1305738534",
+   "lat": 43.778636,
+   "lon": 11.257426,
+   "kind": "amenity/pub",
+   "name": "kitsch Deux",
+   "tags": {
+    "name": "kitsch Deux",
+    "amenity": "pub",
+    "addr:street": "Via San Gallo",
+    "addr:housenumber": "22r"
+   }
+  },
+  {
+   "id": "node/2361641088",
+   "lat": 43.763193,
+   "lon": 11.262116,
+   "kind": "shop/convenience",
+   "name": "L'Angolo dell'Erta",
+   "tags": {
+    "name": "L'Angolo dell'Erta",
+    "shop": "convenience",
+    "addr:street": "Erta Canina",
+    "addr:housenumber": "1 R",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1341528408",
+   "lat": 43.76279,
+   "lon": 11.260971,
+   "kind": "amenity/restaurant",
+   "name": "La Beppa Fioraia",
+   "tags": {
+    "name": "La Beppa Fioraia",
+    "amenity": "restaurant",
+    "website": "https://www.beppafioraia.it/"
+   }
+  },
+  {
+   "id": "node/2292273559",
+   "lat": 43.777239,
+   "lon": 11.253387,
+   "kind": "amenity/restaurant",
+   "name": "La Burrasca",
+   "tags": {
+    "name": "La Burrasca",
+    "amenity": "restaurant",
+    "addr:street": "Via Panicale",
+    "addr:housenumber": "6r",
+    "opening_hours": "Mo-Su 12:00-15:00,19:00-23:00",
+    "phone": "+39 055 215827"
+   }
+  },
+  {
+   "id": "node/2246172752",
+   "lat": 43.773525,
+   "lon": 11.253283,
+   "kind": "shop/books",
+   "name": "La Feltrinelli",
+   "tags": {
+    "name": "La Feltrinelli",
+    "shop": "books",
+    "addr:street": "Via dei Cerretani",
+    "addr:housenumber": "40r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Su 10:00-20:00; Mo-Sa 09:00-20:00",
+    "website": "https://www.lafeltrinelli.it/"
+   }
+  },
+  {
+   "id": "node/1465242379",
+   "lat": 43.771475,
+   "lon": 11.260067,
+   "kind": "amenity/cafe",
+   "name": "La Loggia degli Albizi",
+   "tags": {
+    "name": "La Loggia degli Albizi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/589084736",
+   "lat": 43.775071,
+   "lon": 11.242858,
+   "kind": "amenity/restaurant",
+   "name": "La Rotonda",
+   "tags": {
+    "name": "La Rotonda",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1106259426",
+   "lat": 43.772225,
+   "lon": 11.249565,
+   "kind": "amenity/restaurant",
+   "name": "La Spada Osteria",
+   "tags": {
+    "name": "La Spada Osteria",
+    "amenity": "restaurant",
+    "addr:street": "Via della Spada",
+    "addr:housenumber": "62 R",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 218757",
+    "website": "https://ristorantelaspada.it/"
+   }
+  },
+  {
+   "id": "node/1464857850",
+   "lat": 43.774009,
+   "lon": 11.263094,
+   "kind": "amenity/cafe",
+   "name": "Latteria Caffelatte",
+   "tags": {
+    "name": "Latteria Caffelatte",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/946019247",
+   "lat": 43.771085,
+   "lon": 11.253925,
+   "kind": "tourism/attraction",
+   "name": "Le Giubbe Rosse",
+   "tags": {
+    "name": "Le Giubbe Rosse",
+    "tourism": "attraction",
+    "addr:street": "Piazza della Repubblica",
+    "addr:housenumber": "13r",
+    "phone": "+39 055 212280"
+   }
+  },
+  {
+   "id": "node/1465246094",
+   "lat": 43.771431,
+   "lon": 11.257326,
+   "kind": "shop/yes",
+   "name": "Le Vanita",
+   "tags": {
+    "name": "Le Vanita",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/2246172746",
+   "lat": 43.773545,
+   "lon": 11.254113,
+   "kind": "shop/books",
+   "name": "Libraccio",
+   "tags": {
+    "name": "Libraccio",
+    "shop": "books",
+    "addr:street": "Via de' Cerretani",
+    "addr:housenumber": "16r",
+    "phone": "+39055287339"
+   }
+  },
+  {
+   "id": "node/1298133447",
+   "lat": 43.771488,
+   "lon": 11.261453,
+   "kind": "amenity/pub",
+   "name": "Lion's Fountain Irish Pub",
+   "tags": {
+    "name": "Lion's Fountain Irish Pub",
+    "amenity": "pub",
+    "opening_hours": "Mo-Fr 12:00-01:30; Sa-Su 12:00-02:00",
+    "phone": "+39 055 234 4412",
+    "website": "https://www.thelionsfountain.com"
+   }
+  },
+  {
+   "id": "node/270941651",
+   "lat": 43.77494,
+   "lon": 11.251228,
+   "kind": "tourism/hotel",
+   "name": "Majestic",
+   "tags": {
+    "name": "Majestic",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1986130364",
+   "lat": 43.772148,
+   "lon": 11.254319,
+   "kind": "shop/clothes",
+   "name": "Massimo Dutti",
+   "tags": {
+    "name": "Massimo Dutti",
+    "shop": "clothes",
+    "addr:street": "Via Roma",
+    "addr:housenumber": "5",
+    "addr:postcode": "50121",
+    "addr:city": "Firenze",
+    "phone": "+39 055 219443",
+    "website": "https://www.massimodutti.com/"
+   }
+  },
+  {
+   "id": "node/1280026678",
+   "lat": 43.776331,
+   "lon": 11.24967,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Piazza della Stazione",
+    "addr:housenumber": "25-37",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Su,PH 00:00-00:00",
+    "phone": "+39 055 282885"
+   }
+  },
+  {
+   "id": "node/1294141007",
+   "lat": 43.772016,
+   "lon": 11.254876,
+   "kind": "tourism/hotel",
+   "name": "Medici",
+   "tags": {
+    "name": "Medici",
+    "tourism": "hotel",
+    "addr:street": "Via dei Medici",
+    "addr:housenumber": "6",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 284818",
+    "website": "https://www.hotelmedici.it/"
+   }
+  },
+  {
+   "id": "node/1715109979",
+   "lat": 43.767549,
+   "lon": 11.256026,
+   "kind": "amenity/clock",
+   "name": "Meridiana Monumentale",
+   "tags": {
+    "name": "Meridiana Monumentale",
+    "amenity": "clock"
+   }
+  },
+  {
+   "id": "node/1465264827",
+   "lat": 43.772829,
+   "lon": 11.253433,
+   "kind": "amenity/atm",
+   "name": "Monte dei Paschi di Siena",
+   "tags": {
+    "name": "Monte dei Paschi di Siena",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/2157632103",
+   "lat": 43.776288,
+   "lon": 11.248954,
+   "kind": "amenity/bank",
+   "name": "Monte dei Paschi di Siena",
+   "tags": {
+    "name": "Monte dei Paschi di Siena",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/939960711",
+   "lat": 43.775388,
+   "lon": 11.241302,
+   "kind": "tourism/hotel",
+   "name": "Montebello Splendid",
+   "tags": {
+    "name": "Montebello Splendid",
+    "tourism": "hotel",
+    "phone": "+39 055 27471"
+   }
+  },
+  {
+   "id": "node/1986139151",
+   "lat": 43.77067,
+   "lon": 11.254491,
+   "kind": "shop/clothes",
+   "name": "Murphy & Nye",
+   "tags": {
+    "name": "Murphy & Nye",
+    "shop": "clothes",
+    "addr:street": "Via Calimala",
+    "addr:housenumber": "16/18R",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "phone": "+39 055 2658035",
+    "website": "https://store.murphynye.com/"
+   }
+  },
+  {
+   "id": "node/1701709642",
+   "lat": 43.776588,
+   "lon": 11.261309,
+   "kind": "tourism/museum",
+   "name": "Museo Archeologico Nazionale di Firenze",
+   "tags": {
+    "name": "Museo Archeologico Nazionale di Firenze",
+    "tourism": "museum",
+    "addr:street": "Piazza della Santissima Annunziata",
+    "addr:housenumber": "9b",
+    "addr:postcode": "50121",
+    "addr:city": "Firenze",
+    "opening_hours": "Tu-Fr 08:30-19:00; Mo,Sa,Su[1,3],PH 08:30-14:00; Su[2,4-5] off; Jan 01 off; Dec 25 off",
+    "website": "https://cultura.gov.it/luogo/maf-museo-archeologico-nazionale-di-firenze"
+   }
+  },
+  {
+   "id": "node/1701709655",
+   "lat": 43.772803,
+   "lon": 11.255238,
+   "kind": "tourism/museum",
+   "name": "Museo del Bigallo",
+   "tags": {
+    "name": "Museo del Bigallo",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/1536508367",
+   "lat": 43.770676,
+   "lon": 11.255182,
+   "kind": "tourism/museum",
+   "name": "Museo di Orsanmichele",
+   "tags": {
+    "name": "Museo di Orsanmichele",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/949722969",
+   "lat": 43.764971,
+   "lon": 11.258395,
+   "kind": "tourism/museum",
+   "name": "Museo Stefano Bardini",
+   "tags": {
+    "name": "Museo Stefano Bardini",
+    "tourism": "museum",
+    "addr:street": "Via dei Renai",
+    "addr:housenumber": "37",
+    "opening_hours": "Mo,Fr-Su 11:00-17:00; Tu-Th off"
+   }
+  },
+  {
+   "id": "node/1290434689",
+   "lat": 43.773807,
+   "lon": 11.250974,
+   "kind": "tourism/hotel",
+   "name": "Nizza",
+   "tags": {
+    "name": "Nizza",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/938196366",
+   "lat": 43.773115,
+   "lon": 11.249712,
+   "kind": "amenity/taxi",
+   "name": "Novella",
+   "tags": {
+    "name": "Novella",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/946019555",
+   "lat": 43.771061,
+   "lon": 11.25428,
+   "kind": "tourism/hotel",
+   "name": "Olimpia",
+   "tags": {
+    "name": "Olimpia",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1359629069",
+   "lat": 43.769456,
+   "lon": 11.246885,
+   "kind": "amenity/bar",
+   "name": "One Eyed Jack",
+   "tags": {
+    "name": "One Eyed Jack",
+    "amenity": "bar",
+    "addr:street": "Piazza Nazario Sauro",
+    "addr:housenumber": "2 R",
+    "addr:postcode": "50124",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Su 18:00-02:00",
+    "phone": "+39 055 0944561"
+   }
+  },
+  {
+   "id": "node/1464813929",
+   "lat": 43.77462,
+   "lon": 11.252859,
+   "kind": "amenity/restaurant",
+   "name": "Osteria Cipolla Rossa",
+   "tags": {
+    "name": "Osteria Cipolla Rossa",
+    "amenity": "restaurant",
+    "addr:street": "Via dei Conti",
+    "addr:housenumber": "53r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "website": "https://www.osteriacipollarossa.com/"
+   }
+  },
+  {
+   "id": "node/1457867979",
+   "lat": 43.773099,
+   "lon": 11.247575,
+   "kind": "amenity/restaurant",
+   "name": "Osteria dei Centopoveri",
+   "tags": {
+    "name": "Osteria dei Centopoveri",
+    "amenity": "restaurant",
+    "addr:street": "Via Palazzuolo",
+    "addr:housenumber": "31r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Su 12:00-15:00, 19:00-23:00",
+    "phone": "+39 055 218846",
+    "website": "http://www.centopoveri.it"
+   }
+  },
+  {
+   "id": "node/939963818",
+   "lat": 43.769934,
+   "lon": 11.262375,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Firence by Baglioni Hotels & Resorts",
+   "tags": {
+    "name": "Palazzo Firence by Baglioni Hotels & Resorts",
+    "tourism": "hotel",
+    "addr:street": "Via Ghibellina",
+    "addr:housenumber": "87",
+    "addr:postcode": "50122",
+    "addr:city": "Firenze",
+    "phone": "+39 055 094 9960",
+    "website": "https://florence.baglionihotels.com/"
+   }
+  },
+  {
+   "id": "node/2307049045",
+   "lat": 43.772199,
+   "lon": 11.256558,
+   "kind": "shop/books",
+   "name": "Paperback Exchange",
+   "tags": {
+    "name": "Paperback Exchange",
+    "shop": "books",
+    "addr:street": "Via delle Oche",
+    "addr:housenumber": "4r",
+    "addr:city": "Firenze",
+    "phone": "+39 055 293460",
+    "website": "https://papex.it"
+   }
+  },
+  {
+   "id": "node/1107513310",
+   "lat": 43.773502,
+   "lon": 11.251411,
+   "kind": "tourism/hotel",
+   "name": "Paris",
+   "tags": {
+    "name": "Paris",
+    "tourism": "hotel",
+    "website": "https://www.parishotel.it/index-it.php"
+   }
+  },
+  {
+   "id": "node/268632058",
+   "lat": 43.771585,
+   "lon": 11.253272,
+   "kind": "tourism/hotel",
+   "name": "Pendini",
+   "tags": {
+    "name": "Pendini",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/763092852",
+   "lat": 43.766081,
+   "lon": 11.250076,
+   "kind": "shop/wine",
+   "name": "Pitti",
+   "tags": {
+    "name": "Pitti",
+    "shop": "wine",
+    "addr:street": "Piazza Pitti",
+    "addr:housenumber": "35r",
+    "addr:postcode": "50100",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Su 12:00-23:00"
+   }
+  },
+  {
+   "id": "node/938208923",
+   "lat": 43.765905,
+   "lon": 11.249765,
+   "kind": "amenity/taxi",
+   "name": "Pitti",
+   "tags": {
+    "name": "Pitti",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/2157632107",
+   "lat": 43.779768,
+   "lon": 11.259556,
+   "kind": "amenity/post_office",
+   "name": "Poste Italiane",
+   "tags": {
+    "name": "Poste Italiane",
+    "amenity": "post_office",
+    "addr:street": "Via Camillo Cavour",
+    "addr:housenumber": "71a",
+    "addr:postcode": "50129",
+    "addr:city": "Firenze"
+   }
+  },
+  {
+   "id": "node/1318404291",
+   "lat": 43.774565,
+   "lon": 11.242738,
+   "kind": "amenity/taxi",
+   "name": "Posteggio Vespucci",
+   "tags": {
+    "name": "Posteggio Vespucci",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/1964736034",
+   "lat": 43.773519,
+   "lon": 11.252886,
+   "kind": "shop/clothes",
+   "name": "Promod",
+   "tags": {
+    "name": "Promod",
+    "shop": "clothes",
+    "addr:street": "Via de'Cerretani",
+    "addr:housenumber": "46",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Sa 10:00-20:00;Su 11:00-20:00",
+    "website": "https://www.promod.com/"
+   }
+  },
+  {
+   "id": "node/1283619464",
+   "lat": 43.780077,
+   "lon": 11.250453,
+   "kind": "amenity/police",
+   "name": "Questura di Firenze",
+   "tags": {
+    "name": "Questura di Firenze",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/1701709656",
+   "lat": 43.772724,
+   "lon": 11.257998,
+   "kind": "amenity/townhall",
+   "name": "Regione Toscana",
+   "tags": {
+    "name": "Regione Toscana",
+    "amenity": "townhall"
+   }
+  },
+  {
+   "id": "node/938196529",
+   "lat": 43.771683,
+   "lon": 11.253583,
+   "kind": "amenity/taxi",
+   "name": "Repubblica",
+   "tags": {
+    "name": "Repubblica",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/1737407713",
+   "lat": 43.772597,
+   "lon": 11.263133,
+   "kind": "amenity/bar",
+   "name": "Rex",
+   "tags": {
+    "name": "Rex",
+    "amenity": "bar",
+    "addr:street": "Via Fiesolana",
+    "addr:housenumber": "25r"
+   }
+  },
+  {
+   "id": "node/1293445210",
+   "lat": 43.772132,
+   "lon": 11.253725,
+   "kind": "shop/musical_instrument",
+   "name": "Ricordi Mediastore",
+   "tags": {
+    "name": "Ricordi Mediastore",
+    "shop": "musical_instrument"
+   }
+  },
+  {
+   "id": "node/2125421001",
+   "lat": 43.774739,
+   "lon": 11.251618,
+   "kind": "amenity/restaurant",
+   "name": "Ristorante CuCo",
+   "tags": {
+    "name": "Ristorante CuCo",
+    "amenity": "restaurant",
+    "addr:street": "Via del Melarancio",
+    "addr:housenumber": "4/r",
+    "addr:postcode": "50123",
+    "website": "http://cucofirenze.blogspot.it/"
+   }
+  },
+  {
+   "id": "node/1820244597",
+   "lat": 43.777885,
+   "lon": 11.256892,
+   "kind": "amenity/restaurant",
+   "name": "Ristorante Greco Dioniso",
+   "tags": {
+    "name": "Ristorante Greco Dioniso",
+    "amenity": "restaurant",
+    "addr:street": "Via San Gallo",
+    "addr:housenumber": "16r",
+    "website": "http://www.ristorantegrecodioniso-firenze.com/"
+   }
+  },
+  {
+   "id": "node/1465241055",
+   "lat": 43.77152,
+   "lon": 11.261136,
+   "kind": "amenity/ice_cream",
+   "name": "Rivareno",
+   "tags": {
+    "name": "Rivareno",
+    "amenity": "ice_cream",
+    "addr:street": "Borgo degli Albizi",
+    "addr:housenumber": "46r",
+    "phone": "+39 055 0118039"
+   }
+  },
+  {
+   "id": "node/1536508618",
+   "lat": 43.769626,
+   "lon": 11.2551,
+   "kind": "amenity/cafe",
+   "name": "Rivoire",
+   "tags": {
+    "name": "Rivoire",
+    "amenity": "cafe",
+    "addr:street": "Piazza della Signoria",
+    "addr:housenumber": "5r",
+    "phone": "+39 055 214412",
+    "website": "https://www.rivoire.it/"
+   }
+  },
+  {
+   "id": "node/1277077482",
+   "lat": 43.770038,
+   "lon": 11.262712,
+   "kind": "amenity/restaurant",
+   "name": "Salamanca",
+   "tags": {
+    "name": "Salamanca",
+    "amenity": "restaurant",
+    "addr:street": "Via Ghibellina",
+    "addr:housenumber": "30r",
+    "addr:postcode": "59100"
+   }
+  },
+  {
+   "id": "node/1302023576",
+   "lat": 43.769819,
+   "lon": 11.251064,
+   "kind": "shop/shoes",
+   "name": "Salvatore Ferragamo",
+   "tags": {
+    "name": "Salvatore Ferragamo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/1822553416",
+   "lat": 43.775261,
+   "lon": 11.250882,
+   "kind": "tourism/hotel",
+   "name": "San Giorgio And Olympic",
+   "tags": {
+    "name": "San Giorgio And Olympic",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/938196714",
+   "lat": 43.772754,
+   "lon": 11.2543,
+   "kind": "amenity/taxi",
+   "name": "San Giovanni",
+   "tags": {
+    "name": "San Giovanni",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/1307487844",
+   "lat": 43.770356,
+   "lon": 11.268222,
+   "kind": "amenity/parking_entrance",
+   "name": "Sant'Ambrogio",
+   "tags": {
+    "name": "Sant'Ambrogio",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1777045089",
+   "lat": 43.773255,
+   "lon": 11.254402,
+   "kind": "amenity/pharmacy",
+   "name": "Sant'Antonino",
+   "tags": {
+    "name": "Sant'Antonino",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Piazza San Giovanni",
+    "addr:housenumber": "17r",
+    "addr:postcode": "50123",
+    "opening_hours": "Mo-Su,PH 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/938197255",
+   "lat": 43.769081,
+   "lon": 11.260664,
+   "kind": "amenity/taxi",
+   "name": "Santa Croce",
+   "tags": {
+    "name": "Santa Croce",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/262796018",
+   "lat": 43.771721,
+   "lon": 11.254554,
+   "kind": "tourism/hotel",
+   "name": "Savoy",
+   "tags": {
+    "name": "Savoy",
+    "tourism": "hotel",
+    "phone": "+39 055 27351",
+    "website": "http://www.hotelsavoy.it/"
+   }
+  },
+  {
+   "id": "node/1986149465",
+   "lat": 43.770499,
+   "lon": 11.254844,
+   "kind": "shop/clothes",
+   "name": "Scout",
+   "tags": {
+    "name": "Scout",
+    "shop": "clothes",
+    "addr:street": "Via dei Lamberti",
+    "addr:housenumber": "13r",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "phone": "+39 055 054 0767",
+    "website": "https://m.me/FirenzeScout"
+   }
+  },
+  {
+   "id": "node/1464819138",
+   "lat": 43.774203,
+   "lon": 11.257368,
+   "kind": "amenity/cafe",
+   "name": "Shot Cafe",
+   "tags": {
+    "name": "Shot Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2292273566",
+   "lat": 43.770562,
+   "lon": 11.256054,
+   "kind": "amenity/fast_food",
+   "name": "Sogni e Sapori",
+   "tags": {
+    "name": "Sogni e Sapori",
+    "amenity": "fast_food",
+    "addr:street": "Via dei Cimatori",
+    "addr:housenumber": "22r"
+   }
+  },
+  {
+   "id": "node/938209297",
+   "lat": 43.767037,
+   "lon": 11.254208,
+   "kind": "amenity/taxi",
+   "name": "Soprarno",
+   "tags": {
+    "name": "Soprarno",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/2311464174",
+   "lat": 43.77058,
+   "lon": 11.25355,
+   "kind": "office/energy_supplier",
+   "name": "Spazio Enel",
+   "tags": {
+    "name": "Spazio Enel",
+    "office": "energy_supplier",
+    "addr:street": "Via Pellicceria",
+    "addr:postcode": "50123",
+    "addr:city": "Firenze",
+    "opening_hours": "Mo-Fr 08:15-18:30; Sa 08:15-12:30",
+    "phone": "+39 800 900800",
+    "website": "https://www.enel.it/punto-enel/"
+   }
+  },
+  {
+   "id": "node/1701709658",
+   "lat": 43.776098,
+   "lon": 11.260663,
+   "kind": "tourism/museum",
+   "name": "Spedale degli Innocenti",
+   "tags": {
+    "name": "Spedale degli Innocenti",
+    "tourism": "museum",
+    "opening_hours": "Th-Tu 08:30-14:00"
+   }
+  },
+  {
+   "id": "node/1715110002",
+   "lat": 43.769812,
+   "lon": 11.256047,
+   "kind": "tourism/artwork",
+   "name": "Statua equestre di Cosimo",
+   "tags": {
+    "name": "Statua equestre di Cosimo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2116324919",
+   "lat": 43.773829,
+   "lon": 11.257454,
+   "kind": "shop/games",
+   "name": "Stratagemma",
+   "tags": {
+    "name": "Stratagemma",
+    "shop": "games",
+    "contact:website": "http://www.stratagemmaonline.com"
+   }
+  },
+  {
+   "id": "node/766332521",
+   "lat": 43.773008,
+   "lon": 11.249799,
+   "kind": "amenity/pub",
+   "name": "The fiddler's elbow - Irish pub est. 1990",
+   "tags": {
+    "name": "The fiddler's elbow - Irish pub est. 1990",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1928720041",
+   "lat": 43.769874,
+   "lon": 11.253676,
+   "kind": "amenity/pub",
+   "name": "The old stove - Irish Pub",
+   "tags": {
+    "name": "The old stove - Irish Pub",
+    "amenity": "pub",
+    "addr:street": "Via Pellicceria",
+    "addr:housenumber": "2r",
+    "addr:postcode": "59100",
+    "website": "http://www.oldstovepubs.com/"
+   }
+  },
+  {
+   "id": "node/1715110026",
+   "lat": 43.774088,
+   "lon": 11.24776,
+   "kind": "amenity/restaurant",
+   "name": "Tirabaralla",
+   "tags": {
+    "name": "Tirabaralla",
+    "amenity": "restaurant",
+    "addr:street": "Via della Scala",
+    "addr:housenumber": "28r",
+    "website": "http://www.tirabaralla.it/"
+   }
+  },
+  {
+   "id": "node/1582332586",
+   "lat": 43.775458,
+   "lon": 11.253981,
+   "kind": "amenity/fast_food",
+   "name": "Tosca",
+   "tags": {
+    "name": "Tosca",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1880658231",
+   "lat": 43.76708,
+   "lon": 11.250386,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria 4 Leoni",
+   "tags": {
+    "name": "Trattoria 4 Leoni",
+    "amenity": "restaurant",
+    "addr:street": "Via dei Vellutini",
+    "addr:housenumber": "1r"
+   }
+  },
+  {
+   "id": "node/1464863060",
+   "lat": 43.77359,
+   "lon": 11.263534,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Accadi",
+   "tags": {
+    "name": "Trattoria Accadi",
+    "amenity": "restaurant",
+    "website": "http://trattoriaaccadi.com/"
+   }
+  },
+  {
+   "id": "node/2206536417",
+   "lat": 43.767243,
+   "lon": 11.241696,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria BBQ",
+   "tags": {
+    "name": "Trattoria BBQ",
+    "amenity": "restaurant",
+    "addr:street": "Piazza Torquato Tasso",
+    "addr:housenumber": "19",
+    "website": "https://www.trattoriabbq.com/"
+   }
+  },
+  {
+   "id": "node/1464820815",
+   "lat": 43.774711,
+   "lon": 11.258454,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria i'grullo",
+   "tags": {
+    "name": "Trattoria i'grullo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2083632921",
+   "lat": 43.774162,
+   "lon": 11.251738,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria La Madia",
+   "tags": {
+    "name": "Trattoria La Madia",
+    "amenity": "restaurant",
+    "phone": "+39 055 218563"
+   }
+  },
+  {
+   "id": "node/1464813765",
+   "lat": 43.774728,
+   "lon": 11.252944,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Lo Stracotto",
+   "tags": {
+    "name": "Trattoria Lo Stracotto",
+    "amenity": "restaurant",
+    "addr:street": "Piazza Madonna degli Aldobrandini",
+    "opening_hours": "Mo-Su 12:00-12:00, 15:00-15:00",
+    "phone": "+39 055 230 2062",
+    "website": "https://www.trattorialostracotto.it/casalinga-toscana-piatti-tipici-cucina-menu/"
+   }
+  },
+  {
+   "id": "node/1575619311",
+   "lat": 43.776567,
+   "lon": 11.254545,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Mario",
+   "tags": {
+    "name": "Trattoria Mario",
+    "amenity": "restaurant",
+    "addr:street": "Via Rosina",
+    "addr:housenumber": "2r",
+    "opening_hours": "Mo, Tu 12:00-15:00; We-Sa 12:00-15:00, 19:45-22:45",
+    "phone": "+39 055 218550",
+    "website": "http://trattoriamario.com/"
+   }
+  },
+  {
+   "id": "node/2235703691",
+   "lat": 43.771731,
+   "lon": 11.25047,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Marione",
+   "tags": {
+    "name": "Trattoria Marione",
+    "amenity": "restaurant",
+    "addr:street": "Via della Spada",
+    "addr:housenumber": "27",
+    "website": "https://www.casatrattoria.com/"
+   }
+  },
+  {
+   "id": "node/468096607",
+   "lat": 43.773167,
+   "lon": 11.250298,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Marione al Trebbio",
+   "tags": {
+    "name": "Trattoria Marione al Trebbio",
+    "amenity": "restaurant",
+    "addr:street": "Via delle Belle Donne",
+    "addr:housenumber": "49 R",
+    "phone": "+39 055 287089",
+    "website": "https://www.trattoriamarione.it/trattoria-marione-al-trebbio/"
+   }
+  },
+  {
+   "id": "node/1376503119",
+   "lat": 43.769844,
+   "lon": 11.260006,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria Pallottino",
+   "tags": {
+    "name": "Trattoria Pallottino",
+    "amenity": "restaurant",
+    "addr:street": "Via Isola delle Stinche",
+    "addr:housenumber": "1/r",
+    "phone": "+39 055 289573",
+    "website": "https://www.trattoriapallottino.com/"
+   }
+  },
+  {
+   "id": "node/1464817871",
+   "lat": 43.774569,
+   "lon": 11.254881,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria San Lorenzo",
+   "tags": {
+    "name": "Trattoria San Lorenzo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/938197081",
+   "lat": 43.775076,
+   "lon": 11.250364,
+   "kind": "amenity/taxi",
+   "name": "Unità",
+   "tags": {
+    "name": "Unità",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/1911309113",
+   "lat": 43.764264,
+   "lon": 11.256193,
+   "kind": "tourism/museum",
+   "name": "Villa Bardini",
+   "tags": {
+    "name": "Villa Bardini",
+    "tourism": "museum",
+    "addr:street": "Costa San Giorgio",
+    "addr:housenumber": "2",
+    "addr:city": "Firenze",
+    "website": "https://www.villabardini.it"
+   }
+  },
+  {
+   "id": "node/938199059",
+   "lat": 43.775859,
+   "lon": 11.242205,
+   "kind": "tourism/hotel",
+   "name": "Villa Medici",
+   "tags": {
+    "name": "Villa Medici",
+    "tourism": "hotel",
+    "addr:street": "Via il Prato",
+    "addr:housenumber": "42",
+    "addr:postcode": "50123",
+    "website": "http://www.villamedicihotel.com/"
+   }
+  },
+  {
+   "id": "node/1293444504",
+   "lat": 43.771082,
+   "lon": 11.253731,
+   "kind": "amenity/restaurant",
+   "name": "Vineria del Re",
+   "tags": {
+    "name": "Vineria del Re",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1307704035",
+   "lat": 43.772477,
+   "lon": 11.253701,
+   "kind": "shop/electronics",
+   "name": "Web Marketing Team srl - SEO, SEM, SOCIAL e WEB 2.0",
+   "tags": {
+    "name": "Web Marketing Team srl - SEO, SEM, SOCIAL e WEB 2.0",
+    "shop": "electronics",
+    "addr:street": "Via de' Brunelleschi",
+    "addr:housenumber": "4",
+    "addr:city": "Firenze",
+    "phone": "+39 055 3989105",
+    "website": "http://www.webmarketingteam.com"
+   }
+  },
+  {
+   "id": "node/1209006451",
+   "lat": 43.764916,
+   "lon": 11.259909,
+   "kind": "amenity/bar",
+   "name": "Zoe Bar",
+   "tags": {
+    "name": "Zoe Bar",
+    "amenity": "bar",
+    "addr:street": "Via dei Renai",
+    "addr:housenumber": "13 R",
+    "addr:postcode": "50125",
+    "opening_hours": "08:30-02:00",
+    "contact:website": "https://zoefirenze.com"
+   }
+  }
+ ]
+}

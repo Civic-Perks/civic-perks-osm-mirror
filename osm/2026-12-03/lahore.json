@@ -1,0 +1,661 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "lahore",
+ "point": {
+  "lat": 31.54972,
+  "lon": 74.34361
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:35:35.895Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:33:21Z",
+ "count": 53,
+ "places": [
+  {
+   "id": "node/2048288635",
+   "lat": 31.540895,
+   "lon": 74.349435,
+   "kind": "office/it",
+   "name": "A.E Design Pvt. Ltd",
+   "tags": {
+    "name": "A.E Design Pvt. Ltd",
+    "office": "it",
+    "contact:phone": "92 42 35870263"
+   }
+  },
+  {
+   "id": "node/272381690",
+   "lat": 31.550245,
+   "lon": 74.345621,
+   "kind": "amenity/college",
+   "name": "Aitchison College",
+   "tags": {
+    "name": "Aitchison College",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "way/321064493",
+   "lat": 31.550168,
+   "lon": 74.346632,
+   "kind": "amenity/college",
+   "name": "Aitchison College",
+   "tags": {
+    "name": "Aitchison College",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/5957216686",
+   "lat": 31.552761,
+   "lon": 74.354023,
+   "kind": "amenity/bank",
+   "name": "Apna Bank",
+   "tags": {
+    "name": "Apna Bank",
+    "amenity": "bank",
+    "addr:postcode": "54000",
+    "addr:city": "Lahore",
+    "opening_hours": "Mo-Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/5267399411",
+   "lat": 31.548508,
+   "lon": 74.354671,
+   "kind": "office/yes",
+   "name": "Ashraf Group of Industries",
+   "tags": {
+    "name": "Ashraf Group of Industries",
+    "office": "yes",
+    "addr:street": "UBD Canal Bank Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/4426395692",
+   "lat": 31.555998,
+   "lon": 74.340133,
+   "kind": "amenity/fuel",
+   "name": "Attock Petrol Pump",
+   "tags": {
+    "name": "Attock Petrol Pump",
+    "amenity": "fuel",
+    "addr:street": "Davis Road",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/8399022565",
+   "lat": 31.552898,
+   "lon": 74.338237,
+   "kind": "amenity/restaurant",
+   "name": "Bukhara",
+   "tags": {
+    "name": "Bukhara",
+    "amenity": "restaurant",
+    "phone": "+924236360210"
+   }
+  },
+  {
+   "id": "way/321064495",
+   "lat": 31.551105,
+   "lon": 74.335079,
+   "kind": "amenity/library",
+   "name": "Children Library Complex",
+   "tags": {
+    "name": "Children Library Complex",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/7099341485",
+   "lat": 31.556563,
+   "lon": 74.341248,
+   "kind": "office/lawyer",
+   "name": "Customs Appelate Tribunal",
+   "tags": {
+    "name": "Customs Appelate Tribunal",
+    "office": "lawyer",
+    "addr:street": "Davis Road"
+   }
+  },
+  {
+   "id": "node/7100869887",
+   "lat": 31.557741,
+   "lon": 74.339282,
+   "kind": "amenity/fast_food",
+   "name": "Fast Food & Photo Copy",
+   "tags": {
+    "name": "Fast Food & Photo Copy",
+    "amenity": "fast_food",
+    "addr:street": "Davis Road"
+   }
+  },
+  {
+   "id": "node/4579511589",
+   "lat": 31.549758,
+   "lon": 74.33687,
+   "kind": "tourism/guest_house",
+   "name": "Federal Lodges, Chamba House",
+   "tags": {
+    "name": "Federal Lodges, Chamba House",
+    "tourism": "guest_house",
+    "addr:street": "Golf Road",
+    "phone": "0429201333",
+    "website": "http://www.pwd.gov.pk/flodges"
+   }
+  },
+  {
+   "id": "way/290937633",
+   "lat": 31.556612,
+   "lon": 74.334511,
+   "kind": "leisure/garden",
+   "name": "Governor House",
+   "tags": {
+    "name": "Governor House",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/5273551748",
+   "lat": 31.558251,
+   "lon": 74.339546,
+   "kind": "office/company",
+   "name": "Govt. of Punjab Agriculture Marketing Department",
+   "tags": {
+    "name": "Govt. of Punjab Agriculture Marketing Department",
+    "office": "company",
+    "addr:street": "Davis Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/8406860225",
+   "lat": 31.558347,
+   "lon": 74.342607,
+   "kind": "amenity/place_of_worship",
+   "name": "Habibullah",
+   "tags": {
+    "name": "Habibullah",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5273551747",
+   "lat": 31.558573,
+   "lon": 74.338677,
+   "kind": "tourism/hotel",
+   "name": "Hotel Pak Heritage",
+   "tags": {
+    "name": "Hotel Pak Heritage",
+    "tourism": "hotel",
+    "addr:street": "Davis Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "way/620980718",
+   "lat": 31.55893,
+   "lon": 74.337195,
+   "kind": "amenity/place_of_worship",
+   "name": "Ismaili Jamaat Khana",
+   "tags": {
+    "name": "Ismaili Jamaat Khana",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5267398607",
+   "lat": 31.547999,
+   "lon": 74.355445,
+   "kind": "office/architect",
+   "name": "Kamil Khan Mumtaz Architects",
+   "tags": {
+    "name": "Kamil Khan Mumtaz Architects",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/8411198193",
+   "lat": 31.547695,
+   "lon": 74.33203,
+   "kind": "office/government",
+   "name": "Lahore Chamber of Commerce & Industry",
+   "tags": {
+    "name": "Lahore Chamber of Commerce & Industry",
+    "office": "government",
+    "phone": "+9242111222499",
+    "website": "https://lcci.com.pk/"
+   }
+  },
+  {
+   "id": "way/618635251",
+   "lat": 31.55212,
+   "lon": 74.3327,
+   "kind": "leisure/pitch",
+   "name": "Lawrence Cricket Ground",
+   "tags": {
+    "name": "Lawrence Cricket Ground",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "node/4503810097",
+   "lat": 31.54518,
+   "lon": 74.3495,
+   "kind": "tourism/viewpoint",
+   "name": "MALL",
+   "tags": {
+    "name": "MALL",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/272381417",
+   "lat": 31.544203,
+   "lon": 74.350519,
+   "kind": "amenity/place_of_worship",
+   "name": "Mall Masjid",
+   "tags": {
+    "name": "Mall Masjid",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/1530187620",
+   "lat": 31.558854,
+   "lon": 74.337707,
+   "kind": "amenity/dentist",
+   "name": "Manji Dental & Healthcare Centre",
+   "tags": {
+    "name": "Manji Dental & Healthcare Centre",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Sir Aga Khan Road",
+    "addr:housenumber": "16",
+    "addr:city": "Lahore",
+    "opening_hours": "Mo-Sa 11:00-21:00; Su off",
+    "phone": "+92 42 3629 7632",
+    "website": "https://manjidental.com"
+   }
+  },
+  {
+   "id": "node/8399022566",
+   "lat": 31.552839,
+   "lon": 74.338421,
+   "kind": "amenity/restaurant",
+   "name": "Marco Polo Restaurant",
+   "tags": {
+    "name": "Marco Polo Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5267380338",
+   "lat": 31.549664,
+   "lon": 74.355647,
+   "kind": "healthcare/physiotherapist",
+   "name": "Momena Medical Physiotherapy Center",
+   "tags": {
+    "name": "Momena Medical Physiotherapy Center",
+    "healthcare": "physiotherapist",
+    "addr:street": "UBD Canal Bank Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/7244237485",
+   "lat": 31.555473,
+   "lon": 74.341454,
+   "kind": "amenity/school",
+   "name": "NCBMS",
+   "tags": {
+    "name": "NCBMS",
+    "amenity": "school",
+    "addr:street": "32, Sundardas Road, Off Davis Rd"
+   }
+  },
+  {
+   "id": "node/8955079676",
+   "lat": 31.553465,
+   "lon": 74.344231,
+   "kind": "tourism/attraction",
+   "name": "Old Jain Temple",
+   "tags": {
+    "name": "Old Jain Temple",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/2048541058",
+   "lat": 31.547733,
+   "lon": 74.33207,
+   "kind": "office/it",
+   "name": "paktech",
+   "tags": {
+    "name": "paktech",
+    "office": "it",
+    "contact:phone": "(+92 42) 36304825, 36304835, 36369390"
+   }
+  },
+  {
+   "id": "node/8399022567",
+   "lat": 31.552023,
+   "lon": 74.33836,
+   "kind": "amenity/conference_centre",
+   "name": "Palace Hall",
+   "tags": {
+    "name": "Palace Hall",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "way/234411558",
+   "lat": 31.552271,
+   "lon": 74.338136,
+   "kind": "tourism/hotel",
+   "name": "Pearl Continental Hotel",
+   "tags": {
+    "name": "Pearl Continental Hotel",
+    "tourism": "hotel",
+    "phone": "+9242111505505",
+    "website": "https://www.pchotels.com/PCHL/"
+   }
+  },
+  {
+   "id": "node/5273551749",
+   "lat": 31.559163,
+   "lon": 74.338376,
+   "kind": "amenity/community_centre",
+   "name": "Pearl Lawns",
+   "tags": {
+    "name": "Pearl Lawns",
+    "amenity": "community_centre",
+    "addr:street": "Davis Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/5881448986",
+   "lat": 31.541441,
+   "lon": 74.342027,
+   "kind": "tourism/guest_house",
+   "name": "Punjab Club",
+   "tags": {
+    "name": "Punjab Club",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/5267381291",
+   "lat": 31.5478,
+   "lon": 74.35398,
+   "kind": "office/foundation",
+   "name": "Punjab Govt Servants Housing Foundation",
+   "tags": {
+    "name": "Punjab Govt Servants Housing Foundation",
+    "office": "foundation",
+    "addr:street": "UBD Canal Bank Road;Tokhar - M2 Link",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/8399022568",
+   "lat": 31.550733,
+   "lon": 74.339605,
+   "kind": "office/government",
+   "name": "Punjab Land Development Company",
+   "tags": {
+    "name": "Punjab Land Development Company",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/246128683",
+   "lat": 31.543879,
+   "lon": 74.336795,
+   "kind": "leisure/park",
+   "name": "Race Course Park",
+   "tags": {
+    "name": "Race Course Park",
+    "leisure": "park",
+    "addr:street": "Jail Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/14332787512",
+   "lat": 31.556227,
+   "lon": 74.339625,
+   "kind": "office/consulting",
+   "name": "SB Consultant",
+   "tags": {
+    "name": "SB Consultant",
+    "office": "consulting",
+    "addr:street": "38 Davis Road",
+    "addr:housenumber": "Office No.13",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "way/611955796",
+   "lat": 31.551925,
+   "lon": 74.339102,
+   "kind": "amenity/events_venue",
+   "name": "Shahi Khaima Wedding Hall",
+   "tags": {
+    "name": "Shahi Khaima Wedding Hall",
+    "amenity": "events_venue"
+   }
+  },
+  {
+   "id": "node/5616801221",
+   "lat": 31.558477,
+   "lon": 74.338772,
+   "kind": "amenity/restaurant",
+   "name": "Shahjahan",
+   "tags": {
+    "name": "Shahjahan",
+    "amenity": "restaurant",
+    "addr:street": "Davis Road",
+    "addr:housenumber": "28"
+   }
+  },
+  {
+   "id": "way/620974434",
+   "lat": 31.55855,
+   "lon": 74.346872,
+   "kind": "amenity/place_of_worship",
+   "name": "Shrine of Bagh-e-Shah",
+   "tags": {
+    "name": "Shrine of Bagh-e-Shah",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5875343202",
+   "lat": 31.547514,
+   "lon": 74.35542,
+   "kind": "amenity/place_of_worship",
+   "name": "Shrine of Shah Muhammad",
+   "tags": {
+    "name": "Shrine of Shah Muhammad",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/620976933",
+   "lat": 31.548543,
+   "lon": 74.338917,
+   "kind": "amenity/place_of_worship",
+   "name": "Shrine of Shah Shams-ud-Din Qadri",
+   "tags": {
+    "name": "Shrine of Shah Shams-ud-Din Qadri",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5875350707",
+   "lat": 31.558186,
+   "lon": 74.350268,
+   "kind": "amenity/place_of_worship",
+   "name": "Shrine of Syed Ali Shah Shaheed",
+   "tags": {
+    "name": "Shrine of Syed Ali Shah Shaheed",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14191185789",
+   "lat": 31.557402,
+   "lon": 74.338847,
+   "kind": "office/engineer",
+   "name": "Siemens Pakistan Engineering Co. Ltd.",
+   "tags": {
+    "name": "Siemens Pakistan Engineering Co. Ltd.",
+    "office": "engineer",
+    "addr:street": "Sir Aga Khan Road",
+    "addr:housenumber": "State Life Building, 15-A, Sir Aga Khan Road, P.O. Box 293, Lahore 54000",
+    "addr:postcode": "54000",
+    "addr:city": "Lahore",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-17:00",
+    "phone": "+92 (42) 6278758-67"
+   }
+  },
+  {
+   "id": "node/5267379562",
+   "lat": 31.549242,
+   "lon": 74.35533,
+   "kind": "office/research",
+   "name": "Spectrum Research Centre",
+   "tags": {
+    "name": "Spectrum Research Centre",
+    "office": "research",
+    "addr:street": "UBD Canal Bank Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "node/8398513044",
+   "lat": 31.558458,
+   "lon": 74.339154,
+   "kind": "office/yes",
+   "name": "Sri Lankan Airlines Office",
+   "tags": {
+    "name": "Sri Lankan Airlines Office",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/618639212",
+   "lat": 31.553378,
+   "lon": 74.339421,
+   "kind": "amenity/college",
+   "name": "Staff College",
+   "tags": {
+    "name": "Staff College",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/4991567921",
+   "lat": 31.553121,
+   "lon": 74.351777,
+   "kind": "shop/bookmaker",
+   "name": "sundardas depot",
+   "tags": {
+    "name": "sundardas depot",
+    "shop": "bookmaker"
+   }
+  },
+  {
+   "id": "node/4995213429",
+   "lat": 31.553189,
+   "lon": 74.351604,
+   "kind": "office/company",
+   "name": "Sundardas depot",
+   "tags": {
+    "name": "Sundardas depot",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/8399022564",
+   "lat": 31.553015,
+   "lon": 74.337979,
+   "kind": "amenity/restaurant",
+   "name": "Taipan Chinese",
+   "tags": {
+    "name": "Taipan Chinese",
+    "amenity": "restaurant",
+    "phone": "+924236360210"
+   }
+  },
+  {
+   "id": "node/5273551750",
+   "lat": 31.55889,
+   "lon": 74.338594,
+   "kind": "office/company",
+   "name": "Telenor",
+   "tags": {
+    "name": "Telenor",
+    "office": "company",
+    "addr:street": "Davis Road",
+    "addr:city": "Lahore"
+   }
+  },
+  {
+   "id": "way/444829417",
+   "lat": 31.550817,
+   "lon": 74.353274,
+   "kind": "leisure/park",
+   "name": "Zaman Park",
+   "tags": {
+    "name": "Zaman Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4700549396",
+   "lat": 31.551868,
+   "lon": 74.340993,
+   "kind": "amenity/bank",
+   "name": "بینک اسلامی",
+   "tags": {
+    "name": "بینک اسلامی",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9840127238",
+   "lat": 31.550615,
+   "lon": 74.339712,
+   "kind": "office/publisher",
+   "name": "پاکستان پنجابی ادبی بورڈ",
+   "tags": {
+    "name": "پاکستان پنجابی ادبی بورڈ",
+    "office": "publisher",
+    "addr:street": "Club Road",
+    "addr:housenumber": "2",
+    "addr:city": "Lahore",
+    "phone": "+92 42-99206057",
+    "website": "https://punjabiadbiboard.org/"
+   }
+  },
+  {
+   "id": "way/905256559",
+   "lat": 31.546709,
+   "lon": 74.35347,
+   "kind": "amenity/school",
+   "name": "لاہور امریکن اسکول",
+   "tags": {
+    "name": "لاہور امریکن اسکول",
+    "amenity": "school"
+   }
+  }
+ ]
+}

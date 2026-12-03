@@ -1,0 +1,1873 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "durban",
+ "point": {
+  "lat": -29.85833,
+  "lon": 31.025
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T23:06:21.514Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T23:04:46Z",
+ "count": 150,
+ "places": [
+  {
+   "id": "way/566180486",
+   "lat": -29.858007,
+   "lon": 31.021263,
+   "kind": "amenity/parking",
+   "name": "85 on Field",
+   "tags": {
+    "name": "85 on Field",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/13935481123",
+   "lat": -29.851318,
+   "lon": 31.03107,
+   "kind": "amenity/bank",
+   "name": "ABSA",
+   "tags": {
+    "name": "ABSA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1906477773",
+   "lat": -29.855695,
+   "lon": 31.019886,
+   "kind": "amenity/bank",
+   "name": "ABSA",
+   "tags": {
+    "name": "ABSA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2334731304",
+   "lat": -29.855776,
+   "lon": 31.017417,
+   "kind": "amenity/restaurant",
+   "name": "Al-Khair",
+   "tags": {
+    "name": "Al-Khair",
+    "amenity": "restaurant",
+    "addr:street": "Bertha Mkhize Street",
+    "addr:housenumber": "93",
+    "phone": "+27 301 307 5187"
+   }
+  },
+  {
+   "id": "node/7363419255",
+   "lat": -29.859102,
+   "lon": 31.027563,
+   "kind": "tourism/hotel",
+   "name": "Albany hotel",
+   "tags": {
+    "name": "Albany hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/37907409",
+   "lat": -29.864909,
+   "lon": 31.013739,
+   "kind": "leisure/park",
+   "name": "Albert Park",
+   "tags": {
+    "name": "Albert Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/10113884617",
+   "lat": -29.859666,
+   "lon": 31.023975,
+   "kind": "tourism/attraction",
+   "name": "Anton Lembede Graffiti",
+   "tags": {
+    "name": "Anton Lembede Graffiti",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/12193963356",
+   "lat": -29.860744,
+   "lon": 31.014794,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 31 307 7993"
+   }
+  },
+  {
+   "id": "node/12193969145",
+   "lat": -29.855684,
+   "lon": 31.035713,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 31 332 9791"
+   }
+  },
+  {
+   "id": "node/1155148206",
+   "lat": -29.853351,
+   "lon": 31.031732,
+   "kind": "shop/car_repair",
+   "name": "Autozone",
+   "tags": {
+    "name": "Autozone",
+    "shop": "car_repair",
+    "phone": "+27 313371165"
+   }
+  },
+  {
+   "id": "node/13935531737",
+   "lat": -29.852926,
+   "lon": 31.028912,
+   "kind": "amenity/car_rental",
+   "name": "Avis/Budget",
+   "tags": {
+    "name": "Avis/Budget",
+    "amenity": "car_rental",
+    "website": "https://www.avis.com/en/locations/af/za/durban/du8"
+   }
+  },
+  {
+   "id": "node/4555787989",
+   "lat": -29.862039,
+   "lon": 31.030518,
+   "kind": "amenity/bar",
+   "name": "Bat Centre",
+   "tags": {
+    "name": "Bat Centre",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2579474321",
+   "lat": -29.8567,
+   "lon": 31.033217,
+   "kind": "tourism/hotel",
+   "name": "Bayside Hotel & Self Catering",
+   "tags": {
+    "name": "Bayside Hotel & Self Catering",
+    "tourism": "hotel",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "phone": "+2731 332 0727",
+    "website": "https://www.baysidegroup.co.za/"
+   }
+  },
+  {
+   "id": "node/12270358937",
+   "lat": -29.862602,
+   "lon": 31.018688,
+   "kind": "shop/convenience",
+   "name": "Bonjour",
+   "tags": {
+    "name": "Bonjour",
+    "shop": "convenience",
+    "addr:street": "Doctor Yusuf Dadoo Street",
+    "addr:postcode": "4001",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/2579474315",
+   "lat": -29.857415,
+   "lon": 31.028682,
+   "kind": "amenity/fuel",
+   "name": "BP",
+   "tags": {
+    "name": "BP",
+    "amenity": "fuel",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "208",
+    "addr:postcode": "4000",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 31 337 7100"
+   }
+  },
+  {
+   "id": "node/13939663400",
+   "lat": -29.8573,
+   "lon": 31.028662,
+   "kind": "shop/convenience",
+   "name": "BP Express",
+   "tags": {
+    "name": "BP Express",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/5473366921",
+   "lat": -29.852135,
+   "lon": 31.021503,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental",
+    "addr:street": "K.E. Masinga Road",
+    "addr:housenumber": "190"
+   }
+  },
+  {
+   "id": "node/12925419903",
+   "lat": -29.856388,
+   "lon": 31.03522,
+   "kind": "shop/beauty",
+   "name": "Bumazek Beauty Salon and Cosmetics",
+   "tags": {
+    "name": "Bumazek Beauty Salon and Cosmetics",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/842020064",
+   "lat": -29.854391,
+   "lon": 31.020581,
+   "kind": "tourism/hotel",
+   "name": "Butterworth",
+   "tags": {
+    "name": "Butterworth",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1908308782",
+   "lat": -29.858623,
+   "lon": 31.023875,
+   "kind": "shop/supermarket",
+   "name": "Buxtons OK Supermarket",
+   "tags": {
+    "name": "Buxtons OK Supermarket",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/10853343614",
+   "lat": -29.852546,
+   "lon": 31.017624,
+   "kind": "amenity/fuel",
+   "name": "Caltex",
+   "tags": {
+    "name": "Caltex",
+    "amenity": "fuel",
+    "addr:street": "Johannes Nkosi Street"
+   }
+  },
+  {
+   "id": "node/2600249263",
+   "lat": -29.857878,
+   "lon": 31.028094,
+   "kind": "amenity/bank",
+   "name": "Capitec Bank",
+   "tags": {
+    "name": "Capitec Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2600249270",
+   "lat": -29.856844,
+   "lon": 31.032398,
+   "kind": "shop/mobile_phone",
+   "name": "Cellman",
+   "tags": {
+    "name": "Cellman",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/1932254360",
+   "lat": -29.858259,
+   "lon": 31.022204,
+   "kind": "amenity/fast_food",
+   "name": "Checkers",
+   "tags": {
+    "name": "Checkers",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/842020215",
+   "lat": -29.855266,
+   "lon": 31.021385,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Licken",
+   "tags": {
+    "name": "Chicken Licken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10856626617",
+   "lat": -29.851406,
+   "lon": 31.023717,
+   "kind": "amenity/community_centre",
+   "name": "City Engineers",
+   "tags": {
+    "name": "City Engineers",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/2579474327",
+   "lat": -29.856352,
+   "lon": 31.037131,
+   "kind": "shop/clothes",
+   "name": "City Fashions",
+   "tags": {
+    "name": "City Fashions",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/708281068",
+   "lat": -29.851616,
+   "lon": 31.014961,
+   "kind": "amenity/hospital",
+   "name": "City Hospital",
+   "tags": {
+    "name": "City Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Ismail C Meer Street,",
+    "addr:housenumber": "52",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "contact:phone": "+27 31 314 3000",
+    "website": "https://jmh.co.za/downloads/City-Hospital_A5_Flyer.pdf"
+   }
+  },
+  {
+   "id": "node/7070236566",
+   "lat": -29.850978,
+   "lon": 31.03248,
+   "kind": "tourism/hotel",
+   "name": "City Lodge Hotel Durban",
+   "tags": {
+    "name": "City Lodge Hotel Durban",
+    "tourism": "hotel",
+    "addr:street": "K.E. Masinga Road"
+   }
+  },
+  {
+   "id": "node/10793567750",
+   "lat": -29.849148,
+   "lon": 31.025251,
+   "kind": "office/government",
+   "name": "City Police",
+   "tags": {
+    "name": "City Police",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1909586249",
+   "lat": -29.858948,
+   "lon": 31.022985,
+   "kind": "amenity/pharmacy",
+   "name": "Clicks",
+   "tags": {
+    "name": "Clicks",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-17:30; Sa 08:00-17:00; Su 09:00-15:00",
+    "phone": "+27 31 304 0465; +27 31 304 0173",
+    "website": "https://clicks.co.za/store/Westguard/1533"
+   }
+  },
+  {
+   "id": "node/5451542673",
+   "lat": -29.858683,
+   "lon": 31.020999,
+   "kind": "amenity/pharmacy",
+   "name": "Clicks",
+   "tags": {
+    "name": "Clicks",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-17:30; Sa 08:00-16:00; Su 09:00-14:00",
+    "phone": "+27 31 306 3578",
+    "website": "https://clicks.co.za/store/390-West-St/201"
+   }
+  },
+  {
+   "id": "node/4815067303",
+   "lat": -29.858593,
+   "lon": 31.024031,
+   "kind": "office/diplomatic",
+   "name": "Consulate General of the United States",
+   "tags": {
+    "name": "Consulate General of the United States",
+    "office": "diplomatic",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "303",
+    "addr:postcode": "4001",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/4556202890",
+   "lat": -29.854616,
+   "lon": 31.033369,
+   "kind": "amenity/bar",
+   "name": "Cool Running",
+   "tags": {
+    "name": "Cool Running",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "relation/7025155",
+   "lat": -29.856279,
+   "lon": 31.032142,
+   "kind": "tourism/hostel",
+   "name": "Curiocity Backpackers Durban",
+   "tags": {
+    "name": "Curiocity Backpackers Durban",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/2579474330",
+   "lat": -29.856886,
+   "lon": 31.032104,
+   "kind": "amenity/cafe",
+   "name": "Designer Café",
+   "tags": {
+    "name": "Designer Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/25743991",
+   "lat": -29.857639,
+   "lon": 31.025009,
+   "kind": "amenity/post_office",
+   "name": "Durban Central Post Office",
+   "tags": {
+    "name": "Durban Central Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "way/25636797",
+   "lat": -29.858515,
+   "lon": 31.026467,
+   "kind": "amenity/townhall",
+   "name": "Durban City Hall",
+   "tags": {
+    "name": "Durban City Hall",
+    "amenity": "townhall"
+   }
+  },
+  {
+   "id": "node/10113757017",
+   "lat": -29.854202,
+   "lon": 31.033376,
+   "kind": "tourism/attraction",
+   "name": "Durban Elephants Art",
+   "tags": {
+    "name": "Durban Elephants Art",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/351102511",
+   "lat": -29.854181,
+   "lon": 31.027751,
+   "kind": "amenity/conference_centre",
+   "name": "Durban Exhibition Centre",
+   "tags": {
+    "name": "Durban Exhibition Centre",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "way/144028803",
+   "lat": -29.862128,
+   "lon": 31.019445,
+   "kind": "amenity/courthouse",
+   "name": "Durban High Court",
+   "tags": {
+    "name": "Durban High Court",
+    "amenity": "courthouse",
+    "opening_hours": "Mo-Fr 08:00-13:00,13:45-16:30"
+   }
+  },
+  {
+   "id": "way/555894262",
+   "lat": -29.852756,
+   "lon": 31.013838,
+   "kind": "amenity/bus_station",
+   "name": "Durban Metro Bus Service",
+   "tags": {
+    "name": "Durban Metro Bus Service",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "way/361302081",
+   "lat": -29.851944,
+   "lon": 31.018915,
+   "kind": "amenity/taxi",
+   "name": "Durban Station Taxi Rank 1",
+   "tags": {
+    "name": "Durban Station Taxi Rank 1",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "way/1104747865",
+   "lat": -29.851002,
+   "lon": 31.018627,
+   "kind": "amenity/taxi",
+   "name": "Durban Station Taxi Rank 2",
+   "tags": {
+    "name": "Durban Station Taxi Rank 2",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/1890823523",
+   "lat": -29.859426,
+   "lon": 31.0201,
+   "kind": "shop/department_store",
+   "name": "Edgars",
+   "tags": {
+    "name": "Edgars",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/2579207852",
+   "lat": -29.858638,
+   "lon": 31.02149,
+   "kind": "shop/department_store",
+   "name": "Edgars",
+   "tags": {
+    "name": "Edgars",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/12925419904",
+   "lat": -29.856393,
+   "lon": 31.03503,
+   "kind": "shop/alcohol",
+   "name": "eLiquor",
+   "tags": {
+    "name": "eLiquor",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "way/37997400",
+   "lat": -29.857512,
+   "lon": 31.015683,
+   "kind": "amenity/place_of_worship",
+   "name": "Emmanuel Cathedral",
+   "tags": {
+    "name": "Emmanuel Cathedral",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/10846812049",
+   "lat": -29.86116,
+   "lon": 31.034533,
+   "kind": "amenity/fuel",
+   "name": "Engen",
+   "tags": {
+    "name": "Engen",
+    "amenity": "fuel",
+    "addr:street": "Bay Terrace",
+    "addr:housenumber": "45",
+    "addr:city": "Durban",
+    "phone": "+27 31 332 5181"
+   }
+  },
+  {
+   "id": "node/842020111",
+   "lat": -29.860541,
+   "lon": 31.032271,
+   "kind": "amenity/fuel",
+   "name": "Engen",
+   "tags": {
+    "name": "Engen",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/10793567715",
+   "lat": -29.850259,
+   "lon": 31.024383,
+   "kind": "amenity/community_centre",
+   "name": "ETA / Roads",
+   "tags": {
+    "name": "ETA / Roads",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/4789372622",
+   "lat": -29.851236,
+   "lon": 31.023922,
+   "kind": "office/government",
+   "name": "ethekwini municipality city engineers",
+   "tags": {
+    "name": "ethekwini municipality city engineers",
+    "office": "government",
+    "addr:street": "K.E. Masinga Road",
+    "addr:housenumber": "166",
+    "addr:postcode": "4001",
+    "opening_hours": "Su-Fr 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/13935481121",
+   "lat": -29.850906,
+   "lon": 31.030951,
+   "kind": "amenity/car_rental",
+   "name": "Europcar",
+   "tags": {
+    "name": "Europcar",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/2600249275",
+   "lat": -29.859128,
+   "lon": 31.020231,
+   "kind": "shop/clothes",
+   "name": "Fashion Express",
+   "tags": {
+    "name": "Fashion Express",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13935481124",
+   "lat": -29.851544,
+   "lon": 31.031214,
+   "kind": "shop/car",
+   "name": "FAW Trucks",
+   "tags": {
+    "name": "FAW Trucks",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/10113769617",
+   "lat": -29.854443,
+   "lon": 31.033003,
+   "kind": "tourism/attraction",
+   "name": "FIFA Graffiti",
+   "tags": {
+    "name": "FIFA Graffiti",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5493304321",
+   "lat": -29.85732,
+   "lon": 31.0292,
+   "kind": "amenity/car_rental",
+   "name": "First Car",
+   "tags": {
+    "name": "First Car",
+    "amenity": "car_rental",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "206"
+   }
+  },
+  {
+   "id": "node/5473353726",
+   "lat": -29.856499,
+   "lon": 31.015339,
+   "kind": "tourism/attraction",
+   "name": "Fish and meat market",
+   "tags": {
+    "name": "Fish and meat market",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/12925395500",
+   "lat": -29.856697,
+   "lon": 31.035897,
+   "kind": "amenity/fast_food",
+   "name": "Fishaways",
+   "tags": {
+    "name": "Fishaways",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+27 31 940 8441",
+    "website": "https://locations.fishaways.co.za/restaurants-81WestStreet-FishawaysGandhiWest"
+   }
+  },
+  {
+   "id": "node/2579474333",
+   "lat": -29.856455,
+   "lon": 31.036515,
+   "kind": "amenity/restaurant",
+   "name": "Galluxy Chicken",
+   "tags": {
+    "name": "Galluxy Chicken",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5454005721",
+   "lat": -29.858778,
+   "lon": 31.020546,
+   "kind": "shop/supermarket",
+   "name": "Game",
+   "tags": {
+    "name": "Game",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5451542672",
+   "lat": -29.858679,
+   "lon": 31.021089,
+   "kind": "shop/shoes",
+   "name": "Grand Shoe West Street",
+   "tags": {
+    "name": "Grand Shoe West Street",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/471726381",
+   "lat": -29.857263,
+   "lon": 31.016704,
+   "kind": "amenity/place_of_worship",
+   "name": "Grey Street Mosque",
+   "tags": {
+    "name": "Grey Street Mosque",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/842020025",
+   "lat": -29.858783,
+   "lon": 31.025458,
+   "kind": "tourism/artwork",
+   "name": "Harry Escombe",
+   "tags": {
+    "name": "Harry Escombe",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5451882159",
+   "lat": -29.857218,
+   "lon": 31.020907,
+   "kind": "office/government",
+   "name": "Home Affairs Commercial Road",
+   "tags": {
+    "name": "Home Affairs Commercial Road",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10793561390",
+   "lat": -29.849934,
+   "lon": 31.025254,
+   "kind": "office/company",
+   "name": "HR Services",
+   "tags": {
+    "name": "HR Services",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/7372682298",
+   "lat": -29.858943,
+   "lon": 31.019405,
+   "kind": "amenity/fast_food",
+   "name": "Hungry Lion",
+   "tags": {
+    "name": "Hungry Lion",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/842020185",
+   "lat": -29.855311,
+   "lon": 31.020906,
+   "kind": "amenity/fast_food",
+   "name": "Hungry Lion",
+   "tags": {
+    "name": "Hungry Lion",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13939920501",
+   "lat": -29.857892,
+   "lon": 31.028387,
+   "kind": "amenity/university",
+   "name": "IIE Rosebank College",
+   "tags": {
+    "name": "IIE Rosebank College",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/2600249281",
+   "lat": -29.858839,
+   "lon": 31.019811,
+   "kind": "amenity/pharmacy",
+   "name": "Info-Med",
+   "tags": {
+    "name": "Info-Med",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:postcode": "4057",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "relation/5236690",
+   "lat": -29.854011,
+   "lon": 31.030013,
+   "kind": "amenity/conference_centre",
+   "name": "Inkosi Albert Luthuli International Convention Centre",
+   "tags": {
+    "name": "Inkosi Albert Luthuli International Convention Centre",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "node/842020206",
+   "lat": -29.858874,
+   "lon": 31.025093,
+   "kind": "tourism/artwork",
+   "name": "Jan Smuts",
+   "tags": {
+    "name": "Jan Smuts",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2579202607",
+   "lat": -29.859558,
+   "lon": 31.01738,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "addr:street": "Broad Street",
+    "addr:housenumber": "99-101",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Th 07:00-20:00; Fr-Sa 07:00-21:00; Su 07:00-20:00",
+    "phone": "+27 860 100 222",
+    "website": "https://order.kfc.co.za/restaurants/kfc-durban-(broad-street)/4001"
+   }
+  },
+  {
+   "id": "node/2579207858",
+   "lat": -29.858723,
+   "lon": 31.02255,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "349",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Th 07:00-20:00; Fr-Sa 07:00-21:00; Su 07:00-20:00",
+    "phone": "+27 860 100 222",
+    "website": "https://order.kfc.co.za/restaurants/kfc-durban-(west-street)/4001"
+   }
+  },
+  {
+   "id": "node/842019971",
+   "lat": -29.854813,
+   "lon": 31.020703,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+27 860 100 222",
+    "website": "https://order.kfc.co.za/restaurants/kfc-field-street/4001"
+   }
+  },
+  {
+   "id": "node/13935481111",
+   "lat": -29.851365,
+   "lon": 31.031723,
+   "kind": "shop/car",
+   "name": "Kia",
+   "tags": {
+    "name": "Kia",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/1295148779",
+   "lat": -29.854036,
+   "lon": 31.033134,
+   "kind": "shop/outdoor",
+   "name": "Kingfisher",
+   "tags": {
+    "name": "Kingfisher",
+    "shop": "outdoor",
+    "addr:street": "Hunter Street",
+    "addr:housenumber": "51"
+   }
+  },
+  {
+   "id": "way/774668295",
+   "lat": -29.849661,
+   "lon": 31.027721,
+   "kind": "leisure/sports_centre",
+   "name": "Kingsmead Stadium",
+   "tags": {
+    "name": "Kingsmead Stadium",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/10113778417",
+   "lat": -29.853123,
+   "lon": 31.033808,
+   "kind": "tourism/attraction",
+   "name": "Kiss the City",
+   "tags": {
+    "name": "Kiss the City",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5473353725",
+   "lat": -29.85286,
+   "lon": 31.023869,
+   "kind": "tourism/attraction",
+   "name": "Kwa Muhle museum",
+   "tags": {
+    "name": "Kwa Muhle museum",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5169804457",
+   "lat": -29.858524,
+   "lon": 31.0245,
+   "kind": "office/diplomatic",
+   "name": "Lesotho Consulate",
+   "tags": {
+    "name": "Lesotho Consulate",
+    "office": "diplomatic",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "phone": "+27 31 307 2168"
+   }
+  },
+  {
+   "id": "node/2579202608",
+   "lat": -29.859709,
+   "lon": 31.016551,
+   "kind": "shop/clothes",
+   "name": "Lewis Drive",
+   "tags": {
+    "name": "Lewis Drive",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "relation/17951390",
+   "lat": -29.857647,
+   "lon": 31.016644,
+   "kind": "shop/mall",
+   "name": "Madressa Arcade",
+   "tags": {
+    "name": "Madressa Arcade",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/13935481125",
+   "lat": -29.852136,
+   "lon": 31.031112,
+   "kind": "shop/car",
+   "name": "McCarthy Durban",
+   "tags": {
+    "name": "McCarthy Durban",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/2579474342",
+   "lat": -29.858652,
+   "lon": 31.02309,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "331",
+    "addr:postcode": "4001",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/279432482",
+   "lat": -29.852638,
+   "lon": 31.021254,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/25636798",
+   "lat": -29.857404,
+   "lon": 31.026578,
+   "kind": "leisure/park",
+   "name": "Medwood Gardens",
+   "tags": {
+    "name": "Medwood Gardens",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11640387969",
+   "lat": -29.85314,
+   "lon": 31.016051,
+   "kind": "amenity/taxi",
+   "name": "Minibuses to PMB",
+   "tags": {
+    "name": "Minibuses to PMB",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "way/178725777",
+   "lat": -29.859561,
+   "lon": 31.020018,
+   "kind": "shop/mall",
+   "name": "Moonlight Plaza",
+   "tags": {
+    "name": "Moonlight Plaza",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/1932254354",
+   "lat": -29.858345,
+   "lon": 31.021979,
+   "kind": "shop/clothes",
+   "name": "Mr Price",
+   "tags": {
+    "name": "Mr Price",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2579202610",
+   "lat": -29.859489,
+   "lon": 31.017955,
+   "kind": "shop/clothes",
+   "name": "Mr Price",
+   "tags": {
+    "name": "Mr Price",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5451542671",
+   "lat": -29.858656,
+   "lon": 31.021274,
+   "kind": "shop/clothes",
+   "name": "Mr Price",
+   "tags": {
+    "name": "Mr Price",
+    "shop": "clothes",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "380",
+    "addr:postcode": "4001",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/2567112844",
+   "lat": -29.86335,
+   "lon": 31.018381,
+   "kind": "amenity/pharmacy",
+   "name": "Myeza Traditional Chemist",
+   "tags": {
+    "name": "Myeza Traditional Chemist",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Margaret Mncadi Avenue",
+    "addr:housenumber": "166A",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "phone": "+27 68 120 1938"
+   }
+  },
+  {
+   "id": "node/14415502008",
+   "lat": -29.856567,
+   "lon": 31.01444,
+   "kind": "shop/herbalist",
+   "name": "Mzansi Health & Wellness",
+   "tags": {
+    "name": "Mzansi Health & Wellness",
+    "shop": "herbalist",
+    "addr:street": "Bertha Mkhize Street",
+    "addr:housenumber": "151",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+    "phone": "+27 60 363 6120",
+    "website": "https://www.mhwherbal.co.za"
+   }
+  },
+  {
+   "id": "node/2579202611",
+   "lat": -29.859474,
+   "lon": 31.018017,
+   "kind": "amenity/restaurant",
+   "name": "Nando's",
+   "tags": {
+    "name": "Nando's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2579474353",
+   "lat": -29.858662,
+   "lon": 31.024041,
+   "kind": "amenity/restaurant",
+   "name": "Nando's",
+   "tags": {
+    "name": "Nando's",
+    "amenity": "restaurant",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "303",
+    "addr:postcode": "4001",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/842019797",
+   "lat": -29.861592,
+   "lon": 31.028702,
+   "kind": "tourism/museum",
+   "name": "Natal Maritime Museum",
+   "tags": {
+    "name": "Natal Maritime Museum",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "way/25841320",
+   "lat": -29.859537,
+   "lon": 31.027087,
+   "kind": "amenity/theatre",
+   "name": "Natal Playhouse",
+   "tags": {
+    "name": "Natal Playhouse",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/2579474358",
+   "lat": -29.856871,
+   "lon": 31.032298,
+   "kind": "shop/hairdresser",
+   "name": "New Image",
+   "tags": {
+    "name": "New Image",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/2579202612",
+   "lat": -29.859478,
+   "lon": 31.01602,
+   "kind": "shop/furniture",
+   "name": "OK Furniture",
+   "tags": {
+    "name": "OK Furniture",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "way/1167800816",
+   "lat": -29.858343,
+   "lon": 31.027583,
+   "kind": "amenity/leisure",
+   "name": "Old Court House Museum",
+   "tags": {
+    "name": "Old Court House Museum",
+    "amenity": "leisure",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/5191130930",
+   "lat": -29.863065,
+   "lon": 31.017508,
+   "kind": "tourism/museum",
+   "name": "Old House Museum",
+   "tags": {
+    "name": "Old House Museum",
+    "tourism": "museum",
+    "addr:street": "Diakonia Avenue",
+    "addr:housenumber": "31",
+    "addr:city": "Durban",
+    "phone": "+27 31 311 2261"
+   }
+  },
+  {
+   "id": "node/6295988185",
+   "lat": -29.854038,
+   "lon": 31.032058,
+   "kind": "shop/hardware",
+   "name": "On Tap Durban",
+   "tags": {
+    "name": "On Tap Durban",
+    "shop": "hardware",
+    "addr:street": "Florence Nzama Street",
+    "addr:housenumber": "80",
+    "addr:postcode": "4001",
+    "phone": "+27313686161",
+    "website": "https://www.ontap.co.za/"
+   }
+  },
+  {
+   "id": "node/9993257718",
+   "lat": -29.849921,
+   "lon": 31.032592,
+   "kind": "tourism/hotel",
+   "name": "ONOMO Hotel Durban",
+   "tags": {
+    "name": "ONOMO Hotel Durban",
+    "tourism": "hotel",
+    "addr:street": "K.E. Masinga Road",
+    "addr:housenumber": "56",
+    "phone": "+27 31 492 3917",
+    "website": "https://www.onomohotels.com/en/hotel/onomo-hotel-durban/"
+   }
+  },
+  {
+   "id": "node/280732438",
+   "lat": -29.855886,
+   "lon": 31.026809,
+   "kind": "shop/supermarket",
+   "name": "Pick n Pay",
+   "tags": {
+    "name": "Pick n Pay",
+    "shop": "supermarket",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-15:00",
+    "phone": "+27 31 301 4043"
+   }
+  },
+  {
+   "id": "way/180203304",
+   "lat": -29.855627,
+   "lon": 31.019709,
+   "kind": "amenity/parking",
+   "name": "Qualbert Centre",
+   "tags": {
+    "name": "Qualbert Centre",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/842019849",
+   "lat": -29.858727,
+   "lon": 31.025049,
+   "kind": "tourism/artwork",
+   "name": "Queen Victoria",
+   "tags": {
+    "name": "Queen Victoria",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12215600684",
+   "lat": -29.861303,
+   "lon": 31.034543,
+   "kind": "shop/convenience",
+   "name": "Quickshop",
+   "tags": {
+    "name": "Quickshop",
+    "shop": "convenience",
+    "addr:street": "Bay Terrace",
+    "addr:housenumber": "45",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/2579479488",
+   "lat": -29.856401,
+   "lon": 31.035143,
+   "kind": "shop/convenience",
+   "name": "Razya Supermarket",
+   "tags": {
+    "name": "Razya Supermarket",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/7029845543",
+   "lat": -29.861083,
+   "lon": 31.029149,
+   "kind": "amenity/fuel",
+   "name": "Re-Fuel",
+   "tags": {
+    "name": "Re-Fuel",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/13935481112",
+   "lat": -29.850955,
+   "lon": 31.031597,
+   "kind": "shop/car",
+   "name": "Renault",
+   "tags": {
+    "name": "Renault",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/842020228",
+   "lat": -29.852533,
+   "lon": 31.021705,
+   "kind": "tourism/hotel",
+   "name": "Road Lodge",
+   "tags": {
+    "name": "Road Lodge",
+    "tourism": "hotel",
+    "phone": "+27 31 304 8202",
+    "contact:website": "https://clhg.com/hotels/315/Road-Lodge-Durban"
+   }
+  },
+  {
+   "id": "way/638242231",
+   "lat": -29.86074,
+   "lon": 31.030517,
+   "kind": "amenity/restaurant",
+   "name": "Roma Revolving Restaurant",
+   "tags": {
+    "name": "Roma Revolving Restaurant",
+    "amenity": "restaurant",
+    "addr:city": "Durban",
+    "website": "https://www.roma.co.za/"
+   }
+  },
+  {
+   "id": "way/580484220",
+   "lat": -29.859507,
+   "lon": 31.025894,
+   "kind": "tourism/hotel",
+   "name": "Royal Hotel",
+   "tags": {
+    "name": "Royal Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/1167583895",
+   "lat": -29.852799,
+   "lon": 31.028696,
+   "kind": "tourism/hotel",
+   "name": "Royal Majestic Durban",
+   "tags": {
+    "name": "Royal Majestic Durban",
+    "tourism": "hotel",
+    "addr:street": "Walnut Road",
+    "addr:housenumber": "12-14",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "phone": "+27 31 880 8100",
+    "website": "https://royalmajestichotel.co.za/durban/"
+   }
+  },
+  {
+   "id": "node/12925419902",
+   "lat": -29.856381,
+   "lon": 31.035252,
+   "kind": "amenity/fast_food",
+   "name": "Royal Shawarma",
+   "tags": {
+    "name": "Royal Shawarma",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2579202615",
+   "lat": -29.859728,
+   "lon": 31.016451,
+   "kind": "shop/clothes",
+   "name": "Russells",
+   "tags": {
+    "name": "Russells",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2334737900",
+   "lat": -29.856171,
+   "lon": 31.018541,
+   "kind": "amenity/fast_food",
+   "name": "Sania",
+   "tags": {
+    "name": "Sania",
+    "amenity": "fast_food",
+    "addr:street": "Denis Hurley Street",
+    "addr:housenumber": "86"
+   }
+  },
+  {
+   "id": "node/12343681239",
+   "lat": -29.854751,
+   "lon": 31.02127,
+   "kind": "amenity/fuel",
+   "name": "Shell",
+   "tags": {
+    "name": "Shell",
+    "amenity": "fuel",
+    "addr:street": "Field Street",
+    "addr:housenumber": "146",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 31 305 5735",
+    "website": "https://find.shell.com/za/fuel/10043185-field-street-service-station"
+   }
+  },
+  {
+   "id": "node/12343681240",
+   "lat": -29.860265,
+   "lon": 31.032036,
+   "kind": "amenity/fuel",
+   "name": "Shell",
+   "tags": {
+    "name": "Shell",
+    "amenity": "fuel",
+    "addr:street": "Stalwart Simelane Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 31 337 1767",
+    "website": "https://find.shell.com/za/fuel/12649793-bayside-motors"
+   }
+  },
+  {
+   "id": "node/12344621802",
+   "lat": -29.854802,
+   "lon": 31.021374,
+   "kind": "shop/convenience",
+   "name": "Shell Select",
+   "tags": {
+    "name": "Shell Select",
+    "shop": "convenience",
+    "addr:postcode": "4001",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "website": "https://find.shell.com/za/fuel/10043185-field-street-service-station"
+   }
+  },
+  {
+   "id": "node/10853588730",
+   "lat": -29.85862,
+   "lon": 31.019565,
+   "kind": "shop/supermarket",
+   "name": "Shoprite",
+   "tags": {
+    "name": "Shoprite",
+    "shop": "supermarket",
+    "addr:postcode": "4000",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:00-17:00; Su 08:00-16:00",
+    "phone": "+27 31 310 6550",
+    "website": "https://www.shoprite.co.za/store-details/8456"
+   }
+  },
+  {
+   "id": "node/1881982579",
+   "lat": -29.855426,
+   "lon": 31.036337,
+   "kind": "shop/supermarket",
+   "name": "Shoprite",
+   "tags": {
+    "name": "Shoprite",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/841770920",
+   "lat": -29.858277,
+   "lon": 31.037262,
+   "kind": "shop/cosmetics",
+   "name": "Signature",
+   "tags": {
+    "name": "Signature",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/842020078",
+   "lat": -29.858672,
+   "lon": 31.025393,
+   "kind": "tourism/artwork",
+   "name": "Sir John Robinson",
+   "tags": {
+    "name": "Sir John Robinson",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/726614721",
+   "lat": -29.853451,
+   "lon": 31.020815,
+   "kind": "amenity/taxi",
+   "name": "Soldiersway Taxi Rank",
+   "tags": {
+    "name": "Soldiersway Taxi Rank",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "way/558299890",
+   "lat": -29.855573,
+   "lon": 31.028079,
+   "kind": "amenity/bank",
+   "name": "South African Reserve Bank",
+   "tags": {
+    "name": "South African Reserve Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1932254352",
+   "lat": -29.858417,
+   "lon": 31.02222,
+   "kind": "amenity/pharmacy",
+   "name": "Sparspot Pharmacy",
+   "tags": {
+    "name": "Sparspot Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/5554087322",
+   "lat": -29.848098,
+   "lon": 31.026541,
+   "kind": "amenity/bank",
+   "name": "Standard Bank",
+   "tags": {
+    "name": "Standard Bank",
+    "amenity": "bank",
+    "addr:street": "Kingsmead Way",
+    "addr:housenumber": "1",
+    "addr:postcode": "4025",
+    "addr:city": "Durban"
+   }
+  },
+  {
+   "id": "node/12925395499",
+   "lat": -29.856729,
+   "lon": 31.035967,
+   "kind": "amenity/fast_food",
+   "name": "Steers",
+   "tags": {
+    "name": "Steers",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/25841315",
+   "lat": -29.856354,
+   "lon": 31.023934,
+   "kind": "shop/supermarket",
+   "name": "Superspar",
+   "tags": {
+    "name": "Superspar",
+    "shop": "supermarket",
+    "addr:street": "Soldiers Way",
+    "addr:housenumber": "2",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "phone": "+27 31 493 0119"
+   }
+  },
+  {
+   "id": "node/10853587899",
+   "lat": -29.857543,
+   "lon": 31.021,
+   "kind": "shop/mobile_phone",
+   "name": "Telkom",
+   "tags": {
+    "name": "Telkom",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/1880958462",
+   "lat": -29.859485,
+   "lon": 31.019495,
+   "kind": "shop/clothes",
+   "name": "The Hub",
+   "tags": {
+    "name": "The Hub",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/37898627",
+   "lat": -29.850824,
+   "lon": 31.025769,
+   "kind": "leisure/park",
+   "name": "The Old Fort",
+   "tags": {
+    "name": "The Old Fort",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/25743992",
+   "lat": -29.855945,
+   "lon": 31.026036,
+   "kind": "shop/mall",
+   "name": "The Workshop",
+   "tags": {
+    "name": "The Workshop",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "way/48572933",
+   "lat": -29.854768,
+   "lon": 31.025836,
+   "kind": "amenity/parking",
+   "name": "The Workshop Park",
+   "tags": {
+    "name": "The Workshop Park",
+    "amenity": "parking",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5436753747",
+   "lat": -29.858564,
+   "lon": 31.023945,
+   "kind": "amenity/restaurant",
+   "name": "Thunder Peak Spur",
+   "tags": {
+    "name": "Thunder Peak Spur",
+    "amenity": "restaurant",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "303",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "opening_hours": "Mo-Th 07:00-19:00; Fr-Sa 07:00-20:00; Su 07:00-19:00",
+    "phone": "+27 87 164 1491",
+    "website": "https://www.spursteakranches.com/za/restaurant/kwazulu-natal/durban/durban-central/thunder-peak-spur"
+   }
+  },
+  {
+   "id": "node/10844085417",
+   "lat": -29.862406,
+   "lon": 31.018672,
+   "kind": "amenity/fuel",
+   "name": "TotalEnergies",
+   "tags": {
+    "name": "TotalEnergies",
+    "amenity": "fuel",
+    "addr:street": "Doctor Yusuf Dadoo Street",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "website": "https://store.totalenergies.fr/en_EN/ZA111S0140"
+   }
+  },
+  {
+   "id": "node/2579474363",
+   "lat": -29.857671,
+   "lon": 31.029208,
+   "kind": "tourism/hotel",
+   "name": "Tudor Hotel",
+   "tags": {
+    "name": "Tudor Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2567112853",
+   "lat": -29.862763,
+   "lon": 31.019232,
+   "kind": "shop/laundry",
+   "name": "UC Laundromat",
+   "tags": {
+    "name": "UC Laundromat",
+    "shop": "laundry",
+    "addr:housenumber": "159"
+   }
+  },
+  {
+   "id": "way/686840616",
+   "lat": -29.861211,
+   "lon": 31.017369,
+   "kind": "amenity/place_of_worship",
+   "name": "Universal Church of the Kingdom of God",
+   "tags": {
+    "name": "Universal Church of the Kingdom of God",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/12120535501",
+   "lat": -29.857221,
+   "lon": 31.016054,
+   "kind": "amenity/clinic",
+   "name": "Usizo Lwethu Afrisun Clinic",
+   "tags": {
+    "name": "Usizo Lwethu Afrisun Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/13935481122",
+   "lat": -29.851119,
+   "lon": 31.030997,
+   "kind": "shop/books",
+   "name": "Van Schaik",
+   "tags": {
+    "name": "Van Schaik",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/70534394",
+   "lat": -29.852807,
+   "lon": 31.03632,
+   "kind": "leisure/park",
+   "name": "Victoria Park",
+   "tags": {
+    "name": "Victoria Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5473353727",
+   "lat": -29.856595,
+   "lon": 31.014862,
+   "kind": "tourism/attraction",
+   "name": "Victoria Street Market",
+   "tags": {
+    "name": "Victoria Street Market",
+    "tourism": "attraction",
+    "website": "https://www.victoriastreetmarket.co.za"
+   }
+  },
+  {
+   "id": "node/2600249285",
+   "lat": -29.857037,
+   "lon": 31.031118,
+   "kind": "shop/car",
+   "name": "Westend Motors",
+   "tags": {
+    "name": "Westend Motors",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/12925419901",
+   "lat": -29.856598,
+   "lon": 31.033729,
+   "kind": "amenity/fast_food",
+   "name": "Wimpy",
+   "tags": {
+    "name": "Wimpy",
+    "amenity": "fast_food",
+    "phone": "+27 31 002 6048",
+    "website": "https://locations.wimpy.co.za/restaurants-BaysideHotel-WimpyBaysideHotel"
+   }
+  },
+  {
+   "id": "node/2334737907",
+   "lat": -29.856395,
+   "lon": 31.018611,
+   "kind": "amenity/fast_food",
+   "name": "Wimpy",
+   "tags": {
+    "name": "Wimpy",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7372682301",
+   "lat": -29.858337,
+   "lon": 31.022766,
+   "kind": "shop/clothes",
+   "name": "Woolworths",
+   "tags": {
+    "name": "Woolworths",
+    "shop": "clothes",
+    "addr:street": "Doctor Pixley Kaseme Street",
+    "addr:housenumber": "344",
+    "addr:postcode": "4001",
+    "addr:city": "Durban",
+    "contact:phone": "+27 31 327 5400"
+   }
+  },
+  {
+   "id": "node/2579474368",
+   "lat": -29.85613,
+   "lon": 31.03679,
+   "kind": "amenity/restaurant",
+   "name": "Zulu Place",
+   "tags": {
+    "name": "Zulu Place",
+    "amenity": "restaurant"
+   }
+  }
+ ]
+}

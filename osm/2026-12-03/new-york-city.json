@@ -1,0 +1,4278 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "new-york-city",
+ "point": {
+  "lat": 40.71278,
+  "lon": -74.00611
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:55:33.067Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:53:41Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/14201849201",
+   "lat": 40.714543,
+   "lon": -74.005839,
+   "kind": "tourism/attraction",
+   "name": "\"The Sun, It Shines For All\" thermometer",
+   "tags": {
+    "name": "\"The Sun, It Shines For All\" thermometer",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/10281405368",
+   "lat": 40.711573,
+   "lon": -74.01126,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/2547247060",
+   "lat": 40.719953,
+   "lon": -73.995781,
+   "kind": "shop/hairdresser",
+   "name": "& Plus",
+   "tags": {
+    "name": "& Plus",
+    "shop": "hairdresser",
+    "addr:street": "Broome Street",
+    "addr:housenumber": "365",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/9174977864",
+   "lat": 40.72163,
+   "lon": -74.004735,
+   "kind": "amenity/restaurant",
+   "name": "$1.50 Fresh Pizza",
+   "tags": {
+    "name": "$1.50 Fresh Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "383",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 10:00-04:30",
+    "phone": "+1 212-966-1110",
+    "website": "https://www.150freshpizza.com/"
+   }
+  },
+  {
+   "id": "way/278112893",
+   "lat": 40.7122,
+   "lon": -74.001852,
+   "kind": "amenity/police",
+   "name": "1 Police Plaza",
+   "tags": {
+    "name": "1 Police Plaza",
+    "amenity": "police",
+    "addr:street": "Police Plaza",
+    "addr:housenumber": "1",
+    "addr:postcode": "10038",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/4312082389",
+   "lat": 40.713751,
+   "lon": -73.998514,
+   "kind": "amenity/cafe",
+   "name": "10 Below Ice Cream",
+   "tags": {
+    "name": "10 Below Ice Cream",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5978792512",
+   "lat": 40.707069,
+   "lon": -74.002825,
+   "kind": "amenity/restaurant",
+   "name": "10 Corso Como Cafe",
+   "tags": {
+    "name": "10 Corso Como Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14293933201",
+   "lat": 40.713965,
+   "lon": -73.99325,
+   "kind": "amenity/restaurant",
+   "name": "100 Feast Lounge",
+   "tags": {
+    "name": "100 Feast Lounge",
+    "amenity": "restaurant",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "100",
+    "addr:postcode": "10002"
+   }
+  },
+  {
+   "id": "node/12613238098",
+   "lat": 40.703502,
+   "lon": -74.01181,
+   "kind": "shop/convenience",
+   "name": "100 Marketplace",
+   "tags": {
+    "name": "100 Marketplace",
+    "shop": "convenience",
+    "addr:street": "Broad Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "10004",
+    "addr:city": "New York",
+    "phone": "+1-212-901-5400"
+   }
+  },
+  {
+   "id": "node/9874879432",
+   "lat": 40.717872,
+   "lon": -73.994166,
+   "kind": "shop/mobile_phone",
+   "name": "101",
+   "tags": {
+    "name": "101",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Su 10:30-19:00"
+   }
+  },
+  {
+   "id": "node/4515550805",
+   "lat": 40.718056,
+   "lon": -73.997117,
+   "kind": "amenity/cafe",
+   "name": "12 Corners",
+   "tags": {
+    "name": "12 Corners",
+    "amenity": "cafe",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "121",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa-Su 08:00-19:00",
+    "phone": "+1 646 717 2849",
+    "website": "http://12cornerscoffee.com/index.html"
+   }
+  },
+  {
+   "id": "node/6260885845",
+   "lat": 40.714019,
+   "lon": -73.992123,
+   "kind": "shop/convenience",
+   "name": "124 Deli Grocery",
+   "tags": {
+    "name": "124 Deli Grocery",
+    "shop": "convenience",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "124",
+    "addr:postcode": "10002",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+1-646-669-8990"
+   }
+  },
+  {
+   "id": "node/13682884531",
+   "lat": 40.718583,
+   "lon": -74.002775,
+   "kind": "tourism/gallery",
+   "name": "125 Newbury",
+   "tags": {
+    "name": "125 Newbury",
+    "tourism": "gallery",
+    "addr:street": "Broadway",
+    "addr:housenumber": "395",
+    "opening_hours": "Tu-Sa 10:00-16:00",
+    "phone": "+1-212-371-5242",
+    "website": "https://125newbury.com/"
+   }
+  },
+  {
+   "id": "node/10979200026",
+   "lat": 40.718547,
+   "lon": -73.996821,
+   "kind": "amenity/pharmacy",
+   "name": "137 Mott Pharmacy",
+   "tags": {
+    "name": "137 Mott Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:30-17:30",
+    "phone": "+1-646-669-8220"
+   }
+  },
+  {
+   "id": "node/1383571132",
+   "lat": 40.717398,
+   "lon": -74.000655,
+   "kind": "amenity/pharmacy",
+   "name": "139 Center Pharmacy",
+   "tags": {
+    "name": "139 Center Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Centre Street",
+    "addr:housenumber": "139",
+    "addr:city": "New York",
+    "phone": "+1 646-838-6388"
+   }
+  },
+  {
+   "id": "node/7120041758",
+   "lat": 40.71731,
+   "lon": -74.000725,
+   "kind": "amenity/clinic",
+   "name": "139 Centre",
+   "tags": {
+    "name": "139 Centre",
+    "amenity": "clinic",
+    "healthcare": "centre",
+    "addr:street": "Centre Street",
+    "addr:housenumber": "139",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/5934969279",
+   "lat": 40.72011,
+   "lon": -73.99945,
+   "kind": "shop/massage",
+   "name": "145 Health Spa",
+   "tags": {
+    "name": "145 Health Spa",
+    "shop": "massage",
+    "opening_hours": "Mo-Su 10:30-21:00",
+    "website": "https://145healthspa.com"
+   }
+  },
+  {
+   "id": "node/10979200032",
+   "lat": 40.71889,
+   "lon": -73.996663,
+   "kind": "shop/greengrocer",
+   "name": "145A Mott St. Trading",
+   "tags": {
+    "name": "145A Mott St. Trading",
+    "shop": "greengrocer",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "145A",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "way/1226612049",
+   "lat": 40.710939,
+   "lon": -74.006501,
+   "kind": "amenity/dormitory",
+   "name": "15 Beekman",
+   "tags": {
+    "name": "15 Beekman",
+    "amenity": "dormitory",
+    "addr:street": "Beekman Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "website": "https://www.pace.edu/housing/residence-halls/15-beekman"
+   }
+  },
+  {
+   "id": "node/11155025499",
+   "lat": 40.716003,
+   "lon": -74.010042,
+   "kind": "amenity/ice_cream",
+   "name": "16 Handles",
+   "tags": {
+    "name": "16 Handles",
+    "amenity": "ice_cream",
+    "opening_hours": "Su-We 12:00-23:00; Th-Sa 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/11447971796",
+   "lat": 40.719814,
+   "lon": -73.999074,
+   "kind": "amenity/bar",
+   "name": "161 Lafayette",
+   "tags": {
+    "name": "161 Lafayette",
+    "amenity": "bar",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "161",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo 17:00-24:00, Tu-We 17:00-02:00, Th 17:00-02:00, Fr-Sa 14:00-04:00, Su 14:00-24:00",
+    "website": "https://www.161lafayettebar.com"
+   }
+  },
+  {
+   "id": "node/11663699191",
+   "lat": 40.718034,
+   "lon": -73.997348,
+   "kind": "shop/laundry",
+   "name": "179 Hester Laundromat",
+   "tags": {
+    "name": "179 Hester Laundromat",
+    "shop": "laundry",
+    "addr:street": "Hester Street",
+    "addr:housenumber": "179",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+19177699887"
+   }
+  },
+  {
+   "id": "node/8098170627",
+   "lat": 40.715942,
+   "lon": -73.997228,
+   "kind": "amenity/pharmacy",
+   "name": "18 Pharmacy",
+   "tags": {
+    "name": "18 Pharmacy",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "18",
+    "addr:postcode": "10013",
+    "phone": "+1-212-571-0027"
+   }
+  },
+  {
+   "id": "node/9873500189",
+   "lat": 40.71699,
+   "lon": -73.99535,
+   "kind": "amenity/pharmacy",
+   "name": "18 Pharmacy",
+   "tags": {
+    "name": "18 Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/8333736454",
+   "lat": 40.715429,
+   "lon": -74.00724,
+   "kind": "amenity/restaurant",
+   "name": "1803",
+   "tags": {
+    "name": "1803",
+    "amenity": "restaurant",
+    "addr:street": "Reade Street",
+    "addr:housenumber": "82",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 11:30-23:00; Sa 11:00-00:00; Su 11:00-23:00",
+    "phone": "+1-212-267-3000",
+    "website": "https://1803nyc.com/"
+   }
+  },
+  {
+   "id": "way/278039450",
+   "lat": 40.710028,
+   "lon": -74.009374,
+   "kind": "amenity/dormitory",
+   "name": "182 Broadway",
+   "tags": {
+    "name": "182 Broadway",
+    "amenity": "dormitory",
+    "addr:street": "Broadway",
+    "addr:housenumber": "182",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "website": "https://www.pace.edu/housing/residence-halls/182-broadway"
+   }
+  },
+  {
+   "id": "node/6318314034",
+   "lat": 40.716784,
+   "lon": -73.997152,
+   "kind": "tourism/gallery",
+   "name": "186f Kepler",
+   "tags": {
+    "name": "186f Kepler",
+    "tourism": "gallery",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "171"
+   }
+  },
+  {
+   "id": "node/9286572691",
+   "lat": 40.709565,
+   "lon": -74.008298,
+   "kind": "amenity/restaurant",
+   "name": "2 Bros Pizza",
+   "tags": {
+    "name": "2 Bros Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Nassau Street",
+    "addr:housenumber": "72",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "opening_hours": "Mo-We 10:30-01:00; Th-Sa 10:30-03:00; Su 10:30-19:30",
+    "phone": "+1 917-699-7689",
+    "website": "https://www.twobrospizzaofnewyork.com/"
+   }
+  },
+  {
+   "id": "node/11418201561",
+   "lat": 40.709685,
+   "lon": -74.015833,
+   "kind": "amenity/parking_entrance",
+   "name": "225 Rector Place Parking",
+   "tags": {
+    "name": "225 Rector Place Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4077197390",
+   "lat": 40.711981,
+   "lon": -73.998824,
+   "kind": "amenity/fast_food",
+   "name": "24 Hour Deli",
+   "tags": {
+    "name": "24 Hour Deli",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5384685422",
+   "lat": 40.719355,
+   "lon": -73.99988,
+   "kind": "shop/clothes",
+   "name": "260 Sample Sale",
+   "tags": {
+    "name": "260 Sample Sale",
+    "shop": "clothes",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "148",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/11800248039",
+   "lat": 40.717135,
+   "lon": -73.998186,
+   "kind": "amenity/restaurant",
+   "name": "3 Dessert Cafe",
+   "tags": {
+    "name": "3 Dessert Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "197",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Th 11:00-20:30; Fr-Su 11:00-21:00",
+    "website": "https://www.3dessertny.com/"
+   }
+  },
+  {
+   "id": "node/2824828280",
+   "lat": 40.703334,
+   "lon": -74.010672,
+   "kind": "amenity/restaurant",
+   "name": "3 Times Dim Sum",
+   "tags": {
+    "name": "3 Times Dim Sum",
+    "amenity": "restaurant",
+    "addr:street": "Water Street",
+    "addr:housenumber": "38",
+    "addr:postcode": "10004",
+    "phone": "+1-646-895-9297",
+    "website": "https://www.3times.com"
+   }
+  },
+  {
+   "id": "node/13952164530",
+   "lat": 40.709717,
+   "lon": -74.016902,
+   "kind": "amenity/parking_entrance",
+   "name": "320 Albany Parking",
+   "tags": {
+    "name": "320 Albany Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/6001381447",
+   "lat": 40.709678,
+   "lon": -74.016851,
+   "kind": "amenity/parking",
+   "name": "320 Albany Parking",
+   "tags": {
+    "name": "320 Albany Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/369862694",
+   "lat": 40.710478,
+   "lon": -74.006036,
+   "kind": "amenity/dormitory",
+   "name": "33 Beekman",
+   "tags": {
+    "name": "33 Beekman",
+    "amenity": "dormitory",
+    "addr:street": "Beekman Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "website": "https://www.pace.edu/housing/residence-halls/33-beekman"
+   }
+  },
+  {
+   "id": "node/2825125240",
+   "lat": 40.708008,
+   "lon": -74.001418,
+   "kind": "tourism/hotel",
+   "name": "33 Hotel, New York City, Seaport",
+   "tags": {
+    "name": "33 Hotel, New York City, Seaport",
+    "tourism": "hotel",
+    "addr:street": "Peck Slip",
+    "addr:housenumber": "33",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "phone": "+1 212 766 6600",
+    "website": "https://www.33hotel.com/"
+   }
+  },
+  {
+   "id": "node/2562442622",
+   "lat": 40.72127,
+   "lon": -74.004917,
+   "kind": "shop/convenience",
+   "name": "386 Soho Deli Grocery",
+   "tags": {
+    "name": "386 Soho Deli Grocery",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/9771053151",
+   "lat": 40.716254,
+   "lon": -73.998229,
+   "kind": "amenity/restaurant",
+   "name": "456 New Shanghai",
+   "tags": {
+    "name": "456 New Shanghai",
+    "amenity": "restaurant",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "69",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+    "phone": "+1-212-349-9999;+1-212-732-8889",
+    "website": "https://www.456newshanghai.com/"
+   }
+  },
+  {
+   "id": "node/7875927587",
+   "lat": 40.714097,
+   "lon": -73.995184,
+   "kind": "shop/butcher",
+   "name": "47 Division Street Trading",
+   "tags": {
+    "name": "47 Division Street Trading",
+    "shop": "butcher",
+    "addr:street": "Division Street",
+    "addr:housenumber": "47",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Sa 08:00-18:30"
+   }
+  },
+  {
+   "id": "node/4121316394",
+   "lat": 40.7127,
+   "lon": -74.002936,
+   "kind": "tourism/artwork",
+   "name": "5 in 1",
+   "tags": {
+    "name": "5 in 1",
+    "tourism": "artwork",
+    "website": "https://tonyrosenthal.com/5IN1.htm"
+   }
+  },
+  {
+   "id": "node/3094612698",
+   "lat": 40.708733,
+   "lon": -74.004666,
+   "kind": "shop/supermarket",
+   "name": "55 Fulton Market",
+   "tags": {
+    "name": "55 Fulton Market",
+    "shop": "supermarket",
+    "addr:street": "Fulton Street",
+    "addr:housenumber": "55",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "opening_hours": "Su-Th 06:00-00:00; Fr-Sa 06:00-01:00",
+    "phone": "+1-646-581-9261"
+   }
+  },
+  {
+   "id": "node/2563985463",
+   "lat": 40.718005,
+   "lon": -73.99595,
+   "kind": "amenity/pharmacy",
+   "name": "678 Pharmacy",
+   "tags": {
+    "name": "678 Pharmacy",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "82",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa-Su 10:00-17:00",
+    "phone": "+1-212-966-6606"
+   }
+  },
+  {
+   "id": "node/11223151505",
+   "lat": 40.707636,
+   "lon": -74.013888,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "82",
+    "addr:postcode": "10006",
+    "addr:city": "New York",
+    "phone": "+1 347-638-3594",
+    "website": "https://www.7-eleven.com/locations/ny/new-york/82-greenwich-st-38310"
+   }
+  },
+  {
+   "id": "node/3675375843",
+   "lat": 40.709775,
+   "lon": -74.00663,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Fulton Street",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "contact:website": "https://www.7-eleven.com/locations/ny/new-york/111-fulton-st-36797"
+   }
+  },
+  {
+   "id": "node/4568929155",
+   "lat": 40.718152,
+   "lon": -74.001016,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 212-226-3718",
+    "website": "https://www.7-eleven.com/locations/ny/new-york/110-lafayette-st-35472"
+   }
+  },
+  {
+   "id": "node/4844086321",
+   "lat": 40.70764,
+   "lon": -74.005575,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "John Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 05:00-00:00",
+    "phone": "+1 212-227-5975",
+    "website": "https://www.7-eleven.com/locations/ny/new-york/111-john-st-36478"
+   }
+  },
+  {
+   "id": "node/8883760318",
+   "lat": 40.715616,
+   "lon": -74.00534,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Broadway",
+    "addr:housenumber": "311",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "24/7",
+    "phone": "+1 646-649-4153",
+    "website": "https://www.7-eleven.com/locations/ny/new-york/311-broadway-35710"
+   }
+  },
+  {
+   "id": "node/8907677617",
+   "lat": 40.713517,
+   "lon": -74.009312,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Church Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "24/7",
+    "phone": "+1 212-608-1100",
+    "website": "https://www.7-eleven.com/locations/ny/new-york/110-church-st-39640"
+   }
+  },
+  {
+   "id": "node/4927169521",
+   "lat": 40.708989,
+   "lon": -74.005549,
+   "kind": "shop/convenience",
+   "name": "76",
+   "tags": {
+    "name": "76",
+    "shop": "convenience",
+    "addr:street": "Fulton Street",
+    "addr:housenumber": "76",
+    "addr:postcode": "10038",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2183010453",
+   "lat": 40.704137,
+   "lon": -74.010562,
+   "kind": "amenity/fast_food",
+   "name": "77 Burger",
+   "tags": {
+    "name": "77 Burger",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+    "phone": "+1-212-825-0354"
+   }
+  },
+  {
+   "id": "node/2826442748",
+   "lat": 40.712231,
+   "lon": -73.996388,
+   "kind": "shop/bicycle",
+   "name": "77-79 Madison Ebike Repair",
+   "tags": {
+    "name": "77-79 Madison Ebike Repair",
+    "shop": "bicycle",
+    "addr:street": "Madison Street",
+    "addr:housenumber": "77",
+    "addr:postcode": "10002"
+   }
+  },
+  {
+   "id": "node/7125229785",
+   "lat": 40.716394,
+   "lon": -73.998898,
+   "kind": "tourism/apartment",
+   "name": "78-80 Mulberry Street",
+   "tags": {
+    "name": "78-80 Mulberry Street",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/2183010462",
+   "lat": 40.703525,
+   "lon": -74.010888,
+   "kind": "amenity/cafe",
+   "name": "787 Coffee",
+   "tags": {
+    "name": "787 Coffee",
+    "amenity": "cafe",
+    "addr:street": "Pearl Street",
+    "addr:housenumber": "66",
+    "addr:postcode": "10004",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "phone": "+1 646-449-9200",
+    "website": "https://www.787coffee.com/"
+   }
+  },
+  {
+   "id": "node/2567551929",
+   "lat": 40.715632,
+   "lon": -73.998242,
+   "kind": "shop/herbalist",
+   "name": "7955 AE Comapny",
+   "tags": {
+    "name": "7955 AE Comapny",
+    "shop": "herbalist",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "72",
+    "addr:postcode": "10013",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/2897265316",
+   "lat": 40.709867,
+   "lon": -74.007986,
+   "kind": "amenity/fast_food",
+   "name": "7th Street Burger",
+   "tags": {
+    "name": "7th Street Burger",
+    "amenity": "fast_food",
+    "addr:street": "Nassau Street",
+    "addr:housenumber": "80"
+   }
+  },
+  {
+   "id": "node/8060623707",
+   "lat": 40.717454,
+   "lon": -74.004901,
+   "kind": "tourism/gallery",
+   "name": "81 Leonard Gallery",
+   "tags": {
+    "name": "81 Leonard Gallery",
+    "tourism": "gallery",
+    "opening_hours": "Mo-Sa 12:00-18:00",
+    "phone": "+1 212 227 9779",
+    "website": "https://www.81leonardgallery.com"
+   }
+  },
+  {
+   "id": "way/325008928",
+   "lat": 40.711954,
+   "lon": -73.995959,
+   "kind": "amenity/parking",
+   "name": "88 Madison Street Parking",
+   "tags": {
+    "name": "88 Madison Street Parking",
+    "amenity": "parking",
+    "phone": "+1-212-962-9805"
+   }
+  },
+  {
+   "id": "node/4792129913",
+   "lat": 40.713945,
+   "lon": -73.994258,
+   "kind": "amenity/restaurant",
+   "name": "88 palace",
+   "tags": {
+    "name": "88 palace",
+    "amenity": "restaurant",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "88",
+    "addr:postcode": "10002",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/11159636109",
+   "lat": 40.710035,
+   "lon": -74.007806,
+   "kind": "shop/massage",
+   "name": "88 Spa",
+   "tags": {
+    "name": "88 Spa",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "way/278033604",
+   "lat": 40.711456,
+   "lon": -74.012742,
+   "kind": "tourism/museum",
+   "name": "9/11 Memorial & Museum",
+   "tags": {
+    "name": "9/11 Memorial & Museum",
+    "tourism": "museum",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "180",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Th 09:00-20:00, Fr-Sa 09:00-21:00, Su 09:00-20:00",
+    "website": "https://www.911memorial.org/"
+   }
+  },
+  {
+   "id": "node/4230862989",
+   "lat": 40.707992,
+   "lon": -74.00632,
+   "kind": "office/company",
+   "name": "90 John Street",
+   "tags": {
+    "name": "90 John Street",
+    "office": "company",
+    "addr:street": "John Street",
+    "addr:housenumber": "90",
+    "addr:postcode": "10038",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/10683893736",
+   "lat": 40.715573,
+   "lon": -73.993705,
+   "kind": "amenity/bus_station",
+   "name": "95 Bus Stop",
+   "tags": {
+    "name": "95 Bus Stop",
+    "amenity": "bus_station",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "95",
+    "phone": "+1 212-965-8880",
+    "website": "https://www.wandacoach.com/"
+   }
+  },
+  {
+   "id": "node/11817062170",
+   "lat": 40.714778,
+   "lon": -73.992949,
+   "kind": "amenity/fast_food",
+   "name": "98K Fried Chicken and Sandwich",
+   "tags": {
+    "name": "98K Fried Chicken and Sandwich",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9736053033",
+   "lat": 40.718572,
+   "lon": -73.994528,
+   "kind": "shop/lighting",
+   "name": "A & E Bowery Lighting",
+   "tags": {
+    "name": "A & E Bowery Lighting",
+    "shop": "lighting",
+    "phone": "+1-212-219-3888"
+   }
+  },
+  {
+   "id": "node/2555099027",
+   "lat": 40.718157,
+   "lon": -73.996104,
+   "kind": "amenity/pharmacy",
+   "name": "A Class Pharmacy",
+   "tags": {
+    "name": "A Class Pharmacy",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "85",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 09:00-17:30",
+    "phone": "+1-212-431-0333"
+   }
+  },
+  {
+   "id": "node/6231491558",
+   "lat": 40.711904,
+   "lon": -73.994456,
+   "kind": "shop/art",
+   "name": "A Graphic Printing Lin Inc.",
+   "tags": {
+    "name": "A Graphic Printing Lin Inc.",
+    "shop": "art",
+    "addr:street": "Market Street",
+    "addr:housenumber": "49",
+    "addr:postcode": "10002",
+    "addr:city": "New York",
+    "phone": "+1-212-233-9696"
+   }
+  },
+  {
+   "id": "node/2563990283",
+   "lat": 40.717311,
+   "lon": -73.999711,
+   "kind": "shop/herbalist",
+   "name": "A Plus Z",
+   "tags": {
+    "name": "A Plus Z",
+    "shop": "herbalist",
+    "addr:street": "Walker Street",
+    "addr:housenumber": "133",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/14038404812",
+   "lat": 40.708943,
+   "lon": -74.01249,
+   "kind": "amenity/school",
+   "name": "A School Without Walls",
+   "tags": {
+    "name": "A School Without Walls",
+    "amenity": "school",
+    "addr:street": "Trinity Place",
+    "addr:housenumber": "90",
+    "addr:postcode": "10006",
+    "addr:city": "New York",
+    "website": "https://aschoolwithoutwalls.org/"
+   }
+  },
+  {
+   "id": "node/9332382693",
+   "lat": 40.720764,
+   "lon": -73.998634,
+   "kind": "shop/hairdresser",
+   "name": "A-To Color Salon",
+   "tags": {
+    "name": "A-To Color Salon",
+    "shop": "hairdresser",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "184",
+    "addr:postcode": "10013",
+    "phone": "+1-212-775-8988"
+   }
+  },
+  {
+   "id": "node/9426321077",
+   "lat": 40.718625,
+   "lon": -73.995631,
+   "kind": "amenity/pharmacy",
+   "name": "A.M. Pharmacy II",
+   "tags": {
+    "name": "A.M. Pharmacy II",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "223",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Sa 09:30-18:00; Su 10:00-18:00",
+    "phone": "+1-212-226-8832"
+   }
+  },
+  {
+   "id": "node/2547246036",
+   "lat": 40.720843,
+   "lon": -73.997961,
+   "kind": "shop/clothes",
+   "name": "A.P.C. Surplus",
+   "tags": {
+    "name": "A.P.C. Surplus",
+    "shop": "clothes",
+    "addr:street": "Broome Street",
+    "addr:housenumber": "405",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Sa 11:00-19:00, Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/6231491557",
+   "lat": 40.711988,
+   "lon": -73.994514,
+   "kind": "amenity/cafe",
+   "name": "A2Z Dominican",
+   "tags": {
+    "name": "A2Z Dominican",
+    "amenity": "cafe",
+    "addr:street": "Market Street",
+    "addr:housenumber": "47",
+    "addr:postcode": "10002",
+    "addr:city": "New York",
+    "phone": "+1-646-462-3398"
+   }
+  },
+  {
+   "id": "way/249664383",
+   "lat": 40.721584,
+   "lon": -74.002615,
+   "kind": "tourism/gallery",
+   "name": "a83",
+   "tags": {
+    "name": "a83",
+    "tourism": "gallery",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "83",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "We-Su 12:00-18:00; Mo-Tu closed",
+    "website": "https://a83.site"
+   }
+  },
+  {
+   "id": "node/11189016916",
+   "lat": 40.705788,
+   "lon": -74.007114,
+   "kind": "shop/beauty",
+   "name": "AA Nails Spa",
+   "tags": {
+    "name": "AA Nails Spa",
+    "shop": "beauty",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/8694260568",
+   "lat": 40.716861,
+   "lon": -73.996908,
+   "kind": "shop/jewelry",
+   "name": "AAA Jade Fine Jeweley",
+   "tags": {
+    "name": "AAA Jade Fine Jeweley",
+    "shop": "jewelry",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "37B",
+    "addr:postcode": "10013",
+    "phone": "+1-212-226-1343"
+   }
+  },
+  {
+   "id": "node/5520380022",
+   "lat": 40.713308,
+   "lon": -74.008042,
+   "kind": "amenity/restaurant",
+   "name": "Aahar",
+   "tags": {
+    "name": "Aahar",
+    "amenity": "restaurant",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/2825064829",
+   "lat": 40.710729,
+   "lon": -74.00707,
+   "kind": "amenity/bank",
+   "name": "Abacus",
+   "tags": {
+    "name": "Abacus",
+    "amenity": "bank",
+    "addr:street": "Nassau Street",
+    "addr:housenumber": "116",
+    "addr:postcode": "10038"
+   }
+  },
+  {
+   "id": "node/2563985426",
+   "lat": 40.717244,
+   "lon": -73.996698,
+   "kind": "amenity/pharmacy",
+   "name": "ABC Pharmacy",
+   "tags": {
+    "name": "ABC Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/7120041757",
+   "lat": 40.717517,
+   "lon": -74.000561,
+   "kind": "amenity/pharmacy",
+   "name": "ABC Pharmacy",
+   "tags": {
+    "name": "ABC Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Centre Street",
+    "addr:housenumber": "139",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/9377535428",
+   "lat": 40.715267,
+   "lon": -74.002798,
+   "kind": "tourism/artwork",
+   "name": "Abraham De Peyster",
+   "tags": {
+    "name": "Abraham De Peyster",
+    "tourism": "artwork",
+    "website": "https://www.nycgovparks.org/parks/thomas-paine-park/monuments/370"
+   }
+  },
+  {
+   "id": "node/2567551919",
+   "lat": 40.715527,
+   "lon": -73.997474,
+   "kind": "shop/hairdresser",
+   "name": "AC Hair",
+   "tags": {
+    "name": "AC Hair",
+    "shop": "hairdresser",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "6 1/2",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "way/375340301",
+   "lat": 40.705772,
+   "lon": -74.005101,
+   "kind": "tourism/hotel",
+   "name": "AC Hotel",
+   "tags": {
+    "name": "AC Hotel",
+    "tourism": "hotel",
+    "addr:street": "Maiden Lane",
+    "addr:housenumber": "151",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "phone": "+1-212-742-1900",
+    "website": "https://www.marriott.com/NYCLF"
+   }
+  },
+  {
+   "id": "node/2563930317",
+   "lat": 40.718055,
+   "lon": -74.002839,
+   "kind": "amenity/theatre",
+   "name": "Access Theater",
+   "tags": {
+    "name": "Access Theater",
+    "amenity": "theatre",
+    "addr:street": "Broadway",
+    "addr:housenumber": "380",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1-212-966-1047",
+    "website": "https://accesstheater.com"
+   }
+  },
+  {
+   "id": "node/5712276604",
+   "lat": 40.721769,
+   "lon": -74.002251,
+   "kind": "shop/clothes",
+   "name": "Acne Studios",
+   "tags": {
+    "name": "Acne Studios",
+    "shop": "clothes",
+    "addr:street": "Greene Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Sa 11:00-19:30; Su 12:00-18:00",
+    "phone": "+1 212-334-8345",
+    "website": "https://www.acnestudios.com/us/en/stores/greene-street"
+   }
+  },
+  {
+   "id": "node/4470005992",
+   "lat": 40.70823,
+   "lon": -74.001698,
+   "kind": "amenity/restaurant",
+   "name": "ACQUA",
+   "tags": {
+    "name": "ACQUA",
+    "amenity": "restaurant",
+    "addr:street": "Peck Slip",
+    "addr:housenumber": "21",
+    "addr:postcode": "10038",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su 12:00-22:30",
+    "phone": "+12123494433",
+    "website": "https://www.acquarestaurantnyc.com/"
+   }
+  },
+  {
+   "id": "way/278053575",
+   "lat": 40.704287,
+   "lon": -74.010122,
+   "kind": "amenity/restaurant",
+   "name": "Adrienne's Pizza Bar",
+   "tags": {
+    "name": "Adrienne's Pizza Bar",
+    "amenity": "restaurant",
+    "addr:street": "Stone Street",
+    "addr:housenumber": "54",
+    "addr:postcode": "10004",
+    "addr:city": "New York",
+    "website": "https://stonestreettavernnyc.com/"
+   }
+  },
+  {
+   "id": "way/1190058239",
+   "lat": 40.704482,
+   "lon": -74.014044,
+   "kind": "tourism/artwork",
+   "name": "Africa",
+   "tags": {
+    "name": "Africa",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "relation/11077079",
+   "lat": 40.714526,
+   "lon": -74.004464,
+   "kind": "leisure/park",
+   "name": "African Burial Ground National Monument",
+   "tags": {
+    "name": "African Burial Ground National Monument",
+    "leisure": "park",
+    "addr:street": "Broadway",
+    "addr:housenumber": "290",
+    "addr:postcode": "10007",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/14201860801",
+   "lat": 40.714849,
+   "lon": -74.005433,
+   "kind": "tourism/museum",
+   "name": "African Burial Ground National Monument Visitor Center",
+   "tags": {
+    "name": "African Burial Ground National Monument Visitor Center",
+    "tourism": "museum",
+    "addr:street": "Broadway",
+    "addr:housenumber": "290"
+   }
+  },
+  {
+   "id": "node/9939602151",
+   "lat": 40.71927,
+   "lon": -73.99537,
+   "kind": "shop/shoe_repair",
+   "name": "Ah Bao",
+   "tags": {
+    "name": "Ah Bao",
+    "shop": "shoe_repair",
+    "phone": "+1-917-518-1361"
+   }
+  },
+  {
+   "id": "node/13058149091",
+   "lat": 40.714381,
+   "lon": -73.99751,
+   "kind": "shop/erotic",
+   "name": "Ai Eros",
+   "tags": {
+    "name": "Ai Eros",
+    "shop": "erotic",
+    "phone": "+1-718-916-8181"
+   }
+  },
+  {
+   "id": "node/11329796921",
+   "lat": 40.719932,
+   "lon": -74.009515,
+   "kind": "shop/beauty",
+   "name": "Aida Bicaj",
+   "tags": {
+    "name": "Aida Bicaj",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/5978557699",
+   "lat": 40.71029,
+   "lon": -74.006977,
+   "kind": "amenity/bar",
+   "name": "Ainsworth",
+   "tags": {
+    "name": "Ainsworth",
+    "amenity": "bar",
+    "addr:street": "Ann Street",
+    "addr:housenumber": "46"
+   }
+  },
+  {
+   "id": "node/2563930380",
+   "lat": 40.718157,
+   "lon": -74.004853,
+   "kind": "amenity/public_bath",
+   "name": "Aire Ancient Baths",
+   "tags": {
+    "name": "Aire Ancient Baths",
+    "amenity": "public_bath",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "88",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+1 917-563-4542",
+    "website": "https://beaire.com/en/aire-ancient-baths-newyork"
+   }
+  },
+  {
+   "id": "node/5231393244",
+   "lat": 40.714152,
+   "lon": -73.998641,
+   "kind": "amenity/restaurant",
+   "name": "Ajisen Ramen",
+   "tags": {
+    "name": "Ajisen Ramen",
+    "amenity": "restaurant",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "14"
+   }
+  },
+  {
+   "id": "node/8333736450",
+   "lat": 40.715753,
+   "lon": -74.007089,
+   "kind": "amenity/restaurant",
+   "name": "Akimoto Sushi",
+   "tags": {
+    "name": "Akimoto Sushi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14017869156",
+   "lat": 40.707884,
+   "lon": -74.008994,
+   "kind": "amenity/theatre",
+   "name": "Alamo Drafthouse Cinema Lower Manhattan",
+   "tags": {
+    "name": "Alamo Drafthouse Cinema Lower Manhattan",
+    "amenity": "theatre",
+    "addr:street": "Liberty Street",
+    "addr:housenumber": "28",
+    "addr:postcode": "10005",
+    "addr:city": "New York",
+    "website": "https://drafthouse.com/nyc/theater/lower-manhattan"
+   }
+  },
+  {
+   "id": "way/497484756",
+   "lat": 40.722073,
+   "lon": -74.005891,
+   "kind": "leisure/park",
+   "name": "Albert Capsouto Park",
+   "tags": {
+    "name": "Albert Capsouto Park",
+    "leisure": "park",
+    "addr:postcode": "10012",
+    "addr:city": "New York",
+    "website": "https://www.nycgovparks.org/parks/capsouto-park"
+   }
+  },
+  {
+   "id": "node/5089313323",
+   "lat": 40.71019,
+   "lon": -74.009901,
+   "kind": "shop/shoes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5618795821",
+   "lat": 40.720994,
+   "lon": -74.000356,
+   "kind": "shop/shoes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "shoes",
+    "addr:street": "Broadway",
+    "addr:housenumber": "470",
+    "addr:postcode": "10013",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/6261902489",
+   "lat": 40.719023,
+   "lon": -74.003639,
+   "kind": "tourism/gallery",
+   "name": "Alexander and Bonin",
+   "tags": {
+    "name": "Alexander and Bonin",
+    "tourism": "gallery",
+    "addr:street": "Walker Street",
+    "addr:housenumber": "47"
+   }
+  },
+  {
+   "id": "node/5265714963",
+   "lat": 40.72123,
+   "lon": -74.00161,
+   "kind": "shop/clothes",
+   "name": "Alexander Wang",
+   "tags": {
+    "name": "Alexander Wang",
+    "shop": "clothes",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "103"
+   }
+  },
+  {
+   "id": "way/1238431043",
+   "lat": 40.71228,
+   "lon": -73.997281,
+   "kind": "leisure/pitch",
+   "name": "Alfred E. Smith Outdoor Basketball Court",
+   "tags": {
+    "name": "Alfred E. Smith Outdoor Basketball Court",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "way/325008929",
+   "lat": 40.710639,
+   "lon": -73.997469,
+   "kind": "leisure/park",
+   "name": "Alfred E. Smith Playground",
+   "tags": {
+    "name": "Alfred E. Smith Playground",
+    "leisure": "park",
+    "addr:street": "Catherine Street",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "website": "https://www.nycgovparks.org/parks/alfred-e-smith-playground/"
+   }
+  },
+  {
+   "id": "way/278231645",
+   "lat": 40.710192,
+   "lon": -73.997652,
+   "kind": "leisure/sports_centre",
+   "name": "Alfred E. Smith Recreation Center",
+   "tags": {
+    "name": "Alfred E. Smith Recreation Center",
+    "leisure": "sports_centre",
+    "addr:street": "Catherine Street",
+    "addr:housenumber": "90",
+    "addr:postcode": "10038",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/2563990312",
+   "lat": 40.715771,
+   "lon": -73.999139,
+   "kind": "amenity/cafe",
+   "name": "Alimama Tea",
+   "tags": {
+    "name": "Alimama Tea",
+    "amenity": "cafe",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "89A",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/4872742421",
+   "lat": 40.703523,
+   "lon": -74.010117,
+   "kind": "shop/convenience",
+   "name": "All American Deli",
+   "tags": {
+    "name": "All American Deli",
+    "shop": "convenience",
+    "addr:street": "Water Street",
+    "addr:housenumber": "42",
+    "addr:postcode": "10004",
+    "opening_hours": "Mo-Fr 06:00-21:30, Sa 06:00-14:00, Su 07:00-14:00",
+    "phone": "+1-212-509-5007",
+    "website": "https://allamericandelinewyork.com/"
+   }
+  },
+  {
+   "id": "node/2555098973",
+   "lat": 40.718017,
+   "lon": -73.9969,
+   "kind": "amenity/pharmacy",
+   "name": "All Health Pharmacy",
+   "tags": {
+    "name": "All Health Pharmacy",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "118",
+    "addr:postcode": "10013",
+    "phone": "+1-212-431-4398"
+   }
+  },
+  {
+   "id": "node/14135567862",
+   "lat": 40.716717,
+   "lon": -73.993329,
+   "kind": "shop/second_hand",
+   "name": "All St",
+   "tags": {
+    "name": "All St",
+    "shop": "second_hand",
+    "addr:street": "Hester Street",
+    "addr:housenumber": "119A"
+   }
+  },
+  {
+   "id": "node/12924977453",
+   "lat": 40.712557,
+   "lon": -74.015664,
+   "kind": "amenity/fast_food",
+   "name": "All'Antico Vinaio",
+   "tags": {
+    "name": "All'Antico Vinaio",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5904850846",
+   "lat": 40.7145,
+   "lon": -73.992412,
+   "kind": "amenity/pharmacy",
+   "name": "Allen Street Pharmacy",
+   "tags": {
+    "name": "Allen Street Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Allen Street",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Su 09:30-19:00",
+    "phone": "+1-212-966-8287"
+   }
+  },
+  {
+   "id": "way/292727024",
+   "lat": 40.71041,
+   "lon": -74.00667,
+   "kind": "tourism/hotel",
+   "name": "Aloft Manhattan Downtown",
+   "tags": {
+    "name": "Aloft Manhattan Downtown",
+    "tourism": "hotel",
+    "addr:street": "Ann Street",
+    "addr:housenumber": "49",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "website": "http://www.aloftmanhattandowntown.com/"
+   }
+  },
+  {
+   "id": "node/5176819521",
+   "lat": 40.711483,
+   "lon": -73.999694,
+   "kind": "shop/laundry",
+   "name": "Alpine",
+   "tags": {
+    "name": "Alpine",
+    "shop": "laundry",
+    "addr:street": "Saint James Place",
+    "addr:housenumber": "25"
+   }
+  },
+  {
+   "id": "node/2555098997",
+   "lat": 40.717716,
+   "lon": -73.9964,
+   "kind": "amenity/pharmacy",
+   "name": "Alrite Pharmacy",
+   "tags": {
+    "name": "Alrite Pharmacy",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Hester Street",
+    "addr:housenumber": "161",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1-212-965-8868"
+   }
+  },
+  {
+   "id": "way/277881266",
+   "lat": 40.717195,
+   "lon": -74.008775,
+   "kind": "shop/clothes",
+   "name": "Altech",
+   "tags": {
+    "name": "Altech",
+    "shop": "clothes",
+    "addr:street": "Hudson Street",
+    "addr:housenumber": "42",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/12154623892",
+   "lat": 40.714955,
+   "lon": -74.008275,
+   "kind": "shop/cannabis",
+   "name": "Alto Cannabis Dispensary",
+   "tags": {
+    "name": "Alto Cannabis Dispensary",
+    "shop": "cannabis",
+    "addr:street": "Chambers Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Th 11:00-17:00; Fr-Sa 11:00-23:00; Su 11:00-17:00",
+    "phone": "+1 212-933-4737",
+    "website": "https://altocanna.nyc/"
+   }
+  },
+  {
+   "id": "node/11329766005",
+   "lat": 40.71859,
+   "lon": -74.00949,
+   "kind": "shop/clothes",
+   "name": "Alton Lane",
+   "tags": {
+    "name": "Alton Lane",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2567551928",
+   "lat": 40.71561,
+   "lon": -73.99742,
+   "kind": "amenity/pharmacy",
+   "name": "Amazing Choice Pharmacy",
+   "tags": {
+    "name": "Amazing Choice Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "6B",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+1-718-484-9888"
+   }
+  },
+  {
+   "id": "way/170207015",
+   "lat": 40.705317,
+   "lon": -74.002448,
+   "kind": "tourism/attraction",
+   "name": "Ambrose",
+   "tags": {
+    "name": "Ambrose",
+    "tourism": "attraction",
+    "website": "https://southstreetseaportmuseum.org/lightship-ambrose/"
+   }
+  },
+  {
+   "id": "way/1190058228",
+   "lat": 40.704478,
+   "lon": -74.013677,
+   "kind": "tourism/artwork",
+   "name": "America",
+   "tags": {
+    "name": "America",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5101282524",
+   "lat": 40.707617,
+   "lon": -74.013273,
+   "kind": "shop/convenience",
+   "name": "America's Deli",
+   "tags": {
+    "name": "America's Deli",
+    "shop": "convenience",
+    "addr:street": "Trinity Place",
+    "addr:housenumber": "46",
+    "phone": "+12125090930"
+   }
+  },
+  {
+   "id": "node/3070512789",
+   "lat": 40.710459,
+   "lon": -74.014053,
+   "kind": "tourism/artwork",
+   "name": "America's Response Monument",
+   "tags": {
+    "name": "America's Response Monument",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2482618660",
+   "lat": 40.719103,
+   "lon": -74.010138,
+   "kind": "amenity/restaurant",
+   "name": "American Cut",
+   "tags": {
+    "name": "American Cut",
+    "amenity": "restaurant",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "363",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 212 226-4736",
+    "website": "https://www.americancutsteakhouse.com/"
+   }
+  },
+  {
+   "id": "node/3277678372",
+   "lat": 40.713581,
+   "lon": -74.014898,
+   "kind": "office/company",
+   "name": "American Express",
+   "tags": {
+    "name": "American Express",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/6653438587",
+   "lat": 40.715691,
+   "lon": -73.993415,
+   "kind": "amenity/community_centre",
+   "name": "American Indian Community House",
+   "tags": {
+    "name": "American Indian Community House",
+    "amenity": "community_centre",
+    "addr:street": "Eldridge Street",
+    "addr:housenumber": "39",
+    "phone": "+1-646-575-3638",
+    "website": "https://www.aich.org/"
+   }
+  },
+  {
+   "id": "way/250052699",
+   "lat": 40.7208,
+   "lon": -74.005622,
+   "kind": "tourism/hotel",
+   "name": "AMTD Idea Tribeca Hotel",
+   "tags": {
+    "name": "AMTD Idea Tribeca Hotel",
+    "tourism": "hotel",
+    "addr:street": "6th Avenue",
+    "addr:housenumber": "39",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 212-966-4091",
+    "website": "https://www.amtdideatribecahotel.com/"
+   }
+  },
+  {
+   "id": "node/5838729386",
+   "lat": 40.703769,
+   "lon": -74.009879,
+   "kind": "shop/gift",
+   "name": "Amy hallmark",
+   "tags": {
+    "name": "Amy hallmark",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/5231392721",
+   "lat": 40.714872,
+   "lon": -73.998056,
+   "kind": "shop/hairdresser",
+   "name": "Amy's Hair Salon",
+   "tags": {
+    "name": "Amy's Hair Salon",
+    "shop": "hairdresser",
+    "addr:street": "Pell Street",
+    "addr:housenumber": "20"
+   }
+  },
+  {
+   "id": "way/1349122395",
+   "lat": 40.717597,
+   "lon": -74.002932,
+   "kind": "tourism/gallery",
+   "name": "Anat Egbi",
+   "tags": {
+    "name": "Anat Egbi",
+    "tourism": "gallery",
+    "addr:street": "Broadway",
+    "addr:housenumber": "372",
+    "addr:postcode": "10013",
+    "opening_hours": "Tu-Sa 11:00-18:00",
+    "phone": "+1-646-927-3513",
+    "website": "https://anatebgi.com"
+   }
+  },
+  {
+   "id": "node/13568407781",
+   "lat": 40.721364,
+   "lon": -73.998212,
+   "kind": "office/yes",
+   "name": "Andreessen Horowitz",
+   "tags": {
+    "name": "Andreessen Horowitz",
+    "office": "yes",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "10012",
+    "addr:city": "New York",
+    "website": "https://a16z.com"
+   }
+  },
+  {
+   "id": "node/12695927973",
+   "lat": 40.714564,
+   "lon": -74.006731,
+   "kind": "office/architect",
+   "name": "Andrew Berman Architect PLLC",
+   "tags": {
+    "name": "Andrew Berman Architect PLLC",
+    "office": "architect",
+    "addr:street": "Chambers Street",
+    "addr:housenumber": "77",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "phone": "+1-212-226-5998",
+    "website": "http://andrewbermanarchitect.com/"
+   }
+  },
+  {
+   "id": "node/2563930256",
+   "lat": 40.718176,
+   "lon": -74.002013,
+   "kind": "tourism/gallery",
+   "name": "Andrew Kreps Gallery",
+   "tags": {
+    "name": "Andrew Kreps Gallery",
+    "tourism": "gallery",
+    "addr:street": "Cortlandt Alley",
+    "addr:housenumber": "22",
+    "addr:postcode": "10013",
+    "opening_hours": "Tu-Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/5461888238",
+   "lat": 40.705334,
+   "lon": -74.013987,
+   "kind": "office/lawyer",
+   "name": "Andrew P. Johnson, PC",
+   "tags": {
+    "name": "Andrew P. Johnson, PC",
+    "office": "lawyer",
+    "addr:street": "Broadway",
+    "addr:housenumber": "11",
+    "addr:postcode": "10004",
+    "addr:city": "New York",
+    "phone": "+1-212-693-3355",
+    "website": "https://www.lawapj.com/"
+   }
+  },
+  {
+   "id": "node/6258099099",
+   "lat": 40.719313,
+   "lon": -74.004254,
+   "kind": "amenity/restaurant",
+   "name": "Añejo Tribeca",
+   "tags": {
+    "name": "Añejo Tribeca",
+    "amenity": "restaurant",
+    "addr:street": "Walker Street",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "node/8151649109",
+   "lat": 40.71891,
+   "lon": -73.99735,
+   "kind": "amenity/restaurant",
+   "name": "Angelo's",
+   "tags": {
+    "name": "Angelo's",
+    "amenity": "restaurant",
+    "addr:street": "Mulberry Street",
+    "addr:housenumber": "146",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/12971476998",
+   "lat": 40.713108,
+   "lon": -74.008288,
+   "kind": "office/ngo",
+   "name": "Animal Care Centers of NYC",
+   "tags": {
+    "name": "Animal Care Centers of NYC",
+    "office": "ngo",
+    "addr:street": "Park Place",
+    "addr:housenumber": "11",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "phone": "+1-212-788-4000",
+    "website": "https://www.nycacc.org/"
+   }
+  },
+  {
+   "id": "node/4006284840",
+   "lat": 40.718767,
+   "lon": -73.999144,
+   "kind": "amenity/animal_shelter",
+   "name": "Animal Haven",
+   "tags": {
+    "name": "Animal Haven",
+    "amenity": "animal_shelter",
+    "website": "https://animalhaven.org"
+   }
+  },
+  {
+   "id": "node/11159657657",
+   "lat": 40.71066,
+   "lon": -74.007685,
+   "kind": "shop/dry_cleaning",
+   "name": "Ann Cleaners",
+   "tags": {
+    "name": "Ann Cleaners",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/14197011102",
+   "lat": 40.709958,
+   "lon": -74.013402,
+   "kind": "tourism/attraction",
+   "name": "Anne Frank Tree",
+   "tags": {
+    "name": "Anne Frank Tree",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5593000021",
+   "lat": 40.719824,
+   "lon": -74.005606,
+   "kind": "amenity/bar",
+   "name": "Anotheroom",
+   "tags": {
+    "name": "Anotheroom",
+    "amenity": "bar",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "249",
+    "opening_hours": "Mo, We, Th 17:00-02:00; Tu, Su 16:00-02:00; Fr, Sa 17:00-04:00",
+    "phone": "+1-212-226-1418",
+    "website": "https://anotheroom.business.site/"
+   }
+  },
+  {
+   "id": "node/8151649112",
+   "lat": 40.717912,
+   "lon": -73.99794,
+   "kind": "shop/gift",
+   "name": "Anthony Shops",
+   "tags": {
+    "name": "Anthony Shops",
+    "shop": "gift",
+    "addr:street": "Mulberry Street",
+    "addr:housenumber": "126",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/11159644334",
+   "lat": 40.71068,
+   "lon": -74.009541,
+   "kind": "shop/clothes",
+   "name": "Anthropologie",
+   "tags": {
+    "name": "Anthropologie",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11172371587",
+   "lat": 40.703932,
+   "lon": -74.012369,
+   "kind": "amenity/restaurant",
+   "name": "Antica",
+   "tags": {
+    "name": "Antica",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5175559548",
+   "lat": 40.72147,
+   "lon": -74.001373,
+   "kind": "amenity/restaurant",
+   "name": "Antique Garage",
+   "tags": {
+    "name": "Antique Garage",
+    "amenity": "restaurant",
+    "addr:street": "Mercer Street",
+    "addr:housenumber": "41"
+   }
+  },
+  {
+   "id": "node/8333740841",
+   "lat": 40.719722,
+   "lon": -74.003946,
+   "kind": "amenity/restaurant",
+   "name": "Antique Garage",
+   "tags": {
+    "name": "Antique Garage",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3784327957",
+   "lat": 40.708752,
+   "lon": -74.005841,
+   "kind": "amenity/fast_food",
+   "name": "Aoko",
+   "tags": {
+    "name": "Aoko",
+    "amenity": "fast_food",
+    "addr:street": "Gold Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "10038",
+    "opening_hours": "Mo-Su 11:00-22:30",
+    "phone": "+1-929-794-0192",
+    "website": "https://www.aokomatcha.com/location/fidi"
+   }
+  },
+  {
+   "id": "node/14004814644",
+   "lat": 40.717388,
+   "lon": -73.994425,
+   "kind": "amenity/ice_cream",
+   "name": "Aoko Matcha",
+   "tags": {
+    "name": "Aoko Matcha",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+1-516-998-1382",
+    "website": "https://www.aokomatcha.com/"
+   }
+  },
+  {
+   "id": "node/14388735631",
+   "lat": 40.718651,
+   "lon": -74.002308,
+   "kind": "amenity/clinic",
+   "name": "Apicha Community Health Center",
+   "tags": {
+    "name": "Apicha Community Health Center",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Broadway",
+    "addr:housenumber": "400",
+    "addr:postcode": "10013",
+    "addr:city": "New York City",
+    "opening_hours": "Mo-Fr 09:00-17:30",
+    "phone": "+1 212 334 6029",
+    "website": "https://www.apicha.org/"
+   }
+  },
+  {
+   "id": "node/11119828218",
+   "lat": 40.709402,
+   "lon": -74.008067,
+   "kind": "amenity/fast_food",
+   "name": "Apollo Bagels",
+   "tags": {
+    "name": "Apollo Bagels",
+    "amenity": "fast_food",
+    "addr:street": "John Street",
+    "addr:housenumber": "41",
+    "opening_hours": "Mo-Th 07:00-15:00; Fr-Su 07:00-17:00",
+    "website": "https://www.apollobagels.com"
+   }
+  },
+  {
+   "id": "node/14232746897",
+   "lat": 40.716124,
+   "lon": -74.009395,
+   "kind": "amenity/fast_food",
+   "name": "Apollo Bagels",
+   "tags": {
+    "name": "Apollo Bagels",
+    "amenity": "fast_food",
+    "website": "https://apollobagels.com"
+   }
+  },
+  {
+   "id": "node/2244743660",
+   "lat": 40.714387,
+   "lon": -73.998163,
+   "kind": "amenity/bar",
+   "name": "Apothéke",
+   "tags": {
+    "name": "Apothéke",
+    "amenity": "bar",
+    "addr:street": "Doyers Street",
+    "addr:housenumber": "9",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 18:30-02:00",
+    "website": "https://www.apothekenyc.com/"
+   }
+  },
+  {
+   "id": "node/6219132404",
+   "lat": 40.716327,
+   "lon": -73.999936,
+   "kind": "amenity/restaurant",
+   "name": "Appethaize",
+   "tags": {
+    "name": "Appethaize",
+    "amenity": "restaurant",
+    "addr:street": "Baxter Street",
+    "addr:housenumber": "75",
+    "addr:postcode": "10013",
+    "phone": "+1-646-669-9353"
+   }
+  },
+  {
+   "id": "node/4845766324",
+   "lat": 40.704394,
+   "lon": -74.008856,
+   "kind": "amenity/bank",
+   "name": "Apple Bank",
+   "tags": {
+    "name": "Apple Bank",
+    "amenity": "bank",
+    "addr:postcode": "10005",
+    "opening_hours": "Tu-Th 08:30-16:00; Fr 08:30-17:30",
+    "phone": "+12124222280"
+   }
+  },
+  {
+   "id": "node/8659562421",
+   "lat": 40.711778,
+   "lon": -74.008514,
+   "kind": "shop/convenience",
+   "name": "Apple Gourmet",
+   "tags": {
+    "name": "Apple Gourmet",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/6709715886",
+   "lat": 40.711724,
+   "lon": -74.011569,
+   "kind": "shop/electronics",
+   "name": "Apple World Trade Center",
+   "tags": {
+    "name": "Apple World Trade Center",
+    "shop": "electronics",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "185",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "08:00-21:00; Dec 25 off; Dec 24 10:00-18:00",
+    "phone": "+1-646-802-3800",
+    "website": "https://www.apple.com/retail/worldtradecenter/"
+   }
+  },
+  {
+   "id": "node/5265714975",
+   "lat": 40.718468,
+   "lon": -74.003792,
+   "kind": "shop/music",
+   "name": "Arc",
+   "tags": {
+    "name": "Arc",
+    "shop": "music",
+    "addr:street": "White Street",
+    "addr:housenumber": "54"
+   }
+  },
+  {
+   "id": "node/11329738899",
+   "lat": 40.71847,
+   "lon": -74.009305,
+   "kind": "leisure/fitness_centre",
+   "name": "ARC Athletics",
+   "tags": {
+    "name": "ARC Athletics",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/13526562570",
+   "lat": 40.706712,
+   "lon": -74.013281,
+   "kind": "office/lawyer",
+   "name": "Arcé Law Group - Sexual Harassment, Discrimination, & Employment Lawyers",
+   "tags": {
+    "name": "Arcé Law Group - Sexual Harassment, Discrimination, & Employment Lawyers",
+    "office": "lawyer",
+    "addr:street": "Broadway",
+    "addr:housenumber": "45",
+    "addr:postcode": "10006",
+    "addr:city": "New York",
+    "opening_hours": "24/7",
+    "phone": "+1-866-589-2644",
+    "website": "https://www.arcelawgroup.com/"
+   }
+  },
+  {
+   "id": "node/8648142117",
+   "lat": 40.715322,
+   "lon": -74.011491,
+   "kind": "shop/alcohol",
+   "name": "Archive",
+   "tags": {
+    "name": "Archive",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/2547466244",
+   "lat": 40.720061,
+   "lon": -73.999351,
+   "kind": "shop/clothes",
+   "name": "Arete Studios",
+   "tags": {
+    "name": "Arete Studios",
+    "shop": "clothes",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "149",
+    "addr:postcode": "10013",
+    "opening_hours": "Tu-Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/10270339829",
+   "lat": 40.718088,
+   "lon": -73.994373,
+   "kind": "shop/beauty",
+   "name": "Aroma Beauty",
+   "tags": {
+    "name": "Aroma Beauty",
+    "shop": "beauty",
+    "phone": "+1-212-226-7213"
+   }
+  },
+  {
+   "id": "node/4140525190",
+   "lat": 40.709777,
+   "lon": -74.008915,
+   "kind": "amenity/restaurant",
+   "name": "Aroy Dee Thai Kitchen",
+   "tags": {
+    "name": "Aroy Dee Thai Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "John Street",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Su 11:00-21:15",
+    "phone": "+1-212-528-9922",
+    "website": "http://www.aroydeethaikitchen.com"
+   }
+  },
+  {
+   "id": "node/5087629622",
+   "lat": 40.723055,
+   "lon": -74.007831,
+   "kind": "amenity/school",
+   "name": "Arrojo Cosmetology School",
+   "tags": {
+    "name": "Arrojo Cosmetology School",
+    "amenity": "school",
+    "addr:street": "Hudson Street",
+    "addr:housenumber": "200",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/9735398744",
+   "lat": 40.714669,
+   "lon": -73.998153,
+   "kind": "amenity/cafe",
+   "name": "Art Bean Coffee Roasters",
+   "tags": {
+    "name": "Art Bean Coffee Roasters",
+    "amenity": "cafe",
+    "addr:street": "Doyers Street",
+    "addr:housenumber": "19",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Th 08:00-17:30; Fr 08:00-18:00; Sa-Su 09:00-18:00",
+    "website": "https://artbeancoffee.com/"
+   }
+  },
+  {
+   "id": "node/2565702271",
+   "lat": 40.722637,
+   "lon": -74.009816,
+   "kind": "tourism/gallery",
+   "name": "Art Projects International",
+   "tags": {
+    "name": "Art Projects International",
+    "tourism": "gallery",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "434",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Th-Sa 11:00-18:00",
+    "phone": "+1 212-343-2599"
+   }
+  },
+  {
+   "id": "node/11241887323",
+   "lat": 40.714543,
+   "lon": -74.007374,
+   "kind": "amenity/restaurant",
+   "name": "Artesano Peruvian Cuisine",
+   "tags": {
+    "name": "Artesano Peruvian Cuisine",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9476721913",
+   "lat": 40.706345,
+   "lon": -74.007349,
+   "kind": "amenity/restaurant",
+   "name": "Artichoke Basille's Pizza",
+   "tags": {
+    "name": "Artichoke Basille's Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "70",
+    "addr:postcode": "10005"
+   }
+  },
+  {
+   "id": "node/11223060596",
+   "lat": 40.708035,
+   "lon": -74.010596,
+   "kind": "amenity/cafe",
+   "name": "Ashby's",
+   "tags": {
+    "name": "Ashby's",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12477113527",
+   "lat": 40.72175,
+   "lon": -73.998629,
+   "kind": "tourism/gallery",
+   "name": "Ashley Longshore Studio Gallery",
+   "tags": {
+    "name": "Ashley Longshore Studio Gallery",
+    "tourism": "gallery",
+    "opening_hours": "We-Su 11:00-17:00",
+    "phone": "+1-917-262-0607",
+    "website": "https://ashleylongshore.com"
+   }
+  },
+  {
+   "id": "way/1190058224",
+   "lat": 40.704476,
+   "lon": -74.013442,
+   "kind": "tourism/artwork",
+   "name": "Asia",
+   "tags": {
+    "name": "Asia",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6124318001",
+   "lat": 40.716173,
+   "lon": -73.999292,
+   "kind": "shop/convenience",
+   "name": "Asia Market Corp",
+   "tags": {
+    "name": "Asia Market Corp",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 08:00-18:00; Su 13:00-18:00",
+    "phone": "+1-212-962-2028"
+   }
+  },
+  {
+   "id": "node/8333736474",
+   "lat": 40.714839,
+   "lon": -73.999523,
+   "kind": "amenity/restaurant",
+   "name": "Asia Roma",
+   "tags": {
+    "name": "Asia Roma",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5904851095",
+   "lat": 40.714304,
+   "lon": -73.992283,
+   "kind": "amenity/social_facility",
+   "name": "Asian Americans For Equality",
+   "tags": {
+    "name": "Asian Americans For Equality",
+    "amenity": "social_facility",
+    "addr:street": "Division Street",
+    "addr:housenumber": "111",
+    "phone": "+1-212-979-8988",
+    "website": "askaafe@aafe.org"
+   }
+  },
+  {
+   "id": "node/5983980505",
+   "lat": 40.715987,
+   "lon": -74.014905,
+   "kind": "leisure/fitness_centre",
+   "name": "Asphalt Green",
+   "tags": {
+    "name": "Asphalt Green",
+    "leisure": "fitness_centre",
+    "addr:street": "North End Avenue",
+    "addr:housenumber": "212",
+    "addr:postcode": "10282",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 05:30-22:30; Sa-Su 07:00-20:00"
+   }
+  },
+  {
+   "id": "node/14347626101",
+   "lat": 40.710458,
+   "lon": -74.015639,
+   "kind": "amenity/studio",
+   "name": "Associated Press",
+   "tags": {
+    "name": "Associated Press",
+    "amenity": "studio",
+    "addr:street": "Liberty Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "10281",
+    "phone": "+1-212-621-1500",
+    "website": "https://www.ap.org/"
+   }
+  },
+  {
+   "id": "node/2183010492",
+   "lat": 40.706446,
+   "lon": -74.009899,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "Wall Street",
+    "addr:housenumber": "45",
+    "addr:postcode": "10005"
+   }
+  },
+  {
+   "id": "node/5978556766",
+   "lat": 40.711704,
+   "lon": -74.008575,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "Broadway",
+    "addr:housenumber": "317"
+   }
+  },
+  {
+   "id": "node/8907715018",
+   "lat": 40.717024,
+   "lon": -74.004097,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "Broadway"
+   }
+  },
+  {
+   "id": "node/13165461201",
+   "lat": 40.707305,
+   "lon": -74.013727,
+   "kind": "amenity/cafe",
+   "name": "Ateaz Cafe",
+   "tags": {
+    "name": "Ateaz Cafe",
+    "amenity": "cafe",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "77"
+   }
+  },
+  {
+   "id": "node/2565683700",
+   "lat": 40.720204,
+   "lon": -74.014176,
+   "kind": "amenity/boat_rental",
+   "name": "Atlantic Yachting",
+   "tags": {
+    "name": "Atlantic Yachting",
+    "amenity": "boat_rental",
+    "addr:street": "West Street",
+    "addr:housenumber": "223",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "website": "https://atlanticyachting.com/"
+   }
+  },
+  {
+   "id": "node/9106019885",
+   "lat": 40.715589,
+   "lon": -74.005362,
+   "kind": "amenity/fast_food",
+   "name": "Atomic Wings",
+   "tags": {
+    "name": "Atomic Wings",
+    "amenity": "fast_food",
+    "addr:street": "Broadway",
+    "addr:housenumber": "311",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "11:00-23:00",
+    "phone": "+1-212-571-7667",
+    "website": "https://www.atomicwings.com"
+   }
+  },
+  {
+   "id": "node/6919152917",
+   "lat": 40.718042,
+   "lon": -74.001964,
+   "kind": "amenity/restaurant",
+   "name": "Au Cheval Diner",
+   "tags": {
+    "name": "Au Cheval Diner",
+    "amenity": "restaurant",
+    "addr:street": "Cortlandt Alley",
+    "addr:housenumber": "33",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-We 12:00-23:00; Th-Fr 12:00-24:00; Sa 11:00-24:00; Su 11:00-22:00",
+    "website": "https://auchevaldiner.com/new-york/"
+   }
+  },
+  {
+   "id": "node/5231393245",
+   "lat": 40.714033,
+   "lon": -73.997822,
+   "kind": "shop/bakery",
+   "name": "Audrey Bakery & Cafe",
+   "tags": {
+    "name": "Audrey Bakery & Cafe",
+    "shop": "bakery",
+    "addr:street": "Chatham Square",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/6261905669",
+   "lat": 40.716552,
+   "lon": -73.997518,
+   "kind": "shop/bakery",
+   "name": "Audrey Bakery & Cafe",
+   "tags": {
+    "name": "Audrey Bakery & Cafe",
+    "shop": "bakery",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "174"
+   }
+  },
+  {
+   "id": "node/7202313185",
+   "lat": 40.720285,
+   "lon": -73.996826,
+   "kind": "tourism/artwork",
+   "name": "Audrey Hepburn",
+   "tags": {
+    "name": "Audrey Hepburn",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14258925882",
+   "lat": 40.716477,
+   "lon": -74.010982,
+   "kind": "amenity/fast_food",
+   "name": "Auntie Anne's",
+   "tags": {
+    "name": "Auntie Anne's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13189819502",
+   "lat": 40.717407,
+   "lon": -73.998526,
+   "kind": "shop/beauty",
+   "name": "Avani Beauty",
+   "tags": {
+    "name": "Avani Beauty",
+    "shop": "beauty",
+    "addr:street": "Mulberry Street",
+    "addr:housenumber": "105",
+    "addr:postcode": "10013",
+    "opening_hours": "Th-Su 09:00-16:00",
+    "phone": "+1-212-274-0010"
+   }
+  },
+  {
+   "id": "node/10979262387",
+   "lat": 40.719775,
+   "lon": -73.996298,
+   "kind": "shop/clothes",
+   "name": "Avante Garde Fusion",
+   "tags": {
+    "name": "Avante Garde Fusion",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/2547241553",
+   "lat": 40.721127,
+   "lon": -73.997932,
+   "kind": "shop/clothes",
+   "name": "AYR",
+   "tags": {
+    "name": "AYR",
+    "shop": "clothes",
+    "addr:street": "Lafayette Street",
+    "addr:housenumber": "199",
+    "addr:postcode": "10012"
+   }
+  },
+  {
+   "id": "node/8648214117",
+   "lat": 40.722407,
+   "lon": -74.009915,
+   "kind": "amenity/restaurant",
+   "name": "Azabu",
+   "tags": {
+    "name": "Azabu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5400495618",
+   "lat": 40.712738,
+   "lon": -74.008579,
+   "kind": "amenity/restaurant",
+   "name": "B & Co",
+   "tags": {
+    "name": "B & Co",
+    "amenity": "restaurant",
+    "addr:street": "Park Place",
+    "addr:housenumber": "22"
+   }
+  },
+  {
+   "id": "node/11241896007",
+   "lat": 40.714598,
+   "lon": -74.006932,
+   "kind": "shop/jewelry",
+   "name": "B&H Jewelry",
+   "tags": {
+    "name": "B&H Jewelry",
+    "shop": "jewelry",
+    "addr:street": "Chambers Street",
+    "addr:housenumber": "81",
+    "addr:postcode": "10007",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Th 08:30-18:00; Fr 08:30-16:30; Sa-Su off",
+    "phone": "+1-212-608-5319",
+    "website": "https://bhjewelrynyc.wixsite.com/bhjewelrynyc"
+   }
+  },
+  {
+   "id": "node/6918687641",
+   "lat": 40.714844,
+   "lon": -74.009176,
+   "kind": "shop/baby_goods",
+   "name": "Babesta Cribz",
+   "tags": {
+    "name": "Babesta Cribz",
+    "shop": "baby_goods",
+    "addr:street": "Warren Street",
+    "addr:housenumber": "56",
+    "addr:postcode": "10007",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa-Su 12:00-18:00",
+    "phone": "+1-646-290-5508",
+    "website": "https://www.babesta.com"
+   }
+  },
+  {
+   "id": "node/11374517234",
+   "lat": 40.719152,
+   "lon": -73.997217,
+   "kind": "amenity/restaurant",
+   "name": "Baby John's Pizzeria",
+   "tags": {
+    "name": "Baby John's Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "191",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Th,Su 11:00-22:00; Fr-Sa 11:00-23:00",
+    "phone": "+1 212-219-2223"
+   }
+  },
+  {
+   "id": "node/10979262395",
+   "lat": 40.719269,
+   "lon": -73.996283,
+   "kind": "shop/massage",
+   "name": "Back Foot Rub",
+   "tags": {
+    "name": "Back Foot Rub",
+    "shop": "massage",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "152B",
+    "addr:postcode": "10013",
+    "phone": "+1-212-625-8996"
+   }
+  },
+  {
+   "id": "node/11875156397",
+   "lat": 40.711067,
+   "lon": -74.006507,
+   "kind": "amenity/restaurant",
+   "name": "Bagel Market",
+   "tags": {
+    "name": "Bagel Market",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13074978801",
+   "lat": 40.721464,
+   "lon": -74.002117,
+   "kind": "shop/bag",
+   "name": "BAGGU SoHo",
+   "tags": {
+    "name": "BAGGU SoHo",
+    "shop": "bag",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "91",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+1-415-423-7216",
+    "website": "https://www.baggu.com"
+   }
+  },
+  {
+   "id": "node/6219132401",
+   "lat": 40.71656,
+   "lon": -73.999798,
+   "kind": "office/bail_bond_agent",
+   "name": "Bail Bonds",
+   "tags": {
+    "name": "Bail Bonds",
+    "office": "bail_bond_agent",
+    "addr:street": "Baxter Street",
+    "addr:housenumber": "81",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1-212-608-6200"
+   }
+  },
+  {
+   "id": "node/2183010447",
+   "lat": 40.706799,
+   "lon": -74.008946,
+   "kind": "amenity/pub",
+   "name": "Bailey Pub & Brasserie",
+   "tags": {
+    "name": "Bailey Pub & Brasserie",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2567551910",
+   "lat": 40.715779,
+   "lon": -73.996598,
+   "kind": "amenity/cafe",
+   "name": "Bake Culture",
+   "tags": {
+    "name": "Bake Culture",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Bowery",
+    "addr:housenumber": "48",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "phone": "+1-646-858-2898",
+    "website": "https://bakecultureusa.com"
+   }
+  },
+  {
+   "id": "node/6262957454",
+   "lat": 40.709745,
+   "lon": -74.007019,
+   "kind": "shop/pastry",
+   "name": "Baked by Melissa",
+   "tags": {
+    "name": "Baked by Melissa",
+    "shop": "pastry",
+    "addr:street": "Fulton Street",
+    "addr:housenumber": "110",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-22:00; Su 10:00-21:00",
+    "website": "https://www.bakedbymelissa.com/"
+   }
+  },
+  {
+   "id": "node/2823256888",
+   "lat": 40.716588,
+   "lon": -74.008139,
+   "kind": "shop/party",
+   "name": "Balloon Saloon",
+   "tags": {
+    "name": "Balloon Saloon",
+    "shop": "party",
+    "addr:street": "Duane Street",
+    "addr:housenumber": "149",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/5804893254",
+   "lat": 40.716656,
+   "lon": -74.008133,
+   "kind": "shop/party",
+   "name": "Balloon Saloon",
+   "tags": {
+    "name": "Balloon Saloon",
+    "shop": "party",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "133",
+    "phone": "+1-212-227-3836"
+   }
+  },
+  {
+   "id": "node/6941252618",
+   "lat": 40.71696,
+   "lon": -73.994701,
+   "kind": "amenity/cafe",
+   "name": "Bambu",
+   "tags": {
+    "name": "Bambu",
+    "amenity": "cafe",
+    "addr:street": "Hester Street",
+    "addr:housenumber": "124",
+    "addr:postcode": "10002",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "phone": "+1 347-236-3185",
+    "website": "https://www.drinkbambu.com/location-info/location=new-york-city"
+   }
+  },
+  {
+   "id": "node/4844071628",
+   "lat": 40.707166,
+   "lon": -74.005067,
+   "kind": "shop/cannabis",
+   "name": "Bang Bong",
+   "tags": {
+    "name": "Bang Bong",
+    "shop": "cannabis",
+    "addr:postcode": "10005"
+   }
+  },
+  {
+   "id": "node/12633478111",
+   "lat": 40.706125,
+   "lon": -74.013595,
+   "kind": "amenity/bank",
+   "name": "Bangkok Bank",
+   "tags": {
+    "name": "Bangkok Bank",
+    "amenity": "bank",
+    "addr:street": "Broadway",
+    "addr:housenumber": "29",
+    "addr:postcode": "10006",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/7132906371",
+   "lat": 40.714518,
+   "lon": -73.999357,
+   "kind": "shop/convenience",
+   "name": "Bangkok Center Grocery",
+   "tags": {
+    "name": "Bangkok Center Grocery",
+    "shop": "convenience",
+    "addr:street": "Mosco Street",
+    "addr:housenumber": "104",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 212-349-1979",
+    "website": "https://www.bangkokcentergrocery.com/"
+   }
+  },
+  {
+   "id": "node/14137844402",
+   "lat": 40.71223,
+   "lon": -73.994219,
+   "kind": "amenity/cafe",
+   "name": "Banh By Lauren",
+   "tags": {
+    "name": "Banh By Lauren",
+    "amenity": "cafe",
+    "addr:street": "Madison Street",
+    "addr:housenumber": "42",
+    "website": "https://banhbylauren.com/"
+   }
+  },
+  {
+   "id": "node/13746145186",
+   "lat": 40.715099,
+   "lon": -73.999529,
+   "kind": "amenity/cafe",
+   "name": "Banh mi Cafe",
+   "tags": {
+    "name": "Banh mi Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9187969159",
+   "lat": 40.718118,
+   "lon": -73.996128,
+   "kind": "amenity/fast_food",
+   "name": "Bánh Mì Cô Út",
+   "tags": {
+    "name": "Bánh Mì Cô Út",
+    "amenity": "fast_food",
+    "addr:street": "Elizabeth Street",
+    "addr:housenumber": "83",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Su 10:00-18:30",
+    "phone": "+1-646-767-0444"
+   }
+  },
+  {
+   "id": "node/4784602636",
+   "lat": 40.719255,
+   "lon": -73.996725,
+   "kind": "amenity/fast_food",
+   "name": "Bánh Mi Saigon",
+   "tags": {
+    "name": "Bánh Mi Saigon",
+    "amenity": "fast_food",
+    "phone": "+1-212-941-1541"
+   }
+  },
+  {
+   "id": "node/11159662119",
+   "lat": 40.709249,
+   "lon": -74.01025,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2034010947",
+   "lat": 40.70608,
+   "lon": -74.013287,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Broadway",
+    "addr:housenumber": "29",
+    "addr:postcode": "10006",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "phone": "+1 212-563-7625",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15621.html"
+   }
+  },
+  {
+   "id": "node/2047269447",
+   "lat": 40.710226,
+   "lon": -74.008046,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "website": "https://locators.bankofamerica.com/ny/newyork/atm-new-york-108025.html"
+   }
+  },
+  {
+   "id": "node/2555120216",
+   "lat": 40.719409,
+   "lon": -74.001603,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "277",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-14:00",
+    "contact:website": "http://locators.bankofamerica.com/locator/locator/277__Canal__Street_10013_NEW__YORK_NY/bank_branch_locations/"
+   }
+  },
+  {
+   "id": "node/2563985464",
+   "lat": 40.717237,
+   "lon": -73.995684,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Bowery",
+    "addr:housenumber": "88",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+1 917-534-7931",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-16814.html"
+   }
+  },
+  {
+   "id": "node/2567551912",
+   "lat": 40.715202,
+   "lon": -73.996966,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Fr 10:00-16:00; Su 10:00-13:00",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15232.html"
+   }
+  },
+  {
+   "id": "node/2797917334",
+   "lat": 40.704974,
+   "lon": -74.007379,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2825233687",
+   "lat": 40.713767,
+   "lon": -74.006829,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15776.html"
+   }
+  },
+  {
+   "id": "node/2898706762",
+   "lat": 40.706438,
+   "lon": -74.005315,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/ny/newyork/atm-new-york-106910.html"
+   }
+  },
+  {
+   "id": "node/5978792114",
+   "lat": 40.70909,
+   "lon": -74.010156,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-15222.html"
+   }
+  },
+  {
+   "id": "node/8769373117",
+   "lat": 40.715417,
+   "lon": -74.007767,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "addr:street": "Church Street",
+    "addr:housenumber": "168",
+    "addr:postcode": "10013",
+    "website": "https://locators.bankofamerica.com/ny/newyork/atm-new-york-107796.html"
+   }
+  },
+  {
+   "id": "node/889078882",
+   "lat": 40.715143,
+   "lon": -74.011556,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "website": "https://locators.bankofamerica.com/ny/newyork/financial-centers-new-york-16009.html"
+   }
+  },
+  {
+   "id": "node/12181429831",
+   "lat": 40.719414,
+   "lon": -74.001447,
+   "kind": "tourism/museum",
+   "name": "Banksy Museum",
+   "tags": {
+    "name": "Banksy Museum",
+    "tourism": "museum",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "277",
+    "addr:postcode": "10013",
+    "addr:city": "New York City",
+    "opening_hours": "10:00-20:00",
+    "website": "https://museumbanksy.com"
+   }
+  },
+  {
+   "id": "node/10689052120",
+   "lat": 40.708521,
+   "lon": -74.013509,
+   "kind": "amenity/restaurant",
+   "name": "Bao Bao Cafe",
+   "tags": {
+    "name": "Bao Bao Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3784327958",
+   "lat": 40.708791,
+   "lon": -74.005792,
+   "kind": "amenity/fast_food",
+   "name": "Bao Dumpling",
+   "tags": {
+    "name": "Bao Dumpling",
+    "amenity": "fast_food",
+    "addr:street": "Gold Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "10038"
+   }
+  },
+  {
+   "id": "node/8648127019",
+   "lat": 40.716271,
+   "lon": -74.009711,
+   "kind": "amenity/bar",
+   "name": "Bar 135",
+   "tags": {
+    "name": "Bar 135",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12594065265",
+   "lat": 40.713061,
+   "lon": -73.998206,
+   "kind": "amenity/bar",
+   "name": "Bar Oliver",
+   "tags": {
+    "name": "Bar Oliver",
+    "amenity": "bar",
+    "addr:street": "Olive Street",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/11241869768",
+   "lat": 40.71499,
+   "lon": -74.007667,
+   "kind": "shop/convenience",
+   "name": "Barakth & Saiful",
+   "tags": {
+    "name": "Barakth & Saiful",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4845866424",
+   "lat": 40.70745,
+   "lon": -74.002078,
+   "kind": "amenity/restaurant",
+   "name": "Barbalu",
+   "tags": {
+    "name": "Barbalu",
+    "amenity": "restaurant",
+    "addr:postcode": "10038",
+    "opening_hours": "Mo-Sa 10:30-22:30; Su 11:00-21:30",
+    "phone": "+16469186565",
+    "website": "https://www.barbalu.com/"
+   }
+  },
+  {
+   "id": "node/8644302519",
+   "lat": 40.716549,
+   "lon": -74.006868,
+   "kind": "shop/hairdresser",
+   "name": "Barber SPA",
+   "tags": {
+    "name": "Barber SPA",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11897394717",
+   "lat": 40.722624,
+   "lon": -74.003374,
+   "kind": "shop/hairdresser",
+   "name": "Barber Surgeons Guild",
+   "tags": {
+    "name": "Barber Surgeons Guild",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/10688990231",
+   "lat": 40.720879,
+   "lon": -73.9968,
+   "kind": "shop/hairdresser",
+   "name": "Barber's Blueprint",
+   "tags": {
+    "name": "Barber's Blueprint",
+    "shop": "hairdresser",
+    "addr:street": "Mulberry Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "10012",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00",
+    "phone": "+1-212-810-7649",
+    "website": "https://www.barbersblueprint.com"
+   }
+  },
+  {
+   "id": "node/4850205221",
+   "lat": 40.704882,
+   "lon": -74.008684,
+   "kind": "shop/tobacco",
+   "name": "Barclay Rex",
+   "tags": {
+    "name": "Barclay Rex",
+    "shop": "tobacco",
+    "addr:street": "Pearl Street",
+    "addr:housenumber": "126",
+    "addr:postcode": "10005",
+    "opening_hours": "Mo-Fr 10:00-19:00 open \"Store\" || Mo-Fr 11:00-23:00; Sa 13:00-21:00 open \"Club\"",
+    "phone": "+1 212-962-3355",
+    "website": "https://barclayrex.com/"
+   }
+  },
+  {
+   "id": "node/3190242172",
+   "lat": 40.709904,
+   "lon": -74.006202,
+   "kind": "amenity/fast_food",
+   "name": "Bare Burger",
+   "tags": {
+    "name": "Bare Burger",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11911772604",
+   "lat": 40.721212,
+   "lon": -74.005474,
+   "kind": "leisure/fitness_centre",
+   "name": "Barry's",
+   "tags": {
+    "name": "Barry's",
+    "leisure": "fitness_centre",
+    "addr:street": "York Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1-646-569-5310"
+   }
+  },
+  {
+   "id": "node/2183010455",
+   "lat": 40.706337,
+   "lon": -74.009755,
+   "kind": "leisure/fitness_centre",
+   "name": "Barry's",
+   "tags": {
+    "name": "Barry's",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/4822806224",
+   "lat": 40.70982,
+   "lon": -74.009925,
+   "kind": "tourism/attraction",
+   "name": "Barthman's Sidewalk Clock",
+   "tags": {
+    "name": "Barthman's Sidewalk Clock",
+    "tourism": "attraction",
+    "addr:street": "Maiden Lane"
+   }
+  },
+  {
+   "id": "way/249847594",
+   "lat": 40.717775,
+   "lon": -73.998883,
+   "kind": "amenity/place_of_worship",
+   "name": "Basilica of Saint Patrick's Old Cathedral - Most Precious Blood Catholic Church",
+   "tags": {
+    "name": "Basilica of Saint Patrick's Old Cathedral - Most Precious Blood Catholic Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Baxter Street",
+    "addr:housenumber": "113",
+    "addr:postcode": "10013",
+    "addr:city": "New York;Manhattan",
+    "phone": "+1 212-226-8075"
+   }
+  },
+  {
+   "id": "node/5593016867",
+   "lat": 40.719576,
+   "lon": -74.005803,
+   "kind": "amenity/restaurant",
+   "name": "Bâtard",
+   "tags": {
+    "name": "Bâtard",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "239",
+    "opening_hours": "Mo-We 17:30-22:00; Th-Sa 17:30-22:30",
+    "phone": "+1-212-219-2777",
+    "website": "https://www.batardtribeca.com/"
+   }
+  },
+  {
+   "id": "node/9371812448",
+   "lat": 40.704507,
+   "lon": -74.014564,
+   "kind": "tourism/information",
+   "name": "Battery",
+   "tags": {
+    "name": "Battery",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/6157219320",
+   "lat": 40.706777,
+   "lon": -74.017135,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Battery Park City Authority Composting Facility",
+   "tags": {
+    "name": "Battery Park City Authority Composting Facility",
+    "amenity": "waste_transfer_station",
+    "addr:street": "Battery Place",
+    "addr:housenumber": "75",
+    "addr:postcode": "10280",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/12290955806",
+   "lat": 40.706852,
+   "lon": -74.017329,
+   "kind": "office/government",
+   "name": "Battery Park City Authority Operations Facility",
+   "tags": {
+    "name": "Battery Park City Authority Operations Facility",
+    "office": "government",
+    "addr:street": "Battery Place",
+    "addr:housenumber": "75",
+    "addr:postcode": "10280",
+    "addr:city": "New York",
+    "website": "https://bpca.ny.gov/home/"
+   }
+  },
+  {
+   "id": "node/13952164529",
+   "lat": 40.709877,
+   "lon": -74.016025,
+   "kind": "amenity/dentist",
+   "name": "Battery Park Dental Center",
+   "tags": {
+    "name": "Battery Park Dental Center",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "way/538082196",
+   "lat": 40.70719,
+   "lon": -74.014805,
+   "kind": "amenity/parking",
+   "name": "Battery Parking Garage",
+   "tags": {
+    "name": "Battery Parking Garage",
+    "amenity": "parking",
+    "addr:street": "West Street",
+    "addr:housenumber": "25",
+    "addr:postcode": "10006",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/5520369062",
+   "lat": 40.707224,
+   "lon": -74.017063,
+   "kind": "shop/supermarket",
+   "name": "Battery Place Market",
+   "tags": {
+    "name": "Battery Place Market",
+    "shop": "supermarket",
+    "addr:street": "Battery Place"
+   }
+  },
+  {
+   "id": "node/10756703056",
+   "lat": 40.71909,
+   "lon": -73.994905,
+   "kind": "amenity/events_venue",
+   "name": "Battle of Tables",
+   "tags": {
+    "name": "Battle of Tables",
+    "amenity": "events_venue",
+    "website": "https://battle-of-tables.com"
+   }
+  },
+  {
+   "id": "node/14229152784",
+   "lat": 40.706698,
+   "lon": -74.009737,
+   "kind": "amenity/fast_food",
+   "name": "Baya Bar",
+   "tags": {
+    "name": "Baya Bar",
+    "amenity": "fast_food",
+    "addr:street": "Wall Street",
+    "addr:housenumber": "40",
+    "opening_hours": "Mo 06:30-20:00,06:30-20:00, We-Th 06:30-20:00, Fr 08:00-20:00, Sa 08:00-19:30"
+   }
+  },
+  {
+   "id": "node/3991220678",
+   "lat": 40.715502,
+   "lon": -73.997847,
+   "kind": "amenity/pharmacy",
+   "name": "Bayard L. C. Pharmacy",
+   "tags": {
+    "name": "Bayard L. C. Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "62",
+    "addr:postcode": "10013",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/12023195569",
+   "lat": 40.715327,
+   "lon": -73.997882,
+   "kind": "shop/supermarket",
+   "name": "Bayard Market",
+   "tags": {
+    "name": "Bayard Market",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/3972451775",
+   "lat": 40.715594,
+   "lon": -73.998091,
+   "kind": "amenity/clinic",
+   "name": "Bayard Street Obstetrics and Gynecology",
+   "tags": {
+    "name": "Bayard Street Obstetrics and Gynecology",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "68",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 212 226-5530",
+    "website": "http://bayardstobgyn.com/"
+   }
+  },
+  {
+   "id": "node/6219132403",
+   "lat": 40.715685,
+   "lon": -73.998888,
+   "kind": "amenity/restaurant",
+   "name": "Bayard Sushi",
+   "tags": {
+    "name": "Bayard Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "83A",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Fr 11:00-22:30, Sa-Su 11:00-22:30",
+    "phone": "+1-646-922-7808",
+    "website": "https://www.bayardsushinewyork.com/"
+   }
+  },
+  {
+   "id": "node/6259718197",
+   "lat": 40.715181,
+   "lon": -73.997461,
+   "kind": "shop/hardware",
+   "name": "Bayard's Hardware",
+   "tags": {
+    "name": "Bayard's Hardware",
+    "shop": "hardware",
+    "addr:street": "Bayard Street",
+    "addr:housenumber": "49",
+    "addr:postcode": "10013",
+    "opening_hours": "08:00-20:00",
+    "phone": "+1 212-233-2238",
+    "website": "http://www.bayardshardware.com"
+   }
+  },
+  {
+   "id": "node/5265714174",
+   "lat": 40.719343,
+   "lon": -73.997741,
+   "kind": "shop/bakery",
+   "name": "Baz",
+   "tags": {
+    "name": "Baz",
+    "shop": "bakery",
+    "addr:street": "Grand Street",
+    "addr:housenumber": "181"
+   }
+  },
+  {
+   "id": "node/13946658702",
+   "lat": 40.714071,
+   "lon": -73.995553,
+   "kind": "amenity/cafe",
+   "name": "Bazu! by Superwow Coffee",
+   "tags": {
+    "name": "Bazu! by Superwow Coffee",
+    "amenity": "cafe",
+    "addr:street": "Division Street",
+    "addr:housenumber": "41",
+    "addr:postcode": "10002",
+    "opening_hours": "Mo-Su 08:00-19:00",
+    "website": "https://superwowfactory.com/"
+   }
+  },
+  {
+   "id": "way/1461531254",
+   "lat": 40.719636,
+   "lon": -74.000195,
+   "kind": "shop/furniture",
+   "name": "Bddw",
+   "tags": {
+    "name": "Bddw",
+    "shop": "furniture",
+    "addr:street": "Crosby Street",
+    "addr:housenumber": "5",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Fr 10:00-18:00, Sa-Su 12:00-18:00",
+    "phone": "+1-212-625-1230",
+    "website": "https://bddw.com"
+   }
+  },
+  {
+   "id": "node/3708656578",
+   "lat": 40.717271,
+   "lon": -73.996387,
+   "kind": "shop/beauty",
+   "name": "Be Beauty Solution Skincare",
+   "tags": {
+    "name": "Be Beauty Solution Skincare",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/2033946685",
+   "lat": 40.707231,
+   "lon": -74.012388,
+   "kind": "amenity/cafe",
+   "name": "Bean And Bean",
+   "tags": {
+    "name": "Bean And Bean",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14201626901",
+   "lat": 40.711604,
+   "lon": -74.011902,
+   "kind": "tourism/artwork",
+   "name": "Bear, Gummy",
+   "tags": {
+    "name": "Bear, Gummy",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6916667785",
+   "lat": 40.706489,
+   "lon": -74.004127,
+   "kind": "amenity/cafe",
+   "name": "Beatnic",
+   "tags": {
+    "name": "Beatnic",
+    "amenity": "cafe",
+    "addr:street": "Front Street",
+    "addr:housenumber": "181"
+   }
+  },
+  {
+   "id": "way/975290221",
+   "lat": 40.704131,
+   "lon": -74.01034,
+   "kind": "amenity/restaurant",
+   "name": "Beckett's Bar and Grill",
+   "tags": {
+    "name": "Beckett's Bar and Grill",
+    "amenity": "restaurant",
+    "addr:street": "Pearl Street",
+    "addr:housenumber": "81",
+    "addr:postcode": "10004",
+    "website": "http://www.beckettsnyc.com/"
+   }
+  },
+  {
+   "id": "node/889585058",
+   "lat": 40.71583,
+   "lon": -74.012303,
+   "kind": "shop/houseware",
+   "name": "Bed Bath & Beyond",
+   "tags": {
+    "name": "Bed Bath & Beyond",
+    "shop": "houseware",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "270",
+    "addr:postcode": "10007",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 09:00-21:00",
+    "phone": "+1 212-223-8450",
+    "website": "https://stores.bedbathandbeyond.com/New%20York-NY-10007-1194"
+   }
+  },
+  {
+   "id": "node/13943319865",
+   "lat": 40.707859,
+   "lon": -74.004544,
+   "kind": "shop/pest_control",
+   "name": "Bed Bug Exterminator NYC",
+   "tags": {
+    "name": "Bed Bug Exterminator NYC",
+    "shop": "pest_control",
+    "phone": "+1-646-606-2847",
+    "website": "https://www.bestbedbugexterminatornyc.com/"
+   }
+  },
+  {
+   "id": "way/278078905",
+   "lat": 40.71064,
+   "lon": -74.006179,
+   "kind": "amenity/parking",
+   "name": "Beekman Parking",
+   "tags": {
+    "name": "Beekman Parking",
+    "amenity": "parking",
+    "addr:street": "Beekman Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "10038",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/5231705398",
+   "lat": 40.715013,
+   "lon": -73.998716,
+   "kind": "amenity/dentist",
+   "name": "Bella Dental",
+   "tags": {
+    "name": "Bella Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Pell Street",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo, Th 09:30-19:30; Tu, We 10:00-17:00; Su 09:00-18:00",
+    "phone": "+1-212-233-6606",
+    "website": "https://www.belladentalnyc.com/"
+   }
+  },
+  {
+   "id": "node/8151649110",
+   "lat": 40.71893,
+   "lon": -73.997649,
+   "kind": "amenity/restaurant",
+   "name": "Bellacio",
+   "tags": {
+    "name": "Bellacio",
+    "amenity": "restaurant",
+    "addr:street": "Mulberry Street",
+    "addr:housenumber": "145",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/14423998421",
+   "lat": 40.704391,
+   "lon": -74.010398,
+   "kind": "amenity/bar",
+   "name": "Below Deck",
+   "tags": {
+    "name": "Below Deck",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/8282447642",
+   "lat": 40.713759,
+   "lon": -74.01743,
+   "kind": "leisure/park",
+   "name": "Belvedere Plaza",
+   "tags": {
+    "name": "Belvedere Plaza",
+    "leisure": "park",
+    "website": "https://bpca.ny.gov/place/belvedere-plaza/"
+   }
+  },
+  {
+   "id": "node/6577737785",
+   "lat": 40.722655,
+   "lon": -74.004107,
+   "kind": "shop/stationery",
+   "name": "Ben’s Garden",
+   "tags": {
+    "name": "Ben’s Garden",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/8648230017",
+   "lat": 40.714107,
+   "lon": -74.009226,
+   "kind": "amenity/restaurant",
+   "name": "Benares",
+   "tags": {
+    "name": "Benares",
+    "amenity": "restaurant",
+    "website": "https://www.benaresnyc.com/"
+   }
+  },
+  {
+   "id": "node/4221481089",
+   "lat": 40.719998,
+   "lon": -73.996902,
+   "kind": "amenity/restaurant",
+   "name": "Benito One",
+   "tags": {
+    "name": "Benito One",
+    "amenity": "restaurant",
+    "addr:postcode": "10013"
+   }
+  },
+  {
+   "id": "node/6475062686",
+   "lat": 40.705922,
+   "lon": -74.012977,
+   "kind": "amenity/restaurant",
+   "name": "Bento Nouveau",
+   "tags": {
+    "name": "Bento Nouveau",
+    "amenity": "restaurant",
+    "addr:street": "Broadway",
+    "addr:housenumber": "32",
+    "opening_hours": "Mo-Th 09:00-20:00; Sa,Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/2897876738",
+   "lat": 40.709949,
+   "lon": -74.010067,
+   "kind": "amenity/restaurant",
+   "name": "Bento Sushi",
+   "tags": {
+    "name": "Bento Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Broadway",
+    "addr:housenumber": "173",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 11:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/5978557687",
+   "lat": 40.709309,
+   "lon": -74.00681,
+   "kind": "amenity/cafe",
+   "name": "BentOn Cafe",
+   "tags": {
+    "name": "BentOn Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2565698836",
+   "lat": 40.719305,
+   "lon": -74.010095,
+   "kind": "amenity/restaurant",
+   "name": "Benvenuto Cafe Tribeca",
+   "tags": {
+    "name": "Benvenuto Cafe Tribeca",
+    "amenity": "restaurant",
+    "addr:street": "Greenwich Street",
+    "addr:housenumber": "369",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "24/7",
+    "phone": "+1-212-219-2373",
+    "website": "https://www.benvenutocafe.com/"
+   }
+  },
+  {
+   "id": "node/13653136005",
+   "lat": 40.705418,
+   "lon": -74.008758,
+   "kind": "amenity/restaurant",
+   "name": "Best Sicily Bottega",
+   "tags": {
+    "name": "Best Sicily Bottega",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1238653621",
+   "lat": 40.718242,
+   "lon": -74.001214,
+   "kind": "tourism/hotel",
+   "name": "Best Western Plus Soho Hotel",
+   "tags": {
+    "name": "Best Western Plus Soho Hotel",
+    "tourism": "hotel",
+    "addr:street": "Walker Street",
+    "addr:housenumber": "88",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "phone": "+1 646-398-9909",
+    "website": "https://www.bestwestern.com/en_US/book/hotels-in-new-york/best-western-plus-soho-hotel/propertyCode.33181.html"
+   }
+  },
+  {
+   "id": "node/14264972400",
+   "lat": 40.716916,
+   "lon": -74.00767,
+   "kind": "amenity/restaurant",
+   "name": "Bhudda Bar",
+   "tags": {
+    "name": "Bhudda Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2555120465",
+   "lat": 40.72185,
+   "lon": -74.000823,
+   "kind": "amenity/cafe",
+   "name": "Bibliotheque Cafe & Winebar",
+   "tags": {
+    "name": "Bibliotheque Cafe & Winebar",
+    "amenity": "cafe",
+    "shop": "books",
+    "addr:street": "Mercer Street",
+    "addr:housenumber": "54",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "website": "https://www.bibliothequenyc.com/"
+   }
+  },
+  {
+   "id": "node/9120821898",
+   "lat": 40.708844,
+   "lon": -74.011383,
+   "kind": "amenity/restaurant",
+   "name": "Big Al's Chicago Style Pizza",
+   "tags": {
+    "name": "Big Al's Chicago Style Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Thames Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "10006",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/5083430024",
+   "lat": 40.710274,
+   "lon": -74.010722,
+   "kind": "shop/ticket",
+   "name": "Big bus desk at century 21 departement store",
+   "tags": {
+    "name": "Big bus desk at century 21 departement store",
+    "shop": "ticket",
+    "addr:postcode": "10007"
+   }
+  },
+  {
+   "id": "node/6916679485",
+   "lat": 40.707188,
+   "lon": -74.003076,
+   "kind": "amenity/cafe",
+   "name": "Big Gay Ice Cream",
+   "tags": {
+    "name": "Big Gay Ice Cream",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11738972189",
+   "lat": 40.716189,
+   "lon": -73.998278,
+   "kind": "amenity/restaurant",
+   "name": "Big Wong",
+   "tags": {
+    "name": "Big Wong",
+    "amenity": "restaurant",
+    "addr:street": "Mott Street",
+    "addr:housenumber": "67"
+   }
+  },
+  {
+   "id": "node/2706005872",
+   "lat": 40.709455,
+   "lon": -74.014076,
+   "kind": "amenity/restaurant",
+   "name": "Bill's Bar and Burger",
+   "tags": {
+    "name": "Bill's Bar and Burger",
+    "amenity": "restaurant",
+    "addr:street": "West Street",
+    "addr:housenumber": "85",
+    "addr:postcode": "10006",
+    "addr:city": "New York",
+    "opening_hours": "12:00-20:00",
+    "phone": "+1-212-894-3800",
+    "website": "https://www.billsbarandburger.com/location/bills-bar-and-burger-downtown-nyc/"
+   }
+  },
+  {
+   "id": "node/5265714697",
+   "lat": 40.720399,
+   "lon": -74.002286,
+   "kind": "shop/clothes",
+   "name": "Billionaire Boys Club",
+   "tags": {
+    "name": "Billionaire Boys Club",
+    "shop": "clothes",
+    "addr:street": "Mercer Street",
+    "addr:housenumber": "7",
+    "addr:city": "New York"
+   }
+  },
+  {
+   "id": "node/5265714716",
+   "lat": 40.717741,
+   "lon": -74.00443,
+   "kind": "shop/bakery",
+   "name": "Billy's Bakeshop",
+   "tags": {
+    "name": "Billy's Bakeshop",
+    "shop": "bakery",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "75"
+   }
+  },
+  {
+   "id": "node/12739649701",
+   "lat": 40.713729,
+   "lon": -73.995666,
+   "kind": "amenity/restaurant",
+   "name": "Binondo",
+   "tags": {
+    "name": "Binondo",
+    "amenity": "restaurant",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "50",
+    "addr:postcode": "10002",
+    "addr:city": "New York",
+    "phone": "+1-929-920-8250",
+    "website": "https://www.binondonyc.com/"
+   }
+  },
+  {
+   "id": "node/11175680754",
+   "lat": 40.714267,
+   "lon": -74.008695,
+   "kind": "amenity/cafe",
+   "name": "Birch Coffee",
+   "tags": {
+    "name": "Birch Coffee",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa,Su 07:30-16:00"
+   }
+  },
+  {
+   "id": "node/6074315900",
+   "lat": 40.710865,
+   "lon": -74.005923,
+   "kind": "amenity/cafe",
+   "name": "Birch Coffee",
+   "tags": {
+    "name": "Birch Coffee",
+    "amenity": "cafe",
+    "addr:street": "Spruce Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "10038",
+    "addr:city": "New York",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "phone": "+1 212-686-1444",
+    "website": "https://birchcoffee.com/locations/wall-street/"
+   }
+  },
+  {
+   "id": "node/9874879428",
+   "lat": 40.717326,
+   "lon": -73.994454,
+   "kind": "amenity/cafe",
+   "name": "Bite of Hong Kong",
+   "tags": {
+    "name": "Bite of Hong Kong",
+    "amenity": "cafe",
+    "shop": "pastry",
+    "phone": "+1-212-219-0981"
+   }
+  },
+  {
+   "id": "node/2562442566",
+   "lat": 40.721351,
+   "lon": -74.004925,
+   "kind": "amenity/fast_food",
+   "name": "Black Burger",
+   "tags": {
+    "name": "Black Burger",
+    "amenity": "fast_food",
+    "addr:street": "Canal Street",
+    "addr:postcode": "10013",
+    "addr:city": "New York",
+    "website": "https://blackburger.co/"
+   }
+  },
+  {
+   "id": "node/4708888898",
+   "lat": 40.706444,
+   "lon": -74.007965,
+   "kind": "amenity/cafe",
+   "name": "Black Fox coffee co.",
+   "tags": {
+    "name": "Black Fox coffee co.",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12924977460",
+   "lat": 40.71256,
+   "lon": -74.015854,
+   "kind": "amenity/fast_food",
+   "name": "Black Seed",
+   "tags": {
+    "name": "Black Seed",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6020091159",
+   "lat": 40.706555,
+   "lon": -74.013637,
+   "kind": "amenity/restaurant",
+   "name": "Blarney Stone",
+   "tags": {
+    "name": "Blarney Stone",
+    "amenity": "restaurant",
+    "addr:street": "Trinity Place",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/3453104461",
+   "lat": 40.706216,
+   "lon": -74.003405,
+   "kind": "amenity/bicycle_rental",
+   "name": "Blazing Saddles",
+   "tags": {
+    "name": "Blazing Saddles",
+    "amenity": "bicycle_rental",
+    "phone": "+1-917-440-9094",
+    "website": "https://www.blazingsaddles.com/new-york"
+   }
+  },
+  {
+   "id": "node/6597702298",
+   "lat": 40.720363,
+   "lon": -74.001274,
+   "kind": "shop/craft",
+   "name": "Blick Art Materials",
+   "tags": {
+    "name": "Blick Art Materials",
+    "shop": "craft",
+    "addr:street": "Broadway",
+    "addr:housenumber": "443",
+    "addr:postcode": "10013",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 11:00-18:00",
+    "phone": "+1-212-924-4136",
+    "website": "https://www.dickblick.com/stores/new-york/new-york-city-soho/"
+   }
+  },
+  {
+   "id": "node/5621655900",
+   "lat": 40.716727,
+   "lon": -74.012301,
+   "kind": "amenity/charging_station",
+   "name": "Blink",
+   "tags": {
+    "name": "Blink",
+    "amenity": "charging_station",
+    "addr:street": "Chambers Street",
+    "addr:housenumber": "200",
+    "addr:city": "New York",
+    "website": "http://beamcharging.com/beam-locations.html#38"
+   }
+  },
+  {
+   "id": "node/5178500823",
+   "lat": 40.710763,
+   "lon": -74.007296,
+   "kind": "leisure/fitness_centre",
+   "name": "Blink Fitness",
+   "tags": {
+    "name": "Blink Fitness",
+    "leisure": "fitness_centre",
+    "addr:housenumber": "107"
+   }
+  },
+  {
+   "id": "node/2186614180",
+   "lat": 40.704919,
+   "lon": -74.009314,
+   "kind": "office/tax_advisor",
+   "name": "Block Advisors",
+   "tags": {
+    "name": "Block Advisors",
+    "office": "tax_advisor",
+    "addr:street": "Hanover Square",
+    "addr:housenumber": "5",
+    "addr:postcode": "10004",
+    "phone": "+1-212-785-1216",
+    "website": "https://www.blockadvisors.com"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2177 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "ankara",
+ "point": {
+  "lat": 39.93576,
+  "lon": 32.83869
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:26:56.887Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:25:18Z",
+ "count": 176,
+ "places": [
+  {
+   "id": "node/14401645975",
+   "lat": 39.936027,
+   "lon": 32.850532,
+   "kind": "amenity/community_centre",
+   "name": "100. Yıl Nikah Salonu",
+   "tags": {
+    "name": "100. Yıl Nikah Salonu",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/14125913002",
+   "lat": 39.934425,
+   "lon": 32.836922,
+   "kind": "shop/grocery",
+   "name": "A101",
+   "tags": {
+    "name": "A101",
+    "shop": "grocery",
+    "addr:street": "Anıt Caddesi",
+    "addr:housenumber": "6/B",
+    "addr:postcode": "06000",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+90 850 808 2101"
+   }
+  },
+  {
+   "id": "way/1228295398",
+   "lat": 39.934787,
+   "lon": 32.850207,
+   "kind": "tourism/artwork",
+   "name": "Ahmet Adnan Saygun Heykeli",
+   "tags": {
+    "name": "Ahmet Adnan Saygun Heykeli",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/310402834",
+   "lat": 39.931722,
+   "lon": 32.843371,
+   "kind": "tourism/hotel",
+   "name": "Akar International Hotel",
+   "tags": {
+    "name": "Akar International Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2726257853",
+   "lat": 39.930951,
+   "lon": 32.836454,
+   "kind": "tourism/information",
+   "name": "Anıtkabir",
+   "tags": {
+    "name": "Anıtkabir",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "relation/15087280",
+   "lat": 39.926749,
+   "lon": 32.836226,
+   "kind": "leisure/park",
+   "name": "Anıtkabir",
+   "tags": {
+    "name": "Anıtkabir",
+    "leisure": "park",
+    "addr:street": "Akdeniz Caddesi",
+    "addr:housenumber": "31",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "way/10638883",
+   "lat": 39.932212,
+   "lon": 32.830801,
+   "kind": "amenity/school",
+   "name": "Anıttepe Ilkogretim Okulu",
+   "tags": {
+    "name": "Anıttepe Ilkogretim Okulu",
+    "amenity": "school",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "node/12117365182",
+   "lat": 39.92864,
+   "lon": 32.846002,
+   "kind": "office/notary",
+   "name": "Ankara 18. Noterliği",
+   "tags": {
+    "name": "Ankara 18. Noterliği",
+    "office": "notary",
+    "addr:street": "Gazi Mustafa Kemal Bulvarı",
+    "addr:housenumber": "73/3",
+    "addr:city": "Ankara",
+    "phone": "+90 312 229 2922"
+   }
+  },
+  {
+   "id": "node/12117603422",
+   "lat": 39.932102,
+   "lon": 32.82862,
+   "kind": "office/notary",
+   "name": "Ankara 43. Noterliği",
+   "tags": {
+    "name": "Ankara 43. Noterliği",
+    "office": "notary",
+    "addr:street": "Taşkent Caddesi",
+    "addr:housenumber": "3/1",
+    "addr:city": "Ankara",
+    "phone": "+90 312 221 2207"
+   }
+  },
+  {
+   "id": "node/9965510963",
+   "lat": 39.932521,
+   "lon": 32.825599,
+   "kind": "office/notary",
+   "name": "Ankara 58. Noterliği",
+   "tags": {
+    "name": "Ankara 58. Noterliği",
+    "office": "notary",
+    "addr:street": "Bahriye Üçok Caddesi",
+    "addr:housenumber": "3B",
+    "addr:city": "Ankara",
+    "phone": "+90 312 223 5758"
+   }
+  },
+  {
+   "id": "way/418356134",
+   "lat": 39.939601,
+   "lon": 32.837977,
+   "kind": "amenity/townhall",
+   "name": "Ankara Büyükşehir Belediyesi",
+   "tags": {
+    "name": "Ankara Büyükşehir Belediyesi",
+    "amenity": "townhall",
+    "contact:phone": "+903125071000",
+    "website": "https://www.ankara.bel.tr/"
+   }
+  },
+  {
+   "id": "way/474010676",
+   "lat": 39.934737,
+   "lon": 32.828183,
+   "kind": "amenity/university",
+   "name": "Ankara Hacı Bayram Veli Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+   "tags": {
+    "name": "Ankara Hacı Bayram Veli Üniversitesi İktisadi ve İdari Bilimler Fakültesi",
+    "amenity": "university",
+    "website": "https://hacibayram.edu.tr/"
+   }
+  },
+  {
+   "id": "way/419275960",
+   "lat": 39.937922,
+   "lon": 32.843912,
+   "kind": "leisure/sports_centre",
+   "name": "Ankara Spor Salonu",
+   "tags": {
+    "name": "Ankara Spor Salonu",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/12395793901",
+   "lat": 39.937795,
+   "lon": 32.827185,
+   "kind": "leisure/sports_centre",
+   "name": "Ankara Üniversitesi Olimpik Yüzme Havuzu",
+   "tags": {
+    "name": "Ankara Üniversitesi Olimpik Yüzme Havuzu",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/14366285306",
+   "lat": 39.938616,
+   "lon": 32.828016,
+   "kind": "tourism/museum",
+   "name": "Ankara Üniversitesi Oyuncak Müzesi",
+   "tags": {
+    "name": "Ankara Üniversitesi Oyuncak Müzesi",
+    "tourism": "museum",
+    "addr:street": "incitaşı sokak",
+    "addr:housenumber": "1",
+    "addr:postcode": "06560",
+    "addr:city": "Ankara",
+    "opening_hours": "Tu-Fr 09:00-17:00",
+    "phone": "+90 312 362 33 32",
+    "website": "https://http://cokaum.ankara.edu.tr"
+   }
+  },
+  {
+   "id": "way/473918543",
+   "lat": 39.93669,
+   "lon": 32.830098,
+   "kind": "amenity/university",
+   "name": "Ankara Üniversitesi Tandoğan Yerleşkesi",
+   "tags": {
+    "name": "Ankara Üniversitesi Tandoğan Yerleşkesi",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "way/1162986061",
+   "lat": 39.935024,
+   "lon": 32.840601,
+   "kind": "leisure/sports_centre",
+   "name": "Ankaragücü Tandoğan Tesisleri",
+   "tags": {
+    "name": "Ankaragücü Tandoğan Tesisleri",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/5289332050",
+   "lat": 39.932029,
+   "lon": 32.825508,
+   "kind": "amenity/cafe",
+   "name": "Arabica",
+   "tags": {
+    "name": "Arabica",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-01:00"
+   }
+  },
+  {
+   "id": "node/14125913602",
+   "lat": 39.934701,
+   "lon": 32.836556,
+   "kind": "amenity/cafe",
+   "name": "Arabica Coffee House",
+   "tags": {
+    "name": "Arabica Coffee House",
+    "amenity": "cafe",
+    "addr:street": "Anıt Caddesi",
+    "addr:housenumber": "2/A",
+    "addr:postcode": "06930",
+    "opening_hours": "Mo-Su 07:00-00:00",
+    "website": "http://arabicacoffee.com.tr"
+   }
+  },
+  {
+   "id": "node/13432569857",
+   "lat": 39.936428,
+   "lon": 32.842714,
+   "kind": "tourism/museum",
+   "name": "Atatürk Konutu ve Demiryolları Müzesi",
+   "tags": {
+    "name": "Atatürk Konutu ve Demiryolları Müzesi",
+    "tourism": "museum",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:00-17:00; Sa-Su off; PH off",
+    "contact:website": "https://www.tcdd.gov.tr/muzeler/milli-mucadelede-ataturk-konutu-ve-demiryollari-muzesi"
+   }
+  },
+  {
+   "id": "way/1131599249",
+   "lat": 39.943536,
+   "lon": 32.840449,
+   "kind": "tourism/museum",
+   "name": "Atatürk Kültür Merkezi",
+   "tags": {
+    "name": "Atatürk Kültür Merkezi",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/7306728798",
+   "lat": 39.931416,
+   "lon": 32.835464,
+   "kind": "office/lawyer",
+   "name": "Av. Alptürk KAYA Avukatlık Bürosu",
+   "tags": {
+    "name": "Av. Alptürk KAYA Avukatlık Bürosu",
+    "office": "lawyer",
+    "addr:street": "Süslü Sokak",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "node/164625522",
+   "lat": 39.932671,
+   "lon": 32.829611,
+   "kind": "shop/patisserie",
+   "name": "Aydos Pastanesi",
+   "tags": {
+    "name": "Aydos Pastanesi",
+    "shop": "patisserie"
+   }
+  },
+  {
+   "id": "node/4535726094",
+   "lat": 39.93203,
+   "lon": 32.843588,
+   "kind": "amenity/pharmacy",
+   "name": "Aytaç Eczanesi",
+   "tags": {
+    "name": "Aytaç Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 230 35 30"
+   }
+  },
+  {
+   "id": "way/474258532",
+   "lat": 39.932332,
+   "lon": 32.826903,
+   "kind": "leisure/park",
+   "name": "Bahriye Üçok",
+   "tags": {
+    "name": "Bahriye Üçok",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11462577775",
+   "lat": 39.926996,
+   "lon": 32.831441,
+   "kind": "amenity/pharmacy",
+   "name": "Başkent Gözde Eczanesi",
+   "tags": {
+    "name": "Başkent Gözde Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 212 0211"
+   }
+  },
+  {
+   "id": "node/5611503822",
+   "lat": 39.930445,
+   "lon": 32.839612,
+   "kind": "tourism/hotel",
+   "name": "Başkent Konukevi",
+   "tags": {
+    "name": "Başkent Konukevi",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/225597398",
+   "lat": 39.930452,
+   "lon": 32.839616,
+   "kind": "tourism/hotel",
+   "name": "Başkent Konukevi",
+   "tags": {
+    "name": "Başkent Konukevi",
+    "tourism": "hotel",
+    "addr:street": "Tuncer Sokak",
+    "addr:housenumber": "21",
+    "addr:city": "Ankara",
+    "phone": "+90 312 230 04 88",
+    "website": "http://www.baskentkonukevi.com"
+   }
+  },
+  {
+   "id": "way/1038047711",
+   "lat": 39.944497,
+   "lon": 32.837466,
+   "kind": "leisure/park",
+   "name": "Başkent Millet Bahçesi",
+   "tags": {
+    "name": "Başkent Millet Bahçesi",
+    "leisure": "park",
+    "website": "https://milletbahceleri.gov.tr/bahce/ankara-baskent-millet-bahcesi"
+   }
+  },
+  {
+   "id": "node/4307189689",
+   "lat": 39.942414,
+   "lon": 32.847473,
+   "kind": "tourism/hotel",
+   "name": "Başkent Otel",
+   "tags": {
+    "name": "Başkent Otel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4501186789",
+   "lat": 39.929229,
+   "lon": 32.844765,
+   "kind": "amenity/pharmacy",
+   "name": "Baştürk Eczanesi",
+   "tags": {
+    "name": "Baştürk Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 231 77 90"
+   }
+  },
+  {
+   "id": "node/12705970442",
+   "lat": 39.93522,
+   "lon": 32.842138,
+   "kind": "amenity/fast_food",
+   "name": "Baydöner",
+   "tags": {
+    "name": "Baydöner",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/14230060977",
+   "lat": 39.931456,
+   "lon": 32.826246,
+   "kind": "shop/bakery",
+   "name": "Big Baker",
+   "tags": {
+    "name": "Big Baker",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4071220575",
+   "lat": 39.932421,
+   "lon": 32.842936,
+   "kind": "shop/supermarket",
+   "name": "BİM",
+   "tags": {
+    "name": "BİM",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/9415375151",
+   "lat": 39.94294,
+   "lon": 32.847022,
+   "kind": "amenity/fuel",
+   "name": "BP",
+   "tags": {
+    "name": "BP",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/11114348202",
+   "lat": 39.934489,
+   "lon": 32.843236,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/309903658",
+   "lat": 39.932432,
+   "lon": 32.829251,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/28470449",
+   "lat": 39.934606,
+   "lon": 32.850423,
+   "kind": "amenity/parking",
+   "name": "C.S.O.",
+   "tags": {
+    "name": "C.S.O.",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11896469969",
+   "lat": 39.93134,
+   "lon": 32.842225,
+   "kind": "amenity/cafe",
+   "name": "Cafe Bianca",
+   "tags": {
+    "name": "Cafe Bianca",
+    "amenity": "cafe",
+    "addr:street": "Onur Sokak",
+    "addr:housenumber": "63/B",
+    "addr:postcode": "06570",
+    "opening_hours": "Mo-Su 08:00-23:30"
+   }
+  },
+  {
+   "id": "node/4333122652",
+   "lat": 39.931764,
+   "lon": 32.849314,
+   "kind": "amenity/cafe",
+   "name": "CafeModern",
+   "tags": {
+    "name": "CafeModern",
+    "amenity": "cafe",
+    "addr:street": "Altınsoy Caddesi",
+    "addr:housenumber": "3",
+    "addr:postcode": "06101",
+    "addr:city": "Altındağ",
+    "opening_hours": "Tu-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/6593749885",
+   "lat": 39.931779,
+   "lon": 32.825996,
+   "kind": "shop/supermarket",
+   "name": "Çağdaş",
+   "tags": {
+    "name": "Çağdaş",
+    "shop": "supermarket",
+    "addr:street": "Azerbaycan (3.) Caddesi"
+   }
+  },
+  {
+   "id": "node/12625831937",
+   "lat": 39.929136,
+   "lon": 32.844396,
+   "kind": "healthcare/clinic",
+   "name": "Çankaya 1 No.lu Aile Sağlığı Merkezi",
+   "tags": {
+    "name": "Çankaya 1 No.lu Aile Sağlığı Merkezi",
+    "healthcare": "clinic",
+    "addr:street": "Güzaltan Sokak",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "phone": "+90 312 926 26 06"
+   }
+  },
+  {
+   "id": "node/10967868412",
+   "lat": 39.931599,
+   "lon": 32.828407,
+   "kind": "amenity/fast_food",
+   "name": "Castello",
+   "tags": {
+    "name": "Castello",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/435399786",
+   "lat": 39.932105,
+   "lon": 32.849734,
+   "kind": "tourism/museum",
+   "name": "CerModern",
+   "tags": {
+    "name": "CerModern",
+    "tourism": "museum",
+    "addr:street": "Altınsoy Caddesi",
+    "addr:housenumber": "3",
+    "addr:postcode": "06101",
+    "addr:city": "Altındağ",
+    "opening_hours": "Tu-Su 10:00-20:00",
+    "phone": "+90 312 3100000",
+    "website": "https://www.cermodern.org/"
+   }
+  },
+  {
+   "id": "node/4333122653",
+   "lat": 39.931595,
+   "lon": 32.849424,
+   "kind": "amenity/library",
+   "name": "CerModern Kütüphane",
+   "tags": {
+    "name": "CerModern Kütüphane",
+    "amenity": "library",
+    "addr:street": "Altınsoy Caddesi",
+    "addr:housenumber": "3",
+    "addr:postcode": "06101",
+    "addr:city": "Altındağ",
+    "opening_hours": "Tu-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/9695697217",
+   "lat": 39.932576,
+   "lon": 32.842709,
+   "kind": "amenity/restaurant",
+   "name": "Ciğerci Aydın",
+   "tags": {
+    "name": "Ciğerci Aydın",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14392156331",
+   "lat": 39.942407,
+   "lon": 32.834128,
+   "kind": "shop/jewelry",
+   "name": "Clarity Gold&Diamond",
+   "tags": {
+    "name": "Clarity Gold&Diamond",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4686940739",
+   "lat": 39.942215,
+   "lon": 32.847708,
+   "kind": "shop/tyres",
+   "name": "Continental Ankara Merkez Lastik Bayi - Naci Bakır Otomotiv",
+   "tags": {
+    "name": "Continental Ankara Merkez Lastik Bayi - Naci Bakır Otomotiv",
+    "shop": "tyres",
+    "addr:street": "İstanbul Cad.",
+    "addr:housenumber": "24",
+    "addr:postcode": "06140",
+    "addr:city": "Ankara",
+    "phone": "+90 3123121616",
+    "website": "http://www.nacibakir-continental-lastikleri.com"
+   }
+  },
+  {
+   "id": "node/14230088631",
+   "lat": 39.931336,
+   "lon": 32.826585,
+   "kind": "amenity/cafe",
+   "name": "Cruffin",
+   "tags": {
+    "name": "Cruffin",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/879793992",
+   "lat": 39.93298,
+   "lon": 32.850617,
+   "kind": "amenity/arts_centre",
+   "name": "CSO Ada Ankara",
+   "tags": {
+    "name": "CSO Ada Ankara",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "way/472903884",
+   "lat": 39.934548,
+   "lon": 32.849768,
+   "kind": "amenity/theatre",
+   "name": "CSO Ada Ankara Tarihi Salon",
+   "tags": {
+    "name": "CSO Ada Ankara Tarihi Salon",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/880861580",
+   "lat": 39.93335,
+   "lon": 32.850484,
+   "kind": "amenity/theatre",
+   "name": "Cumhurbaşkanlığı Senfoni Orkestrası",
+   "tags": {
+    "name": "Cumhurbaşkanlığı Senfoni Orkestrası",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/14392133964",
+   "lat": 39.94214,
+   "lon": 32.833858,
+   "kind": "shop/clothes",
+   "name": "Dagi",
+   "tags": {
+    "name": "Dagi",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/474010673",
+   "lat": 39.934029,
+   "lon": 32.829802,
+   "kind": "office/government",
+   "name": "Darphane",
+   "tags": {
+    "name": "Darphane",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/440664085",
+   "lat": 39.931814,
+   "lon": 32.830275,
+   "kind": "office/political_party",
+   "name": "Demokratik Sol Parti Genel Merkezi",
+   "tags": {
+    "name": "Demokratik Sol Parti Genel Merkezi",
+    "office": "political_party",
+    "addr:street": "Mareşal Fevzi Çakmak Caddesi",
+    "addr:housenumber": "17",
+    "addr:postcode": "06580",
+    "addr:city": "Ankara",
+    "opening_hours": "24/7",
+    "phone": "+90 312 212 49 50",
+    "website": "https://www.dsp.org.tr"
+   }
+  },
+  {
+   "id": "node/14230064959",
+   "lat": 39.931278,
+   "lon": 32.826589,
+   "kind": "amenity/pharmacy",
+   "name": "Eczane Beşevler",
+   "tags": {
+    "name": "Eczane Beşevler",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/14392120695",
+   "lat": 39.942332,
+   "lon": 32.834226,
+   "kind": "shop/optician",
+   "name": "eMooptik",
+   "tags": {
+    "name": "eMooptik",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/60582723",
+   "lat": 39.931951,
+   "lon": 32.834598,
+   "kind": "shop/grocery",
+   "name": "Ercan Market",
+   "tags": {
+    "name": "Ercan Market",
+    "shop": "grocery"
+   }
+  },
+  {
+   "id": "node/12960033943",
+   "lat": 39.927469,
+   "lon": 32.846625,
+   "kind": "amenity/restaurant",
+   "name": "Erdemli Tantuni",
+   "tags": {
+    "name": "Erdemli Tantuni",
+    "amenity": "restaurant",
+    "addr:street": "Gazi Mustafa Kemal Bulvarı",
+    "addr:housenumber": "59",
+    "opening_hours": "Mo-Fr 11:00-00:00",
+    "phone": "+90 312 230 19 20"
+   }
+  },
+  {
+   "id": "node/2726249559",
+   "lat": 39.927178,
+   "lon": 32.834829,
+   "kind": "tourism/artwork",
+   "name": "Erkek Heykel Grubu",
+   "tags": {
+    "name": "Erkek Heykel Grubu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4639694321",
+   "lat": 39.931603,
+   "lon": 32.843537,
+   "kind": "tourism/hotel",
+   "name": "Esila Hotel",
+   "tags": {
+    "name": "Esila Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/6553307185",
+   "lat": 39.941107,
+   "lon": 32.830115,
+   "kind": "tourism/hotel",
+   "name": "Etiler Orduevi",
+   "tags": {
+    "name": "Etiler Orduevi",
+    "tourism": "hotel",
+    "addr:street": "Celal Bayar Bulvarı",
+    "opening_hours": "24/7",
+    "contact:phone": "+90 312 212 92 77"
+   }
+  },
+  {
+   "id": "node/14392141304",
+   "lat": 39.942274,
+   "lon": 32.834302,
+   "kind": "shop/cosmetics",
+   "name": "Flormar",
+   "tags": {
+    "name": "Flormar",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/14392141303",
+   "lat": 39.942163,
+   "lon": 32.834506,
+   "kind": "shop/gift",
+   "name": "Flying Tiger Copenhagen",
+   "tags": {
+    "name": "Flying Tiger Copenhagen",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/14230103361",
+   "lat": 39.93138,
+   "lon": 32.826567,
+   "kind": "shop/florist",
+   "name": "Freyza",
+   "tags": {
+    "name": "Freyza",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/12160350338",
+   "lat": 39.934405,
+   "lon": 32.825408,
+   "kind": "amenity/taxi",
+   "name": "Gazi Hastanesi Taksi",
+   "tags": {
+    "name": "Gazi Hastanesi Taksi",
+    "amenity": "taxi",
+    "addr:street": "İnal Sokağı",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "way/404870021",
+   "lat": 39.931246,
+   "lon": 32.845985,
+   "kind": "amenity/university",
+   "name": "Gazi Üniversitesi Maltepe Yerleşkesi",
+   "tags": {
+    "name": "Gazi Üniversitesi Maltepe Yerleşkesi",
+    "amenity": "university",
+    "contact:phone": "+903125823000",
+    "website": "http://mf.gazi.edu.tr/"
+   }
+  },
+  {
+   "id": "node/12857930964",
+   "lat": 39.931666,
+   "lon": 32.846179,
+   "kind": "amenity/university",
+   "name": "Gazi Üniversitesi Mimarlık Fakültesi",
+   "tags": {
+    "name": "Gazi Üniversitesi Mimarlık Fakültesi",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "way/421444541",
+   "lat": 39.931001,
+   "lon": 32.846207,
+   "kind": "amenity/fast_food",
+   "name": "Gazi Üniversitesi Mühendislik Yemekhanesi",
+   "tags": {
+    "name": "Gazi Üniversitesi Mühendislik Yemekhanesi",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 11:00-13:30",
+    "website": "https://mediko.gazi.edu.tr/"
+   }
+  },
+  {
+   "id": "way/10711293",
+   "lat": 39.937232,
+   "lon": 32.849348,
+   "kind": "leisure/park",
+   "name": "Gençlik Parkı",
+   "tags": {
+    "name": "Gençlik Parkı",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/245048870",
+   "lat": 39.935709,
+   "lon": 32.848037,
+   "kind": "tourism/theme_park",
+   "name": "Gençlik Parkı Başkent Güneşi Lunaparkı",
+   "tags": {
+    "name": "Gençlik Parkı Başkent Güneşi Lunaparkı",
+    "tourism": "theme_park",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/4639694349",
+   "lat": 39.929219,
+   "lon": 32.846238,
+   "kind": "tourism/hotel",
+   "name": "Göksu Ant Hotel",
+   "tags": {
+    "name": "Göksu Ant Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14230060976",
+   "lat": 39.931247,
+   "lon": 32.826239,
+   "kind": "amenity/cafe",
+   "name": "GUA Coffee Company",
+   "tags": {
+    "name": "GUA Coffee Company",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4208976937",
+   "lat": 39.934134,
+   "lon": 32.834147,
+   "kind": "amenity/cafe",
+   "name": "Gümüş Pastanesi",
+   "tags": {
+    "name": "Gümüş Pastanesi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4535726093",
+   "lat": 39.931932,
+   "lon": 32.828631,
+   "kind": "amenity/pharmacy",
+   "name": "Güneş Eczanesi",
+   "tags": {
+    "name": "Güneş Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 222 03 07"
+   }
+  },
+  {
+   "id": "node/12625831936",
+   "lat": 39.933047,
+   "lon": 32.836865,
+   "kind": "leisure/park",
+   "name": "Hadiye Tuncer Parkı",
+   "tags": {
+    "name": "Hadiye Tuncer Parkı",
+    "leisure": "park",
+    "addr:street": "Turgut Reis Caddesi",
+    "addr:housenumber": "16",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "node/13132313755",
+   "lat": 39.944528,
+   "lon": 32.846325,
+   "kind": "amenity/bank",
+   "name": "Halkbank",
+   "tags": {
+    "name": "Halkbank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1434102725",
+   "lat": 39.931529,
+   "lon": 32.825783,
+   "kind": "amenity/fast_food",
+   "name": "Hosta",
+   "tags": {
+    "name": "Hosta",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/225661412",
+   "lat": 39.930298,
+   "lon": 32.844705,
+   "kind": "tourism/hotel",
+   "name": "Hotel Içkale",
+   "tags": {
+    "name": "Hotel Içkale",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/390956851",
+   "lat": 39.933321,
+   "lon": 32.840363,
+   "kind": "tourism/hotel",
+   "name": "İlci Residence",
+   "tags": {
+    "name": "İlci Residence",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14392139169",
+   "lat": 39.941876,
+   "lon": 32.834251,
+   "kind": "shop/furniture",
+   "name": "JSYJ",
+   "tags": {
+    "name": "JSYJ",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/2726249560",
+   "lat": 39.927093,
+   "lon": 32.834684,
+   "kind": "tourism/artwork",
+   "name": "Kadın Heykel Grubu",
+   "tags": {
+    "name": "Kadın Heykel Grubu",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14392144137",
+   "lat": 39.942001,
+   "lon": 32.834487,
+   "kind": "shop/houseware",
+   "name": "Karaca",
+   "tags": {
+    "name": "Karaca",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "way/421444532",
+   "lat": 39.93085,
+   "lon": 32.846476,
+   "kind": "amenity/cafe",
+   "name": "Kesit Cafe",
+   "tags": {
+    "name": "Kesit Cafe",
+    "amenity": "cafe",
+    "addr:street": "Yükseliş Sk.",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "node/11477102865",
+   "lat": 39.933143,
+   "lon": 32.831143,
+   "kind": "shop/copyshop",
+   "name": "Kılavuz Kırtasiye",
+   "tags": {
+    "name": "Kılavuz Kırtasiye",
+    "shop": "copyshop",
+    "addr:street": "Dögol Cd.",
+    "addr:city": "Ankara",
+    "opening_hours": "Mo-Sa 09:00-19:00; Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/10126069171",
+   "lat": 39.941635,
+   "lon": 32.839006,
+   "kind": "amenity/restaurant",
+   "name": "Kır Lokantası",
+   "tags": {
+    "name": "Kır Lokantası",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10781413879",
+   "lat": 39.930754,
+   "lon": 32.847567,
+   "kind": "amenity/food_court",
+   "name": "Köfteci Yusuf",
+   "tags": {
+    "name": "Köfteci Yusuf",
+    "amenity": "food_court",
+    "addr:street": "Celal Bayar Bulvarı"
+   }
+  },
+  {
+   "id": "node/12705970441",
+   "lat": 39.935049,
+   "lon": 32.843629,
+   "kind": "amenity/fast_food",
+   "name": "Komagene",
+   "tags": {
+    "name": "Komagene",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10126069186",
+   "lat": 39.942111,
+   "lon": 32.842469,
+   "kind": "amenity/conference_centre",
+   "name": "Konferans Salonu",
+   "tags": {
+    "name": "Konferans Salonu",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "way/405160504",
+   "lat": 39.939052,
+   "lon": 32.841826,
+   "kind": "leisure/park",
+   "name": "Kore Şehitleri Anıtı",
+   "tags": {
+    "name": "Kore Şehitleri Anıtı",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/1020832186",
+   "lat": 39.943444,
+   "lon": 32.846618,
+   "kind": "office/government",
+   "name": "KOSGEB",
+   "tags": {
+    "name": "KOSGEB",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4494899090",
+   "lat": 39.934144,
+   "lon": 32.837194,
+   "kind": "amenity/pharmacy",
+   "name": "Koza Sağlık Eczanesi",
+   "tags": {
+    "name": "Koza Sağlık Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Anıt Cad.",
+    "addr:housenumber": "14",
+    "phone": "+90 312 212 17 33"
+   }
+  },
+  {
+   "id": "way/225661426",
+   "lat": 39.929871,
+   "lon": 32.845094,
+   "kind": "amenity/hospital",
+   "name": "Kudret International Hospital",
+   "tags": {
+    "name": "Kudret International Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/13132313758",
+   "lat": 39.944478,
+   "lon": 32.84626,
+   "kind": "amenity/bank",
+   "name": "Kuveyt Türk",
+   "tags": {
+    "name": "Kuveyt Türk",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14230075123",
+   "lat": 39.931042,
+   "lon": 32.826656,
+   "kind": "amenity/fast_food",
+   "name": "Little Caesars Pizza",
+   "tags": {
+    "name": "Little Caesars Pizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1434102726",
+   "lat": 39.931765,
+   "lon": 32.825773,
+   "kind": "amenity/restaurant",
+   "name": "Liva",
+   "tags": {
+    "name": "Liva",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/62673818",
+   "lat": 39.931864,
+   "lon": 32.825581,
+   "kind": "shop/pastry",
+   "name": "Liva",
+   "tags": {
+    "name": "Liva",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/3131288280",
+   "lat": 39.933093,
+   "lon": 32.842965,
+   "kind": "shop/computer",
+   "name": "Ltr Bilgi Teknolojileri",
+   "tags": {
+    "name": "Ltr Bilgi Teknolojileri",
+    "shop": "computer",
+    "addr:street": "Gazi Mustafa Kemal Blv."
+   }
+  },
+  {
+   "id": "way/473917936",
+   "lat": 39.937373,
+   "lon": 32.835583,
+   "kind": "office/government",
+   "name": "Makine ve Kimya Endüstrisi Kurumu Genel Müdürlüğü",
+   "tags": {
+    "name": "Makine ve Kimya Endüstrisi Kurumu Genel Müdürlüğü",
+    "office": "government",
+    "phone": "+903122961000",
+    "website": "https://www.mke.gov.tr/"
+   }
+  },
+  {
+   "id": "node/4639694346",
+   "lat": 39.930549,
+   "lon": 32.845221,
+   "kind": "amenity/clinic",
+   "name": "Maltepe Fizik Tedavi ve Rehabilitasyon Merkezi",
+   "tags": {
+    "name": "Maltepe Fizik Tedavi ve Rehabilitasyon Merkezi",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "way/458678666",
+   "lat": 39.929336,
+   "lon": 32.841632,
+   "kind": "amenity/school",
+   "name": "Maltepe Ortaokulu",
+   "tags": {
+    "name": "Maltepe Ortaokulu",
+    "amenity": "school",
+    "addr:street": "Bitiştiren Sokak",
+    "addr:housenumber": "9",
+    "addr:city": "Çankaya/Ankara",
+    "phone": "+90 312 229 38 59",
+    "website": "https://maltepeoo.meb.k12.tr/"
+   }
+  },
+  {
+   "id": "way/225540505",
+   "lat": 39.932035,
+   "lon": 32.842432,
+   "kind": "tourism/hotel",
+   "name": "Maltepe Otel 2000",
+   "tags": {
+    "name": "Maltepe Otel 2000",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/404870014",
+   "lat": 39.929505,
+   "lon": 32.849074,
+   "kind": "amenity/marketplace",
+   "name": "Maltepe Pazarı",
+   "tags": {
+    "name": "Maltepe Pazarı",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/11277468069",
+   "lat": 39.930066,
+   "lon": 32.845497,
+   "kind": "office/government",
+   "name": "Maltepe Vergi Dairesi",
+   "tags": {
+    "name": "Maltepe Vergi Dairesi",
+    "office": "government",
+    "addr:street": "Gazi Mustafa Kemal Bulvarı",
+    "addr:housenumber": "76",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+90 312 231 74 44"
+   }
+  },
+  {
+   "id": "node/3093645710",
+   "lat": 39.942406,
+   "lon": 32.849734,
+   "kind": "office/company",
+   "name": "MerBe Spor ve Zamanlama Sistemleri San. ve Tic. Ltd.Şti.",
+   "tags": {
+    "name": "MerBe Spor ve Zamanlama Sistemleri San. ve Tic. Ltd.Şti.",
+    "office": "company",
+    "addr:street": "Rüzgarlı Cad",
+    "addr:housenumber": "No : 28/403",
+    "addr:postcode": "06550",
+    "addr:city": "Ankara",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/305072554",
+   "lat": 39.933981,
+   "lon": 32.838467,
+   "kind": "tourism/hotel",
+   "name": "Merit Altınel",
+   "tags": {
+    "name": "Merit Altınel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1198297518",
+   "lat": 39.935846,
+   "lon": 32.831207,
+   "kind": "amenity/cafe",
+   "name": "Merkez kantin",
+   "tags": {
+    "name": "Merkez kantin",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2742776048",
+   "lat": 39.943478,
+   "lon": 32.845171,
+   "kind": "amenity/taxi",
+   "name": "Metro Taksi",
+   "tags": {
+    "name": "Metro Taksi",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/6877008476",
+   "lat": 39.93441,
+   "lon": 32.839686,
+   "kind": "shop/supermarket",
+   "name": "Migros",
+   "tags": {
+    "name": "Migros",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/404870018",
+   "lat": 39.930271,
+   "lon": 32.847783,
+   "kind": "shop/supermarket",
+   "name": "Migros",
+   "tags": {
+    "name": "Migros",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/12705970440",
+   "lat": 39.934322,
+   "lon": 32.843893,
+   "kind": "shop/convenience",
+   "name": "Migros Jet",
+   "tags": {
+    "name": "Migros Jet",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/1037825528",
+   "lat": 39.941646,
+   "lon": 32.840684,
+   "kind": "amenity/place_of_worship",
+   "name": "Millet Bahçesi Camii",
+   "tags": {
+    "name": "Millet Bahçesi Camii",
+    "amenity": "place_of_worship",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "way/474010689",
+   "lat": 39.935965,
+   "lon": 32.826416,
+   "kind": "office/government",
+   "name": "Milli Eğitim Bakanlığı Beşevler Kampüsü",
+   "tags": {
+    "name": "Milli Eğitim Bakanlığı Beşevler Kampüsü",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/1464367544",
+   "lat": 39.936427,
+   "lon": 32.842715,
+   "kind": "tourism/museum",
+   "name": "Milli Mücadele Atatürk Konutu",
+   "tags": {
+    "name": "Milli Mücadele Atatürk Konutu",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/3134897172",
+   "lat": 39.937119,
+   "lon": 32.837198,
+   "kind": "amenity/place_of_worship",
+   "name": "MKEK Cami",
+   "tags": {
+    "name": "MKEK Cami",
+    "amenity": "place_of_worship",
+    "addr:street": "Celal Bayar Blv."
+   }
+  },
+  {
+   "id": "node/9780078069",
+   "lat": 39.942892,
+   "lon": 32.848249,
+   "kind": "amenity/post_office",
+   "name": "MNG Kargo",
+   "tags": {
+    "name": "MNG Kargo",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/309903643",
+   "lat": 39.931227,
+   "lon": 32.826013,
+   "kind": "amenity/cafe",
+   "name": "Mocaco",
+   "tags": {
+    "name": "Mocaco",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14392147772",
+   "lat": 39.942046,
+   "lon": 32.834015,
+   "kind": "shop/copyshop",
+   "name": "Mr. D.I.Y",
+   "tags": {
+    "name": "Mr. D.I.Y",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/13731751088",
+   "lat": 39.939086,
+   "lon": 32.834074,
+   "kind": "office/government",
+   "name": "MSB Eğitim Misafirhanesi",
+   "tags": {
+    "name": "MSB Eğitim Misafirhanesi",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/13731706979",
+   "lat": 39.939875,
+   "lon": 32.832876,
+   "kind": "office/government",
+   "name": "MSB Sivil Memur Misafirhanesi",
+   "tags": {
+    "name": "MSB Sivil Memur Misafirhanesi",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4548867894",
+   "lat": 39.934484,
+   "lon": 32.836779,
+   "kind": "amenity/pharmacy",
+   "name": "Müge Eczanesi",
+   "tags": {
+    "name": "Müge Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 212 98 68"
+   }
+  },
+  {
+   "id": "way/419393100",
+   "lat": 39.937831,
+   "lon": 32.848677,
+   "kind": "amenity/theatre",
+   "name": "Muhsin Ertuğrul Tiyatrosu",
+   "tags": {
+    "name": "Muhsin Ertuğrul Tiyatrosu",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/4333122656",
+   "lat": 39.928912,
+   "lon": 32.82782,
+   "kind": "shop/clothes",
+   "name": "Odam Butik",
+   "tags": {
+    "name": "Odam Butik",
+    "shop": "clothes",
+    "addr:street": "57. Sokak",
+    "addr:housenumber": "5/A",
+    "addr:city": "Çankaya"
+   }
+  },
+  {
+   "id": "node/4699023945",
+   "lat": 39.93076,
+   "lon": 32.847999,
+   "kind": "amenity/fuel",
+   "name": "Opet Çankaya",
+   "tags": {
+    "name": "Opet Çankaya",
+    "amenity": "fuel",
+    "addr:street": "Celal Bayar Bulvarı",
+    "addr:housenumber": "45",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "contact:phone": "+90 3122298888",
+    "website": "https://www.opet.com.tr/"
+   }
+  },
+  {
+   "id": "node/14392155831",
+   "lat": 39.942465,
+   "lon": 32.834044,
+   "kind": "shop/optician",
+   "name": "Opmar Optik",
+   "tags": {
+    "name": "Opmar Optik",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/12625876730",
+   "lat": 39.926883,
+   "lon": 32.843176,
+   "kind": "leisure/park",
+   "name": "Ördekli Park",
+   "tags": {
+    "name": "Ördekli Park",
+    "leisure": "park",
+    "addr:street": "Süleymanbey Sokak",
+    "addr:housenumber": "8",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/458500135",
+   "lat": 39.92673,
+   "lon": 32.843138,
+   "kind": "leisure/park",
+   "name": "Ördekli Park",
+   "tags": {
+    "name": "Ördekli Park",
+    "leisure": "park",
+    "addr:street": "Süleymanbey Sokak",
+    "addr:housenumber": "8",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara"
+   }
+  },
+  {
+   "id": "way/412717602",
+   "lat": 39.933067,
+   "lon": 32.836798,
+   "kind": "leisure/park",
+   "name": "Oyun Parkı",
+   "tags": {
+    "name": "Oyun Parkı",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/1163114162",
+   "lat": 39.931004,
+   "lon": 32.845522,
+   "kind": "amenity/school",
+   "name": "Özel Gazi Üni. Vakfı Okulları",
+   "tags": {
+    "name": "Özel Gazi Üni. Vakfı Okulları",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/14392151003",
+   "lat": 39.941959,
+   "lon": 32.834125,
+   "kind": "shop/clothes",
+   "name": "Panço",
+   "tags": {
+    "name": "Panço",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3889776521",
+   "lat": 39.930662,
+   "lon": 32.833815,
+   "kind": "amenity/cafe",
+   "name": "pastane",
+   "tags": {
+    "name": "pastane",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/1106582315",
+   "lat": 39.941174,
+   "lon": 32.841423,
+   "kind": "amenity/marketplace",
+   "name": "Pazar Yeri",
+   "tags": {
+    "name": "Pazar Yeri",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/9285531231",
+   "lat": 39.931621,
+   "lon": 32.84761,
+   "kind": "amenity/fuel",
+   "name": "Petrol Ofisi",
+   "tags": {
+    "name": "Petrol Ofisi",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/309903653",
+   "lat": 39.932202,
+   "lon": 32.828007,
+   "kind": "amenity/fuel",
+   "name": "Petrol Ofisi (PO)",
+   "tags": {
+    "name": "Petrol Ofisi (PO)",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/4140701544",
+   "lat": 39.933567,
+   "lon": 32.836393,
+   "kind": "amenity/cafe",
+   "name": "Pilita Pastaevi",
+   "tags": {
+    "name": "Pilita Pastaevi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11114348203",
+   "lat": 39.934588,
+   "lon": 32.843217,
+   "kind": "amenity/fast_food",
+   "name": "Popeyes",
+   "tags": {
+    "name": "Popeyes",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4639694361",
+   "lat": 39.927701,
+   "lon": 32.846538,
+   "kind": "amenity/bank",
+   "name": "QNB",
+   "tags": {
+    "name": "QNB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/67624850",
+   "lat": 39.939781,
+   "lon": 32.851531,
+   "kind": "tourism/hotel",
+   "name": "Radisson Blu Hotel Ankara",
+   "tags": {
+    "name": "Radisson Blu Hotel Ankara",
+    "tourism": "hotel",
+    "addr:street": "Istiklal Caddesi",
+    "addr:housenumber": "20",
+    "addr:postcode": "06030",
+    "addr:city": "Altındağ/Ankara",
+    "phone": "+90 312 3104848",
+    "website": "https://www.radissonblu.com/en/hotel-ankara"
+   }
+  },
+  {
+   "id": "node/14384351081",
+   "lat": 39.942476,
+   "lon": 32.83457,
+   "kind": "amenity/cafe",
+   "name": "Roast'n Berry",
+   "tags": {
+    "name": "Roast'n Berry",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4002557282",
+   "lat": 39.925126,
+   "lon": 32.837737,
+   "kind": "tourism/artwork",
+   "name": "Sakarya Meydan Muharebesi Kabartması",
+   "tags": {
+    "name": "Sakarya Meydan Muharebesi Kabartması",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10126069176",
+   "lat": 39.94282,
+   "lon": 32.842168,
+   "kind": "amenity/arts_centre",
+   "name": "Sanat Atölyesi 1",
+   "tags": {
+    "name": "Sanat Atölyesi 1",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/10126069177",
+   "lat": 39.942628,
+   "lon": 32.842491,
+   "kind": "amenity/arts_centre",
+   "name": "Sanat Atölyesi 2",
+   "tags": {
+    "name": "Sanat Atölyesi 2",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/6873843409",
+   "lat": 39.927067,
+   "lon": 32.846837,
+   "kind": "amenity/restaurant",
+   "name": "Şehrize Mantı",
+   "tags": {
+    "name": "Şehrize Mantı",
+    "amenity": "restaurant",
+    "addr:street": "Gazi Mustafa Kemal Bulvarı",
+    "addr:housenumber": "55/B",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "opening_hours": "Mo-Su 08:30-03:00",
+    "phone": "+90 312 230 46 06"
+   }
+  },
+  {
+   "id": "way/28470451",
+   "lat": 39.934671,
+   "lon": 32.848924,
+   "kind": "leisure/sports_centre",
+   "name": "Selim Sırrı Tarcan Spor Salonu",
+   "tags": {
+    "name": "Selim Sırrı Tarcan Spor Salonu",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/4453696992",
+   "lat": 39.929246,
+   "lon": 32.844701,
+   "kind": "amenity/pharmacy",
+   "name": "Sever Eczanesi",
+   "tags": {
+    "name": "Sever Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 232 25 35"
+   }
+  },
+  {
+   "id": "node/828509559",
+   "lat": 39.932214,
+   "lon": 32.834118,
+   "kind": "amenity/kindergarten",
+   "name": "Sevinç Abla Çocuk Yuvası",
+   "tags": {
+    "name": "Sevinç Abla Çocuk Yuvası",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/4488969989",
+   "lat": 39.928876,
+   "lon": 32.844443,
+   "kind": "amenity/pharmacy",
+   "name": "Sevinç Eczanesi",
+   "tags": {
+    "name": "Sevinç Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Güzaltan Sk."
+   }
+  },
+  {
+   "id": "node/7077989464",
+   "lat": 39.933674,
+   "lon": 32.839897,
+   "kind": "amenity/charging_station",
+   "name": "SHARZ Güvenay Business Hotel",
+   "tags": {
+    "name": "SHARZ Güvenay Business Hotel",
+    "amenity": "charging_station",
+    "addr:street": "Anıttepe Mahallesi, Gazi Mustafa Kemal Blv. No:139, 06570",
+    "addr:city": "ÇANKAYA",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6877008471",
+   "lat": 39.932849,
+   "lon": 32.830317,
+   "kind": "amenity/fuel",
+   "name": "Shell",
+   "tags": {
+    "name": "Shell",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/10126069172",
+   "lat": 39.941056,
+   "lon": 32.839906,
+   "kind": "amenity/recycling",
+   "name": "Sıfır Atık Merkezi",
+   "tags": {
+    "name": "Sıfır Atık Merkezi",
+    "amenity": "recycling"
+   }
+  },
+  {
+   "id": "node/12625831935",
+   "lat": 39.93278,
+   "lon": 32.83624,
+   "kind": "office/accountant",
+   "name": "SMMM Halil Erdoğan",
+   "tags": {
+    "name": "SMMM Halil Erdoğan",
+    "office": "accountant",
+    "addr:street": "Şerefli Sokak",
+    "addr:housenumber": "5/3",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "phone": "+90 312 229 39 03"
+   }
+  },
+  {
+   "id": "node/4549746791",
+   "lat": 39.933222,
+   "lon": 32.831372,
+   "kind": "shop/supermarket",
+   "name": "Şok",
+   "tags": {
+    "name": "Şok",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/11093270882",
+   "lat": 39.93208,
+   "lon": 32.82602,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "website": "https://www.starbucks.co.uk/store-locator/32786-139653/besevler-54.sokak"
+   }
+  },
+  {
+   "id": "way/435399802",
+   "lat": 39.932755,
+   "lon": 32.84896,
+   "kind": "amenity/fountain",
+   "name": "Su Perileri",
+   "tags": {
+    "name": "Su Perileri",
+    "amenity": "fountain",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11462577378",
+   "lat": 39.928827,
+   "lon": 32.828868,
+   "kind": "amenity/pharmacy",
+   "name": "Şube Eczanesi",
+   "tags": {
+    "name": "Şube Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 223 6946"
+   }
+  },
+  {
+   "id": "node/4588987091",
+   "lat": 39.933428,
+   "lon": 32.837083,
+   "kind": "shop/convenience",
+   "name": "Süslü Market",
+   "tags": {
+    "name": "Süslü Market",
+    "shop": "convenience",
+    "addr:street": "Turgut Reis Cd.",
+    "addr:postcode": "06580"
+   }
+  },
+  {
+   "id": "node/6553303185",
+   "lat": 39.935595,
+   "lon": 32.838549,
+   "kind": "tourism/hostel",
+   "name": "Tandoğan Orduevi",
+   "tags": {
+    "name": "Tandoğan Orduevi",
+    "tourism": "hostel",
+    "addr:street": "Gazi Mustafa Kemal Blv.",
+    "addr:city": "Eti Mahallesi",
+    "opening_hours": "24/7",
+    "phone": "+90 312 231 73 70"
+   }
+  },
+  {
+   "id": "node/12705970436",
+   "lat": 39.935081,
+   "lon": 32.843551,
+   "kind": "shop/ticket",
+   "name": "TCDD Bilet Gişesi",
+   "tags": {
+    "name": "TCDD Bilet Gişesi",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/5089867521",
+   "lat": 39.93561,
+   "lon": 32.845277,
+   "kind": "office/government",
+   "name": "TCDD Taşımacılık A.Ş.",
+   "tags": {
+    "name": "TCDD Taşımacılık A.Ş.",
+    "office": "government",
+    "addr:street": "Talat Paşa Bulvarı",
+    "addr:postcode": "06330",
+    "opening_hours": "Mo-Fr 08:30-12:30, 13:30-17:30",
+    "website": "https://www.tcddtasimacilik.gov.tr/"
+   }
+  },
+  {
+   "id": "node/4639694362",
+   "lat": 39.927779,
+   "lon": 32.846506,
+   "kind": "amenity/bank",
+   "name": "TEB",
+   "tags": {
+    "name": "TEB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8849120395",
+   "lat": 39.934086,
+   "lon": 32.844105,
+   "kind": "tourism/hotel",
+   "name": "The Ankara Hotel",
+   "tags": {
+    "name": "The Ankara Hotel",
+    "tourism": "hotel",
+    "addr:street": "Celal Bayar Bulvarı",
+    "addr:housenumber": "78-A",
+    "addr:postcode": "06570",
+    "addr:city": "Ankara",
+    "phone": "+90 312 508 10 10",
+    "website": "https://www.theankarahotel.com/"
+   }
+  },
+  {
+   "id": "node/14230064958",
+   "lat": 39.931106,
+   "lon": 32.826355,
+   "kind": "shop/hairdresser",
+   "name": "The Barber",
+   "tags": {
+    "name": "The Barber",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4682589529",
+   "lat": 39.932413,
+   "lon": 32.828726,
+   "kind": "amenity/fuel",
+   "name": "Total Energies",
+   "tags": {
+    "name": "Total Energies",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/3965250857",
+   "lat": 39.929323,
+   "lon": 32.841037,
+   "kind": "amenity/taxi",
+   "name": "Tuna Taksi",
+   "tags": {
+    "name": "Tuna Taksi",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "way/405160506",
+   "lat": 39.938424,
+   "lon": 32.842375,
+   "kind": "tourism/museum",
+   "name": "Türk Hava Kurumu Müzesi",
+   "tags": {
+    "name": "Türk Hava Kurumu Müzesi",
+    "tourism": "museum",
+    "addr:street": "Hipodrom Caddesi",
+    "addr:housenumber": "2",
+    "addr:city": "Ankara",
+    "website": "https://www.thk.org.tr/ankara_parasut_kulesivemuze.php"
+   }
+  },
+  {
+   "id": "node/164625493",
+   "lat": 39.932516,
+   "lon": 32.829704,
+   "kind": "shop/stationery",
+   "name": "Türkerler Kırtasiye",
+   "tags": {
+    "name": "Türkerler Kırtasiye",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/4517774989",
+   "lat": 39.931963,
+   "lon": 32.829402,
+   "kind": "amenity/pharmacy",
+   "name": "Turunç Eczanesi",
+   "tags": {
+    "name": "Turunç Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Mrşl. Fevzi Çakmak Cad.",
+    "addr:housenumber": "6/B",
+    "phone": "+90 312 215 17 37"
+   }
+  },
+  {
+   "id": "node/4534753797",
+   "lat": 39.942242,
+   "lon": 32.849521,
+   "kind": "amenity/pharmacy",
+   "name": "Ulus Eczanesi",
+   "tags": {
+    "name": "Ulus Eczanesi",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "phone": "+90 312 310 54 66"
+   }
+  },
+  {
+   "id": "way/1567268079",
+   "lat": 39.938885,
+   "lon": 32.851042,
+   "kind": "amenity/library",
+   "name": "Ulus Genç Akademi",
+   "tags": {
+    "name": "Ulus Genç Akademi",
+    "amenity": "library",
+    "website": "https://www.ankara.bel.tr/tesis/genc-akademi-ulus"
+   }
+  },
+  {
+   "id": "way/1567268080",
+   "lat": 39.939443,
+   "lon": 32.850474,
+   "kind": "amenity/library",
+   "name": "Ulus Genç Akademi (Sessiz Salon)",
+   "tags": {
+    "name": "Ulus Genç Akademi (Sessiz Salon)",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/394922377",
+   "lat": 39.933411,
+   "lon": 32.839113,
+   "kind": "tourism/hotel",
+   "name": "Umit Pembe Kosk",
+   "tags": {
+    "name": "Umit Pembe Kosk",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14230105747",
+   "lat": 39.93116,
+   "lon": 32.826636,
+   "kind": "amenity/fast_food",
+   "name": "Unique Burgers",
+   "tags": {
+    "name": "Unique Burgers",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13132313756",
+   "lat": 39.94444,
+   "lon": 32.846217,
+   "kind": "amenity/bank",
+   "name": "Vakıfbank",
+   "tags": {
+    "name": "Vakıfbank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6362871521",
+   "lat": 39.935664,
+   "lon": 32.829703,
+   "kind": "amenity/cafe",
+   "name": "Yemekhane",
+   "tags": {
+    "name": "Yemekhane",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/1085426519",
+   "lat": 39.940406,
+   "lon": 32.846487,
+   "kind": "leisure/stadium",
+   "name": "Yeni Ankara 19 Mayıs Stadyumu",
+   "tags": {
+    "name": "Yeni Ankara 19 Mayıs Stadyumu",
+    "leisure": "stadium"
+   }
+  },
+  {
+   "id": "way/1191478774",
+   "lat": 39.940427,
+   "lon": 32.84649,
+   "kind": "leisure/pitch",
+   "name": "Yeni Ankara 19 Mayıs Stadyumu",
+   "tags": {
+    "name": "Yeni Ankara 19 Mayıs Stadyumu",
+    "leisure": "pitch"
+   }
+  }
+ ]
+}

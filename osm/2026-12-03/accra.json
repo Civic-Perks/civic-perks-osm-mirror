@@ -1,0 +1,3104 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "accra",
+ "point": {
+  "lat": 5.55602,
+  "lon": -0.1969
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:41:16.142Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:39:29Z",
+ "count": 256,
+ "places": [
+  {
+   "id": "node/11207443932",
+   "lat": 5.554269,
+   "lon": -0.197707,
+   "kind": "amenity/bank",
+   "name": "Absa",
+   "tags": {
+    "name": "Absa",
+    "amenity": "bank",
+    "addr:street": "Gamel Abdul Nasser Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-16:30; PH off",
+    "phone": "+233 31 202 2151",
+    "website": "https://www.absa.com.gh"
+   }
+  },
+  {
+   "id": "node/11253012524",
+   "lat": 5.554183,
+   "lon": -0.197722,
+   "kind": "amenity/atm",
+   "name": "Absa ATM",
+   "tags": {
+    "name": "Absa ATM",
+    "amenity": "atm",
+    "addr:street": "Gamel Abdul Nasser Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "24/7",
+    "phone": "+233 30 242 9150",
+    "website": "https://www.absa.com.gh"
+   }
+  },
+  {
+   "id": "node/6124930118",
+   "lat": 5.558858,
+   "lon": -0.200438,
+   "kind": "amenity/atm",
+   "name": "Absa ATM",
+   "tags": {
+    "name": "Absa ATM",
+    "amenity": "atm",
+    "addr:street": "Cruickshank Road",
+    "addr:city": "Accra",
+    "opening_hours": "24/7",
+    "phone": "+233 30 242 9150",
+    "website": "https://www.absa.com.gh"
+   }
+  },
+  {
+   "id": "node/6051355022",
+   "lat": 5.561213,
+   "lon": -0.19308,
+   "kind": "tourism/apartment",
+   "name": "Acacia court",
+   "tags": {
+    "name": "Acacia court",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/6264082642",
+   "lat": 5.551005,
+   "lon": -0.196349,
+   "kind": "amenity/atm",
+   "name": "Access ATM",
+   "tags": {
+    "name": "Access ATM",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5139449739",
+   "lat": 5.552394,
+   "lon": -0.19005,
+   "kind": "amenity/bank",
+   "name": "Access Bank",
+   "tags": {
+    "name": "Access Bank",
+    "amenity": "bank",
+    "contact:phone": "+233 302661769",
+    "contact:website": "https://ghana.accessbankplc.com/"
+   }
+  },
+  {
+   "id": "node/5300316091",
+   "lat": 5.551828,
+   "lon": -0.203976,
+   "kind": "amenity/bank",
+   "name": "Access Bank",
+   "tags": {
+    "name": "Access Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/169866135",
+   "lat": 5.553086,
+   "lon": -0.203634,
+   "kind": "tourism/hotel",
+   "name": "Accra City Hotel",
+   "tags": {
+    "name": "Accra City Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4286153294",
+   "lat": 5.548575,
+   "lon": -0.200015,
+   "kind": "amenity/courthouse",
+   "name": "Accra High Court",
+   "tags": {
+    "name": "Accra High Court",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/25414035",
+   "lat": 5.554283,
+   "lon": -0.193321,
+   "kind": "amenity/conference_centre",
+   "name": "Accra International Conference Centre",
+   "tags": {
+    "name": "Accra International Conference Centre",
+    "amenity": "conference_centre",
+    "addr:street": "Castle Road",
+    "addr:city": "Accra"
+   }
+  },
+  {
+   "id": "way/613271739",
+   "lat": 5.550814,
+   "lon": -0.203533,
+   "kind": "office/government",
+   "name": "Accra Metropolitan Assembly",
+   "tags": {
+    "name": "Accra Metropolitan Assembly",
+    "office": "government",
+    "addr:street": "Independence Avenue",
+    "addr:postcode": "GA143",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "phone": "+233 30 266 5951;+233 24 321 1345",
+    "website": "https://ama.gov.gh"
+   }
+  },
+  {
+   "id": "way/785911112",
+   "lat": 5.563335,
+   "lon": -0.204589,
+   "kind": "amenity/hospital",
+   "name": "Accra Psychiatric Hospital",
+   "tags": {
+    "name": "Accra Psychiatric Hospital",
+    "amenity": "hospital",
+    "healthcare": "doctor;hospital",
+    "addr:street": "Castle Road",
+    "addr:city": "Accra",
+    "opening_hours": "24/7",
+    "contact:phone": "0302 228 688"
+   }
+  },
+  {
+   "id": "node/7042195878",
+   "lat": 5.561209,
+   "lon": -0.205762,
+   "kind": "office/government",
+   "name": "Accra Rehabilitation center",
+   "tags": {
+    "name": "Accra Rehabilitation center",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/439346941",
+   "lat": 5.555425,
+   "lon": -0.197893,
+   "kind": "amenity/place_of_worship",
+   "name": "Accra Ridge Church",
+   "tags": {
+    "name": "Accra Ridge Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/11526929",
+   "lat": 5.551446,
+   "lon": -0.192337,
+   "kind": "leisure/stadium",
+   "name": "Accra Sports Stadium",
+   "tags": {
+    "name": "Accra Sports Stadium",
+    "leisure": "stadium"
+   }
+  },
+  {
+   "id": "way/204828062",
+   "lat": 5.553781,
+   "lon": -0.206373,
+   "kind": "amenity/university",
+   "name": "Accra Technical University",
+   "tags": {
+    "name": "Accra Technical University",
+    "amenity": "university",
+    "website": "https://www.atu.edu.gh/"
+   }
+  },
+  {
+   "id": "way/786211189",
+   "lat": 5.561821,
+   "lon": -0.204431,
+   "kind": "amenity/hospital",
+   "name": "Adabraka Polyclinic",
+   "tags": {
+    "name": "Adabraka Polyclinic",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/4286173295",
+   "lat": 5.564783,
+   "lon": -0.194641,
+   "kind": "amenity/bank",
+   "name": "ADB",
+   "tags": {
+    "name": "ADB",
+    "amenity": "bank",
+    "addr:street": "Independence Avenue",
+    "addr:postcode": "GR330",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+233 30 278 5473;+233 30 278 3730"
+   }
+  },
+  {
+   "id": "node/6291400854",
+   "lat": 5.554878,
+   "lon": -0.201321,
+   "kind": "amenity/bank",
+   "name": "ADB",
+   "tags": {
+    "name": "ADB",
+    "amenity": "bank",
+    "addr:street": "Liberia Avenue",
+    "addr:postcode": "GR107",
+    "addr:city": "Accra",
+    "phone": "+233 30 266 2745;+233 30 266 2579"
+   }
+  },
+  {
+   "id": "way/425764016",
+   "lat": 5.564798,
+   "lon": -0.198258,
+   "kind": "office/quango",
+   "name": "African Development Bank",
+   "tags": {
+    "name": "African Development Bank",
+    "office": "quango"
+   }
+  },
+  {
+   "id": "way/733750994",
+   "lat": 5.558768,
+   "lon": -0.197099,
+   "kind": "leisure/park",
+   "name": "African Union Park",
+   "tags": {
+    "name": "African Union Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/7193039835",
+   "lat": 5.552485,
+   "lon": -0.200358,
+   "kind": "shop/clothes",
+   "name": "Afrik Touch",
+   "tags": {
+    "name": "Afrik Touch",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6886261285",
+   "lat": 5.553203,
+   "lon": -0.189185,
+   "kind": "amenity/bar",
+   "name": "Afro Spot",
+   "tags": {
+    "name": "Afro Spot",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2456778827",
+   "lat": 5.547508,
+   "lon": -0.198484,
+   "kind": "shop/garden_centre",
+   "name": "Agrow",
+   "tags": {
+    "name": "Agrow",
+    "shop": "garden_centre"
+   }
+  },
+  {
+   "id": "node/4286153105",
+   "lat": 5.565462,
+   "lon": -0.193457,
+   "kind": "office/telecommunication",
+   "name": "Airtel Head Office",
+   "tags": {
+    "name": "Airtel Head Office",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/4917253679",
+   "lat": 5.553051,
+   "lon": -0.187395,
+   "kind": "tourism/gallery",
+   "name": "Ano",
+   "tags": {
+    "name": "Ano",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/3674496828",
+   "lat": 5.561036,
+   "lon": -0.194338,
+   "kind": "amenity/bank",
+   "name": "ARB Apex Bank",
+   "tags": {
+    "name": "ARB Apex Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6832818772",
+   "lat": 5.56118,
+   "lon": -0.194716,
+   "kind": "office/association",
+   "name": "Architects Registration Council",
+   "tags": {
+    "name": "Architects Registration Council",
+    "office": "association",
+    "addr:street": "Abdul Diouf street",
+    "opening_hours": "Mo-Fr 07:00-16:00",
+    "phone": "+233 30 225 2490",
+    "website": "https://www.arcghana.org"
+   }
+  },
+  {
+   "id": "way/306110455",
+   "lat": 5.558001,
+   "lon": -0.204988,
+   "kind": "office/telecommunication",
+   "name": "AT Ghana Head Office",
+   "tags": {
+    "name": "AT Ghana Head Office",
+    "office": "telecommunication",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-15:00",
+    "phone": "+233 26 000 0100",
+    "website": "https://www.at.com.gh/"
+   }
+  },
+  {
+   "id": "way/890066635",
+   "lat": 5.558351,
+   "lon": -0.205946,
+   "kind": "office/government",
+   "name": "Audit Service Headquarters Annex 1",
+   "tags": {
+    "name": "Audit Service Headquarters Annex 1",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/881747902",
+   "lat": 5.550034,
+   "lon": -0.20476,
+   "kind": "amenity/bus_station",
+   "name": "Ayalolo Bus Terminal",
+   "tags": {
+    "name": "Ayalolo Bus Terminal",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/6937678147",
+   "lat": 5.552304,
+   "lon": -0.202184,
+   "kind": "shop/printer_ink",
+   "name": "B&W and Color printing (A3/A4)",
+   "tags": {
+    "name": "B&W and Color printing (A3/A4)",
+    "shop": "printer_ink"
+   }
+  },
+  {
+   "id": "node/11059419105",
+   "lat": 5.55203,
+   "lon": -0.203206,
+   "kind": "amenity/bank",
+   "name": "Bank of Africa",
+   "tags": {
+    "name": "Bank of Africa",
+    "amenity": "bank",
+    "addr:street": "Independence Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-17:00; PH off",
+    "phone": "+233 30 224 9690",
+    "website": "https://boaghana.com/"
+   }
+  },
+  {
+   "id": "node/12361825438",
+   "lat": 5.560736,
+   "lon": -0.199759,
+   "kind": "office/government",
+   "name": "Bank of Ghana",
+   "tags": {
+    "name": "Bank of Ghana",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5139449743",
+   "lat": 5.553871,
+   "lon": -0.186799,
+   "kind": "shop/hairdresser",
+   "name": "Barber's Headquarters",
+   "tags": {
+    "name": "Barber's Headquarters",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13321515534",
+   "lat": 5.552346,
+   "lon": -0.188494,
+   "kind": "amenity/bar",
+   "name": "Bird Cage",
+   "tags": {
+    "name": "Bird Cage",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/6409665444",
+   "lat": 5.546337,
+   "lon": -0.196416,
+   "kind": "office/government",
+   "name": "Birth and Death Registry",
+   "tags": {
+    "name": "Birth and Death Registry",
+    "office": "government",
+    "addr:street": "Riveria Drive",
+    "opening_hours": "Mo, Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/6470229600",
+   "lat": 5.552312,
+   "lon": -0.204794,
+   "kind": "office/government",
+   "name": "Birth and Death Registry - Accra Regional Office",
+   "tags": {
+    "name": "Birth and Death Registry - Accra Regional Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9006608897",
+   "lat": 5.554617,
+   "lon": -0.202476,
+   "kind": "office/advertising_agency",
+   "name": "Black Coast Ghana",
+   "tags": {
+    "name": "Black Coast Ghana",
+    "office": "advertising_agency",
+    "addr:street": "Independence Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+233556197500",
+    "website": "https://blackcoast.design/"
+   }
+  },
+  {
+   "id": "way/169866126",
+   "lat": 5.548999,
+   "lon": -0.192857,
+   "kind": "tourism/attraction",
+   "name": "Black Star Gate",
+   "tags": {
+    "name": "Black Star Gate",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/11529315",
+   "lat": 5.547445,
+   "lon": -0.192573,
+   "kind": "tourism/attraction",
+   "name": "Black Star Square",
+   "tags": {
+    "name": "Black Star Square",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/3707631957",
+   "lat": 5.564813,
+   "lon": -0.19089,
+   "kind": "shop/florist",
+   "name": "Blessed Floral Home",
+   "tags": {
+    "name": "Blessed Floral Home",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/9877013817",
+   "lat": 5.552817,
+   "lon": -0.187919,
+   "kind": "amenity/pub",
+   "name": "Box 86",
+   "tags": {
+    "name": "Box 86",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/155291657",
+   "lat": 5.556161,
+   "lon": -0.201482,
+   "kind": "amenity/college",
+   "name": "British Council Ghana",
+   "tags": {
+    "name": "British Council Ghana",
+    "amenity": "college",
+    "office": "yes",
+    "contact:phone": "+233 302610090",
+    "contact:website": "https://britishcouncil.org.gh/"
+   }
+  },
+  {
+   "id": "node/1447876745",
+   "lat": 5.564585,
+   "lon": -0.191362,
+   "kind": "office/diplomatic",
+   "name": "British High Commission",
+   "tags": {
+    "name": "British High Commission",
+    "office": "diplomatic",
+    "addr:street": "Julius Nyerere Link",
+    "addr:postcode": "00233",
+    "addr:city": "Accra",
+    "opening_hours": "\"Appointment only\"; PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-high-commission-accra"
+   }
+  },
+  {
+   "id": "node/4286173299",
+   "lat": 5.56523,
+   "lon": -0.193447,
+   "kind": "shop/mobile_phone",
+   "name": "Broadband (Zipnet)",
+   "tags": {
+    "name": "Broadband (Zipnet)",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/7213763794",
+   "lat": 5.549918,
+   "lon": -0.188165,
+   "kind": "office/lawyer",
+   "name": "Brookman-Amissah & Associates",
+   "tags": {
+    "name": "Brookman-Amissah & Associates",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/5139473633",
+   "lat": 5.554085,
+   "lon": -0.18862,
+   "kind": "shop/books",
+   "name": "CAC Bookshop",
+   "tags": {
+    "name": "CAC Bookshop",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/4350213057",
+   "lat": 5.564218,
+   "lon": -0.195647,
+   "kind": "amenity/bank",
+   "name": "CalBank",
+   "tags": {
+    "name": "CalBank",
+    "amenity": "bank",
+    "addr:street": "Independence Avenue",
+    "addr:housenumber": "23",
+    "addr:postcode": "GA055",
+    "addr:city": "Accra",
+    "phone": "+233 30 268 0062;+233 30 268 0059",
+    "website": "https://calbank.net"
+   }
+  },
+  {
+   "id": "node/6378125338",
+   "lat": 5.564017,
+   "lon": -0.195079,
+   "kind": "amenity/atm",
+   "name": "CalBank ATM",
+   "tags": {
+    "name": "CalBank ATM",
+    "amenity": "atm",
+    "website": "https://calbank.net"
+   }
+  },
+  {
+   "id": "node/7041395833",
+   "lat": 5.559697,
+   "lon": -0.205325,
+   "kind": "amenity/place_of_worship",
+   "name": "Calvary Methodist Church",
+   "tags": {
+    "name": "Calvary Methodist Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/6937678142",
+   "lat": 5.550524,
+   "lon": -0.200987,
+   "kind": "amenity/restaurant",
+   "name": "Canteen",
+   "tags": {
+    "name": "Canteen",
+    "amenity": "restaurant",
+    "opening_hours": "Week-days (Lunch time)"
+   }
+  },
+  {
+   "id": "node/6937678143",
+   "lat": 5.551904,
+   "lon": -0.20108,
+   "kind": "amenity/restaurant",
+   "name": "Canteen",
+   "tags": {
+    "name": "Canteen",
+    "amenity": "restaurant",
+    "opening_hours": "Week-days (lunch time)"
+   }
+  },
+  {
+   "id": "node/5812790382",
+   "lat": 5.561044,
+   "lon": -0.191962,
+   "kind": "tourism/apartment",
+   "name": "Carlotta's court",
+   "tags": {
+    "name": "Carlotta's court",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/2314278440",
+   "lat": 5.564072,
+   "lon": -0.193009,
+   "kind": "tourism/hotel",
+   "name": "Central Hotel Ride",
+   "tags": {
+    "name": "Central Hotel Ride",
+    "tourism": "hotel",
+    "addr:street": "Julius Nyerere Street",
+    "addr:housenumber": "10",
+    "addr:postcode": "00233",
+    "addr:city": "Accra",
+    "website": "https://centralhotelridge.com-accra.com/en/"
+   }
+  },
+  {
+   "id": "way/292987484",
+   "lat": 5.548853,
+   "lon": -0.197414,
+   "kind": "tourism/guest_house",
+   "name": "CEPS Head Office",
+   "tags": {
+    "name": "CEPS Head Office",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "way/365260114",
+   "lat": 5.555379,
+   "lon": -0.187309,
+   "kind": "amenity/place_of_worship",
+   "name": "Christ Apostolic Church Anim Temple Osu",
+   "tags": {
+    "name": "Christ Apostolic Church Anim Temple Osu",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/6449397307",
+   "lat": 5.553736,
+   "lon": -0.188869,
+   "kind": "amenity/place_of_worship",
+   "name": "Christ Apostolic Church International, Osu Central Assembly",
+   "tags": {
+    "name": "Christ Apostolic Church International, Osu Central Assembly",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/439346942",
+   "lat": 5.55104,
+   "lon": -0.19601,
+   "kind": "amenity/hospital",
+   "name": "Civil Service Polyclinic",
+   "tags": {
+    "name": "Civil Service Polyclinic",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/7021340473",
+   "lat": 5.55857,
+   "lon": -0.205289,
+   "kind": "amenity/events_venue",
+   "name": "Cleaver house",
+   "tags": {
+    "name": "Cleaver house",
+    "amenity": "events_venue"
+   }
+  },
+  {
+   "id": "node/6286031481",
+   "lat": 5.556102,
+   "lon": -0.203719,
+   "kind": "amenity/recycling",
+   "name": "Coliba Collection Point",
+   "tags": {
+    "name": "Coliba Collection Point",
+    "amenity": "recycling",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4834841274",
+   "lat": 5.560259,
+   "lon": -0.19582,
+   "kind": "amenity/college",
+   "name": "College of Physicians and Surgeons",
+   "tags": {
+    "name": "College of Physicians and Surgeons",
+    "amenity": "college",
+    "addr:street": "Jomo Kenyatta Road",
+    "addr:city": "Accra",
+    "website": "https://gcps.edu.gh/"
+   }
+  },
+  {
+   "id": "node/6470234894",
+   "lat": 5.552742,
+   "lon": -0.205438,
+   "kind": "office/notary",
+   "name": "Commissioner for Oath - Affidavit",
+   "tags": {
+    "name": "Commissioner for Oath - Affidavit",
+    "office": "notary"
+   }
+  },
+  {
+   "id": "node/5802472856",
+   "lat": 5.552249,
+   "lon": -0.203302,
+   "kind": "amenity/bank",
+   "name": "Consolidated Bank Ghana",
+   "tags": {
+    "name": "Consolidated Bank Ghana",
+    "amenity": "bank",
+    "website": "https://cbg.com.gh/"
+   }
+  },
+  {
+   "id": "node/7084953830",
+   "lat": 5.550032,
+   "lon": -0.190706,
+   "kind": "amenity/bank",
+   "name": "Consolidated Bank Ghana",
+   "tags": {
+    "name": "Consolidated Bank Ghana",
+    "amenity": "bank",
+    "website": "https://cbg.com.gh/"
+   }
+  },
+  {
+   "id": "node/6875327899",
+   "lat": 5.558346,
+   "lon": -0.187223,
+   "kind": "office/diplomatic",
+   "name": "Consulate of the Republic of Seychelles",
+   "tags": {
+    "name": "Consulate of the Republic of Seychelles",
+    "office": "diplomatic",
+    "addr:street": "Angola Avenue",
+    "addr:housenumber": "F676/1",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+2330302770492",
+    "website": "https://www.mfa.gov.sc/static.php?filter=226&content_id=29"
+   }
+  },
+  {
+   "id": "way/206834973",
+   "lat": 5.552791,
+   "lon": -0.19782,
+   "kind": "office/government",
+   "name": "Controller and Accountant General's Department",
+   "tags": {
+    "name": "Controller and Accountant General's Department",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6472915244",
+   "lat": 5.552701,
+   "lon": -0.205048,
+   "kind": "office/government",
+   "name": "Controller and Accountant General's Department (Annex)",
+   "tags": {
+    "name": "Controller and Accountant General's Department (Annex)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5108956738",
+   "lat": 5.559769,
+   "lon": -0.191072,
+   "kind": "office/government",
+   "name": "Council of State",
+   "tags": {
+    "name": "Council of State",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10777609606",
+   "lat": 5.546864,
+   "lon": -0.199927,
+   "kind": "tourism/artwork",
+   "name": "Crafts workshop and market",
+   "tags": {
+    "name": "Crafts workshop and market",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6937678145",
+   "lat": 5.550324,
+   "lon": -0.20097,
+   "kind": "office/company",
+   "name": "Delin Consult / PMMC",
+   "tags": {
+    "name": "Delin Consult / PMMC",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/6124901875",
+   "lat": 5.554962,
+   "lon": -0.205574,
+   "kind": "office/government",
+   "name": "Department of Civil Engineering",
+   "tags": {
+    "name": "Department of Civil Engineering",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/439346943",
+   "lat": 5.55019,
+   "lon": -0.19678,
+   "kind": "office/government",
+   "name": "Department of Co Operatives",
+   "tags": {
+    "name": "Department of Co Operatives",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5955240781",
+   "lat": 5.549584,
+   "lon": -0.200821,
+   "kind": "office/government",
+   "name": "Department of Feeder Roads (Head Offiice)",
+   "tags": {
+    "name": "Department of Feeder Roads (Head Offiice)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5953219884",
+   "lat": 5.549508,
+   "lon": -0.200093,
+   "kind": "office/government",
+   "name": "Department of Urban Roads",
+   "tags": {
+    "name": "Department of Urban Roads",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6820051690",
+   "lat": 5.561048,
+   "lon": -0.194617,
+   "kind": "amenity/restaurant",
+   "name": "diamond palace restaurant",
+   "tags": {
+    "name": "diamond palace restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Abdul Diuof Street",
+    "addr:postcode": "00233",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "0553000002"
+   }
+  },
+  {
+   "id": "node/9646430046",
+   "lat": 5.558724,
+   "lon": -0.193086,
+   "kind": "office/government",
+   "name": "District Assemblies Common Fund (DACF)",
+   "tags": {
+    "name": "District Assemblies Common Fund (DACF)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2711610728",
+   "lat": 5.550336,
+   "lon": -0.188947,
+   "kind": "tourism/guest_house",
+   "name": "DNA Guesthouse",
+   "tags": {
+    "name": "DNA Guesthouse",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/7263605339",
+   "lat": 5.556395,
+   "lon": -0.202075,
+   "kind": "amenity/restaurant",
+   "name": "Downtown Eats",
+   "tags": {
+    "name": "Downtown Eats",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/734287281",
+   "lat": 5.558643,
+   "lon": -0.187093,
+   "kind": "tourism/apartment",
+   "name": "Dreams Court",
+   "tags": {
+    "name": "Dreams Court",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/5486353373",
+   "lat": 5.552913,
+   "lon": -0.199593,
+   "kind": "amenity/pharmacy",
+   "name": "Ebenezer Chemist Limited",
+   "tags": {
+    "name": "Ebenezer Chemist Limited",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "contact:phone": "+233 267065800"
+   }
+  },
+  {
+   "id": "way/298260294",
+   "lat": 5.547952,
+   "lon": -0.203952,
+   "kind": "office/government",
+   "name": "ECG Accra East Regional Office",
+   "tags": {
+    "name": "ECG Accra East Regional Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1692468982",
+   "lat": 5.560217,
+   "lon": -0.202108,
+   "kind": "amenity/atm",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/6021414866",
+   "lat": 5.557803,
+   "lon": -0.205368,
+   "kind": "amenity/atm",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/7164707743",
+   "lat": 5.55761,
+   "lon": -0.199216,
+   "kind": "amenity/bank",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "bank",
+    "addr:street": "Independence Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-16:00; Sa 09:00-14:00; PH off",
+    "website": "https://ecobank.com/gh/"
+   }
+  },
+  {
+   "id": "node/6715220590",
+   "lat": 5.550391,
+   "lon": -0.195922,
+   "kind": "amenity/restaurant",
+   "name": "Efie",
+   "tags": {
+    "name": "Efie",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/320093191",
+   "lat": 5.556029,
+   "lon": -0.198912,
+   "kind": "leisure/park",
+   "name": "Efua Sutherland Children's Park",
+   "tags": {
+    "name": "Efua Sutherland Children's Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/7213721623",
+   "lat": 5.549581,
+   "lon": -0.194668,
+   "kind": "office/government",
+   "name": "Electricity Company of Ghana",
+   "tags": {
+    "name": "Electricity Company of Ghana",
+    "office": "government",
+    "phone": "+233 302 611 611",
+    "website": "http://www.ecggh.com/"
+   }
+  },
+  {
+   "id": "way/298258279",
+   "lat": 5.549347,
+   "lon": -0.194663,
+   "kind": "office/company",
+   "name": "Electro-Volta House",
+   "tags": {
+    "name": "Electro-Volta House",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/6434559686",
+   "lat": 5.550349,
+   "lon": -0.198678,
+   "kind": "office/diplomatic",
+   "name": "Embassy of Mali",
+   "tags": {
+    "name": "Embassy of Mali",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/1390293430",
+   "lat": 5.564325,
+   "lon": -0.193963,
+   "kind": "office/diplomatic",
+   "name": "Embassy of Niger",
+   "tags": {
+    "name": "Embassy of Niger",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "way/175996698",
+   "lat": 5.551533,
+   "lon": -0.199804,
+   "kind": "office/government",
+   "name": "Environmental Protection Agency",
+   "tags": {
+    "name": "Environmental Protection Agency",
+    "office": "government",
+    "addr:street": "Kinbu Road",
+    "addr:city": "Accra"
+   }
+  },
+  {
+   "id": "node/6437976663",
+   "lat": 5.56346,
+   "lon": -0.203707,
+   "kind": "amenity/pharmacy",
+   "name": "Ernbrid Pharmacy",
+   "tags": {
+    "name": "Ernbrid Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/6478645121",
+   "lat": 5.565664,
+   "lon": -0.198787,
+   "kind": "amenity/pharmacy",
+   "name": "Ernest Chemist",
+   "tags": {
+    "name": "Ernest Chemist",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/439346955",
+   "lat": 5.549759,
+   "lon": -0.194574,
+   "kind": "amenity/cafe",
+   "name": "ev cafeteria",
+   "tags": {
+    "name": "ev cafeteria",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10760763289",
+   "lat": 5.563002,
+   "lon": -0.198968,
+   "kind": "amenity/post_office",
+   "name": "Exams Council Post Office",
+   "tags": {
+    "name": "Exams Council Post Office",
+    "amenity": "post_office",
+    "addr:street": "Examination Drv.",
+    "addr:postcode": "GR052",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "phone": "+233 54 252 7004; +233 30 266 8138; +233 57 957 9100",
+    "website": "https://ghanapost.com.gh"
+   }
+  },
+  {
+   "id": "node/5759571681",
+   "lat": 5.550633,
+   "lon": -0.199788,
+   "kind": "amenity/atm",
+   "name": "Fidelity",
+   "tags": {
+    "name": "Fidelity",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5748994123",
+   "lat": 5.554959,
+   "lon": -0.201064,
+   "kind": "amenity/bank",
+   "name": "First National Bank",
+   "tags": {
+    "name": "First National Bank",
+    "amenity": "bank",
+    "addr:street": "Liberia Avenue",
+    "addr:postcode": "GA107",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-17:00; PH off",
+    "phone": "+233 24 243 5050",
+    "website": "https://www.firstnationalbank.com.gh"
+   }
+  },
+  {
+   "id": "node/5894676835",
+   "lat": 5.555037,
+   "lon": -0.20114,
+   "kind": "amenity/atm",
+   "name": "First National Bank",
+   "tags": {
+    "name": "First National Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/432386584",
+   "lat": 5.553084,
+   "lon": -0.198626,
+   "kind": "office/ngo",
+   "name": "Food and Agriculture Organization of the United Nations",
+   "tags": {
+    "name": "Food and Agriculture Organization of the United Nations",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/4286172900",
+   "lat": 5.565047,
+   "lon": -0.194487,
+   "kind": "office/government",
+   "name": "Food and Drugs Board",
+   "tags": {
+    "name": "Food and Drugs Board",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/6125864911",
+   "lat": 5.558635,
+   "lon": -0.200871,
+   "kind": "amenity/bureau_de_change",
+   "name": "Forex Bureau Limited",
+   "tags": {
+    "name": "Forex Bureau Limited",
+    "amenity": "bureau_de_change",
+    "phone": "0243320639"
+   }
+  },
+  {
+   "id": "node/6472915242",
+   "lat": 5.552443,
+   "lon": -0.205488,
+   "kind": "amenity/restaurant",
+   "name": "Fufu and Banku",
+   "tags": {
+    "name": "Fufu and Banku",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5139449736",
+   "lat": 5.551048,
+   "lon": -0.194765,
+   "kind": "amenity/bank",
+   "name": "GCB Bank",
+   "tags": {
+    "name": "GCB Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5903434717",
+   "lat": 5.553017,
+   "lon": -0.200655,
+   "kind": "amenity/bank",
+   "name": "GCB Bank",
+   "tags": {
+    "name": "GCB Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6037962369",
+   "lat": 5.560549,
+   "lon": -0.205681,
+   "kind": "office/association",
+   "name": "Ghana Association of the Blind",
+   "tags": {
+    "name": "Ghana Association of the Blind",
+    "office": "association"
+   }
+  },
+  {
+   "id": "way/365050216",
+   "lat": 5.561953,
+   "lon": -0.19171,
+   "kind": "office/government",
+   "name": "Ghana Bar Association",
+   "tags": {
+    "name": "Ghana Bar Association",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/156362144",
+   "lat": 5.547116,
+   "lon": -0.197037,
+   "kind": "amenity/restaurant",
+   "name": "Ghana Club",
+   "tags": {
+    "name": "Ghana Club",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5760118167",
+   "lat": 5.551487,
+   "lon": -0.194538,
+   "kind": "office/government",
+   "name": "Ghana Education Service",
+   "tags": {
+    "name": "Ghana Education Service",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/685747347",
+   "lat": 5.55651,
+   "lon": -0.201946,
+   "kind": "office/government",
+   "name": "Ghana Export Promotion Authority",
+   "tags": {
+    "name": "Ghana Export Promotion Authority",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/365050219",
+   "lat": 5.56155,
+   "lon": -0.192159,
+   "kind": "office/government",
+   "name": "Ghana Footbaal Association",
+   "tags": {
+    "name": "Ghana Footbaal Association",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6439012555",
+   "lat": 5.558191,
+   "lon": -0.202912,
+   "kind": "office/government",
+   "name": "Ghana Geological Survey Authority",
+   "tags": {
+    "name": "Ghana Geological Survey Authority",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4286157290",
+   "lat": 5.551342,
+   "lon": -0.201932,
+   "kind": "office/government",
+   "name": "Ghana Highways Authority",
+   "tags": {
+    "name": "Ghana Highways Authority",
+    "office": "government",
+    "contact:phone": "+233 302666591",
+    "contact:website": "http://mrh.gov.gh"
+   }
+  },
+  {
+   "id": "node/14209053344",
+   "lat": 5.552364,
+   "lon": -0.195713,
+   "kind": "office/government",
+   "name": "Ghana Immigration Service - Greater Accra Regional Command",
+   "tags": {
+    "name": "Ghana Immigration Service - Greater Accra Regional Command",
+    "office": "government",
+    "addr:street": "Old Race Course Drive",
+    "addr:postcode": "GR110",
+    "addr:city": "Accra",
+    "phone": "+233 30 293 7254;+233 30 293 7240;+233 30 296 6354;+233 30 222 4445",
+    "website": "https://gis.gov.gh/"
+   }
+  },
+  {
+   "id": "node/6832836481",
+   "lat": 5.561061,
+   "lon": -0.19481,
+   "kind": "office/association",
+   "name": "Ghana institute of Architects",
+   "tags": {
+    "name": "Ghana institute of Architects",
+    "office": "association",
+    "addr:street": "Abdul Diouf street",
+    "opening_hours": "Mo-Fr 07:00-16:00"
+   }
+  },
+  {
+   "id": "way/365050221",
+   "lat": 5.56316,
+   "lon": -0.19108,
+   "kind": "amenity/school",
+   "name": "Ghana Institute of Journalism",
+   "tags": {
+    "name": "Ghana Institute of Journalism",
+    "amenity": "school",
+    "website": "https://gij.edu.gh/"
+   }
+  },
+  {
+   "id": "node/5208302522",
+   "lat": 5.559261,
+   "lon": -0.19261,
+   "kind": "office/government",
+   "name": "Ghana Investment Fund for Electronic Communication",
+   "tags": {
+    "name": "Ghana Investment Fund for Electronic Communication",
+    "office": "government",
+    "contact:phone": "+233 303975574",
+    "contact:website": "http://gifec.gov.gh"
+   }
+  },
+  {
+   "id": "node/7082142531",
+   "lat": 5.562825,
+   "lon": -0.191887,
+   "kind": "office/association",
+   "name": "Ghana Journalists Association",
+   "tags": {
+    "name": "Ghana Journalists Association",
+    "office": "association"
+   }
+  },
+  {
+   "id": "way/424279996",
+   "lat": 5.559897,
+   "lon": -0.201373,
+   "kind": "amenity/school",
+   "name": "Ghana Labour College",
+   "tags": {
+    "name": "Ghana Labour College",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/6715220589",
+   "lat": 5.560004,
+   "lon": -0.201959,
+   "kind": "office/government",
+   "name": "Ghana Maritime Authority",
+   "tags": {
+    "name": "Ghana Maritime Authority",
+    "office": "government",
+    "website": "https://www.ghanamaritime.org/index.php"
+   }
+  },
+  {
+   "id": "node/11371445836",
+   "lat": 5.559111,
+   "lon": -0.206373,
+   "kind": "office/yes",
+   "name": "Ghana Music Rights Organization (GHAMRO)",
+   "tags": {
+    "name": "Ghana Music Rights Organization (GHAMRO)",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/3109314851",
+   "lat": 5.552653,
+   "lon": -0.204615,
+   "kind": "amenity/library",
+   "name": "Ghana Publishing Company",
+   "tags": {
+    "name": "Ghana Publishing Company",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/439346945",
+   "lat": 5.55076,
+   "lon": -0.194463,
+   "kind": "office/government",
+   "name": "Ghana Revenue Authority Kinbu",
+   "tags": {
+    "name": "Ghana Revenue Authority Kinbu",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/3091576075",
+   "lat": 5.549486,
+   "lon": -0.196336,
+   "kind": "office/government",
+   "name": "Ghana Statistical Services",
+   "tags": {
+    "name": "Ghana Statistical Services",
+    "office": "government",
+    "addr:street": "Finance Drive"
+   }
+  },
+  {
+   "id": "way/365050223",
+   "lat": 5.561776,
+   "lon": -0.191789,
+   "kind": "office/government",
+   "name": "Ghana Tourism Authority Head Office",
+   "tags": {
+    "name": "Ghana Tourism Authority Head Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/294310400",
+   "lat": 5.549516,
+   "lon": -0.193868,
+   "kind": "office/government",
+   "name": "Ghana Water Company Head Office",
+   "tags": {
+    "name": "Ghana Water Company Head Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6448853004",
+   "lat": 5.558257,
+   "lon": -0.197716,
+   "kind": "office/association",
+   "name": "Ghana Wildlife Society",
+   "tags": {
+    "name": "Ghana Wildlife Society",
+    "office": "association",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+233302 665197",
+    "website": "https://www.ghanawildlifesociety.org/"
+   }
+  },
+  {
+   "id": "node/5221118621",
+   "lat": 5.559428,
+   "lon": -0.191968,
+   "kind": "amenity/college",
+   "name": "Ghana-India Kofi Annan Centre of Excellence in ICT",
+   "tags": {
+    "name": "Ghana-India Kofi Annan Centre of Excellence in ICT",
+    "amenity": "college",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:phone": "+233 55 666 0355",
+    "contact:website": "https://gi-kace.gov.gh/"
+   }
+  },
+  {
+   "id": "node/9650802098",
+   "lat": 5.551488,
+   "lon": -0.195704,
+   "kind": "office/government",
+   "name": "Ghanaian-German Centre",
+   "tags": {
+    "name": "Ghanaian-German Centre",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1970658412",
+   "lat": 5.545764,
+   "lon": -0.196513,
+   "kind": "office/government",
+   "name": "GIDA Head Office",
+   "tags": {
+    "name": "GIDA Head Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2418713858",
+   "lat": 5.564362,
+   "lon": -0.191782,
+   "kind": "amenity/kindergarten",
+   "name": "Gingerbread House International School",
+   "tags": {
+    "name": "Gingerbread House International School",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/5776716526",
+   "lat": 5.556344,
+   "lon": -0.194046,
+   "kind": "amenity/fuel",
+   "name": "Goil",
+   "tags": {
+    "name": "Goil",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/4377128892",
+   "lat": 5.558614,
+   "lon": -0.201179,
+   "kind": "amenity/bank",
+   "name": "Gold Coast Fund Management",
+   "tags": {
+    "name": "Gold Coast Fund Management",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7966583317",
+   "lat": 5.55127,
+   "lon": -0.205282,
+   "kind": "office/government",
+   "name": "GPRTU",
+   "tags": {
+    "name": "GPRTU",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5953232047",
+   "lat": 5.550039,
+   "lon": -0.201927,
+   "kind": "office/government",
+   "name": "Greater Accra Regional Passport Application Centre",
+   "tags": {
+    "name": "Greater Accra Regional Passport Application Centre",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6350580474",
+   "lat": 5.551938,
+   "lon": -0.203977,
+   "kind": "amenity/pharmacy",
+   "name": "Grit Pharmacy",
+   "tags": {
+    "name": "Grit Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/5322276467",
+   "lat": 5.561716,
+   "lon": -0.200681,
+   "kind": "office/company",
+   "name": "Groupe Ndwoum",
+   "tags": {
+    "name": "Groupe Ndwoum",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/1999649691",
+   "lat": 5.559637,
+   "lon": -0.198152,
+   "kind": "amenity/bank",
+   "name": "GT Bank",
+   "tags": {
+    "name": "GT Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-16:30"
+   }
+  },
+  {
+   "id": "node/6727526673",
+   "lat": 5.559696,
+   "lon": -0.197723,
+   "kind": "amenity/atm",
+   "name": "GT Bank",
+   "tags": {
+    "name": "GT Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/6937678141",
+   "lat": 5.549446,
+   "lon": -0.20081,
+   "kind": "amenity/restaurant",
+   "name": "Hollywood Canteen",
+   "tags": {
+    "name": "Hollywood Canteen",
+    "amenity": "restaurant",
+    "opening_hours": "Week-days (Lunch time)"
+   }
+  },
+  {
+   "id": "way/169866122",
+   "lat": 5.546479,
+   "lon": -0.192408,
+   "kind": "tourism/attraction",
+   "name": "Independence Arch",
+   "tags": {
+    "name": "Independence Arch",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/4350245290",
+   "lat": 5.56452,
+   "lon": -0.193859,
+   "kind": "office/government",
+   "name": "Institute of Foreign Affairs",
+   "tags": {
+    "name": "Institute of Foreign Affairs",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4973907021",
+   "lat": 5.551884,
+   "lon": -0.18992,
+   "kind": "shop/sports",
+   "name": "Jubilee Sports",
+   "tags": {
+    "name": "Jubilee Sports",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/4974191975",
+   "lat": 5.557729,
+   "lon": -0.193935,
+   "kind": "amenity/school",
+   "name": "Judicial Training Institute",
+   "tags": {
+    "name": "Judicial Training Institute",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/5016915970",
+   "lat": 5.558359,
+   "lon": -0.19244,
+   "kind": "amenity/library",
+   "name": "Kathy Knowles Comunity Library, Osu",
+   "tags": {
+    "name": "Kathy Knowles Comunity Library, Osu",
+    "amenity": "library",
+    "opening_hours": "Mo-Fr 01:30-17:00; Sa 09:00-12:00"
+   }
+  },
+  {
+   "id": "way/389939160",
+   "lat": 5.553786,
+   "lon": -0.196624,
+   "kind": "tourism/hotel",
+   "name": "Kempinski Hotel Gold Coast City",
+   "tags": {
+    "name": "Kempinski Hotel Gold Coast City",
+    "tourism": "hotel",
+    "addr:street": "Gamel Abdel Nasser Road",
+    "addr:housenumber": "66",
+    "phone": "+233 242 436000",
+    "website": "https://www.kempinski.com/en/accra/hotel-gold-coast-city/"
+   }
+  },
+  {
+   "id": "way/663832270",
+   "lat": 5.549917,
+   "lon": -0.203619,
+   "kind": "leisure/garden",
+   "name": "Kinbu Gardens",
+   "tags": {
+    "name": "Kinbu Gardens",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "way/1007098623",
+   "lat": 5.551188,
+   "lon": -0.204656,
+   "kind": "amenity/school",
+   "name": "Kinbu Senior High/Technical School",
+   "tags": {
+    "name": "Kinbu Senior High/Technical School",
+    "amenity": "school",
+    "addr:street": "Kinbu Street",
+    "addr:city": "Accra",
+    "phone": "+233 30 266 3904"
+   }
+  },
+  {
+   "id": "way/389699214",
+   "lat": 5.553035,
+   "lon": -0.189005,
+   "kind": "shop/books",
+   "name": "Kindom Books & Stationery",
+   "tags": {
+    "name": "Kindom Books & Stationery",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/6700358864",
+   "lat": 5.54947,
+   "lon": -0.188898,
+   "kind": "amenity/place_of_worship",
+   "name": "Kingdom Hall",
+   "tags": {
+    "name": "Kingdom Hall",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5775921654",
+   "lat": 5.553109,
+   "lon": -0.2065,
+   "kind": "tourism/hotel",
+   "name": "Kings Court Hotel",
+   "tags": {
+    "name": "Kings Court Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5760118168",
+   "lat": 5.551925,
+   "lon": -0.196397,
+   "kind": "office/government",
+   "name": "Land Use and Spatial Planning Authority",
+   "tags": {
+    "name": "Land Use and Spatial Planning Authority",
+    "office": "government",
+    "phone": "+233 302 682 052",
+    "website": "https://luspa.gov.gh/"
+   }
+  },
+  {
+   "id": "way/206834951",
+   "lat": 5.55165,
+   "lon": -0.196278,
+   "kind": "office/government",
+   "name": "Landuse and Spatial Planning Authority",
+   "tags": {
+    "name": "Landuse and Spatial Planning Authority",
+    "office": "government",
+    "addr:street": "Service Drive",
+    "addr:city": "Accra"
+   }
+  },
+  {
+   "id": "way/1105437714",
+   "lat": 5.553411,
+   "lon": -0.205651,
+   "kind": "amenity/social_centre",
+   "name": "Learning Center",
+   "tags": {
+    "name": "Learning Center",
+    "amenity": "social_centre"
+   }
+  },
+  {
+   "id": "way/527598425",
+   "lat": 5.548261,
+   "lon": -0.192733,
+   "kind": "tourism/artwork",
+   "name": "Liberation Day Monument",
+   "tags": {
+    "name": "Liberation Day Monument",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4364512689",
+   "lat": 5.552979,
+   "lon": -0.187904,
+   "kind": "shop/clothes",
+   "name": "Lokko 08",
+   "tags": {
+    "name": "Lokko 08",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6516108087",
+   "lat": 5.55818,
+   "lon": -0.194522,
+   "kind": "office/diplomatic",
+   "name": "Mali Ambassador's Residence",
+   "tags": {
+    "name": "Mali Ambassador's Residence",
+    "office": "diplomatic",
+    "phone": "+233 302 663276"
+   }
+  },
+  {
+   "id": "node/6967528341",
+   "lat": 5.55359,
+   "lon": -0.191329,
+   "kind": "amenity/kindergarten",
+   "name": "Merton Montessori",
+   "tags": {
+    "name": "Merton Montessori",
+    "amenity": "kindergarten",
+    "contact:phone": "+233 26 444 4403",
+    "contact:website": "https://mertonmontessori.com/"
+   }
+  },
+  {
+   "id": "node/4369634543",
+   "lat": 5.552027,
+   "lon": -0.196617,
+   "kind": "amenity/post_office",
+   "name": "Ministries Post Office",
+   "tags": {
+    "name": "Ministries Post Office",
+    "amenity": "post_office",
+    "addr:postcode": "GA110",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "phone": "+233 54 252 7004; +233 30 266 8138; +233 57 957 9100",
+    "website": "https://ghanapost.com.gh"
+   }
+  },
+  {
+   "id": "way/539758101",
+   "lat": 5.559336,
+   "lon": -0.192694,
+   "kind": "office/government",
+   "name": "Ministry of Communications Office Complex",
+   "tags": {
+    "name": "Ministry of Communications Office Complex",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2711489924",
+   "lat": 5.551785,
+   "lon": -0.194976,
+   "kind": "office/government",
+   "name": "Ministry of Education",
+   "tags": {
+    "name": "Ministry of Education",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00, Sa 09:00-13:00",
+    "contact:phone": "+233 302683627",
+    "contact:website": "http://moe.gov.gh/"
+   }
+  },
+  {
+   "id": "way/206835040",
+   "lat": 5.551723,
+   "lon": -0.195974,
+   "kind": "office/government",
+   "name": "Ministry of Employment and Labour Relationships",
+   "tags": {
+    "name": "Ministry of Employment and Labour Relationships",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/175999490",
+   "lat": 5.551377,
+   "lon": -0.200713,
+   "kind": "office/government",
+   "name": "Ministry of Energy and Petroleum",
+   "tags": {
+    "name": "Ministry of Energy and Petroleum",
+    "office": "government",
+    "addr:city": "Accra",
+    "contact:phone": "+233 302683961",
+    "website": "https://energymin.gov.gh/"
+   }
+  },
+  {
+   "id": "node/5759914282",
+   "lat": 5.549508,
+   "lon": -0.196102,
+   "kind": "office/government",
+   "name": "Ministry of Finance",
+   "tags": {
+    "name": "Ministry of Finance",
+    "office": "government",
+    "addr:street": "Finance Drive",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+233302747197",
+    "website": "https://www.mofep.gov.gh"
+   }
+  },
+  {
+   "id": "node/6779257560",
+   "lat": 5.555961,
+   "lon": -0.195591,
+   "kind": "office/government",
+   "name": "Ministry of Fisheries and Aquaculture Development",
+   "tags": {
+    "name": "Ministry of Fisheries and Aquaculture Development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/206834992",
+   "lat": 5.551617,
+   "lon": -0.196651,
+   "kind": "office/government",
+   "name": "Ministry of Food and Agriculture.",
+   "tags": {
+    "name": "Ministry of Food and Agriculture.",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/206835047",
+   "lat": 5.551977,
+   "lon": -0.19651,
+   "kind": "office/government",
+   "name": "Ministry of Food and Agriculture.",
+   "tags": {
+    "name": "Ministry of Food and Agriculture.",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5775921656",
+   "lat": 5.558837,
+   "lon": -0.195301,
+   "kind": "office/government",
+   "name": "Ministry of Foreign Affairs - Passport Office",
+   "tags": {
+    "name": "Ministry of Foreign Affairs - Passport Office",
+    "office": "government",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/4286172902",
+   "lat": 5.549807,
+   "lon": -0.201632,
+   "kind": "office/government",
+   "name": "Ministry of Foreign Affairs and Regional Integration",
+   "tags": {
+    "name": "Ministry of Foreign Affairs and Regional Integration",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5756723763",
+   "lat": 5.552391,
+   "lon": -0.196425,
+   "kind": "office/government",
+   "name": "Ministry of Health",
+   "tags": {
+    "name": "Ministry of Health",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/8138168726",
+   "lat": 5.566067,
+   "lon": -0.195677,
+   "kind": "office/government",
+   "name": "Ministry of Health",
+   "tags": {
+    "name": "Ministry of Health",
+    "office": "government",
+    "addr:street": "Sekou Toure"
+   }
+  },
+  {
+   "id": "way/588247170",
+   "lat": 5.558114,
+   "lon": -0.207395,
+   "kind": "leisure/park",
+   "name": "Ministry of Information Park",
+   "tags": {
+    "name": "Ministry of Information Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/206834994",
+   "lat": 5.552167,
+   "lon": -0.197547,
+   "kind": "office/government",
+   "name": "Ministry of Justice",
+   "tags": {
+    "name": "Ministry of Justice",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/206834998",
+   "lat": 5.55164,
+   "lon": -0.197487,
+   "kind": "office/government",
+   "name": "Ministry of Lands and Natural Resources",
+   "tags": {
+    "name": "Ministry of Lands and Natural Resources",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/6264082544",
+   "lat": 5.551041,
+   "lon": -0.195324,
+   "kind": "office/government",
+   "name": "Ministry of local Government and Rural Development- Department of Community development",
+   "tags": {
+    "name": "Ministry of local Government and Rural Development- Department of Community development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "relation/8406754",
+   "lat": 5.553032,
+   "lon": -0.201461,
+   "kind": "office/government",
+   "name": "Ministry of Roads and Highways",
+   "tags": {
+    "name": "Ministry of Roads and Highways",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:phone": "+233 302661575",
+    "contact:website": "http://mrh.gov.gh"
+   }
+  },
+  {
+   "id": "way/175998950",
+   "lat": 5.552167,
+   "lon": -0.200751,
+   "kind": "office/government",
+   "name": "Ministry of Tourism, Arts and Culture",
+   "tags": {
+    "name": "Ministry of Tourism, Arts and Culture",
+    "office": "government",
+    "addr:city": "Accra",
+    "website": "http://www.motcca.gov.gh/"
+   }
+  },
+  {
+   "id": "relation/5259344",
+   "lat": 5.551648,
+   "lon": -0.198289,
+   "kind": "office/government",
+   "name": "Ministry of Women & Children's Affairs",
+   "tags": {
+    "name": "Ministry of Women & Children's Affairs",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9649807603",
+   "lat": 5.552046,
+   "lon": -0.195178,
+   "kind": "office/government",
+   "name": "Ministry of Youth and Sports",
+   "tags": {
+    "name": "Ministry of Youth and Sports",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/665263675",
+   "lat": 5.549878,
+   "lon": -0.203219,
+   "kind": "amenity/bus_station",
+   "name": "MMT Station",
+   "tags": {
+    "name": "MMT Station",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "way/175996663",
+   "lat": 5.554868,
+   "lon": -0.202643,
+   "kind": "tourism/hotel",
+   "name": "Movenpick Ambassador Hotel",
+   "tags": {
+    "name": "Movenpick Ambassador Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4286173298",
+   "lat": 5.563154,
+   "lon": -0.195699,
+   "kind": "office/telecommunication",
+   "name": "MTN Experiential Centre",
+   "tags": {
+    "name": "MTN Experiential Centre",
+    "office": "telecommunication",
+    "addr:street": "Independence Avenue",
+    "addr:postcode": "GR052",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+233 24 430 0000",
+    "website": "https://mtn.com.gh/"
+   }
+  },
+  {
+   "id": "way/881384322",
+   "lat": 5.563259,
+   "lon": -0.195843,
+   "kind": "office/telecommunication",
+   "name": "MTN Ghana",
+   "tags": {
+    "name": "MTN Ghana",
+    "office": "telecommunication",
+    "addr:street": "Independence Avenue",
+    "addr:postcode": "GR052",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+233 24 430 0000",
+    "website": "https://mtn.com.gh/"
+   }
+  },
+  {
+   "id": "way/307927497",
+   "lat": 5.556749,
+   "lon": -0.206141,
+   "kind": "tourism/museum",
+   "name": "Museum of Science and Technology",
+   "tags": {
+    "name": "Museum of Science and Technology",
+    "tourism": "museum",
+    "opening_hours": "Tu-Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/10786634736",
+   "lat": 5.551976,
+   "lon": -0.195969,
+   "kind": "office/government",
+   "name": "National Data Centre",
+   "tags": {
+    "name": "National Data Centre",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5322314856",
+   "lat": 5.565231,
+   "lon": -0.195803,
+   "kind": "office/insurance",
+   "name": "National Health Insurance Authority",
+   "tags": {
+    "name": "National Health Insurance Authority",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/12330766220",
+   "lat": 5.557964,
+   "lon": -0.189772,
+   "kind": "amenity/bank",
+   "name": "National Investment Bank",
+   "tags": {
+    "name": "National Investment Bank",
+    "amenity": "bank",
+    "addr:postcode": "GA080",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off",
+    "phone": "+233 30 265 0509;+233 30 265 0510",
+    "website": "https://www.nib-ghana.com"
+   }
+  },
+  {
+   "id": "node/6700387243",
+   "lat": 5.548221,
+   "lon": -0.198371,
+   "kind": "amenity/bank",
+   "name": "National Investment Bank",
+   "tags": {
+    "name": "National Investment Bank",
+    "amenity": "bank",
+    "addr:street": "Liberia Avenue",
+    "addr:postcode": "GA144",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off",
+    "phone": "+233 30 265 0507;+233 30 265 0508",
+    "website": "https://www.nib-ghana.com"
+   }
+  },
+  {
+   "id": "node/2456793162",
+   "lat": 5.546687,
+   "lon": -0.201435,
+   "kind": "office/government",
+   "name": "National Lottery Authority",
+   "tags": {
+    "name": "National Lottery Authority",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/187124244",
+   "lat": 5.560673,
+   "lon": -0.206579,
+   "kind": "tourism/museum",
+   "name": "National Museum",
+   "tags": {
+    "name": "National Museum",
+    "tourism": "museum",
+    "website": "https://nationalmuseum.ghana-net.com/"
+   }
+  },
+  {
+   "id": "node/6783862292",
+   "lat": 5.560689,
+   "lon": -0.197993,
+   "kind": "office/government",
+   "name": "National Road Safely Commission",
+   "tags": {
+    "name": "National Road Safely Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/365050228",
+   "lat": 5.561324,
+   "lon": -0.191797,
+   "kind": "office/government",
+   "name": "National Road Safety Commission",
+   "tags": {
+    "name": "National Road Safety Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/7889764639",
+   "lat": 5.560854,
+   "lon": -0.198158,
+   "kind": "office/government",
+   "name": "National Road Safety Commission - Annex",
+   "tags": {
+    "name": "National Road Safety Commission - Annex",
+    "office": "government",
+    "addr:street": "Castle Road"
+   }
+  },
+  {
+   "id": "node/107538150",
+   "lat": 5.553667,
+   "lon": -0.200593,
+   "kind": "amenity/theatre",
+   "name": "National Theatre",
+   "tags": {
+    "name": "National Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/583811903",
+   "lat": 5.549802,
+   "lon": -0.191718,
+   "kind": "leisure/park",
+   "name": "Nationalism Park",
+   "tags": {
+    "name": "Nationalism Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/6967538800",
+   "lat": 5.550077,
+   "lon": -0.190636,
+   "kind": "amenity/bank",
+   "name": "NDK",
+   "tags": {
+    "name": "NDK",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5775921653",
+   "lat": 5.553841,
+   "lon": -0.207332,
+   "kind": "amenity/school",
+   "name": "New Era School",
+   "tags": {
+    "name": "New Era School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/307927479",
+   "lat": 5.556723,
+   "lon": -0.207493,
+   "kind": "amenity/library",
+   "name": "New Library Complex",
+   "tags": {
+    "name": "New Library Complex",
+    "amenity": "library",
+    "opening_hours": "Mo-Fr 08:00-05:00"
+   }
+  },
+  {
+   "id": "node/5755779938",
+   "lat": 5.55149,
+   "lon": -0.203939,
+   "kind": "amenity/hospital",
+   "name": "Nyaho Medical Centre",
+   "tags": {
+    "name": "Nyaho Medical Centre",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/5776651028",
+   "lat": 5.559296,
+   "lon": -0.193673,
+   "kind": "office/government",
+   "name": "Office of the President - Annex",
+   "tags": {
+    "name": "Office of the President - Annex",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2711489919",
+   "lat": 5.552765,
+   "lon": -0.189208,
+   "kind": "tourism/guest_house",
+   "name": "Omega guesthouse",
+   "tags": {
+    "name": "Omega guesthouse",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/6348544326",
+   "lat": 5.554044,
+   "lon": -0.199548,
+   "kind": "amenity/cafe",
+   "name": "Park View Cafe",
+   "tags": {
+    "name": "Park View Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/372929914",
+   "lat": 5.557651,
+   "lon": -0.190359,
+   "kind": "office/government",
+   "name": "Parliament House",
+   "tags": {
+    "name": "Parliament House",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10576236519",
+   "lat": 5.561915,
+   "lon": -0.192567,
+   "kind": "office/government",
+   "name": "Passport Head Office",
+   "tags": {
+    "name": "Passport Head Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9602375358",
+   "lat": 5.548717,
+   "lon": -0.19552,
+   "kind": "office/government",
+   "name": "Public Service Commission",
+   "tags": {
+    "name": "Public Service Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1999649618",
+   "lat": 5.5606,
+   "lon": -0.197888,
+   "kind": "office/government",
+   "name": "Public Utilities Regulatory Commission",
+   "tags": {
+    "name": "Public Utilities Regulatory Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/425764020",
+   "lat": 5.56475,
+   "lon": -0.198872,
+   "kind": "office/government",
+   "name": "Public Utilities Regulatory Commission (PURC)",
+   "tags": {
+    "name": "Public Utilities Regulatory Commission (PURC)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/439346950",
+   "lat": 5.550433,
+   "lon": -0.196495,
+   "kind": "office/government",
+   "name": "Public Works Department",
+   "tags": {
+    "name": "Public Works Department",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6427466509",
+   "lat": 5.549361,
+   "lon": -0.204048,
+   "kind": "amenity/restaurant",
+   "name": "PWD Canteen",
+   "tags": {
+    "name": "PWD Canteen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3069906805",
+   "lat": 5.563669,
+   "lon": -0.198411,
+   "kind": "amenity/doctors",
+   "name": "Regional Medical Office of the Embassy of the Federal Republic of Germany",
+   "tags": {
+    "name": "Regional Medical Office of the Embassy of the Federal Republic of Germany",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Examination Road",
+    "addr:housenumber": "1",
+    "addr:city": "North Ridge, Accra",
+    "opening_hours": "Mo-Fr 08:00-13:00",
+    "phone": "+233 302 21 10 00;+233 302 22 13 11"
+   }
+  },
+  {
+   "id": "way/206835049",
+   "lat": 5.550384,
+   "lon": -0.200046,
+   "kind": "office/government",
+   "name": "Registrar General Department",
+   "tags": {
+    "name": "Registrar General Department",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/155291681",
+   "lat": 5.557734,
+   "lon": -0.200981,
+   "kind": "amenity/bank",
+   "name": "Republic Bank (Head Office )",
+   "tags": {
+    "name": "Republic Bank (Head Office )",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-16:00, Sa 09:00-14:00",
+    "contact:phone": "+233 30 2 242090; +233 30 2 242094",
+    "contact:website": "https://www.republicghana.com/"
+   }
+  },
+  {
+   "id": "way/673960767",
+   "lat": 5.556016,
+   "lon": -0.197407,
+   "kind": "amenity/place_of_worship",
+   "name": "Ridge Church",
+   "tags": {
+    "name": "Ridge Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/439346951",
+   "lat": 5.555495,
+   "lon": -0.196496,
+   "kind": "amenity/school",
+   "name": "Ridge Church School",
+   "tags": {
+    "name": "Ridge Church School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/298260306",
+   "lat": 5.562299,
+   "lon": -0.19939,
+   "kind": "amenity/hospital",
+   "name": "Ridge Hospital",
+   "tags": {
+    "name": "Ridge Hospital",
+    "amenity": "hospital",
+    "healthcare": "birthing_centre;blood_donation;hospital;pharmacy",
+    "addr:street": "Castle Road",
+    "addr:city": "Accra"
+   }
+  },
+  {
+   "id": "node/6937678146",
+   "lat": 5.549951,
+   "lon": -0.200521,
+   "kind": "shop/printer_ink",
+   "name": "Scanning/printing/photo for passport application",
+   "tags": {
+    "name": "Scanning/printing/photo for passport application",
+    "shop": "printer_ink"
+   }
+  },
+  {
+   "id": "node/6217065978",
+   "lat": 5.565124,
+   "lon": -0.200905,
+   "kind": "office/government",
+   "name": "Scholarship Secretariat",
+   "tags": {
+    "name": "Scholarship Secretariat",
+    "office": "government",
+    "addr:street": "8th Avenue Extension",
+    "addr:postcode": "GA028",
+    "addr:city": "Accra",
+    "phone": "+233 303 9564 47; +233 303 9564 10; +233 303 9564 59; +233 303 9564 74; +233 302 9070 51; +233 302 9070 58",
+    "website": "https://www.scholarshipgh.com/"
+   }
+  },
+  {
+   "id": "node/1405374127",
+   "lat": 5.563017,
+   "lon": -0.203222,
+   "kind": "amenity/fuel",
+   "name": "Shell",
+   "tags": {
+    "name": "Shell",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/2142690733",
+   "lat": 5.551684,
+   "lon": -0.19034,
+   "kind": "amenity/fuel",
+   "name": "Shell",
+   "tags": {
+    "name": "Shell",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/6315211394",
+   "lat": 5.552388,
+   "lon": -0.199501,
+   "kind": "amenity/bank",
+   "name": "Société Générale",
+   "tags": {
+    "name": "Société Générale",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "website": "https://societegenerale.com.gh/"
+   }
+  },
+  {
+   "id": "way/363151051",
+   "lat": 5.555428,
+   "lon": -0.187973,
+   "kind": "amenity/school",
+   "name": "Springboard Montessori School",
+   "tags": {
+    "name": "Springboard Montessori School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/1999639230",
+   "lat": 5.56016,
+   "lon": -0.198722,
+   "kind": "amenity/bank",
+   "name": "Stanbic",
+   "tags": {
+    "name": "Stanbic",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1397913118",
+   "lat": 5.556275,
+   "lon": -0.204856,
+   "kind": "amenity/bank",
+   "name": "Standard Chartered",
+   "tags": {
+    "name": "Standard Chartered",
+    "amenity": "bank",
+    "addr:street": "Liberia Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "Mo-Fr 08:30-14:00; PH off",
+    "phone": "+233 30 263 3495; +233 24 243 6347; +233 30 263 3428; +233 30 274 0100",
+    "website": "https://www.sc.com/gh"
+   }
+  },
+  {
+   "id": "node/11375681506",
+   "lat": 5.556208,
+   "lon": -0.204842,
+   "kind": "amenity/atm",
+   "name": "Standard Chartered ATM",
+   "tags": {
+    "name": "Standard Chartered ATM",
+    "amenity": "atm",
+    "addr:street": "Liberia Avenue",
+    "addr:city": "Accra",
+    "opening_hours": "24/7",
+    "phone": "+233 30 263 3428; +233 30 274 0100",
+    "website": "https://www.sc.com/gh"
+   }
+  },
+  {
+   "id": "way/175996697",
+   "lat": 5.55155,
+   "lon": -0.199304,
+   "kind": "office/government",
+   "name": "State Enterprise Commission",
+   "tags": {
+    "name": "State Enterprise Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10769276854",
+   "lat": 5.557073,
+   "lon": -0.190123,
+   "kind": "amenity/post_office",
+   "name": "State House Post Office",
+   "tags": {
+    "name": "State House Post Office",
+    "amenity": "post_office",
+    "addr:postcode": "GR080",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "phone": "+233 54 252 7004; +233 30 266 8138; +233 57 957 9100",
+    "website": "https://ghanapost.com.gh"
+   }
+  },
+  {
+   "id": "node/4486741093",
+   "lat": 5.558674,
+   "lon": -0.190866,
+   "kind": "office/government",
+   "name": "State protocol office",
+   "tags": {
+    "name": "State protocol office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5209798042",
+   "lat": 5.550182,
+   "lon": -0.205845,
+   "kind": "amenity/bus_station",
+   "name": "STC Tudu",
+   "tags": {
+    "name": "STC Tudu",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/5030532722",
+   "lat": 5.552868,
+   "lon": -0.187908,
+   "kind": "office/company",
+   "name": "Switch Ghana Ltd.",
+   "tags": {
+    "name": "Switch Ghana Ltd.",
+    "office": "company",
+    "addr:street": "Lokko Road",
+    "addr:housenumber": "F603/1,Lokko",
+    "addr:postcode": "0302",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+233 302 90 30 31",
+    "website": "https://www.switchghana.com/"
+   }
+  },
+  {
+   "id": "node/6422904697",
+   "lat": 5.551864,
+   "lon": -0.204767,
+   "kind": "office/government",
+   "name": "Technical Examinations Unit",
+   "tags": {
+    "name": "Technical Examinations Unit",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/352160512",
+   "lat": 5.548624,
+   "lon": -0.201813,
+   "kind": "amenity/bus_station",
+   "name": "Tema Station",
+   "tags": {
+    "name": "Tema Station",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "way/1336499415",
+   "lat": 5.560752,
+   "lon": -0.199855,
+   "kind": "office/financial",
+   "name": "The Bank Square",
+   "tags": {
+    "name": "The Bank Square",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/10956184034",
+   "lat": 5.561769,
+   "lon": -0.192003,
+   "kind": "office/educational_institution",
+   "name": "The Ghana-India Kofi Annan Centre Of Excellence In Information And Communication Technology ĺ",
+   "tags": {
+    "name": "The Ghana-India Kofi Annan Centre Of Excellence In Information And Communication Technology ĺ",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/4184924989",
+   "lat": 5.548607,
+   "lon": -0.198536,
+   "kind": "office/government",
+   "name": "The Law Court Complex",
+   "tags": {
+    "name": "The Law Court Complex",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5760118185",
+   "lat": 5.552943,
+   "lon": -0.199556,
+   "kind": "shop/hairdresser",
+   "name": "The Mensroom",
+   "tags": {
+    "name": "The Mensroom",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 7:00-18:00",
+    "phone": "+233307 020 943"
+   }
+  },
+  {
+   "id": "node/5792792325",
+   "lat": 5.552782,
+   "lon": -0.189412,
+   "kind": "shop/optician",
+   "name": "The Optical Centre",
+   "tags": {
+    "name": "The Optical Centre",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "way/155291682",
+   "lat": 5.548172,
+   "lon": -0.203018,
+   "kind": "leisure/pitch",
+   "name": "Theodosia Okoh Hockey Stadium",
+   "tags": {
+    "name": "Theodosia Okoh Hockey Stadium",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "way/497716700",
+   "lat": 5.548035,
+   "lon": -0.203331,
+   "kind": "leisure/stadium",
+   "name": "Theodosia Okoh Hockey Stadium",
+   "tags": {
+    "name": "Theodosia Okoh Hockey Stadium",
+    "leisure": "stadium"
+   }
+  },
+  {
+   "id": "node/5756708428",
+   "lat": 5.551796,
+   "lon": -0.197976,
+   "kind": "amenity/fast_food",
+   "name": "Top Class",
+   "tags": {
+    "name": "Top Class",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2926170811",
+   "lat": 5.548458,
+   "lon": -0.204551,
+   "kind": "amenity/fuel",
+   "name": "Total",
+   "tags": {
+    "name": "Total",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/3109313734",
+   "lat": 5.555975,
+   "lon": -0.203714,
+   "kind": "amenity/fuel",
+   "name": "Total Liberia Road",
+   "tags": {
+    "name": "Total Liberia Road",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/3784809633",
+   "lat": 5.55164,
+   "lon": -0.19628,
+   "kind": "office/government",
+   "name": "Town and Country Planning Department - Head Office",
+   "tags": {
+    "name": "Town and Country Planning Department - Head Office",
+    "office": "government",
+    "contact:phone": "+233 302682052",
+    "contact:website": "http://tcpghana.gov.gh"
+   }
+  },
+  {
+   "id": "node/10760734446",
+   "lat": 5.555712,
+   "lon": -0.2052,
+   "kind": "amenity/post_office",
+   "name": "TUC Post Office",
+   "tags": {
+    "name": "TUC Post Office",
+    "amenity": "post_office",
+    "addr:street": "Liberia Avenue",
+    "addr:postcode": "GR076",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "phone": "+233 54 252 7004; +233 30 266 8138; +233 57 957 9100",
+    "website": "https://ghanapost.com.gh"
+   }
+  },
+  {
+   "id": "way/1105437719",
+   "lat": 5.553862,
+   "lon": -0.205633,
+   "kind": "amenity/fountain",
+   "name": "Turtle Fountain",
+   "tags": {
+    "name": "Turtle Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/5486367875",
+   "lat": 5.553034,
+   "lon": -0.198604,
+   "kind": "office/ngo",
+   "name": "United Nations Information Centre",
+   "tags": {
+    "name": "United Nations Information Centre",
+    "office": "ngo",
+    "contact:phone": "+233 302 665511"
+   }
+  },
+  {
+   "id": "node/4286153106",
+   "lat": 5.563638,
+   "lon": -0.195328,
+   "kind": "office/government",
+   "name": "Vanguard Assurance Company",
+   "tags": {
+    "name": "Vanguard Assurance Company",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/4299068490",
+   "lat": 5.55491,
+   "lon": -0.201028,
+   "kind": "amenity/fast_food",
+   "name": "Vida e caffè",
+   "tags": {
+    "name": "Vida e caffè",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4299079390",
+   "lat": 5.554836,
+   "lon": -0.201077,
+   "kind": "amenity/cafe",
+   "name": "Vidae Café",
+   "tags": {
+    "name": "Vidae Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7276318837",
+   "lat": 5.549647,
+   "lon": -0.203297,
+   "kind": "amenity/place_of_worship",
+   "name": "Vredes Presbyterian church",
+   "tags": {
+    "name": "Vredes Presbyterian church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/307927559",
+   "lat": 5.557353,
+   "lon": -0.202076,
+   "kind": "amenity/place_of_worship",
+   "name": "Wesley Towers",
+   "tags": {
+    "name": "Wesley Towers",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4242733090",
+   "lat": 5.564833,
+   "lon": -0.200026,
+   "kind": "office/government",
+   "name": "West African Examination Council",
+   "tags": {
+    "name": "West African Examination Council",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4286172901",
+   "lat": 5.563579,
+   "lon": -0.194389,
+   "kind": "tourism/attraction",
+   "name": "Wonda World Estate",
+   "tags": {
+    "name": "Wonda World Estate",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5775921655",
+   "lat": 5.551111,
+   "lon": -0.206437,
+   "kind": "tourism/hotel",
+   "name": "Yas Hotel",
+   "tags": {
+    "name": "Yas Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/6783858909",
+   "lat": 5.560512,
+   "lon": -0.19779,
+   "kind": "office/government",
+   "name": "Youth Employment Authority",
+   "tags": {
+    "name": "Youth Employment Authority",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6291376553",
+   "lat": 5.552341,
+   "lon": -0.199768,
+   "kind": "amenity/bank",
+   "name": "Zenith Bank",
+   "tags": {
+    "name": "Zenith Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4286153102",
+   "lat": 5.5647,
+   "lon": -0.194961,
+   "kind": "amenity/bank",
+   "name": "Zenith Bank Headquarters",
+   "tags": {
+    "name": "Zenith Bank Headquarters",
+    "amenity": "bank",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  }
+ ]
+}

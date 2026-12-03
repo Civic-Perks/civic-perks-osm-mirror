@@ -1,0 +1,3542 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "amman",
+ "point": {
+  "lat": 31.95,
+  "lon": 35.93333
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:26:16.966Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:24:16Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/9286217417",
+   "lat": 31.949003,
+   "lon": 35.927537,
+   "kind": "amenity/cafe",
+   "name": "1212 The Mid Coffeehouse",
+   "tags": {
+    "name": "1212 The Mid Coffeehouse",
+    "amenity": "cafe",
+    "addr:street": "شارع ولي الدين يكن"
+   }
+  },
+  {
+   "id": "node/7206754716",
+   "lat": 31.951128,
+   "lon": 35.934997,
+   "kind": "amenity/restaurant",
+   "name": "1948 falafel",
+   "tags": {
+    "name": "1948 falafel",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/687913487",
+   "lat": 31.95463,
+   "lon": 35.922715,
+   "kind": "leisure/pitch",
+   "name": "7Hills Skatepark",
+   "tags": {
+    "name": "7Hills Skatepark",
+    "leisure": "pitch",
+    "website": "https://www.facebook.com/7HillsPark"
+   }
+  },
+  {
+   "id": "node/7112025639",
+   "lat": 31.949224,
+   "lon": 35.935902,
+   "kind": "tourism/hotel",
+   "name": "Abbasi Palace Hotel",
+   "tags": {
+    "name": "Abbasi Palace Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5002858891",
+   "lat": 31.952807,
+   "lon": 35.93187,
+   "kind": "shop/pastry",
+   "name": "Abu Ali Qatayef",
+   "tags": {
+    "name": "Abu Ali Qatayef",
+    "shop": "pastry",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/7101917265",
+   "lat": 31.948279,
+   "lon": 35.926827,
+   "kind": "amenity/fast_food",
+   "name": "Abu Omar",
+   "tags": {
+    "name": "Abu Omar",
+    "amenity": "fast_food",
+    "addr:city": "عمان"
+   }
+  },
+  {
+   "id": "way/200945994",
+   "lat": 31.952223,
+   "lon": 35.922898,
+   "kind": "amenity/place_of_worship",
+   "name": "Abu Sham Mosque",
+   "tags": {
+    "name": "Abu Sham Mosque",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11368391542",
+   "lat": 31.948187,
+   "lon": 35.929783,
+   "kind": "shop/supermarket",
+   "name": "Abushakra",
+   "tags": {
+    "name": "Abushakra",
+    "shop": "supermarket",
+    "addr:street": "شارع البشاير",
+    "addr:housenumber": "123",
+    "addr:postcode": "11183",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/9164699417",
+   "lat": 31.955933,
+   "lon": 35.92662,
+   "kind": "amenity/atm",
+   "name": "Ahli Bank",
+   "tags": {
+    "name": "Ahli Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/988825957",
+   "lat": 31.948948,
+   "lon": 35.924657,
+   "kind": "amenity/school",
+   "name": "Ahliyyah Mutran Building 1",
+   "tags": {
+    "name": "Ahliyyah Mutran Building 1",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/5175028882",
+   "lat": 31.955462,
+   "lon": 35.92848,
+   "kind": "shop/hairdresser",
+   "name": "Ahmad Saloon",
+   "tags": {
+    "name": "Ahmad Saloon",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13340545233",
+   "lat": 31.956316,
+   "lon": 35.924631,
+   "kind": "shop/gift",
+   "name": "Al Afghani",
+   "tags": {
+    "name": "Al Afghani",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/3748997310",
+   "lat": 31.952769,
+   "lon": 35.930215,
+   "kind": "shop/books",
+   "name": "Al Aulama",
+   "tags": {
+    "name": "Al Aulama",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/9759562320",
+   "lat": 31.951104,
+   "lon": 35.932387,
+   "kind": "shop/electronics",
+   "name": "Al Ghanim electronics",
+   "tags": {
+    "name": "Al Ghanim electronics",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/5760149781",
+   "lat": 31.953585,
+   "lon": 35.926064,
+   "kind": "shop/alcohol",
+   "name": "Al Karmel Liquor Store",
+   "tags": {
+    "name": "Al Karmel Liquor Store",
+    "shop": "alcohol",
+    "opening_hours": "Su - Fr 12:00 - 24:00",
+    "phone": "+962 797069696"
+   }
+  },
+  {
+   "id": "node/9050339677",
+   "lat": 31.955413,
+   "lon": 35.927902,
+   "kind": "shop/gift",
+   "name": "Al Khayyam Bazaar",
+   "tags": {
+    "name": "Al Khayyam Bazaar",
+    "shop": "gift",
+    "website": "https://alkhayyambazaar.com/"
+   }
+  },
+  {
+   "id": "node/2417964229",
+   "lat": 31.952686,
+   "lon": 35.932374,
+   "kind": "amenity/restaurant",
+   "name": "Al Quds",
+   "tags": {
+    "name": "Al Quds",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/506714231",
+   "lat": 31.94955,
+   "lon": 35.926581,
+   "kind": "amenity/fast_food",
+   "name": "Al Quds Falafel",
+   "tags": {
+    "name": "Al Quds Falafel",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13324705471",
+   "lat": 31.949969,
+   "lon": 35.924518,
+   "kind": "shop/gift",
+   "name": "Al Sawaf Bazaar",
+   "tags": {
+    "name": "Al Sawaf Bazaar",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "way/548850842",
+   "lat": 31.947396,
+   "lon": 35.945161,
+   "kind": "leisure/park",
+   "name": "Al Taj Park حديقة التاج",
+   "tags": {
+    "name": "Al Taj Park حديقة التاج",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/8874894617",
+   "lat": 31.95648,
+   "lon": 35.926847,
+   "kind": "amenity/fast_food",
+   "name": "Al Thawaq",
+   "tags": {
+    "name": "Al Thawaq",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8420892140",
+   "lat": 31.952371,
+   "lon": 35.932499,
+   "kind": "shop/clothes",
+   "name": "Al wazer للألبسة والأحذية الرجالية",
+   "tags": {
+    "name": "Al wazer للألبسة والأحذية الرجالية",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13319368974",
+   "lat": 31.955424,
+   "lon": 35.928017,
+   "kind": "shop/chemist",
+   "name": "Al Weibdeh Pharmacy",
+   "tags": {
+    "name": "Al Weibdeh Pharmacy",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/2892450199",
+   "lat": 31.952055,
+   "lon": 35.930599,
+   "kind": "amenity/theatre",
+   "name": "Al-Balad Theater",
+   "tags": {
+    "name": "Al-Balad Theater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/13333963336",
+   "lat": 31.954608,
+   "lon": 35.928441,
+   "kind": "office/educational_institution",
+   "name": "Al-Umma Studies Center",
+   "tags": {
+    "name": "Al-Umma Studies Center",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/5532280281",
+   "lat": 31.950572,
+   "lon": 35.936492,
+   "kind": "amenity/restaurant",
+   "name": "ALHOURIAT HOTEL&RESTURANT",
+   "tags": {
+    "name": "ALHOURIAT HOTEL&RESTURANT",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10880913409",
+   "lat": 31.952331,
+   "lon": 35.932197,
+   "kind": "amenity/restaurant",
+   "name": "Almamlka Restaurant",
+   "tags": {
+    "name": "Almamlka Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5002858890",
+   "lat": 31.952595,
+   "lon": 35.932103,
+   "kind": "shop/books",
+   "name": "Alqalam book store",
+   "tags": {
+    "name": "Alqalam book store",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/6173897738",
+   "lat": 31.954483,
+   "lon": 35.936707,
+   "kind": "tourism/information",
+   "name": "Amman Citadel",
+   "tags": {
+    "name": "Amman Citadel",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/2417964230",
+   "lat": 31.952522,
+   "lon": 35.937872,
+   "kind": "tourism/hotel",
+   "name": "Amman Pasha Hotel",
+   "tags": {
+    "name": "Amman Pasha Hotel",
+    "tourism": "hotel",
+    "addr:street": "Al Shabsogh",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/7080016923",
+   "lat": 31.956593,
+   "lon": 35.933651,
+   "kind": "tourism/information",
+   "name": "Amman: a view towards the north",
+   "tags": {
+    "name": "Amman: a view towards the north",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/6173907042",
+   "lat": 31.953668,
+   "lon": 35.934022,
+   "kind": "tourism/information",
+   "name": "Amman: a view towards the west",
+   "tags": {
+    "name": "Amman: a view towards the west",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/543008878",
+   "lat": 31.95102,
+   "lon": 35.922615,
+   "kind": "tourism/hotel",
+   "name": "Antika Hotel",
+   "tags": {
+    "name": "Antika Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع الكلية العلمية الإسلامية",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/6081739285",
+   "lat": 31.952094,
+   "lon": 35.933163,
+   "kind": "amenity/fast_food",
+   "name": "Apple & blueberry",
+   "tags": {
+    "name": "Apple & blueberry",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1525347760",
+   "lat": 31.952047,
+   "lon": 35.933167,
+   "kind": "amenity/bank",
+   "name": "Arab Bank",
+   "tags": {
+    "name": "Arab Bank",
+    "amenity": "bank",
+    "addr:street": "شارع الملك فيصل",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/2412805611",
+   "lat": 31.956013,
+   "lon": 35.927503,
+   "kind": "amenity/bank",
+   "name": "Arab Bank",
+   "tags": {
+    "name": "Arab Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7112340247",
+   "lat": 31.947844,
+   "lon": 35.935004,
+   "kind": "amenity/bank",
+   "name": "Arab Bank",
+   "tags": {
+    "name": "Arab Bank",
+    "amenity": "bank",
+    "addr:housenumber": "78"
+   }
+  },
+  {
+   "id": "node/7120062738",
+   "lat": 31.949917,
+   "lon": 35.925101,
+   "kind": "amenity/bank",
+   "name": "Arab Bank",
+   "tags": {
+    "name": "Arab Bank",
+    "amenity": "bank",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/9164699517",
+   "lat": 31.955927,
+   "lon": 35.926639,
+   "kind": "amenity/atm",
+   "name": "Arab Bank",
+   "tags": {
+    "name": "Arab Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/7109128661",
+   "lat": 31.948175,
+   "lon": 35.924668,
+   "kind": "shop/jewelry",
+   "name": "Arbash",
+   "tags": {
+    "name": "Arbash",
+    "shop": "jewelry",
+    "addr:street": "شارع عمر بن الخطاب",
+    "addr:housenumber": "117"
+   }
+  },
+  {
+   "id": "node/7109161113",
+   "lat": 31.950285,
+   "lon": 35.924259,
+   "kind": "amenity/fast_food",
+   "name": "Arcobaleno Wooden Pizza",
+   "tags": {
+    "name": "Arcobaleno Wooden Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Rainbow Street",
+    "phone": "+962796375660"
+   }
+  },
+  {
+   "id": "node/4534895317",
+   "lat": 31.956889,
+   "lon": 35.925382,
+   "kind": "amenity/cafe",
+   "name": "Aristotle",
+   "tags": {
+    "name": "Aristotle",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7090760765",
+   "lat": 31.952361,
+   "lon": 35.932529,
+   "kind": "tourism/hotel",
+   "name": "Art Hotel",
+   "tags": {
+    "name": "Art Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9668110209",
+   "lat": 31.952827,
+   "lon": 35.931849,
+   "kind": "tourism/artwork",
+   "name": "Art street",
+   "tags": {
+    "name": "Art street",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/368289201",
+   "lat": 31.95237,
+   "lon": 35.931216,
+   "kind": "amenity/cafe",
+   "name": "Astrolabe Coffee Downtown",
+   "tags": {
+    "name": "Astrolabe Coffee Downtown",
+    "amenity": "cafe",
+    "addr:housenumber": "20"
+   }
+  },
+  {
+   "id": "node/7098059630",
+   "lat": 31.949047,
+   "lon": 35.927678,
+   "kind": "amenity/restaurant",
+   "name": "Ataba",
+   "tags": {
+    "name": "Ataba",
+    "amenity": "restaurant",
+    "addr:street": "شارع الرينبو"
+   }
+  },
+  {
+   "id": "node/7101900727",
+   "lat": 31.948956,
+   "lon": 35.928303,
+   "kind": "shop/supermarket",
+   "name": "Awni Supermarket",
+   "tags": {
+    "name": "Awni Supermarket",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/688699391",
+   "lat": 31.95457,
+   "lon": 35.942461,
+   "kind": "amenity/water_point",
+   "name": "Ayman Water",
+   "tags": {
+    "name": "Ayman Water",
+    "amenity": "water_point",
+    "addr:street": "شارع سلمة بن الأكوع",
+    "addr:housenumber": "108"
+   }
+  },
+  {
+   "id": "node/8765767822",
+   "lat": 31.956374,
+   "lon": 35.927115,
+   "kind": "shop/alcohol",
+   "name": "Babel Liquor Store",
+   "tags": {
+    "name": "Babel Liquor Store",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/8765767821",
+   "lat": 31.956441,
+   "lon": 35.927088,
+   "kind": "shop/convenience",
+   "name": "Babel Supermarket",
+   "tags": {
+    "name": "Babel Supermarket",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/13267604827",
+   "lat": 31.955117,
+   "lon": 35.924063,
+   "kind": "leisure/fitness_centre",
+   "name": "Badiya By BarBedu",
+   "tags": {
+    "name": "Badiya By BarBedu",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/5566449475",
+   "lat": 31.958757,
+   "lon": 35.928455,
+   "kind": "shop/bakery",
+   "name": "Bakery",
+   "tags": {
+    "name": "Bakery",
+    "shop": "bakery",
+    "addr:street": "شارع الملك الحسين",
+    "addr:housenumber": "98"
+   }
+  },
+  {
+   "id": "node/9050403575",
+   "lat": 31.95622,
+   "lon": 35.928386,
+   "kind": "amenity/bank",
+   "name": "Bank al Etihad",
+   "tags": {
+    "name": "Bank al Etihad",
+    "amenity": "bank",
+    "website": "https://www.bankaletihad.com"
+   }
+  },
+  {
+   "id": "node/7114373450",
+   "lat": 31.952032,
+   "lon": 35.932357,
+   "kind": "amenity/atm",
+   "name": "Bank of Jordan",
+   "tags": {
+    "name": "Bank of Jordan",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/13340545232",
+   "lat": 31.956267,
+   "lon": 35.924736,
+   "kind": "amenity/bank",
+   "name": "Bank Of Jordan",
+   "tags": {
+    "name": "Bank Of Jordan",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9053680318",
+   "lat": 31.955185,
+   "lon": 35.927604,
+   "kind": "craft/handicraft",
+   "name": "Barat",
+   "tags": {
+    "name": "Barat",
+    "craft": "handicraft"
+   }
+  },
+  {
+   "id": "node/9051072317",
+   "lat": 31.956092,
+   "lon": 35.925431,
+   "kind": "shop/health_food",
+   "name": "Barhoumeh",
+   "tags": {
+    "name": "Barhoumeh",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "node/5553303456",
+   "lat": 31.951297,
+   "lon": 35.931214,
+   "kind": "amenity/recycling",
+   "name": "BE REcycling Center",
+   "tags": {
+    "name": "BE REcycling Center",
+    "amenity": "recycling",
+    "opening_hours": "Sa-Th 09:00-17:00"
+   }
+  },
+  {
+   "id": "way/515489181",
+   "lat": 31.94929,
+   "lon": 35.930953,
+   "kind": "shop/yes",
+   "name": "Bedouin spirit",
+   "tags": {
+    "name": "Bedouin spirit",
+    "shop": "yes",
+    "addr:street": "شارع الرينبو",
+    "addr:housenumber": "9",
+    "addr:city": "Amman",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+962793306111"
+   }
+  },
+  {
+   "id": "node/2905529315",
+   "lat": 31.953822,
+   "lon": 35.930071,
+   "kind": "amenity/cafe",
+   "name": "Beit Baladna",
+   "tags": {
+    "name": "Beit Baladna",
+    "amenity": "cafe",
+    "addr:street": "Nadeem Al Mallah St",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/7108967647",
+   "lat": 31.947662,
+   "lon": 35.931984,
+   "kind": "tourism/museum",
+   "name": "Beit Shkair",
+   "tags": {
+    "name": "Beit Shkair",
+    "tourism": "museum",
+    "addr:housenumber": "38"
+   }
+  },
+  {
+   "id": "node/5998457688",
+   "lat": 31.952179,
+   "lon": 35.933623,
+   "kind": "amenity/ice_cream",
+   "name": "Bekdash",
+   "tags": {
+    "name": "Bekdash",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/9957531656",
+   "lat": 31.952271,
+   "lon": 35.93189,
+   "kind": "shop/shoes",
+   "name": "Bella",
+   "tags": {
+    "name": "Bella",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11368391541",
+   "lat": 31.951236,
+   "lon": 35.926558,
+   "kind": "amenity/cafe",
+   "name": "Boho",
+   "tags": {
+    "name": "Boho",
+    "amenity": "cafe",
+    "addr:street": "amman",
+    "addr:housenumber": "1",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/5088463023",
+   "lat": 31.948068,
+   "lon": 35.931352,
+   "kind": "shop/books",
+   "name": "Books@Cafe",
+   "tags": {
+    "name": "Books@Cafe",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/444668279",
+   "lat": 31.948108,
+   "lon": 35.931389,
+   "kind": "amenity/cafe",
+   "name": "Books@Cafe",
+   "tags": {
+    "name": "Books@Cafe",
+    "amenity": "cafe",
+    "addr:street": "شارع عمر بن الخطاب",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/2530704864",
+   "lat": 31.948019,
+   "lon": 35.93138,
+   "kind": "amenity/cafe",
+   "name": "Books@Café",
+   "tags": {
+    "name": "Books@Café",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 09:00+"
+   }
+  },
+  {
+   "id": "node/14382895201",
+   "lat": 31.95413,
+   "lon": 35.934935,
+   "kind": "tourism/attraction",
+   "name": "Bronze age cave",
+   "tags": {
+    "name": "Bronze age cave",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/13275502201",
+   "lat": 31.955479,
+   "lon": 35.927607,
+   "kind": "amenity/bar",
+   "name": "Buffalo Wings & Rings",
+   "tags": {
+    "name": "Buffalo Wings & Rings",
+    "amenity": "bar",
+    "addr:street": "Paris Square",
+    "addr:housenumber": "12",
+    "website": "https://amman.bwr-intl.com/"
+   }
+  },
+  {
+   "id": "node/3745205221",
+   "lat": 31.950983,
+   "lon": 35.922971,
+   "kind": "amenity/restaurant",
+   "name": "Buffalo Wings & Rings",
+   "tags": {
+    "name": "Buffalo Wings & Rings",
+    "amenity": "restaurant",
+    "website": "https://www.buffalowingsandrings.com/"
+   }
+  },
+  {
+   "id": "node/3991818789",
+   "lat": 31.956506,
+   "lon": 35.926129,
+   "kind": "amenity/fast_food",
+   "name": "Burger Makers",
+   "tags": {
+    "name": "Burger Makers",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6203392986",
+   "lat": 31.952085,
+   "lon": 35.931951,
+   "kind": "amenity/cafe",
+   "name": "Cafe alaoberg",
+   "tags": {
+    "name": "Cafe alaoberg",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9064080418",
+   "lat": 31.955859,
+   "lon": 35.92717,
+   "kind": "amenity/cafe",
+   "name": "Café Caché",
+   "tags": {
+    "name": "Café Caché",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/548151848",
+   "lat": 31.949918,
+   "lon": 35.924311,
+   "kind": "amenity/cafe",
+   "name": "Cafe de Dania",
+   "tags": {
+    "name": "Cafe de Dania",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3162692127",
+   "lat": 31.951657,
+   "lon": 35.935347,
+   "kind": "amenity/bank",
+   "name": "Cairo Amman Bank",
+   "tags": {
+    "name": "Cairo Amman Bank",
+    "amenity": "bank",
+    "addr:street": "Al Shabsough",
+    "addr:city": "Amman",
+    "phone": "+962 (6) 4658428",
+    "website": "https://www.cab.jo/node/224"
+   }
+  },
+  {
+   "id": "node/4552531075",
+   "lat": 31.955871,
+   "lon": 35.927369,
+   "kind": "amenity/bank",
+   "name": "Cairo Amman Bank",
+   "tags": {
+    "name": "Cairo Amman Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6005739786",
+   "lat": 31.949479,
+   "lon": 35.930853,
+   "kind": "amenity/restaurant",
+   "name": "Cantaloupe",
+   "tags": {
+    "name": "Cantaloupe",
+    "amenity": "restaurant",
+    "addr:postcode": "11118",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/9045264917",
+   "lat": 31.955233,
+   "lon": 35.929553,
+   "kind": "office/ngo",
+   "name": "Caritas Jordan",
+   "tags": {
+    "name": "Caritas Jordan",
+    "office": "ngo",
+    "website": "https://www.caritasjordan.org.jo/"
+   }
+  },
+  {
+   "id": "way/369683220",
+   "lat": 31.954934,
+   "lon": 35.924586,
+   "kind": "office/ngo",
+   "name": "Caritas Jordan",
+   "tags": {
+    "name": "Caritas Jordan",
+    "office": "ngo",
+    "addr:street": "Dhirar Bin Al-Azwar Street",
+    "addr:housenumber": "42"
+   }
+  },
+  {
+   "id": "node/9668110208",
+   "lat": 31.951996,
+   "lon": 35.931198,
+   "kind": "shop/supermarket",
+   "name": "Carrefour",
+   "tags": {
+    "name": "Carrefour",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/579966555",
+   "lat": 31.950899,
+   "lon": 35.931525,
+   "kind": "amenity/library",
+   "name": "Central Amman Library",
+   "tags": {
+    "name": "Central Amman Library",
+    "amenity": "library",
+    "addr:street": "شارع عثمان بن عفان",
+    "addr:housenumber": "30",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/5002858889",
+   "lat": 31.952567,
+   "lon": 35.932142,
+   "kind": "amenity/cafe",
+   "name": "Central Cafe",
+   "tags": {
+    "name": "Central Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9053774518",
+   "lat": 31.955696,
+   "lon": 35.927155,
+   "kind": "amenity/restaurant",
+   "name": "Chapters",
+   "tags": {
+    "name": "Chapters",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8874868420",
+   "lat": 31.956062,
+   "lon": 35.925155,
+   "kind": "amenity/cafe",
+   "name": "Chocoholic Cafe",
+   "tags": {
+    "name": "Chocoholic Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13340545273",
+   "lat": 31.956639,
+   "lon": 35.923999,
+   "kind": "shop/chocolate",
+   "name": "Chocolate Eibech",
+   "tags": {
+    "name": "Chocolate Eibech",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "way/232958477",
+   "lat": 31.955237,
+   "lon": 35.924574,
+   "kind": "amenity/place_of_worship",
+   "name": "Church of Our Lady of Annunciation",
+   "tags": {
+    "name": "Church of Our Lady of Annunciation",
+    "amenity": "place_of_worship",
+    "addr:housenumber": "44"
+   }
+  },
+  {
+   "id": "node/9053790017",
+   "lat": 31.955998,
+   "lon": 35.926327,
+   "kind": "amenity/restaurant",
+   "name": "Ciao Ciao",
+   "tags": {
+    "name": "Ciao Ciao",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3243260545",
+   "lat": 31.952027,
+   "lon": 35.931962,
+   "kind": "tourism/hotel",
+   "name": "Cliff Hotel",
+   "tags": {
+    "name": "Cliff Hotel",
+    "tourism": "hotel",
+    "addr:street": "Prince Mohammed St",
+    "addr:housenumber": "11115",
+    "addr:city": "Amman",
+    "phone": "00962 6 4624273",
+    "website": "https://www.booking.com/hotel/jo/cliff.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/6443207785",
+   "lat": 31.952673,
+   "lon": 35.938175,
+   "kind": "tourism/hotel",
+   "name": "Concord Hotel",
+   "tags": {
+    "name": "Concord Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8935840517",
+   "lat": 31.956698,
+   "lon": 35.925907,
+   "kind": "amenity/fast_food",
+   "name": "Crazy Potato",
+   "tags": {
+    "name": "Crazy Potato",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9668110211",
+   "lat": 31.957102,
+   "lon": 35.931307,
+   "kind": "tourism/museum",
+   "name": "Currency Museum",
+   "tags": {
+    "name": "Currency Museum",
+    "tourism": "museum",
+    "opening_hours": "Su-Th 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/372323205",
+   "lat": 31.954831,
+   "lon": 35.927881,
+   "kind": "amenity/bar",
+   "name": "Dali",
+   "tags": {
+    "name": "Dali",
+    "amenity": "bar",
+    "addr:street": "شارع نقولا غنما",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Su 08:00-00:30"
+   }
+  },
+  {
+   "id": "node/13334424823",
+   "lat": 31.955084,
+   "lon": 35.92784,
+   "kind": "tourism/hotel",
+   "name": "Dali House",
+   "tags": {
+    "name": "Dali House",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13340545275",
+   "lat": 31.95652,
+   "lon": 35.923844,
+   "kind": "shop/clothes",
+   "name": "Daoud Tycoon's",
+   "tags": {
+    "name": "Daoud Tycoon's",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6211563185",
+   "lat": 31.956434,
+   "lon": 35.931155,
+   "kind": "tourism/hotel",
+   "name": "DAR",
+   "tags": {
+    "name": "DAR",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9404409417",
+   "lat": 31.949021,
+   "lon": 35.930111,
+   "kind": "office/ngo",
+   "name": "Dar Abu Abdullah",
+   "tags": {
+    "name": "Dar Abu Abdullah",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/3734455881",
+   "lat": 31.953289,
+   "lon": 35.928155,
+   "kind": "shop/art",
+   "name": "Dar Al-Anda Art Gallery",
+   "tags": {
+    "name": "Dar Al-Anda Art Gallery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "way/1453546856",
+   "lat": 31.954488,
+   "lon": 35.937925,
+   "kind": "amenity/restaurant",
+   "name": "Dar Ne'meh",
+   "tags": {
+    "name": "Dar Ne'meh",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9073770617",
+   "lat": 31.956245,
+   "lon": 35.927583,
+   "kind": "shop/clothes",
+   "name": "Daraghmeh",
+   "tags": {
+    "name": "Daraghmeh",
+    "shop": "clothes",
+    "website": "https://www.daraghmeh.com/"
+   }
+  },
+  {
+   "id": "node/3734455880",
+   "lat": 31.953991,
+   "lon": 35.930024,
+   "kind": "amenity/arts_centre",
+   "name": "Darat al Funun",
+   "tags": {
+    "name": "Darat al Funun",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/11258336197",
+   "lat": 31.954463,
+   "lon": 35.928685,
+   "kind": "tourism/hostel",
+   "name": "Darna Hostel",
+   "tags": {
+    "name": "Darna Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/8874868417",
+   "lat": 31.956644,
+   "lon": 35.924071,
+   "kind": "shop/chemist",
+   "name": "Dawani",
+   "tags": {
+    "name": "Dawani",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/13340545221",
+   "lat": 31.956549,
+   "lon": 35.923787,
+   "kind": "amenity/restaurant",
+   "name": "Del Grano",
+   "tags": {
+    "name": "Del Grano",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5002858892",
+   "lat": 31.952615,
+   "lon": 35.932045,
+   "kind": "amenity/post_office",
+   "name": "DHL",
+   "tags": {
+    "name": "DHL",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/13326766111",
+   "lat": 31.956158,
+   "lon": 35.928334,
+   "kind": "office/it",
+   "name": "Digital Culture Center",
+   "tags": {
+    "name": "Digital Culture Center",
+    "office": "it",
+    "addr:street": "شارع محمد علي العجلوني",
+    "addr:postcode": "11190",
+    "addr:city": "Amman",
+    "opening_hours": "09:00-21:00",
+    "website": "https://www.digitalculture.one"
+   }
+  },
+  {
+   "id": "node/7104098853",
+   "lat": 31.956473,
+   "lon": 35.926305,
+   "kind": "amenity/cafe",
+   "name": "Dimitri's Coffee",
+   "tags": {
+    "name": "Dimitri's Coffee",
+    "amenity": "cafe",
+    "contact:phone": "+962790707108",
+    "website": "https://dimitriscoffee.com/"
+   }
+  },
+  {
+   "id": "node/13340545251",
+   "lat": 31.956478,
+   "lon": 35.924552,
+   "kind": "shop/pet",
+   "name": "Dogtopia",
+   "tags": {
+    "name": "Dogtopia",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "node/7102002540",
+   "lat": 31.949265,
+   "lon": 35.92773,
+   "kind": "amenity/fast_food",
+   "name": "Donuts Factory",
+   "tags": {
+    "name": "Donuts Factory",
+    "amenity": "fast_food",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/9053789617",
+   "lat": 31.955769,
+   "lon": 35.926533,
+   "kind": "shop/pastry",
+   "name": "Dot Sugar",
+   "tags": {
+    "name": "Dot Sugar",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/13324705472",
+   "lat": 31.950084,
+   "lon": 35.924673,
+   "kind": "shop/gift",
+   "name": "Downtown",
+   "tags": {
+    "name": "Downtown",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/9056008217",
+   "lat": 31.955712,
+   "lon": 35.926755,
+   "kind": "shop/deli",
+   "name": "Eats by Prime",
+   "tags": {
+    "name": "Eats by Prime",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "way/515519675",
+   "lat": 31.948971,
+   "lon": 35.923893,
+   "kind": "amenity/place_of_worship",
+   "name": "Église Saint-Joseph",
+   "tags": {
+    "name": "Église Saint-Joseph",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/3748997311",
+   "lat": 31.948752,
+   "lon": 35.934354,
+   "kind": "amenity/restaurant",
+   "name": "El Cairo",
+   "tags": {
+    "name": "El Cairo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8983317765",
+   "lat": 31.954186,
+   "lon": 35.926992,
+   "kind": "office/graphic_design",
+   "name": "El Harf",
+   "tags": {
+    "name": "El Harf",
+    "office": "graphic_design",
+    "addr:street": "شارع محمد الشريقي",
+    "addr:housenumber": "4",
+    "website": "https://elharf.com/"
+   }
+  },
+  {
+   "id": "node/8765767825",
+   "lat": 31.956993,
+   "lon": 35.924966,
+   "kind": "amenity/cafe",
+   "name": "Esquires Coffee",
+   "tags": {
+    "name": "Esquires Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7107699719",
+   "lat": 31.948167,
+   "lon": 35.926077,
+   "kind": "shop/alcohol",
+   "name": "Fairouz",
+   "tags": {
+    "name": "Fairouz",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/8765786818",
+   "lat": 31.956144,
+   "lon": 35.927239,
+   "kind": "amenity/fast_food",
+   "name": "Family Pizza",
+   "tags": {
+    "name": "Family Pizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5558552423",
+   "lat": 31.951821,
+   "lon": 35.932955,
+   "kind": "tourism/hotel",
+   "name": "Farah Hotel",
+   "tags": {
+    "name": "Farah Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/6372877185",
+   "lat": 31.949001,
+   "lon": 35.928047,
+   "kind": "amenity/restaurant",
+   "name": "Fatatri",
+   "tags": {
+    "name": "Fatatri",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8765787017",
+   "lat": 31.956072,
+   "lon": 35.927477,
+   "kind": "amenity/pharmacy",
+   "name": "Fattaleh",
+   "tags": {
+    "name": "Fattaleh",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/7119740391",
+   "lat": 31.950392,
+   "lon": 35.923889,
+   "kind": "amenity/fast_food",
+   "name": "Firefly Burger",
+   "tags": {
+    "name": "Firefly Burger",
+    "amenity": "fast_food",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/8765767824",
+   "lat": 31.956969,
+   "lon": 35.925038,
+   "kind": "shop/pet",
+   "name": "First Pet",
+   "tags": {
+    "name": "First Pet",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "node/2522315951",
+   "lat": 31.955426,
+   "lon": 35.928051,
+   "kind": "shop/gift",
+   "name": "Fitness Gym",
+   "tags": {
+    "name": "Fitness Gym",
+    "shop": "gift",
+    "leisure": "fitness_centre",
+    "addr:street": "Paris Square",
+    "addr:housenumber": "14"
+   }
+  },
+  {
+   "id": "node/13340545249",
+   "lat": 31.956426,
+   "lon": 35.924187,
+   "kind": "shop/convenience",
+   "name": "Food City Grab And Go",
+   "tags": {
+    "name": "Food City Grab And Go",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/8935841917",
+   "lat": 31.956666,
+   "lon": 35.925936,
+   "kind": "amenity/cafe",
+   "name": "Forma",
+   "tags": {
+    "name": "Forma",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13275535901",
+   "lat": 31.956293,
+   "lon": 35.926811,
+   "kind": "amenity/ice_cream",
+   "name": "Four Winters",
+   "tags": {
+    "name": "Four Winters",
+    "amenity": "ice_cream",
+    "addr:street": "Al-Ba'ouniyah Street",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/4552534405",
+   "lat": 31.955861,
+   "lon": 35.927137,
+   "kind": "amenity/community_centre",
+   "name": "French Institute",
+   "tags": {
+    "name": "French Institute",
+    "amenity": "community_centre",
+    "addr:street": "شارع كلية الشريعة",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/13340545223",
+   "lat": 31.955957,
+   "lon": 35.925874,
+   "kind": "amenity/cafe",
+   "name": "Full Moon Bubble Tea",
+   "tags": {
+    "name": "Full Moon Bubble Tea",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9064080422",
+   "lat": 31.956419,
+   "lon": 35.924292,
+   "kind": "tourism/gallery",
+   "name": "Gallery Hodroj",
+   "tags": {
+    "name": "Gallery Hodroj",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/9073355000",
+   "lat": 31.950252,
+   "lon": 35.922672,
+   "kind": "amenity/cafe",
+   "name": "Geisha Coffee",
+   "tags": {
+    "name": "Geisha Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13275502301",
+   "lat": 31.955634,
+   "lon": 35.927487,
+   "kind": "shop/mobile_phone",
+   "name": "George Mobile",
+   "tags": {
+    "name": "George Mobile",
+    "shop": "mobile_phone",
+    "addr:street": "Kulliyat Al-Shariʻah Street",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/3536392912",
+   "lat": 31.948978,
+   "lon": 35.928335,
+   "kind": "amenity/ice_cream",
+   "name": "Gérard",
+   "tags": {
+    "name": "Gérard",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/8765786717",
+   "lat": 31.956157,
+   "lon": 35.925117,
+   "kind": "amenity/ice_cream",
+   "name": "Gerard Ice Cream",
+   "tags": {
+    "name": "Gerard Ice Cream",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/9056008317",
+   "lat": 31.955695,
+   "lon": 35.92719,
+   "kind": "amenity/fast_food",
+   "name": "Go Mashawi",
+   "tags": {
+    "name": "Go Mashawi",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12691611701",
+   "lat": 31.952274,
+   "lon": 35.931304,
+   "kind": "shop/supermarket",
+   "name": "Great Place for Nuts",
+   "tags": {
+    "name": "Great Place for Nuts",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5681902821",
+   "lat": 31.952628,
+   "lon": 35.932384,
+   "kind": "shop/confectionery",
+   "name": "Habiba",
+   "tags": {
+    "name": "Habiba",
+    "shop": "confectionery",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/1128146424",
+   "lat": 31.951994,
+   "lon": 35.933433,
+   "kind": "shop/confectionery",
+   "name": "Habibah",
+   "tags": {
+    "name": "Habibah",
+    "shop": "confectionery",
+    "addr:street": "شارع الملك غازي",
+    "addr:city": "Amman",
+    "website": "https://habibahsweets.com/en/"
+   }
+  },
+  {
+   "id": "way/1225890995",
+   "lat": 31.948497,
+   "lon": 35.929983,
+   "kind": "leisure/park",
+   "name": "happiness",
+   "tags": {
+    "name": "happiness",
+    "leisure": "park",
+    "addr:street": "شارع رفاعة الطهطاوي",
+    "addr:housenumber": "1234",
+    "addr:postcode": "11118",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/7089728220",
+   "lat": 31.953301,
+   "lon": 35.941976,
+   "kind": "tourism/hostel",
+   "name": "Haroon Hotel",
+   "tags": {
+    "name": "Haroon Hotel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/3350042793",
+   "lat": 31.954136,
+   "lon": 35.93208,
+   "kind": "tourism/guest_house",
+   "name": "Hawa Guest house",
+   "tags": {
+    "name": "Hawa Guest house",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/7126110473",
+   "lat": 31.948059,
+   "lon": 35.922712,
+   "kind": "amenity/restaurant",
+   "name": "Hekayet Amman",
+   "tags": {
+    "name": "Hekayet Amman",
+    "amenity": "restaurant",
+    "addr:street": "شارع عمر بن الخطاب",
+    "addr:housenumber": "141"
+   }
+  },
+  {
+   "id": "node/3566684297",
+   "lat": 31.949759,
+   "lon": 35.931086,
+   "kind": "tourism/hotel",
+   "name": "Heritage House",
+   "tags": {
+    "name": "Heritage House",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9404459117",
+   "lat": 31.947984,
+   "lon": 35.927367,
+   "kind": "amenity/fast_food",
+   "name": "Hombre",
+   "tags": {
+    "name": "Hombre",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7684956313",
+   "lat": 31.951563,
+   "lon": 35.933191,
+   "kind": "tourism/hotel",
+   "name": "Hotel Hawa Amman",
+   "tags": {
+    "name": "Hotel Hawa Amman",
+    "tourism": "hotel",
+    "addr:street": "شارع الملك فيصل"
+   }
+  },
+  {
+   "id": "node/10875971085",
+   "lat": 31.95202,
+   "lon": 35.928865,
+   "kind": "tourism/hotel",
+   "name": "Hotel Philosophy",
+   "tags": {
+    "name": "Hotel Philosophy",
+    "tourism": "hotel",
+    "contact:website": "https://www.hotel-philosophy.com/"
+   }
+  },
+  {
+   "id": "node/1525347721",
+   "lat": 31.953712,
+   "lon": 35.931739,
+   "kind": "amenity/bank",
+   "name": "Housing Bank for Trade and Finance",
+   "tags": {
+    "name": "Housing Bank for Trade and Finance",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9053789717",
+   "lat": 31.955954,
+   "lon": 35.926477,
+   "kind": "shop/mobile_phone",
+   "name": "Ibrahim X2",
+   "tags": {
+    "name": "Ibrahim X2",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/9073759717",
+   "lat": 31.955893,
+   "lon": 35.925903,
+   "kind": "amenity/fast_food",
+   "name": "Inn Burger",
+   "tags": {
+    "name": "Inn Burger",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7108967998",
+   "lat": 31.947686,
+   "lon": 35.932019,
+   "kind": "craft/handicraft",
+   "name": "Irada Shop",
+   "tags": {
+    "name": "Irada Shop",
+    "craft": "handicraft",
+    "addr:housenumber": "38"
+   }
+  },
+  {
+   "id": "node/13275535801",
+   "lat": 31.956334,
+   "lon": 35.926675,
+   "kind": "amenity/restaurant",
+   "name": "Istikane Sofa w Foron",
+   "tags": {
+    "name": "Istikane Sofa w Foron",
+    "amenity": "restaurant",
+    "addr:street": "Al-Ba'ouniyah Street",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/1525347752",
+   "lat": 31.952193,
+   "lon": 35.930866,
+   "kind": "shop/books",
+   "name": "Istiklal Library Co.",
+   "tags": {
+    "name": "Istiklal Library Co.",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/235555162",
+   "lat": 31.954257,
+   "lon": 35.926637,
+   "kind": "office/diplomatic",
+   "name": "Italian Embassy",
+   "tags": {
+    "name": "Italian Embassy",
+    "office": "diplomatic",
+    "addr:street": "Hafteth Ibrahim Street",
+    "addr:housenumber": "5",
+    "addr:city": "Amman",
+    "website": "https://ambamman.esteri.it"
+   }
+  },
+  {
+   "id": "node/4382999297",
+   "lat": 31.949598,
+   "lon": 35.931062,
+   "kind": "tourism/hotel",
+   "name": "Jabal Amman Hotel",
+   "tags": {
+    "name": "Jabal Amman Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع طاهر الجقة",
+    "addr:housenumber": "2",
+    "addr:city": "Amman",
+    "website": "https://www.booking.com/hotel/jo/heritage-residence.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/4253065197",
+   "lat": 31.949269,
+   "lon": 35.927511,
+   "kind": "tourism/information",
+   "name": "Jabal Amman Residents Association",
+   "tags": {
+    "name": "Jabal Amman Residents Association",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/3734429208",
+   "lat": 31.952708,
+   "lon": 35.931942,
+   "kind": "amenity/cafe",
+   "name": "Jadal",
+   "tags": {
+    "name": "Jadal",
+    "amenity": "cafe",
+    "addr:street": "درج الكلحة",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/13275535701",
+   "lat": 31.956363,
+   "lon": 35.926128,
+   "kind": "shop/books",
+   "name": "Jadal Bookshop",
+   "tags": {
+    "name": "Jadal Bookshop",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/7119254497",
+   "lat": 31.955533,
+   "lon": 35.93064,
+   "kind": "amenity/restaurant",
+   "name": "Jadayel Hawa",
+   "tags": {
+    "name": "Jadayel Hawa",
+    "amenity": "restaurant",
+    "addr:street": "شارع نمر العدوان",
+    "addr:housenumber": "25"
+   }
+  },
+  {
+   "id": "node/2417964228",
+   "lat": 31.952265,
+   "lon": 35.930743,
+   "kind": "amenity/restaurant",
+   "name": "Jafra",
+   "tags": {
+    "name": "Jafra",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7206750377",
+   "lat": 31.951722,
+   "lon": 35.936672,
+   "kind": "tourism/hotel",
+   "name": "jawal hotel",
+   "tags": {
+    "name": "jawal hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8875359417",
+   "lat": 31.956842,
+   "lon": 35.925542,
+   "kind": "shop/pet",
+   "name": "Jo Pet Zone",
+   "tags": {
+    "name": "Jo Pet Zone",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "way/609348926",
+   "lat": 31.952361,
+   "lon": 35.926569,
+   "kind": "amenity/fuel",
+   "name": "Jo Petrol",
+   "tags": {
+    "name": "Jo Petrol",
+    "amenity": "fuel",
+    "addr:street": "شارع الأمير محمد"
+   }
+  },
+  {
+   "id": "node/1525347730",
+   "lat": 31.952321,
+   "lon": 35.931149,
+   "kind": "amenity/post_office",
+   "name": "Jo Post",
+   "tags": {
+    "name": "Jo Post",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/9050194506",
+   "lat": 31.956161,
+   "lon": 35.925765,
+   "kind": "amenity/post_office",
+   "name": "Jo Post",
+   "tags": {
+    "name": "Jo Post",
+    "amenity": "post_office",
+    "website": "https://jordanpost.com.jo"
+   }
+  },
+  {
+   "id": "node/3266781397",
+   "lat": 31.95175,
+   "lon": 35.932344,
+   "kind": "amenity/bar",
+   "name": "Jordan Bar",
+   "tags": {
+    "name": "Jordan Bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7119205011",
+   "lat": 31.953766,
+   "lon": 35.932055,
+   "kind": "amenity/bank",
+   "name": "Jordan Commercial Bank",
+   "tags": {
+    "name": "Jordan Commercial Bank",
+    "amenity": "bank",
+    "addr:housenumber": "24"
+   }
+  },
+  {
+   "id": "way/232959122",
+   "lat": 31.955762,
+   "lon": 35.924997,
+   "kind": "amenity/restaurant",
+   "name": "Jordan Heritage",
+   "tags": {
+    "name": "Jordan Heritage",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7119225267",
+   "lat": 31.953747,
+   "lon": 35.931755,
+   "kind": "amenity/bank",
+   "name": "Jordan Islamic Bank",
+   "tags": {
+    "name": "Jordan Islamic Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12690559301",
+   "lat": 31.949037,
+   "lon": 35.935706,
+   "kind": "amenity/bank",
+   "name": "Jordan Kuwait Bank",
+   "tags": {
+    "name": "Jordan Kuwait Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3748992249",
+   "lat": 31.95601,
+   "lon": 35.931374,
+   "kind": "tourism/guest_house",
+   "name": "Jordan River Hostel",
+   "tags": {
+    "name": "Jordan River Hostel",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "way/633909925",
+   "lat": 31.948386,
+   "lon": 35.927185,
+   "kind": "leisure/fitness_centre",
+   "name": "Jordan Taekwondo Federation",
+   "tags": {
+    "name": "Jordan Taekwondo Federation",
+    "leisure": "fitness_centre",
+    "addr:street": "Waliy Al-Din Yakan Street",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "node/13290525694",
+   "lat": 31.955896,
+   "lon": 35.926795,
+   "kind": "amenity/restaurant",
+   "name": "Joz Hind",
+   "tags": {
+    "name": "Joz Hind",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th,Su 11:30-15:30",
+    "phone": "+962 7 7649 5883"
+   }
+  },
+  {
+   "id": "node/8765786817",
+   "lat": 31.95627,
+   "lon": 35.926929,
+   "kind": "amenity/cafe",
+   "name": "Jungle Fever",
+   "tags": {
+    "name": "Jungle Fever",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6443241485",
+   "lat": 31.956516,
+   "lon": 35.923945,
+   "kind": "amenity/cafe",
+   "name": "Kan",
+   "tags": {
+    "name": "Kan",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2413638750",
+   "lat": 31.95613,
+   "lon": 35.92768,
+   "kind": "amenity/cafe",
+   "name": "Kepi",
+   "tags": {
+    "name": "Kepi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2412814706",
+   "lat": 31.955838,
+   "lon": 35.926144,
+   "kind": "amenity/restaurant",
+   "name": "Khal Restaurant",
+   "tags": {
+    "name": "Khal Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14444838760",
+   "lat": 31.955476,
+   "lon": 35.931583,
+   "kind": "tourism/museum",
+   "name": "King al Hussein Cultural Center",
+   "tags": {
+    "name": "King al Hussein Cultural Center",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/7125899539",
+   "lat": 31.95143,
+   "lon": 35.926224,
+   "kind": "amenity/restaurant",
+   "name": "Konya",
+   "tags": {
+    "name": "Konya",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9051072417",
+   "lat": 31.956094,
+   "lon": 35.925303,
+   "kind": "amenity/cafe",
+   "name": "Korba",
+   "tags": {
+    "name": "Korba",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13324481204",
+   "lat": 31.949839,
+   "lon": 35.924473,
+   "kind": "amenity/cafe",
+   "name": "Kunafa Nabulsia",
+   "tags": {
+    "name": "Kunafa Nabulsia",
+    "amenity": "cafe",
+    "phone": "+962 7 9213 1107"
+   }
+  },
+  {
+   "id": "node/9053790217",
+   "lat": 31.955841,
+   "lon": 35.92622,
+   "kind": "shop/travel_agency",
+   "name": "Lameece",
+   "tags": {
+    "name": "Lameece",
+    "shop": "travel_agency",
+    "phone": "+962 64657569"
+   }
+  },
+  {
+   "id": "node/13371963021",
+   "lat": 31.955293,
+   "lon": 35.927487,
+   "kind": "office/lawyer",
+   "name": "Lawyer Bashar Okasha",
+   "tags": {
+    "name": "Lawyer Bashar Okasha",
+    "office": "lawyer",
+    "website": "https://www.okashalaw.com"
+   }
+  },
+  {
+   "id": "way/1354865731",
+   "lat": 31.949872,
+   "lon": 35.921816,
+   "kind": "leisure/park",
+   "name": "le cafe cosi",
+   "tags": {
+    "name": "le cafe cosi",
+    "leisure": "park",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/4833568692",
+   "lat": 31.95653,
+   "lon": 35.927844,
+   "kind": "shop/alcohol",
+   "name": "Le sang",
+   "tags": {
+    "name": "Le sang",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/9836024280",
+   "lat": 31.956277,
+   "lon": 35.928454,
+   "kind": "tourism/hotel",
+   "name": "Liv Weibdeh Hotel Suites",
+   "tags": {
+    "name": "Liv Weibdeh Hotel Suites",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9406749689",
+   "lat": 31.949817,
+   "lon": 35.925407,
+   "kind": "amenity/cafe",
+   "name": "Locals House",
+   "tags": {
+    "name": "Locals House",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9056367217",
+   "lat": 31.956264,
+   "lon": 35.927352,
+   "kind": "amenity/restaurant",
+   "name": "Lolita",
+   "tags": {
+    "name": "Lolita",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13331931611",
+   "lat": 31.955695,
+   "lon": 35.925876,
+   "kind": "amenity/cafe",
+   "name": "London Soho",
+   "tags": {
+    "name": "London Soho",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/232959301",
+   "lat": 31.954864,
+   "lon": 35.930544,
+   "kind": "amenity/hospital",
+   "name": "Luzmilla Hospital",
+   "tags": {
+    "name": "Luzmilla Hospital",
+    "amenity": "hospital",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/8679897405",
+   "lat": 31.946829,
+   "lon": 35.92982,
+   "kind": "craft/handicraft",
+   "name": "Made Na — Wire art and decoration",
+   "tags": {
+    "name": "Made Na — Wire art and decoration",
+    "craft": "handicraft"
+   }
+  },
+  {
+   "id": "node/6174829044",
+   "lat": 31.9499,
+   "lon": 35.932398,
+   "kind": "amenity/cafe",
+   "name": "MAGENTA COFFEE AND ART HOUSE",
+   "tags": {
+    "name": "MAGENTA COFFEE AND ART HOUSE",
+    "amenity": "cafe",
+    "addr:street": "شارع عثمان بن عفان",
+    "addr:postcode": "00962",
+    "addr:city": "Amman",
+    "opening_hours": "Mo-Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/13340545229",
+   "lat": 31.955996,
+   "lon": 35.925266,
+   "kind": "shop/convenience",
+   "name": "Maha",
+   "tags": {
+    "name": "Maha",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/3734453402",
+   "lat": 31.95346,
+   "lon": 35.928808,
+   "kind": "shop/art",
+   "name": "Makan Art Space",
+   "tags": {
+    "name": "Makan Art Space",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/9175860762",
+   "lat": 31.960266,
+   "lon": 35.930963,
+   "kind": "amenity/fuel",
+   "name": "Manaseer",
+   "tags": {
+    "name": "Manaseer",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/9065818317",
+   "lat": 31.952336,
+   "lon": 35.926365,
+   "kind": "amenity/fuel",
+   "name": "Manaseer Express",
+   "tags": {
+    "name": "Manaseer Express",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/9050194507",
+   "lat": 31.956391,
+   "lon": 35.924909,
+   "kind": "amenity/fast_food",
+   "name": "Marley's",
+   "tags": {
+    "name": "Marley's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9063894917",
+   "lat": 31.955805,
+   "lon": 35.926184,
+   "kind": "office/lawyer",
+   "name": "Marwan Al Hussein & Sons",
+   "tags": {
+    "name": "Marwan Al Hussein & Sons",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/13340545242",
+   "lat": 31.956506,
+   "lon": 35.924504,
+   "kind": "shop/art",
+   "name": "Mayyasa Art",
+   "tags": {
+    "name": "Mayyasa Art",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/7034548085",
+   "lat": 31.956336,
+   "lon": 35.926678,
+   "kind": "amenity/restaurant",
+   "name": "Mille Rosse",
+   "tags": {
+    "name": "Mille Rosse",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13275535702",
+   "lat": 31.956543,
+   "lon": 35.926656,
+   "kind": "shop/clothes",
+   "name": "Milleem",
+   "tags": {
+    "name": "Milleem",
+    "shop": "clothes",
+    "addr:street": "Al-Ba'ouniyah Street",
+    "addr:housenumber": "10",
+    "phone": "+962792776950"
+   }
+  },
+  {
+   "id": "node/7133185474",
+   "lat": 31.955429,
+   "lon": 35.926082,
+   "kind": "amenity/ministry",
+   "name": "Ministry of Health",
+   "tags": {
+    "name": "Ministry of Health",
+    "amenity": "ministry",
+    "office": "government",
+    "addr:street": "شارع صفي الدين الحلي",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/13333963330",
+   "lat": 31.955737,
+   "lon": 35.928337,
+   "kind": "shop/perfumery",
+   "name": "Miracle Perfume",
+   "tags": {
+    "name": "Miracle Perfume",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "node/3536397194",
+   "lat": 31.949209,
+   "lon": 35.928892,
+   "kind": "shop/gift",
+   "name": "Mlabbas",
+   "tags": {
+    "name": "Mlabbas",
+    "shop": "gift",
+    "addr:street": "شارع الرينبو",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "way/689982720",
+   "lat": 31.952414,
+   "lon": 35.926375,
+   "kind": "amenity/fuel",
+   "name": "Mobil",
+   "tags": {
+    "name": "Mobil",
+    "amenity": "fuel",
+    "addr:street": "شارع الأمير محمد"
+   }
+  },
+  {
+   "id": "way/509603245",
+   "lat": 31.948703,
+   "lon": 35.931694,
+   "kind": "amenity/cafe",
+   "name": "Montage Cafe",
+   "tags": {
+    "name": "Montage Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7128562799",
+   "lat": 31.951392,
+   "lon": 35.929992,
+   "kind": "tourism/gallery",
+   "name": "Nabad",
+   "tags": {
+    "name": "Nabad",
+    "tourism": "gallery",
+    "addr:street": "شارع عثمان بن عفان",
+    "addr:housenumber": "46"
+   }
+  },
+  {
+   "id": "node/13340545276",
+   "lat": 31.95635,
+   "lon": 35.924523,
+   "kind": "shop/beauty",
+   "name": "Nail Gossip",
+   "tags": {
+    "name": "Nail Gossip",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/8874868418",
+   "lat": 31.956342,
+   "lon": 35.924455,
+   "kind": "shop/beauty",
+   "name": "Nail Gossip",
+   "tags": {
+    "name": "Nail Gossip",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/9074160217",
+   "lat": 31.954117,
+   "lon": 35.929476,
+   "kind": "amenity/restaurant",
+   "name": "Najla's Kitchen",
+   "tags": {
+    "name": "Najla's Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3663445862",
+   "lat": 31.955374,
+   "lon": 35.927706,
+   "kind": "shop/health_food",
+   "name": "Namliyeh",
+   "tags": {
+    "name": "Namliyeh",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "node/3734429207",
+   "lat": 31.953283,
+   "lon": 35.930954,
+   "kind": "amenity/cafe",
+   "name": "Naqsh",
+   "tags": {
+    "name": "Naqsh",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5962129286",
+   "lat": 31.950067,
+   "lon": 35.924757,
+   "kind": "amenity/cafe",
+   "name": "Nara Cafe",
+   "tags": {
+    "name": "Nara Cafe",
+    "amenity": "cafe",
+    "addr:street": "شارع الرينبو"
+   }
+  },
+  {
+   "id": "node/13275535703",
+   "lat": 31.956417,
+   "lon": 35.926991,
+   "kind": "amenity/cafe",
+   "name": "Nest Specialty Coffee",
+   "tags": {
+    "name": "Nest Specialty Coffee",
+    "amenity": "cafe",
+    "addr:street": "Al-Ba'ouniyah Street",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/6078253285",
+   "lat": 31.952661,
+   "lon": 35.929295,
+   "kind": "shop/alcohol",
+   "name": "Nimri Brothers",
+   "tags": {
+    "name": "Nimri Brothers",
+    "shop": "alcohol",
+    "addr:street": "Prince Muhammad Street",
+    "addr:housenumber": "62"
+   }
+  },
+  {
+   "id": "node/6221573387",
+   "lat": 31.956188,
+   "lon": 35.931201,
+   "kind": "tourism/guest_house",
+   "name": "Nobel Hotel",
+   "tags": {
+    "name": "Nobel Hotel",
+    "tourism": "guest_house",
+    "addr:street": "King Al-Hussein Street",
+    "addr:housenumber": "51",
+    "website": "https://www.booking.com/hotel/jo/nobel.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/5213771121",
+   "lat": 31.949602,
+   "lon": 35.929396,
+   "kind": "amenity/community_centre",
+   "name": "NOFA",
+   "tags": {
+    "name": "NOFA",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/5966469926",
+   "lat": 31.951286,
+   "lon": 35.926059,
+   "kind": "tourism/hotel",
+   "name": "Nomads",
+   "tags": {
+    "name": "Nomads",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/608094629",
+   "lat": 31.952333,
+   "lon": 35.939893,
+   "kind": "amenity/theatre",
+   "name": "Odeon",
+   "tags": {
+    "name": "Odeon",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/4503624789",
+   "lat": 31.946774,
+   "lon": 35.931166,
+   "kind": "shop/gift",
+   "name": "Ola's Garden",
+   "tags": {
+    "name": "Ola's Garden",
+    "shop": "gift",
+    "addr:street": "Khirfan st. 60"
+   }
+  },
+  {
+   "id": "node/3536423312",
+   "lat": 31.949008,
+   "lon": 35.931664,
+   "kind": "amenity/cafe",
+   "name": "Old View Café",
+   "tags": {
+    "name": "Old View Café",
+    "amenity": "cafe",
+    "addr:street": "شارع عمر بن الخطاب",
+    "addr:city": "عمان"
+   }
+  },
+  {
+   "id": "node/3257711404",
+   "lat": 31.95702,
+   "lon": 35.925972,
+   "kind": "amenity/restaurant",
+   "name": "Oliva",
+   "tags": {
+    "name": "Oliva",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3951667971",
+   "lat": 31.956896,
+   "lon": 35.925082,
+   "kind": "shop/supermarket",
+   "name": "One Way Supermarket",
+   "tags": {
+    "name": "One Way Supermarket",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/9064080419",
+   "lat": 31.955926,
+   "lon": 35.92659,
+   "kind": "shop/optician",
+   "name": "Optics Jude",
+   "tags": {
+    "name": "Optics Jude",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "way/371719867",
+   "lat": 31.952977,
+   "lon": 35.929979,
+   "kind": "shop/mobile_phone",
+   "name": "Orange",
+   "tags": {
+    "name": "Orange",
+    "shop": "mobile_phone",
+    "addr:street": "شارع الأمير محمد",
+    "addr:housenumber": "44"
+   }
+  },
+  {
+   "id": "node/3734444627",
+   "lat": 31.952895,
+   "lon": 35.930707,
+   "kind": "amenity/restaurant",
+   "name": "Ozwati",
+   "tags": {
+    "name": "Ozwati",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9668110207",
+   "lat": 31.951716,
+   "lon": 35.933671,
+   "kind": "amenity/fast_food",
+   "name": "Palestine juice 1960",
+   "tags": {
+    "name": "Palestine juice 1960",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8874868617",
+   "lat": 31.956214,
+   "lon": 35.924942,
+   "kind": "amenity/restaurant",
+   "name": "Papaya",
+   "tags": {
+    "name": "Papaya",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13333963329",
+   "lat": 31.955771,
+   "lon": 35.928322,
+   "kind": "shop/e-cigarette",
+   "name": "Paris Vape Shop",
+   "tags": {
+    "name": "Paris Vape Shop",
+    "shop": "e-cigarette"
+   }
+  },
+  {
+   "id": "node/9006928217",
+   "lat": 31.948788,
+   "lon": 35.92808,
+   "kind": "amenity/fast_food",
+   "name": "Pastificio",
+   "tags": {
+    "name": "Pastificio",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7109111198",
+   "lat": 31.950236,
+   "lon": 35.924394,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacy One",
+   "tags": {
+    "name": "Pharmacy One",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/7125900876",
+   "lat": 31.950557,
+   "lon": 35.921031,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacy World",
+   "tags": {
+    "name": "Pharmacy World",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/9331511717",
+   "lat": 31.956677,
+   "lon": 35.926307,
+   "kind": "amenity/fast_food",
+   "name": "Planet Donuts",
+   "tags": {
+    "name": "Planet Donuts",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13324705470",
+   "lat": 31.949895,
+   "lon": 35.924521,
+   "kind": "shop/e-cigarette",
+   "name": "Puff",
+   "tags": {
+    "name": "Puff",
+    "shop": "e-cigarette"
+   }
+  },
+  {
+   "id": "node/4755359582",
+   "lat": 31.949095,
+   "lon": 35.92954,
+   "kind": "amenity/bar",
+   "name": "Q Restaurant",
+   "tags": {
+    "name": "Q Restaurant",
+    "amenity": "bar",
+    "addr:street": "شارع الرينبو"
+   }
+  },
+  {
+   "id": "node/7125931405",
+   "lat": 31.951425,
+   "lon": 35.925784,
+   "kind": "amenity/restaurant",
+   "name": "Qamar Deen Restaurant",
+   "tags": {
+    "name": "Qamar Deen Restaurant",
+    "amenity": "restaurant",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "node/7109175712",
+   "lat": 31.948155,
+   "lon": 35.924993,
+   "kind": "shop/hairdresser",
+   "name": "Qasem",
+   "tags": {
+    "name": "Qasem",
+    "shop": "hairdresser",
+    "addr:street": "شارع عمر بن الخطاب",
+    "addr:housenumber": "107"
+   }
+  },
+  {
+   "id": "node/9045263718",
+   "lat": 31.955482,
+   "lon": 35.928407,
+   "kind": "amenity/fast_food",
+   "name": "QFC",
+   "tags": {
+    "name": "QFC",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8765787019",
+   "lat": 31.956164,
+   "lon": 35.927583,
+   "kind": "amenity/fast_food",
+   "name": "Quick Chicken",
+   "tags": {
+    "name": "Quick Chicken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13363420450",
+   "lat": 31.956201,
+   "lon": 35.928341,
+   "kind": "office/it",
+   "name": "RAED MEHYAR",
+   "tags": {
+    "name": "RAED MEHYAR",
+    "office": "it",
+    "addr:street": "شارع محمد علي العجلوني",
+    "addr:housenumber": "4",
+    "addr:postcode": "11190",
+    "addr:city": "Amman",
+    "opening_hours": "09:00-21:00",
+    "phone": "+962790130270",
+    "website": "https://www.raedmehyar.com"
+   }
+  },
+  {
+   "id": "node/7109153200",
+   "lat": 31.949227,
+   "lon": 35.927008,
+   "kind": "amenity/pharmacy",
+   "name": "Rahmeh Pharmacy",
+   "tags": {
+    "name": "Rahmeh Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/13324705474",
+   "lat": 31.950119,
+   "lon": 35.92453,
+   "kind": "shop/alcohol",
+   "name": "Rainbow Liqour Store",
+   "tags": {
+    "name": "Rainbow Liqour Store",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/7108468353",
+   "lat": 31.949729,
+   "lon": 35.924604,
+   "kind": "amenity/cinema",
+   "name": "Rainbow Theater",
+   "tags": {
+    "name": "Rainbow Theater",
+    "amenity": "cinema",
+    "website": "https://www.therainbowtheater.com"
+   }
+  },
+  {
+   "id": "node/2417964227",
+   "lat": 31.956195,
+   "lon": 35.927497,
+   "kind": "amenity/cafe",
+   "name": "Rakwet Arab",
+   "tags": {
+    "name": "Rakwet Arab",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/8765786918",
+   "lat": 31.957151,
+   "lon": 35.924949,
+   "kind": "shop/florist",
+   "name": "Rand Flowers",
+   "tags": {
+    "name": "Rand Flowers",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/6187377888",
+   "lat": 31.956523,
+   "lon": 35.926178,
+   "kind": "amenity/fast_food",
+   "name": "Rass Beirut",
+   "tags": {
+    "name": "Rass Beirut",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11482963916",
+   "lat": 31.950209,
+   "lon": 35.926685,
+   "kind": "amenity/bar",
+   "name": "Rayz Restaurant and Bar",
+   "tags": {
+    "name": "Rayz Restaurant and Bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7114624370",
+   "lat": 31.950133,
+   "lon": 35.926769,
+   "kind": "amenity/bar",
+   "name": "Rayz Restaurant and Bar",
+   "tags": {
+    "name": "Rayz Restaurant and Bar",
+    "amenity": "bar",
+    "addr:street": "Shukri Sha'asha'a St",
+    "addr:housenumber": "8",
+    "addr:postcode": "11118",
+    "addr:city": "Amman"
+   }
+  },
+  {
+   "id": "node/13331931612",
+   "lat": 31.955237,
+   "lon": 35.924019,
+   "kind": "shop/chemist",
+   "name": "Remedy's Pharmacy",
+   "tags": {
+    "name": "Remedy's Pharmacy",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/4671703314",
+   "lat": 31.95598,
+   "lon": 35.926652,
+   "kind": "amenity/restaurant",
+   "name": "restaurant institut",
+   "tags": {
+    "name": "restaurant institut",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9053680317",
+   "lat": 31.955077,
+   "lon": 35.924436,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant of Mercy",
+   "tags": {
+    "name": "Restaurant of Mercy",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13324705473",
+   "lat": 31.9501,
+   "lon": 35.924604,
+   "kind": "shop/gift",
+   "name": "Rihan Center",
+   "tags": {
+    "name": "Rihan Center",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/9053790117",
+   "lat": 31.955963,
+   "lon": 35.926433,
+   "kind": "amenity/restaurant",
+   "name": "Roe",
+   "tags": {
+    "name": "Roe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/959114351",
+   "lat": 31.956692,
+   "lon": 35.923832,
+   "kind": "amenity/fast_food",
+   "name": "Rolling Pin",
+   "tags": {
+    "name": "Rolling Pin",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/608094627",
+   "lat": 31.951616,
+   "lon": 35.939321,
+   "kind": "amenity/theatre",
+   "name": "Roman Theatre",
+   "tags": {
+    "name": "Roman Theatre",
+    "amenity": "theatre",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/13333963328",
+   "lat": 31.955825,
+   "lon": 35.928316,
+   "kind": "amenity/cafe",
+   "name": "Ronza Coffee",
+   "tags": {
+    "name": "Ronza Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13340545234",
+   "lat": 31.956464,
+   "lon": 35.924617,
+   "kind": "craft/photographer",
+   "name": "Roxy",
+   "tags": {
+    "name": "Roxy",
+    "craft": "photographer"
+   }
+  },
+  {
+   "id": "node/3257711402",
+   "lat": 31.956145,
+   "lon": 35.925826,
+   "kind": "amenity/cafe",
+   "name": "Rumi Cafe",
+   "tags": {
+    "name": "Rumi Cafe",
+    "amenity": "cafe",
+    "website": "https://www.facebook.com/rumicafejo"
+   }
+  },
+  {
+   "id": "node/13340545226",
+   "lat": 31.956204,
+   "lon": 35.925625,
+   "kind": "shop/deli",
+   "name": "Rumi Deli",
+   "tags": {
+    "name": "Rumi Deli",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/7101930008",
+   "lat": 31.949088,
+   "lon": 35.927618,
+   "kind": "shop/houseware",
+   "name": "Sadek Home",
+   "tags": {
+    "name": "Sadek Home",
+    "shop": "houseware",
+    "addr:street": "Rainbow Street"
+   }
+  },
+  {
+   "id": "node/9053790018",
+   "lat": 31.955976,
+   "lon": 35.92639,
+   "kind": "shop/jewelry",
+   "name": "Samer Al-Bizeh Jewelry",
+   "tags": {
+    "name": "Samer Al-Bizeh Jewelry",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/13333963331",
+   "lat": 31.955679,
+   "lon": 35.928364,
+   "kind": "shop/florist",
+   "name": "Sandra Flowers & More",
+   "tags": {
+    "name": "Sandra Flowers & More",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/11179116737",
+   "lat": 31.946735,
+   "lon": 35.933564,
+   "kind": "tourism/hotel",
+   "name": "Sandra hotel",
+   "tags": {
+    "name": "Sandra hotel",
+    "tourism": "hotel",
+    "addr:housenumber": "52",
+    "website": "https://www.booking.com/hotel/jo/sandra-amman1.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/8750831118",
+   "lat": 31.956897,
+   "lon": 35.925765,
+   "kind": "amenity/fast_food",
+   "name": "Sandrich",
+   "tags": {
+    "name": "Sandrich",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6205513885",
+   "lat": 31.952048,
+   "lon": 35.931816,
+   "kind": "amenity/restaurant",
+   "name": "Sara",
+   "tags": {
+    "name": "Sara",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6723097286",
+   "lat": 31.951381,
+   "lon": 35.934536,
+   "kind": "tourism/attraction",
+   "name": "Scale colorate",
+   "tags": {
+    "name": "Scale colorate",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/9064080421",
+   "lat": 31.95618,
+   "lon": 35.924957,
+   "kind": "shop/clothes",
+   "name": "Second Base",
+   "tags": {
+    "name": "Second Base",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5760149766",
+   "lat": 31.949779,
+   "lon": 35.931134,
+   "kind": "amenity/bar",
+   "name": "Sekrab",
+   "tags": {
+    "name": "Sekrab",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/9070255112",
+   "lat": 31.952427,
+   "lon": 35.929383,
+   "kind": "amenity/cafe",
+   "name": "Shababeek Albalad Cafe",
+   "tags": {
+    "name": "Shababeek Albalad Cafe",
+    "amenity": "cafe",
+    "addr:street": "Prince Muhammad / Stairway 1",
+    "addr:postcode": "11110",
+    "addr:city": "Amman",
+    "phone": "00962770622244",
+    "website": "https://www.facebook.com/Shababeek-Albalad-Cafe-%D9%85%D9%82%D9%87%D9%89-%D8%B4%D8%A8%D8%A7%D8%A8%D9%8A%D9%83-%D8%A7%D9%84%D8%A8%D9%84%D8%AF-112659777744232"
+   }
+  },
+  {
+   "id": "node/3328076970",
+   "lat": 31.950603,
+   "lon": 35.92734,
+   "kind": "amenity/cafe",
+   "name": "Shams el Balad",
+   "tags": {
+    "name": "Shams el Balad",
+    "amenity": "cafe",
+    "addr:street": "شارع معاذ بن جبل",
+    "addr:housenumber": "69",
+    "addr:postcode": "11181",
+    "addr:city": "Amman",
+    "opening_hours": "10:00-24:00",
+    "phone": "+96264651150",
+    "website": "https://www.shamselbalad.com/"
+   }
+  },
+  {
+   "id": "node/8998340717",
+   "lat": 31.95542,
+   "lon": 35.927992,
+   "kind": "amenity/fast_food",
+   "name": "Shawarma Yabroud",
+   "tags": {
+    "name": "Shawarma Yabroud",
+    "amenity": "fast_food",
+    "phone": "+962793019193",
+    "website": "https://www.instagram.com/yabroud.shawarma/?hl=en"
+   }
+  },
+  {
+   "id": "node/8874856818",
+   "lat": 31.956528,
+   "lon": 35.926148,
+   "kind": "amenity/fast_food",
+   "name": "Shawerma 3a Saj",
+   "tags": {
+    "name": "Shawerma 3a Saj",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7104557881",
+   "lat": 31.948804,
+   "lon": 35.928078,
+   "kind": "amenity/fast_food",
+   "name": "Shi Shawerma",
+   "tags": {
+    "name": "Shi Shawerma",
+    "amenity": "fast_food",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/7104555590",
+   "lat": 31.948855,
+   "lon": 35.928092,
+   "kind": "amenity/fast_food",
+   "name": "Shuffle Waffle",
+   "tags": {
+    "name": "Shuffle Waffle",
+    "amenity": "fast_food",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/4833568693",
+   "lat": 31.948183,
+   "lon": 35.927317,
+   "kind": "amenity/restaurant",
+   "name": "Siesta Restopub",
+   "tags": {
+    "name": "Siesta Restopub",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13340545224",
+   "lat": 31.955977,
+   "lon": 35.925858,
+   "kind": "amenity/cafe",
+   "name": "Soho Cafe & Restaurant",
+   "tags": {
+    "name": "Soho Cafe & Restaurant",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13331931610",
+   "lat": 31.955681,
+   "lon": 35.925711,
+   "kind": "tourism/hotel",
+   "name": "Soho Midtown Hotel",
+   "tags": {
+    "name": "Soho Midtown Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8993383318",
+   "lat": 31.95646,
+   "lon": 35.926346,
+   "kind": "amenity/coworking_space",
+   "name": "Sokoon",
+   "tags": {
+    "name": "Sokoon",
+    "amenity": "coworking_space"
+   }
+  },
+  {
+   "id": "node/5871292843",
+   "lat": 31.949389,
+   "lon": 35.930321,
+   "kind": "amenity/marketplace",
+   "name": "Souk Jara",
+   "tags": {
+    "name": "Souk Jara",
+    "amenity": "marketplace",
+    "opening_hours": "Fr 10:00-22:00",
+    "phone": "07 9787 8248",
+    "website": "http://www.facebook.com/SoukJara"
+   }
+  },
+  {
+   "id": "node/8765786917",
+   "lat": 31.956095,
+   "lon": 35.927397,
+   "kind": "shop/gift",
+   "name": "St. Tropez",
+   "tags": {
+    "name": "St. Tropez",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/2412805613",
+   "lat": 31.955491,
+   "lon": 35.927639,
+   "kind": "shop/supermarket",
+   "name": "Stop and Shop",
+   "tags": {
+    "name": "Stop and Shop",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/14339651073",
+   "lat": 31.953815,
+   "lon": 35.940591,
+   "kind": "tourism/artwork",
+   "name": "Street Art Mural",
+   "tags": {
+    "name": "Street Art Mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14339754119",
+   "lat": 31.953878,
+   "lon": 35.940306,
+   "kind": "tourism/artwork",
+   "name": "Street Art Mural",
+   "tags": {
+    "name": "Street Art Mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14339783640",
+   "lat": 31.95299,
+   "lon": 35.93768,
+   "kind": "tourism/artwork",
+   "name": "Street Art Mural",
+   "tags": {
+    "name": "Street Art Mural",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2807828757",
+   "lat": 31.949283,
+   "lon": 35.929119,
+   "kind": "amenity/restaurant",
+   "name": "Sufra",
+   "tags": {
+    "name": "Sufra",
+    "amenity": "restaurant",
+    "addr:street": "شارع الرينبو",
+    "addr:postcode": "11183",
+    "addr:city": "Amman",
+    "phone": "079 7000207",
+    "website": "https://www.romero-jordan.com/sufra.html"
+   }
+  },
+  {
+   "id": "node/9050700417",
+   "lat": 31.956352,
+   "lon": 35.92443,
+   "kind": "shop/mobile_phone",
+   "name": "Tafaul Mobile",
+   "tags": {
+    "name": "Tafaul Mobile",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/9051636922",
+   "lat": 31.954623,
+   "lon": 35.929314,
+   "kind": "shop/clothes",
+   "name": "Tania George",
+   "tags": {
+    "name": "Tania George",
+    "shop": "clothes",
+    "addr:street": "شارع محمد إقبال",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/8765767820",
+   "lat": 31.956252,
+   "lon": 35.92745,
+   "kind": "amenity/restaurant",
+   "name": "Thalati",
+   "tags": {
+    "name": "Thalati",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7109645700",
+   "lat": 31.948421,
+   "lon": 35.92968,
+   "kind": "amenity/school",
+   "name": "The Ahliyyah School for Girls",
+   "tags": {
+    "name": "The Ahliyyah School for Girls",
+    "amenity": "school",
+    "addr:street": "شارع علي رضا الركابي",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/7104506236",
+   "lat": 31.948199,
+   "lon": 35.927174,
+   "kind": "amenity/restaurant",
+   "name": "The Bake House",
+   "tags": {
+    "name": "The Bake House",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4461945204",
+   "lat": 31.952572,
+   "lon": 35.930629,
+   "kind": "tourism/hotel",
+   "name": "The Boutique Hotel Amman",
+   "tags": {
+    "name": "The Boutique Hotel Amman",
+    "tourism": "hotel",
+    "addr:postcode": "11110"
+   }
+  },
+  {
+   "id": "node/7090707426",
+   "lat": 31.952524,
+   "lon": 35.932519,
+   "kind": "tourism/hostel",
+   "name": "The Cabin Hostel",
+   "tags": {
+    "name": "The Cabin Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/6173907044",
+   "lat": 31.95385,
+   "lon": 35.934423,
+   "kind": "tourism/artwork",
+   "name": "The hand of Hercules",
+   "tags": {
+    "name": "The hand of Hercules",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2355352101",
+   "lat": 31.948798,
+   "lon": 35.931825,
+   "kind": "office/government",
+   "name": "The Royal Film Commission",
+   "tags": {
+    "name": "The Royal Film Commission",
+    "office": "government",
+    "opening_hours": "Su-Fr 09:00-17:30",
+    "website": "https://www.film.jo/"
+   }
+  },
+  {
+   "id": "way/387434399",
+   "lat": 31.95604,
+   "lon": 35.930425,
+   "kind": "tourism/hotel",
+   "name": "The Signature Hotel",
+   "tags": {
+    "name": "The Signature Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13340545274",
+   "lat": 31.956526,
+   "lon": 35.923911,
+   "kind": "shop/coffee",
+   "name": "The Veteran",
+   "tags": {
+    "name": "The Veteran",
+    "shop": "coffee"
+   }
+  },
+  {
+   "id": "node/13340545271",
+   "lat": 31.954563,
+   "lon": 35.926336,
+   "kind": "amenity/police",
+   "name": "Tourism Police",
+   "tags": {
+    "name": "Tourism Police",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "way/764415871",
+   "lat": 31.949288,
+   "lon": 35.927272,
+   "kind": "amenity/police",
+   "name": "Tourism Police Kiosk",
+   "tags": {
+    "name": "Tourism Police Kiosk",
+    "amenity": "police",
+    "addr:street": "شارع الرينبو",
+    "addr:city": "عمان",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/757058752",
+   "lat": 31.954506,
+   "lon": 35.936187,
+   "kind": "amenity/police",
+   "name": "Tourist Police",
+   "tags": {
+    "name": "Tourist Police",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/7112364268",
+   "lat": 31.950158,
+   "lon": 35.931934,
+   "kind": "shop/cosmetics",
+   "name": "Trinitae",
+   "tags": {
+    "name": "Trinitae",
+    "shop": "cosmetics",
+    "addr:housenumber": "8b",
+    "website": "https://trinitae.com/"
+   }
+  },
+  {
+   "id": "node/9063894918",
+   "lat": 31.955925,
+   "lon": 35.926904,
+   "kind": "office/architect",
+   "name": "Turath",
+   "tags": {
+    "name": "Turath",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/6427502013",
+   "lat": 31.949334,
+   "lon": 35.930014,
+   "kind": "office/ngo",
+   "name": "Turquoise Mountain",
+   "tags": {
+    "name": "Turquoise Mountain",
+    "office": "ngo"
+   }
+  }
+ ]
+}

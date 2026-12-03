@@ -1,0 +1,3683 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "guatemala-city",
+ "point": {
+  "lat": 14.64167,
+  "lon": -90.51333
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.892Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/2578683024",
+   "lat": 14.644808,
+   "lon": -90.514089,
+   "kind": "amenity/restaurant",
+   "name": "502 Pizza",
+   "tags": {
+    "name": "502 Pizza",
+    "amenity": "restaurant",
+    "addr:street": "4a Calle",
+    "addr:housenumber": "5-15",
+    "opening_hours": "We-Sa 19:00-23:00",
+    "phone": "+502 4959 9228;+502 3723 9063"
+   }
+  },
+  {
+   "id": "node/12648609316",
+   "lat": 14.64036,
+   "lon": -90.513306,
+   "kind": "amenity/bar",
+   "name": "7 Pecados",
+   "tags": {
+    "name": "7 Pecados",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/405565900",
+   "lat": 14.635945,
+   "lon": -90.506288,
+   "kind": "shop/yes",
+   "name": "Abarrotería Manhattan",
+   "tags": {
+    "name": "Abarrotería Manhattan",
+    "shop": "yes",
+    "addr:street": "13 Avenida"
+   }
+  },
+  {
+   "id": "way/652084786",
+   "lat": 14.644532,
+   "lon": -90.51724,
+   "kind": "shop/car_parts",
+   "name": "Aceitera Don Robert",
+   "tags": {
+    "name": "Aceitera Don Robert",
+    "shop": "car_parts",
+    "addr:street": "4a Calle A",
+    "addr:housenumber": "2-44 Zona 1",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "phone": "+(502) 22516297"
+   }
+  },
+  {
+   "id": "node/5248156122",
+   "lat": 14.634443,
+   "lon": -90.509184,
+   "kind": "shop/pet",
+   "name": "Acuario Happy Fish GT",
+   "tags": {
+    "name": "Acuario Happy Fish GT",
+    "shop": "pet",
+    "addr:street": "11 Avenida",
+    "addr:housenumber": "13-24"
+   }
+  },
+  {
+   "id": "node/5738525321",
+   "lat": 14.631778,
+   "lon": -90.512951,
+   "kind": "amenity/bus_station",
+   "name": "ADN Autobuses del Norte",
+   "tags": {
+    "name": "ADN Autobuses del Norte",
+    "amenity": "bus_station",
+    "addr:street": "8a Avenida",
+    "addr:housenumber": "16-41"
+   }
+  },
+  {
+   "id": "way/406498597",
+   "lat": 14.651442,
+   "lon": -90.510981,
+   "kind": "shop/motorcycle",
+   "name": "Agencia Martí Honda",
+   "tags": {
+    "name": "Agencia Martí Honda",
+    "shop": "motorcycle"
+   }
+  },
+  {
+   "id": "node/1653773644",
+   "lat": 14.631583,
+   "lon": -90.517294,
+   "kind": "amenity/fast_food",
+   "name": "Al Macarone",
+   "tags": {
+    "name": "Al Macarone",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1534590061",
+   "lat": 14.640767,
+   "lon": -90.520461,
+   "kind": "amenity/restaurant",
+   "name": "Al Macarone",
+   "tags": {
+    "name": "Al Macarone",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1562970997",
+   "lat": 14.651171,
+   "lon": -90.515853,
+   "kind": "amenity/townhall",
+   "name": "Alcaldía Auxiliar Zona 2",
+   "tags": {
+    "name": "Alcaldía Auxiliar Zona 2",
+    "amenity": "townhall",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "3-39",
+    "addr:postcode": "01002",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/13546879132",
+   "lat": 14.6387,
+   "lon": -90.511428,
+   "kind": "amenity/cafe",
+   "name": "Ambrosía",
+   "tags": {
+    "name": "Ambrosía",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6003485790",
+   "lat": 14.636889,
+   "lon": -90.511702,
+   "kind": "amenity/bar",
+   "name": "Another Side",
+   "tags": {
+    "name": "Another Side",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4977846859",
+   "lat": 14.643637,
+   "lon": -90.507777,
+   "kind": "amenity/police",
+   "name": "Antecedentes Policíacos",
+   "tags": {
+    "name": "Antecedentes Policíacos",
+    "amenity": "police",
+    "addr:street": "11 Avenida"
+   }
+  },
+  {
+   "id": "node/10811598411",
+   "lat": 14.642867,
+   "lon": -90.511307,
+   "kind": "amenity/pub",
+   "name": "Antigua Cerveza",
+   "tags": {
+    "name": "Antigua Cerveza",
+    "amenity": "pub",
+    "addr:street": "5a Calle",
+    "addr:city": "Guatemala"
+   }
+  },
+  {
+   "id": "node/13625121640",
+   "lat": 14.634742,
+   "lon": -90.515924,
+   "kind": "amenity/pharmacy",
+   "name": "Apomex",
+   "tags": {
+    "name": "Apomex",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/5468094521",
+   "lat": 14.642119,
+   "lon": -90.520534,
+   "kind": "amenity/hospital",
+   "name": "APROFAN",
+   "tags": {
+    "name": "APROFAN",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "node/3675728232",
+   "lat": 14.64192,
+   "lon": -90.51559,
+   "kind": "amenity/library",
+   "name": "Archivo General de Centro América",
+   "tags": {
+    "name": "Archivo General de Centro América",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/4534903890",
+   "lat": 14.645995,
+   "lon": -90.515109,
+   "kind": "amenity/restaurant",
+   "name": "Arin Cuan",
+   "tags": {
+    "name": "Arin Cuan",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4676447693",
+   "lat": 14.640039,
+   "lon": -90.511173,
+   "kind": "tourism/artwork",
+   "name": "Artecentro Paiz",
+   "tags": {
+    "name": "Artecentro Paiz",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13965811324",
+   "lat": 14.64089,
+   "lon": -90.516389,
+   "kind": "office/association",
+   "name": "Asociación de Mujeres Trans en Acción Guatemala",
+   "tags": {
+    "name": "Asociación de Mujeres Trans en Acción Guatemala",
+    "office": "association",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "way/444358973",
+   "lat": 14.635549,
+   "lon": -90.517178,
+   "kind": "amenity/arts_centre",
+   "name": "Asociación de Periodistas de Guatemala (APG)",
+   "tags": {
+    "name": "Asociación de Periodistas de Guatemala (APG)",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "way/404315860",
+   "lat": 14.638272,
+   "lon": -90.518607,
+   "kind": "amenity/doctors",
+   "name": "Asociación de Salud Integral",
+   "tags": {
+    "name": "Asociación de Salud Integral",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "way/405543768",
+   "lat": 14.638897,
+   "lon": -90.512759,
+   "kind": "shop/deli",
+   "name": "Astoria",
+   "tags": {
+    "name": "Astoria",
+    "shop": "deli",
+    "addr:street": "7a Avenida"
+   }
+  },
+  {
+   "id": "node/5694809921",
+   "lat": 14.643564,
+   "lon": -90.509422,
+   "kind": "office/ngo",
+   "name": "ATRAHDOM",
+   "tags": {
+    "name": "ATRAHDOM",
+    "office": "ngo",
+    "addr:street": "10a Avenida",
+    "addr:housenumber": "4-18",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+502 2253 2382",
+    "website": "https://www.atrahdom.org/"
+   }
+  },
+  {
+   "id": "way/1001238989",
+   "lat": 14.641218,
+   "lon": -90.512051,
+   "kind": "leisure/park",
+   "name": "Atrio El Sagrario",
+   "tags": {
+    "name": "Atrio El Sagrario",
+    "leisure": "park",
+    "addr:street": "8a Calle",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+502 2220 5374"
+   }
+  },
+  {
+   "id": "way/405685241",
+   "lat": 14.644886,
+   "lon": -90.513686,
+   "kind": "shop/car",
+   "name": "Auto Kcar's",
+   "tags": {
+    "name": "Auto Kcar's",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/405208219",
+   "lat": 14.645946,
+   "lon": -90.521137,
+   "kind": "shop/car_repair",
+   "name": "Auto Mecanica Soto",
+   "tags": {
+    "name": "Auto Mecanica Soto",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/12648608834",
+   "lat": 14.639435,
+   "lon": -90.507096,
+   "kind": "amenity/pharmacy",
+   "name": "Ave Fénix",
+   "tags": {
+    "name": "Ave Fénix",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/946189898",
+   "lat": 14.638406,
+   "lon": -90.515001,
+   "kind": "amenity/bank",
+   "name": "BAC Credomatic",
+   "tags": {
+    "name": "BAC Credomatic",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827828265",
+   "lat": 14.640506,
+   "lon": -90.508211,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/829528811",
+   "lat": 14.649885,
+   "lon": -90.512774,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:00",
+    "phone": "+502 2338 6565",
+    "website": "https://www.bam.com"
+   }
+  },
+  {
+   "id": "node/847058381",
+   "lat": 14.631617,
+   "lon": -90.513704,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "16-57",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:00",
+    "contact:phone": "+502 2338 6565",
+    "contact:website": "https://www.bam.com"
+   }
+  },
+  {
+   "id": "node/847060196",
+   "lat": 14.640041,
+   "lon": -90.512652,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+502 2338 6565",
+    "contact:website": "https://www.bam.com"
+   }
+  },
+  {
+   "id": "node/847067348",
+   "lat": 14.645744,
+   "lon": -90.513502,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "opening_hours": "09:00-17:00"
+   }
+  },
+  {
+   "id": "node/879222400",
+   "lat": 14.6405,
+   "lon": -90.512592,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "8-69",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:00",
+    "phone": "+502 2338 6565",
+    "website": "https://www.bam.com"
+   }
+  },
+  {
+   "id": "node/948918075",
+   "lat": 14.646311,
+   "lon": -90.515524,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "09:00-17:00"
+   }
+  },
+  {
+   "id": "node/948985884",
+   "lat": 14.64136,
+   "lon": -90.514969,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank",
+    "opening_hours": "09:00-17:00"
+   }
+  },
+  {
+   "id": "way/1244777890",
+   "lat": 14.650197,
+   "lon": -90.512551,
+   "kind": "amenity/bank",
+   "name": "Bam",
+   "tags": {
+    "name": "Bam",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827819382",
+   "lat": 14.648995,
+   "lon": -90.517133,
+   "kind": "amenity/bank",
+   "name": "Bancared",
+   "tags": {
+    "name": "Bancared",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827861882",
+   "lat": 14.637505,
+   "lon": -90.516255,
+   "kind": "amenity/bank",
+   "name": "Bancared Reformador",
+   "tags": {
+    "name": "Bancared Reformador",
+    "amenity": "bank",
+    "addr:housenumber": "12 Calle 4-17, Z. 1"
+   }
+  },
+  {
+   "id": "node/910793734",
+   "lat": 14.639893,
+   "lon": -90.512672,
+   "kind": "amenity/bank",
+   "name": "Banco de America Central",
+   "tags": {
+    "name": "Banco de America Central",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/910788713",
+   "lat": 14.638492,
+   "lon": -90.515454,
+   "kind": "amenity/bank",
+   "name": "Banco de América Central",
+   "tags": {
+    "name": "Banco de América Central",
+    "amenity": "bank",
+    "addr:street": "11 Calle",
+    "addr:housenumber": "5-16"
+   }
+  },
+  {
+   "id": "node/13170595152",
+   "lat": 14.644318,
+   "lon": -90.518598,
+   "kind": "amenity/bank",
+   "name": "Banco de Antigua",
+   "tags": {
+    "name": "Banco de Antigua",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa 09:00-12:30",
+    "contact:phone": "+502 2417 3912",
+    "contact:website": "https://www.bantigua.com.gt"
+   }
+  },
+  {
+   "id": "node/821920604",
+   "lat": 14.64012,
+   "lon": -90.510379,
+   "kind": "amenity/bank",
+   "name": "Banco de Desarrollo Banrural",
+   "tags": {
+    "name": "Banco de Desarrollo Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/821923086",
+   "lat": 14.643458,
+   "lon": -90.514816,
+   "kind": "amenity/bank",
+   "name": "Banco de Desarrollo Banrural",
+   "tags": {
+    "name": "Banco de Desarrollo Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/821924926",
+   "lat": 14.644972,
+   "lon": -90.513638,
+   "kind": "amenity/bank",
+   "name": "Banco de Desarrollo Banrural",
+   "tags": {
+    "name": "Banco de Desarrollo Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/824818854",
+   "lat": 14.641855,
+   "lon": -90.510876,
+   "kind": "amenity/bank",
+   "name": "Banco de Desarrollo Banrural",
+   "tags": {
+    "name": "Banco de Desarrollo Banrural",
+    "amenity": "bank",
+    "addr:street": "9a Avenida"
+   }
+  },
+  {
+   "id": "node/824838050",
+   "lat": 14.651691,
+   "lon": -90.517447,
+   "kind": "amenity/bank",
+   "name": "Banco de Desarrollo Banrural",
+   "tags": {
+    "name": "Banco de Desarrollo Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/892277741",
+   "lat": 14.637733,
+   "lon": -90.511907,
+   "kind": "amenity/bank",
+   "name": "Banco de los Trabajadores",
+   "tags": {
+    "name": "Banco de los Trabajadores",
+    "amenity": "bank",
+    "addr:street": "11 Calle",
+    "addr:housenumber": "8-20",
+    "opening_hours": "Mo-Fr 08:30-17:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/892282554",
+   "lat": 14.6394,
+   "lon": -90.517472,
+   "kind": "amenity/bank",
+   "name": "Banco de los Trabajadores",
+   "tags": {
+    "name": "Banco de los Trabajadores",
+    "amenity": "bank",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "10-06",
+    "addr:postcode": "01001"
+   }
+  },
+  {
+   "id": "node/827646181",
+   "lat": 14.641316,
+   "lon": -90.515888,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:street": "4a Avenida"
+   }
+  },
+  {
+   "id": "node/827646997",
+   "lat": 14.642795,
+   "lon": -90.506636,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827657251",
+   "lat": 14.63407,
+   "lon": -90.511682,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:street": "9a Avenida",
+    "addr:housenumber": "14-25",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/827669045",
+   "lat": 14.636783,
+   "lon": -90.513059,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "12-39"
+   }
+  },
+  {
+   "id": "node/827673764",
+   "lat": 14.636942,
+   "lon": -90.515662,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827677609",
+   "lat": 14.638443,
+   "lon": -90.509703,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:housenumber": "10a Calle 10-08 zona 1 , Agencia Mediana"
+   }
+  },
+  {
+   "id": "node/827685247",
+   "lat": 14.639981,
+   "lon": -90.514986,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:street": "5a Avenida",
+    "addr:housenumber": "9-41"
+   }
+  },
+  {
+   "id": "node/827689505",
+   "lat": 14.638754,
+   "lon": -90.511702,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/828007424",
+   "lat": 14.640731,
+   "lon": -90.512496,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/828279257",
+   "lat": 14.631115,
+   "lon": -90.515342,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:street": "6a Avenida",
+    "addr:housenumber": "18-43"
+   }
+  },
+  {
+   "id": "node/829527534",
+   "lat": 14.65227,
+   "lon": -90.511973,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/829529555",
+   "lat": 14.648716,
+   "lon": -90.513144,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/405381383",
+   "lat": 14.63099,
+   "lon": -90.513803,
+   "kind": "amenity/bank",
+   "name": "Banco G&T Continental",
+   "tags": {
+    "name": "Banco G&T Continental",
+    "amenity": "bank",
+    "addr:housenumber": "Banco G&T Continental, 18 calle y 7a. Avenida Agencia 11 Zona 1 5B"
+   }
+  },
+  {
+   "id": "way/405543766",
+   "lat": 14.637714,
+   "lon": -90.512791,
+   "kind": "amenity/bank",
+   "name": "Banco Industrial",
+   "tags": {
+    "name": "Banco Industrial",
+    "amenity": "bank",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "11-15"
+   }
+  },
+  {
+   "id": "node/879640698",
+   "lat": 14.638227,
+   "lon": -90.515458,
+   "kind": "amenity/bank",
+   "name": "Banco Inmobiliario",
+   "tags": {
+    "name": "Banco Inmobiliario",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/879650870",
+   "lat": 14.631774,
+   "lon": -90.515425,
+   "kind": "amenity/bank",
+   "name": "Banco Inmobiliario",
+   "tags": {
+    "name": "Banco Inmobiliario",
+    "amenity": "bank",
+    "addr:street": "6a Avenida",
+    "addr:housenumber": "17-00"
+   }
+  },
+  {
+   "id": "node/879667406",
+   "lat": 14.63773,
+   "lon": -90.512075,
+   "kind": "amenity/bank",
+   "name": "Banco Inmobiliario",
+   "tags": {
+    "name": "Banco Inmobiliario",
+    "amenity": "bank",
+    "addr:street": "8a Avenida",
+    "addr:housenumber": "11-11"
+   }
+  },
+  {
+   "id": "node/845125914",
+   "lat": 14.640979,
+   "lon": -90.515706,
+   "kind": "amenity/bank",
+   "name": "Banco Reformador",
+   "tags": {
+    "name": "Banco Reformador",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/845126270",
+   "lat": 14.634572,
+   "lon": -90.513602,
+   "kind": "amenity/bank",
+   "name": "Banco Reformador",
+   "tags": {
+    "name": "Banco Reformador",
+    "amenity": "bank",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "14-12"
+   }
+  },
+  {
+   "id": "node/818053058",
+   "lat": 14.635667,
+   "lon": -90.511198,
+   "kind": "amenity/bank",
+   "name": "bank",
+   "tags": {
+    "name": "bank",
+    "amenity": "bank",
+    "addr:housenumber": "13 calle 9-31 zona 1"
+   }
+  },
+  {
+   "id": "node/5967061785",
+   "lat": 14.636758,
+   "lon": -90.514809,
+   "kind": "amenity/bank",
+   "name": "Banko Azteca",
+   "tags": {
+    "name": "Banko Azteca",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4807590214",
+   "lat": 14.633932,
+   "lon": -90.511542,
+   "kind": "amenity/bank",
+   "name": "Banrural",
+   "tags": {
+    "name": "Banrural",
+    "amenity": "bank",
+    "addr:street": "9a Avenida",
+    "addr:housenumber": "14-25"
+   }
+  },
+  {
+   "id": "node/824828513",
+   "lat": 14.638284,
+   "lon": -90.512146,
+   "kind": "amenity/bank",
+   "name": "Banrural",
+   "tags": {
+    "name": "Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/824858328",
+   "lat": 14.647088,
+   "lon": -90.516364,
+   "kind": "amenity/bank",
+   "name": "Banrural",
+   "tags": {
+    "name": "Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/824877171",
+   "lat": 14.642691,
+   "lon": -90.515141,
+   "kind": "amenity/bank",
+   "name": "Banrural",
+   "tags": {
+    "name": "Banrural",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/405689703",
+   "lat": 14.64024,
+   "lon": -90.505712,
+   "kind": "shop/yes",
+   "name": "Barandas Y Equipo de Acero Inoxidable",
+   "tags": {
+    "name": "Barandas Y Equipo de Acero Inoxidable",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/12663583755",
+   "lat": 14.640002,
+   "lon": -90.512811,
+   "kind": "shop/hairdresser",
+   "name": "Barber Center",
+   "tags": {
+    "name": "Barber Center",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "way/404281680",
+   "lat": 14.631191,
+   "lon": -90.51077,
+   "kind": "shop/hairdresser",
+   "name": "Barbería y Novedades Gabriel",
+   "tags": {
+    "name": "Barbería y Novedades Gabriel",
+    "shop": "hairdresser",
+    "addr:street": "10a Avenida",
+    "addr:housenumber": "16-59",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/9752146961",
+   "lat": 14.637689,
+   "lon": -90.507082,
+   "kind": "amenity/place_of_worship",
+   "name": "Basilica Menor de Nuestra Señora del Rosario",
+   "tags": {
+    "name": "Basilica Menor de Nuestra Señora del Rosario",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/12795882601",
+   "lat": 14.639912,
+   "lon": -90.511814,
+   "kind": "shop/convenience",
+   "name": "BB",
+   "tags": {
+    "name": "BB",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/404315265",
+   "lat": 14.640089,
+   "lon": -90.51822,
+   "kind": "amenity/library",
+   "name": "Biblioteca El Porveniir de los Obreros",
+   "tags": {
+    "name": "Biblioteca El Porveniir de los Obreros",
+    "amenity": "library",
+    "addr:street": "2a Avenida",
+    "addr:housenumber": "9-67"
+   }
+  },
+  {
+   "id": "relation/14130941",
+   "lat": 14.641847,
+   "lon": -90.51531,
+   "kind": "amenity/library",
+   "name": "Biblioteca Nacional de Guatemala \"Luis Cardoza y Aragón\"",
+   "tags": {
+    "name": "Biblioteca Nacional de Guatemala \"Luis Cardoza y Aragón\"",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/1058683052",
+   "lat": 14.63988,
+   "lon": -90.507749,
+   "kind": "amenity/library",
+   "name": "Biblioteca Pública Municipal Cristóbal Colón",
+   "tags": {
+    "name": "Biblioteca Pública Municipal Cristóbal Colón",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/404410598",
+   "lat": 14.634047,
+   "lon": -90.519319,
+   "kind": "leisure/sports_centre",
+   "name": "Bikram Yoga",
+   "tags": {
+    "name": "Bikram Yoga",
+    "leisure": "sports_centre",
+    "addr:street": "2a Avenida",
+    "addr:housenumber": "15-13",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/1532378174",
+   "lat": 14.640887,
+   "lon": -90.516247,
+   "kind": "tourism/hotel",
+   "name": "Blue Star",
+   "tags": {
+    "name": "Blue Star",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/933978488",
+   "lat": 14.649935,
+   "lon": -90.516332,
+   "kind": "amenity/fire_station",
+   "name": "Bomberos Municipales",
+   "tags": {
+    "name": "Bomberos Municipales",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "node/7728469305",
+   "lat": 14.636808,
+   "lon": -90.518105,
+   "kind": "tourism/hostel",
+   "name": "Bufete Popular de la Universidad Rafel Landivar Guatemala - SJM Guatemala",
+   "tags": {
+    "name": "Bufete Popular de la Universidad Rafel Landivar Guatemala - SJM Guatemala",
+    "tourism": "hostel",
+    "addr:street": "13 Calle",
+    "addr:housenumber": "2-73",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/776673172",
+   "lat": 14.639103,
+   "lon": -90.514225,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "10a Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/11982964470",
+   "lat": 14.645326,
+   "lon": -90.512815,
+   "kind": "amenity/restaurant",
+   "name": "Café Color y Imágen",
+   "tags": {
+    "name": "Café Color y Imágen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6710154885",
+   "lat": 14.642828,
+   "lon": -90.516025,
+   "kind": "amenity/cafe",
+   "name": "Café de Imeri",
+   "tags": {
+    "name": "Café de Imeri",
+    "amenity": "cafe",
+    "addr:street": "6a Calle",
+    "addr:housenumber": "3-34"
+   }
+  },
+  {
+   "id": "node/776660230",
+   "lat": 14.634258,
+   "lon": -90.514913,
+   "kind": "amenity/restaurant",
+   "name": "Café de Italia",
+   "tags": {
+    "name": "Café de Italia",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7072974786",
+   "lat": 14.639937,
+   "lon": -90.511881,
+   "kind": "amenity/cafe",
+   "name": "Café del Centro",
+   "tags": {
+    "name": "Café del Centro",
+    "amenity": "cafe",
+    "addr:street": "8a Avenida",
+    "addr:housenumber": "9-12",
+    "website": "https://m.facebook.com/cafedelcentrodeguatemala/"
+   }
+  },
+  {
+   "id": "node/5383111924",
+   "lat": 14.640507,
+   "lon": -90.514194,
+   "kind": "amenity/cafe",
+   "name": "Café Gitane",
+   "tags": {
+    "name": "Café Gitane",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6647826501",
+   "lat": 14.633688,
+   "lon": -90.515534,
+   "kind": "amenity/restaurant",
+   "name": "Café Hamburgo",
+   "tags": {
+    "name": "Café Hamburgo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7072950788",
+   "lat": 14.64001,
+   "lon": -90.511805,
+   "kind": "amenity/cafe",
+   "name": "Café León",
+   "tags": {
+    "name": "Café León",
+    "amenity": "cafe",
+    "addr:street": "8a Avenida",
+    "addr:housenumber": "9-15",
+    "website": "https://m.facebook.com/cafeleon/"
+   }
+  },
+  {
+   "id": "node/2578694155",
+   "lat": 14.643015,
+   "lon": -90.51386,
+   "kind": "amenity/cafe",
+   "name": "Café Manantial",
+   "tags": {
+    "name": "Café Manantial",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6710146796",
+   "lat": 14.633664,
+   "lon": -90.515527,
+   "kind": "amenity/cafe",
+   "name": "Café-Restaurante Hamburgo",
+   "tags": {
+    "name": "Café-Restaurante Hamburgo",
+    "amenity": "cafe",
+    "addr:street": "15 Calle",
+    "addr:housenumber": "5-34"
+   }
+  },
+  {
+   "id": "way/405543756",
+   "lat": 14.63633,
+   "lon": -90.507169,
+   "kind": "amenity/restaurant",
+   "name": "Cafetería El Gran Jaguar",
+   "tags": {
+    "name": "Cafetería El Gran Jaguar",
+    "amenity": "restaurant",
+    "addr:street": "12 Calle",
+    "addr:housenumber": "12-17"
+   }
+  },
+  {
+   "id": "node/6456990385",
+   "lat": 14.6329,
+   "lon": -90.512791,
+   "kind": "amenity/restaurant",
+   "name": "Cafetería Melany",
+   "tags": {
+    "name": "Cafetería Melany",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/406507534",
+   "lat": 14.642786,
+   "lon": -90.51459,
+   "kind": "amenity/restaurant",
+   "name": "Cafetería Patsy",
+   "tags": {
+    "name": "Cafetería Patsy",
+    "amenity": "restaurant",
+    "addr:street": "6a Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/405543774",
+   "lat": 14.640046,
+   "lon": -90.512486,
+   "kind": "amenity/bank",
+   "name": "Cajas de Seguridad",
+   "tags": {
+    "name": "Cajas de Seguridad",
+    "amenity": "bank",
+    "addr:street": "7a Avenida"
+   }
+  },
+  {
+   "id": "node/818107198",
+   "lat": 14.631835,
+   "lon": -90.514379,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/827707091",
+   "lat": 14.640991,
+   "lon": -90.512474,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/827735776",
+   "lat": 14.642634,
+   "lon": -90.513991,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/827744571",
+   "lat": 14.639309,
+   "lon": -90.510879,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:street": "9a Avenida",
+    "addr:housenumber": "9-47"
+   }
+  },
+  {
+   "id": "node/827748707",
+   "lat": 14.639353,
+   "lon": -90.511991,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:housenumber": "5B Congreso de la República, 8a. Avenida entre 9a. y 10a. Calle Zona 1"
+   }
+  },
+  {
+   "id": "node/827764520",
+   "lat": 14.63975,
+   "lon": -90.512857,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/827787327",
+   "lat": 14.638485,
+   "lon": -90.520273,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:housenumber": "Hospital San Juan De Dios Zona 1"
+   }
+  },
+  {
+   "id": "node/827806376",
+   "lat": 14.639243,
+   "lon": -90.514941,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:housenumber": "10 Calle 5-40 Zona 1"
+   }
+  },
+  {
+   "id": "node/827918646",
+   "lat": 14.641368,
+   "lon": -90.515007,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/827998809",
+   "lat": 14.643997,
+   "lon": -90.513543,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/828011596",
+   "lat": 14.635093,
+   "lon": -90.515437,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:housenumber": "Farmacias Carolina & H 14 Calle 5-37 Zona 1 Edificio Nasa"
+   }
+  },
+  {
+   "id": "node/828027818",
+   "lat": 14.64037,
+   "lon": -90.514923,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Bancared",
+   "tags": {
+    "name": "Cajero Automático Bancared",
+    "amenity": "atm",
+    "addr:street": "5a Avenida",
+    "addr:housenumber": "9-21"
+   }
+  },
+  {
+   "id": "node/839361451",
+   "lat": 14.638373,
+   "lon": -90.51418,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Credomatic",
+   "tags": {
+    "name": "Cajero Automático Credomatic",
+    "amenity": "atm",
+    "addr:housenumber": "11 Calle 5-16 Zona 1"
+   }
+  },
+  {
+   "id": "node/839363479",
+   "lat": 14.639848,
+   "lon": -90.512951,
+   "kind": "amenity/atm",
+   "name": "Cajero Automático Credomatic",
+   "tags": {
+    "name": "Cajero Automático Credomatic",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/405192668",
+   "lat": 14.642383,
+   "lon": -90.521748,
+   "kind": "shop/yes",
+   "name": "Calentadores Volcan",
+   "tags": {
+    "name": "Calentadores Volcan",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/13910042106",
+   "lat": 14.634489,
+   "lon": -90.508735,
+   "kind": "amenity/dojo",
+   "name": "Capoeira Guatemala",
+   "tags": {
+    "name": "Capoeira Guatemala",
+    "amenity": "dojo",
+    "addr:street": "13 Calle A",
+    "addr:housenumber": "11-20",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/405690017",
+   "lat": 14.64222,
+   "lon": -90.505394,
+   "kind": "amenity/car_wash",
+   "name": "Car Wash 14 Real",
+   "tags": {
+    "name": "Car Wash 14 Real",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/9169864017",
+   "lat": 14.640195,
+   "lon": -90.516685,
+   "kind": "tourism/apartment",
+   "name": "Casa Amberes",
+   "tags": {
+    "name": "Casa Amberes",
+    "tourism": "apartment",
+    "addr:street": "9a Calle A"
+   }
+  },
+  {
+   "id": "node/13546788041",
+   "lat": 14.639395,
+   "lon": -90.508275,
+   "kind": "amenity/restaurant",
+   "name": "Casa Colibrí",
+   "tags": {
+    "name": "Casa Colibrí",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11095163705",
+   "lat": 14.64666,
+   "lon": -90.514295,
+   "kind": "amenity/community_centre",
+   "name": "Casa Cultural Q'anil",
+   "tags": {
+    "name": "Casa Cultural Q'anil",
+    "amenity": "community_centre",
+    "addr:street": "5a Avenida",
+    "addr:housenumber": "2-54",
+    "website": "https://www.fger.org/casa-cultural-qanil/"
+   }
+  },
+  {
+   "id": "node/5627780521",
+   "lat": 14.643405,
+   "lon": -90.514471,
+   "kind": "amenity/cafe",
+   "name": "Casa de Cervantes",
+   "tags": {
+    "name": "Casa de Cervantes",
+    "amenity": "cafe",
+    "addr:street": "5a Calle",
+    "addr:housenumber": "5-18",
+    "phone": "+502 2232 5696"
+   }
+  },
+  {
+   "id": "node/14038515198",
+   "lat": 14.632437,
+   "lon": -90.515938,
+   "kind": "amenity/community_centre",
+   "name": "Casa de Hierro Espacio Cultural",
+   "tags": {
+    "name": "Casa de Hierro Espacio Cultural",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/13583622857",
+   "lat": 14.642538,
+   "lon": -90.508541,
+   "kind": "amenity/restaurant",
+   "name": "Casa de los Suchiles",
+   "tags": {
+    "name": "Casa de los Suchiles",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6068511499",
+   "lat": 14.634412,
+   "lon": -90.512725,
+   "kind": "tourism/museum",
+   "name": "Casa Mima",
+   "tags": {
+    "name": "Casa Mima",
+    "tourism": "museum",
+    "addr:street": "8a Avenida",
+    "addr:housenumber": "14-12",
+    "addr:postcode": "01001",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "phone": "+502 2253 4020",
+    "website": "https://www.casamima.org/"
+   }
+  },
+  {
+   "id": "node/12648588796",
+   "lat": 14.64043,
+   "lon": -90.513591,
+   "kind": "amenity/restaurant",
+   "name": "Castor",
+   "tags": {
+    "name": "Castor",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14222480101",
+   "lat": 14.640874,
+   "lon": -90.51366,
+   "kind": "shop/books",
+   "name": "Catafixia",
+   "tags": {
+    "name": "Catafixia",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/620518319",
+   "lat": 14.641486,
+   "lon": -90.512023,
+   "kind": "amenity/place_of_worship",
+   "name": "Catedral Metropolitana de Santiago de Guatemala",
+   "tags": {
+    "name": "Catedral Metropolitana de Santiago de Guatemala",
+    "amenity": "place_of_worship",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "6-73",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/198248360",
+   "lat": 14.636401,
+   "lon": -90.514187,
+   "kind": "shop/mall",
+   "name": "Centro Capitol",
+   "tags": {
+    "name": "Centro Capitol",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "way/484864617",
+   "lat": 14.638027,
+   "lon": -90.514718,
+   "kind": "amenity/community_centre",
+   "name": "Centro Cultural de España en Guatemala",
+   "tags": {
+    "name": "Centro Cultural de España en Guatemala",
+    "amenity": "community_centre",
+    "addr:street": "6a Avenida",
+    "addr:housenumber": "11-02",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Tu-Fr10:00-19:00; Sa 10:00-14:00; Su-Mo off",
+    "phone": "+502 2377 2200",
+    "website": "http://cceguatemala.org/"
+   }
+  },
+  {
+   "id": "node/10133924389",
+   "lat": 14.639145,
+   "lon": -90.517337,
+   "kind": "amenity/community_centre",
+   "name": "Centro Cultural El Talpetate",
+   "tags": {
+    "name": "Centro Cultural El Talpetate",
+    "amenity": "community_centre",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "10-29",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/11935055710",
+   "lat": 14.639111,
+   "lon": -90.517038,
+   "kind": "amenity/events_venue",
+   "name": "Centro Cultural El Talpetate",
+   "tags": {
+    "name": "Centro Cultural El Talpetate",
+    "amenity": "events_venue",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "10-29",
+    "addr:city": "Guatemala"
+   }
+  },
+  {
+   "id": "node/14368703457",
+   "lat": 14.643531,
+   "lon": -90.514253,
+   "kind": "amenity/food_court",
+   "name": "Centro Cultural La Quinta",
+   "tags": {
+    "name": "Centro Cultural La Quinta",
+    "amenity": "food_court",
+    "addr:street": "5a Calle 5a avenida",
+    "addr:housenumber": "5-33",
+    "opening_hours": "07:00-21:00",
+    "phone": "3730 9218"
+   }
+  },
+  {
+   "id": "relation/9721228",
+   "lat": 14.637147,
+   "lon": -90.522903,
+   "kind": "office/government",
+   "name": "Centro de Atención Integral Zona 3",
+   "tags": {
+    "name": "Centro de Atención Integral Zona 3",
+    "office": "government",
+    "addr:street": "13 Calle",
+    "addr:housenumber": "1-01",
+    "phone": "+502 2232 6222"
+   }
+  },
+  {
+   "id": "way/406843631",
+   "lat": 14.637141,
+   "lon": -90.522842,
+   "kind": "office/government",
+   "name": "Centro de Bienestar Social de la Zona 3",
+   "tags": {
+    "name": "Centro de Bienestar Social de la Zona 3",
+    "office": "government",
+    "addr:street": "13 Calle"
+   }
+  },
+  {
+   "id": "node/4272638789",
+   "lat": 14.643777,
+   "lon": -90.521866,
+   "kind": "shop/car_repair",
+   "name": "centro de carburacion",
+   "tags": {
+    "name": "centro de carburacion",
+    "shop": "car_repair",
+    "addr:street": "6a Calle",
+    "addr:housenumber": "0-54",
+    "opening_hours": "Mo-Fr 08:15-22:00",
+    "phone": "+502 2232 7724"
+   }
+  },
+  {
+   "id": "node/5460644723",
+   "lat": 14.647078,
+   "lon": -90.507797,
+   "kind": "shop/optician",
+   "name": "CENTRO DE DIAGNÓSTICO VISUAL",
+   "tags": {
+    "name": "CENTRO DE DIAGNÓSTICO VISUAL",
+    "shop": "optician",
+    "addr:street": "1a Calle",
+    "addr:housenumber": "10-55",
+    "addr:postcode": "01001",
+    "opening_hours": "Mo-Sa 09:00-13:00, 14:00-18:00",
+    "phone": "+502 2254 4585",
+    "website": "http://www.diagnosticovisual.org"
+   }
+  },
+  {
+   "id": "relation/9721229",
+   "lat": 14.636656,
+   "lon": -90.523156,
+   "kind": "amenity/school",
+   "name": "Centro de Educación Especial Alida España de Arana",
+   "tags": {
+    "name": "Centro de Educación Especial Alida España de Arana",
+    "amenity": "school",
+    "addr:street": "14 Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/6037819486",
+   "lat": 14.63536,
+   "lon": -90.517506,
+   "kind": "amenity/school",
+   "name": "Centro de Estudios de Derecho - CEDE",
+   "tags": {
+    "name": "Centro de Estudios de Derecho - CEDE",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/5045648976",
+   "lat": 14.634017,
+   "lon": -90.510754,
+   "kind": "amenity/hospital",
+   "name": "Centro de Salud Zona 1",
+   "tags": {
+    "name": "Centro de Salud Zona 1",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "14 Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/5382135321",
+   "lat": 14.640004,
+   "lon": -90.50638,
+   "kind": "amenity/college",
+   "name": "Centro Educacional Mixto Privado Kingston",
+   "tags": {
+    "name": "Centro Educacional Mixto Privado Kingston",
+    "amenity": "college",
+    "addr:street": "9a Calle"
+   }
+  },
+  {
+   "id": "way/404410028",
+   "lat": 14.636114,
+   "lon": -90.518945,
+   "kind": "amenity/clinic",
+   "name": "Centro Médico",
+   "tags": {
+    "name": "Centro Médico",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "node/4077266726",
+   "lat": 14.637269,
+   "lon": -90.513007,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Municipal de Arte y Cultura",
+   "tags": {
+    "name": "Centro Municipal de Arte y Cultura",
+    "amenity": "arts_centre",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "11-67"
+   }
+  },
+  {
+   "id": "way/405563390",
+   "lat": 14.644755,
+   "lon": -90.519047,
+   "kind": "amenity/clinic",
+   "name": "Centro Pediatrico",
+   "tags": {
+    "name": "Centro Pediatrico",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "node/922987272",
+   "lat": 14.642272,
+   "lon": -90.516692,
+   "kind": "amenity/doctors",
+   "name": "Centro Radiológico Clínica Londres Guatemala",
+   "tags": {
+    "name": "Centro Radiológico Clínica Londres Guatemala",
+    "amenity": "doctors",
+    "addr:street": "7a Calle",
+    "addr:housenumber": "3-24",
+    "opening_hours": "08:00-18:00"
+   }
+  },
+  {
+   "id": "way/200691583",
+   "lat": 14.646453,
+   "lon": -90.505193,
+   "kind": "leisure/park",
+   "name": "Cerrito del Carmen",
+   "tags": {
+    "name": "Cerrito del Carmen",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5134075823",
+   "lat": 14.641088,
+   "lon": -90.513785,
+   "kind": "amenity/bar",
+   "name": "Cervecería Ixbalanqué",
+   "tags": {
+    "name": "Cervecería Ixbalanqué",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/406464724",
+   "lat": 14.631646,
+   "lon": -90.510909,
+   "kind": "amenity/cafe",
+   "name": "Cevichería Rubí",
+   "tags": {
+    "name": "Cevichería Rubí",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9927929227",
+   "lat": 14.639759,
+   "lon": -90.514115,
+   "kind": "amenity/restaurant",
+   "name": "Ceviches La Sexta",
+   "tags": {
+    "name": "Ceviches La Sexta",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 10:30-15:30"
+   }
+  },
+  {
+   "id": "node/2084087460",
+   "lat": 14.636527,
+   "lon": -90.514343,
+   "kind": "amenity/cinema",
+   "name": "Cines Capitol",
+   "tags": {
+    "name": "Cines Capitol",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/863565495",
+   "lat": 14.638962,
+   "lon": -90.514822,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2371139403",
+   "lat": 14.640546,
+   "lon": -90.514003,
+   "kind": "shop/mobile_phone",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/938646301",
+   "lat": 14.636711,
+   "lon": -90.51318,
+   "kind": "shop/telecommunication",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "telecommunication",
+    "office": "telecommunication",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "12-39"
+   }
+  },
+  {
+   "id": "way/406490469",
+   "lat": 14.636553,
+   "lon": -90.512939,
+   "kind": "office/company",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/406508196",
+   "lat": 14.642707,
+   "lon": -90.518315,
+   "kind": "amenity/dentist",
+   "name": "Clínica Dental",
+   "tags": {
+    "name": "Clínica Dental",
+    "amenity": "dentist"
+   }
+  },
+  {
+   "id": "way/405335833",
+   "lat": 14.649369,
+   "lon": -90.516852,
+   "kind": "amenity/clinic",
+   "name": "Clínica Familiar",
+   "tags": {
+    "name": "Clínica Familiar",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "node/13986214219",
+   "lat": 14.64054,
+   "lon": -90.520516,
+   "kind": "amenity/clinic",
+   "name": "Clínica Familiar Luis Ángel García",
+   "tags": {
+    "name": "Clínica Familiar Luis Ángel García",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "way/406623428",
+   "lat": 14.642333,
+   "lon": -90.521417,
+   "kind": "amenity/clinic",
+   "name": "Clínica Obras Sociales",
+   "tags": {
+    "name": "Clínica Obras Sociales",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "way/406490371",
+   "lat": 14.636095,
+   "lon": -90.513085,
+   "kind": "tourism/hotel",
+   "name": "Club Guatemala",
+   "tags": {
+    "name": "Club Guatemala",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/776699157",
+   "lat": 14.642021,
+   "lon": -90.510613,
+   "kind": "amenity/restaurant",
+   "name": "Cobrie",
+   "tags": {
+    "name": "Cobrie",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2371142158",
+   "lat": 14.640806,
+   "lon": -90.514142,
+   "kind": "shop/bakery",
+   "name": "Cocolat",
+   "tags": {
+    "name": "Cocolat",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13817448601",
+   "lat": 14.634688,
+   "lon": -90.507188,
+   "kind": "office/ngo",
+   "name": "CODECA Sede Central",
+   "tags": {
+    "name": "CODECA Sede Central",
+    "office": "ngo",
+    "addr:street": "13 Calle",
+    "addr:housenumber": "12-48",
+    "website": "https://www.movimientocodeca.org/"
+   }
+  },
+  {
+   "id": "way/406492795",
+   "lat": 14.643807,
+   "lon": -90.51209,
+   "kind": "office/educational_institution",
+   "name": "Colegio Behula",
+   "tags": {
+    "name": "Colegio Behula",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/4283831689",
+   "lat": 14.637478,
+   "lon": -90.514965,
+   "kind": "amenity/school",
+   "name": "Colegio Bilingüe Yulimay Pc",
+   "tags": {
+    "name": "Colegio Bilingüe Yulimay Pc",
+    "amenity": "school",
+    "addr:street": "12 Calle",
+    "addr:housenumber": "4-17",
+    "addr:city": "Guatemala",
+    "opening_hours": "Mo-Su 06:30-18:00",
+    "phone": "+502 2209-1400",
+    "website": "https://www.colegioyulimaypc.com/"
+   }
+  },
+  {
+   "id": "way/404410027",
+   "lat": 14.637575,
+   "lon": -90.518802,
+   "kind": "amenity/school",
+   "name": "Colegio Centro Cultural De Las Americas",
+   "tags": {
+    "name": "Colegio Centro Cultural De Las Americas",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/12663611166",
+   "lat": 14.645045,
+   "lon": -90.512197,
+   "kind": "amenity/school",
+   "name": "Colegio IPTCE",
+   "tags": {
+    "name": "Colegio IPTCE",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/405565802",
+   "lat": 14.635972,
+   "lon": -90.507461,
+   "kind": "amenity/school",
+   "name": "Colegio Mixto Santo Domingo",
+   "tags": {
+    "name": "Colegio Mixto Santo Domingo",
+    "amenity": "school",
+    "addr:street": "12 Avenida"
+   }
+  },
+  {
+   "id": "way/835906212",
+   "lat": 14.646498,
+   "lon": -90.512536,
+   "kind": "amenity/school",
+   "name": "Colegio San Sebastián",
+   "tags": {
+    "name": "Colegio San Sebastián",
+    "amenity": "school",
+    "addr:street": "2a Calle",
+    "addr:housenumber": "6-56",
+    "addr:postcode": "01001"
+   }
+  },
+  {
+   "id": "way/405193558",
+   "lat": 14.643895,
+   "lon": -90.521445,
+   "kind": "office/educational_institution",
+   "name": "Colegio Tom Sawyer",
+   "tags": {
+    "name": "Colegio Tom Sawyer",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "way/730255531",
+   "lat": 14.644245,
+   "lon": -90.515182,
+   "kind": "amenity/school",
+   "name": "Colegio Valverde Carreras técnicas",
+   "tags": {
+    "name": "Colegio Valverde Carreras técnicas",
+    "amenity": "school",
+    "addr:street": "4a Avenida",
+    "addr:city": "Ciudad de Guatemala",
+    "phone": "+50222093200",
+    "website": "http://colegiovalverdegt.com"
+   }
+  },
+  {
+   "id": "way/730253409",
+   "lat": 14.643987,
+   "lon": -90.514314,
+   "kind": "amenity/school",
+   "name": "Colegio Valverde Infantil",
+   "tags": {
+    "name": "Colegio Valverde Infantil",
+    "amenity": "school",
+    "addr:street": "5a Avenida",
+    "addr:city": "Ciudad de Guatemala",
+    "phone": "+50222093200",
+    "website": "http://www.colegiovalverdegt.com/INFANTIL/"
+   }
+  },
+  {
+   "id": "way/405348455",
+   "lat": 14.641194,
+   "lon": -90.506802,
+   "kind": "shop/yes",
+   "name": "Colon",
+   "tags": {
+    "name": "Colon",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4077385872",
+   "lat": 14.63901,
+   "lon": -90.505847,
+   "kind": "amenity/restaurant",
+   "name": "Comedor Pan y Vida",
+   "tags": {
+    "name": "Comedor Pan y Vida",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/922796763",
+   "lat": 14.643604,
+   "lon": -90.507827,
+   "kind": "amenity/police",
+   "name": "Comisaría Nº 11",
+   "tags": {
+    "name": "Comisaría Nº 11",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "way/404311368",
+   "lat": 14.650117,
+   "lon": -90.512712,
+   "kind": "shop/computer",
+   "name": "Compubal-Internet",
+   "tags": {
+    "name": "Compubal-Internet",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/3675729487",
+   "lat": 14.642031,
+   "lon": -90.514627,
+   "kind": "amenity/theatre",
+   "name": "Concha Acústica",
+   "tags": {
+    "name": "Concha Acústica",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/77771705",
+   "lat": 14.63924,
+   "lon": -90.5113,
+   "kind": "amenity/public_building",
+   "name": "Congreso de La Republica",
+   "tags": {
+    "name": "Congreso de La Republica",
+    "amenity": "public_building",
+    "office": "government",
+    "addr:street": "9a Avenida",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/405683466",
+   "lat": 14.644108,
+   "lon": -90.516392,
+   "kind": "amenity/theatre",
+   "name": "Conservatorio Nacional de Música Germán Alcántara",
+   "tags": {
+    "name": "Conservatorio Nacional de Música Germán Alcántara",
+    "amenity": "theatre",
+    "website": "https://mcd.gob.gt/"
+   }
+  },
+  {
+   "id": "node/13586074866",
+   "lat": 14.641496,
+   "lon": -90.515679,
+   "kind": "shop/copyshop",
+   "name": "Copyprint",
+   "tags": {
+    "name": "Copyprint",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/7099235430",
+   "lat": 14.649209,
+   "lon": -90.517405,
+   "kind": "healthcare/birthing_centre",
+   "name": "Corazón del Agua",
+   "tags": {
+    "name": "Corazón del Agua",
+    "healthcare": "birthing_centre",
+    "addr:street": "1a Calle",
+    "addr:housenumber": "1-73",
+    "addr:city": "Zona 2",
+    "phone": "2230-2523",
+    "website": "https://corazondelagua.org.gt/"
+   }
+  },
+  {
+   "id": "node/5122850816",
+   "lat": 14.638957,
+   "lon": -90.508225,
+   "kind": "amenity/courthouse",
+   "name": "Corte de Constitucionalidad",
+   "tags": {
+    "name": "Corte de Constitucionalidad",
+    "amenity": "courthouse",
+    "office": "government",
+    "addr:street": "11 Avenida",
+    "addr:housenumber": "9-37",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "phone": "+502 2323 4646",
+    "website": "https://cc.gob.gt/"
+   }
+  },
+  {
+   "id": "node/9241723836",
+   "lat": 14.641408,
+   "lon": -90.511648,
+   "kind": "amenity/grave_yard",
+   "name": "Criptas Catedral",
+   "tags": {
+    "name": "Criptas Catedral",
+    "amenity": "grave_yard",
+    "addr:street": "8a Avenida",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/12426966072",
+   "lat": 14.642754,
+   "lon": -90.511679,
+   "kind": "shop/yes",
+   "name": "Cristalería Luciana",
+   "tags": {
+    "name": "Cristalería Luciana",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/6441895185",
+   "lat": 14.631851,
+   "lon": -90.510665,
+   "kind": "amenity/bus_station",
+   "name": "Cristóbal Colón",
+   "tags": {
+    "name": "Cristóbal Colón",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/13625139843",
+   "lat": 14.634906,
+   "lon": -90.515854,
+   "kind": "amenity/pharmacy",
+   "name": "Cruz Verde",
+   "tags": {
+    "name": "Cruz Verde",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/950975644",
+   "lat": 14.640519,
+   "lon": -90.508394,
+   "kind": "amenity/pharmacy",
+   "name": "Cruz Verde",
+   "tags": {
+    "name": "Cruz Verde",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "way/405543783",
+   "lat": 14.637998,
+   "lon": -90.506695,
+   "kind": "office/company",
+   "name": "Customs Transport Solutions",
+   "tags": {
+    "name": "Customs Transport Solutions",
+    "office": "company",
+    "addr:street": "10a Calle",
+    "addr:housenumber": "12-45"
+   }
+  },
+  {
+   "id": "way/406478246",
+   "lat": 14.634988,
+   "lon": -90.513323,
+   "kind": "amenity/internet_cafe",
+   "name": "Cyber Center",
+   "tags": {
+    "name": "Cyber Center",
+    "amenity": "internet_cafe"
+   }
+  },
+  {
+   "id": "node/2642144019",
+   "lat": 14.646583,
+   "lon": -90.514016,
+   "kind": "amenity/cafe",
+   "name": "D'Café & Más",
+   "tags": {
+    "name": "D'Café & Más",
+    "amenity": "cafe",
+    "addr:street": "5a Avenida",
+    "addr:housenumber": "2-53"
+   }
+  },
+  {
+   "id": "node/4653838489",
+   "lat": 14.651267,
+   "lon": -90.510558,
+   "kind": "amenity/restaurant",
+   "name": "Del Puente",
+   "tags": {
+    "name": "Del Puente",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/14003584001",
+   "lat": 14.647251,
+   "lon": -90.508157,
+   "kind": "shop/supermarket",
+   "name": "Despensa Familiar",
+   "tags": {
+    "name": "Despensa Familiar",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/14077407901",
+   "lat": 14.642112,
+   "lon": -90.504626,
+   "kind": "shop/supermarket",
+   "name": "Despensa Familiar",
+   "tags": {
+    "name": "Despensa Familiar",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/405554072",
+   "lat": 14.637621,
+   "lon": -90.522016,
+   "kind": "shop/supermarket",
+   "name": "Despensa Familiar",
+   "tags": {
+    "name": "Despensa Familiar",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5141916021",
+   "lat": 14.651531,
+   "lon": -90.517606,
+   "kind": "tourism/chalet",
+   "name": "DIEGO",
+   "tags": {
+    "name": "DIEGO",
+    "tourism": "chalet"
+   }
+  },
+  {
+   "id": "node/5638176621",
+   "lat": 14.637486,
+   "lon": -90.512141,
+   "kind": "office/government",
+   "name": "Dirección de la Mujer Municipalidad de Guatemala",
+   "tags": {
+    "name": "Dirección de la Mujer Municipalidad de Guatemala",
+    "office": "government",
+    "addr:street": "8a Avenida"
+   }
+  },
+  {
+   "id": "relation/9721202",
+   "lat": 14.63343,
+   "lon": -90.511484,
+   "kind": "office/government",
+   "name": "Dirección General de Servicios de Salud",
+   "tags": {
+    "name": "Dirección General de Servicios de Salud",
+    "office": "government",
+    "addr:street": "9a Avenida",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/78723775",
+   "lat": 14.641134,
+   "lon": -90.508817,
+   "kind": "office/government",
+   "name": "Direccion General de Sistema Penitenciario",
+   "tags": {
+    "name": "Direccion General de Sistema Penitenciario",
+    "office": "government",
+    "addr:street": "7a Calle",
+    "addr:housenumber": "10-54"
+   }
+  },
+  {
+   "id": "node/4378506189",
+   "lat": 14.6374,
+   "lon": -90.505204,
+   "kind": "amenity/police",
+   "name": "Dirección General Policía Nacional Civil",
+   "tags": {
+    "name": "Dirección General Policía Nacional Civil",
+    "amenity": "police",
+    "addr:street": "10a Calle",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/406623097",
+   "lat": 14.641919,
+   "lon": -90.521416,
+   "kind": "shop/yes",
+   "name": "Distribuidora Del Cid Reyes",
+   "tags": {
+    "name": "Distribuidora Del Cid Reyes",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/405690745",
+   "lat": 14.642708,
+   "lon": -90.505212,
+   "kind": "shop/yes",
+   "name": "Distribuidora La Candelara",
+   "tags": {
+    "name": "Distribuidora La Candelara",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/1534590062",
+   "lat": 14.640861,
+   "lon": -90.520268,
+   "kind": "amenity/pharmacy",
+   "name": "Doctor Roberto Coch",
+   "tags": {
+    "name": "Doctor Roberto Coch",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/405345696",
+   "lat": 14.64328,
+   "lon": -90.512087,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12679132177",
+   "lat": 14.638279,
+   "lon": -90.515526,
+   "kind": "shop/clothes",
+   "name": "DPablo's",
+   "tags": {
+    "name": "DPablo's",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12387456601",
+   "lat": 14.640167,
+   "lon": -90.514233,
+   "kind": "amenity/restaurant",
+   "name": "Dubai Wraps Guatemala",
+   "tags": {
+    "name": "Dubai Wraps Guatemala",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/406505902",
+   "lat": 14.649952,
+   "lon": -90.513199,
+   "kind": "shop/supermarket",
+   "name": "Econo Súper",
+   "tags": {
+    "name": "Econo Súper",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5090631629",
+   "lat": 14.638307,
+   "lon": -90.514225,
+   "kind": "tourism/apartment",
+   "name": "Edificio Engel",
+   "tags": {
+    "name": "Edificio Engel",
+    "tourism": "apartment",
+    "addr:street": "11 Calle",
+    "addr:housenumber": "6-18"
+   }
+  },
+  {
+   "id": "node/6299359885",
+   "lat": 14.637327,
+   "lon": -90.516266,
+   "kind": "amenity/library",
+   "name": "Edificio schafer",
+   "tags": {
+    "name": "Edificio schafer",
+    "amenity": "library",
+    "addr:street": "4a Avenida",
+    "addr:housenumber": "12-07"
+   }
+  },
+  {
+   "id": "way/404309208",
+   "lat": 14.65174,
+   "lon": -90.515825,
+   "kind": "amenity/school",
+   "name": "Educación Adventista",
+   "tags": {
+    "name": "Educación Adventista",
+    "amenity": "school",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "4-17",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/2641536352",
+   "lat": 14.65079,
+   "lon": -90.513416,
+   "kind": "amenity/school",
+   "name": "Educación Departamental",
+   "tags": {
+    "name": "Educación Departamental",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/13311003502",
+   "lat": 14.641636,
+   "lon": -90.516787,
+   "kind": "amenity/restaurant",
+   "name": "El Adobe",
+   "tags": {
+    "name": "El Adobe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/405543771",
+   "lat": 14.639581,
+   "lon": -90.512566,
+   "kind": "amenity/restaurant",
+   "name": "El Adobe",
+   "tags": {
+    "name": "El Adobe",
+    "amenity": "restaurant",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "9-45"
+   }
+  },
+  {
+   "id": "node/12648615302",
+   "lat": 14.641072,
+   "lon": -90.517648,
+   "kind": "tourism/hotel",
+   "name": "El Angel",
+   "tags": {
+    "name": "El Angel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/10111655217",
+   "lat": 14.637406,
+   "lon": -90.503567,
+   "kind": "shop/convenience",
+   "name": "el buen precio",
+   "tags": {
+    "name": "el buen precio",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/14210258301",
+   "lat": 14.640811,
+   "lon": -90.519645,
+   "kind": "amenity/restaurant",
+   "name": "El Cafetin",
+   "tags": {
+    "name": "El Cafetin",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5219187225",
+   "lat": 14.638679,
+   "lon": -90.51374,
+   "kind": "amenity/restaurant",
+   "name": "El Checha",
+   "tags": {
+    "name": "El Checha",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12610834501",
+   "lat": 14.64103,
+   "lon": -90.508161,
+   "kind": "amenity/restaurant",
+   "name": "El Círculo",
+   "tags": {
+    "name": "El Círculo",
+    "amenity": "restaurant",
+    "addr:street": "11 Avenida",
+    "addr:housenumber": "7-19",
+    "phone": "+502 5568 3189"
+   }
+  },
+  {
+   "id": "way/60419323",
+   "lat": 14.63727,
+   "lon": -90.512792,
+   "kind": "amenity/post_office",
+   "name": "El Correo",
+   "tags": {
+    "name": "El Correo",
+    "amenity": "post_office",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "11-67",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/2084087456",
+   "lat": 14.639607,
+   "lon": -90.514364,
+   "kind": "shop/hifi",
+   "name": "El Gallo mas Gallo",
+   "tags": {
+    "name": "El Gallo mas Gallo",
+    "shop": "hifi"
+   }
+  },
+  {
+   "id": "way/404301163",
+   "lat": 14.639438,
+   "lon": -90.513081,
+   "kind": "shop/hardware",
+   "name": "El Globo",
+   "tags": {
+    "name": "El Globo",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "way/404412581",
+   "lat": 14.63291,
+   "lon": -90.519453,
+   "kind": "amenity/pharmacy",
+   "name": "El Nuevo Milenio",
+   "tags": {
+    "name": "El Nuevo Milenio",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/12648609634",
+   "lat": 14.640362,
+   "lon": -90.514274,
+   "kind": "amenity/restaurant",
+   "name": "El Pinche",
+   "tags": {
+    "name": "El Pinche",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2371142161",
+   "lat": 14.640994,
+   "lon": -90.513485,
+   "kind": "amenity/bar",
+   "name": "El Portal",
+   "tags": {
+    "name": "El Portal",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5217266521",
+   "lat": 14.639807,
+   "lon": -90.514312,
+   "kind": "amenity/restaurant",
+   "name": "El sabor de Livingston",
+   "tags": {
+    "name": "El sabor de Livingston",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/406633509",
+   "lat": 14.649404,
+   "lon": -90.518192,
+   "kind": "amenity/public_bath",
+   "name": "El Sauce Spa",
+   "tags": {
+    "name": "El Sauce Spa",
+    "amenity": "public_bath",
+    "leisure": "turkish_bath",
+    "addr:street": "1a Calle",
+    "addr:housenumber": "1-07"
+   }
+  },
+  {
+   "id": "way/405543772",
+   "lat": 14.639706,
+   "lon": -90.512598,
+   "kind": "shop/paint",
+   "name": "El Volcan",
+   "tags": {
+    "name": "El Volcan",
+    "shop": "paint",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "9-31"
+   }
+  },
+  {
+   "id": "node/9437432014",
+   "lat": 14.634813,
+   "lon": -90.521576,
+   "kind": "craft/electronics_repair",
+   "name": "Electrónica Internacional",
+   "tags": {
+    "name": "Electrónica Internacional",
+    "craft": "electronics_repair",
+    "addr:street": "Avenida Centro América",
+    "addr:housenumber": "14-74, Zona 1",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "37414703",
+    "website": "https://electronicaei.com/"
+   }
+  },
+  {
+   "id": "node/5967036191",
+   "lat": 14.636746,
+   "lon": -90.514755,
+   "kind": "shop/electronics",
+   "name": "Elektra",
+   "tags": {
+    "name": "Elektra",
+    "shop": "electronics",
+    "addr:street": "6a Avenida"
+   }
+  },
+  {
+   "id": "way/406495015",
+   "lat": 14.646476,
+   "lon": -90.511693,
+   "kind": "amenity/school",
+   "name": "Escuela de Formación de Chefs",
+   "tags": {
+    "name": "Escuela de Formación de Chefs",
+    "amenity": "school",
+    "office": "educational_institution",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "2-05"
+   }
+  },
+  {
+   "id": "way/642059331",
+   "lat": 14.639183,
+   "lon": -90.510099,
+   "kind": "amenity/school",
+   "name": "Escuela Nacional Central de Ciencias Comerciales J.V.",
+   "tags": {
+    "name": "Escuela Nacional Central de Ciencias Comerciales J.V.",
+    "amenity": "school",
+    "addr:street": "10a Avenida",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/1095778336",
+   "lat": 14.638442,
+   "lon": -90.506835,
+   "kind": "amenity/school",
+   "name": "Escuela Nacional Central de Formación Secretarial",
+   "tags": {
+    "name": "Escuela Nacional Central de Formación Secretarial",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/406478245",
+   "lat": 14.634792,
+   "lon": -90.513207,
+   "kind": "amenity/school",
+   "name": "Escuela Nacional de Niñas",
+   "tags": {
+    "name": "Escuela Nacional de Niñas",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/13583930027",
+   "lat": 14.635477,
+   "lon": -90.509744,
+   "kind": "office/educational_institution",
+   "name": "Escuela nacional mixta n°51",
+   "tags": {
+    "name": "Escuela nacional mixta n°51",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/13583963826",
+   "lat": 14.635445,
+   "lon": -90.509522,
+   "kind": "office/educational_institution",
+   "name": "Escuela nacional para niñas n°67",
+   "tags": {
+    "name": "Escuela nacional para niñas n°67",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/946189271",
+   "lat": 14.638145,
+   "lon": -90.515117,
+   "kind": "amenity/restaurant",
+   "name": "Europa Cafe Bar",
+   "tags": {
+    "name": "Europa Cafe Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13586088265",
+   "lat": 14.641479,
+   "lon": -90.515587,
+   "kind": "shop/copyshop",
+   "name": "Excel",
+   "tags": {
+    "name": "Excel",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "way/1095759964",
+   "lat": 14.639409,
+   "lon": -90.506902,
+   "kind": "shop/party",
+   "name": "Fabrica de Piñatas Nery",
+   "tags": {
+    "name": "Fabrica de Piñatas Nery",
+    "shop": "party"
+   }
+  },
+  {
+   "id": "node/6008992114",
+   "lat": 14.64032,
+   "lon": -90.512605,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Batres",
+   "tags": {
+    "name": "Farmacia Batres",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/1114763292",
+   "lat": 14.650581,
+   "lon": -90.517107,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Carolina",
+   "tags": {
+    "name": "Farmacia Carolina",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "08:00-20:00"
+   }
+  },
+  {
+   "id": "way/406475892",
+   "lat": 14.631723,
+   "lon": -90.513818,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Cruz Verde",
+   "tags": {
+    "name": "Farmacia Cruz Verde",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1653775108",
+   "lat": 14.631516,
+   "lon": -90.517053,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Cruz Verde 18 Calle",
+   "tags": {
+    "name": "Farmacia Cruz Verde 18 Calle",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4423012389",
+   "lat": 14.640095,
+   "lon": -90.505724,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Galeno",
+   "tags": {
+    "name": "Farmacia Galeno",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/956476727",
+   "lat": 14.632226,
+   "lon": -90.511938,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Galeno",
+   "tags": {
+    "name": "Farmacia Galeno",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/956476891",
+   "lat": 14.64271,
+   "lon": -90.515726,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Galeno",
+   "tags": {
+    "name": "Farmacia Galeno",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/956489335",
+   "lat": 14.643714,
+   "lon": -90.509262,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Galeno",
+   "tags": {
+    "name": "Farmacia Galeno",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "4a Calle",
+    "addr:housenumber": "9-78",
+    "addr:postcode": "01001",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/405543782",
+   "lat": 14.637996,
+   "lon": -90.506511,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Jireh",
+   "tags": {
+    "name": "Farmacia Jireh",
+    "amenity": "pharmacy",
+    "addr:street": "10a Calle"
+   }
+  },
+  {
+   "id": "way/406497691",
+   "lat": 14.65046,
+   "lon": -90.511106,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Selecta",
+   "tags": {
+    "name": "Farmacia Selecta",
+    "amenity": "pharmacy",
+    "addr:street": "7a Avenida",
+    "addr:housenumber": "3-40",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/404277035",
+   "lat": 14.63283,
+   "lon": -90.510497,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia y Laboratorio Clínico",
+   "tags": {
+    "name": "Farmacia y Laboratorio Clínico",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/405189423",
+   "lat": 14.640784,
+   "lon": -90.521964,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacias Ahumada",
+   "tags": {
+    "name": "Farmacias Ahumada",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/405543781",
+   "lat": 14.63799,
+   "lon": -90.506297,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacias de la Comunidad",
+   "tags": {
+    "name": "Farmacias de la Comunidad",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "10a Calle",
+    "addr:housenumber": "12-69"
+   }
+  },
+  {
+   "id": "node/5052019289",
+   "lat": 14.636692,
+   "lon": -90.511382,
+   "kind": "amenity/restaurant",
+   "name": "Feeling & Food",
+   "tags": {
+    "name": "Feeling & Food",
+    "amenity": "restaurant",
+    "addr:street": "9a Avenida",
+    "addr:housenumber": "12-09"
+   }
+  },
+  {
+   "id": "node/12679290875",
+   "lat": 14.633041,
+   "lon": -90.513608,
+   "kind": "shop/hardware",
+   "name": "Ferretería",
+   "tags": {
+    "name": "Ferretería",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/12679290303",
+   "lat": 14.638103,
+   "lon": -90.513411,
+   "kind": "shop/hardware",
+   "name": "FerreTodo",
+   "tags": {
+    "name": "FerreTodo",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "way/406499451",
+   "lat": 14.652133,
+   "lon": -90.511929,
+   "kind": "shop/car",
+   "name": "Figueroa Cars",
+   "tags": {
+    "name": "Figueroa Cars",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "relation/19834813",
+   "lat": 14.64279,
+   "lon": -90.51125,
+   "kind": "shop/mall",
+   "name": "Flamingo Histórico",
+   "tags": {
+    "name": "Flamingo Histórico",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/9977440464",
+   "lat": 14.634574,
+   "lon": -90.521409,
+   "kind": "amenity/cafe",
+   "name": "Fonda de Ju",
+   "tags": {
+    "name": "Fonda de Ju",
+    "amenity": "cafe",
+    "addr:street": "15 Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/404311114",
+   "lat": 14.65097,
+   "lon": -90.511887,
+   "kind": "amenity/internet_cafe",
+   "name": "Fotocopias",
+   "tags": {
+    "name": "Fotocopias",
+    "amenity": "internet_cafe",
+    "shop": "copyshop",
+    "addr:street": "4a Calle"
+   }
+  },
+  {
+   "id": "way/405193557",
+   "lat": 14.643826,
+   "lon": -90.521454,
+   "kind": "shop/copyshop",
+   "name": "Fotocopias Librería",
+   "tags": {
+    "name": "Fotocopias Librería",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/3675742633",
+   "lat": 14.637066,
+   "lon": -90.514497,
+   "kind": "amenity/restaurant",
+   "name": "Fu Lu Sho",
+   "tags": {
+    "name": "Fu Lu Sho",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4584196120",
+   "lat": 14.631255,
+   "lon": -90.512471,
+   "kind": "amenity/bus_station",
+   "name": "Fuente del Norte",
+   "tags": {
+    "name": "Fuente del Norte",
+    "amenity": "bus_station",
+    "addr:street": "17 Calle"
+   }
+  },
+  {
+   "id": "node/7293753526",
+   "lat": 14.641791,
+   "lon": -90.513262,
+   "kind": "amenity/fountain",
+   "name": "Fuente Principal, Plaza de la Constitución",
+   "tags": {
+    "name": "Fuente Principal, Plaza de la Constitución",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/1466215604",
+   "lat": 14.647884,
+   "lon": -90.514686,
+   "kind": "amenity/hospital",
+   "name": "Fundación Pediátrica Guatemalteca",
+   "tags": {
+    "name": "Fundación Pediátrica Guatemalteca",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "way/405329740",
+   "lat": 14.645794,
+   "lon": -90.52015,
+   "kind": "shop/funeral_directors",
+   "name": "Funerales La Ceiba",
+   "tags": {
+    "name": "Funerales La Ceiba",
+    "shop": "funeral_directors"
+   }
+  },
+  {
+   "id": "node/13537213645",
+   "lat": 14.634527,
+   "lon": -90.520128,
+   "kind": "amenity/funeral_hall",
+   "name": "Funerales Nazaret",
+   "tags": {
+    "name": "Funerales Nazaret",
+    "amenity": "funeral_hall",
+    "addr:street": "calle",
+    "addr:housenumber": "15 calle 1-37 zona 1",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/405189164",
+   "lat": 14.640698,
+   "lon": -90.521982,
+   "kind": "shop/funeral_directors",
+   "name": "Funerales Redentor",
+   "tags": {
+    "name": "Funerales Redentor",
+    "shop": "funeral_directors"
+   }
+  },
+  {
+   "id": "way/405686991",
+   "lat": 14.642175,
+   "lon": -90.506697,
+   "kind": "amenity/bank",
+   "name": "G & T Continental",
+   "tags": {
+    "name": "G & T Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7011678026",
+   "lat": 14.650263,
+   "lon": -90.512964,
+   "kind": "amenity/bank",
+   "name": "G&T Contenental",
+   "tags": {
+    "name": "G&T Contenental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/827757197",
+   "lat": 14.636076,
+   "lon": -90.515657,
+   "kind": "amenity/bank",
+   "name": "G&T Continental",
+   "tags": {
+    "name": "G&T Continental",
+    "amenity": "bank",
+    "addr:housenumber": "5a. Avenida 12-38 Zona 1"
+   }
+  },
+  {
+   "id": "way/404311331",
+   "lat": 14.650209,
+   "lon": -90.512664,
+   "kind": "amenity/pharmacy",
+   "name": "Galeno",
+   "tags": {
+    "name": "Galeno",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "3a Calle",
+    "addr:housenumber": "6-16",
+    "addr:postcode": "01002",
+    "addr:city": "Zona 2",
+    "website": "https://farmaciasgaleno.com.gt/"
+   }
+  },
+  {
+   "id": "way/405365539",
+   "lat": 14.636547,
+   "lon": -90.508648,
+   "kind": "shop/bakery",
+   "name": "Gato Gordo",
+   "tags": {
+    "name": "Gato Gordo",
+    "shop": "bakery",
+    "addr:street": "12 Calle"
+   }
+  },
+  {
+   "id": "node/6047843431",
+   "lat": 14.640801,
+   "lon": -90.510156,
+   "kind": "shop/perfumery",
+   "name": "Glass Essence",
+   "tags": {
+    "name": "Glass Essence",
+    "shop": "perfumery",
+    "addr:street": "8a Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/1029867155",
+   "lat": 14.642526,
+   "lon": -90.517132,
+   "kind": "office/government",
+   "name": "Gobierno de Guatemala - Ministerio de Desarrollo Social (MIDES)",
+   "tags": {
+    "name": "Gobierno de Guatemala - Ministerio de Desarrollo Social (MIDES)",
+    "office": "government",
+    "addr:street": "3a Avenida",
+    "addr:housenumber": "6-44",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/5213211158",
+   "lat": 14.638451,
+   "lon": -90.516244,
+   "kind": "amenity/cafe",
+   "name": "Gran cosecha",
+   "tags": {
+    "name": "Gran cosecha",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10130537283",
+   "lat": 14.638433,
+   "lon": -90.515568,
+   "kind": "healthcare/optometrist",
+   "name": "GrandOptica",
+   "tags": {
+    "name": "GrandOptica",
+    "healthcare": "optometrist",
+    "addr:street": "11 Calle",
+    "addr:housenumber": "4-53",
+    "addr:postcode": "01001",
+    "addr:city": "Ciudad de Guatemala",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "phone": "+502 22383096",
+    "website": "https://www.facebook.com/grandopticaguate"
+   }
+  },
+  {
+   "id": "way/406495519",
+   "lat": 14.647223,
+   "lon": -90.511602,
+   "kind": "amenity/social_facility",
+   "name": "Grupo A. A.",
+   "tags": {
+    "name": "Grupo A. A.",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "way/1114763300",
+   "lat": 14.645266,
+   "lon": -90.520791,
+   "kind": "leisure/fitness_centre",
+   "name": "Gym El Toro",
+   "tags": {
+    "name": "Gym El Toro",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/4087024217",
+   "lat": 14.637526,
+   "lon": -90.523017,
+   "kind": "amenity/fast_food",
+   "name": "Hamburguesas Dely's",
+   "tags": {
+    "name": "Hamburguesas Dely's",
+    "amenity": "fast_food",
+    "addr:street": "13 Calle"
+   }
+  },
+  {
+   "id": "node/776664091",
+   "lat": 14.636672,
+   "lon": -90.514544,
+   "kind": "amenity/restaurant",
+   "name": "Hamburguesas y Pizza Berlin",
+   "tags": {
+    "name": "Hamburguesas y Pizza Berlin",
+    "amenity": "restaurant",
+    "addr:street": "6a Avenida",
+    "addr:housenumber": "12-51"
+   }
+  },
+  {
+   "id": "way/406508195",
+   "lat": 14.643203,
+   "lon": -90.517487,
+   "kind": "amenity/ice_cream",
+   "name": "Helados Marylena",
+   "tags": {
+    "name": "Helados Marylena",
+    "amenity": "ice_cream",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/2084087453",
+   "lat": 14.641994,
+   "lon": -90.515083,
+   "kind": "amenity/library",
+   "name": "Hemeroteca Nacional de Guatemala, sección para no videntes.",
+   "tags": {
+    "name": "Hemeroteca Nacional de Guatemala, sección para no videntes.",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/4834867821",
+   "lat": 14.639681,
+   "lon": -90.519399,
+   "kind": "tourism/hostel",
+   "name": "Hogar Santa Catalina de Laboure",
+   "tags": {
+    "name": "Hogar Santa Catalina de Laboure",
+    "tourism": "hostel",
+    "addr:street": "10a Calle",
+    "addr:housenumber": "1-52",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4087024216",
+   "lat": 14.637517,
+   "lon": -90.522933,
+   "kind": "shop/bakery",
+   "name": "Holandesa",
+   "tags": {
+    "name": "Holandesa",
+    "shop": "bakery",
+    "addr:street": "13 Calle"
+   }
+  },
+  {
+   "id": "way/405498926",
+   "lat": 14.634491,
+   "lon": -90.519513,
+   "kind": "amenity/hospital",
+   "name": "Hospital Angeles",
+   "tags": {
+    "name": "Hospital Angeles",
+    "amenity": "hospital",
+    "addr:street": "14 Calle",
+    "addr:housenumber": "14-74"
+   }
+  },
+  {
+   "id": "node/3610090088",
+   "lat": 14.637158,
+   "lon": -90.521917,
+   "kind": "amenity/hospital",
+   "name": "Hospital de Rehabilitación Doctor Jorge Von Ahn",
+   "tags": {
+    "name": "Hospital de Rehabilitación Doctor Jorge Von Ahn",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/405560125",
+   "lat": 14.63952,
+   "lon": -90.520935,
+   "kind": "amenity/hospital",
+   "name": "Hospital General San Juan de Dios",
+   "tags": {
+    "name": "Hospital General San Juan de Dios",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "1a Avenida",
+    "addr:housenumber": "10-50",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "node/922963937",
+   "lat": 14.646049,
+   "lon": -90.51115,
+   "kind": "amenity/hospital",
+   "name": "Hospital Los Cedros",
+   "tags": {
+    "name": "Hospital Los Cedros",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "node/923010292",
+   "lat": 14.638478,
+   "lon": -90.516882,
+   "kind": "amenity/hospital",
+   "name": "Hospital Santa Margarita",
+   "tags": {
+    "name": "Hospital Santa Margarita",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:housenumber": "11 calle 3-52 Zona 1"
+   }
+  },
+  {
+   "id": "way/405494188",
+   "lat": 14.640918,
+   "lon": -90.518737,
+   "kind": "amenity/hospital",
+   "name": "Hospital Santa Rita",
+   "tags": {
+    "name": "Hospital Santa Rita",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/6896747086",
+   "lat": 14.638896,
+   "lon": -90.509634,
+   "kind": "tourism/hostel",
+   "name": "Hostal Las Carolinas",
+   "tags": {
+    "name": "Hostal Las Carolinas",
+    "tourism": "hostel",
+    "addr:street": "10a Avenida",
+    "addr:housenumber": "9-49",
+    "opening_hours": "Mo-Su 06:00-00:00"
+   }
+  },
+  {
+   "id": "node/9432431917",
+   "lat": 14.63428,
+   "lon": -90.512586,
+   "kind": "tourism/hostel",
+   "name": "Hostel Nostalgic",
+   "tags": {
+    "name": "Hostel Nostalgic",
+    "tourism": "hostel",
+    "addr:street": "8a Avenida"
+   }
+  },
+  {
+   "id": "way/406506563",
+   "lat": 14.648024,
+   "lon": -90.513291,
+   "kind": "tourism/hotel",
+   "name": "Hotel Arlington",
+   "tags": {
+    "name": "Hotel Arlington",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/806841546",
+   "lat": 14.632915,
+   "lon": -90.511948,
+   "kind": "tourism/hotel",
+   "name": "Hotel Belmont",
+   "tags": {
+    "name": "Hotel Belmont",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/806861527",
+   "lat": 14.632313,
+   "lon": -90.51198,
+   "kind": "tourism/hotel",
+   "name": "Hotel Capri",
+   "tags": {
+    "name": "Hotel Capri",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/406507533",
+   "lat": 14.64284,
+   "lon": -90.514409,
+   "kind": "tourism/hotel",
+   "name": "Hotel Centenario",
+   "tags": {
+    "name": "Hotel Centenario",
+    "tourism": "hotel",
+    "addr:street": "6a Calle",
+    "addr:city": "Ciudad de Guatemala"
+   }
+  },
+  {
+   "id": "way/406477044",
+   "lat": 14.634146,
+   "lon": -90.513398,
+   "kind": "tourism/hotel",
+   "name": "Hotel Colonial",
+   "tags": {
+    "name": "Hotel Colonial",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/806839122",
+   "lat": 14.633102,
+   "lon": -90.511926,
+   "kind": "tourism/hotel",
+   "name": "Hotel Exel",
+   "tags": {
+    "name": "Hotel Exel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/806872139",
+   "lat": 14.637241,
+   "lon": -90.512087,
+   "kind": "tourism/hotel",
+   "name": "Hotel Fortuna Royal",
+   "tags": {
+    "name": "Hotel Fortuna Royal",
+    "tourism": "hotel",
+    "addr:street": "12 Calle",
+    "addr:housenumber": "8-42"
+   }
+  },
+  {
+   "id": "way/405560211",
+   "lat": 14.636598,
+   "lon": -90.512098,
+   "kind": "tourism/hotel",
+   "name": "Hotel La Ermita",
+   "tags": {
+    "name": "Hotel La Ermita",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/405376277",
+   "lat": 14.631347,
+   "lon": -90.511037,
+   "kind": "tourism/hotel",
+   "name": "Hotel Moderno",
+   "tags": {
+    "name": "Hotel Moderno",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/281794287",
+   "lat": 14.640583,
+   "lon": -90.514355,
+   "kind": "tourism/hotel",
+   "name": "Hotel Pan American",
+   "tags": {
+    "name": "Hotel Pan American",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/806876760",
+   "lat": 14.640161,
+   "lon": -90.511433,
+   "kind": "tourism/hotel",
+   "name": "Hotel Pension Altense",
+   "tags": {
+    "name": "Hotel Pension Altense",
+    "tourism": "hotel"
+   }
+  }
+ ]
+}

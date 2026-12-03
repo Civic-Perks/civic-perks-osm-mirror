@@ -1,0 +1,2574 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "porto",
+ "point": {
+  "lat": 41.15,
+  "lon": -8.61083
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T21:41:10.589Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T21:39:35Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/2210724608",
+   "lat": 41.145437,
+   "lon": -8.613056,
+   "kind": "amenity/restaurant",
+   "name": "46 Restaurant",
+   "tags": {
+    "name": "46 Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2242976224",
+   "lat": 41.146249,
+   "lon": -8.607232,
+   "kind": "shop/deli",
+   "name": "6 Meia-Dúzia Portuguese Flavours",
+   "tags": {
+    "name": "6 Meia-Dúzia Portuguese Flavours",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/1223740133",
+   "lat": 41.141715,
+   "lon": -8.614715,
+   "kind": "amenity/police",
+   "name": "9ª Esquadra - Infante Dom Henrique",
+   "tags": {
+    "name": "9ª Esquadra - Infante Dom Henrique",
+    "amenity": "police",
+    "addr:street": "Praça Infante Dom Henrique",
+    "addr:postcode": "4050-116",
+    "addr:city": "Porto",
+    "contact:phone": "+351 222073370;+351 225574905",
+    "contact:website": "https://www.psp.pt/"
+   }
+  },
+  {
+   "id": "node/2204347348",
+   "lat": 41.140568,
+   "lon": -8.614975,
+   "kind": "amenity/restaurant",
+   "name": "A Grade",
+   "tags": {
+    "name": "A Grade",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2247382011",
+   "lat": 41.145019,
+   "lon": -8.617533,
+   "kind": "tourism/artwork",
+   "name": "A Justiça",
+   "tags": {
+    "name": "A Justiça",
+    "tourism": "artwork",
+    "addr:street": "Campo dos Mártires da Pátria"
+   }
+  },
+  {
+   "id": "node/2204100021",
+   "lat": 41.146767,
+   "lon": -8.61051,
+   "kind": "amenity/cafe",
+   "name": "Acepipe",
+   "tags": {
+    "name": "Acepipe",
+    "amenity": "cafe",
+    "addr:street": "Rua de Sampaio Bruno"
+   }
+  },
+  {
+   "id": "node/1388998258",
+   "lat": 41.140429,
+   "lon": -8.614887,
+   "kind": "amenity/restaurant",
+   "name": "Adega São Nicolau",
+   "tags": {
+    "name": "Adega São Nicolau",
+    "amenity": "restaurant",
+    "addr:street": "Rua São Nicolau",
+    "addr:housenumber": "1",
+    "addr:postcode": "4050-561",
+    "addr:city": "Porto",
+    "phone": "+351 222 008232"
+   }
+  },
+  {
+   "id": "node/2206428120",
+   "lat": 41.140663,
+   "lon": -8.613273,
+   "kind": "amenity/pub",
+   "name": "Água d'Ouro",
+   "tags": {
+    "name": "Água d'Ouro",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2209305952",
+   "lat": 41.144816,
+   "lon": -8.612514,
+   "kind": "shop/gift",
+   "name": "Alam Enterprise",
+   "tags": {
+    "name": "Alam Enterprise",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/2245157637",
+   "lat": 41.144203,
+   "lon": -8.612426,
+   "kind": "shop/clothes",
+   "name": "Aliança das Malhas",
+   "tags": {
+    "name": "Aliança das Malhas",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2247441961",
+   "lat": 41.143601,
+   "lon": -8.617454,
+   "kind": "amenity/cafe",
+   "name": "Amor aos Pedaços",
+   "tags": {
+    "name": "Amor aos Pedaços",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2213447720",
+   "lat": 41.14479,
+   "lon": -8.616671,
+   "kind": "tourism/artwork",
+   "name": "Amores de Camilo",
+   "tags": {
+    "name": "Amores de Camilo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2206428135",
+   "lat": 41.140707,
+   "lon": -8.613614,
+   "kind": "amenity/pub",
+   "name": "Aniki Bobó",
+   "tags": {
+    "name": "Aniki Bobó",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2247078357",
+   "lat": 41.145648,
+   "lon": -8.616586,
+   "kind": "tourism/artwork",
+   "name": "António Nobre",
+   "tags": {
+    "name": "António Nobre",
+    "tourism": "artwork",
+    "addr:street": "Jardim João Chagas"
+   }
+  },
+  {
+   "id": "node/2207290258",
+   "lat": 41.143531,
+   "lon": -8.614143,
+   "kind": "amenity/bar",
+   "name": "Aparte",
+   "tags": {
+    "name": "Aparte",
+    "amenity": "bar",
+    "addr:street": "Rua das Flores",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2204099863",
+   "lat": 41.14872,
+   "lon": -8.610061,
+   "kind": "amenity/restaurant",
+   "name": "Aquário Marisqueira",
+   "tags": {
+    "name": "Aquário Marisqueira",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Rodrigues Sampaio"
+   }
+  },
+  {
+   "id": "node/2247441966",
+   "lat": 41.14408,
+   "lon": -8.617009,
+   "kind": "amenity/cafe",
+   "name": "Ariane",
+   "tags": {
+    "name": "Ariane",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1278738246",
+   "lat": 41.147986,
+   "lon": -8.614699,
+   "kind": "shop/stationery",
+   "name": "Armazém Alma",
+   "tags": {
+    "name": "Armazém Alma",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/2204347340",
+   "lat": 41.140769,
+   "lon": -8.611788,
+   "kind": "amenity/restaurant",
+   "name": "Armazém do Sal",
+   "tags": {
+    "name": "Armazém do Sal",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2246118893",
+   "lat": 41.148125,
+   "lon": -8.613209,
+   "kind": "shop/fabric",
+   "name": "Armazém dos Linhos",
+   "tags": {
+    "name": "Armazém dos Linhos",
+    "shop": "fabric"
+   }
+  },
+  {
+   "id": "node/2245157638",
+   "lat": 41.14431,
+   "lon": -8.612309,
+   "kind": "shop/clothes",
+   "name": "Armazém Nova Estrela",
+   "tags": {
+    "name": "Armazém Nova Estrela",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2206364271",
+   "lat": 41.140871,
+   "lon": -8.614272,
+   "kind": "amenity/library",
+   "name": "Arquivo Histórico Municipal",
+   "tags": {
+    "name": "Arquivo Histórico Municipal",
+    "amenity": "library",
+    "addr:street": "Rua da Alfândega",
+    "addr:housenumber": "10",
+    "addr:postcode": "4050-029",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 09:00-17:30",
+    "phone": "+351 22 206 0400"
+   }
+  },
+  {
+   "id": "node/2204347294",
+   "lat": 41.140633,
+   "lon": -8.611536,
+   "kind": "amenity/restaurant",
+   "name": "Avó Maria",
+   "tags": {
+    "name": "Avó Maria",
+    "amenity": "restaurant",
+    "addr:street": "Cais da Ribeira",
+    "addr:housenumber": "30",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/1277647404",
+   "lat": 41.140597,
+   "lon": -8.611797,
+   "kind": "shop/convenience",
+   "name": "Azeitoneira do Porto",
+   "tags": {
+    "name": "Azeitoneira do Porto",
+    "shop": "convenience",
+    "addr:street": "Cais da Ribeira",
+    "addr:housenumber": "36",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2206403841",
+   "lat": 41.140866,
+   "lon": -8.612882,
+   "kind": "amenity/pub",
+   "name": "Bar do Falcão",
+   "tags": {
+    "name": "Bar do Falcão",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2245250791",
+   "lat": 41.14201,
+   "lon": -8.61367,
+   "kind": "amenity/bar",
+   "name": "Be Club",
+   "tags": {
+    "name": "Be Club",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1804497639",
+   "lat": 41.141102,
+   "lon": -8.608816,
+   "kind": "amenity/bicycle_rental",
+   "name": "Blue Dragon",
+   "tags": {
+    "name": "Blue Dragon",
+    "amenity": "bicycle_rental",
+    "shop": "rental",
+    "addr:street": "Avenida Gustavo Eiffel",
+    "addr:housenumber": "280",
+    "addr:postcode": "4000-278",
+    "addr:city": "Porto",
+    "phone": "+351 912 562190",
+    "website": "https://www.bluedragon.pt/"
+   }
+  },
+  {
+   "id": "node/2207202595",
+   "lat": 41.143067,
+   "lon": -8.6141,
+   "kind": "amenity/cafe",
+   "name": "Bobby's",
+   "tags": {
+    "name": "Bobby's",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2222466742",
+   "lat": 41.144667,
+   "lon": -8.606464,
+   "kind": "amenity/cafe",
+   "name": "Bom Gosto",
+   "tags": {
+    "name": "Bom Gosto",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 06:00-21:00"
+   }
+  },
+  {
+   "id": "node/2245345704",
+   "lat": 41.147136,
+   "lon": -8.610902,
+   "kind": "amenity/bank",
+   "name": "BPI",
+   "tags": {
+    "name": "BPI",
+    "amenity": "bank",
+    "addr:street": "Avenida dos Aliados",
+    "addr:housenumber": "32",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2206637613",
+   "lat": 41.143343,
+   "lon": -8.614587,
+   "kind": "tourism/artwork",
+   "name": "Brasão dos Cunha Pimentéis",
+   "tags": {
+    "name": "Brasão dos Cunha Pimentéis",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1234462920",
+   "lat": 41.156362,
+   "lon": -8.617959,
+   "kind": "shop/car_repair",
+   "name": "Bump - Chaves, Comandos e Soluções de Segurança, Lda.",
+   "tags": {
+    "name": "Bump - Chaves, Comandos e Soluções de Segurança, Lda.",
+    "shop": "car_repair",
+    "addr:street": "Rua das Águas Férreas",
+    "addr:housenumber": "11",
+    "addr:postcode": "4050-021",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:30; Sa 09:00-12:30; Su,PH closed",
+    "phone": "+351 22 093 3339",
+    "website": "https://www.bump.pt"
+   }
+  },
+  {
+   "id": "node/2206402504",
+   "lat": 41.14054,
+   "lon": -8.612637,
+   "kind": "amenity/restaurant",
+   "name": "Buraquinho - Esplanada da Ribeira",
+   "tags": {
+    "name": "Buraquinho - Esplanada da Ribeira",
+    "amenity": "restaurant",
+    "addr:street": "Cais da Ribeira",
+    "addr:housenumber": "50; 52; 53",
+    "addr:city": "Porto",
+    "opening_hours": "Tu-Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/1278707833",
+   "lat": 41.146908,
+   "lon": -8.610633,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Rua de Sampaio Bruno",
+    "addr:housenumber": "11",
+    "addr:postcode": "4000-440",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Su 10:00-05:00",
+    "contact:phone": "+351 923 521 619",
+    "website": "https://www.burgerking.pt/pt/store-locator/store/restaurant_884519"
+   }
+  },
+  {
+   "id": "node/2206349261",
+   "lat": 41.141246,
+   "lon": -8.613028,
+   "kind": "amenity/restaurant",
+   "name": "Bzzz",
+   "tags": {
+    "name": "Bzzz",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2209295124",
+   "lat": 41.14552,
+   "lon": -8.611971,
+   "kind": "amenity/cafe",
+   "name": "Café dos Lóios",
+   "tags": {
+    "name": "Café dos Lóios",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2222466728",
+   "lat": 41.144595,
+   "lon": -8.60624,
+   "kind": "amenity/cafe",
+   "name": "Café Lobito",
+   "tags": {
+    "name": "Café Lobito",
+    "amenity": "cafe",
+    "addr:street": "Rua de Alexandre Herculano",
+    "addr:housenumber": "396",
+    "addr:postcode": "4000-434",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 07:00-20:00; Su 08:00-19:00",
+    "contact:phone": "+351 222 003 396",
+    "contact:website": "https://cafelobito.wixsite.com/home"
+   }
+  },
+  {
+   "id": "node/2247269138",
+   "lat": 41.146842,
+   "lon": -8.616542,
+   "kind": "amenity/cafe",
+   "name": "Café Piolho",
+   "tags": {
+    "name": "Café Piolho",
+    "amenity": "cafe",
+    "addr:street": "Praça Parada Leitão",
+    "addr:housenumber": "45",
+    "addr:postcode": "4050-456",
+    "addr:city": "Porto",
+    "phone": "+351 222 003 749",
+    "website": "http://www.cafepiolho.com"
+   }
+  },
+  {
+   "id": "node/2232562423",
+   "lat": 41.146555,
+   "lon": -8.605275,
+   "kind": "amenity/cafe",
+   "name": "Café Santiago F",
+   "tags": {
+    "name": "Café Santiago F",
+    "amenity": "cafe",
+    "addr:street": "Rua de Passos Manuel",
+    "addr:housenumber": "198",
+    "addr:postcode": "4000-382",
+    "opening_hours": "Mo-Sa 12:00-22:50",
+    "website": "https://cafesantiago.pt/"
+   }
+  },
+  {
+   "id": "node/2245273258",
+   "lat": 41.140807,
+   "lon": -8.614967,
+   "kind": "amenity/cafe",
+   "name": "Cafetaria Dona Antónia",
+   "tags": {
+    "name": "Cafetaria Dona Antónia",
+    "amenity": "cafe",
+    "addr:street": "Rua do Infante Dom Henrique",
+    "addr:housenumber": "81"
+   }
+  },
+  {
+   "id": "node/2086956143",
+   "lat": 41.145286,
+   "lon": -8.611258,
+   "kind": "amenity/cafe",
+   "name": "Cafetaria Flor de São Bento",
+   "tags": {
+    "name": "Cafetaria Flor de São Bento",
+    "amenity": "cafe",
+    "addr:street": "Praça de Almeida Garrett",
+    "addr:housenumber": "12",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2204099931",
+   "lat": 41.148282,
+   "lon": -8.609607,
+   "kind": "amenity/cafe",
+   "name": "Cafetaria Real",
+   "tags": {
+    "name": "Cafetaria Real",
+    "amenity": "cafe",
+    "addr:street": "Rua de Rodrigues Sampaio",
+    "addr:housenumber": "105",
+    "addr:postcode": "4000-124",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Sa 07:30-19:00; PH off",
+    "contact:phone": "+351 220 144 470",
+    "contact:website": "https://restaurantereal.pt/en/cafetaria-3/"
+   }
+  },
+  {
+   "id": "node/2245157639",
+   "lat": 41.144648,
+   "lon": -8.611874,
+   "kind": "shop/clothes",
+   "name": "Camisaria Serra",
+   "tags": {
+    "name": "Camisaria Serra",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2204210234",
+   "lat": 41.145074,
+   "lon": -8.610408,
+   "kind": "shop/convenience",
+   "name": "Casa Arcozelo",
+   "tags": {
+    "name": "Casa Arcozelo",
+    "shop": "convenience",
+    "addr:street": "Rua do Loureiro",
+    "addr:housenumber": "46;48"
+   }
+  },
+  {
+   "id": "node/2232562415",
+   "lat": 41.146514,
+   "lon": -8.605017,
+   "kind": "shop/clothes",
+   "name": "Casa dos Forros",
+   "tags": {
+    "name": "Casa dos Forros",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1670326389",
+   "lat": 41.143512,
+   "lon": -8.607786,
+   "kind": "amenity/restaurant",
+   "name": "Casa Kanimambo",
+   "tags": {
+    "name": "Casa Kanimambo",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Augusto Rosa",
+    "addr:housenumber": "32",
+    "addr:postcode": "4000-098",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2210724609",
+   "lat": 41.142801,
+   "lon": -8.615597,
+   "kind": "amenity/restaurant",
+   "name": "Casa Mariazinha",
+   "tags": {
+    "name": "Casa Mariazinha",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2247441969",
+   "lat": 41.143739,
+   "lon": -8.617402,
+   "kind": "amenity/library",
+   "name": "Centro Social Vitória",
+   "tags": {
+    "name": "Centro Social Vitória",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/2204179800",
+   "lat": 41.145908,
+   "lon": -8.607251,
+   "kind": "amenity/cafe",
+   "name": "Chave D'Ouro",
+   "tags": {
+    "name": "Chave D'Ouro",
+    "amenity": "cafe",
+    "addr:street": "Praça da Batalha"
+   }
+  },
+  {
+   "id": "node/2204347309",
+   "lat": 41.14068,
+   "lon": -8.612091,
+   "kind": "amenity/restaurant",
+   "name": "Chez Lapin",
+   "tags": {
+    "name": "Chez Lapin",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2204446936",
+   "lat": 41.141525,
+   "lon": -8.614413,
+   "kind": "amenity/restaurant",
+   "name": "Churrascaria do Infante",
+   "tags": {
+    "name": "Churrascaria do Infante",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Mouzinho da Silveira",
+    "addr:housenumber": "20;22",
+    "addr:postcode": "4050-116",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2243738313",
+   "lat": 41.147176,
+   "lon": -8.608979,
+   "kind": "amenity/restaurant",
+   "name": "Churrasqueira Icaraí",
+   "tags": {
+    "name": "Churrasqueira Icaraí",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Sá da Bandeira",
+    "addr:housenumber": "121"
+   }
+  },
+  {
+   "id": "node/2243750012",
+   "lat": 41.147353,
+   "lon": -8.60915,
+   "kind": "amenity/clinic",
+   "name": "Clínica Doutor Pinto Leite",
+   "tags": {
+    "name": "Clínica Doutor Pinto Leite",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Praça Dom João I",
+    "addr:housenumber": "25",
+    "addr:postcode": "4000-295",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 08:00-19:00",
+    "contact:phone": "+351 223 220 800",
+    "contact:website": "https://drpintoleite.pt/hospitais-e-clinicas/praca-d-joao-i"
+   }
+  },
+  {
+   "id": "node/2222378811",
+   "lat": 41.14528,
+   "lon": -8.604031,
+   "kind": "shop/optician",
+   "name": "ClinsBorges - Clínica Doutor Salgado Borges",
+   "tags": {
+    "name": "ClinsBorges - Clínica Doutor Salgado Borges",
+    "shop": "optician",
+    "addr:street": "Avenida de Rodrigues de Freitas",
+    "addr:housenumber": "407;409",
+    "addr:city": "Porto",
+    "opening_hours": "Mo,Fr 10:00-13:00,14:00-19:00; Tu-Th 09:30-13:00,14:00-18:30",
+    "contact:phone": "+351 222 026 669",
+    "contact:website": "https://www.clinsborges.pt/"
+   }
+  },
+  {
+   "id": "node/2196486162",
+   "lat": 41.145792,
+   "lon": -8.613436,
+   "kind": "shop/bakery",
+   "name": "Confeitaria dos Clérigos",
+   "tags": {
+    "name": "Confeitaria dos Clérigos",
+    "shop": "bakery",
+    "addr:street": "Rua dos Clérigos",
+    "addr:housenumber": "67",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2204210340",
+   "lat": 41.145061,
+   "lon": -8.610369,
+   "kind": "amenity/cafe",
+   "name": "Confeitaria Serrana",
+   "tags": {
+    "name": "Confeitaria Serrana",
+    "amenity": "cafe",
+    "shop": "confectionery",
+    "addr:street": "Rua do Loureiro",
+    "addr:housenumber": "52",
+    "addr:postcode": "4000-326",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2222448161",
+   "lat": 41.140253,
+   "lon": -8.614809,
+   "kind": "office/diplomatic",
+   "name": "Consulado da Holanda",
+   "tags": {
+    "name": "Consulado da Holanda",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/2222448163",
+   "lat": 41.140242,
+   "lon": -8.614687,
+   "kind": "office/diplomatic",
+   "name": "Consulado da Islândia",
+   "tags": {
+    "name": "Consulado da Islândia",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/2222448160",
+   "lat": 41.140284,
+   "lon": -8.614711,
+   "kind": "office/diplomatic",
+   "name": "Consulado da Noruega",
+   "tags": {
+    "name": "Consulado da Noruega",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/2222448164",
+   "lat": 41.14019,
+   "lon": -8.614651,
+   "kind": "office/diplomatic",
+   "name": "Consulado da Suécia",
+   "tags": {
+    "name": "Consulado da Suécia",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/2208091296",
+   "lat": 41.142319,
+   "lon": -8.615569,
+   "kind": "amenity/post_office",
+   "name": "Correios de Portugal",
+   "tags": {
+    "name": "Correios de Portugal",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/2204347318",
+   "lat": 41.140836,
+   "lon": -8.614859,
+   "kind": "amenity/restaurant",
+   "name": "CR",
+   "tags": {
+    "name": "CR",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Infante Dom Henrique",
+    "addr:housenumber": "77;79"
+   }
+  },
+  {
+   "id": "node/2053593496",
+   "lat": 41.14858,
+   "lon": -8.597795,
+   "kind": "amenity/post_office",
+   "name": "CTT Bonfim",
+   "tags": {
+    "name": "CTT Bonfim",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/2243044471",
+   "lat": 41.146852,
+   "lon": -8.608838,
+   "kind": "shop/weapons",
+   "name": "Cutelarias Finas",
+   "tags": {
+    "name": "Cutelarias Finas",
+    "shop": "weapons"
+   }
+  },
+  {
+   "id": "node/2206272565",
+   "lat": 41.140836,
+   "lon": -8.610788,
+   "kind": "amenity/restaurant",
+   "name": "D. Tonho",
+   "tags": {
+    "name": "D. Tonho",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2204447001",
+   "lat": 41.143103,
+   "lon": -8.608809,
+   "kind": "tourism/artwork",
+   "name": "Dom António Barroso",
+   "tags": {
+    "name": "Dom António Barroso",
+    "tourism": "artwork",
+    "addr:street": "Largo de Primeiro de Dezembro"
+   }
+  },
+  {
+   "id": "node/1684844554",
+   "lat": 41.148458,
+   "lon": -8.609575,
+   "kind": "amenity/parking_entrance",
+   "name": "Dom João I - Saída",
+   "tags": {
+    "name": "Dom João I - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2243738428",
+   "lat": 41.147073,
+   "lon": -8.609037,
+   "kind": "shop/clothes",
+   "name": "Don Lopo",
+   "tags": {
+    "name": "Don Lopo",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2245105107",
+   "lat": 41.145,
+   "lon": -8.612321,
+   "kind": "shop/doityourself",
+   "name": "Drogaria dos Lóios",
+   "tags": {
+    "name": "Drogaria dos Lóios",
+    "shop": "doityourself"
+   }
+  },
+  {
+   "id": "node/2204282504",
+   "lat": 41.140849,
+   "lon": -8.6102,
+   "kind": "tourism/artwork",
+   "name": "Duque da Ribeira",
+   "tags": {
+    "name": "Duque da Ribeira",
+    "tourism": "artwork",
+    "addr:street": "Rua da Lada"
+   }
+  },
+  {
+   "id": "node/2207669776",
+   "lat": 41.144567,
+   "lon": -8.612077,
+   "kind": "amenity/restaurant",
+   "name": "Em Canto",
+   "tags": {
+    "name": "Em Canto",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Afonso Martins Alho",
+    "addr:housenumber": "6",
+    "opening_hours": "Tu-Sa 12:00-22:30; Su 12:00-15:30",
+    "website": "https://em-canto.pt/"
+   }
+  },
+  {
+   "id": "node/2206428145",
+   "lat": 41.140626,
+   "lon": -8.614066,
+   "kind": "amenity/bar",
+   "name": "Encontro dos Amigos",
+   "tags": {
+    "name": "Encontro dos Amigos",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1278184343",
+   "lat": 41.149187,
+   "lon": -8.609031,
+   "kind": "shop/chemist",
+   "name": "Ervanária Bio Plantas",
+   "tags": {
+    "name": "Ervanária Bio Plantas",
+    "shop": "chemist",
+    "addr:street": "Rua Formosa",
+    "addr:housenumber": "416"
+   }
+  },
+  {
+   "id": "node/2206008224",
+   "lat": 41.143766,
+   "lon": -8.612387,
+   "kind": "amenity/bar",
+   "name": "Espaço Moçambique",
+   "tags": {
+    "name": "Espaço Moçambique",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2206428140",
+   "lat": 41.140544,
+   "lon": -8.613634,
+   "kind": "amenity/bar",
+   "name": "Está-se Bem",
+   "tags": {
+    "name": "Está-se Bem",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1316963161",
+   "lat": 41.156392,
+   "lon": -8.620385,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Boavista",
+   "tags": {
+    "name": "Farmácia Boavista",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua da Boavista",
+    "addr:housenumber": "601",
+    "addr:postcode": "4050-109",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa,Su 09:00-17:00",
+    "phone": "+351 222 005 443"
+   }
+  },
+  {
+   "id": "node/1313566090",
+   "lat": 41.149116,
+   "lon": -8.608805,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Central da Liga",
+   "tags": {
+    "name": "Farmácia Central da Liga",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Formosa",
+    "addr:housenumber": "404",
+    "addr:postcode": "4000-249",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00",
+    "phone": "+351 22 339 5495",
+    "contact:website": "https://farmacia.liga.pt/"
+   }
+  },
+  {
+   "id": "node/1422563105",
+   "lat": 41.15233,
+   "lon": -8.620776,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia da Boa Hora",
+   "tags": {
+    "name": "Farmácia da Boa Hora",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1316979571",
+   "lat": 41.16005,
+   "lon": -8.611892,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia da Lapa",
+   "tags": {
+    "name": "Farmácia da Lapa",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Antero de Quental",
+    "addr:housenumber": "211"
+   }
+  },
+  {
+   "id": "node/1316979577",
+   "lat": 41.155143,
+   "lon": -8.613452,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia do Campo",
+   "tags": {
+    "name": "Farmácia do Campo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça da República",
+    "addr:housenumber": "118;119"
+   }
+  },
+  {
+   "id": "node/1161739747",
+   "lat": 41.144779,
+   "lon": -8.606568,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Henriques",
+   "tags": {
+    "name": "Farmácia Henriques",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça da Batalha",
+    "addr:housenumber": "64",
+    "addr:postcode": "4000-101",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 08:30-19:30; Sa 09:00-13:00,14:00-18:30",
+    "contact:phone": "+351 222 005 173"
+   }
+  },
+  {
+   "id": "node/1295560716",
+   "lat": 41.155264,
+   "lon": -8.607784,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Oriental",
+   "tags": {
+    "name": "Farmácia Oriental",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua do Bonjardim",
+    "addr:housenumber": "727",
+    "opening_hours": "PH off"
+   }
+  },
+  {
+   "id": "node/1317539974",
+   "lat": 41.154429,
+   "lon": -8.599483,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia São Jerónimo",
+   "tags": {
+    "name": "Farmácia São Jerónimo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua de Santos Pousada",
+    "addr:housenumber": "636"
+   }
+  },
+  {
+   "id": "node/1216466497",
+   "lat": 41.149404,
+   "lon": -8.600556,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Soeiro",
+   "tags": {
+    "name": "Farmácia Soeiro",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua de Santos Pousada",
+    "addr:housenumber": "71"
+   }
+  },
+  {
+   "id": "node/2209115560",
+   "lat": 41.145925,
+   "lon": -8.61195,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Vitália",
+   "tags": {
+    "name": "Farmácia Vitália",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça da Liberdade",
+    "addr:housenumber": "37;35",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa 09:00-19:00",
+    "phone": "+351 222 004 133"
+   }
+  },
+  {
+   "id": "node/1278037411",
+   "lat": 41.140303,
+   "lon": -8.614337,
+   "kind": "amenity/restaurant",
+   "name": "Farol da Boa Nova",
+   "tags": {
+    "name": "Farol da Boa Nova",
+    "amenity": "restaurant",
+    "addr:street": "Muro dos Bacalhoeiros",
+    "addr:housenumber": "115;116"
+   }
+  },
+  {
+   "id": "node/1277647420",
+   "lat": 41.140912,
+   "lon": -8.610489,
+   "kind": "amenity/restaurant",
+   "name": "Fish Fish",
+   "tags": {
+    "name": "Fish Fish",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1295560715",
+   "lat": 41.155403,
+   "lon": -8.607746,
+   "kind": "shop/bakery",
+   "name": "Flor do Bonjardim",
+   "tags": {
+    "name": "Flor do Bonjardim",
+    "shop": "bakery",
+    "addr:street": "Rua do Bonjardim",
+    "addr:housenumber": "747",
+    "opening_hours": "07:00-20:00"
+   }
+  },
+  {
+   "id": "node/2204099919",
+   "lat": 41.147018,
+   "lon": -8.610218,
+   "kind": "amenity/restaurant",
+   "name": "Flor dos Congregados",
+   "tags": {
+    "name": "Flor dos Congregados",
+    "amenity": "restaurant",
+    "addr:street": "Viela dos Congregados",
+    "addr:housenumber": "11",
+    "opening_hours": "Tu-Sa 10:00-22:00; Mo 19:00-22:00"
+   }
+  },
+  {
+   "id": "node/2247078297",
+   "lat": 41.145698,
+   "lon": -8.616072,
+   "kind": "tourism/artwork",
+   "name": "Flora",
+   "tags": {
+    "name": "Flora",
+    "tourism": "artwork",
+    "addr:street": "Jardim João Chagas"
+   }
+  },
+  {
+   "id": "node/2213052165",
+   "lat": 41.141298,
+   "lon": -8.617943,
+   "kind": "amenity/cafe",
+   "name": "Forno Velho",
+   "tags": {
+    "name": "Forno Velho",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2204347300",
+   "lat": 41.140283,
+   "lon": -8.615068,
+   "kind": "amenity/pub",
+   "name": "Fragata Real",
+   "tags": {
+    "name": "Fragata Real",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2246195626",
+   "lat": 41.147359,
+   "lon": -8.614171,
+   "kind": "shop/vacant",
+   "name": "Galeria Nasoni",
+   "tags": {
+    "name": "Galeria Nasoni",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "node/2204179845",
+   "lat": 41.145999,
+   "lon": -8.60959,
+   "kind": "amenity/nightclub",
+   "name": "Gare Club",
+   "tags": {
+    "name": "Gare Club",
+    "amenity": "nightclub",
+    "addr:street": "Rua da Madeira",
+    "addr:city": "Porto",
+    "website": "https://shotgun.live/en/venues/gare-porto"
+   }
+  },
+  {
+   "id": "node/2206294640",
+   "lat": 41.14084,
+   "lon": -8.612022,
+   "kind": "amenity/pub",
+   "name": "Granel",
+   "tags": {
+    "name": "Granel",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1804497642",
+   "lat": 41.147822,
+   "lon": -8.611539,
+   "kind": "amenity/cafe",
+   "name": "Guarany Café-Restaurante",
+   "tags": {
+    "name": "Guarany Café-Restaurante",
+    "amenity": "cafe",
+    "addr:street": "Avenida dos Aliados",
+    "addr:housenumber": "89",
+    "addr:postcode": "4000-066",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Su 09:00-22:00; Dec 25 off; Jan 1 off",
+    "contact:phone": "+351 223 321272",
+    "contact:website": "www.cafeguarany.com"
+   }
+  },
+  {
+   "id": "node/1223740137",
+   "lat": 41.141819,
+   "lon": -8.61489,
+   "kind": "amenity/nightclub",
+   "name": "Hard Club",
+   "tags": {
+    "name": "Hard Club",
+    "amenity": "nightclub",
+    "addr:street": "Mercado Ferreira Borges",
+    "addr:postcode": "4050-252",
+    "addr:city": "Porto",
+    "phone": "+351 707 100021",
+    "website": "https://www.hard-club.com/"
+   }
+  },
+  {
+   "id": "node/2247441964",
+   "lat": 41.144056,
+   "lon": -8.617213,
+   "kind": "tourism/guest_house",
+   "name": "Hospedaria das Taipas",
+   "tags": {
+    "name": "Hospedaria das Taipas",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/473890464",
+   "lat": 41.158334,
+   "lon": -8.606774,
+   "kind": "tourism/hotel",
+   "name": "Hotel Grande Rio",
+   "tags": {
+    "name": "Hotel Grande Rio",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2206232302",
+   "lat": 41.14279,
+   "lon": -8.608901,
+   "kind": "amenity/parking",
+   "name": "I. António Barroso",
+   "tags": {
+    "name": "I. António Barroso",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2208169741",
+   "lat": 41.145028,
+   "lon": -8.61122,
+   "kind": "shop/travel_agency",
+   "name": "In Travel",
+   "tags": {
+    "name": "In Travel",
+    "shop": "travel_agency",
+    "addr:street": "Praça de Almeida Garrett",
+    "addr:housenumber": "6",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2053592541",
+   "lat": 41.148736,
+   "lon": -8.597922,
+   "kind": "shop/hairdresser",
+   "name": "Kebell Men Care",
+   "tags": {
+    "name": "Kebell Men Care",
+    "shop": "hairdresser",
+    "addr:street": "Rua do Bonfim",
+    "addr:housenumber": "71",
+    "addr:postcode": "4300-295",
+    "opening_hours": "Mo-Sa 09:30-19:00; PH off",
+    "contact:website": "https://kebell.pt/"
+   }
+  },
+  {
+   "id": "node/2245413296",
+   "lat": 41.146477,
+   "lon": -8.610113,
+   "kind": "shop/jewelry",
+   "name": "Kiko Ouriversarias",
+   "tags": {
+    "name": "Kiko Ouriversarias",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2196398258",
+   "lat": 41.146969,
+   "lon": -8.614399,
+   "kind": "amenity/restaurant",
+   "name": "La Bohème",
+   "tags": {
+    "name": "La Bohème",
+    "amenity": "restaurant",
+    "addr:street": "Rua das Galerias de Paris",
+    "addr:housenumber": "40",
+    "addr:postcode": "4050-284",
+    "addr:city": "Porto",
+    "contact:website": "www.laboheme.com.pt"
+   }
+  },
+  {
+   "id": "node/2198356332",
+   "lat": 41.149999,
+   "lon": -8.617661,
+   "kind": "shop/hairdresser",
+   "name": "Lab Sixtyone",
+   "tags": {
+    "name": "Lab Sixtyone",
+    "shop": "hairdresser",
+    "addr:street": "Rua de Miguel Bombarda",
+    "addr:housenumber": "61-65",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2232547386",
+   "lat": 41.146469,
+   "lon": -8.604868,
+   "kind": "amenity/cafe",
+   "name": "Lado B Café Francesinha",
+   "tags": {
+    "name": "Lado B Café Francesinha",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2243032374",
+   "lat": 41.146468,
+   "lon": -8.609743,
+   "kind": "tourism/gallery",
+   "name": "Leica Gallery Porto",
+   "tags": {
+    "name": "Leica Gallery Porto",
+    "tourism": "gallery",
+    "addr:street": "Rua de Sá da Bandeira",
+    "addr:housenumber": "48",
+    "addr:postcode": "4000-427",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-13:00,14:00-18:30",
+    "contact:website": "https://pt.leica-camera.com/leica-gallery/"
+   }
+  },
+  {
+   "id": "node/2245134899",
+   "lat": 41.144726,
+   "lon": -8.604517,
+   "kind": "amenity/cafe",
+   "name": "Lua Nova",
+   "tags": {
+    "name": "Lua Nova",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2204347240",
+   "lat": 41.140144,
+   "lon": -8.615611,
+   "kind": "amenity/restaurant",
+   "name": "Mal Cozinhado",
+   "tags": {
+    "name": "Mal Cozinhado",
+    "amenity": "restaurant",
+    "contact:phone": "+351 222 081319",
+    "contact:website": "http://www.malcozinhado.pt"
+   }
+  },
+  {
+   "id": "node/2207202584",
+   "lat": 41.143139,
+   "lon": -8.614563,
+   "kind": "amenity/cafe",
+   "name": "Manteigaria Fábrica de Pasteéis de Nata",
+   "tags": {
+    "name": "Manteigaria Fábrica de Pasteéis de Nata",
+    "amenity": "cafe",
+    "addr:street": "Largo de São Domingos"
+   }
+  },
+  {
+   "id": "node/2243677098",
+   "lat": 41.146335,
+   "lon": -8.607185,
+   "kind": "amenity/cafe",
+   "name": "Marbella",
+   "tags": {
+    "name": "Marbella",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2204347295",
+   "lat": 41.140888,
+   "lon": -8.611705,
+   "kind": "amenity/restaurant",
+   "name": "Marina",
+   "tags": {
+    "name": "Marina",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2232562405",
+   "lat": 41.14667,
+   "lon": -8.605811,
+   "kind": "amenity/bar",
+   "name": "Maus Hábitos",
+   "tags": {
+    "name": "Maus Hábitos",
+    "amenity": "bar",
+    "addr:street": "Rua de Passos Manuel",
+    "addr:housenumber": "178",
+    "addr:postcode": "4000-385",
+    "addr:city": "Porto",
+    "opening_hours": "Mo 18:00-24:00; Tu-Th 12:00-24:00; Fr 00:00-02:00,12:00-24:00; Sa 00:00-06:00,12:00-24:00; Su 00:00-06:00",
+    "contact:phone": "+351 222 087268",
+    "contact:website": "www.maushabitos.com"
+   }
+  },
+  {
+   "id": "node/1278714045",
+   "lat": 41.146634,
+   "lon": -8.610797,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Praça da Liberdade",
+    "addr:housenumber": "126",
+    "addr:postcode": "4000-322",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Th,Su 08:00-05:00; Fr,Sa 08:00-06:00; PH -1 day 08:00-06:00",
+    "contact:phone": "+351 222 013 248",
+    "website": "https://www.mcdonalds.pt/restaurantes/imperial-aliados-porto/"
+   }
+  },
+  {
+   "id": "node/2206428130",
+   "lat": 41.140463,
+   "lon": -8.613465,
+   "kind": "amenity/bar",
+   "name": "Meeting Point",
+   "tags": {
+    "name": "Meeting Point",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2204255042",
+   "lat": 41.140557,
+   "lon": -8.610951,
+   "kind": "tourism/artwork",
+   "name": "Memória da Ponte das Barcas (Lado do Porto)",
+   "tags": {
+    "name": "Memória da Ponte das Barcas (Lado do Porto)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2245786925",
+   "lat": 41.147152,
+   "lon": -8.611255,
+   "kind": "amenity/fountain",
+   "name": "Menina Nua - A Juventude",
+   "tags": {
+    "name": "Menina Nua - A Juventude",
+    "amenity": "fountain",
+    "tourism": "artwork",
+    "addr:street": "Avenida dos Aliados",
+    "addr:housenumber": "s/n"
+   }
+  },
+  {
+   "id": "node/2245786966",
+   "lat": 41.147616,
+   "lon": -8.611164,
+   "kind": "tourism/artwork",
+   "name": "Meninos - \"A abundância\"",
+   "tags": {
+    "name": "Meninos - \"A abundância\"",
+    "tourism": "artwork",
+    "addr:street": "Avenida dos Aliados"
+   }
+  },
+  {
+   "id": "node/2206349282",
+   "lat": 41.141132,
+   "lon": -8.612899,
+   "kind": "amenity/bar",
+   "name": "Mercadores",
+   "tags": {
+    "name": "Mercadores",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1277647424",
+   "lat": 41.140814,
+   "lon": -8.610584,
+   "kind": "amenity/restaurant",
+   "name": "Mira Douro",
+   "tags": {
+    "name": "Mira Douro",
+    "amenity": "restaurant",
+    "addr:street": "Cais da Ribeira",
+    "addr:housenumber": "1; 2",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2205918391",
+   "lat": 41.142426,
+   "lon": -8.612622,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro da Rua das Aldas",
+   "tags": {
+    "name": "Miradouro da Rua das Aldas",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2205918631",
+   "lat": 41.142061,
+   "lon": -8.612943,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro do Largo do Colégio",
+   "tags": {
+    "name": "Miradouro do Largo do Colégio",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2255178454",
+   "lat": 41.144478,
+   "lon": -8.618605,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro do Passeio das Virtudes",
+   "tags": {
+    "name": "Miradouro do Passeio das Virtudes",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2205918557",
+   "lat": 41.142309,
+   "lon": -8.612046,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro do Terreiro da Sé",
+   "tags": {
+    "name": "Miradouro do Terreiro da Sé",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2206214891",
+   "lat": 41.142234,
+   "lon": -8.612574,
+   "kind": "tourism/museum",
+   "name": "Museu de Arte Sacra e Arqueologia",
+   "tags": {
+    "name": "Museu de Arte Sacra e Arqueologia",
+    "tourism": "museum",
+    "addr:street": "Largo do Colégio",
+    "addr:postcode": "4050-208",
+    "addr:city": "Porto",
+    "opening_hours": "Sa 10:00-13:00, 14:00-18:00; PH off; Mo 10:00-17:00; Tu-Fr 09:00-17:00",
+    "phone": "+351 223 395 020",
+    "website": "https://www.diocese-porto.pt/pt/museu-de-arte-sacra-e-arqueologia/"
+   }
+  },
+  {
+   "id": "node/2245273253",
+   "lat": 41.142025,
+   "lon": -8.616815,
+   "kind": "amenity/cafe",
+   "name": "Nova Estrela",
+   "tags": {
+    "name": "Nova Estrela",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2246117828",
+   "lat": 41.148151,
+   "lon": -8.614334,
+   "kind": "amenity/cafe",
+   "name": "O Diplomata",
+   "tags": {
+    "name": "O Diplomata",
+    "amenity": "cafe",
+    "addr:street": "Rua de José Falcão",
+    "addr:housenumber": "32",
+    "addr:postcode": "4050-314",
+    "addr:city": "Porto",
+    "opening_hours": "We-Su 09:00-16:00",
+    "phone": "+351 960 188 203",
+    "website": "https://www.facebook.com/odiplomatabar/"
+   }
+  },
+  {
+   "id": "node/2213211042",
+   "lat": 41.142314,
+   "lon": -8.617497,
+   "kind": "amenity/restaurant",
+   "name": "O Fado",
+   "tags": {
+    "name": "O Fado",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2245968861",
+   "lat": 41.146029,
+   "lon": -8.613115,
+   "kind": "amenity/cafe",
+   "name": "O Forno dos Clérigos",
+   "tags": {
+    "name": "O Forno dos Clérigos",
+    "amenity": "cafe",
+    "addr:street": "Rua dos Clérigos",
+    "addr:housenumber": "64-68",
+    "addr:city": "Porto",
+    "phone": "+351 222083928"
+   }
+  },
+  {
+   "id": "node/2204347241",
+   "lat": 41.140079,
+   "lon": -8.615139,
+   "kind": "amenity/pub",
+   "name": "O Muro",
+   "tags": {
+    "name": "O Muro",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2245105109",
+   "lat": 41.145986,
+   "lon": -8.609722,
+   "kind": "amenity/restaurant",
+   "name": "O Rápido",
+   "tags": {
+    "name": "O Rápido",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2245080993",
+   "lat": 41.142535,
+   "lon": -8.610294,
+   "kind": "amenity/pub",
+   "name": "Oásis da Sé",
+   "tags": {
+    "name": "Oásis da Sé",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2206516829",
+   "lat": 41.140363,
+   "lon": -8.614815,
+   "kind": "amenity/pub",
+   "name": "Ode",
+   "tags": {
+    "name": "Ode",
+    "amenity": "pub",
+    "addr:street": "Largo do Terreiro",
+    "addr:housenumber": "7;8"
+   }
+  },
+  {
+   "id": "node/2204347281",
+   "lat": 41.140497,
+   "lon": -8.613913,
+   "kind": "amenity/restaurant",
+   "name": "Ora Viva",
+   "tags": {
+    "name": "Ora Viva",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2210643419",
+   "lat": 41.145395,
+   "lon": -8.613262,
+   "kind": "amenity/place_of_worship",
+   "name": "Oratório de Nossa Senhora da Silva",
+   "tags": {
+    "name": "Oratório de Nossa Senhora da Silva",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/2204099961",
+   "lat": 41.147867,
+   "lon": -8.609188,
+   "kind": "tourism/artwork",
+   "name": "Os Corcéis",
+   "tags": {
+    "name": "Os Corcéis",
+    "tourism": "artwork",
+    "addr:street": "Praça de Dom João I"
+   }
+  },
+  {
+   "id": "node/2053592544",
+   "lat": 41.14868,
+   "lon": -8.598031,
+   "kind": "shop/optician",
+   "name": "Òtica Visão Central",
+   "tags": {
+    "name": "Òtica Visão Central",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/1788784962",
+   "lat": 41.144568,
+   "lon": -8.617612,
+   "kind": "amenity/parking_entrance",
+   "name": "Palácio da Justiça",
+   "tags": {
+    "name": "Palácio da Justiça",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1234709031",
+   "lat": 41.146731,
+   "lon": -8.617576,
+   "kind": "amenity/parking_entrance",
+   "name": "Palácio da Justiça - Saída",
+   "tags": {
+    "name": "Palácio da Justiça - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2208055757",
+   "lat": 41.142688,
+   "lon": -8.615014,
+   "kind": "amenity/arts_centre",
+   "name": "Palácio das Artes",
+   "tags": {
+    "name": "Palácio das Artes",
+    "amenity": "arts_centre",
+    "addr:street": "Largo de São Domingos",
+    "addr:housenumber": "21",
+    "addr:postcode": "4050-545",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 09:30-18:00",
+    "contact:phone": "+351 223 393 530 ;+351 223 393 544",
+    "contact:website": "https://www.fjuventude.pt/pt/onde-estamos/palacio-das-artes"
+   }
+  },
+  {
+   "id": "node/2245250787",
+   "lat": 41.140572,
+   "lon": -8.613488,
+   "kind": "amenity/restaurant",
+   "name": "Paparocco",
+   "tags": {
+    "name": "Paparocco",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1874211608",
+   "lat": 41.147659,
+   "lon": -8.621898,
+   "kind": "amenity/bicycle_parking",
+   "name": "Parque do Museu Soares dos Reis",
+   "tags": {
+    "name": "Parque do Museu Soares dos Reis",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/2205076681",
+   "lat": 41.142541,
+   "lon": -8.611948,
+   "kind": "tourism/artwork",
+   "name": "Pelourinho do Porto",
+   "tags": {
+    "name": "Pelourinho do Porto",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2208394423",
+   "lat": 41.145053,
+   "lon": -8.610331,
+   "kind": "tourism/guest_house",
+   "name": "Pensão Douro",
+   "tags": {
+    "name": "Pensão Douro",
+    "tourism": "guest_house",
+    "addr:street": "Rua do Loureiro",
+    "addr:housenumber": "54"
+   }
+  },
+  {
+   "id": "node/2243032321",
+   "lat": 41.146615,
+   "lon": -8.609379,
+   "kind": "shop/cosmetics",
+   "name": "Perfumes & Companhia",
+   "tags": {
+    "name": "Perfumes & Companhia",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/2206428166",
+   "lat": 41.14069,
+   "lon": -8.61375,
+   "kind": "amenity/pub",
+   "name": "Petrus Wine Caffé",
+   "tags": {
+    "name": "Petrus Wine Caffé",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2204347238",
+   "lat": 41.14058,
+   "lon": -8.612008,
+   "kind": "amenity/restaurant",
+   "name": "Peza Arroz - Filha da Mãe Preta",
+   "tags": {
+    "name": "Peza Arroz - Filha da Mãe Preta",
+    "amenity": "restaurant",
+    "addr:street": "Cais da Ribeira",
+    "addr:housenumber": "39A; 40;41;42",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/2206516780",
+   "lat": 41.140663,
+   "lon": -8.615405,
+   "kind": "amenity/cafe",
+   "name": "Pimm's",
+   "tags": {
+    "name": "Pimm's",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2206402515",
+   "lat": 41.1407,
+   "lon": -8.612821,
+   "kind": "amenity/pub",
+   "name": "Pipas",
+   "tags": {
+    "name": "Pipas",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2204179798",
+   "lat": 41.147115,
+   "lon": -8.608151,
+   "kind": "amenity/nightclub",
+   "name": "Pitch Club",
+   "tags": {
+    "name": "Pitch Club",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/2245273257",
+   "lat": 41.140882,
+   "lon": -8.611877,
+   "kind": "amenity/restaurant",
+   "name": "Porta Larga",
+   "tags": {
+    "name": "Porta Larga",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2196398256",
+   "lat": 41.147453,
+   "lon": -8.614126,
+   "kind": "amenity/bar",
+   "name": "Portinho",
+   "tags": {
+    "name": "Portinho",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2206403837",
+   "lat": 41.141038,
+   "lon": -8.612894,
+   "kind": "amenity/pub",
+   "name": "Porto de Encontro",
+   "tags": {
+    "name": "Porto de Encontro",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2206428154",
+   "lat": 41.140524,
+   "lon": -8.613802,
+   "kind": "amenity/pub",
+   "name": "Porto Feio",
+   "tags": {
+    "name": "Porto Feio",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/987218116",
+   "lat": 41.153331,
+   "lon": -8.602372,
+   "kind": "amenity/cafe",
+   "name": "Porto Santo",
+   "tags": {
+    "name": "Porto Santo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2204347243",
+   "lat": 41.140691,
+   "lon": -8.613472,
+   "kind": "amenity/restaurant",
+   "name": "Postigo do Carvão",
+   "tags": {
+    "name": "Postigo do Carvão",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2245413313",
+   "lat": 41.146814,
+   "lon": -8.610881,
+   "kind": "tourism/information",
+   "name": "Posto de Informação Turística Oficial do Porto (Aliados)",
+   "tags": {
+    "name": "Posto de Informação Turística Oficial do Porto (Aliados)",
+    "tourism": "information",
+    "opening_hours": "Nov-Apr 09:30-17:00; May-Oct 09:30-18:30",
+    "website": "https://visitporto.travel/"
+   }
+  },
+  {
+   "id": "node/2086439970",
+   "lat": 41.145946,
+   "lon": -8.614529,
+   "kind": "amenity/parking_entrance",
+   "name": "Praça de Lisboa",
+   "tags": {
+    "name": "Praça de Lisboa",
+    "amenity": "parking_entrance",
+    "addr:street": "Rua de São Filipe de Nery",
+    "addr:postcode": "4050-546",
+    "addr:city": "Porto",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2204282649",
+   "lat": 41.140838,
+   "lon": -8.611304,
+   "kind": "amenity/pub",
+   "name": "Prioridade",
+   "tags": {
+    "name": "Prioridade",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2247078310",
+   "lat": 41.14542,
+   "lon": -8.616242,
+   "kind": "tourism/artwork",
+   "name": "Rapto de Ganimedes",
+   "tags": {
+    "name": "Rapto de Ganimedes",
+    "tourism": "artwork",
+    "addr:street": "Jaedim de João Chagas"
+   }
+  },
+  {
+   "id": "node/2246249989",
+   "lat": 41.14775,
+   "lon": -8.614415,
+   "kind": "shop/clothes",
+   "name": "Raras Socks",
+   "tags": {
+    "name": "Raras Socks",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1487171479",
+   "lat": 41.156661,
+   "lon": -8.621011,
+   "kind": "amenity/restaurant",
+   "name": "Ravioli",
+   "tags": {
+    "name": "Ravioli",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Boavista",
+    "addr:housenumber": "656",
+    "opening_hours": "Tu-Sa 12:00-15:00, 18:30-23:00; Mo 12:00-15:00",
+    "phone": "+351 222 010 703;+351915462877"
+   }
+  },
+  {
+   "id": "node/2222378717",
+   "lat": 41.145371,
+   "lon": -8.603351,
+   "kind": "office/estate_agent",
+   "name": "RE/MAX Talent",
+   "tags": {
+    "name": "RE/MAX Talent",
+    "office": "estate_agent",
+    "addr:street": "Avenida de Rodrigues de Freitas",
+    "addr:housenumber": "365",
+    "addr:postcode": "4000-238",
+    "addr:city": "Porto",
+    "contact:phone": "+351 222 081 372",
+    "website": "https://www.remax.pt/talent"
+   }
+  },
+  {
+   "id": "node/2247441963",
+   "lat": 41.144192,
+   "lon": -8.616946,
+   "kind": "amenity/restaurant",
+   "name": "Rei dos Galos",
+   "tags": {
+    "name": "Rei dos Galos",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1263419262",
+   "lat": 41.154814,
+   "lon": -8.616274,
+   "kind": "tourism/hotel",
+   "name": "Residencial Brasília",
+   "tags": {
+    "name": "Residencial Brasília",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2209115564",
+   "lat": 41.14594,
+   "lon": -8.61116,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Astória",
+   "tags": {
+    "name": "Restaurante Astória",
+    "amenity": "restaurant",
+    "addr:street": "Praça da Liberdade",
+    "addr:housenumber": "25",
+    "addr:postcode": "4000-322",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Su 12:30-15:30,19:30-22:30",
+    "website": "https://astoriarestaurante.com"
+   }
+  },
+  {
+   "id": "node/2203899468",
+   "lat": 41.149682,
+   "lon": -8.611442,
+   "kind": "shop/vacant",
+   "name": "Restaurante Capitólio",
+   "tags": {
+    "name": "Restaurante Capitólio",
+    "shop": "vacant",
+    "addr:street": "Praça General Humberto Delgado",
+    "addr:housenumber": "295"
+   }
+  },
+  {
+   "id": "node/2206254375",
+   "lat": 41.14128,
+   "lon": -8.610539,
+   "kind": "tourism/artwork",
+   "name": "Ribeira Negra",
+   "tags": {
+    "name": "Ribeira Negra",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2245273260",
+   "lat": 41.140625,
+   "lon": -8.612069,
+   "kind": "amenity/restaurant",
+   "name": "Ribeira Restaurante Bar",
+   "tags": {
+    "name": "Ribeira Restaurante Bar",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Cima do Muro",
+    "addr:housenumber": "42",
+    "addr:city": "Porto",
+    "phone": "+351 223 284 427; +351 914 874 250"
+   }
+  },
+  {
+   "id": "node/2203974025",
+   "lat": 41.147672,
+   "lon": -8.609521,
+   "kind": "tourism/information",
+   "name": "Rua do Bonjardim",
+   "tags": {
+    "name": "Rua do Bonjardim",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/2204446906",
+   "lat": 41.14153,
+   "lon": -8.613915,
+   "kind": "amenity/bar",
+   "name": "Ryan's Irish Pub",
+   "tags": {
+    "name": "Ryan's Irish Pub",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2245250786",
+   "lat": 41.14087,
+   "lon": -8.611064,
+   "kind": "amenity/bar",
+   "name": "Saloon",
+   "tags": {
+    "name": "Saloon",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2245144180",
+   "lat": 41.145622,
+   "lon": -8.611078,
+   "kind": "amenity/bank",
+   "name": "Santander",
+   "tags": {
+    "name": "Santander",
+    "amenity": "bank",
+    "addr:street": "Praça de Almeida Garrett",
+    "addr:housenumber": "33;37",
+    "addr:postcode": "4000-069",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 08:30-15:00",
+    "phone": "+351 223 394 500",
+    "website": "https://www.santandertotta.pt"
+   }
+  },
+  {
+   "id": "node/2245134895",
+   "lat": 41.145071,
+   "lon": -8.604586,
+   "kind": "amenity/cafe",
+   "name": "Seara Doce",
+   "tags": {
+    "name": "Seara Doce",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2246195620",
+   "lat": 41.146063,
+   "lon": -8.613613,
+   "kind": "shop/electronics",
+   "name": "Siemens",
+   "tags": {
+    "name": "Siemens",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/2246270111",
+   "lat": 41.147411,
+   "lon": -8.61472,
+   "kind": "shop/bakery",
+   "name": "Solar do Pão Quente",
+   "tags": {
+    "name": "Solar do Pão Quente",
+    "shop": "bakery",
+    "addr:street": "Praça Guilherme Gomes Fernandes",
+    "addr:housenumber": "36"
+   }
+  },
+  {
+   "id": "node/2204446934",
+   "lat": 41.141984,
+   "lon": -8.614107,
+   "kind": "amenity/restaurant",
+   "name": "Solar do Pátio - Restaurante Bar",
+   "tags": {
+    "name": "Solar do Pátio - Restaurante Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1278190164",
+   "lat": 41.145783,
+   "lon": -8.613504,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Rua dos Clérigos",
+    "addr:housenumber": "73",
+    "addr:postcode": "4050-205",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Fr 07:30-21:00; Sa 07:30-21:30; Su,PH 07:30-20:30",
+    "website": "https://www.starbucks.pt/"
+   }
+  },
+  {
+   "id": "node/2204099954",
+   "lat": 41.148721,
+   "lon": -8.60957,
+   "kind": "amenity/cafe",
+   "name": "Sublime",
+   "tags": {
+    "name": "Sublime",
+    "amenity": "cafe",
+    "addr:street": "Rua de Rodrigues Sampaio"
+   }
+  },
+  {
+   "id": "node/2246117829",
+   "lat": 41.147698,
+   "lon": -8.613349,
+   "kind": "shop/tobacco",
+   "name": "Tabacaria Avis",
+   "tags": {
+    "name": "Tabacaria Avis",
+    "shop": "tobacco",
+    "opening_hours": "Fr,Sa 10:00-04:00"
+   }
+  },
+  {
+   "id": "node/2207586610",
+   "lat": 41.14229,
+   "lon": -8.61585,
+   "kind": "amenity/bar",
+   "name": "Tango",
+   "tags": {
+    "name": "Tango",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1295575255",
+   "lat": 41.15504,
+   "lon": -8.607744,
+   "kind": "shop/cannabis",
+   "name": "The Art of Joint",
+   "tags": {
+    "name": "The Art of Joint",
+    "shop": "cannabis",
+    "addr:street": "Rua do Bonjardim",
+    "addr:housenumber": "711",
+    "addr:postcode": "4000-124",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 14:00-20:00",
+    "contact:phone": "+351 22 321 8212",
+    "contact:website": "https://theartofjoint.com/"
+   }
+  },
+  {
+   "id": "node/2245273254",
+   "lat": 41.141647,
+   "lon": -8.613047,
+   "kind": "shop/alcohol",
+   "name": "The Wine Box",
+   "tags": {
+    "name": "The Wine Box",
+    "shop": "alcohol",
+    "addr:street": "Rua dos Mercadores",
+    "addr:housenumber": "72",
+    "opening_hours": "Mo-Su 10:00-00:00"
+   }
+  },
+  {
+   "id": "node/2204347234",
+   "lat": 41.140827,
+   "lon": -8.613233,
+   "kind": "shop/travel_agency",
+   "name": "Tomás do Douro",
+   "tags": {
+    "name": "Tomás do Douro",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/2207202594",
+   "lat": 41.143058,
+   "lon": -8.614553,
+   "kind": "amenity/restaurant",
+   "name": "Traça",
+   "tags": {
+    "name": "Traça",
+    "amenity": "restaurant",
+    "addr:street": "Largo de São Domingos"
+   }
+  },
+  {
+   "id": "node/1295575257",
+   "lat": 41.154958,
+   "lon": -8.609095,
+   "kind": "amenity/cafe",
+   "name": "Transturística",
+   "tags": {
+    "name": "Transturística",
+    "amenity": "cafe",
+    "opening_hours": "PH off"
+   }
+  },
+  {
+   "id": "node/2247078305",
+   "lat": 41.14595,
+   "lon": -8.617368,
+   "kind": "tourism/artwork",
+   "name": "Treze a Rir Uns dos Outros",
+   "tags": {
+    "name": "Treze a Rir Uns dos Outros",
+    "tourism": "artwork",
+    "addr:street": "Jardim João Chagas"
+   }
+  },
+  {
+   "id": "node/2213095675",
+   "lat": 41.141781,
+   "lon": -8.617503,
+   "kind": "amenity/courthouse",
+   "name": "Tribunal das Varas Criminais do Porto",
+   "tags": {
+    "name": "Tribunal das Varas Criminais do Porto",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "node/2208864704",
+   "lat": 41.145774,
+   "lon": -8.607394,
+   "kind": "amenity/cafe",
+   "name": "Tropical - Café Snack-Bar Restaurante",
+   "tags": {
+    "name": "Tropical - Café Snack-Bar Restaurante",
+    "amenity": "cafe",
+    "addr:street": "Praça da Batalha",
+    "addr:housenumber": "132",
+    "addr:city": "Porto"
+   }
+  },
+  {
+   "id": "node/1278707844",
+   "lat": 41.1482,
+   "lon": -8.613738,
+   "kind": "healthcare/physiotherapist",
+   "name": "Trust",
+   "tags": {
+    "name": "Trust",
+    "healthcare": "physiotherapist",
+    "website": "http://www.bookmania.pt"
+   }
+  },
+  {
+   "id": "node/2245852420",
+   "lat": 41.147025,
+   "lon": -8.611645,
+   "kind": "shop/clothes",
+   "name": "Unic",
+   "tags": {
+    "name": "Unic",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2206240419",
+   "lat": 41.14296,
+   "lon": -8.608697,
+   "kind": "amenity/clinic",
+   "name": "USF Rainha D. Amélia",
+   "tags": {
+    "name": "USF Rainha D. Amélia",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Rua de Saraiva de Carvalho",
+    "addr:housenumber": "130"
+   }
+  },
+  {
+   "id": "node/2247441970",
+   "lat": 41.143417,
+   "lon": -8.617607,
+   "kind": "amenity/cafe",
+   "name": "Vasquinho",
+   "tags": {
+    "name": "Vasquinho",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2205076717",
+   "lat": 41.14315,
+   "lon": -8.611156,
+   "kind": "tourism/artwork",
+   "name": "Vímara Peres",
+   "tags": {
+    "name": "Vímara Peres",
+    "tourism": "artwork",
+    "addr:street": "Rua Tareija Vaz de Altaro"
+   }
+  },
+  {
+   "id": "node/2204347341",
+   "lat": 41.140022,
+   "lon": -8.615406,
+   "kind": "amenity/restaurant",
+   "name": "Vinas d'Alho",
+   "tags": {
+    "name": "Vinas d'Alho",
+    "amenity": "restaurant",
+    "contact:phone": "+351 222 012874",
+    "contact:website": "http://www.vinhasdalho.com/"
+   }
+  },
+  {
+   "id": "node/2246195623",
+   "lat": 41.146267,
+   "lon": -8.613956,
+   "kind": "shop/pottery",
+   "name": "Vista Alegre",
+   "tags": {
+    "name": "Vista Alegre",
+    "shop": "pottery",
+    "website": "https://vistaalegre.com"
+   }
+  },
+  {
+   "id": "node/2243091041",
+   "lat": 41.14698,
+   "lon": -8.608725,
+   "kind": "shop/mobile_phone",
+   "name": "Xiaomi",
+   "tags": {
+    "name": "Xiaomi",
+    "shop": "mobile_phone",
+    "addr:street": "Rua de Sá da Bandeira",
+    "addr:housenumber": "120",
+    "addr:postcode": "4000-381",
+    "addr:city": "Porto",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+351933002952",
+    "website": "http://XiaomiStore.pt"
+   }
+  },
+  {
+   "id": "node/1295575256",
+   "lat": 41.155267,
+   "lon": -8.608828,
+   "kind": "tourism/guest_house",
+   "name": "Yellow House",
+   "tags": {
+    "name": "Yellow House",
+    "tourism": "guest_house",
+    "addr:street": "Rua de João Regras",
+    "addr:housenumber": "96"
+   }
+  },
+  {
+   "id": "node/2247361525",
+   "lat": 41.146858,
+   "lon": -8.617144,
+   "kind": "amenity/restaurant",
+   "name": "Zé Bota",
+   "tags": {
+    "name": "Zé Bota",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2206402533",
+   "lat": 41.140766,
+   "lon": -8.61284,
+   "kind": "amenity/bar",
+   "name": "Zénite",
+   "tags": {
+    "name": "Zénite",
+    "amenity": "bar"
+   }
+  }
+ ]
+}

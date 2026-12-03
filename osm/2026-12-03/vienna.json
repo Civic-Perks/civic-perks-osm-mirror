@@ -1,0 +1,4382 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "vienna",
+ "point": {
+  "lat": 48.20833,
+  "lon": 16.3725
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:17:41.090Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:16:06Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/344666762",
+   "lat": 48.206023,
+   "lon": 16.386518,
+   "kind": "amenity/pub",
+   "name": "'s Stammbeisl",
+   "tags": {
+    "name": "'s Stammbeisl",
+    "amenity": "pub",
+    "addr:street": "Ditscheinergasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-24:00"
+   }
+  },
+  {
+   "id": "node/13144199139",
+   "lat": 48.207218,
+   "lon": 16.368267,
+   "kind": "amenity/waste_basket",
+   "name": "\"I tram von Mist\"",
+   "tags": {
+    "name": "\"I tram von Mist\"",
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "id": "node/567053699",
+   "lat": 48.207445,
+   "lon": 16.37186,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "addr:street": "Kärntner Straße",
+    "addr:housenumber": "7",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/14017944056",
+   "lat": 48.209678,
+   "lon": 16.35942,
+   "kind": "tourism/attraction",
+   "name": "#wienliebe",
+   "tags": {
+    "name": "#wienliebe",
+    "tourism": "attraction",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/12070658999",
+   "lat": 48.202282,
+   "lon": 16.368498,
+   "kind": "shop/mobile_phone",
+   "name": "1., Phone Store",
+   "tags": {
+    "name": "1., Phone Store",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/4239973192",
+   "lat": 48.206341,
+   "lon": 16.370279,
+   "kind": "amenity/bar",
+   "name": "1010 Bar Cafe",
+   "tags": {
+    "name": "1010 Bar Cafe",
+    "amenity": "bar",
+    "opening_hours": "Mo-Sa 12:00-01:00"
+   }
+  },
+  {
+   "id": "node/10121480027",
+   "lat": 48.201765,
+   "lon": 16.370734,
+   "kind": "shop/jewelry",
+   "name": "123 Gold",
+   "tags": {
+    "name": "123 Gold",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/526684628",
+   "lat": 48.203385,
+   "lon": 16.373058,
+   "kind": "amenity/restaurant",
+   "name": "1516 Brewing Company",
+   "tags": {
+    "name": "1516 Brewing Company",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 10:00-02:00; Fr 10:00-03:00; Sa 11:00-03:00; Su 11:00-02:00",
+    "phone": "+43 1 9611516",
+    "website": "https://www.1516brewingcompany.com/"
+   }
+  },
+  {
+   "id": "node/10893255230",
+   "lat": 48.216129,
+   "lon": 16.362213,
+   "kind": "shop/beauty",
+   "name": "1st Beautinum",
+   "tags": {
+    "name": "1st Beautinum",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/4187164249",
+   "lat": 48.207868,
+   "lon": 16.380664,
+   "kind": "shop/hairdresser",
+   "name": "1st choice friseur",
+   "tags": {
+    "name": "1st choice friseur",
+    "shop": "hairdresser",
+    "addr:street": "Stubenring",
+    "addr:housenumber": "22",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/2862226397",
+   "lat": 48.200834,
+   "lon": 16.367208,
+   "kind": "tourism/information",
+   "name": "3. Mann Tour",
+   "tags": {
+    "name": "3. Mann Tour",
+    "tourism": "information",
+    "website": "https://www.drittemanntour.at/"
+   }
+  },
+  {
+   "id": "node/8483546911",
+   "lat": 48.201379,
+   "lon": 16.369749,
+   "kind": "tourism/museum",
+   "name": "3D PicArt",
+   "tags": {
+    "name": "3D PicArt",
+    "tourism": "museum",
+    "addr:street": "Bösendorferstraße",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+43 681 20557732",
+    "website": "https://www.3dpicart-museum.at/"
+   }
+  },
+  {
+   "id": "node/13755263478",
+   "lat": 48.201175,
+   "lon": 16.369486,
+   "kind": "office/research",
+   "name": "3DSE",
+   "tags": {
+    "name": "3DSE",
+    "office": "research",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43732781001",
+    "website": "https://3dse.com/"
+   }
+  },
+  {
+   "id": "node/12201853771",
+   "lat": 48.208381,
+   "lon": 16.369921,
+   "kind": "office/estate_agent",
+   "name": "3SI",
+   "tags": {
+    "name": "3SI",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/948605637",
+   "lat": 48.204678,
+   "lon": 16.370923,
+   "kind": "office/estate_agent",
+   "name": "3SI Luxury Real Estate",
+   "tags": {
+    "name": "3SI Luxury Real Estate",
+    "office": "estate_agent",
+    "addr:street": "Kärntner Straße",
+    "addr:housenumber": "39",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/11541220826",
+   "lat": 48.209391,
+   "lon": 16.370971,
+   "kind": "amenity/restaurant",
+   "name": "404 at the Leo Grand",
+   "tags": {
+    "name": "404 at the Leo Grand",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 09:00-24:00",
+    "website": "https://dontaskwhy.at/"
+   }
+  },
+  {
+   "id": "node/567092901",
+   "lat": 48.211102,
+   "lon": 16.374273,
+   "kind": "leisure/dance",
+   "name": "4feet Ballroom Dancing",
+   "tags": {
+    "name": "4feet Ballroom Dancing",
+    "leisure": "dance",
+    "addr:street": "Bauernmarkt",
+    "addr:housenumber": "22",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 5336200",
+    "website": "http://www.4feet.at/"
+   }
+  },
+  {
+   "id": "node/4361415724",
+   "lat": 48.210048,
+   "lon": 16.375553,
+   "kind": "shop/jewelry",
+   "name": "4xBO",
+   "tags": {
+    "name": "4xBO",
+    "shop": "jewelry",
+    "addr:street": "Köllnerhofgasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-13:00"
+   }
+  },
+  {
+   "id": "node/338470676",
+   "lat": 48.217159,
+   "lon": 16.377426,
+   "kind": "amenity/pub",
+   "name": "6er Haus",
+   "tags": {
+    "name": "6er Haus",
+    "amenity": "pub",
+    "opening_hours": "Mo-Sa 09:00-23:00; Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/12102862187",
+   "lat": 48.207848,
+   "lon": 16.375305,
+   "kind": "shop/books",
+   "name": "777",
+   "tags": {
+    "name": "777",
+    "shop": "books",
+    "addr:street": "Domgasse",
+    "addr:housenumber": "8",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+    "phone": "+43 1 5131177",
+    "website": "http://buchhandlung777.at/"
+   }
+  },
+  {
+   "id": "node/4858599399",
+   "lat": 48.213435,
+   "lon": 16.367116,
+   "kind": "amenity/fast_food",
+   "name": "976",
+   "tags": {
+    "name": "976",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12059958160",
+   "lat": 48.206603,
+   "lon": 16.370646,
+   "kind": "shop/jewelry",
+   "name": "A. E. Köchert",
+   "tags": {
+    "name": "A. E. Köchert",
+    "shop": "jewelry",
+    "addr:street": "Neuer Markt",
+    "addr:housenumber": "15",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00",
+    "website": "https://koechert.com/"
+   }
+  },
+  {
+   "id": "node/6466368511",
+   "lat": 48.20918,
+   "lon": 16.374599,
+   "kind": "shop/gift",
+   "name": "A. Katzer",
+   "tags": {
+    "name": "A. Katzer",
+    "shop": "gift",
+    "opening_hours": "Mo-Sa 09:45-18:00",
+    "contact:website": "http://www.akatzer.at"
+   }
+  },
+  {
+   "id": "node/2292300438",
+   "lat": 48.212393,
+   "lon": 16.371737,
+   "kind": "shop/books",
+   "name": "a.punkt",
+   "tags": {
+    "name": "a.punkt",
+    "shop": "books",
+    "opening_hours": "Tu-Fr 11:00-18:30; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/3897780557",
+   "lat": 48.211168,
+   "lon": 16.37581,
+   "kind": "office/company",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4234524791",
+   "lat": 48.204028,
+   "lon": 16.370606,
+   "kind": "shop/telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "telecommunication",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/9078803979",
+   "lat": 48.207003,
+   "lon": 16.385516,
+   "kind": "shop/telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "telecommunication",
+    "addr:street": "Landstraßer Hauptstraße",
+    "addr:housenumber": "1b",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00; PH off",
+    "phone": "+43 800 664 100",
+    "website": "https://www.a1.net"
+   }
+  },
+  {
+   "id": "node/10606123555",
+   "lat": 48.20509,
+   "lon": 16.385232,
+   "kind": "shop/beauty",
+   "name": "Absolutely Fabulous",
+   "tags": {
+    "name": "Absolutely Fabulous",
+    "shop": "beauty",
+    "opening_hours": "\"By appointment\""
+   }
+  },
+  {
+   "id": "node/10799097169",
+   "lat": 48.215297,
+   "lon": 16.366322,
+   "kind": "office/consulting",
+   "name": "Accenture",
+   "tags": {
+    "name": "Accenture",
+    "office": "consulting",
+    "addr:street": "Schottenring",
+    "addr:housenumber": "16",
+    "website": "https://www.accenture.com/at-de"
+   }
+  },
+  {
+   "id": "node/11736816249",
+   "lat": 48.211146,
+   "lon": 16.37137,
+   "kind": "shop/electronics",
+   "name": "AccuLux",
+   "tags": {
+    "name": "AccuLux",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/4405674294",
+   "lat": 48.209519,
+   "lon": 16.371141,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4551892507",
+   "lat": 48.210292,
+   "lon": 16.375609,
+   "kind": "amenity/restaurant",
+   "name": "Achilleus",
+   "tags": {
+    "name": "Achilleus",
+    "amenity": "restaurant",
+    "addr:street": "Köllnerhofgasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 11:00-24:00, Su 11:00-23:00",
+    "phone": "+43 1 5128328",
+    "website": "https://www.achilleus.at/"
+   }
+  },
+  {
+   "id": "node/1403934330",
+   "lat": 48.212871,
+   "lon": 16.358687,
+   "kind": "amenity/restaurant",
+   "name": "Achterl",
+   "tags": {
+    "name": "Achterl",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:30-24:00, Sa 18:00-24:00"
+   }
+  },
+  {
+   "id": "node/5318105690",
+   "lat": 48.213156,
+   "lon": 16.358164,
+   "kind": "office/company",
+   "name": "ACOnet/VIX",
+   "tags": {
+    "name": "ACOnet/VIX",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/586100045",
+   "lat": 48.206694,
+   "lon": 16.385831,
+   "kind": "shop/variety_store",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00",
+    "website": "https://www.action.com"
+   }
+  },
+  {
+   "id": "node/567084252",
+   "lat": 48.210406,
+   "lon": 16.3706,
+   "kind": "amenity/cinema",
+   "name": "Actor's Studio Wien",
+   "tags": {
+    "name": "Actor's Studio Wien",
+    "amenity": "cinema",
+    "addr:street": "Tuchlauben",
+    "addr:housenumber": "13",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 5335232",
+    "website": "https://www.cineplexx.at/center/actors-studio/"
+   }
+  },
+  {
+   "id": "node/1588468283",
+   "lat": 48.206341,
+   "lon": 16.377435,
+   "kind": "amenity/bar",
+   "name": "Actress Lounge",
+   "tags": {
+    "name": "Actress Lounge",
+    "amenity": "bar",
+    "addr:street": "Liebenberggasse",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/1591079266",
+   "lat": 48.201733,
+   "lon": 16.362597,
+   "kind": "amenity/bar",
+   "name": "Addicted to Rock",
+   "tags": {
+    "name": "Addicted to Rock",
+    "amenity": "bar",
+    "addr:street": "Getreidemarkt",
+    "addr:housenumber": "11",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 11:30-18:00+; Su 16:00-18:00+",
+    "website": "https://www.addictedtoburger.at/"
+   }
+  },
+  {
+   "id": "node/14053247601",
+   "lat": 48.214762,
+   "lon": 16.372847,
+   "kind": "amenity/restaurant",
+   "name": "Addiert",
+   "tags": {
+    "name": "Addiert",
+    "amenity": "restaurant",
+    "addr:street": "Franz-Josefs-Kai",
+    "addr:housenumber": "43",
+    "addr:postcode": "1010",
+    "website": "https://www.addiert.at/"
+   }
+  },
+  {
+   "id": "node/11003228541",
+   "lat": 48.207727,
+   "lon": 16.369798,
+   "kind": "shop/carpet",
+   "name": "Adil Besim",
+   "tags": {
+    "name": "Adil Besim",
+    "shop": "carpet",
+    "addr:street": "Dorotheergasse",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "node/9481530858",
+   "lat": 48.20608,
+   "lon": 16.372397,
+   "kind": "shop/clothes",
+   "name": "Adlano",
+   "tags": {
+    "name": "Adlano",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/3127879237",
+   "lat": 48.208615,
+   "lon": 16.373429,
+   "kind": "tourism/viewpoint",
+   "name": "Adlerturm",
+   "tags": {
+    "name": "Adlerturm",
+    "tourism": "viewpoint",
+    "opening_hours": "Jan-Jun: 08:15-16:30; Jul-Aug: 08:15-18:00; Sep-Dec: 08:15-16:30"
+   }
+  },
+  {
+   "id": "node/6971006685",
+   "lat": 48.21141,
+   "lon": 16.364343,
+   "kind": "amenity/library",
+   "name": "Administrative Bibliothek des Bundes",
+   "tags": {
+    "name": "Administrative Bibliothek des Bundes",
+    "amenity": "library",
+    "addr:street": "Herrengasse",
+    "addr:housenumber": "23",
+    "addr:postcode": "1010",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "contact:phone": "+43 1 53115202644",
+    "website": "https://www.bundeskanzleramt.gv.at/service/administrative-bibliothek"
+   }
+  },
+  {
+   "id": "node/344666454",
+   "lat": 48.206057,
+   "lon": 16.385919,
+   "kind": "shop/bookmaker",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "shop": "bookmaker",
+    "opening_hours": "Mo-Su 08:00-24:00"
+   }
+  },
+  {
+   "id": "node/359238262",
+   "lat": 48.215009,
+   "lon": 16.370551,
+   "kind": "amenity/restaurant",
+   "name": "Aera",
+   "tags": {
+    "name": "Aera",
+    "amenity": "restaurant",
+    "addr:street": "Gonzagagasse",
+    "addr:housenumber": "11",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 10:00-01:00; Su, PH 10:00-24:00",
+    "website": "https://www.aera.at/"
+   }
+  },
+  {
+   "id": "node/6698830532",
+   "lat": 48.209515,
+   "lon": 16.371533,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/947077581",
+   "lat": 48.202332,
+   "lon": 16.380906,
+   "kind": "shop/cosmetics",
+   "name": "Afacial",
+   "tags": {
+    "name": "Afacial",
+    "shop": "cosmetics",
+    "addr:street": "Am Heumarkt",
+    "addr:housenumber": "7",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/6113889722",
+   "lat": 48.210437,
+   "lon": 16.371079,
+   "kind": "shop/clothes",
+   "name": "Agent Provocateur",
+   "tags": {
+    "name": "Agent Provocateur",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4577346349",
+   "lat": 48.2076,
+   "lon": 16.370179,
+   "kind": "shop/hairdresser",
+   "name": "Agopian",
+   "tags": {
+    "name": "Agopian",
+    "shop": "hairdresser",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Fr 10:00-19:00; Sa 10:00-15:00",
+    "phone": "+43 1 5123194",
+    "website": "https://www.agopian.at/"
+   }
+  },
+  {
+   "id": "way/411932024",
+   "lat": 48.212256,
+   "lon": 16.381215,
+   "kind": "tourism/museum",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "tourism": "museum",
+    "office": "atelier",
+    "craft": "sculpturing",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/269209054",
+   "lat": 48.208015,
+   "lon": 16.372021,
+   "kind": "amenity/cafe",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "amenity": "cafe",
+    "addr:street": "Singerstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+43 1 890 89 88 210",
+    "website": "https://aida.at/"
+   }
+  },
+  {
+   "id": "node/549357084",
+   "lat": 48.209932,
+   "lon": 16.368434,
+   "kind": "amenity/cafe",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "amenity": "cafe",
+    "addr:street": "Bognergasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "website": "https://aida.at/"
+   }
+  },
+  {
+   "id": "node/619522966",
+   "lat": 48.215142,
+   "lon": 16.361565,
+   "kind": "amenity/cafe",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "amenity": "cafe",
+    "addr:street": "Kolingasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "1090",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "website": "https://aida.at/"
+   }
+  },
+  {
+   "id": "node/668640708",
+   "lat": 48.202479,
+   "lon": 16.36768,
+   "kind": "amenity/cafe",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "amenity": "cafe",
+    "addr:street": "Opernring",
+    "addr:housenumber": "7",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su,PH 08:00-21:00",
+    "phone": "+43 1 8908988 208",
+    "website": "https://aida.at/"
+   }
+  },
+  {
+   "id": "node/956430160",
+   "lat": 48.207894,
+   "lon": 16.377547,
+   "kind": "amenity/cafe",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "amenity": "cafe",
+    "addr:street": "Wollzeile",
+    "addr:housenumber": "28",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 09:00-20:00; Su,PH 08:00-18:00",
+    "website": "https://aida.at/"
+   }
+  },
+  {
+   "id": "way/1414447034",
+   "lat": 48.215211,
+   "lon": 16.361593,
+   "kind": "leisure/outdoor_seating",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "way/1429937063",
+   "lat": 48.209962,
+   "lon": 16.368494,
+   "kind": "leisure/outdoor_seating",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "node/1588771860",
+   "lat": 48.20331,
+   "lon": 16.370496,
+   "kind": "shop/clothes",
+   "name": "Airfield",
+   "tags": {
+    "name": "Airfield",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9164377628",
+   "lat": 48.207461,
+   "lon": 16.375221,
+   "kind": "shop/massage;beauty",
+   "name": "AISAWAN Boutique Spa",
+   "tags": {
+    "name": "AISAWAN Boutique Spa",
+    "shop": "massage;beauty",
+    "addr:street": "Grünangergasse",
+    "addr:housenumber": "8",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+43 1 8908501",
+    "website": "https://www.aisawanspa.at/"
+   }
+  },
+  {
+   "id": "node/2667845240",
+   "lat": 48.210329,
+   "lon": 16.373323,
+   "kind": "shop/beauty",
+   "name": "aiya",
+   "tags": {
+    "name": "aiya",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "relation/65155",
+   "lat": 48.201422,
+   "lon": 16.365151,
+   "kind": "amenity/university",
+   "name": "Akademie der bildenden Künste",
+   "tags": {
+    "name": "Akademie der bildenden Künste",
+    "amenity": "university",
+    "addr:street": "Schillerplatz",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/10931579043",
+   "lat": 48.210667,
+   "lon": 16.363869,
+   "kind": "amenity/college",
+   "name": "Akademie für Dialog und Evangelisation",
+   "tags": {
+    "name": "Akademie für Dialog und Evangelisation",
+    "amenity": "college",
+    "addr:street": "Schenkenstraße",
+    "addr:housenumber": "2",
+    "phone": "+43 1 53256320",
+    "website": "https://akademie-wien.at/"
+   }
+  },
+  {
+   "id": "way/13430624",
+   "lat": 48.200357,
+   "lon": 16.377285,
+   "kind": "amenity/theatre",
+   "name": "Akademietheater",
+   "tags": {
+    "name": "Akademietheater",
+    "amenity": "theatre",
+    "addr:street": "Lisztstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "website": "https://www.burgtheater.at/de/die-burg/spielstaetten/das-akademietheater/"
+   }
+  },
+  {
+   "id": "node/497155578",
+   "lat": 48.201547,
+   "lon": 16.376613,
+   "kind": "amenity/school",
+   "name": "Akademisches Gymnasium",
+   "tags": {
+    "name": "Akademisches Gymnasium",
+    "amenity": "school",
+    "addr:street": "Beethovenplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 7131352",
+    "website": "https://akg-wien.at/"
+   }
+  },
+  {
+   "id": "node/2617056382",
+   "lat": 48.209848,
+   "lon": 16.373979,
+   "kind": "amenity/restaurant",
+   "name": "Akakiko",
+   "tags": {
+    "name": "Akakiko",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 10:30-23:00"
+   }
+  },
+  {
+   "id": "node/269209053",
+   "lat": 48.207673,
+   "lon": 16.37234,
+   "kind": "amenity/fast_food",
+   "name": "Akakiko",
+   "tags": {
+    "name": "Akakiko",
+    "amenity": "fast_food",
+    "addr:street": "Singerstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:00-22:30",
+    "phone": "+43 4357 333140",
+    "website": "https://akakiko.at/"
+   }
+  },
+  {
+   "id": "node/564153820",
+   "lat": 48.211052,
+   "lon": 16.366557,
+   "kind": "amenity/restaurant",
+   "name": "Akakiko",
+   "tags": {
+    "name": "Akakiko",
+    "amenity": "restaurant",
+    "addr:street": "Heidenschuß",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su,PH 10:30-23:00",
+    "phone": "+43 57 333 130",
+    "website": "https://akakiko.at/lokale/heidenschuss"
+   }
+  },
+  {
+   "id": "node/13716785223",
+   "lat": 48.200958,
+   "lon": 16.369885,
+   "kind": "office/tax_advisor",
+   "name": "AKKURATA",
+   "tags": {
+    "name": "AKKURATA",
+    "office": "tax_advisor",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Th 09:00-12:00, 13:00-16:00; Fr 09:00-14:00",
+    "phone": "+43 1 503 22 80",
+    "website": "https://akkurata.com"
+   }
+  },
+  {
+   "id": "node/6113889717",
+   "lat": 48.210096,
+   "lon": 16.370236,
+   "kind": "shop/clothes",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/948462441",
+   "lat": 48.203939,
+   "lon": 16.370998,
+   "kind": "amenity/restaurant",
+   "name": "Al Caminetto",
+   "tags": {
+    "name": "Al Caminetto",
+    "amenity": "restaurant",
+    "addr:city": "Wien",
+    "website": "https://www.alcaminetto.at/"
+   }
+  },
+  {
+   "id": "node/6080863218",
+   "lat": 48.212137,
+   "lon": 16.36161,
+   "kind": "amenity/restaurant",
+   "name": "Al Fayrooz",
+   "tags": {
+    "name": "Al Fayrooz",
+    "amenity": "restaurant",
+    "addr:street": "Universitätsring",
+    "addr:housenumber": "8"
+   }
+  },
+  {
+   "id": "node/4187164254",
+   "lat": 48.208437,
+   "lon": 16.381229,
+   "kind": "amenity/restaurant",
+   "name": "Al Zaytouna",
+   "tags": {
+    "name": "Al Zaytouna",
+    "amenity": "restaurant",
+    "addr:street": "Stubenring",
+    "addr:housenumber": "18",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/2945692958",
+   "lat": 48.207085,
+   "lon": 16.388092,
+   "kind": "amenity/restaurant",
+   "name": "Alaverdi",
+   "tags": {
+    "name": "Alaverdi",
+    "amenity": "restaurant",
+    "addr:street": "Marxergasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Su 12:00-23:00; Mo 17:00-23:00",
+    "phone": "+43 1 713 0394",
+    "website": "https://www.alaverdi.at/"
+   }
+  },
+  {
+   "id": "node/13050464408",
+   "lat": 48.202652,
+   "lon": 16.369627,
+   "kind": "tourism/artwork",
+   "name": "Alban-Berg-Denkmal",
+   "tags": {
+    "name": "Alban-Berg-Denkmal",
+    "tourism": "artwork",
+    "website": "https://www.absw.at/cms.php?redir=bilddaten/albumHelene/stiftung-denkmal"
+   }
+  },
+  {
+   "id": "node/60438337",
+   "lat": 48.204636,
+   "lon": 16.368261,
+   "kind": "amenity/arts_centre",
+   "name": "Albertina",
+   "tags": {
+    "name": "Albertina",
+    "amenity": "arts_centre",
+    "tourism": "museum",
+    "addr:street": "Albertinaplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "PH,Th,Sa-Tu 10:00-18:00; We,Fr 10:00-21:00",
+    "phone": "+43 1 534 83 0",
+    "website": "https://www.albertina.at/"
+   }
+  },
+  {
+   "id": "node/9983513676",
+   "lat": 48.200647,
+   "lon": 16.371606,
+   "kind": "tourism/museum",
+   "name": "Albertina modern",
+   "tags": {
+    "name": "Albertina modern",
+    "tourism": "museum",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+43 1 534 83 0",
+    "website": "https://www.albertina.at/en/albertina-modern/"
+   }
+  },
+  {
+   "id": "node/4693683904",
+   "lat": 48.20816,
+   "lon": 16.369262,
+   "kind": "shop/interior_decoration",
+   "name": "Albin Denk",
+   "tags": {
+    "name": "Albin Denk",
+    "shop": "interior_decoration",
+    "addr:street": "Graben",
+    "addr:housenumber": "13",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 10:00-17:00; Su,PH off",
+    "phone": "+43 1 5124439",
+    "website": "https://www.albindenk.at/"
+   }
+  },
+  {
+   "id": "way/566224845",
+   "lat": 48.20422,
+   "lon": 16.368574,
+   "kind": "amenity/fountain",
+   "name": "Albrechtsbrunnen",
+   "tags": {
+    "name": "Albrechtsbrunnen",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/1202223902",
+   "lat": 48.211702,
+   "lon": 16.374132,
+   "kind": "amenity/restaurant",
+   "name": "Alef-Alef",
+   "tags": {
+    "name": "Alef-Alef",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 17:00-22:00",
+    "website": "https://www.alefalef.at/"
+   }
+  },
+  {
+   "id": "node/12082906805",
+   "lat": 48.201819,
+   "lon": 16.377072,
+   "kind": "tourism/artwork",
+   "name": "Alex DeLarge",
+   "tags": {
+    "name": "Alex DeLarge",
+    "tourism": "artwork",
+    "contact:website": "http://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/3448718021",
+   "lat": 48.213387,
+   "lon": 16.369122,
+   "kind": "amenity/cafe",
+   "name": "Alexander",
+   "tags": {
+    "name": "Alexander",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3878474189",
+   "lat": 48.210352,
+   "lon": 16.369336,
+   "kind": "shop/clothes",
+   "name": "Alexander McQueen",
+   "tags": {
+    "name": "Alexander McQueen",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 10:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/956159257",
+   "lat": 48.206361,
+   "lon": 16.372897,
+   "kind": "shop/shoes",
+   "name": "Alexander Schuhe",
+   "tags": {
+    "name": "Alexander Schuhe",
+    "shop": "shoes",
+    "addr:street": "Rauhensteingasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/13917170768",
+   "lat": 48.206818,
+   "lon": 16.370362,
+   "kind": "amenity/bar",
+   "name": "Alexandra",
+   "tags": {
+    "name": "Alexandra",
+    "amenity": "bar",
+    "addr:street": "Seilergasse",
+    "addr:housenumber": "14"
+   }
+  },
+  {
+   "id": "node/10133117391",
+   "lat": 48.202419,
+   "lon": 16.372208,
+   "kind": "shop/fashion_accessories",
+   "name": "Alexandre Shop",
+   "tags": {
+    "name": "Alexandre Shop",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11136798978",
+   "lat": 48.207135,
+   "lon": 16.372061,
+   "kind": "shop/fashion_accessories",
+   "name": "Alexandre Shop",
+   "tags": {
+    "name": "Alexandre Shop",
+    "shop": "fashion_accessories",
+    "addr:street": "Weihburggasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/12064710761",
+   "lat": 48.206738,
+   "lon": 16.368979,
+   "kind": "shop/antiques",
+   "name": "Alfred Kohlhammer",
+   "tags": {
+    "name": "Alfred Kohlhammer",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13749938333",
+   "lat": 48.211207,
+   "lon": 16.364553,
+   "kind": "shop/perfumery",
+   "name": "Algorithmic Perumery",
+   "tags": {
+    "name": "Algorithmic Perumery",
+    "shop": "perfumery",
+    "addr:street": "Herrengasse",
+    "addr:housenumber": "21",
+    "website": "everyhuman.com"
+   }
+  },
+  {
+   "id": "node/4458367896",
+   "lat": 48.201954,
+   "lon": 16.367413,
+   "kind": "amenity/restaurant",
+   "name": "Ali Ocakbaşi",
+   "tags": {
+    "name": "Ali Ocakbaşi",
+    "amenity": "restaurant",
+    "addr:street": "Operngasse",
+    "addr:housenumber": "14",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+43 1 581 15 67",
+    "website": "https://www.alisgrill.at/"
+   }
+  },
+  {
+   "id": "node/4893438523",
+   "lat": 48.198335,
+   "lon": 16.374192,
+   "kind": "leisure/fitness_centre",
+   "name": "Alkemy Yoga & Healing",
+   "tags": {
+    "name": "Alkemy Yoga & Healing",
+    "leisure": "fitness_centre",
+    "addr:street": "Gußhausstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "1040",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "website": "https://www.alkemy-studio.com/studio-1040"
+   }
+  },
+  {
+   "id": "node/956159244",
+   "lat": 48.206209,
+   "lon": 16.373236,
+   "kind": "amenity/restaurant",
+   "name": "All Reis",
+   "tags": {
+    "name": "All Reis",
+    "amenity": "restaurant",
+    "addr:street": "Ballgasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+43 1 8902605",
+    "website": "https://www.allreis.com"
+   }
+  },
+  {
+   "id": "node/5737602899",
+   "lat": 48.216498,
+   "lon": 16.375973,
+   "kind": "tourism/hotel",
+   "name": "All You Need",
+   "tags": {
+    "name": "All You Need",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4141815820",
+   "lat": 48.211272,
+   "lon": 16.373296,
+   "kind": "shop/vending_machine",
+   "name": "Alladean",
+   "tags": {
+    "name": "Alladean",
+    "shop": "vending_machine",
+    "addr:street": "Judengasse",
+    "addr:housenumber": "1a",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/8460873357",
+   "lat": 48.203551,
+   "lon": 16.370931,
+   "kind": "amenity/doctors",
+   "name": "Allergie Ambulatorium Innere Stadt",
+   "tags": {
+    "name": "Allergie Ambulatorium Innere Stadt",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo,Th,Fr 08:00-13:00; Tu,We 14:00-19:00",
+    "website": "https://www.allergie-wien1.at"
+   }
+  },
+  {
+   "id": "node/11577267830",
+   "lat": 48.199054,
+   "lon": 16.364408,
+   "kind": "shop/convenience",
+   "name": "Alles Für Korean BBQ",
+   "tags": {
+    "name": "Alles Für Korean BBQ",
+    "shop": "convenience",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/2133050752",
+   "lat": 48.206393,
+   "lon": 16.377062,
+   "kind": "craft/photographer",
+   "name": "Alles ist eytel",
+   "tags": {
+    "name": "Alles ist eytel",
+    "craft": "photographer",
+    "addr:street": "Seilerstätte",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "We-Fr 11:00-18:00; Sa 11:00-16:00; Su-Tu,PH off"
+   }
+  },
+  {
+   "id": "node/1308631625",
+   "lat": 48.214321,
+   "lon": 16.366737,
+   "kind": "amenity/fast_food",
+   "name": "Alles Wurscht",
+   "tags": {
+    "name": "Alles Wurscht",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 11:30-22:00",
+    "website": "https://alleswurscht.at"
+   }
+  },
+  {
+   "id": "node/2715412286",
+   "lat": 48.212511,
+   "lon": 16.382252,
+   "kind": "office/architect",
+   "name": "AllesWirdGut Architektur ZT GmbH",
+   "tags": {
+    "name": "AllesWirdGut Architektur ZT GmbH",
+    "office": "architect",
+    "addr:street": "Untere Donaustraße",
+    "addr:housenumber": "13-15",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "phone": "+43 1 9610437",
+    "website": "http://www.alleswirdgut.cc/"
+   }
+  },
+  {
+   "id": "node/12979509568",
+   "lat": 48.210199,
+   "lon": 16.367807,
+   "kind": "healthcare/counselling",
+   "name": "Allgemeiner Arbeitskreis Autonomer Verkehrspsychologen",
+   "tags": {
+    "name": "Allgemeiner Arbeitskreis Autonomer Verkehrspsychologen",
+    "healthcare": "counselling",
+    "phone": "+43 1 535 21 10",
+    "website": "https://aaav.info/index.php?id=wien-zentrum"
+   }
+  },
+  {
+   "id": "node/1203015464",
+   "lat": 48.210516,
+   "lon": 16.374432,
+   "kind": "shop/bag",
+   "name": "Alligator",
+   "tags": {
+    "name": "Alligator",
+    "shop": "bag",
+    "addr:street": "Rotenturmstraße",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00",
+    "phone": "+43 1 5339359",
+    "website": "http://www.alligator-taschen.at/"
+   }
+  },
+  {
+   "id": "node/13716772901",
+   "lat": 48.200965,
+   "lon": 16.36993,
+   "kind": "office/company",
+   "name": "Allsport",
+   "tags": {
+    "name": "Allsport",
+    "office": "company",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "phone": "+4315030826",
+    "website": "https://www.allsport-promotion.com/"
+   }
+  },
+  {
+   "id": "node/11577267831",
+   "lat": 48.199397,
+   "lon": 16.365285,
+   "kind": "shop/alcohol",
+   "name": "Alpen Alimentari",
+   "tags": {
+    "name": "Alpen Alimentari",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 08:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/7573477971",
+   "lat": 48.210416,
+   "lon": 16.375048,
+   "kind": "office/association",
+   "name": "Alpenverein Austria",
+   "tags": {
+    "name": "Alpenverein Austria",
+    "office": "association",
+    "addr:street": "Rotenturmstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "website": "https://www.alpenverein-austria.at/"
+   }
+  },
+  {
+   "id": "node/7573477969",
+   "lat": 48.202925,
+   "lon": 16.372885,
+   "kind": "office/association",
+   "name": "Alpenverein Sektion Edelweiss",
+   "tags": {
+    "name": "Alpenverein Sektion Edelweiss",
+    "office": "association",
+    "addr:street": "Walfischgasse",
+    "addr:housenumber": "12",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "website": "https://www.alpenverein-edelweiss.at/"
+   }
+  },
+  {
+   "id": "node/12860613739",
+   "lat": 48.201699,
+   "lon": 16.361565,
+   "kind": "office/association",
+   "name": "Alpenverein Wien",
+   "tags": {
+    "name": "Alpenverein Wien",
+    "office": "association",
+    "addr:street": "Rahlgasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "phone": "+43 664 6367002",
+    "website": "https://www.alpenverein.at/wien/"
+   }
+  },
+  {
+   "id": "node/12860613740",
+   "lat": 48.201672,
+   "lon": 16.361612,
+   "kind": "office/association",
+   "name": "Alpenvereinsjugend Wien",
+   "tags": {
+    "name": "Alpenvereinsjugend Wien",
+    "office": "association",
+    "addr:street": "Rahlgasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "phone": "+43 650 3694755",
+    "website": "https://www.alpenvereinsjugend.at"
+   }
+  },
+  {
+   "id": "node/11003228560",
+   "lat": 48.207814,
+   "lon": 16.369609,
+   "kind": "shop/antiques",
+   "name": "Alt Wien Kunst",
+   "tags": {
+    "name": "Alt Wien Kunst",
+    "shop": "antiques",
+    "addr:street": "Dorotheergasse",
+    "addr:housenumber": "6-8",
+    "phone": "+43 699 15129266"
+   }
+  },
+  {
+   "id": "node/1362440572",
+   "lat": 48.207383,
+   "lon": 16.379272,
+   "kind": "shop/books",
+   "name": "alte bücher",
+   "tags": {
+    "name": "alte bücher",
+    "shop": "books",
+    "opening_hours": "\"Geöffnet\""
+   }
+  },
+  {
+   "id": "node/333294109",
+   "lat": 48.209059,
+   "lon": 16.372414,
+   "kind": "amenity/pharmacy",
+   "name": "Alte Feldapotheke",
+   "tags": {
+    "name": "Alte Feldapotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Stephansplatz",
+    "addr:housenumber": "8a",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-12:00",
+    "phone": "+43 1 5336571",
+    "website": "https://www.altefeldapotheke.at/"
+   }
+  },
+  {
+   "id": "node/13790147608",
+   "lat": 48.206272,
+   "lon": 16.369483,
+   "kind": "tourism/gallery",
+   "name": "Alte Kunst",
+   "tags": {
+    "name": "Alte Kunst",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/13917170764",
+   "lat": 48.20664,
+   "lon": 16.369184,
+   "kind": "shop/antiques",
+   "name": "Alte Kunst und Militaria",
+   "tags": {
+    "name": "Alte Kunst und Militaria",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/333302663",
+   "lat": 48.206673,
+   "lon": 16.369555,
+   "kind": "amenity/pharmacy",
+   "name": "Alte Leopoldsapotheke",
+   "tags": {
+    "name": "Alte Leopoldsapotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Plankengasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+43 1 5121381",
+    "website": "https://www.alte-leopoldsapotheke.at"
+   }
+  },
+  {
+   "id": "node/3456346364",
+   "lat": 48.218072,
+   "lon": 16.377468,
+   "kind": "amenity/pub",
+   "name": "Altenberg",
+   "tags": {
+    "name": "Altenberg",
+    "amenity": "pub",
+    "addr:street": "Leopoldsgasse",
+    "addr:housenumber": "33",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00+",
+    "contact:website": "http://www.altenberg.wien"
+   }
+  },
+  {
+   "id": "node/1916813668",
+   "lat": 48.211669,
+   "lon": 16.371422,
+   "kind": "amenity/cafe",
+   "name": "Altes Rathaus",
+   "tags": {
+    "name": "Altes Rathaus",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; PH off"
+   }
+  },
+  {
+   "id": "node/8820428094",
+   "lat": 48.214382,
+   "lon": 16.380181,
+   "kind": "tourism/information",
+   "name": "Ältestes Hotel Wiens",
+   "tags": {
+    "name": "Ältestes Hotel Wiens",
+    "tourism": "information",
+    "addr:street": "Taborstraße",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/3490628607",
+   "lat": 48.211902,
+   "lon": 16.371393,
+   "kind": "office/ngo",
+   "name": "altkatholisches Pfarramt St. Salvator",
+   "tags": {
+    "name": "altkatholisches Pfarramt St. Salvator",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/4770776831",
+   "lat": 48.208336,
+   "lon": 16.370798,
+   "kind": "shop/confectionery",
+   "name": "Altmann & Kühne",
+   "tags": {
+    "name": "Altmann & Kühne",
+    "shop": "confectionery",
+    "addr:street": "Graben",
+    "addr:housenumber": "30",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00; PH,Su off",
+    "phone": "+43 1 5330927",
+    "website": "https://www.altmann-kuehne.at/"
+   }
+  },
+  {
+   "id": "node/13063749424",
+   "lat": 48.206065,
+   "lon": 16.376351,
+   "kind": "shop/antiques",
+   "name": "Altwaren",
+   "tags": {
+    "name": "Altwaren",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 12:00-17:00; Sa 12:00-14:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/1149096829",
+   "lat": 48.200308,
+   "lon": 16.365061,
+   "kind": "shop/outpost",
+   "name": "Alza Shop 24/7",
+   "tags": {
+    "name": "Alza Shop 24/7",
+    "shop": "outpost",
+    "addr:street": "Getreidemarkt",
+    "addr:housenumber": "1",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "24/7",
+    "phone": "+43 720 815999",
+    "website": "https://alza.at/shop-wien-karlsplatz-3104.htm"
+   }
+  },
+  {
+   "id": "node/950535946",
+   "lat": 48.204969,
+   "lon": 16.38515,
+   "kind": "shop/outpost",
+   "name": "AlzaBox Bahnhof Wien Mitte",
+   "tags": {
+    "name": "AlzaBox Bahnhof Wien Mitte",
+    "shop": "outpost",
+    "addr:street": "Invalidenstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/425471393",
+   "lat": 48.202567,
+   "lon": 16.36696,
+   "kind": "tourism/hotel",
+   "name": "Am Opernring",
+   "tags": {
+    "name": "Am Opernring",
+    "tourism": "hotel",
+    "addr:street": "Opernring",
+    "addr:housenumber": "11",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 5875518",
+    "website": "https://www.opernring.at/"
+   }
+  },
+  {
+   "id": "node/11003228553",
+   "lat": 48.207269,
+   "lon": 16.369154,
+   "kind": "shop/antiques",
+   "name": "Amadeus Auction",
+   "tags": {
+    "name": "Amadeus Auction",
+    "shop": "antiques",
+    "addr:street": "Dorotheergasse",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/956430169",
+   "lat": 48.207796,
+   "lon": 16.372667,
+   "kind": "shop/jewelry",
+   "name": "Amber Juwelier",
+   "tags": {
+    "name": "Amber Juwelier",
+    "shop": "jewelry",
+    "addr:street": "Singerstraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 09:30-18:00"
+   }
+  },
+  {
+   "id": "node/3645208571",
+   "lat": 48.210651,
+   "lon": 16.376259,
+   "kind": "shop/clothes",
+   "name": "America Latina",
+   "tags": {
+    "name": "America Latina",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 09:30-18:00",
+    "contact:website": "http://www.americalatina.at"
+   }
+  },
+  {
+   "id": "node/12201853775",
+   "lat": 48.209826,
+   "lon": 16.371196,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/6113889721",
+   "lat": 48.21054,
+   "lon": 16.371232,
+   "kind": "shop/clothes",
+   "name": "Amicis",
+   "tags": {
+    "name": "Amicis",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/901058317",
+   "lat": 48.204946,
+   "lon": 16.37463,
+   "kind": "shop/clothes",
+   "name": "Amicis Outlet",
+   "tags": {
+    "name": "Amicis Outlet",
+    "shop": "clothes",
+    "addr:street": "Seilerstätte",
+    "addr:housenumber": "11",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "website": "https://www.amicis.at/"
+   }
+  },
+  {
+   "id": "node/3215857492",
+   "lat": 48.212022,
+   "lon": 16.375148,
+   "kind": "amenity/restaurant",
+   "name": "Amore della Mutti",
+   "tags": {
+    "name": "Amore della Mutti",
+    "amenity": "restaurant",
+    "addr:street": "Franz-Josefs-Kai",
+    "addr:housenumber": "29",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "contact:phone": "+43 1 5352736",
+    "website": "https://www.amoredellamutti.at/"
+   }
+  },
+  {
+   "id": "node/13948293701",
+   "lat": 48.201086,
+   "lon": 16.369468,
+   "kind": "office/company",
+   "name": "Amrop",
+   "tags": {
+    "name": "Amrop",
+    "office": "company",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "phone": "+43 1 403 08 28",
+    "website": "https://www.amrop.com/at/de/"
+   }
+  },
+  {
+   "id": "node/6971012084",
+   "lat": 48.209394,
+   "lon": 16.364858,
+   "kind": "amenity/library",
+   "name": "Amtsbibliothek des BMEIA",
+   "tags": {
+    "name": "Amtsbibliothek des BMEIA",
+    "amenity": "library",
+    "addr:street": "Minoritenplatz",
+    "addr:housenumber": "8",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "relation/2191806",
+   "lat": 48.216687,
+   "lon": 16.37978,
+   "kind": "amenity/townhall",
+   "name": "Amtshaus für den 2. Bezirk",
+   "tags": {
+    "name": "Amtshaus für den 2. Bezirk",
+    "amenity": "townhall",
+    "addr:street": "Karmelitergasse",
+    "addr:housenumber": "9",
+    "addr:postcode": "1020",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/13743363102",
+   "lat": 48.200659,
+   "lon": 16.375239,
+   "kind": "office/company",
+   "name": "Amundi Austria",
+   "tags": {
+    "name": "Amundi Austria",
+    "office": "company",
+    "addr:street": "Schwarzenbergplatz",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "website": "https://amundi.at/"
+   }
+  },
+  {
+   "id": "node/12499162907",
+   "lat": 48.198208,
+   "lon": 16.368282,
+   "kind": "amenity/restaurant",
+   "name": "An's kitchen Karlsplatz",
+   "tags": {
+    "name": "An's kitchen Karlsplatz",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:30-15:00,18:00-21:00; Su 12:30-21:00",
+    "website": "https://anskitchen.at"
+   }
+  },
+  {
+   "id": "node/4892925057",
+   "lat": 48.208542,
+   "lon": 16.380865,
+   "kind": "amenity/restaurant",
+   "name": "Anar",
+   "tags": {
+    "name": "Anar",
+    "amenity": "restaurant",
+    "addr:street": "Falkestraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/7922033371",
+   "lat": 48.213756,
+   "lon": 16.382414,
+   "kind": "shop/tailor",
+   "name": "Änderungsschneiderei Valentina Brisker",
+   "tags": {
+    "name": "Änderungsschneiderei Valentina Brisker",
+    "shop": "tailor",
+    "opening_hours": "Mo-Fr 13:00-18:00; PH,Sa,Su off"
+   }
+  },
+  {
+   "id": "node/8912079637",
+   "lat": 48.218575,
+   "lon": 16.373735,
+   "kind": "healthcare/psychotherapist",
+   "name": "Andreas Pech",
+   "tags": {
+    "name": "Andreas Pech",
+    "healthcare": "psychotherapist",
+    "opening_hours": "\"nach Vereinbarung\"",
+    "phone": "+43 660 67 30 100",
+    "website": "https://www.andreas-pech.at"
+   }
+  },
+  {
+   "id": "node/11691441151",
+   "lat": 48.210815,
+   "lon": 16.366772,
+   "kind": "craft/shoemaker",
+   "name": "Andreas Schmid",
+   "tags": {
+    "name": "Andreas Schmid",
+    "craft": "shoemaker",
+    "addr:street": "Naglergasse",
+    "addr:housenumber": "26",
+    "opening_hours": "Mo-Fr 08:30-14:00,15:00-17:00"
+   }
+  },
+  {
+   "id": "node/1014014673",
+   "lat": 48.212059,
+   "lon": 16.371052,
+   "kind": "amenity/fountain",
+   "name": "Andromedabrunnen",
+   "tags": {
+    "name": "Andromedabrunnen",
+    "amenity": "fountain",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9118410914",
+   "lat": 48.212222,
+   "lon": 16.370379,
+   "kind": "amenity/dentist",
+   "name": "Angel Smile",
+   "tags": {
+    "name": "Angel Smile",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "website": "https://www.angelsmile.at"
+   }
+  },
+  {
+   "id": "node/9744157588",
+   "lat": 48.210715,
+   "lon": 16.366683,
+   "kind": "shop/clothes",
+   "name": "Angel-a",
+   "tags": {
+    "name": "Angel-a",
+    "shop": "clothes",
+    "opening_hours": "Mo-We 10:30-18:30; Th,Fr 10:00-18:30; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/8912079642",
+   "lat": 48.218509,
+   "lon": 16.373786,
+   "kind": "healthcare/psychotherapist",
+   "name": "Angelika Boss",
+   "tags": {
+    "name": "Angelika Boss",
+    "healthcare": "psychotherapist",
+    "website": "https://angelika-boss.at/"
+   }
+  },
+  {
+   "id": "node/5595923338",
+   "lat": 48.207757,
+   "lon": 16.369859,
+   "kind": "shop/clothes",
+   "name": "Aniko Fashion & Design",
+   "tags": {
+    "name": "Aniko Fashion & Design",
+    "shop": "clothes",
+    "addr:street": "Dorotheergasse",
+    "addr:housenumber": "5/3a",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 13:00-19:00"
+   }
+  },
+  {
+   "id": "node/8912079639",
+   "lat": 48.218552,
+   "lon": 16.373786,
+   "kind": "healthcare/psychotherapist",
+   "name": "Anita Mold",
+   "tags": {
+    "name": "Anita Mold",
+    "healthcare": "psychotherapist",
+    "opening_hours": "\"nach Vereinbarung\"",
+    "phone": "+43 676 95 23 910",
+    "website": "https://psychotherapie-mold.at"
+   }
+  },
+  {
+   "id": "node/10087986760",
+   "lat": 48.203385,
+   "lon": 16.370638,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Kärntner Straße",
+    "addr:housenumber": "51",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa-Su 07:30-19:00",
+    "phone": "+43 1 9081968",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "node/1949307282",
+   "lat": 48.210914,
+   "lon": 16.385898,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Radetzkystraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Th 06:00-17:00; Fr 06:00-16:00",
+    "phone": "+43 1 7154508",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "node/1954556171",
+   "lat": 48.210567,
+   "lon": 16.382231,
+   "kind": "amenity/cafe",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 06:30-18:00"
+   }
+  },
+  {
+   "id": "node/2617056387",
+   "lat": 48.21092,
+   "lon": 16.37234,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Hoher Markt",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa,Su,PH 08:00-18:00",
+    "phone": "+43 1 5325755",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "node/3445544114",
+   "lat": 48.216496,
+   "lon": 16.370319,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Zelinkagasse",
+    "addr:housenumber": "12",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:30-13:00",
+    "phone": "+43 1 5358757",
+    "website": "https://www.ankerbrot.at"
+   }
+  },
+  {
+   "id": "node/354672230",
+   "lat": 48.198102,
+   "lon": 16.367412,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 06:30-18:00"
+   }
+  },
+  {
+   "id": "node/4858599396",
+   "lat": 48.212841,
+   "lon": 16.367492,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Renngasse",
+    "addr:housenumber": "14",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:00-18:00",
+    "phone": "+43 1 535 73 06",
+    "website": "https://ankerbrot.at/"
+   }
+  },
+  {
+   "id": "node/526684625",
+   "lat": 48.201886,
+   "lon": 16.375593,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Schubertring",
+    "addr:housenumber": "9",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:30-13:00",
+    "phone": "+43 1 7181660",
+    "website": "https://www.ankerbrot.at"
+   }
+  },
+  {
+   "id": "node/564153817",
+   "lat": 48.211072,
+   "lon": 16.366418,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 06:30-18:30; Sa,Su,PH 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/653112532",
+   "lat": 48.211255,
+   "lon": 16.378148,
+   "kind": "amenity/cafe",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 05:00-19:00; PH,Sa,Su 05:00-19:00"
+   }
+  },
+  {
+   "id": "node/929087647",
+   "lat": 48.212343,
+   "lon": 16.369271,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Wipplingerstraße",
+    "addr:housenumber": "17",
+    "opening_hours": "Mo-Fr 06:00-18:00; PH off",
+    "phone": "+43 1 5333015",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "node/956430069",
+   "lat": 48.207812,
+   "lon": 16.377848,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Wollzeile",
+    "addr:housenumber": "30",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa 07:00-17:00; PH 07:00-18:00"
+   }
+  },
+  {
+   "id": "node/9814383458",
+   "lat": 48.201453,
+   "lon": 16.360355,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Mariahilfer Straße",
+    "addr:housenumber": "1D",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:30-19:30; Sa 07:00-18:00; Su, PH 07:00-13:00",
+    "phone": "+4315810400",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "way/407676239",
+   "lat": 48.213811,
+   "lon": 16.362226,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Schottenpassage",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 05:30-20:00; Sa,Su,PH 07:00-18:00",
+    "phone": "+43 1 9043701",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "way/409444911",
+   "lat": 48.206567,
+   "lon": 16.360145,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 05:00-19:00; Sa,Su,PH 05:00-18:00",
+    "phone": "+43 1 5261585"
+   }
+  },
+  {
+   "id": "way/411314598",
+   "lat": 48.202373,
+   "lon": 16.369591,
+   "kind": "shop/bakery",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "bakery",
+    "addr:street": "Opernpassage",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 05:00-20:00",
+    "phone": "+43 1 5850538",
+    "website": "https://www.ankerbrot.at/"
+   }
+  },
+  {
+   "id": "way/129241327",
+   "lat": 48.210759,
+   "lon": 16.373675,
+   "kind": "amenity/clock",
+   "name": "Ankeruhr",
+   "tags": {
+    "name": "Ankeruhr",
+    "amenity": "clock",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/10011073797",
+   "lat": 48.208392,
+   "lon": 16.367249,
+   "kind": "shop/jewelry",
+   "name": "Anna",
+   "tags": {
+    "name": "Anna",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/11787346345",
+   "lat": 48.205582,
+   "lon": 16.386897,
+   "kind": "healthcare/physiotherapist",
+   "name": "Anne Friedrich",
+   "tags": {
+    "name": "Anne Friedrich",
+    "healthcare": "physiotherapist",
+    "addr:street": "Landstraßer Hauptstraße",
+    "addr:housenumber": "9",
+    "opening_hours": "\"By appointment\"",
+    "phone": "+43 1 7102000"
+   }
+  },
+  {
+   "id": "node/13899183812",
+   "lat": 48.208627,
+   "lon": 16.370683,
+   "kind": "shop/clothes",
+   "name": "Anse Victorin",
+   "tags": {
+    "name": "Anse Victorin",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5492323093",
+   "lat": 48.213461,
+   "lon": 16.358273,
+   "kind": "shop/antiques",
+   "name": "Antik-Keller Underground Antiques",
+   "tags": {
+    "name": "Antik-Keller Underground Antiques",
+    "shop": "antiques",
+    "addr:street": "Liebiggasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+43 1 4060719",
+    "website": "https://de-de.facebook.com/Antikkeller/"
+   }
+  },
+  {
+   "id": "node/344924166",
+   "lat": 48.205777,
+   "lon": 16.386703,
+   "kind": "shop/second_hand",
+   "name": "Antikes",
+   "tags": {
+    "name": "Antikes",
+    "shop": "second_hand",
+    "opening_hours": "Tu-Fr 11:30-18:00"
+   }
+  },
+  {
+   "id": "node/13759380301",
+   "lat": 48.204261,
+   "lon": 16.372405,
+   "kind": "shop/antiques",
+   "name": "Antiquariat Löcker",
+   "tags": {
+    "name": "Antiquariat Löcker",
+    "shop": "antiques",
+    "addr:street": "Annagasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+43 1 5127344",
+    "website": "http://loecker.at"
+   }
+  },
+  {
+   "id": "node/3735118097",
+   "lat": 48.213329,
+   "lon": 16.364055,
+   "kind": "shop/books",
+   "name": "Antiquariat Moser",
+   "tags": {
+    "name": "Antiquariat Moser",
+    "shop": "books",
+    "addr:street": "Helferstorferstraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:website": "http://www.antiquariat-moser.at"
+   }
+  },
+  {
+   "id": "node/13266427401",
+   "lat": 48.209634,
+   "lon": 16.375679,
+   "kind": "shop/books",
+   "name": "Antiquariat Schaden",
+   "tags": {
+    "name": "Antiquariat Schaden",
+    "shop": "books",
+    "addr:street": "Sonnenfelsgasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa 09:30-13:00",
+    "phone": "+43 1 5124856",
+    "website": "https://buch-schaden.at/"
+   }
+  },
+  {
+   "id": "node/948703191",
+   "lat": 48.206109,
+   "lon": 16.374335,
+   "kind": "shop/antiques",
+   "name": "Antiquariat, Bücher, Curiositäten",
+   "tags": {
+    "name": "Antiquariat, Bücher, Curiositäten",
+    "shop": "antiques",
+    "addr:street": "Weihburggasse",
+    "addr:housenumber": "16",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Fr 10:00-13:00,14:00-18:00; Sa 11:00-16:00; Su,Mo,PH off",
+    "website": "http://www.abc-wien.at/"
+   }
+  },
+  {
+   "id": "node/13917170765",
+   "lat": 48.206738,
+   "lon": 16.369328,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten",
+   "tags": {
+    "name": "Antiquitäten",
+    "shop": "antiques",
+    "addr:street": "Plankengasse",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/6463033330",
+   "lat": 48.208809,
+   "lon": 16.376713,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten & Raritäten",
+   "tags": {
+    "name": "Antiquitäten & Raritäten",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/5298389069",
+   "lat": 48.206285,
+   "lon": 16.375681,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten Edler",
+   "tags": {
+    "name": "Antiquitäten Edler",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 10:30-18:00; Sa 10:00-13:00 || \"Nach Vereinbarung\"",
+    "contact:website": "http://antiquitaeten.ws"
+   }
+  },
+  {
+   "id": "node/956159194",
+   "lat": 48.206224,
+   "lon": 16.373145,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten und Kunsthandel",
+   "tags": {
+    "name": "Antiquitäten und Kunsthandel",
+    "shop": "antiques",
+    "addr:street": "Ballgasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/4693683905",
+   "lat": 48.208536,
+   "lon": 16.36966,
+   "kind": "shop/jewelry",
+   "name": "Anton Heldwein",
+   "tags": {
+    "name": "Anton Heldwein",
+    "shop": "jewelry",
+    "addr:street": "Graben",
+    "addr:housenumber": "13",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00; Su,PH off",
+    "phone": "+43 1 5125781",
+    "website": "https://www.heldwein.at/"
+   }
+  },
+  {
+   "id": "node/10861953824",
+   "lat": 48.207063,
+   "lon": 16.36984,
+   "kind": "shop/clothes",
+   "name": "Anton Meyer",
+   "tags": {
+    "name": "Anton Meyer",
+    "shop": "clothes",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "8",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "phone": "+43 1 5123466",
+    "website": "https://antonmeyer.de"
+   }
+  },
+  {
+   "id": "way/341994858",
+   "lat": 48.209529,
+   "lon": 16.364125,
+   "kind": "amenity/place_of_worship",
+   "name": "Antoniuskapelle",
+   "tags": {
+    "name": "Antoniuskapelle",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14078779495",
+   "lat": 48.207284,
+   "lon": 16.371162,
+   "kind": "shop/bag",
+   "name": "Anubes",
+   "tags": {
+    "name": "Anubes",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/567066329",
+   "lat": 48.204576,
+   "lon": 16.369374,
+   "kind": "shop/confectionery",
+   "name": "Anzinger",
+   "tags": {
+    "name": "Anzinger",
+    "shop": "confectionery",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/10737489593",
+   "lat": 48.202404,
+   "lon": 16.370615,
+   "kind": "amenity/restaurant",
+   "name": "Apapika",
+   "tags": {
+    "name": "Apapika",
+    "amenity": "restaurant",
+    "addr:street": "Kärntner Ring",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+43 677 64320200",
+    "website": "https://apapika.at/"
+   }
+  },
+  {
+   "id": "node/3697202196",
+   "lat": 48.205538,
+   "lon": 16.38556,
+   "kind": "amenity/fast_food",
+   "name": "Apapika",
+   "tags": {
+    "name": "Apapika",
+    "amenity": "fast_food",
+    "addr:street": "Invalidenstraße",
+    "addr:housenumber": "13",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/9101637221",
+   "lat": 48.202069,
+   "lon": 16.361961,
+   "kind": "amenity/fast_food",
+   "name": "Apapika",
+   "tags": {
+    "name": "Apapika",
+    "amenity": "fast_food",
+    "addr:street": "Getreidemarkt",
+    "addr:housenumber": "15",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su,PH 11:00-21:00",
+    "phone": "+43 677 64299670",
+    "website": "https://www.apapika.at/"
+   }
+  },
+  {
+   "id": "node/13273678401",
+   "lat": 48.213743,
+   "lon": 16.382391,
+   "kind": "amenity/fast_food",
+   "name": "Apapika Bowls",
+   "tags": {
+    "name": "Apapika Bowls",
+    "amenity": "fast_food",
+    "addr:street": "Praterstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "1020",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "website": "https://www.apapika.at"
+   }
+  },
+  {
+   "id": "node/3332991288",
+   "lat": 48.212235,
+   "lon": 16.362581,
+   "kind": "tourism/apartment",
+   "name": "Apartments Schubert",
+   "tags": {
+    "name": "Apartments Schubert",
+    "tourism": "apartment",
+    "addr:street": "Mölker Steig",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/4581186751",
+   "lat": 48.20524,
+   "lon": 16.377702,
+   "kind": "tourism/artwork",
+   "name": "Apollo gengen Dionysos",
+   "tags": {
+    "name": "Apollo gengen Dionysos",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/60438614",
+   "lat": 48.206958,
+   "lon": 16.374604,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke \"Zum goldenen Reichsapfel\"",
+   "tags": {
+    "name": "Apotheke \"Zum goldenen Reichsapfel\"",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Singerstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+    "phone": "+43 1 5124144",
+    "website": "https://reichsapfel-apotheke.at/"
+   }
+  },
+  {
+   "id": "node/331339570",
+   "lat": 48.205422,
+   "lon": 16.386259,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke \"Zur heiligen Elisabeth\"",
+   "tags": {
+    "name": "Apotheke \"Zur heiligen Elisabeth\"",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Landstraßer Hauptstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+    "phone": "+43 1 7131486",
+    "contact:website": "http://apotheke-wienmitte.at"
+   }
+  },
+  {
+   "id": "node/2972593091",
+   "lat": 48.215773,
+   "lon": 16.371531,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke am Werdertor",
+   "tags": {
+    "name": "Apotheke am Werdertor",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Werdertorgasse",
+    "addr:housenumber": "19",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+    "phone": "+43 1 5337550",
+    "website": "https://www.werdertor-apotheke.at/"
+   }
+  },
+  {
+   "id": "node/338474061",
+   "lat": 48.215165,
+   "lon": 16.380414,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke der Barmherzigen Brüder",
+   "tags": {
+    "name": "Apotheke der Barmherzigen Brüder",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Taborstraße",
+    "addr:housenumber": "16",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00"
+   }
+  },
+  {
+   "id": "node/312253426",
+   "lat": 48.21191,
+   "lon": 16.365687,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke zu unserer lieben Frau bei den Schotten",
+   "tags": {
+    "name": "Apotheke zu unserer lieben Frau bei den Schotten",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Freyung",
+    "addr:housenumber": "7",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+    "phone": "+43 1 533 24 57",
+    "website": "http://www.schottenapotheke.at/"
+   }
+  },
+  {
+   "id": "node/338658842",
+   "lat": 48.214419,
+   "lon": 16.384471,
+   "kind": "healthcare/pharmacy",
+   "name": "Apotheke Zum guten Hirten",
+   "tags": {
+    "name": "Apotheke Zum guten Hirten",
+    "healthcare": "pharmacy",
+    "addr:street": "Praterstraße",
+    "addr:housenumber": "32",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00",
+    "website": "http://www.apothekeguterhirte.at/"
+   }
+  },
+  {
+   "id": "node/394941621",
+   "lat": 48.210218,
+   "lon": 16.369965,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke zum weissen Storch",
+   "tags": {
+    "name": "Apotheke zum weissen Storch",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Tuchlauben",
+    "addr:housenumber": "9",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-18:00",
+    "phone": "+43 1 5354022",
+    "website": "https://www.apomediaverlag.at/weisserstorch/"
+   }
+  },
+  {
+   "id": "node/9595738516",
+   "lat": 48.207188,
+   "lon": 16.376596,
+   "kind": "tourism/hotel",
+   "name": "Appartement-Hotel An der Riemergasse",
+   "tags": {
+    "name": "Appartement-Hotel An der Riemergasse",
+    "tourism": "hotel",
+    "addr:street": "Riemergasse",
+    "addr:housenumber": "8",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/536795963",
+   "lat": 48.218038,
+   "lon": 16.373526,
+   "kind": "tourism/hotel",
+   "name": "Appartementhaus Hermine",
+   "tags": {
+    "name": "Appartementhaus Hermine",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5065127652",
+   "lat": 48.213451,
+   "lon": 16.363843,
+   "kind": "amenity/restaurant",
+   "name": "Appiano",
+   "tags": {
+    "name": "Appiano",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:15-15:00",
+    "contact:website": "http://www.appiano-dasgasthaus.at"
+   }
+  },
+  {
+   "id": "node/4240000491",
+   "lat": 48.206988,
+   "lon": 16.371765,
+   "kind": "shop/electronics",
+   "name": "Apple",
+   "tags": {
+    "name": "Apple",
+    "shop": "electronics",
+    "addr:street": "Kärntner Straße",
+    "addr:housenumber": "11",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:30-18:00",
+    "phone": "+43 1 206 092 544",
+    "contact:phone": "+43 800 909 103",
+    "website": "https://www.apple.com/at/retail/kaerntnerstrasse/"
+   }
+  },
+  {
+   "id": "node/3878171658",
+   "lat": 48.201659,
+   "lon": 16.360656,
+   "kind": "shop/shoes",
+   "name": "ara",
+   "tags": {
+    "name": "ara",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 10:00-19:00, Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "way/1184653263",
+   "lat": 48.202365,
+   "lon": 16.370138,
+   "kind": "amenity/fast_food",
+   "name": "Aras",
+   "tags": {
+    "name": "Aras",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8304278714",
+   "lat": 48.202598,
+   "lon": 16.376807,
+   "kind": "office/government",
+   "name": "Arbeitsinspektorat f d 1. Aufsichtsbezirk zuständig f d 1.2. 3. u 20. Bezirk",
+   "tags": {
+    "name": "Arbeitsinspektorat f d 1. Aufsichtsbezirk zuständig f d 1.2. 3. u 20. Bezirk",
+    "office": "government",
+    "addr:street": "Fichtegasse",
+    "addr:housenumber": "11",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "website": "https://www.arbeitsinspektion.gv.at/"
+   }
+  },
+  {
+   "id": "node/1528147076",
+   "lat": 48.208808,
+   "lon": 16.370656,
+   "kind": "shop/clothes",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "clothes",
+    "addr:street": "Trattnerhof",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/14123580041",
+   "lat": 48.217063,
+   "lon": 16.370306,
+   "kind": "tourism/museum",
+   "name": "Architecture I'm Ringturm",
+   "tags": {
+    "name": "Architecture I'm Ringturm",
+    "tourism": "museum",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.airt.at/ausstellung/"
+   }
+  },
+  {
+   "id": "node/316524224",
+   "lat": 48.204179,
+   "lon": 16.357616,
+   "kind": "tourism/museum",
+   "name": "Architekturzentrum Wien",
+   "tags": {
+    "name": "Architekturzentrum Wien",
+    "tourism": "museum",
+    "addr:street": "Museumsplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "1070",
+    "addr:city": "Wien",
+    "opening_hours": "Th-Tu 10:00-18:00; We 10:00-20:00; Dec 24,Dec 31 10:00-14:00",
+    "website": "https://www.azw.at/"
+   }
+  },
+  {
+   "id": "node/5284220038",
+   "lat": 48.209348,
+   "lon": 16.378731,
+   "kind": "amenity/archive",
+   "name": "Archiv der Universität Wien",
+   "tags": {
+    "name": "Archiv der Universität Wien",
+    "amenity": "archive",
+    "addr:street": "Postgasse",
+    "addr:housenumber": "9",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-We 09:00-15:30; Th 13:00-19:00; Fr 09:00-12:00",
+    "phone": "+43 1 4277 17201",
+    "website": "https://bibliothek.univie.ac.at/archiv/"
+   }
+  },
+  {
+   "id": "node/3331218595",
+   "lat": 48.203401,
+   "lon": 16.36809,
+   "kind": "amenity/library",
+   "name": "Archiv des Österreichischen Volksliedwerkes",
+   "tags": {
+    "name": "Archiv des Österreichischen Volksliedwerkes",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/923938959",
+   "lat": 48.199667,
+   "lon": 16.379618,
+   "kind": "amenity/restaurant",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "amenity": "restaurant",
+    "addr:street": "Marokkanergasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:30-15:30",
+    "phone": "+43 699 17138322",
+    "website": "https://www.arco-wien.at/"
+   }
+  },
+  {
+   "id": "node/7449405147",
+   "lat": 48.212976,
+   "lon": 16.380872,
+   "kind": "leisure/sports_centre",
+   "name": "Arco Vienna Club",
+   "tags": {
+    "name": "Arco Vienna Club",
+    "leisure": "sports_centre",
+    "addr:street": "Praterstraße",
+    "addr:housenumber": "9",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "phone": "+43 699 1718 2241",
+    "website": "https://www.arco-vienna.at/"
+   }
+  },
+  {
+   "id": "node/13293338670",
+   "lat": 48.199851,
+   "lon": 16.369745,
+   "kind": "tourism/information",
+   "name": "ARCUS (Schatten eines Regenbogens)",
+   "tags": {
+    "name": "ARCUS (Schatten eines Regenbogens)",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/1298662800",
+   "lat": 48.199896,
+   "lon": 16.369845,
+   "kind": "tourism/artwork",
+   "name": "ARCUS (Schatten eines Regenbogens)",
+   "tags": {
+    "name": "ARCUS (Schatten eines Regenbogens)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10674940256",
+   "lat": 48.20791,
+   "lon": 16.378227,
+   "kind": "shop/clothes",
+   "name": "Arianna",
+   "tags": {
+    "name": "Arianna",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/8933671658",
+   "lat": 48.214959,
+   "lon": 16.370321,
+   "kind": "amenity/restaurant",
+   "name": "Arikei",
+   "tags": {
+    "name": "Arikei",
+    "amenity": "restaurant",
+    "addr:street": "Werdertorgasse",
+    "addr:housenumber": "8",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:30-14:00",
+    "phone": "+43 664 990 500 58",
+    "website": "https://www.arikei.at"
+   }
+  },
+  {
+   "id": "node/10998260531",
+   "lat": 48.207523,
+   "lon": 16.370146,
+   "kind": "shop/jewelry",
+   "name": "Arion Jewelry",
+   "tags": {
+    "name": "Arion Jewelry",
+    "shop": "jewelry",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/1949307283",
+   "lat": 48.210653,
+   "lon": 16.385894,
+   "kind": "amenity/restaurant",
+   "name": "Arkade Restaurant",
+   "tags": {
+    "name": "Arkade Restaurant",
+    "amenity": "restaurant",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "phone": "+43 1 7104753",
+    "website": "http://diearkade.at"
+   }
+  },
+  {
+   "id": "node/10893219549",
+   "lat": 48.212708,
+   "lon": 16.358615,
+   "kind": "shop/florist",
+   "name": "Arkadenblumen Kruba",
+   "tags": {
+    "name": "Arkadenblumen Kruba",
+    "shop": "florist",
+    "opening_hours": "Mo-Sa 09:00-13:00, Mo,Tu,Th,Fr 16:00-18:00",
+    "phone": "+43 6991 4065158"
+   }
+  },
+  {
+   "id": "node/3666488082",
+   "lat": 48.211213,
+   "lon": 16.37547,
+   "kind": "shop/clothes",
+   "name": "Armas",
+   "tags": {
+    "name": "Armas",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+    "contact:website": "http://www.armas.at"
+   }
+  },
+  {
+   "id": "node/7756782870",
+   "lat": 48.21251,
+   "lon": 16.382167,
+   "kind": "office/notary",
+   "name": "Arno Weigand",
+   "tags": {
+    "name": "Arno Weigand",
+    "office": "notary",
+    "phone": "+43 1 216 00 22",
+    "contact:website": "http://www.notar1020.at"
+   }
+  },
+  {
+   "id": "node/412510725",
+   "lat": 48.199105,
+   "lon": 16.377648,
+   "kind": "amenity/library",
+   "name": "Arnold Schönberg Center",
+   "tags": {
+    "name": "Arnold Schönberg Center",
+    "amenity": "library",
+    "tourism": "museum",
+    "addr:street": "Schwarzenbergplatz",
+    "addr:housenumber": "6",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "website": "https://www.schoenberg.at/"
+   }
+  },
+  {
+   "id": "node/10998260521",
+   "lat": 48.207785,
+   "lon": 16.370279,
+   "kind": "shop/clothes",
+   "name": "Arsi",
+   "tags": {
+    "name": "Arsi",
+    "shop": "clothes",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/10740110185",
+   "lat": 48.209359,
+   "lon": 16.380585,
+   "kind": "shop/bicycle",
+   "name": "Artbauer",
+   "tags": {
+    "name": "Artbauer",
+    "shop": "bicycle",
+    "website": "https://www.ktm-bikes-artbauer.at/"
+   }
+  },
+  {
+   "id": "node/9148175825",
+   "lat": 48.209321,
+   "lon": 16.380568,
+   "kind": "shop/tyres",
+   "name": "Artbauer",
+   "tags": {
+    "name": "Artbauer",
+    "shop": "tyres"
+   }
+  },
+  {
+   "id": "node/3375759781",
+   "lat": 48.212883,
+   "lon": 16.373899,
+   "kind": "shop/lighting",
+   "name": "Artemide",
+   "tags": {
+    "name": "Artemide",
+    "shop": "lighting",
+    "addr:street": "Morzinplatz",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Th,Fr 10:00-18:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/9051115496",
+   "lat": 48.211376,
+   "lon": 16.37643,
+   "kind": "amenity/restaurant",
+   "name": "Artemis",
+   "tags": {
+    "name": "Artemis",
+    "amenity": "restaurant",
+    "website": "https://artemis1010.jimdofree.com/"
+   }
+  },
+  {
+   "id": "node/2292300273",
+   "lat": 48.212283,
+   "lon": 16.371329,
+   "kind": "shop/hairdresser",
+   "name": "Arthur Frank",
+   "tags": {
+    "name": "Arthur Frank",
+    "shop": "hairdresser",
+    "addr:street": "Salvatorgasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Fr 09:00-12:00,15:00-18:00||\"Nach Vereinbarung\"",
+    "contact:website": "http://www.arthurfrank.at"
+   }
+  },
+  {
+   "id": "node/1674378378",
+   "lat": 48.211016,
+   "lon": 16.369868,
+   "kind": "shop/bakery",
+   "name": "Arthur Grimm",
+   "tags": {
+    "name": "Arthur Grimm",
+    "shop": "bakery",
+    "addr:street": "Kurrentgasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-13:00",
+    "website": "https://www.grimm.at/"
+   }
+  },
+  {
+   "id": "node/292912801",
+   "lat": 48.211225,
+   "lon": 16.371053,
+   "kind": "amenity/cinema",
+   "name": "Artis International",
+   "tags": {
+    "name": "Artis International",
+    "amenity": "cinema",
+    "addr:street": "Schultergasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 5356570",
+    "website": "https://cineplexx.at/cinemas/Artis-International?date=2026-09-14"
+   }
+  },
+  {
+   "id": "node/3575494529",
+   "lat": 48.201412,
+   "lon": 16.372356,
+   "kind": "shop/hairdresser",
+   "name": "Artiste",
+   "tags": {
+    "name": "Artiste",
+    "shop": "hairdresser",
+    "addr:street": "Kärntner Ring",
+    "addr:housenumber": "14",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Tu-Fr 10:00-19:00; Sa 10:00-16:00",
+    "contact:website": "http://www.roland-strasser.at"
+   }
+  },
+  {
+   "id": "node/957695889",
+   "lat": 48.206886,
+   "lon": 16.374835,
+   "kind": "shop/art",
+   "name": "artmark",
+   "tags": {
+    "name": "artmark",
+    "shop": "art",
+    "addr:street": "Singerstraße",
+    "addr:housenumber": "17",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Th-Sa 11:00-18:00",
+    "website": "http://www.artmark-galerie.at/"
+   }
+  },
+  {
+   "id": "node/581027412",
+   "lat": 48.206294,
+   "lon": 16.374075,
+   "kind": "amenity/restaurant",
+   "name": "Artner",
+   "tags": {
+    "name": "Artner",
+    "amenity": "restaurant",
+    "addr:street": "Franziskanerplatz",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+4315035034",
+    "website": "https://www.artner.co.at/"
+   }
+  },
+  {
+   "id": "way/354321557",
+   "lat": 48.211862,
+   "lon": 16.357436,
+   "kind": "amenity/library",
+   "name": "Artothek",
+   "tags": {
+    "name": "Artothek",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/12087246115",
+   "lat": 48.21391,
+   "lon": 16.38097,
+   "kind": "office/ngo",
+   "name": "Ärzte ohne Grenzen Österreich",
+   "tags": {
+    "name": "Ärzte ohne Grenzen Österreich",
+    "office": "ngo",
+    "addr:street": "Taborstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+43 1 409 72 76",
+    "website": "https://www.aerzte-ohne-grenzen.at/"
+   }
+  },
+  {
+   "id": "node/11990779047",
+   "lat": 48.212909,
+   "lon": 16.364048,
+   "kind": "shop/printing",
+   "name": "Ärztezentrale",
+   "tags": {
+    "name": "Ärztezentrale",
+    "shop": "printing",
+    "addr:street": "Helferstorferstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://www.aerztezentrale.co.at/"
+   }
+  },
+  {
+   "id": "node/4858599391",
+   "lat": 48.212775,
+   "lon": 16.368825,
+   "kind": "shop/hairdresser",
+   "name": "Asas",
+   "tags": {
+    "name": "Asas",
+    "shop": "hairdresser",
+    "addr:street": "Wipplingerstraße",
+    "addr:housenumber": "22"
+   }
+  },
+  {
+   "id": "node/956080337",
+   "lat": 48.200212,
+   "lon": 16.381106,
+   "kind": "amenity/restaurant",
+   "name": "Asia Bistro",
+   "tags": {
+    "name": "Asia Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Salesianergasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1030",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:00-14:30",
+    "phone": "+436769037471",
+    "website": "https://www.asia-bistro.at/"
+   }
+  },
+  {
+   "id": "node/1210670886",
+   "lat": 48.217016,
+   "lon": 16.377785,
+   "kind": "amenity/restaurant",
+   "name": "Asia House",
+   "tags": {
+    "name": "Asia House",
+    "amenity": "restaurant",
+    "opening_hours": "11:30-15:00,17:30-22:30",
+    "contact:website": "http://www.asia-house-vienna.at"
+   }
+  },
+  {
+   "id": "way/407676245",
+   "lat": 48.21448,
+   "lon": 16.361998,
+   "kind": "amenity/fast_food",
+   "name": "Asia Meister",
+   "tags": {
+    "name": "Asia Meister",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:00-23:00; Sa,Su,PH 15:00-23:00"
+   }
+  },
+  {
+   "id": "node/342304875",
+   "lat": 48.205735,
+   "lon": 16.388124,
+   "kind": "amenity/restaurant",
+   "name": "Asia Paradies",
+   "tags": {
+    "name": "Asia Paradies",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:30-15:00, Mo-Sa 17:30-22:30"
+   }
+  },
+  {
+   "id": "node/4096953622",
+   "lat": 48.198955,
+   "lon": 16.365,
+   "kind": "shop/supermarket",
+   "name": "Asia Shop",
+   "tags": {
+    "name": "Asia Shop",
+    "shop": "supermarket",
+    "addr:street": "Faulmanngasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1040",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 09:00-19:30; Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/948462380",
+   "lat": 48.203929,
+   "lon": 16.371109,
+   "kind": "amenity/restaurant",
+   "name": "Asiam",
+   "tags": {
+    "name": "Asiam",
+    "amenity": "restaurant",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/8385091346",
+   "lat": 48.21348,
+   "lon": 16.364922,
+   "kind": "amenity/doctors",
+   "name": "Assoc.-Prof. Priv-Doz. Dr. Katharina Kriechbaum",
+   "tags": {
+    "name": "Assoc.-Prof. Priv-Doz. Dr. Katharina Kriechbaum",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Freyung",
+    "addr:housenumber": "6/II.Hof/Stg.11/EG",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 650 5677612"
+   }
+  },
+  {
+   "id": "node/8385091348",
+   "lat": 48.213443,
+   "lon": 16.365076,
+   "kind": "amenity/doctors",
+   "name": "Assoc.-Prof. Priv.-Doz. Dr. Marion Funk",
+   "tags": {
+    "name": "Assoc.-Prof. Priv.-Doz. Dr. Marion Funk",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Freyung",
+    "addr:housenumber": "6/II.Hof/Stg.11/EG",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 660 50 48 275"
+   }
+  },
+  {
+   "id": "node/13699043901",
+   "lat": 48.207342,
+   "lon": 16.377088,
+   "kind": "amenity/cafe",
+   "name": "Atelier 7 The Café",
+   "tags": {
+    "name": "Atelier 7 The Café",
+    "amenity": "cafe",
+    "addr:street": "Riemergasse",
+    "addr:housenumber": "7",
+    "addr:postcode": "1010",
+    "opening_hours": "Mo-Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/13943273163",
+   "lat": 48.206744,
+   "lon": 16.373711,
+   "kind": "shop/gift",
+   "name": "Atelier Berger",
+   "tags": {
+    "name": "Atelier Berger",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/956430048",
+   "lat": 48.20691,
+   "lon": 16.377059,
+   "kind": "shop/art",
+   "name": "Atelier Downtown",
+   "tags": {
+    "name": "Atelier Downtown",
+    "shop": "art",
+    "addr:street": "Jakobergasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "website": "http://www.haraldgruber.com/"
+   }
+  },
+  {
+   "id": "node/12403238108",
+   "lat": 48.210468,
+   "lon": 16.367129,
+   "kind": "tourism/gallery",
+   "name": "Atelier Garzon",
+   "tags": {
+    "name": "Atelier Garzon",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/14078779494",
+   "lat": 48.207291,
+   "lon": 16.371118,
+   "kind": "shop/jewelry",
+   "name": "Atelier im Ersten",
+   "tags": {
+    "name": "Atelier im Ersten",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/12042381527",
+   "lat": 48.212521,
+   "lon": 16.36966,
+   "kind": "tourism/gallery",
+   "name": "Atelier Maria am Gestade",
+   "tags": {
+    "name": "Atelier Maria am Gestade",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/948703147",
+   "lat": 48.205807,
+   "lon": 16.374899,
+   "kind": "shop/clothes",
+   "name": "Atelier Munro",
+   "tags": {
+    "name": "Atelier Munro",
+    "shop": "clothes",
+    "addr:street": "Weihburggasse",
+    "addr:housenumber": "22",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:30-18:00"
+   }
+  },
+  {
+   "id": "node/11736808710",
+   "lat": 48.211739,
+   "lon": 16.370853,
+   "kind": "shop/jewelry",
+   "name": "Atelier Naske",
+   "tags": {
+    "name": "Atelier Naske",
+    "shop": "jewelry",
+    "opening_hours": "Mo 15:00-18:00"
+   }
+  },
+  {
+   "id": "node/5754639525",
+   "lat": 48.202382,
+   "lon": 16.376422,
+   "kind": "amenity/bar",
+   "name": "Atmosphere Rooftop Bar",
+   "tags": {
+    "name": "Atmosphere Rooftop Bar",
+    "amenity": "bar",
+    "addr:street": "Schubertring",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 31188",
+    "website": "http://www.ritzcarlton.com/de/hotels/europe/vienna/dining/atmosphere-rooftop-bar"
+   }
+  },
+  {
+   "id": "node/3709476625",
+   "lat": 48.205249,
+   "lon": 16.370848,
+   "kind": "shop/car",
+   "name": "Audi",
+   "tags": {
+    "name": "Audi",
+    "shop": "car",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/12757639464",
+   "lat": 48.213545,
+   "lon": 16.36028,
+   "kind": "amenity/events_venue",
+   "name": "Audimax Universität Wien",
+   "tags": {
+    "name": "Audimax Universität Wien",
+    "amenity": "events_venue"
+   }
+  },
+  {
+   "id": "node/4156396889",
+   "lat": 48.21194,
+   "lon": 16.369374,
+   "kind": "shop/music",
+   "name": "Audio Center",
+   "tags": {
+    "name": "Audio Center",
+    "shop": "music",
+    "addr:street": "Judenplatz",
+    "addr:housenumber": "9",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00",
+    "contact:website": "http://www.audiocenter.at"
+   }
+  },
+  {
+   "id": "node/5299907630",
+   "lat": 48.211346,
+   "lon": 16.376971,
+   "kind": "shop/hearing_aids",
+   "name": "Audio Danube",
+   "tags": {
+    "name": "Audio Danube",
+    "shop": "hearing_aids"
+   }
+  },
+  {
+   "id": "node/13063714918",
+   "lat": 48.204967,
+   "lon": 16.374271,
+   "kind": "shop/interior_decoration",
+   "name": "Auf Der Seil",
+   "tags": {
+    "name": "Auf Der Seil",
+    "shop": "interior_decoration",
+    "opening_hours": "Tu-Fr 11:00-14:00,14:30-18:30; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/4770833049",
+   "lat": 48.20775,
+   "lon": 16.370522,
+   "kind": "shop/interior_decoration",
+   "name": "Augarten",
+   "tags": {
+    "name": "Augarten",
+    "shop": "interior_decoration",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 10:00-18:00;Su,PH off",
+    "phone": "+43 1 5121494",
+    "website": "https://www.augarten.com"
+   }
+  },
+  {
+   "id": "node/6384372380",
+   "lat": 48.203863,
+   "lon": 16.37114,
+   "kind": "amenity/doctors",
+   "name": "Augenärztliches Zentrum Innere Stadt",
+   "tags": {
+    "name": "Augenärztliches Zentrum Innere Stadt",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Krugerstraße",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo, Th 08:30-18:00; Tu, We 08:00-17:00; Fr 08:00-14:00; Sa, Su, PH off",
+    "phone": "+43151232920",
+    "website": "https://www.auge.co.at",
+    "contact:website": "https://www.auge.co.at"
+   }
+  },
+  {
+   "id": "node/14191482701",
+   "lat": 48.21588,
+   "lon": 16.375398,
+   "kind": "amenity/doctors",
+   "name": "Augenordination Dr. Helga Klippl",
+   "tags": {
+    "name": "Augenordination Dr. Helga Klippl",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Große Schiffgasse",
+    "addr:housenumber": "4/5",
+    "addr:postcode": "1020",
+    "opening_hours": "Tu 08:30-15:00; We, Fr 08:30-14:00; Th 12:00-19:00",
+    "phone": "+4312144744",
+    "website": "https://www.augenarzt-klippl.at/"
+   }
+  },
+  {
+   "id": "node/1640430322",
+   "lat": 48.21295,
+   "lon": 16.378059,
+   "kind": "amenity/restaurant",
+   "name": "Augenweide",
+   "tags": {
+    "name": "Augenweide",
+    "amenity": "restaurant",
+    "addr:street": "Obere Donaustraße",
+    "addr:housenumber": "97-99",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 11:30-23:00",
+    "phone": "+43 1 3660202",
+    "website": "https://augenweide.wien"
+   }
+  },
+  {
+   "id": "node/13617693001",
+   "lat": 48.208278,
+   "lon": 16.380237,
+   "kind": "amenity/doctors",
+   "name": "Augenzentrum am Stadtpark - Dr. Michael Nicolae",
+   "tags": {
+    "name": "Augenzentrum am Stadtpark - Dr. Michael Nicolae",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Biberstraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "1010",
+    "opening_hours": "Mo 08:00-12:00, 13:00-17:00; Tu 11:00-18:00; We 08:00-15:00; Th 13:00-19:00; Fr 08:00-12:00",
+    "phone": "+43 1 5967284",
+    "website": "https://www.augenzentrum-am-stadtpark.at/"
+   }
+  },
+  {
+   "id": "node/9152627229",
+   "lat": 48.212456,
+   "lon": 16.363551,
+   "kind": "amenity/doctors",
+   "name": "Augenzentrum Freyung - Dr. Simader",
+   "tags": {
+    "name": "Augenzentrum Freyung - Dr. Simader",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "contact:phone": "+43 699 100 267 06",
+    "website": "https://augenarzt-simader.at/kontakt"
+   }
+  },
+  {
+   "id": "node/13975372224",
+   "lat": 48.205878,
+   "lon": 16.367605,
+   "kind": "amenity/place_of_worship",
+   "name": "Augustinerkirche",
+   "tags": {
+    "name": "Augustinerkirche",
+    "amenity": "place_of_worship",
+    "website": "http://www.augustinerkirche.at/"
+   }
+  },
+  {
+   "id": "node/9720809405",
+   "lat": 48.206404,
+   "lon": 16.369642,
+   "kind": "shop/antiques",
+   "name": "Auktioneum",
+   "tags": {
+    "name": "Auktioneum",
+    "shop": "antiques",
+    "addr:street": "Spiegelgasse",
+    "addr:housenumber": "19",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "\"Wenn verschlossen bitte rufen Sie 069914141037\"",
+    "phone": "+4318909095",
+    "website": "https://auktioneum.at/",
+    "contact:website": "https://auktioneum-shop.com"
+   }
+  },
+  {
+   "id": "way/270397479",
+   "lat": 48.208375,
+   "lon": 16.377734,
+   "kind": "amenity/community_centre",
+   "name": "Aula der Wissenschaften",
+   "tags": {
+    "name": "Aula der Wissenschaften",
+    "amenity": "community_centre",
+    "contact:website": "http://www.aula-wien.at/"
+   }
+  },
+  {
+   "id": "node/10013199535",
+   "lat": 48.214149,
+   "lon": 16.369402,
+   "kind": "shop/beauty",
+   "name": "Aura Studio",
+   "tags": {
+    "name": "Aura Studio",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/1462114321",
+   "lat": 48.207742,
+   "lon": 16.387519,
+   "kind": "amenity/school",
+   "name": "Ausbildungszentrum",
+   "tags": {
+    "name": "Ausbildungszentrum",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/10831972087",
+   "lat": 48.211363,
+   "lon": 16.366015,
+   "kind": "amenity/parking_entrance",
+   "name": "Ausgang Freyung / Zentrum",
+   "tags": {
+    "name": "Ausgang Freyung / Zentrum",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/10096059097",
+   "lat": 48.211434,
+   "lon": 16.364634,
+   "kind": "amenity/parking_entrance",
+   "name": "Ausgang Herrengasse",
+   "tags": {
+    "name": "Ausgang Herrengasse",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/10831972092",
+   "lat": 48.211909,
+   "lon": 16.365293,
+   "kind": "amenity/parking_entrance",
+   "name": "Ausgang Schottenstift",
+   "tags": {
+    "name": "Ausgang Schottenstift",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/653110915",
+   "lat": 48.210207,
+   "lon": 16.377348,
+   "kind": "tourism/hotel",
+   "name": "Austria",
+   "tags": {
+    "name": "Austria",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13306587484",
+   "lat": 48.206686,
+   "lon": 16.379489,
+   "kind": "office/estate_agent",
+   "name": "Austria | Sotheby's International Realty",
+   "tags": {
+    "name": "Austria | Sotheby's International Realty",
+    "office": "estate_agent",
+    "opening_hours": "\"nach Vereinbarung\""
+   }
+  },
+  {
+   "id": "way/307567824",
+   "lat": 48.211645,
+   "lon": 16.365687,
+   "kind": "amenity/fountain",
+   "name": "Austriabrunnen",
+   "tags": {
+    "name": "Austriabrunnen",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/12244213864",
+   "lat": 48.202225,
+   "lon": 16.368013,
+   "kind": "office/consulting",
+   "name": "Austrian Business Agency",
+   "tags": {
+    "name": "Austrian Business Agency",
+    "office": "consulting",
+    "website": "https://investinaustria.at/"
+   }
+  },
+  {
+   "id": "node/6263783436",
+   "lat": 48.209103,
+   "lon": 16.377259,
+   "kind": "office/research",
+   "name": "Austrian Center for Digital Humanities",
+   "tags": {
+    "name": "Austrian Center for Digital Humanities",
+    "office": "research",
+    "addr:street": "Sonnenfelsgasse",
+    "addr:housenumber": "19",
+    "addr:postcode": "1010",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/13049531008",
+   "lat": 48.208822,
+   "lon": 16.378241,
+   "kind": "office/research",
+   "name": "Austrian Centre for Digital Humanities",
+   "tags": {
+    "name": "Austrian Centre for Digital Humanities",
+    "office": "research",
+    "addr:street": "Bäckerstraße",
+    "addr:housenumber": "13",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "phone": "+43 1 51581-2200",
+    "website": "https://www.oeaw.ac.at/acdh/"
+   }
+  },
+  {
+   "id": "node/1462104574",
+   "lat": 48.205799,
+   "lon": 16.386364,
+   "kind": "shop/car_repair",
+   "name": "Autowerkstadt Vienna Car Service",
+   "tags": {
+    "name": "Autowerkstadt Vienna Car Service",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/1454374331",
+   "lat": 48.201621,
+   "lon": 16.361071,
+   "kind": "amenity/restaurant",
+   "name": "Aux Gazelles",
+   "tags": {
+    "name": "Aux Gazelles",
+    "amenity": "restaurant",
+    "addr:street": "Rahlgasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "We,Th,Su 11:30-24:00, Fr,Sa 11:30-04:00; Mo,Tu off",
+    "phone": "+43 1 5856645",
+    "website": "https://www.auxgazelles.at/"
+   }
+  },
+  {
+   "id": "node/12860613737",
+   "lat": 48.201633,
+   "lon": 16.360922,
+   "kind": "amenity/public_bath",
+   "name": "Aux Gazelles Hammam-Spa",
+   "tags": {
+    "name": "Aux Gazelles Hammam-Spa",
+    "amenity": "public_bath",
+    "addr:street": "Rahlgasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "1060",
+    "addr:city": "Wien",
+    "opening_hours": "Nov-Mar: We-Su 11:00-20:00; Apr-Oct: Th-Su 11:00-20:00",
+    "phone": "+43 1 5856645"
+   }
+  },
+  {
+   "id": "node/950535995",
+   "lat": 48.20453,
+   "lon": 16.38492,
+   "kind": "healthcare/alternative",
+   "name": "AyurVeda Vienna",
+   "tags": {
+    "name": "AyurVeda Vienna",
+    "healthcare": "alternative",
+    "addr:street": "Invalidenstraße",
+    "addr:housenumber": "17",
+    "addr:postcode": "1030",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "node/950536083",
+   "lat": 48.204645,
+   "lon": 16.38491,
+   "kind": "healthcare/alternative",
+   "name": "AyurVienna",
+   "tags": {
+    "name": "AyurVienna",
+    "healthcare": "alternative"
+   }
+  },
+  {
+   "id": "node/3718259331",
+   "lat": 48.213936,
+   "lon": 16.380874,
+   "kind": "office/lawyer",
+   "name": "Aziz, Breitenecker, Kolbitsch",
+   "tags": {
+    "name": "Aziz, Breitenecker, Kolbitsch",
+    "office": "lawyer",
+    "addr:street": "Taborstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-15:00",
+    "phone": "+43 1 214 77 10",
+    "website": "https://www.tabor.wien/"
+   }
+  },
+  {
+   "id": "node/4836398848",
+   "lat": 48.208222,
+   "lon": 16.378896,
+   "kind": "amenity/bar",
+   "name": "Azul Bar",
+   "tags": {
+    "name": "Azul Bar",
+    "amenity": "bar",
+    "addr:street": "Postgasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "18:00-04:00",
+    "phone": "+43 676 3571311",
+    "website": "https://www.facebook.com/azulbarwien"
+   }
+  },
+  {
+   "id": "node/10121457852",
+   "lat": 48.201289,
+   "lon": 16.367056,
+   "kind": "amenity/dentist",
+   "name": "Azzawi",
+   "tags": {
+    "name": "Azzawi",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "opening_hours": "\"Termine nach telefonischer Vereinbarung\""
+   }
+  },
+  {
+   "id": "node/4386162125",
+   "lat": 48.201805,
+   "lon": 16.383335,
+   "kind": "shop/books",
+   "name": "Babel Books. Vienna.",
+   "tags": {
+    "name": "Babel Books. Vienna.",
+    "shop": "books",
+    "addr:street": "Reisnerstraße",
+    "addr:housenumber": "11",
+    "addr:postcode": "1030",
+    "addr:city": "Wien"
+   }
+  },
+  {
+   "id": "way/1469473478",
+   "lat": 48.203976,
+   "lon": 16.363704,
+   "kind": "amenity/nightclub",
+   "name": "Babenberger Passage",
+   "tags": {
+    "name": "Babenberger Passage",
+    "amenity": "nightclub",
+    "website": "https://www.club-passage.at/"
+   }
+  },
+  {
+   "id": "node/11736810813",
+   "lat": 48.211353,
+   "lon": 16.368547,
+   "kind": "shop/spices",
+   "name": "Babette's",
+   "tags": {
+    "name": "Babette's",
+    "shop": "spices"
+   }
+  },
+  {
+   "id": "node/3375759782",
+   "lat": 48.212192,
+   "lon": 16.374842,
+   "kind": "amenity/restaurant",
+   "name": "Babida",
+   "tags": {
+    "name": "Babida",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 11:30-14:30,17:30-22:00",
+    "website": "https://babida-vienna.at/"
+   }
+  },
+  {
+   "id": "node/12140541835",
+   "lat": 48.205128,
+   "lon": 16.37434,
+   "kind": "shop/beauty",
+   "name": "Babor",
+   "tags": {
+    "name": "Babor",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/12645173760",
+   "lat": 48.21249,
+   "lon": 16.368433,
+   "kind": "amenity/bar",
+   "name": "Baburder's",
+   "tags": {
+    "name": "Baburder's",
+    "amenity": "bar",
+    "addr:street": "Tiefer Graben",
+    "addr:housenumber": "22",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "We-Th 18:00-24:00; Fr-Sa 18:00-02:00",
+    "website": "https://babuders.at/"
+   }
+  },
+  {
+   "id": "node/12246608991",
+   "lat": 48.207933,
+   "lon": 16.373757,
+   "kind": "shop/baby_goods",
+   "name": "Baby Shop",
+   "tags": {
+    "name": "Baby Shop",
+    "shop": "baby_goods",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/2814086374",
+   "lat": 48.206089,
+   "lon": 16.377036,
+   "kind": "amenity/brothel",
+   "name": "Babylon Vienna",
+   "tags": {
+    "name": "Babylon Vienna",
+    "amenity": "brothel",
+    "addr:street": "Seilerstätte",
+    "addr:housenumber": "1",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Sa 16:00-01:00",
+    "phone": "+43 1 5128495",
+    "website": "https://www.babylon1.com/"
+   }
+  },
+  {
+   "id": "node/566588697",
+   "lat": 48.213049,
+   "lon": 16.363973,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Felzl",
+   "tags": {
+    "name": "Bäckerei Felzl",
+    "shop": "bakery",
+    "addr:street": "Helferstorferstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 06:45-18:30; Sa 08:00-16:00; Su 08:00-12:00",
+    "phone": "+4315321687",
+    "website": "https://felzl.at/"
+   }
+  },
+  {
+   "id": "way/411407909",
+   "lat": 48.202296,
+   "lon": 16.36989,
+   "kind": "shop/bakery",
+   "name": "Backwerk",
+   "tags": {
+    "name": "Backwerk",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 05:00-20:00; Sa 07:00-18:00; PH,Su 07:00-19:00"
+   }
+  },
+  {
+   "id": "way/361672179",
+   "lat": 48.211799,
+   "lon": 16.381592,
+   "kind": "amenity/restaurant",
+   "name": "Badeschiff",
+   "tags": {
+    "name": "Badeschiff",
+    "amenity": "restaurant",
+    "leisure": "swimming_pool",
+    "addr:street": "Franz-Josefs-Kai",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 10:00-01:00"
+   }
+  },
+  {
+   "id": "node/8826034055",
+   "lat": 48.211788,
+   "lon": 16.381221,
+   "kind": "amenity/restaurant",
+   "name": "Badeschiff Bar & Restaurant",
+   "tags": {
+    "name": "Badeschiff Bar & Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Franz-Josefs-Kai",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 16:00-01:00; Sa-Su 12:00-01:00",
+    "phone": "+43 660 31 24 703",
+    "website": "http://badeschiff.at"
+   }
+  },
+  {
+   "id": "node/444247110",
+   "lat": 48.211784,
+   "lon": 16.381606,
+   "kind": "amenity/pub",
+   "name": "Badeschiff Wien",
+   "tags": {
+    "name": "Badeschiff Wien",
+    "amenity": "pub",
+    "addr:street": "Franz-Josefs-Kai",
+    "addr:housenumber": "4",
+    "addr:postcode": "1010",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Su 08:00-01:00",
+    "phone": "+43 660 3124703",
+    "website": "https://www.badeschiff.at"
+   }
+  },
+  {
+   "id": "node/10601934319",
+   "lat": 48.212602,
+   "lon": 16.372037,
+   "kind": "shop/books",
+   "name": "Bahoe Books",
+   "tags": {
+    "name": "Bahoe Books",
+    "shop": "books",
+    "contact:website": "https://www.bahoebooks.net/"
+   }
+  },
+  {
+   "id": "node/338470667",
+   "lat": 48.216577,
+   "lon": 16.380536,
+   "kind": "amenity/restaurant",
+   "name": "Bahur Tov",
+   "tags": {
+    "name": "Bahur Tov",
+    "amenity": "restaurant",
+    "addr:street": "Taborstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "1020",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Th 16:00-22:00; Su 13:00-22:00",
+    "contact:website": "http://bahur-tov.com"
+   }
+  },
+  {
+   "id": "node/5737602900",
+   "lat": 48.21679,
+   "lon": 16.376611,
+   "kind": "shop/butcher",
+   "name": "Bahur Tov",
+   "tags": {
+    "name": "Bahur Tov",
+    "shop": "butcher",
+    "opening_hours": "Mo-Fr 08:30-18:00"
+   }
+  },
+  {
+   "id": "node/13809818937",
+   "lat": 48.216749,
+   "lon": 16.367721,
+   "kind": "office/lawyer",
+   "name": "Baker McKenzie Rechtsanwälte GesmbH",
+   "tags": {
+    "name": "Baker McKenzie Rechtsanwälte GesmbH",
+    "office": "lawyer",
+    "addr:street": "Schottenring",
+    "addr:housenumber": "25",
+    "addr:city": "Wien",
+    "phone": "+43 1 24 250",
+    "website": "https://www.bakermckenzie.com/en/locations/emea/austria"
+   }
+  },
+  {
+   "id": "node/12061886881",
+   "lat": 48.210564,
+   "lon": 16.368883,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9229402917",
+   "lat": 48.202567,
+   "lon": 16.372691,
+   "kind": "amenity/nightclub",
+   "name": "BallCanCan",
+   "tags": {
+    "name": "BallCanCan",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/7149844385",
+   "lat": 48.215128,
+   "lon": 16.362816,
+   "kind": "amenity/restaurant",
+   "name": "ballroom - damn.good.dumplings",
+   "tags": {
+    "name": "ballroom - damn.good.dumplings",
+    "amenity": "restaurant",
+    "addr:street": "Maria-Theresien-Straße",
+    "addr:housenumber": "5",
+    "addr:postcode": "1090",
+    "addr:city": "Wien",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa 12:00-21:00; Su 13:30-21:00",
+    "phone": "+4368181538747",
+    "website": "https://www.damngooddumplings.at/"
+   }
+  }
+ ]
+}

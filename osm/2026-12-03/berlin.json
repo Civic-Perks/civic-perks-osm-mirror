@@ -1,0 +1,3207 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "berlin",
+ "point": {
+  "lat": 52.51667,
+  "lon": 13.38333
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T21:44:33.041Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T21:43:36Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/66917188",
+   "lat": 52.520771,
+   "lon": 13.388902,
+   "kind": "amenity/theatre",
+   "name": "Admiralspalast",
+   "tags": {
+    "name": "Admiralspalast",
+    "amenity": "theatre",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "101",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 47997499",
+    "website": "https://www.admiralspalast.theater/"
+   }
+  },
+  {
+   "id": "node/332554286",
+   "lat": 52.521587,
+   "lon": 13.385071,
+   "kind": "amenity/restaurant",
+   "name": "Adonia",
+   "tags": {
+    "name": "Adonia",
+    "amenity": "restaurant",
+    "addr:street": "Albrechtstraße",
+    "addr:housenumber": "14b",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/333136584",
+   "lat": 52.523871,
+   "lon": 13.386873,
+   "kind": "amenity/restaurant",
+   "name": "Akito",
+   "tags": {
+    "name": "Akito",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 10:30-22:15; Sa 13:00-22:15; Su 13:00-21:00 \"nur Express\"; PH off"
+   }
+  },
+  {
+   "id": "node/380498021",
+   "lat": 52.51019,
+   "lon": 13.38971,
+   "kind": "amenity/bank",
+   "name": "Allgemeine Beamtenbank",
+   "tags": {
+    "name": "Allgemeine Beamtenbank",
+    "amenity": "bank",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "194",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/531309278",
+   "lat": 52.514324,
+   "lon": 13.381405,
+   "kind": "amenity/restaurant",
+   "name": "Alt-Berliner Wirtshaus",
+   "tags": {
+    "name": "Alt-Berliner Wirtshaus",
+    "amenity": "restaurant",
+    "addr:street": "Wilhelmstraße",
+    "addr:housenumber": "77",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:00-23:00+; Dec 24 off",
+    "contact:phone": "+49 30 22488205",
+    "contact:website": "https://www.altberliner-wirtshaus.de/"
+   }
+  },
+  {
+   "id": "node/317399607",
+   "lat": 52.514684,
+   "lon": 13.369176,
+   "kind": "tourism/artwork",
+   "name": "Amazone zu Pferde",
+   "tags": {
+    "name": "Amazone zu Pferde",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/649103961",
+   "lat": 52.513381,
+   "lon": 13.393537,
+   "kind": "shop/gift",
+   "name": "Ampelmann",
+   "tags": {
+    "name": "Ampelmann",
+    "shop": "gift",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su,PH 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/279302123",
+   "lat": 52.525942,
+   "lon": 13.389627,
+   "kind": "amenity/restaurant",
+   "name": "Amrit",
+   "tags": {
+    "name": "Amrit",
+    "amenity": "restaurant",
+    "addr:street": "Oranienburger Straße",
+    "addr:housenumber": "45",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Su-Th 11:30-24:00,Fr-Sa 11:30-01:00; PH off",
+    "phone": "+49 30 28884840",
+    "website": "https://www.amrit.de/"
+   }
+  },
+  {
+   "id": "node/531319944",
+   "lat": 52.510618,
+   "lon": 13.377088,
+   "kind": "amenity/restaurant",
+   "name": "Amrit",
+   "tags": {
+    "name": "Amrit",
+    "amenity": "restaurant",
+    "addr:street": "Ebertstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-24:00; Fr-Sa 11:30-01:00",
+    "contact:phone": "+49 30 22488288",
+    "contact:website": "https://www.amrit.de/indisch-essen-potsdamer-platz/"
+   }
+  },
+  {
+   "id": "node/332625330",
+   "lat": 52.521214,
+   "lon": 13.384969,
+   "kind": "amenity/restaurant",
+   "name": "Anand",
+   "tags": {
+    "name": "Anand",
+    "amenity": "restaurant",
+    "addr:street": "Albrechtstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "10117",
+    "opening_hours": "Mo-Su 12:00-22:30",
+    "phone": "+49 30 40054759",
+    "website": "https://restaurant-anand.de/"
+   }
+  },
+  {
+   "id": "node/86001816",
+   "lat": 52.514257,
+   "lon": 13.390903,
+   "kind": "shop/antiques",
+   "name": "Antiquariat und Kunsthandel Gaston Düssel am Gendarmenmarkt",
+   "tags": {
+    "name": "Antiquariat und Kunsthandel Gaston Düssel am Gendarmenmarkt",
+    "shop": "antiques",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "53",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "phone": "+49 1621372064",
+    "website": "https://www.antiquariatgaston.de/"
+   }
+  },
+  {
+   "id": "node/308593857",
+   "lat": 52.512207,
+   "lon": 13.390132,
+   "kind": "amenity/post_box",
+   "name": "Anton-Wilhelm-Amo-Str. 50, 10117 Berlin",
+   "tags": {
+    "name": "Anton-Wilhelm-Amo-Str. 50, 10117 Berlin",
+    "amenity": "post_box"
+   }
+  },
+  {
+   "id": "node/695646332",
+   "lat": 52.515182,
+   "lon": 13.397708,
+   "kind": "tourism/hotel",
+   "name": "Arcotel John F Berlin",
+   "tags": {
+    "name": "Arcotel John F Berlin",
+    "tourism": "hotel",
+    "addr:street": "Werderscher Markt",
+    "addr:housenumber": "11",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 4050460",
+    "contact:website": "https://www.booking.com/hotel/de/john-f.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/332554293",
+   "lat": 52.521685,
+   "lon": 13.379545,
+   "kind": "tourism/hotel",
+   "name": "Arte Luise Kunsthotel",
+   "tags": {
+    "name": "Arte Luise Kunsthotel",
+    "tourism": "hotel",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 284480",
+    "website": "https://www.booking.com/hotel/de/luise-und-kunstlerheim.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/535091875",
+   "lat": 52.512767,
+   "lon": 13.389282,
+   "kind": "amenity/events_venue",
+   "name": "Auditorium Friedrichstraße",
+   "tags": {
+    "name": "Auditorium Friedrichstraße",
+    "amenity": "events_venue",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "180",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:website": "https://www.auditorium-friedrichstrasse.de"
+   }
+  },
+  {
+   "id": "node/542575908",
+   "lat": 52.51592,
+   "lon": 13.391746,
+   "kind": "amenity/restaurant",
+   "name": "Austernbank",
+   "tags": {
+    "name": "Austernbank",
+    "amenity": "restaurant",
+    "addr:street": "Behrenstraße",
+    "addr:housenumber": "42",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Th-Sa 17:00-01:00",
+    "website": "https://www.austernbank-berlin.de/"
+   }
+  },
+  {
+   "id": "node/86001835",
+   "lat": 52.512055,
+   "lon": 13.391875,
+   "kind": "amenity/bar",
+   "name": "Bellboy Berlin",
+   "tags": {
+    "name": "Bellboy Berlin",
+    "amenity": "bar",
+    "addr:street": "Anton-Wilhelm-Amo-Straße",
+    "addr:housenumber": "30",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Tu-Su 18:00+",
+    "phone": "+49 30 20077070",
+    "website": "https://bellboybar.com/"
+   }
+  },
+  {
+   "id": "node/429566432",
+   "lat": 52.511098,
+   "lon": 13.376072,
+   "kind": "tourism/hotel",
+   "name": "Berlin Marriott Hotel",
+   "tags": {
+    "name": "Berlin Marriott Hotel",
+    "tourism": "hotel",
+    "addr:street": "Inge-Beisheim-Platz",
+    "addr:housenumber": "1",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "phone": "+49 30 220000",
+    "website": "https://www.booking.com/hotel/de/bellman.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/320857906",
+   "lat": 52.517281,
+   "lon": 13.388149,
+   "kind": "shop/books",
+   "name": "Berlin Story",
+   "tags": {
+    "name": "Berlin Story",
+    "shop": "books",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "26",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/549366121",
+   "lat": 52.513956,
+   "lon": 13.394288,
+   "kind": "office/research",
+   "name": "Berlin-Brandenburgische Akademie der Wissenschaften",
+   "tags": {
+    "name": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "office": "research",
+    "contact:website": "https://www.bbaw.de/"
+   }
+  },
+  {
+   "id": "node/86001794",
+   "lat": 52.515112,
+   "lon": 13.388908,
+   "kind": "amenity/restaurant",
+   "name": "Bocca di Bacco",
+   "tags": {
+    "name": "Bocca di Bacco",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "167;168",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 12:00-24:00",
+    "contact:phone": "+49 30 20672828",
+    "contact:website": "http://www.boccadibacco.de/"
+   }
+  },
+  {
+   "id": "node/333136723",
+   "lat": 52.523149,
+   "lon": 13.388497,
+   "kind": "amenity/restaurant",
+   "name": "Bombay",
+   "tags": {
+    "name": "Bombay",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "106c",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+49 30 28484953",
+    "website": "https://www.bombay-berlin.de/"
+   }
+  },
+  {
+   "id": "node/337503862",
+   "lat": 52.516143,
+   "lon": 13.389915,
+   "kind": "amenity/restaurant",
+   "name": "Bonjour Vietnam",
+   "tags": {
+    "name": "Bonjour Vietnam",
+    "amenity": "restaurant",
+    "addr:street": "Rosmarinstraße",
+    "addr:housenumber": "8",
+    "addr:postcode": "10117",
+    "opening_hours": "Mo-Fr 11:30-22:00; Su 11:30-22:00",
+    "phone": "+49 30 31165537",
+    "website": "https://www.bonjourvietnam.berlin/"
+   }
+  },
+  {
+   "id": "node/332625324",
+   "lat": 52.52232,
+   "lon": 13.383888,
+   "kind": "amenity/pub",
+   "name": "Böse Buben Bar",
+   "tags": {
+    "name": "Böse Buben Bar",
+    "amenity": "pub",
+    "addr:street": "Marienstraße",
+    "addr:housenumber": "18",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "10:00+",
+    "contact:phone": "+49 30 27596909",
+    "contact:website": "http://www.boesebubenbar.de"
+   }
+  },
+  {
+   "id": "node/545099269",
+   "lat": 52.511601,
+   "lon": 13.385662,
+   "kind": "office/diplomatic",
+   "name": "Botschaft der Demokratischen Volksrepublik Korea",
+   "tags": {
+    "name": "Botschaft der Demokratischen Volksrepublik Korea",
+    "office": "diplomatic",
+    "addr:street": "Glinkastraße",
+    "addr:housenumber": "7",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:00-12:00,14:00-17:00",
+    "phone": "+49 30 22651929"
+   }
+  },
+  {
+   "id": "node/515116173",
+   "lat": 52.512525,
+   "lon": 13.394245,
+   "kind": "office/diplomatic",
+   "name": "Botschaft der Republik Chile",
+   "tags": {
+    "name": "Botschaft der Republik Chile",
+    "office": "diplomatic",
+    "addr:street": "Anton-Wilhelm-Amo-Straße",
+    "addr:housenumber": "42",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+49 30 726 203 5",
+    "website": "http://www.echile.de/"
+   }
+  },
+  {
+   "id": "node/514864739",
+   "lat": 52.516146,
+   "lon": 13.383406,
+   "kind": "office/diplomatic",
+   "name": "Botschaft der Russischen Föderation",
+   "tags": {
+    "name": "Botschaft der Russischen Föderation",
+    "office": "diplomatic",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "63-65",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-18:00 \"telefonische Auskunft\"; Jan 01-05 off; Jan 07 off; Feb 23 off; Mar 08 off; May 09 off; May 09 off; Ju",
+    "contact:phone": "+49 30 2291110",
+    "contact:website": "https://russische-botschaft.ru/"
+   }
+  },
+  {
+   "id": "node/87040412",
+   "lat": 52.511439,
+   "lon": 13.384316,
+   "kind": "office/diplomatic",
+   "name": "Botschaft der Tschechischen Republik",
+   "tags": {
+    "name": "Botschaft der Tschechischen Republik",
+    "office": "diplomatic",
+    "addr:street": "Wilhelmstraße",
+    "addr:housenumber": "44",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 226380",
+    "website": "https://www.mzv.cz/berlin"
+   }
+  },
+  {
+   "id": "node/515116996",
+   "lat": 52.512621,
+   "lon": 13.394477,
+   "kind": "office/diplomatic",
+   "name": "Botschaft des Fürstentums Liechtenstein",
+   "tags": {
+    "name": "Botschaft des Fürstentums Liechtenstein",
+    "office": "diplomatic",
+    "addr:street": "Anton-Wilhelm-Amo-Straße",
+    "addr:housenumber": "42",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+49 30 52 000 630",
+    "website": "https://www.berlin.liechtenstein.li/"
+   }
+  },
+  {
+   "id": "node/545098737",
+   "lat": 52.511533,
+   "lon": 13.390724,
+   "kind": "office/diplomatic",
+   "name": "Botschaft von Brunei Darussalam",
+   "tags": {
+    "name": "Botschaft von Brunei Darussalam",
+    "office": "diplomatic",
+    "website": "https://www.mfa.gov.bn/germany-berlin/SitePages/Home.aspx"
+   }
+  },
+  {
+   "id": "node/515130372",
+   "lat": 52.510629,
+   "lon": 13.390346,
+   "kind": "office/diplomatic",
+   "name": "Botschaft von Neuseeland",
+   "tags": {
+    "name": "Botschaft von Neuseeland",
+    "office": "diplomatic",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "60",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:30-13:00,14:00-16:00",
+    "phone": "+49 30 206210",
+    "contact:website": "https://www.mfat.govt.nz/en/countries-and-regions/europe/germany/berlin/"
+   }
+  },
+  {
+   "id": "node/538808497",
+   "lat": 52.518776,
+   "lon": 13.386448,
+   "kind": "office/diplomatic",
+   "name": "Botschaft von Rumänien",
+   "tags": {
+    "name": "Botschaft von Rumänien",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 08:00-14:00",
+    "website": "http://berlin.mae.ro"
+   }
+  },
+  {
+   "id": "node/514875101",
+   "lat": 52.516829,
+   "lon": 13.381066,
+   "kind": "office/diplomatic",
+   "name": "Botschaft von Ungarn",
+   "tags": {
+    "name": "Botschaft von Ungarn",
+    "office": "diplomatic",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "76",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:00-12:00",
+    "phone": "+49 30 20 31 00",
+    "website": "https://berlin.mfa.gov.hu/"
+   }
+  },
+  {
+   "id": "node/622642560",
+   "lat": 52.523019,
+   "lon": 13.388484,
+   "kind": "amenity/restaurant",
+   "name": "Boulevard Friedrichstraße",
+   "tags": {
+    "name": "Boulevard Friedrichstraße",
+    "amenity": "restaurant",
+    "opening_hours": "Tu,Th 15:00-22:30; Fr-Su 12:00-22:30; Mo,We off"
+   }
+  },
+  {
+   "id": "node/69226202",
+   "lat": 52.507931,
+   "lon": 13.373732,
+   "kind": "amenity/cafe",
+   "name": "Brammibal's Donuts",
+   "tags": {
+    "name": "Brammibal's Donuts",
+    "amenity": "cafe",
+    "addr:street": "Alte Potsdamer Straße",
+    "addr:housenumber": "7",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-21:00; Su,PH 10:00-20:00",
+    "contact:website": "https://www.brammibalsdonuts.com/"
+   }
+  },
+  {
+   "id": "node/336384888",
+   "lat": 52.521472,
+   "lon": 13.385871,
+   "kind": "amenity/restaurant",
+   "name": "Brechts",
+   "tags": {
+    "name": "Brechts",
+    "amenity": "restaurant",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "6-7",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 12:00-00:00",
+    "phone": "+49 30 27572037",
+    "website": "https://www.brechts.de"
+   }
+  },
+  {
+   "id": "node/372381649",
+   "lat": 52.519154,
+   "lon": 13.388197,
+   "kind": "shop/interior_decoration",
+   "name": "Butlers",
+   "tags": {
+    "name": "Butlers",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/333136478",
+   "lat": 52.523093,
+   "lon": 13.383754,
+   "kind": "amenity/cafe",
+   "name": "Café Albrecht",
+   "tags": {
+    "name": "Café Albrecht",
+    "amenity": "cafe",
+    "addr:street": "Reinhardtstraße",
+    "addr:housenumber": "23",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-17:00; Su 08:00-16:00",
+    "contact:phone": "+49 30 27576701",
+    "contact:website": "https://www.cafe-albrecht.com/"
+   }
+  },
+  {
+   "id": "node/305260598",
+   "lat": 52.519117,
+   "lon": 13.398527,
+   "kind": "amenity/cafe",
+   "name": "Café im Alten Museum",
+   "tags": {
+    "name": "Café im Alten Museum",
+    "amenity": "cafe",
+    "opening_hours": "PH,Tu-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/531305449",
+   "lat": 52.516282,
+   "lon": 13.382232,
+   "kind": "amenity/cafe",
+   "name": "Café Lebensart",
+   "tags": {
+    "name": "Café Lebensart",
+    "amenity": "cafe",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "69",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Th 09:00-20:00, Fr-Su 09:00-22:00",
+    "contact:phone": "+49 30 44721930",
+    "website": "https://www.cafe-lebensart.de/cafe-unter-den-linden/"
+   }
+  },
+  {
+   "id": "node/626305361",
+   "lat": 52.510469,
+   "lon": 13.386707,
+   "kind": "tourism/hotel",
+   "name": "Café-Hotel M68",
+   "tags": {
+    "name": "Café-Hotel M68",
+    "tourism": "hotel",
+    "addr:street": "Mauerstraße",
+    "addr:housenumber": "68",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+493050012 203",
+    "website": "https://www.m68-hotel.de/"
+   }
+  },
+  {
+   "id": "node/480747489",
+   "lat": 52.522587,
+   "lon": 13.371157,
+   "kind": "amenity/pub",
+   "name": "Capital Beach",
+   "tags": {
+    "name": "Capital Beach",
+    "amenity": "pub",
+    "addr:street": "Ludwig-Erhard-Ufer",
+    "addr:postcode": "10557",
+    "addr:city": "Berlin",
+    "opening_hours": "\"Es wurde nachgefragt, sie haben variable schliesszeiten nach kundenverkehr.\""
+   }
+  },
+  {
+   "id": "node/371522567",
+   "lat": 52.510839,
+   "lon": 13.389638,
+   "kind": "office/research",
+   "name": "Centre Marc Bloch",
+   "tags": {
+    "name": "Centre Marc Bloch",
+    "office": "research",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "191",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.cmb.hu-berlin.de/"
+   }
+  },
+  {
+   "id": "node/417346627",
+   "lat": 52.507432,
+   "lon": 13.390381,
+   "kind": "tourism/attraction",
+   "name": "Checkpoint Charlie",
+   "tags": {
+    "name": "Checkpoint Charlie",
+    "tourism": "attraction",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "43-45",
+    "addr:postcode": "10969",
+    "addr:city": "Berlin",
+    "website": "https://www.berlin.de/en/attractions-and-sights/3560059-3104052-checkpoint-charlie.en.html"
+   }
+  },
+  {
+   "id": "node/660678960",
+   "lat": 52.510634,
+   "lon": 13.397627,
+   "kind": "amenity/restaurant",
+   "name": "China City",
+   "tags": {
+    "name": "China City",
+    "amenity": "restaurant",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "46",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+49 30 204 53802"
+   }
+  },
+  {
+   "id": "node/675243681",
+   "lat": 52.508644,
+   "lon": 13.373745,
+   "kind": "amenity/cinema",
+   "name": "CinemaxX",
+   "tags": {
+    "name": "CinemaxX",
+    "amenity": "cinema",
+    "addr:street": "Potsdamer Straße",
+    "addr:housenumber": "5",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "phone": "+49 30 25921111",
+    "website": "https://www.cinemaxx.de/Home?SwitchCinemaId=12"
+   }
+  },
+  {
+   "id": "node/332733319",
+   "lat": 52.522815,
+   "lon": 13.382414,
+   "kind": "amenity/restaurant",
+   "name": "Cinque",
+   "tags": {
+    "name": "Cinque",
+    "amenity": "restaurant",
+    "addr:street": "Reinhardtstraße",
+    "addr:housenumber": "27D",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 11:30-01:00, Su 16:00+",
+    "phone": "+49 30 28096224",
+    "website": "https://www.ristorante-cinque.de/"
+   }
+  },
+  {
+   "id": "node/821271943",
+   "lat": 52.508244,
+   "lon": 13.390061,
+   "kind": "amenity/cafe",
+   "name": "Coffee Fellows",
+   "tags": {
+    "name": "Coffee Fellows",
+    "amenity": "cafe",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "204",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa,Su 09:00-18:00",
+    "contact:website": "https://www.coffee-fellows.com/"
+   }
+  },
+  {
+   "id": "node/279301771",
+   "lat": 52.526464,
+   "lon": 13.388245,
+   "kind": "amenity/fast_food",
+   "name": "Dada Falafel",
+   "tags": {
+    "name": "Dada Falafel",
+    "amenity": "fast_food",
+    "addr:street": "Linienstraße",
+    "addr:housenumber": "132",
+    "addr:postcode": "10115",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 12:00-20:00; Sa 14:00-20:00",
+    "phone": "+49 30 27596927",
+    "website": "https://www.instagram.com/dadafalafel/"
+   }
+  },
+  {
+   "id": "node/333136725",
+   "lat": 52.519796,
+   "lon": 13.389287,
+   "kind": "amenity/fast_food",
+   "name": "dean&david",
+   "tags": {
+    "name": "dean&david",
+    "amenity": "fast_food",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "96",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa-Su 11:00-20:00"
+   }
+  },
+  {
+   "id": "node/429740258",
+   "lat": 52.50905,
+   "lon": 13.377116,
+   "kind": "amenity/fast_food",
+   "name": "dean&david",
+   "tags": {
+    "name": "dean&david",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su,PH 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/333136484",
+   "lat": 52.523627,
+   "lon": 13.385344,
+   "kind": "amenity/restaurant",
+   "name": "Dehlers",
+   "tags": {
+    "name": "Dehlers",
+    "amenity": "restaurant",
+    "addr:street": "Reinhardtstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/275891182",
+   "lat": 52.516877,
+   "lon": 13.391622,
+   "kind": "amenity/bank",
+   "name": "Deutsche Bank",
+   "tags": {
+    "name": "Deutsche Bank",
+    "amenity": "bank",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "13",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo 10:00-13:00,14:00-18:00; Tu 10:00-13:00,14:00-18:00; We 10:00-13:00; Th 10:00-13:00,14:00-18:00; Fr 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/574458715",
+   "lat": 52.512601,
+   "lon": 13.389318,
+   "kind": "amenity/bank",
+   "name": "Deutsche Bank Quartier Zukunft",
+   "tags": {
+    "name": "Deutsche Bank Quartier Zukunft",
+    "amenity": "bank",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "181",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 10:00-18:00; PH off",
+    "phone": "+49 30 4606110",
+    "website": "https://www.deutsche-bank.de/ms/quartierzukunft/de/home.html"
+   }
+  },
+  {
+   "id": "node/373160030",
+   "lat": 52.507449,
+   "lon": 13.388833,
+   "kind": "office/research",
+   "name": "Deutsches Institut für Urbanistik",
+   "tags": {
+    "name": "Deutsches Institut für Urbanistik",
+    "office": "research",
+    "addr:street": "Zimmerstraße",
+    "addr:housenumber": "13-15",
+    "addr:postcode": "10969",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 390010",
+    "contact:website": "https://difu.de"
+   }
+  },
+  {
+   "id": "node/358106189",
+   "lat": 52.512175,
+   "lon": 13.388608,
+   "kind": "office/research",
+   "name": "Deutsches Institut für Wirtschaftsforschung",
+   "tags": {
+    "name": "Deutsches Institut für Wirtschaftsforschung",
+    "office": "research",
+    "addr:street": "Anton-Wilhelm-Amo-Straße",
+    "addr:housenumber": "58",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 897890",
+    "contact:website": "http://www.diw.de/"
+   }
+  },
+  {
+   "id": "node/345806623",
+   "lat": 52.524355,
+   "lon": 13.381907,
+   "kind": "amenity/theatre",
+   "name": "Deutsches Theater",
+   "tags": {
+    "name": "Deutsches Theater",
+    "amenity": "theatre",
+    "addr:street": "Schumannstraße",
+    "addr:housenumber": "13a",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 28441221",
+    "contact:website": "https://www.deutschestheater.de/"
+   }
+  },
+  {
+   "id": "node/340388625",
+   "lat": 52.508788,
+   "lon": 13.378434,
+   "kind": "tourism/museum",
+   "name": "Deutschlandmuseum",
+   "tags": {
+    "name": "Deutschlandmuseum",
+    "tourism": "museum",
+    "addr:street": "Leipziger Platz",
+    "addr:housenumber": "7",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+49 30 200090300",
+    "contact:website": "https://www.deutschlandmuseum.de/"
+   }
+  },
+  {
+   "id": "node/336384880",
+   "lat": 52.521357,
+   "lon": 13.385682,
+   "kind": "amenity/pub",
+   "name": "Die Berliner Republik",
+   "tags": {
+    "name": "Die Berliner Republik",
+    "amenity": "pub",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "8",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 30872293",
+    "website": "https://www.die-berliner-republik.de/"
+   }
+  },
+  {
+   "id": "node/453378190",
+   "lat": 52.509366,
+   "lon": 13.379771,
+   "kind": "tourism/museum",
+   "name": "Die Mauer | The Wall",
+   "tags": {
+    "name": "Die Mauer | The Wall",
+    "tourism": "museum",
+    "addr:street": "Leipziger Platz",
+    "addr:housenumber": "11",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su,PH 10:00-18:00",
+    "contact:website": "https://diemauerthewall.de/"
+   }
+  },
+  {
+   "id": "node/87040399",
+   "lat": 52.51105,
+   "lon": 13.388798,
+   "kind": "amenity/bank",
+   "name": "DKB",
+   "tags": {
+    "name": "DKB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/429739553",
+   "lat": 52.523755,
+   "lon": 13.379599,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "48-52",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-18:30",
+    "website": "https://www.dm.de/"
+   }
+  },
+  {
+   "id": "node/69226068",
+   "lat": 52.510458,
+   "lon": 13.389643,
+   "kind": "shop/chemist",
+   "name": "dm",
+   "tags": {
+    "name": "dm",
+    "shop": "chemist",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "91",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-21:30; Sa 08:30-21:30",
+    "phone": "+49 30 20453133",
+    "website": "https://www.dm.de"
+   }
+  },
+  {
+   "id": "node/380498298",
+   "lat": 52.51856,
+   "lon": 13.387958,
+   "kind": "amenity/pharmacy",
+   "name": "Dorotheenstadt Apotheke",
+   "tags": {
+    "name": "Dorotheenstadt Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "151",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-14:00",
+    "phone": "+49 30 20453401",
+    "website": "https://www.dorotheenstaedtische-apotheke.de/"
+   }
+  },
+  {
+   "id": "node/477922025",
+   "lat": 52.516645,
+   "lon": 13.389214,
+   "kind": "shop/car",
+   "name": "DRIVE - Volkswagen Group Forum",
+   "tags": {
+    "name": "DRIVE - Volkswagen Group Forum",
+    "shop": "car",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "84",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "website": "https://drive-volkswagen-group.com"
+   }
+  },
+  {
+   "id": "node/440923198",
+   "lat": 52.512485,
+   "lon": 13.393672,
+   "kind": "amenity/cafe",
+   "name": "Einstein Kaffee",
+   "tags": {
+    "name": "Einstein Kaffee",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa,Su 08:00-19:00",
+    "website": "https://einstein-kaffee.de/standorte/standorte-berlin/gendarmenmarkt/"
+   }
+  },
+  {
+   "id": "node/87040348",
+   "lat": 52.511357,
+   "lon": 13.389471,
+   "kind": "amenity/cafe",
+   "name": "Einstein Kaffee",
+   "tags": {
+    "name": "Einstein Kaffee",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-20:00; PH,Sa-Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/387487628",
+   "lat": 52.50956,
+   "lon": 13.379781,
+   "kind": "amenity/cafe",
+   "name": "eleven",
+   "tags": {
+    "name": "eleven",
+    "amenity": "cafe",
+    "addr:street": "Leipziger Platz",
+    "addr:housenumber": "11",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00+; Sa,Su 10:00+",
+    "website": "https://www.elevenbar.de/"
+   }
+  },
+  {
+   "id": "node/437307174",
+   "lat": 52.516548,
+   "lon": 13.389648,
+   "kind": "amenity/clinic",
+   "name": "Endokrinologie Berlin",
+   "tags": {
+    "name": "Endokrinologie Berlin",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "21",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Tu,Th 08:00-13:00,14:00-18:00; We,Fr 08:00-13:00",
+    "phone": "+49 30 2091562290",
+    "website": "https://www.endokrinologikum-berlin.de/"
+   }
+  },
+  {
+   "id": "node/619526701",
+   "lat": 52.514293,
+   "lon": 13.393373,
+   "kind": "amenity/restaurant",
+   "name": "Erdinger am Gendarmenmarkt",
+   "tags": {
+    "name": "Erdinger am Gendarmenmarkt",
+    "amenity": "restaurant",
+    "addr:street": "Jägerstraße",
+    "addr:housenumber": "56",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-00:00",
+    "phone": "+49 30 208 799800",
+    "website": "https://erdingerberlin.de"
+   }
+  },
+  {
+   "id": "node/333136721",
+   "lat": 52.526012,
+   "lon": 13.388015,
+   "kind": "amenity/cafe",
+   "name": "Espresso Ambulanz",
+   "tags": {
+    "name": "Espresso Ambulanz",
+    "amenity": "cafe",
+    "addr:street": "Oranienburger Straße",
+    "addr:housenumber": "51",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-18:00; Su 09:00-19:00",
+    "contact:phone": "+49 30 97893808",
+    "contact:website": "http://www.espresso-ambulanz.de/"
+   }
+  },
+  {
+   "id": "node/275564580",
+   "lat": 52.525912,
+   "lon": 13.387,
+   "kind": "amenity/cafe",
+   "name": "Espresso House",
+   "tags": {
+    "name": "Espresso House",
+    "amenity": "cafe",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "125",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 07:00-19:30; Su,PH 08:30-18:00",
+    "phone": "+493027582577",
+    "website": "https://de.espressohouse.com/find-us/b-friedrichstrase"
+   }
+  },
+  {
+   "id": "node/75645699",
+   "lat": 52.510587,
+   "lon": 13.37643,
+   "kind": "amenity/cafe",
+   "name": "Espresso House",
+   "tags": {
+    "name": "Espresso House",
+    "amenity": "cafe",
+    "addr:street": "Potsdamer Platz",
+    "addr:housenumber": "5",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa,Su 07:30-21:00"
+   }
+  },
+  {
+   "id": "node/84644791",
+   "lat": 52.508269,
+   "lon": 13.377004,
+   "kind": "amenity/cafe",
+   "name": "Espresso House",
+   "tags": {
+    "name": "Espresso House",
+    "amenity": "cafe",
+    "addr:street": "Potsdamer Platz",
+    "addr:housenumber": "10",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa-Su 07:00-22:00",
+    "contact:phone": "+49 30 26367933",
+    "contact:website": "https://de.espressohouse.com/find-us/potsdamer-platz-10"
+   }
+  },
+  {
+   "id": "node/531286917",
+   "lat": 52.509169,
+   "lon": 13.375507,
+   "kind": "amenity/restaurant",
+   "name": "Essenza",
+   "tags": {
+    "name": "Essenza",
+    "amenity": "restaurant",
+    "addr:street": "Potsdamer Platz",
+    "addr:housenumber": "1",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 11:00-24:00; Sa 12:00-24:00",
+    "contact:phone": "+49 30 25796856"
+   }
+  },
+  {
+   "id": "node/835065888",
+   "lat": 52.524938,
+   "lon": 13.393679,
+   "kind": "amenity/restaurant",
+   "name": "Eve",
+   "tags": {
+    "name": "Eve",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/330880463",
+   "lat": 52.526553,
+   "lon": 13.3892,
+   "kind": "amenity/fire_station",
+   "name": "Freiwillige Feuerwehr Mitte",
+   "tags": {
+    "name": "Freiwillige Feuerwehr Mitte",
+    "amenity": "fire_station",
+    "addr:street": "Linienstraße",
+    "addr:housenumber": "128-129"
+   }
+  },
+  {
+   "id": "node/87040402",
+   "lat": 52.511769,
+   "lon": 13.386884,
+   "kind": "amenity/pharmacy",
+   "name": "Friedrichstadt Apotheke",
+   "tags": {
+    "name": "Friedrichstadt Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Glinkastraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-13:00",
+    "phone": "+49 30 2045282 0",
+    "website": "https://www.friedrichstadtapotheke.de/"
+   }
+  },
+  {
+   "id": "node/66917094",
+   "lat": 52.523922,
+   "lon": 13.388879,
+   "kind": "amenity/theatre",
+   "name": "Friedrichstadt-Palast",
+   "tags": {
+    "name": "Friedrichstadt-Palast",
+    "amenity": "theatre",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "107",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 23262326",
+    "contact:website": "https://www.palast.berlin/"
+   }
+  },
+  {
+   "id": "node/275887592",
+   "lat": 52.523629,
+   "lon": 13.386715,
+   "kind": "amenity/pharmacy",
+   "name": "Galenus-Apotheke",
+   "tags": {
+    "name": "Galenus-Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa,Su,PH off",
+    "phone": "+49 30 2827871",
+    "website": "https://galenus-berlin.de/"
+   }
+  },
+  {
+   "id": "node/279301578",
+   "lat": 52.526445,
+   "lon": 13.387948,
+   "kind": "amenity/restaurant",
+   "name": "Gambrinus",
+   "tags": {
+    "name": "Gambrinus",
+    "amenity": "restaurant",
+    "addr:street": "Linienstraße",
+    "addr:housenumber": "133",
+    "addr:postcode": "10115",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/336384894",
+   "lat": 52.521721,
+   "lon": 13.386316,
+   "kind": "amenity/restaurant",
+   "name": "Ganymed",
+   "tags": {
+    "name": "Ganymed",
+    "amenity": "restaurant",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "5",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "contact:phone": "+493028599046",
+    "website": "https://www.ganymed-brasserie.de/"
+   }
+  },
+  {
+   "id": "node/858215944",
+   "lat": 52.523335,
+   "lon": 13.391777,
+   "kind": "tourism/guest_house",
+   "name": "Gästehaus der Humboldt-Universität zu Berlin",
+   "tags": {
+    "name": "Gästehaus der Humboldt-Universität zu Berlin",
+    "tourism": "guest_house",
+    "addr:street": "Tucholskystraße",
+    "addr:housenumber": "13a",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/622642558",
+   "lat": 52.52373,
+   "lon": 13.387434,
+   "kind": "amenity/restaurant",
+   "name": "Giotto",
+   "tags": {
+    "name": "Giotto",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "132",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 97894491",
+    "contact:website": "http://www.restaurant-giotto.de"
+   }
+  },
+  {
+   "id": "node/331515778",
+   "lat": 52.524126,
+   "lon": 13.382833,
+   "kind": "amenity/bank",
+   "name": "GLS Bank",
+   "tags": {
+    "name": "GLS Bank",
+    "amenity": "bank",
+    "addr:street": "Schumannstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Th 10:00-12:30,14:00-16:00; Fr 10:00-13:00",
+    "contact:phone": "+49 30 526885880",
+    "website": "https://www.gls.de/gls-bank/ueber-uns/standorte/berlin/"
+   }
+  },
+  {
+   "id": "node/619526702",
+   "lat": 52.51271,
+   "lon": 13.397045,
+   "kind": "amenity/restaurant",
+   "name": "Goodtime",
+   "tags": {
+    "name": "Goodtime",
+    "amenity": "restaurant",
+    "addr:street": "Hausvogteiplatz",
+    "addr:housenumber": "11a",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+49 30 20074870",
+    "website": "https://www.goodtime-berlin.de/"
+   }
+  },
+  {
+   "id": "node/369601773",
+   "lat": 52.515948,
+   "lon": 13.388848,
+   "kind": "amenity/taxi",
+   "name": "Grand Hotel",
+   "tags": {
+    "name": "Grand Hotel",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/69226092",
+   "lat": 52.508197,
+   "lon": 13.372484,
+   "kind": "tourism/hotel",
+   "name": "Grand Hyatt Berlin",
+   "tags": {
+    "name": "Grand Hyatt Berlin",
+    "tourism": "hotel",
+    "addr:street": "Marlene-Dietrich-Platz",
+    "addr:housenumber": "2",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "24/7",
+    "contact:phone": "+49 3025531234",
+    "contact:website": "https://www.booking.com/hotel/de/grand-hyatt-berlin.en.html?aid=8134623&no_rooms=1&group_adults=2"
+   }
+  },
+  {
+   "id": "node/376689138",
+   "lat": 52.519098,
+   "lon": 13.399149,
+   "kind": "tourism/artwork",
+   "name": "Granitschale im Lustgarten",
+   "tags": {
+    "name": "Granitschale im Lustgarten",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/830096755",
+   "lat": 52.511388,
+   "lon": 13.390604,
+   "kind": "shop/hairdresser",
+   "name": "Haircondition",
+   "tags": {
+    "name": "Haircondition",
+    "shop": "hairdresser",
+    "addr:street": "Kronenstraße",
+    "addr:housenumber": "55-58",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-19:00"
+   }
+  },
+  {
+   "id": "node/314139811",
+   "lat": 52.524451,
+   "lon": 13.391757,
+   "kind": "tourism/hostel",
+   "name": "Heart of Gold Hostel Berlin",
+   "tags": {
+    "name": "Heart of Gold Hostel Berlin",
+    "tourism": "hostel",
+    "addr:street": "Johannisstraße",
+    "addr:housenumber": "11",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 29003300",
+    "website": "https://www.heartofgold-hostel.de/"
+   }
+  },
+  {
+   "id": "node/471290967",
+   "lat": 52.50933,
+   "lon": 13.390291,
+   "kind": "amenity/car_rental",
+   "name": "Hertz",
+   "tags": {
+    "name": "Hertz",
+    "amenity": "car_rental",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "50-55",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-12:00"
+   }
+  },
+  {
+   "id": "node/86001840",
+   "lat": 52.512103,
+   "lon": 13.392539,
+   "kind": "tourism/hotel",
+   "name": "Hilton Berlin",
+   "tags": {
+    "name": "Hilton Berlin",
+    "tourism": "hotel",
+    "addr:street": "Anton-Wilhelm-Amo-Straße",
+    "addr:housenumber": "30",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+49 30 202 300",
+    "website": "https://www.hilton.com/en/hotels/berhitw-hilton-berlin/"
+   }
+  },
+  {
+   "id": "node/267851662",
+   "lat": 52.519714,
+   "lon": 13.387751,
+   "kind": "amenity/restaurant",
+   "name": "Hoa Rong",
+   "tags": {
+    "name": "Hoa Rong",
+    "amenity": "restaurant",
+    "addr:street": "Georgenstraße",
+    "addr:housenumber": "25",
+    "opening_hours": "Mo-Fr 12:00-23:00; Sa-Su 13:00-23:30",
+    "phone": "+493043666683",
+    "website": "https://www.hoa-rong.com/"
+   }
+  },
+  {
+   "id": "node/542892914",
+   "lat": 52.513506,
+   "lon": 13.390864,
+   "kind": "amenity/college",
+   "name": "Hochschule für Musik Hanns Eisler Berlin",
+   "tags": {
+    "name": "Hochschule für Musik Hanns Eisler Berlin",
+    "amenity": "college",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "55",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+4930688305700",
+    "website": "https://www.hfm-berlin.de/"
+   }
+  },
+  {
+   "id": "node/531315561",
+   "lat": 52.517169,
+   "lon": 13.377604,
+   "kind": "amenity/restaurant",
+   "name": "Hopfingerbräu im Palais",
+   "tags": {
+    "name": "Hopfingerbräu im Palais",
+    "amenity": "restaurant",
+    "addr:street": "Ebertstraße",
+    "addr:housenumber": "24",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:00-24:00",
+    "contact:phone": "+49 30 20458637"
+   }
+  },
+  {
+   "id": "node/332554289",
+   "lat": 52.523161,
+   "lon": 13.383999,
+   "kind": "tourism/hotel",
+   "name": "Hotel Amelie",
+   "tags": {
+    "name": "Hotel Amelie",
+    "tourism": "hotel",
+    "addr:street": "Reinhardtstraße",
+    "addr:housenumber": "21",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/86001831",
+   "lat": 52.511542,
+   "lon": 13.391462,
+   "kind": "tourism/hotel",
+   "name": "Hotel Gendarm",
+   "tags": {
+    "name": "Hotel Gendarm",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/672803792",
+   "lat": 52.509953,
+   "lon": 13.389133,
+   "kind": "amenity/parking",
+   "name": "Hotel Kubrat",
+   "tags": {
+    "name": "Hotel Kubrat",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/66917101",
+   "lat": 52.5227,
+   "lon": 13.388278,
+   "kind": "tourism/hotel",
+   "name": "Hotel Neuer Fritz Berlin",
+   "tags": {
+    "name": "Hotel Neuer Fritz Berlin",
+    "tourism": "hotel",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "105-106",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+4930284900",
+    "website": "https://neuerfritz.com/"
+   }
+  },
+  {
+   "id": "node/545060231",
+   "lat": 52.514289,
+   "lon": 13.392429,
+   "kind": "tourism/museum",
+   "name": "Hugenottenmuseum Berlin",
+   "tags": {
+    "name": "Hugenottenmuseum Berlin",
+    "tourism": "museum",
+    "addr:housenumber": "5",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Tu-Su 11:30-16:30",
+    "contact:phone": "+49 30 2291760",
+    "contact:website": "https://www.hugenottenmuseum-berlin.de/"
+   }
+  },
+  {
+   "id": "node/87040394",
+   "lat": 52.511292,
+   "lon": 13.388712,
+   "kind": "amenity/cafe",
+   "name": "ikigai teabar",
+   "tags": {
+    "name": "ikigai teabar",
+    "amenity": "cafe",
+    "addr:street": "Kronenstraße",
+    "addr:housenumber": "66",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/387772992",
+   "lat": 52.522617,
+   "lon": 13.388244,
+   "kind": "amenity/restaurant",
+   "name": "Italofritzen",
+   "tags": {
+    "name": "Italofritzen",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "106",
+    "addr:city": "Berlin",
+    "opening_hours": "07:00-24:00",
+    "contact:phone": "+49 30 40520594",
+    "contact:website": "http://italofritzen.com/"
+   }
+  },
+  {
+   "id": "node/544277194",
+   "lat": 52.522207,
+   "lon": 13.398306,
+   "kind": "amenity/restaurant",
+   "name": "James Simon Bar",
+   "tags": {
+    "name": "James Simon Bar",
+    "amenity": "restaurant",
+    "addr:housenumber": "159/160",
+    "addr:postcode": "10178",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su,PH 12:00-24:00",
+    "contact:phone": "+49 30 84710709",
+    "contact:website": "http://www.jamessimonbar.de/"
+   }
+  },
+  {
+   "id": "node/66917115",
+   "lat": 52.520667,
+   "lon": 13.388505,
+   "kind": "amenity/theatre",
+   "name": "Kabarett-Theater Distel",
+   "tags": {
+    "name": "Kabarett-Theater Distel",
+    "amenity": "theatre",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "101",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 203000 0",
+    "website": "http://www.distel-berlin.de"
+   }
+  },
+  {
+   "id": "node/539514923",
+   "lat": 52.510319,
+   "lon": 13.377492,
+   "kind": "office/diplomatic",
+   "name": "Kanadische Botschaft",
+   "tags": {
+    "name": "Kanadische Botschaft",
+    "office": "diplomatic",
+    "addr:street": "Leipziger Platz",
+    "addr:housenumber": "17",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:30-17:00"
+   }
+  },
+  {
+   "id": "node/268917185",
+   "lat": 52.52517,
+   "lon": 13.387063,
+   "kind": "amenity/kindergarten",
+   "name": "Kindertagesstätte Pelikan",
+   "tags": {
+    "name": "Kindertagesstätte Pelikan",
+    "amenity": "kindergarten",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "129f/g",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 2824385",
+    "contact:website": "https://www.volkssolidaritaet.de/berliner-volkssolidaritaet/kindertagesbetreuung/kita-pelikan/"
+   }
+  },
+  {
+   "id": "node/268917174",
+   "lat": 52.514525,
+   "lon": 13.38822,
+   "kind": "amenity/kindergarten",
+   "name": "Kita Französische Straße",
+   "tags": {
+    "name": "Kita Französische Straße",
+    "amenity": "kindergarten",
+    "website": "https://www.kinder-im-kiez.de/kita-franzoesische-strasse.html"
+   }
+  },
+  {
+   "id": "node/309556218",
+   "lat": 52.519961,
+   "lon": 13.385476,
+   "kind": "amenity/fountain",
+   "name": "Kleine Liebessäule",
+   "tags": {
+    "name": "Kleine Liebessäule",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/775974504",
+   "lat": 52.513126,
+   "lon": 13.394864,
+   "kind": "office/diplomatic",
+   "name": "Kolumbianische Botschaft",
+   "tags": {
+    "name": "Kolumbianische Botschaft",
+    "office": "diplomatic",
+    "phone": "+49 30 263 9610",
+    "website": "http://www.embajada-colombia.de/"
+   }
+  },
+  {
+   "id": "node/318525456",
+   "lat": 52.515665,
+   "lon": 13.386986,
+   "kind": "amenity/theatre",
+   "name": "Komische Oper Berlin",
+   "tags": {
+    "name": "Komische Oper Berlin",
+    "amenity": "theatre",
+    "addr:street": "Behrenstraße",
+    "addr:housenumber": "55-57",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 47997400",
+    "contact:website": "https://www.komische-oper-berlin.de/"
+   }
+  },
+  {
+   "id": "node/387772994",
+   "lat": 52.522691,
+   "lon": 13.3894,
+   "kind": "amenity/arts_centre",
+   "name": "Kunstgalerie",
+   "tags": {
+    "name": "Kunstgalerie",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/542439167",
+   "lat": 52.51525,
+   "lon": 13.387624,
+   "kind": "office/diplomatic",
+   "name": "Landesvertretung Bayern",
+   "tags": {
+    "name": "Landesvertretung Bayern",
+    "office": "diplomatic",
+    "addr:street": "Behrenstraße",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/609711392",
+   "lat": 52.513446,
+   "lon": 13.385596,
+   "kind": "office/diplomatic",
+   "name": "Landesvertretung Stadt Hamburg",
+   "tags": {
+    "name": "Landesvertretung Stadt Hamburg",
+    "office": "diplomatic",
+    "addr:street": "Jägerstraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "\"nur bei Tag der offenen Tür frei zugänglich\"",
+    "website": "https://www.hamburg.de/landesvertretung"
+   }
+  },
+  {
+   "id": "node/429567552",
+   "lat": 52.509699,
+   "lon": 13.372049,
+   "kind": "shop/toys",
+   "name": "Legoland Discovery Centre",
+   "tags": {
+    "name": "Legoland Discovery Centre",
+    "shop": "toys",
+    "tourism": "attraction",
+    "addr:street": "Potsdamer Straße",
+    "addr:housenumber": "4",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "10:00-19:00",
+    "phone": "+49 30 3010400",
+    "website": "https://www.legolanddiscoverycentre.com/berlin/",
+    "contact:website": "https://www.legolanddiscoverycentre.de/"
+   }
+  },
+  {
+   "id": "node/69226035",
+   "lat": 52.510556,
+   "lon": 13.395863,
+   "kind": "amenity/pharmacy",
+   "name": "Leipziger Apotheke",
+   "tags": {
+    "name": "Leipziger Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "43",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-14:00",
+    "website": "https://www.leipziger-apotheke.de/"
+   }
+  },
+  {
+   "id": "node/324227451",
+   "lat": 52.516544,
+   "lon": 13.382678,
+   "kind": "shop/kiosk",
+   "name": "Linden Grill",
+   "tags": {
+    "name": "Linden Grill",
+    "shop": "kiosk",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "67"
+   }
+  },
+  {
+   "id": "node/260769037",
+   "lat": 52.510292,
+   "lon": 13.372668,
+   "kind": "amenity/restaurant",
+   "name": "Lindenbräu",
+   "tags": {
+    "name": "Lindenbräu",
+    "amenity": "restaurant",
+    "addr:street": "Bellevuestraße",
+    "addr:housenumber": "3-5",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-01:30",
+    "contact:phone": "+49 30 25751280",
+    "contact:website": "https://www.bier-genuss.berlin/de/lindenbraeu-am-potsdamer-platz"
+   }
+  },
+  {
+   "id": "node/278739110",
+   "lat": 52.514933,
+   "lon": 13.375645,
+   "kind": "tourism/artwork",
+   "name": "Löwengruppe",
+   "tags": {
+    "name": "Löwengruppe",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/86001825",
+   "lat": 52.513212,
+   "lon": 13.391178,
+   "kind": "amenity/restaurant",
+   "name": "Lutter & Wegner",
+   "tags": {
+    "name": "Lutter & Wegner",
+    "amenity": "restaurant",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "56",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su,PH 12:00-24:00",
+    "phone": "+49 30 20 29 54 0",
+    "website": "https://www.l-w-berlin.de/"
+   }
+  },
+  {
+   "id": "node/66917205",
+   "lat": 52.518228,
+   "lon": 13.3875,
+   "kind": "tourism/hotel",
+   "name": "Maritim proArte Hotel Berlin",
+   "tags": {
+    "name": "Maritim proArte Hotel Berlin",
+    "tourism": "hotel",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "151",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 20335",
+    "contact:website": "https://www.maritim.de/de/hotels/deutschland/proarte-hotel-berlin"
+   }
+  },
+  {
+   "id": "node/87040391",
+   "lat": 52.511344,
+   "lon": 13.389181,
+   "kind": "amenity/restaurant",
+   "name": "Maximilians",
+   "tags": {
+    "name": "Maximilians",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "185-190",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-23:30",
+    "contact:phone": "+49 30 20450559",
+    "contact:website": "https://www.maximilians-berlin.de/"
+   }
+  },
+  {
+   "id": "node/380498345",
+   "lat": 52.52472,
+   "lon": 13.379458,
+   "kind": "amenity/pharmacy",
+   "name": "MediosApotheke",
+   "tags": {
+    "name": "MediosApotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "54/55",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-14:00",
+    "contact:phone": "+49 30 28390048",
+    "website": "https://www.mediosapotheke.de/"
+   }
+  },
+  {
+   "id": "node/66917107",
+   "lat": 52.521343,
+   "lon": 13.388468,
+   "kind": "tourism/hotel",
+   "name": "Meliá Berlin",
+   "tags": {
+    "name": "Meliá Berlin",
+    "tourism": "hotel",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "103",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 20607900",
+    "website": "https://www.melia.com/de/hotels/deutschland/berlin/melia-berlin"
+   }
+  },
+  {
+   "id": "node/541101559",
+   "lat": 52.521692,
+   "lon": 13.388307,
+   "kind": "amenity/bar",
+   "name": "meliá tapas",
+   "tags": {
+    "name": "meliá tapas",
+    "amenity": "bar",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "103",
+    "opening_hours": "Mo-Su 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/429740890",
+   "lat": 52.508592,
+   "lon": 13.393424,
+   "kind": "tourism/hotel",
+   "name": "Mercure Hotel + Residenz Berlin Checkpoint Charlie",
+   "tags": {
+    "name": "Mercure Hotel + Residenz Berlin Checkpoint Charlie",
+    "tourism": "hotel",
+    "addr:street": "Schützenstraße",
+    "addr:housenumber": "11",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+49 30 206320",
+    "website": "http://www.mercure.com/de/hotel-3120-mercure-hotel-residenz-berlin-checkpoint-charlie/index.shtml"
+   }
+  },
+  {
+   "id": "node/622642559",
+   "lat": 52.523906,
+   "lon": 13.387091,
+   "kind": "amenity/cafe",
+   "name": "milchweiß",
+   "tags": {
+    "name": "milchweiß",
+    "amenity": "cafe",
+    "addr:street": "Reinhardtstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "10115",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa,Su 09:00-19:00",
+    "website": "https://www.instagram.com/milchweiss.berlin/"
+   }
+  },
+  {
+   "id": "node/334638166",
+   "lat": 52.522383,
+   "lon": 13.384463,
+   "kind": "amenity/cafe",
+   "name": "Monsieur Toche",
+   "tags": {
+    "name": "Monsieur Toche",
+    "amenity": "cafe",
+    "addr:street": "Albrechtstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "07:30-18:00",
+    "contact:phone": "+493028879450"
+   }
+  },
+  {
+   "id": "node/662579109",
+   "lat": 52.510257,
+   "lon": 13.373262,
+   "kind": "amenity/restaurant",
+   "name": "Monte Mente",
+   "tags": {
+    "name": "Monte Mente",
+    "amenity": "restaurant",
+    "addr:street": "Bellevuestraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "website": "https://montemente.com"
+   }
+  },
+  {
+   "id": "node/429739550",
+   "lat": 52.521918,
+   "lon": 13.379998,
+   "kind": "tourism/museum",
+   "name": "Mori-Ôgai-Gedenkstätte",
+   "tags": {
+    "name": "Mori-Ôgai-Gedenkstätte",
+    "tourism": "museum",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "39",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Tu,We,Fr 12:00-16:00; Th 12:00-18:00",
+    "contact:website": "https://www.iaaw.hu-berlin.de/de/region/ostasien/seminar/mori"
+   }
+  },
+  {
+   "id": "node/292738889",
+   "lat": 52.509931,
+   "lon": 13.387255,
+   "kind": "tourism/museum",
+   "name": "Museum für Kommunikation",
+   "tags": {
+    "name": "Museum für Kommunikation",
+    "tourism": "museum",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "16",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Tu 09:00-20:00; We-Fr 09:00-17:00; Sa-Su 10:00-18:00; PH 10:00-18:00",
+    "phone": "+49 30 202940",
+    "website": "https://www.mfk-berlin.de/"
+   }
+  },
+  {
+   "id": "node/271767774",
+   "lat": 52.512474,
+   "lon": 13.380933,
+   "kind": "tourism/information",
+   "name": "Mythos und Geschichtszeugniss \"Führerbunker\"",
+   "tags": {
+    "name": "Mythos und Geschichtszeugniss \"Führerbunker\"",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/86005430",
+   "lat": 52.512931,
+   "lon": 13.39123,
+   "kind": "amenity/bar",
+   "name": "Newton Bar",
+   "tags": {
+    "name": "Newton Bar",
+    "amenity": "bar",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "57",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.newton-bar.de/"
+   }
+  },
+  {
+   "id": "node/66917193",
+   "lat": 52.519576,
+   "lon": 13.388896,
+   "kind": "tourism/hotel",
+   "name": "NH Collection",
+   "tags": {
+    "name": "NH Collection",
+    "tourism": "hotel",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "96",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:website": "https://www.nh-collection.com/hotel/nh-collection-berlin-mitte-friedrichstrasse"
+   }
+  },
+  {
+   "id": "node/69226077",
+   "lat": 52.51053,
+   "lon": 13.388985,
+   "kind": "tourism/hotel",
+   "name": "NH Collection Berlin Mitte am Checkpoint Charlie",
+   "tags": {
+    "name": "NH Collection Berlin Mitte am Checkpoint Charlie",
+    "tourism": "hotel",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "106-111",
+    "contact:phone": "+49 30 203760",
+    "contact:website": "https://www.nh-hotels.de/"
+   }
+  },
+  {
+   "id": "node/86001833",
+   "lat": 52.512405,
+   "lon": 13.391307,
+   "kind": "amenity/restaurant",
+   "name": "Pamela",
+   "tags": {
+    "name": "Pamela",
+    "amenity": "restaurant",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "59",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.bigmammagroup.com/de/italienische-restaurants/pamela"
+   }
+  },
+  {
+   "id": "node/773640803",
+   "lat": 52.50905,
+   "lon": 13.375082,
+   "kind": "amenity/cafe",
+   "name": "Panorama Punkt",
+   "tags": {
+    "name": "Panorama Punkt",
+    "amenity": "cafe",
+    "opening_hours": "10:00-18:00"
+   }
+  },
+  {
+   "id": "node/773640801",
+   "lat": 52.508991,
+   "lon": 13.375125,
+   "kind": "tourism/viewpoint",
+   "name": "Panoramapunkt",
+   "tags": {
+    "name": "Panoramapunkt",
+    "tourism": "viewpoint",
+    "addr:street": "Potsdamer Platz",
+    "addr:housenumber": "1",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+493025937080",
+    "website": "https://www.panoramapunkt.de/"
+   }
+  },
+  {
+   "id": "node/29193449",
+   "lat": 52.519419,
+   "lon": 13.390822,
+   "kind": "amenity/parking",
+   "name": "Parkhaus IHZ",
+   "tags": {
+    "name": "Parkhaus IHZ",
+    "amenity": "parking",
+    "addr:street": "Dorotheenstraße",
+    "addr:housenumber": "30",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "24/7",
+    "website": "http://www.ihz.de/ihz/cms/de/parkhaus/parkhaus.html"
+   }
+  },
+  {
+   "id": "node/545074057",
+   "lat": 52.512676,
+   "lon": 13.392727,
+   "kind": "tourism/museum",
+   "name": "Parlamentshistorische Ausstellung des Deutschen Bundestages",
+   "tags": {
+    "name": "Parlamentshistorische Ausstellung des Deutschen Bundestages",
+    "tourism": "museum",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "May-Sep: 10:00-19:00; Oct-Apr 10:00-18:00",
+    "contact:website": "https://www.bundestag.de/deutscherdom"
+   }
+  },
+  {
+   "id": "node/429739599",
+   "lat": 52.521977,
+   "lon": 13.381162,
+   "kind": "tourism/information",
+   "name": "Pelikanflüsterer",
+   "tags": {
+    "name": "Pelikanflüsterer",
+    "tourism": "information",
+    "addr:street": "Marienstraße",
+    "addr:housenumber": "28",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/333160358",
+   "lat": 52.520814,
+   "lon": 13.388462,
+   "kind": "amenity/restaurant",
+   "name": "Peter Pane",
+   "tags": {
+    "name": "Peter Pane",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "101",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "11:00+, Su-Th 12:00-22:30, Fr,Sa 12:00-23:30",
+    "contact:phone": "+49 30 20679063",
+    "contact:website": "https://peterpane.de/standorte/berlin/friedrichstrasse/"
+   }
+  },
+  {
+   "id": "node/649778890",
+   "lat": 52.508665,
+   "lon": 13.373035,
+   "kind": "amenity/bar",
+   "name": "Posh Bar",
+   "tags": {
+    "name": "Posh Bar",
+    "amenity": "bar",
+    "addr:street": "Voxstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "10785",
+    "addr:city": "Berlin",
+    "phone": "+49 30 25299000",
+    "website": "http://www.posh-bar.com"
+   }
+  },
+  {
+   "id": "node/380497987",
+   "lat": 52.509218,
+   "lon": 13.377092,
+   "kind": "amenity/fast_food",
+   "name": "Pret A Manger",
+   "tags": {
+    "name": "Pret A Manger",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 07:00-21:30"
+   }
+  },
+  {
+   "id": "node/302864488",
+   "lat": 52.525995,
+   "lon": 13.389442,
+   "kind": "amenity/restaurant",
+   "name": "QBA",
+   "tags": {
+    "name": "QBA",
+    "amenity": "restaurant",
+    "addr:street": "Oranienburger Straße",
+    "addr:housenumber": "45",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Th 16:00-00:00, Fr,Sa 16:00-03:00, Su 16:00-24:00",
+    "contact:phone": "+493028040505",
+    "website": "https://www.qba-restaurant.de/"
+   }
+  },
+  {
+   "id": "node/540969924",
+   "lat": 52.520803,
+   "lon": 13.389955,
+   "kind": "amenity/place_of_worship",
+   "name": "Quaker Meeting",
+   "tags": {
+    "name": "Quaker Meeting",
+    "amenity": "place_of_worship",
+    "addr:street": "Planckstraße",
+    "addr:housenumber": "20",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Su 11:00-12:00",
+    "phone": "+49 30 2082284",
+    "website": "http://quaeker-berlin.de/"
+   }
+  },
+  {
+   "id": "node/66917098",
+   "lat": 52.523624,
+   "lon": 13.388621,
+   "kind": "amenity/theatre",
+   "name": "Quatsch Comedy Club",
+   "tags": {
+    "name": "Quatsch Comedy Club",
+    "amenity": "theatre",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "107",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 27879030",
+    "website": "https://www.quatsch-comedy-club.de/"
+   }
+  },
+  {
+   "id": "node/355960992",
+   "lat": 52.516508,
+   "lon": 13.377915,
+   "kind": "amenity/place_of_worship",
+   "name": "Raum der Stille",
+   "tags": {
+    "name": "Raum der Stille",
+    "amenity": "place_of_worship",
+    "addr:street": "Pariser Platz",
+    "addr:housenumber": "8",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "11:00-18:00",
+    "contact:website": "http://www.raum-der-stille-im-brandenburger-tor.de/"
+   }
+  },
+  {
+   "id": "node/649103956",
+   "lat": 52.512084,
+   "lon": 13.391348,
+   "kind": "shop/confectionery",
+   "name": "Rausch Schokoladenhaus",
+   "tags": {
+    "name": "Rausch Schokoladenhaus",
+    "shop": "confectionery",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "60",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 12:00-20:00",
+    "phone": "+4930757880",
+    "website": "https://www.rausch.de"
+   }
+  },
+  {
+   "id": "node/333136476",
+   "lat": 52.522609,
+   "lon": 13.382095,
+   "kind": "tourism/hotel",
+   "name": "Residenz am Deutschen Theater",
+   "tags": {
+    "name": "Residenz am Deutschen Theater",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/86001798",
+   "lat": 52.515003,
+   "lon": 13.390388,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Borchardt",
+   "tags": {
+    "name": "Restaurant Borchardt",
+    "amenity": "restaurant",
+    "addr:street": "Französische Straße",
+    "addr:housenumber": "47",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "11:30-24:00",
+    "contact:phone": "+49 30 81886262",
+    "website": "https://www.borchardt-restaurant.de/"
+   }
+  },
+  {
+   "id": "node/622085173",
+   "lat": 52.519987,
+   "lon": 13.38907,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Nolle",
+   "tags": {
+    "name": "Restaurant Nolle",
+    "amenity": "restaurant",
+    "addr:street": "Georgenstraße",
+    "addr:housenumber": "203",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 11:30-24:00+",
+    "contact:phone": "+49 30 2082645",
+    "contact:website": "https://www.restaurant-nolle.de/"
+   }
+  },
+  {
+   "id": "node/460331941",
+   "lat": 52.510546,
+   "lon": 13.390737,
+   "kind": "shop/supermarket",
+   "name": "REWE City",
+   "tags": {
+    "name": "REWE City",
+    "shop": "supermarket",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "100",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 07:00-23:30; Su off",
+    "phone": "+49 30 20165770"
+   }
+  },
+  {
+   "id": "node/667022750",
+   "lat": 52.511314,
+   "lon": 13.397874,
+   "kind": "amenity/restaurant",
+   "name": "Ristorante Fontana di Trevi",
+   "tags": {
+    "name": "Ristorante Fontana di Trevi",
+    "amenity": "restaurant",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "56",
+    "opening_hours": "Su-Fr 11:30-24:00; Sa 17:00-24:00",
+    "website": "https://www.fontanaditreviberlin.de/"
+   }
+  },
+  {
+   "id": "node/619366460",
+   "lat": 52.516104,
+   "lon": 13.389201,
+   "kind": "shop/chocolate",
+   "name": "Ritter Sport Bunte Schokowelt",
+   "tags": {
+    "name": "Ritter Sport Bunte Schokowelt",
+    "shop": "chocolate",
+    "craft": "confectionery",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "83",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Sa 10:00-18:30",
+    "phone": "+49 30 200 95080",
+    "website": "https://www.ritter-sport.com/berlin"
+   }
+  },
+  {
+   "id": "node/333136586",
+   "lat": 52.525099,
+   "lon": 13.387146,
+   "kind": "amenity/restaurant",
+   "name": "Roma",
+   "tags": {
+    "name": "Roma",
+    "amenity": "restaurant",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "129",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 11:30-00:00",
+    "contact:phone": "+49 30 28878785",
+    "contact:website": "https://www.roma-ristorante.de/"
+   }
+  },
+  {
+   "id": "node/460330904",
+   "lat": 52.510531,
+   "lon": 13.396502,
+   "kind": "shop/chemist",
+   "name": "Rossmann",
+   "tags": {
+    "name": "Rossmann",
+    "shop": "chemist",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "44",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-20:00; PH off",
+    "contact:phone": "+49 30 20214721",
+    "contact:website": "https://www.rossmann.de"
+   }
+  },
+  {
+   "id": "node/545738013",
+   "lat": 52.518549,
+   "lon": 13.395823,
+   "kind": "tourism/gallery",
+   "name": "Saarländische Galerie",
+   "tags": {
+    "name": "Saarländische Galerie",
+    "tourism": "gallery",
+    "website": "https://www.saarlaendische-galerie.eu/"
+   }
+  },
+  {
+   "id": "node/538889357",
+   "lat": 52.523142,
+   "lon": 13.379363,
+   "kind": "amenity/fast_food",
+   "name": "Sabzi",
+   "tags": {
+    "name": "Sabzi",
+    "amenity": "fast_food",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 11:30-15:00",
+    "website": "http://sabzi.de/"
+   }
+  },
+  {
+   "id": "node/279301588",
+   "lat": 52.526434,
+   "lon": 13.387749,
+   "kind": "amenity/restaurant",
+   "name": "Sahoi",
+   "tags": {
+    "name": "Sahoi",
+    "amenity": "restaurant",
+    "addr:street": "Linienstraße",
+    "addr:housenumber": "134",
+    "opening_hours": "Mo-Fr 12:00-23:00; Sa-Su 18:00-23:00",
+    "website": "https://www.sahoi.club/"
+   }
+  },
+  {
+   "id": "node/739193777",
+   "lat": 52.511421,
+   "lon": 13.391247,
+   "kind": "amenity/restaurant",
+   "name": "Sapa Sushi",
+   "tags": {
+    "name": "Sapa Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Kronenstraße",
+    "addr:housenumber": "54",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 11:00-23:00; Sa 17:00-23:00",
+    "phone": "+49 30 202 16979"
+   }
+  },
+  {
+   "id": "node/437320468",
+   "lat": 52.517178,
+   "lon": 13.386906,
+   "kind": "amenity/cafe",
+   "name": "Segafredo",
+   "tags": {
+    "name": "Segafredo",
+    "amenity": "cafe",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "36-38",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin"
+   }
+  },
+  {
+   "id": "node/69226073",
+   "lat": 52.510403,
+   "lon": 13.38941,
+   "kind": "amenity/car_rental",
+   "name": "Sixt",
+   "tags": {
+    "name": "Sixt",
+    "amenity": "car_rental",
+    "addr:street": "Leipziger Straße",
+    "addr:housenumber": "104",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa 06:00-14:00; Su 08:00-12:00; PH 06:00-19:00"
+   }
+  },
+  {
+   "id": "node/283287488",
+   "lat": 52.519508,
+   "lon": 13.388132,
+   "kind": "amenity/bank",
+   "name": "Sparkasse",
+   "tags": {
+    "name": "Sparkasse",
+    "amenity": "bank",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "148",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Tu,Th 09:30-18:00; Mo,We,Fr 09:30-15:00; PH closed"
+   }
+  },
+  {
+   "id": "node/332554285",
+   "lat": 52.52121,
+   "lon": 13.385331,
+   "kind": "amenity/restaurant",
+   "name": "Ständige Vertretung",
+   "tags": {
+    "name": "Ständige Vertretung",
+    "amenity": "restaurant",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "8",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "10:30-01:00",
+    "contact:phone": "+49 30 2823965",
+    "contact:website": "https://www.staev.de"
+   }
+  },
+  {
+   "id": "node/66917199",
+   "lat": 52.519403,
+   "lon": 13.388738,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:30-21:00; Sa 07:30-21:00; Su,PH 07:30-19:30"
+   }
+  },
+  {
+   "id": "node/66917229",
+   "lat": 52.516729,
+   "lon": 13.379773,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Pariser Platz",
+    "addr:housenumber": "4A",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-21:00",
+    "phone": "+49 30 20617990",
+    "website": "https://www.starbucks.de/store-locator/store/2099/pariser-platz-pariser-platz-4-a-berlin-be-10117-de"
+   }
+  },
+  {
+   "id": "node/87040343",
+   "lat": 52.511072,
+   "lon": 13.390018,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "61",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 09:00-19:00",
+    "contact:phone": "+49 30 206 086711"
+   }
+  },
+  {
+   "id": "node/86001790",
+   "lat": 52.515811,
+   "lon": 13.389925,
+   "kind": "amenity/fast_food",
+   "name": "Subway",
+   "tags": {
+    "name": "Subway",
+    "amenity": "fast_food",
+    "addr:street": "Behrenstraße",
+    "addr:housenumber": "47",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su,PH 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/515114884",
+   "lat": 52.512808,
+   "lon": 13.393814,
+   "kind": "office/diplomatic",
+   "name": "Taipeh Vertretung",
+   "tags": {
+    "name": "Taipeh Vertretung",
+    "office": "diplomatic",
+    "addr:street": "Markgrafenstraße",
+    "addr:housenumber": "35",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.roc-taiwan.org/de/"
+   }
+  },
+  {
+   "id": "node/530810715",
+   "lat": 52.519999,
+   "lon": 13.390001,
+   "kind": "amenity/restaurant",
+   "name": "Tex-Mex Cantina",
+   "tags": {
+    "name": "Tex-Mex Cantina",
+    "amenity": "restaurant",
+    "addr:street": "Georgenstraße",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Th 01:00-24:00, Fr,Sa 01:00-24:00+, Su,PH 01:00-24:00"
+   }
+  },
+  {
+   "id": "node/709023036",
+   "lat": 52.523351,
+   "lon": 13.37933,
+   "kind": "amenity/restaurant",
+   "name": "Thai Tasty",
+   "tags": {
+    "name": "Thai Tasty",
+    "amenity": "restaurant",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/429739005",
+   "lat": 52.510976,
+   "lon": 13.392255,
+   "kind": "shop/massage",
+   "name": "Thantawan",
+   "tags": {
+    "name": "Thantawan",
+    "shop": "massage",
+    "opening_hours": "Mo-Sa 11:00-21:00",
+    "contact:website": "https://www.thantawan.de/"
+   }
+  },
+  {
+   "id": "node/766467492",
+   "lat": 52.508368,
+   "lon": 13.374699,
+   "kind": "amenity/cafe",
+   "name": "The Barn",
+   "tags": {
+    "name": "The Barn",
+    "amenity": "cafe",
+    "addr:street": "Alte Potsdamer Straße",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Fr 08:30-19:00, Sa,Su 09:00-19:00",
+    "website": "https://thebarn.de/pages/cafe-at-haus-huth"
+   }
+  },
+  {
+   "id": "node/305259644",
+   "lat": 52.515259,
+   "lon": 13.398318,
+   "kind": "amenity/cafe",
+   "name": "The Coffee Shop",
+   "tags": {
+    "name": "The Coffee Shop",
+    "amenity": "cafe",
+    "addr:street": "Werderscher Markt",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:website": "https://the-coffee-shop.de"
+   }
+  },
+  {
+   "id": "node/86001788",
+   "lat": 52.515877,
+   "lon": 13.388604,
+   "kind": "tourism/hotel",
+   "name": "The Westin Grand Berlin",
+   "tags": {
+    "name": "The Westin Grand Berlin",
+    "tourism": "hotel",
+    "addr:street": "Friedrichstraße",
+    "addr:housenumber": "158-164",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 202 73420",
+    "website": "https://www.westin-berlin.com/"
+   }
+  },
+  {
+   "id": "node/545733901",
+   "lat": 52.518524,
+   "lon": 13.395498,
+   "kind": "amenity/theatre",
+   "name": "Theater im Palais",
+   "tags": {
+    "name": "Theater im Palais",
+    "amenity": "theatre",
+    "addr:street": "Am Festungsgraben",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 2010693",
+    "website": "https://www.theater-im-palais.de/"
+   }
+  },
+  {
+   "id": "node/365516693",
+   "lat": 52.515944,
+   "lon": 13.393462,
+   "kind": "amenity/parking_entrance",
+   "name": "Tiefgarage Bebelplatz",
+   "tags": {
+    "name": "Tiefgarage Bebelplatz",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/380498268",
+   "lat": 52.517894,
+   "lon": 13.388283,
+   "kind": "amenity/restaurant",
+   "name": "Treffpunkt Berlin",
+   "tags": {
+    "name": "Treffpunkt Berlin",
+    "amenity": "restaurant",
+    "addr:street": "Mittelstraße",
+    "addr:housenumber": "55",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-We 16:00-24:00, Th-Sa 12:00-24:00",
+    "phone": "+49 30 204 1819",
+    "website": "https://www.treffpunktberlin.com/"
+   }
+  },
+  {
+   "id": "node/333136582",
+   "lat": 52.5238,
+   "lon": 13.386522,
+   "kind": "amenity/restaurant",
+   "name": "Van-Long",
+   "tags": {
+    "name": "Van-Long",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:30-21:00; Sa 17:00-22:00; Su off",
+    "website": "https://www.van-long.de/"
+   }
+  },
+  {
+   "id": "node/332733314",
+   "lat": 52.510225,
+   "lon": 13.376321,
+   "kind": "amenity/restaurant",
+   "name": "Vapiano",
+   "tags": {
+    "name": "Vapiano",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 11:00-22:30; Fr,Sa 11:00-23:00; Su,PH 11:00-22:30",
+    "website": "https://www.vapiano.de/berlin-potsdamer-platz"
+   }
+  },
+  {
+   "id": "node/332625321",
+   "lat": 52.521005,
+   "lon": 13.385041,
+   "kind": "amenity/restaurant",
+   "name": "Vaporetto",
+   "tags": {
+    "name": "Vaporetto",
+    "amenity": "restaurant",
+    "addr:street": "Albrechtstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 12:00+",
+    "contact:phone": "+49 30 27594623",
+    "website": "https://www.vaporetto-berlin.de"
+   }
+  },
+  {
+   "id": "node/86001846",
+   "lat": 52.513082,
+   "lon": 13.393553,
+   "kind": "amenity/ice_cream",
+   "name": "Velluto",
+   "tags": {
+    "name": "Velluto",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/514881066",
+   "lat": 52.516886,
+   "lon": 13.380405,
+   "kind": "office/diplomatic",
+   "name": "Vertretung der Europäischen Kommission in Deutschland",
+   "tags": {
+    "name": "Vertretung der Europäischen Kommission in Deutschland",
+    "office": "diplomatic",
+    "addr:street": "Unter den Linden",
+    "addr:housenumber": "78",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-16:00; Apr-Sep: Mo-Fr 10:00-20:00, Apr-Sep: Sa-Su 10:00-18:00",
+    "contact:phone": "+49 30 2280-1900; +49 30 2280-2900",
+    "website": "https://germany.representation.ec.europa.eu/index_de"
+   }
+  },
+  {
+   "id": "node/542544152",
+   "lat": 52.512044,
+   "lon": 13.379124,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Brandenburg beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Brandenburg beim Bund",
+    "office": "diplomatic",
+    "addr:street": "In den Ministergärten",
+    "addr:housenumber": "3",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://stk.brandenburg.de/sixcms/detail.php/lbm1.c.377321.de"
+   }
+  },
+  {
+   "id": "node/542538366",
+   "lat": 52.511939,
+   "lon": 13.378474,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Hessen beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Hessen beim Bund",
+    "office": "diplomatic",
+    "addr:street": "In den Ministergärten",
+    "addr:housenumber": "5",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://staatskanzlei.hessen.de/berlin-europa-und-die-welt/hessen-in-berlin"
+   }
+  },
+  {
+   "id": "node/542545627",
+   "lat": 52.511993,
+   "lon": 13.379273,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Mecklenburg-Vorpommern beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Mecklenburg-Vorpommern beim Bund",
+    "office": "diplomatic",
+    "addr:street": "In den Ministergärten",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.regierung-mv.de/Landesregierung/stk/Landesvertretung"
+   }
+  },
+  {
+   "id": "node/542522840",
+   "lat": 52.512524,
+   "lon": 13.37771,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Niedersachsen beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Niedersachsen beim Bund",
+    "office": "diplomatic",
+    "addr:street": "In den Ministergärten",
+    "addr:housenumber": "10",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.mb.niedersachsen.de/startseite/landesvertretung_beim_bund_in_berlin/"
+   }
+  },
+  {
+   "id": "node/539193551",
+   "lat": 52.521847,
+   "lon": 13.379565,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Sachsen-Anhalt beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Sachsen-Anhalt beim Bund",
+    "office": "diplomatic",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "18",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://lv.sachsen-anhalt.de/nc/landesvertretung/"
+   }
+  },
+  {
+   "id": "node/542514749",
+   "lat": 52.512551,
+   "lon": 13.378113,
+   "kind": "office/diplomatic",
+   "name": "Vertretung des Landes Schleswig-Holstein beim Bund",
+   "tags": {
+    "name": "Vertretung des Landes Schleswig-Holstein beim Bund",
+    "office": "diplomatic",
+    "addr:street": "In den Ministergärten",
+    "addr:housenumber": "8",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "website": "https://www.schleswig-holstein.de/LVB/DE/LVB_node.html"
+   }
+  },
+  {
+   "id": "node/318526010",
+   "lat": 52.514869,
+   "lon": 13.381113,
+   "kind": "amenity/restaurant",
+   "name": "Viale dei Tigli",
+   "tags": {
+    "name": "Viale dei Tigli",
+    "amenity": "restaurant",
+    "addr:street": "Wilhelmstraße",
+    "addr:housenumber": "75",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "contact:phone": "+49 30 2297405",
+    "website": "http://www.ristorante-viale.de/"
+   }
+  },
+  {
+   "id": "node/332554291",
+   "lat": 52.521588,
+   "lon": 13.38609,
+   "kind": "amenity/bar",
+   "name": "Vincent Piano Bar",
+   "tags": {
+    "name": "Vincent Piano Bar",
+    "amenity": "bar",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "6",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:phone": "+49 30 27582305",
+    "website": "http://vincent-bar.de/hauptseite/"
+   }
+  },
+  {
+   "id": "node/665619979",
+   "lat": 52.50836,
+   "lon": 13.393978,
+   "kind": "office/company",
+   "name": "Vision Deutschland GmbH",
+   "tags": {
+    "name": "Vision Deutschland GmbH",
+    "office": "company",
+    "addr:street": "Markgrafenstraße",
+    "addr:housenumber": "57",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "phone": "+49 30 206072295",
+    "website": "http://www.VIPgroup.net"
+   }
+  },
+  {
+   "id": "node/332554290",
+   "lat": 52.522353,
+   "lon": 13.379881,
+   "kind": "amenity/restaurant",
+   "name": "Volver",
+   "tags": {
+    "name": "Volver",
+    "amenity": "restaurant",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "41",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 18:00-23:00; Sa 18:00-24:00",
+    "contact:phone": "+493027572164",
+    "website": "http://www.volver-tapas.de/"
+   }
+  },
+  {
+   "id": "node/437319587",
+   "lat": 52.517266,
+   "lon": 13.388665,
+   "kind": "tourism/artwork",
+   "name": "Walther Tell",
+   "tags": {
+    "name": "Walther Tell",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/538718199",
+   "lat": 52.519491,
+   "lon": 13.396522,
+   "kind": "office/research",
+   "name": "Wirtschaftswissenschaftliche Fakultät",
+   "tags": {
+    "name": "Wirtschaftswissenschaftliche Fakultät",
+    "office": "research",
+    "addr:street": "Dorotheenstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "contact:website": "https://www.wiwi.hu-berlin.de/"
+   }
+  },
+  {
+   "id": "node/307642432",
+   "lat": 52.517295,
+   "lon": 13.376924,
+   "kind": "amenity/fast_food",
+   "name": "Wurst",
+   "tags": {
+    "name": "Wurst",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/86001813",
+   "lat": 52.514689,
+   "lon": 13.390928,
+   "kind": "amenity/restaurant",
+   "name": "YOU.",
+   "tags": {
+    "name": "YOU.",
+    "amenity": "restaurant",
+    "addr:street": "Charlottenstraße",
+    "addr:housenumber": "52",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 06:30-11:00,12:00-23:00",
+    "phone": "+49 30 5870 9771 910",
+    "website": "https://you-berlin.de"
+   }
+  },
+  {
+   "id": "node/332625327",
+   "lat": 52.520616,
+   "lon": 13.384282,
+   "kind": "amenity/cafe",
+   "name": "Zimt & Zucker",
+   "tags": {
+    "name": "Zimt & Zucker",
+    "amenity": "cafe",
+    "addr:street": "Schiffbauerdamm",
+    "addr:housenumber": "12",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "contact:phone": "+49 30 81010858",
+    "website": "https://zimtundzucker.com"
+   }
+  },
+  {
+   "id": "node/639552895",
+   "lat": 52.51643,
+   "lon": 13.393239,
+   "kind": "amenity/library",
+   "name": "Zweigbibliothek Rechtswissenschaft",
+   "tags": {
+    "name": "Zweigbibliothek Rechtswissenschaft",
+    "amenity": "library",
+    "addr:street": "Bebelplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "10117",
+    "addr:city": "Berlin",
+    "opening_hours": "Mo-Fr 09:00-21:30; Sa 09:00-18:00; Su 13:00-18:00",
+    "contact:phone": "+49 30 209 33374",
+    "contact:website": "http://info.ub.hu-berlin.de/bibliothek/zweigbibliotheken/jurist/jurist.html"
+   }
+  }
+ ]
+}

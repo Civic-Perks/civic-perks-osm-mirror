@@ -1,0 +1,3978 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "belgrade",
+ "point": {
+  "lat": 44.81778,
+  "lon": 20.45694
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.719Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/12050738609",
+   "lat": 44.819312,
+   "lon": 20.462493,
+   "kind": "amenity/pub",
+   "name": "0.5",
+   "tags": {
+    "name": "0.5",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/3028692648",
+   "lat": 44.808599,
+   "lon": 20.463507,
+   "kind": "amenity/pharmacy",
+   "name": "1. мај",
+   "tags": {
+    "name": "1. мај",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Краља Милана",
+    "addr:housenumber": "9",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "24/7",
+    "phone": "+381 11 3241349;+381 11 3237060"
+   }
+  },
+  {
+   "id": "node/9947581014",
+   "lat": 44.821792,
+   "lon": 20.468878,
+   "kind": "amenity/post_office",
+   "name": "11014 Београд 160",
+   "tags": {
+    "name": "11014 Београд 160",
+    "amenity": "post_office",
+    "addr:street": "Жоржа Клемансоа",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 09:00-14:00; PH off",
+    "phone": "+381 64 850 1204"
+   }
+  },
+  {
+   "id": "node/8936242817",
+   "lat": 44.81059,
+   "lon": 20.466968,
+   "kind": "amenity/post_office",
+   "name": "11064 Београд 172",
+   "tags": {
+    "name": "11064 Београд 172",
+    "amenity": "post_office",
+    "addr:street": "Таковска",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Fr 08:00-16:00; PH off",
+    "phone": "+381 11 3210-068"
+   }
+  },
+  {
+   "id": "node/6037062949",
+   "lat": 44.810678,
+   "lon": 20.467046,
+   "kind": "amenity/post_office",
+   "name": "11101 Београд 1",
+   "tags": {
+    "name": "11101 Београд 1",
+    "amenity": "post_office",
+    "addr:street": "Таковска",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Su,PH 08:00-21:30",
+    "phone": "+381 11 3210 062"
+   }
+  },
+  {
+   "id": "node/1119746212",
+   "lat": 44.817893,
+   "lon": 20.458622,
+   "kind": "amenity/post_office",
+   "name": "11102 Београд 3",
+   "tags": {
+    "name": "11102 Београд 3",
+    "amenity": "post_office",
+    "addr:street": "Змај Јовина",
+    "addr:housenumber": "17",
+    "addr:postcode": "11102",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off",
+    "phone": "+381 11 3210 015"
+   }
+  },
+  {
+   "id": "node/6836136386",
+   "lat": 44.814804,
+   "lon": 20.46378,
+   "kind": "amenity/post_office",
+   "name": "11103 Београд 4",
+   "tags": {
+    "name": "11103 Београд 4",
+    "amenity": "post_office",
+    "addr:street": "Нушићева",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off",
+    "phone": "+381 11 3210 143"
+   }
+  },
+  {
+   "id": "node/650084896",
+   "lat": 44.824703,
+   "lon": 20.457258,
+   "kind": "amenity/post_office",
+   "name": "11106 Београд 10",
+   "tags": {
+    "name": "11106 Београд 10",
+    "amenity": "post_office",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "14",
+    "addr:postcode": "11106",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off",
+    "phone": "+381 11 3210 115"
+   }
+  },
+  {
+   "id": "node/1618015896",
+   "lat": 44.8125,
+   "lon": 20.457212,
+   "kind": "amenity/post_office",
+   "name": "11112 Београд 19",
+   "tags": {
+    "name": "11112 Београд 19",
+    "amenity": "post_office",
+    "addr:street": "Ломина",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off",
+    "phone": "+381 11 3210 152"
+   }
+  },
+  {
+   "id": "node/13356514426",
+   "lat": 44.818187,
+   "lon": 20.47123,
+   "kind": "amenity/post_office",
+   "name": "11121 Београд 36",
+   "tags": {
+    "name": "11121 Београд 36",
+    "amenity": "post_office",
+    "addr:street": "Гундулићев венац",
+    "addr:housenumber": "12",
+    "opening_hours": "Mo-Fr 08:00-15:00; PH off",
+    "phone": "+381 11 3231 257"
+   }
+  },
+  {
+   "id": "node/3967248213",
+   "lat": 44.816468,
+   "lon": 20.462642,
+   "kind": "amenity/post_office",
+   "name": "11125 Београд 51",
+   "tags": {
+    "name": "11125 Београд 51",
+    "amenity": "post_office",
+    "addr:street": "Булевар деспота Стефана",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 09:00-16:00; PH off",
+    "phone": "+381 11 3223 451"
+   }
+  },
+  {
+   "id": "way/87537397",
+   "lat": 44.827669,
+   "lon": 20.46219,
+   "kind": "amenity/post_office",
+   "name": "11158 Београд 118",
+   "tags": {
+    "name": "11158 Београд 118",
+    "amenity": "post_office",
+    "addr:street": "Дубровачка",
+    "addr:housenumber": "35",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-15:00; PH off",
+    "phone": "+381 11 3210 145"
+   }
+  },
+  {
+   "id": "node/8936217815",
+   "lat": 44.809715,
+   "lon": 20.462517,
+   "kind": "amenity/post_office",
+   "name": "11166 Београд 112",
+   "tags": {
+    "name": "11166 Београд 112",
+    "amenity": "post_office",
+    "addr:street": "Краља Милана",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off",
+    "phone": "+381 11 3347 882"
+   }
+  },
+  {
+   "id": "node/11711340153",
+   "lat": 44.814604,
+   "lon": 20.465312,
+   "kind": "shop/travel_agency",
+   "name": "1A Travel",
+   "tags": {
+    "name": "1A Travel",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su off"
+   }
+  },
+  {
+   "id": "node/5102115449",
+   "lat": 44.816792,
+   "lon": 20.471076,
+   "kind": "tourism/artwork",
+   "name": "20. октобар",
+   "tags": {
+    "name": "20. октобар",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13111157561",
+   "lat": 44.81408,
+   "lon": 20.451244,
+   "kind": "amenity/nightclub",
+   "name": "20/44",
+   "tags": {
+    "name": "20/44",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/11834674578",
+   "lat": 44.817527,
+   "lon": 20.471389,
+   "kind": "shop/alcohol",
+   "name": "300 čuda Cider & Beer House",
+   "tags": {
+    "name": "300 čuda Cider & Beer House",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Sa 12:00-20:00",
+    "website": "https://ciderandbeerhouse.rs"
+   }
+  },
+  {
+   "id": "node/9988016205",
+   "lat": 44.81646,
+   "lon": 20.458208,
+   "kind": "tourism/hostel",
+   "name": "360",
+   "tags": {
+    "name": "360",
+    "tourism": "hostel",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "21",
+    "phone": "+381112634957",
+    "website": "https://www.hostel360.com/"
+   }
+  },
+  {
+   "id": "node/12731672236",
+   "lat": 44.810452,
+   "lon": 20.459512,
+   "kind": "shop/mobile_phone",
+   "name": "4G LTE Company",
+   "tags": {
+    "name": "4G LTE Company",
+    "shop": "mobile_phone",
+    "addr:street": "Балканска",
+    "addr:housenumber": "24",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su off",
+    "phone": "+381 60 5155555",
+    "website": "https://www.4glte.rs/sr/radnje/balkanska-24"
+   }
+  },
+  {
+   "id": "node/11589888746",
+   "lat": 44.810729,
+   "lon": 20.45989,
+   "kind": "shop/tea",
+   "name": "5 O'Clock",
+   "tags": {
+    "name": "5 O'Clock",
+    "shop": "tea"
+   }
+  },
+  {
+   "id": "node/14062359077",
+   "lat": 44.811511,
+   "lon": 20.467699,
+   "kind": "amenity/bar",
+   "name": "51 Beatrice",
+   "tags": {
+    "name": "51 Beatrice",
+    "amenity": "bar",
+    "addr:street": "Косовска",
+    "addr:housenumber": "51",
+    "opening_hours": "Tu-Th 16:00-00:00; Fr 17:00-01:00; Sa 19:00-01:00"
+   }
+  },
+  {
+   "id": "node/3079295539",
+   "lat": 44.819954,
+   "lon": 20.466821,
+   "kind": "shop/dry_cleaning",
+   "name": "5àsec",
+   "tags": {
+    "name": "5àsec",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/11905592725",
+   "lat": 44.818306,
+   "lon": 20.454548,
+   "kind": "shop/pastry",
+   "name": "A'dam stroopwafel",
+   "tags": {
+    "name": "A'dam stroopwafel",
+    "shop": "pastry",
+    "opening_hours": "Mo-Fr 14:00-22:00; Sa-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/4995942422",
+   "lat": 44.815999,
+   "lon": 20.458886,
+   "kind": "shop/telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "telecommunication",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-21:00; Su 11:00-19:00",
+    "contact:phone": "+381 60 1234000",
+    "contact:website": "https://www.a1.rs/"
+   }
+  },
+  {
+   "id": "node/13051849387",
+   "lat": 44.816222,
+   "lon": 20.45371,
+   "kind": "shop/hairdresser",
+   "name": "ABBA",
+   "tags": {
+    "name": "ABBA",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11585368813",
+   "lat": 44.812719,
+   "lon": 20.461548,
+   "kind": "shop/optician",
+   "name": "ABM clinic",
+   "tags": {
+    "name": "ABM clinic",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/10120170892",
+   "lat": 44.814146,
+   "lon": 20.455897,
+   "kind": "shop/optician",
+   "name": "ABM Clinic",
+   "tags": {
+    "name": "ABM Clinic",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/11905592727",
+   "lat": 44.8184,
+   "lon": 20.454662,
+   "kind": "amenity/fast_food",
+   "name": "Acai Mania",
+   "tags": {
+    "name": "Acai Mania",
+    "amenity": "fast_food",
+    "addr:street": "Николе Спасића",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/11501093393",
+   "lat": 44.815365,
+   "lon": 20.464352,
+   "kind": "amenity/bank",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "phone": "+381 800 303303",
+    "website": "https://www.addiko.rs"
+   }
+  },
+  {
+   "id": "node/13569673692",
+   "lat": 44.82009,
+   "lon": 20.465552,
+   "kind": "amenity/bank",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+381 800 303303",
+    "website": "https://www.addiko.rs"
+   }
+  },
+  {
+   "id": "node/7228541927",
+   "lat": 44.817626,
+   "lon": 20.456943,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "33",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 09:00-21:00",
+    "phone": "+381 63 276241"
+   }
+  },
+  {
+   "id": "node/8369598348",
+   "lat": 44.814082,
+   "lon": 20.460926,
+   "kind": "shop/bookmaker",
+   "name": "AdmiralBet",
+   "tags": {
+    "name": "AdmiralBet",
+    "shop": "bookmaker",
+    "opening_hours": "Mo 09:00-18:00",
+    "contact:phone": "+381 62 272413",
+    "website": "https://admiralbet.rs/"
+   }
+  },
+  {
+   "id": "node/4162190515",
+   "lat": 44.820005,
+   "lon": 20.459387,
+   "kind": "leisure/escape_game",
+   "name": "Adrenalin Escape Room",
+   "tags": {
+    "name": "Adrenalin Escape Room",
+    "leisure": "escape_game",
+    "addr:street": "Симина",
+    "addr:housenumber": "9a",
+    "website": "https://escaperooms.rs/"
+   }
+  },
+  {
+   "id": "node/11590020380",
+   "lat": 44.811084,
+   "lon": 20.460219,
+   "kind": "shop/clothes",
+   "name": "Affinity",
+   "tags": {
+    "name": "Affinity",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/12683644327",
+   "lat": 44.81551,
+   "lon": 20.458774,
+   "kind": "amenity/cafe",
+   "name": "Affogato",
+   "tags": {
+    "name": "Affogato",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6782874216",
+   "lat": 44.821778,
+   "lon": 20.457865,
+   "kind": "amenity/restaurant",
+   "name": "Afifa Halal food",
+   "tags": {
+    "name": "Afifa Halal food",
+    "amenity": "restaurant",
+    "addr:street": "Господар Јевремова",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/13673935179",
+   "lat": 44.81481,
+   "lon": 20.4561,
+   "kind": "office/government",
+   "name": "Agencija za sprečavanje korupcije",
+   "tags": {
+    "name": "Agencija za sprečavanje korupcije",
+    "office": "government",
+    "opening_hours": "Mo-Fr 07:30-15:30",
+    "website": "https://www.acas.rs"
+   }
+  },
+  {
+   "id": "node/10083883882",
+   "lat": 44.821854,
+   "lon": 20.460402,
+   "kind": "leisure/fitness_centre",
+   "name": "Ahilej Dorćol",
+   "tags": {
+    "name": "Ahilej Dorćol",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/10676796068",
+   "lat": 44.810356,
+   "lon": 20.462198,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "addr:street": "Краља Милана",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo,We-Fr 09:00-16:30; Tu 10:00-17:30",
+    "contact:phone": "+381 800 101015",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/12506584496",
+   "lat": 44.821297,
+   "lon": 20.454735,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "contact:phone": "+381 800 101015",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/3771031580",
+   "lat": 44.812715,
+   "lon": 20.460035,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "addr:street": "Балканска",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Београд"
+   }
+  },
+  {
+   "id": "node/6774895117",
+   "lat": 44.814322,
+   "lon": 20.460673,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "opening_hours": "Mo-Tu,Th-Fr 09:00-16:30; Sa-Su off; We 10:30-18:00",
+    "contact:phone": "+381 800 101015",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/6836129786",
+   "lat": 44.815413,
+   "lon": 20.462202,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "contact:phone": "+381 800 101172;+381 800 101295",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/9091313463",
+   "lat": 44.821932,
+   "lon": 20.462298,
+   "kind": "amenity/bank",
+   "name": "AIK banka",
+   "tags": {
+    "name": "AIK banka",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30"
+   }
+  },
+  {
+   "id": "node/12343345677",
+   "lat": 44.810138,
+   "lon": 20.465879,
+   "kind": "amenity/bank",
+   "name": "AikBank",
+   "tags": {
+    "name": "AikBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-We,Fr 09:30-16:30; Th 10:00-17:30",
+    "contact:phone": "+381 800 101015;+381 800 101172",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/9934664668",
+   "lat": 44.808737,
+   "lon": 20.458693,
+   "kind": "amenity/bank",
+   "name": "AikBank",
+   "tags": {
+    "name": "AikBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "contact:phone": "+381 800 101015",
+    "contact:website": "https://www.aikbank.rs"
+   }
+  },
+  {
+   "id": "node/12234717915",
+   "lat": 44.816464,
+   "lon": 20.458313,
+   "kind": "shop/shoes",
+   "name": "Airstep",
+   "tags": {
+    "name": "Airstep",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/6832908086",
+   "lat": 44.816426,
+   "lon": 20.461634,
+   "kind": "amenity/fast_food",
+   "name": "Aj' vamo",
+   "tags": {
+    "name": "Aj' vamo",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 14:00-02:00; Sa-Su 15:00-02:00"
+   }
+  },
+  {
+   "id": "node/7312927786",
+   "lat": 44.808332,
+   "lon": 20.461955,
+   "kind": "shop/copyshop",
+   "name": "Akademija",
+   "tags": {
+    "name": "Akademija",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/11080901405",
+   "lat": 44.817061,
+   "lon": 20.470326,
+   "kind": "shop/hardware",
+   "name": "Akvafor filteri za vodu",
+   "tags": {
+    "name": "Akvafor filteri za vodu",
+    "shop": "hardware",
+    "addr:street": "Булевар деспота Стефана",
+    "addr:housenumber": "55",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-15:00",
+    "phone": "0113349213",
+    "website": "https://aquaphor.com/sr-rs"
+   }
+  },
+  {
+   "id": "node/4772352566",
+   "lat": 44.814391,
+   "lon": 20.465197,
+   "kind": "amenity/fast_food",
+   "name": "All Italian",
+   "tags": {
+    "name": "All Italian",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/11950755162",
+   "lat": 44.822381,
+   "lon": 20.450742,
+   "kind": "tourism/artwork",
+   "name": "Allosaurus",
+   "tags": {
+    "name": "Allosaurus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12710889934",
+   "lat": 44.822501,
+   "lon": 20.450739,
+   "kind": "tourism/information",
+   "name": "Allosaurus",
+   "tags": {
+    "name": "Allosaurus",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/12710889944",
+   "lat": 44.822229,
+   "lon": 20.450974,
+   "kind": "tourism/artwork",
+   "name": "Allosaurus",
+   "tags": {
+    "name": "Allosaurus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12710889954",
+   "lat": 44.821662,
+   "lon": 20.450903,
+   "kind": "tourism/artwork",
+   "name": "Allosaurus",
+   "tags": {
+    "name": "Allosaurus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7120163106",
+   "lat": 44.809083,
+   "lon": 20.462899,
+   "kind": "shop/shoes",
+   "name": "Alpina",
+   "tags": {
+    "name": "Alpina",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/10759926844",
+   "lat": 44.820175,
+   "lon": 20.453936,
+   "kind": "amenity/bureau_de_change",
+   "name": "Alta",
+   "tags": {
+    "name": "Alta",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/13264803620",
+   "lat": 44.807952,
+   "lon": 20.451189,
+   "kind": "amenity/bank",
+   "name": "Alta banka",
+   "tags": {
+    "name": "Alta banka",
+    "amenity": "bank",
+    "addr:street": "Херцеговачка",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-17:00",
+    "phone": "+381 11 2205500",
+    "website": "https://altabanka.rs/"
+   }
+  },
+  {
+   "id": "node/3028692647",
+   "lat": 44.812322,
+   "lon": 20.46171,
+   "kind": "amenity/bank",
+   "name": "Alta banka",
+   "tags": {
+    "name": "Alta banka",
+    "amenity": "bank",
+    "addr:street": "Трг Николе Пашића",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-17:00",
+    "phone": "+381 11 2205500",
+    "website": "https://altabanka.rs/"
+   }
+  },
+  {
+   "id": "node/9611416759",
+   "lat": 44.817353,
+   "lon": 20.456441,
+   "kind": "amenity/bureau_de_change",
+   "name": "Alta pay",
+   "tags": {
+    "name": "Alta pay",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/13665604696",
+   "lat": 44.821671,
+   "lon": 20.469291,
+   "kind": "amenity/cafe",
+   "name": "Ama Vietnamese Coffee",
+   "tags": {
+    "name": "Ama Vietnamese Coffee",
+    "amenity": "cafe",
+    "addr:street": "Жоржа Клемансоа",
+    "addr:housenumber": "14/1",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "way/712614458",
+   "lat": 44.816949,
+   "lon": 20.45096,
+   "kind": "tourism/artwork",
+   "name": "Amalfi Terrazza",
+   "tags": {
+    "name": "Amalfi Terrazza",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4796818722",
+   "lat": 44.816757,
+   "lon": 20.45409,
+   "kind": "amenity/cafe",
+   "name": "Amelie",
+   "tags": {
+    "name": "Amelie",
+    "amenity": "cafe",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "4",
+    "opening_hours": "Su-Th 10:00-24:00; Fr-Sa 10:00-01:00"
+   }
+  },
+  {
+   "id": "node/6786398892",
+   "lat": 44.809392,
+   "lon": 20.461013,
+   "kind": "amenity/cafe",
+   "name": "Amigo",
+   "tags": {
+    "name": "Amigo",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:30-19:30; Sa 13:00-20:00"
+   }
+  },
+  {
+   "id": "node/12175605398",
+   "lat": 44.816112,
+   "lon": 20.455367,
+   "kind": "shop/perfumery",
+   "name": "Amy parfume",
+   "tags": {
+    "name": "Amy parfume",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "node/13085003082",
+   "lat": 44.820247,
+   "lon": 20.46347,
+   "kind": "amenity/restaurant",
+   "name": "Anadolija",
+   "tags": {
+    "name": "Anadolija",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13084980113",
+   "lat": 44.822288,
+   "lon": 20.462497,
+   "kind": "amenity/dentist",
+   "name": "Anderijašević",
+   "tags": {
+    "name": "Anderijašević",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "node/13612210836",
+   "lat": 44.82064,
+   "lon": 20.455016,
+   "kind": "shop/clothes",
+   "name": "Andri",
+   "tags": {
+    "name": "Andri",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6776806785",
+   "lat": 44.817997,
+   "lon": 20.456119,
+   "kind": "shop/clothes",
+   "name": "Anex",
+   "tags": {
+    "name": "Anex",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/7194966285",
+   "lat": 44.820525,
+   "lon": 20.454745,
+   "kind": "amenity/restaurant",
+   "name": "Angry Monk",
+   "tags": {
+    "name": "Angry Monk",
+    "amenity": "restaurant",
+    "phone": "+381 11 6123123",
+    "website": "https://www.angrymonk.rs/"
+   }
+  },
+  {
+   "id": "node/9647853117",
+   "lat": 44.816899,
+   "lon": 20.454081,
+   "kind": "shop/hairdresser",
+   "name": "Anteeo Magic Mirror",
+   "tags": {
+    "name": "Anteeo Magic Mirror",
+    "shop": "hairdresser",
+    "addr:street": "Чубрина",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-15:00",
+    "phone": "+381 11 328 33 85",
+    "website": "https://www.facebook.com/beautysalonanteeo/"
+   }
+  },
+  {
+   "id": "node/13569908260",
+   "lat": 44.814324,
+   "lon": 20.466874,
+   "kind": "amenity/cafe",
+   "name": "Anticafe Beograd",
+   "tags": {
+    "name": "Anticafe Beograd",
+    "amenity": "cafe",
+    "addr:street": "Светогорска",
+    "addr:housenumber": "14",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Su-Th 12:00-24:00; Fr-Sa 12:00-01:00",
+    "website": "https://anticafe.info/"
+   }
+  },
+  {
+   "id": "node/13917430996",
+   "lat": 44.817892,
+   "lon": 20.464291,
+   "kind": "craft/winery",
+   "name": "Antik",
+   "tags": {
+    "name": "Antik",
+    "craft": "winery",
+    "opening_hours": "Tu-Th 16:00-00:00; Fr-Su 16:00-01:00",
+    "phone": "+381 11 7245121"
+   }
+  },
+  {
+   "id": "node/9091313459",
+   "lat": 44.811404,
+   "lon": 20.462918,
+   "kind": "shop/gift",
+   "name": "Antikes",
+   "tags": {
+    "name": "Antikes",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/9091313050",
+   "lat": 44.82121,
+   "lon": 20.45584,
+   "kind": "shop/antiques",
+   "name": "Antique and Art",
+   "tags": {
+    "name": "Antique and Art",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/6681705713",
+   "lat": 44.817327,
+   "lon": 20.45842,
+   "kind": "tourism/apartment",
+   "name": "Apartman Pahira",
+   "tags": {
+    "name": "Apartman Pahira",
+    "tourism": "apartment",
+    "addr:street": "Чика Љубина",
+    "addr:housenumber": "15",
+    "addr:postcode": "11000",
+    "addr:city": "Београд"
+   }
+  },
+  {
+   "id": "node/14069146482",
+   "lat": 44.81612,
+   "lon": 20.462991,
+   "kind": "tourism/apartment",
+   "name": "Apartment Lola",
+   "tags": {
+    "name": "Apartment Lola",
+    "tourism": "apartment",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/5422016494",
+   "lat": 44.816513,
+   "lon": 20.458803,
+   "kind": "tourism/apartment",
+   "name": "Apartment Marija",
+   "tags": {
+    "name": "Apartment Marija",
+    "tourism": "apartment",
+    "phone": "+38163472226"
+   }
+  },
+  {
+   "id": "node/4238894689",
+   "lat": 44.815036,
+   "lon": 20.455286,
+   "kind": "tourism/guest_house",
+   "name": "Apartments Fly",
+   "tags": {
+    "name": "Apartments Fly",
+    "tourism": "guest_house",
+    "addr:street": "Бранкова",
+    "addr:housenumber": "18"
+   }
+  },
+  {
+   "id": "node/13042640123",
+   "lat": 44.816536,
+   "lon": 20.454427,
+   "kind": "office/company",
+   "name": "APG Airlines",
+   "tags": {
+    "name": "APG Airlines",
+    "office": "company",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "19a",
+    "phone": "+381 11 3108959",
+    "website": "https://apg.rs/"
+   }
+  },
+  {
+   "id": "node/10135266109",
+   "lat": 44.815157,
+   "lon": 20.465214,
+   "kind": "amenity/bank",
+   "name": "API Bank",
+   "tags": {
+    "name": "API Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo,We-Fr 09:00-16:30; Tu 10:00-17:30"
+   }
+  },
+  {
+   "id": "node/6786398889",
+   "lat": 44.812718,
+   "lon": 20.459873,
+   "kind": "amenity/bank",
+   "name": "API Bank",
+   "tags": {
+    "name": "API Bank",
+    "amenity": "bank",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-We, Fr 09:00-16:30; Th 10:00-17:30",
+    "phone": "+381 11 395 2265",
+    "website": "https://apibank.rs/"
+   }
+  },
+  {
+   "id": "node/9641743999",
+   "lat": 44.816305,
+   "lon": 20.452851,
+   "kind": "shop/florist",
+   "name": "Aqua Garden",
+   "tags": {
+    "name": "Aqua Garden",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/10904721212",
+   "lat": 44.810207,
+   "lon": 20.459567,
+   "kind": "healthcare/laboratory",
+   "name": "Aqualab",
+   "tags": {
+    "name": "Aqualab",
+    "healthcare": "laboratory"
+   }
+  },
+  {
+   "id": "node/12050814186",
+   "lat": 44.816051,
+   "lon": 20.461589,
+   "kind": "shop/clothes",
+   "name": "Army Shop",
+   "tags": {
+    "name": "Army Shop",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/12050814194",
+   "lat": 44.816171,
+   "lon": 20.461694,
+   "kind": "shop/clothes",
+   "name": "Army Shop",
+   "tags": {
+    "name": "Army Shop",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/10759926837",
+   "lat": 44.819949,
+   "lon": 20.454635,
+   "kind": "shop/craft",
+   "name": "ars",
+   "tags": {
+    "name": "ars",
+    "shop": "craft",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "54"
+   }
+  },
+  {
+   "id": "node/9874837121",
+   "lat": 44.811517,
+   "lon": 20.45936,
+   "kind": "shop/craft",
+   "name": "Ars",
+   "tags": {
+    "name": "Ars",
+    "shop": "craft",
+    "addr:street": "Краљице Наталије",
+    "addr:housenumber": "17a",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; PH closed",
+    "website": "https://www.ars.rs/"
+   }
+  },
+  {
+   "id": "node/13992936087",
+   "lat": 44.812134,
+   "lon": 20.462985,
+   "kind": "amenity/doctors",
+   "name": "Ars medica",
+   "tags": {
+    "name": "Ars medica",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "phone": "+381 11 2438116",
+    "website": "https://www.arsmedica.rs"
+   }
+  },
+  {
+   "id": "node/11392262283",
+   "lat": 44.81759,
+   "lon": 20.452352,
+   "kind": "shop/art",
+   "name": "Art for all",
+   "tags": {
+    "name": "Art for all",
+    "shop": "art",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "website": "https://artforallgallery.com/"
+   }
+  },
+  {
+   "id": "node/7526304249",
+   "lat": 44.818773,
+   "lon": 20.450868,
+   "kind": "tourism/gallery",
+   "name": "Art Gallery Rima",
+   "tags": {
+    "name": "Art Gallery Rima",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/10201834710",
+   "lat": 44.820371,
+   "lon": 20.455553,
+   "kind": "shop/florist",
+   "name": "Art of Blossom",
+   "tags": {
+    "name": "Art of Blossom",
+    "shop": "florist",
+    "addr:street": "Краља Петра",
+    "addr:housenumber": "43",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 10:00-16:00",
+    "phone": "+38166181888"
+   }
+  },
+  {
+   "id": "node/13620001074",
+   "lat": 44.813084,
+   "lon": 20.46977,
+   "kind": "shop/furniture",
+   "name": "Artefacto",
+   "tags": {
+    "name": "Artefacto",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/12854321413",
+   "lat": 44.815523,
+   "lon": 20.459808,
+   "kind": "tourism/gallery",
+   "name": "Artget",
+   "tags": {
+    "name": "Artget",
+    "tourism": "gallery",
+    "website": "https://www.kcb.org.rs/premises/galerija-artget/"
+   }
+  },
+  {
+   "id": "node/10811615097",
+   "lat": 44.814913,
+   "lon": 20.465468,
+   "kind": "amenity/cafe",
+   "name": "Artist",
+   "tags": {
+    "name": "Artist",
+    "amenity": "cafe",
+    "opening_hours": "07:00-23:00"
+   }
+  },
+  {
+   "id": "node/10759926884",
+   "lat": 44.819816,
+   "lon": 20.454352,
+   "kind": "amenity/restaurant",
+   "name": "Asia food",
+   "tags": {
+    "name": "Asia food",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12731672242",
+   "lat": 44.809985,
+   "lon": 20.459086,
+   "kind": "leisure/fitness_centre",
+   "name": "Athletic Body Response",
+   "tags": {
+    "name": "Athletic Body Response",
+    "leisure": "fitness_centre",
+    "addr:street": "Ломина",
+    "addr:housenumber": "48"
+   }
+  },
+  {
+   "id": "node/4192047810",
+   "lat": 44.815217,
+   "lon": 20.460681,
+   "kind": "tourism/hostel",
+   "name": "Authentic Belgrade Centre",
+   "tags": {
+    "name": "Authentic Belgrade Centre",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/1580303637",
+   "lat": 44.825298,
+   "lon": 20.463692,
+   "kind": "shop/car_repair",
+   "name": "Auto električar",
+   "tags": {
+    "name": "Auto električar",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/6782874205",
+   "lat": 44.819843,
+   "lon": 20.470203,
+   "kind": "shop/car_parts",
+   "name": "Auto moto shop",
+   "tags": {
+    "name": "Auto moto shop",
+    "shop": "car_parts",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/13952087511",
+   "lat": 44.82648,
+   "lon": 20.452893,
+   "kind": "amenity/vending_machine",
+   "name": "Automat za kafu",
+   "tags": {
+    "name": "Automat za kafu",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/2449386307",
+   "lat": 44.821835,
+   "lon": 20.466882,
+   "kind": "amenity/cafe",
+   "name": "Aviator Coffee Explorer",
+   "tags": {
+    "name": "Aviator Coffee Explorer",
+    "amenity": "cafe",
+    "addr:street": "Гундулићев венац",
+    "addr:housenumber": "59a",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa-Su 08:00-23:00",
+    "phone": "+381 63236797"
+   }
+  },
+  {
+   "id": "node/12279681567",
+   "lat": 44.817141,
+   "lon": 20.458653,
+   "kind": "amenity/cafe",
+   "name": "Avocado",
+   "tags": {
+    "name": "Avocado",
+    "amenity": "cafe",
+    "addr:street": "Чика Љубина",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Su 08:00-21:30"
+   }
+  },
+  {
+   "id": "node/12269879601",
+   "lat": 44.820543,
+   "lon": 20.458548,
+   "kind": "amenity/bar",
+   "name": "Axiom",
+   "tags": {
+    "name": "Axiom",
+    "amenity": "bar",
+    "opening_hours": "Mo-Th,Su 12:00-24:00; Fr-Sa 12:00-01:00"
+   }
+  },
+  {
+   "id": "node/12728537855",
+   "lat": 44.814026,
+   "lon": 20.463067,
+   "kind": "shop/clothes",
+   "name": "Ayaly",
+   "tags": {
+    "name": "Ayaly",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14059931503",
+   "lat": 44.813877,
+   "lon": 20.460289,
+   "kind": "shop/convenience",
+   "name": "Azia Market",
+   "tags": {
+    "name": "Azia Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12175566564",
+   "lat": 44.813977,
+   "lon": 20.45833,
+   "kind": "shop/convenience",
+   "name": "Azija Market",
+   "tags": {
+    "name": "Azija Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/9697768298",
+   "lat": 44.812398,
+   "lon": 20.46878,
+   "kind": "amenity/bar",
+   "name": "Azra",
+   "tags": {
+    "name": "Azra",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11590101971",
+   "lat": 44.812593,
+   "lon": 20.460403,
+   "kind": "shop/watches",
+   "name": "B:PM",
+   "tags": {
+    "name": "B:PM",
+    "shop": "watches",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/10676848775",
+   "lat": 44.808212,
+   "lon": 20.462906,
+   "kind": "craft/clockmaker",
+   "name": "B:PM servis",
+   "tags": {
+    "name": "B:PM servis",
+    "craft": "clockmaker"
+   }
+  },
+  {
+   "id": "node/6717999484",
+   "lat": 44.816643,
+   "lon": 20.463338,
+   "kind": "amenity/fast_food",
+   "name": "Babalu",
+   "tags": {
+    "name": "Babalu",
+    "amenity": "fast_food",
+    "addr:street": "Булевар деспота Стефана",
+    "addr:housenumber": "1a",
+    "opening_hours": "Mo-Th 09:00-22:00; Su off",
+    "phone": "+381 61 1883688",
+    "website": "https://www.babalu.rs/"
+   }
+  },
+  {
+   "id": "node/4175962496",
+   "lat": 44.816106,
+   "lon": 20.455822,
+   "kind": "shop/jewelry",
+   "name": "Babić",
+   "tags": {
+    "name": "Babić",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:30-20:00; Sa 09:30-17:00"
+   }
+  },
+  {
+   "id": "node/12330558866",
+   "lat": 44.82178,
+   "lon": 20.460362,
+   "kind": "amenity/ice_cream",
+   "name": "Bacio Gelato",
+   "tags": {
+    "name": "Bacio Gelato",
+    "amenity": "ice_cream",
+    "addr:street": "Вишњићева",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa-Su09:00-23:00"
+   }
+  },
+  {
+   "id": "node/11919390135",
+   "lat": 44.818348,
+   "lon": 20.459676,
+   "kind": "amenity/restaurant",
+   "name": "Bad Ramen",
+   "tags": {
+    "name": "Bad Ramen",
+    "amenity": "restaurant",
+    "addr:street": "Кнегиње Љубице",
+    "addr:housenumber": "8",
+    "opening_hours": "Mo-Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/12170174601",
+   "lat": 44.815928,
+   "lon": 20.466504,
+   "kind": "amenity/restaurant",
+   "name": "Bad Sushi",
+   "tags": {
+    "name": "Bad Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Шафарикова",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Th 12:00-22:30; Fr-Sa 12:00-23:30; Su 13:00-22:00",
+    "phone": "01174939980",
+    "website": "https://ontopo.com/sr/rs/page/14489852"
+   }
+  },
+  {
+   "id": "node/12830209865",
+   "lat": 44.813839,
+   "lon": 20.461733,
+   "kind": "amenity/pub",
+   "name": "Badger & Mug",
+   "tags": {
+    "name": "Badger & Mug",
+    "amenity": "pub",
+    "addr:street": "Нушићева",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Th,Su 12:00-24:00; Fr-Sa 12:00-01:00",
+    "website": "https://badgermug.com"
+   }
+  },
+  {
+   "id": "node/11589873086",
+   "lat": 44.813874,
+   "lon": 20.456234,
+   "kind": "shop/bakery",
+   "name": "Bagel's park",
+   "tags": {
+    "name": "Bagel's park",
+    "shop": "bakery",
+    "opening_hours": "Mo-Sa 06:00-14:00"
+   }
+  },
+  {
+   "id": "node/12651705767",
+   "lat": 44.809119,
+   "lon": 20.451456,
+   "kind": "shop/bakery",
+   "name": "Baget & Co.",
+   "tags": {
+    "name": "Baget & Co.",
+    "shop": "bakery",
+    "website": "https://bagetandco.com/"
+   }
+  },
+  {
+   "id": "node/11347308315",
+   "lat": 44.814121,
+   "lon": 20.457332,
+   "kind": "shop/bakery",
+   "name": "Baguette",
+   "tags": {
+    "name": "Baguette",
+    "shop": "bakery",
+    "addr:street": "Југ Богданова",
+    "addr:housenumber": "2v",
+    "opening_hours": "Mo-Sa 06:00-19:00; Su 07:00-15:00"
+   }
+  },
+  {
+   "id": "node/10259684289",
+   "lat": 44.812012,
+   "lon": 20.460465,
+   "kind": "shop/alcohol",
+   "name": "Bajke iz Flajke",
+   "tags": {
+    "name": "Bajke iz Flajke",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 09:00-22:00; Sa 10:00-22:00; PH closed; Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/3079295475",
+   "lat": 44.819653,
+   "lon": 20.466319,
+   "kind": "shop/bakery",
+   "name": "Bake’n Love",
+   "tags": {
+    "name": "Bake’n Love",
+    "shop": "bakery",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "67",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 10:00-17:00",
+    "phone": "+381 65 3280020"
+   }
+  },
+  {
+   "id": "node/11169659359",
+   "lat": 44.816866,
+   "lon": 20.463526,
+   "kind": "shop/massage",
+   "name": "Bali Detox Centar",
+   "tags": {
+    "name": "Bali Detox Centar",
+    "shop": "massage",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "9",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 11:00-18:00",
+    "phone": "+381 11 3246105",
+    "website": "https://www.balidetox.com/"
+   }
+  },
+  {
+   "id": "node/11169659358",
+   "lat": 44.816263,
+   "lon": 20.462841,
+   "kind": "shop/massage",
+   "name": "Bali SPA Massage",
+   "tags": {
+    "name": "Bali SPA Massage",
+    "shop": "massage",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "1",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 11:00-18:00",
+    "phone": "+381 11 3340606",
+    "website": "https://www.balidetox.com/"
+   }
+  },
+  {
+   "id": "node/6782867195",
+   "lat": 44.821781,
+   "lon": 20.462616,
+   "kind": "shop/bookmaker",
+   "name": "Balkan bet",
+   "tags": {
+    "name": "Balkan bet",
+    "shop": "bookmaker",
+    "opening_hours": "Mo-Su 09:00-24:00"
+   }
+  },
+  {
+   "id": "node/4089986378",
+   "lat": 44.814499,
+   "lon": 20.459899,
+   "kind": "amenity/gambling",
+   "name": "Balkan Bet",
+   "tags": {
+    "name": "Balkan Bet",
+    "amenity": "gambling",
+    "shop": "bookmaker",
+    "addr:street": "Теразије",
+    "addr:housenumber": "4",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 09:00-03:00",
+    "website": "http://balkanbet.co.rs/"
+   }
+  },
+  {
+   "id": "node/4176202397",
+   "lat": 44.814361,
+   "lon": 20.456057,
+   "kind": "amenity/gambling",
+   "name": "Balkan Bet",
+   "tags": {
+    "name": "Balkan Bet",
+    "amenity": "gambling"
+   }
+  },
+  {
+   "id": "node/11589953100",
+   "lat": 44.810686,
+   "lon": 20.459853,
+   "kind": "shop/travel_agency",
+   "name": "Balkan fun",
+   "tags": {
+    "name": "Balkan fun",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/5846536443",
+   "lat": 44.815918,
+   "lon": 20.451788,
+   "kind": "tourism/hostel",
+   "name": "Balkan Soul",
+   "tags": {
+    "name": "Balkan Soul",
+    "tourism": "hostel",
+    "addr:street": "Косанчићев венац",
+    "addr:housenumber": "11a"
+   }
+  },
+  {
+   "id": "node/12291537324",
+   "lat": 44.814214,
+   "lon": 20.455206,
+   "kind": "amenity/fast_food",
+   "name": "Bamboo Panda",
+   "tags": {
+    "name": "Bamboo Panda",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11585368838",
+   "lat": 44.815215,
+   "lon": 20.460589,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+381 11 3108888",
+    "website": "https://www.bancaintesa.rs"
+   }
+  },
+  {
+   "id": "node/12128320127",
+   "lat": 44.82292,
+   "lon": 20.461263,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "35",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "phone": "+381 11 3108888",
+    "website": "https://www.bancaintesa.rs"
+   }
+  },
+  {
+   "id": "node/3030472159",
+   "lat": 44.807131,
+   "lon": 20.457355,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off",
+    "website": "https://www.bancaintesa.rs/"
+   }
+  },
+  {
+   "id": "node/6774932118",
+   "lat": 44.808039,
+   "lon": 20.463455,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "addr:street": "Кнеза Милоша",
+    "addr:housenumber": "23",
+    "opening_hours": "Mo-Fr 08:30-19:00",
+    "phone": "+381 11 3108888",
+    "website": "https://www.bancaintesa.rs"
+   }
+  },
+  {
+   "id": "node/6776805286",
+   "lat": 44.819391,
+   "lon": 20.456468,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "addr:street": "Студентски трг",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "website": "https://www.bancaintesa.rs/"
+   }
+  },
+  {
+   "id": "node/6851250747",
+   "lat": 44.81754,
+   "lon": 20.457565,
+   "kind": "amenity/bank",
+   "name": "Banca Intesa",
+   "tags": {
+    "name": "Banca Intesa",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-20:00",
+    "phone": "+381 11 3108888",
+    "website": "https://www.bancaintesa.rs"
+   }
+  },
+  {
+   "id": "node/10837252012",
+   "lat": 44.818057,
+   "lon": 20.454608,
+   "kind": "shop/hifi",
+   "name": "Bang & Olufsen",
+   "tags": {
+    "name": "Bang & Olufsen",
+    "shop": "hifi",
+    "addr:street": "Цара Лазара",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-16:00",
+    "website": "https://stores.bang-olufsen.com/en/serbia/belgrade/cara-lazara-11"
+   }
+  },
+  {
+   "id": "node/6321861190",
+   "lat": 44.820926,
+   "lon": 20.456326,
+   "kind": "amenity/bar",
+   "name": "Bar Central",
+   "tags": {
+    "name": "Bar Central",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7208719485",
+   "lat": 44.820743,
+   "lon": 20.467815,
+   "kind": "amenity/fast_food",
+   "name": "Barbecue Balkan Food",
+   "tags": {
+    "name": "Barbecue Balkan Food",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su off"
+   }
+  },
+  {
+   "id": "node/11585368814",
+   "lat": 44.812583,
+   "lon": 20.461765,
+   "kind": "shop/clothes",
+   "name": "Barbosa",
+   "tags": {
+    "name": "Barbosa",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/1018350662",
+   "lat": 44.825628,
+   "lon": 20.456817,
+   "kind": "amenity/fast_food",
+   "name": "Bart",
+   "tags": {
+    "name": "Bart",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12710889939",
+   "lat": 44.822119,
+   "lon": 20.450637,
+   "kind": "tourism/artwork",
+   "name": "Baryonyx",
+   "tags": {
+    "name": "Baryonyx",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12602048052",
+   "lat": 44.807937,
+   "lon": 20.460003,
+   "kind": "amenity/cafe",
+   "name": "BASIC coffee & breakfast",
+   "tags": {
+    "name": "BASIC coffee & breakfast",
+    "amenity": "cafe",
+    "addr:street": "Адмирала Гепрата",
+    "addr:housenumber": "10",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "website": "https://www.instagram.com/basic.coffee.rs/"
+   }
+  },
+  {
+   "id": "node/11858293685",
+   "lat": 44.814357,
+   "lon": 20.457778,
+   "kind": "amenity/cafe",
+   "name": "Battery",
+   "tags": {
+    "name": "Battery",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:30-23:00; Sa off; Su 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/3079295438",
+   "lat": 44.818781,
+   "lon": 20.466936,
+   "kind": "shop/mobile_phone",
+   "name": "Battery Shop",
+   "tags": {
+    "name": "Battery Shop",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/13769482526",
+   "lat": 44.819823,
+   "lon": 20.470358,
+   "kind": "amenity/community_centre",
+   "name": "Baza Kulturnih Zbivanja",
+   "tags": {
+    "name": "Baza Kulturnih Zbivanja",
+    "amenity": "community_centre",
+    "addr:street": "Венизелосова",
+    "addr:housenumber": "34a",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "website": "https://bazakulturnihzbivanja.com/"
+   }
+  },
+  {
+   "id": "node/13264883109",
+   "lat": 44.813851,
+   "lon": 20.465558,
+   "kind": "shop/beauty",
+   "name": "Beauty centar hair design",
+   "tags": {
+    "name": "Beauty centar hair design",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/3942402739",
+   "lat": 44.821227,
+   "lon": 20.461242,
+   "kind": "tourism/guest_house",
+   "name": "Bed & Breakfast Belgrade",
+   "tags": {
+    "name": "Bed & Breakfast Belgrade",
+    "tourism": "guest_house",
+    "addr:street": "Капетан Мишина",
+    "addr:housenumber": "16",
+    "addr:postcode": "11000",
+    "addr:city": "Београд"
+   }
+  },
+  {
+   "id": "node/13568447950",
+   "lat": 44.815801,
+   "lon": 20.462693,
+   "kind": "amenity/restaurant",
+   "name": "Beef Noodles",
+   "tags": {
+    "name": "Beef Noodles",
+    "amenity": "restaurant",
+    "addr:street": "Македонска",
+    "addr:housenumber": "11",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "phone": "+381 69 5207777"
+   }
+  },
+  {
+   "id": "node/14367356297",
+   "lat": 44.819423,
+   "lon": 20.456408,
+   "kind": "amenity/restaurant",
+   "name": "Beefbar",
+   "tags": {
+    "name": "Beefbar",
+    "amenity": "restaurant",
+    "addr:street": "Студентски трг",
+    "addr:housenumber": "9",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 13:00-16:00; 19:00-24:00",
+    "phone": "+381 60 3333500",
+    "website": "https://beefbar.com/belgrade"
+   }
+  },
+  {
+   "id": "node/6593785185",
+   "lat": 44.811226,
+   "lon": 20.460347,
+   "kind": "amenity/bar",
+   "name": "BeerSheep",
+   "tags": {
+    "name": "BeerSheep",
+    "amenity": "bar",
+    "shop": "alcohol",
+    "addr:street": "Балканска",
+    "addr:housenumber": "21",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Th 16:00-24:00; Fr-Sa 15:00-01:00; Su 15:00-23:00",
+    "website": "https://beersheep.rs/"
+   }
+  },
+  {
+   "id": "node/1042492985",
+   "lat": 44.825009,
+   "lon": 20.456708,
+   "kind": "amenity/pub",
+   "name": "BeerWood",
+   "tags": {
+    "name": "BeerWood",
+    "amenity": "pub",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "8",
+    "opening_hours": "Mo-Su 07:30-23:45",
+    "phone": "061/3242994",
+    "website": "https://m.facebook.com/BeerWoodFeelsSoGood/"
+   }
+  },
+  {
+   "id": "node/11523651636",
+   "lat": 44.814267,
+   "lon": 20.456461,
+   "kind": "amenity/fast_food",
+   "name": "Bege",
+   "tags": {
+    "name": "Bege",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/393258948",
+   "lat": 44.816686,
+   "lon": 20.457837,
+   "kind": "tourism/hotel",
+   "name": "Belgrade Art Hotel",
+   "tags": {
+    "name": "Belgrade Art Hotel",
+    "tourism": "hotel",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "27",
+    "phone": "+381 11 3312000",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-belgrade-arthotel"
+   }
+  },
+  {
+   "id": "node/5636561622",
+   "lat": 44.813167,
+   "lon": 20.454937,
+   "kind": "shop/bicycle",
+   "name": "Belgrade Bike Central",
+   "tags": {
+    "name": "Belgrade Bike Central",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "phone": "+381628224528",
+    "website": "https://belgradebikecentral.com/"
+   }
+  },
+  {
+   "id": "node/12840727419",
+   "lat": 44.814559,
+   "lon": 20.458836,
+   "kind": "tourism/hotel",
+   "name": "Belgrade Center Luxury Apartments",
+   "tags": {
+    "name": "Belgrade Center Luxury Apartments",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/394417319",
+   "lat": 44.808503,
+   "lon": 20.457527,
+   "kind": "tourism/hotel",
+   "name": "Belgrade City Hotel",
+   "tags": {
+    "name": "Belgrade City Hotel",
+    "tourism": "hotel",
+    "addr:street": "Савски трг",
+    "addr:housenumber": "7",
+    "website": "https://www.bgcityhotel.com/"
+   }
+  },
+  {
+   "id": "way/393169250",
+   "lat": 44.814982,
+   "lon": 20.461768,
+   "kind": "shop/mall",
+   "name": "Belgrade Design District",
+   "tags": {
+    "name": "Belgrade Design District",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/11546991384",
+   "lat": 44.817913,
+   "lon": 20.454138,
+   "kind": "shop/fashion_accessories",
+   "name": "Belgrade design hub",
+   "tags": {
+    "name": "Belgrade design hub",
+    "shop": "fashion_accessories",
+    "opening_hours": "Mo-Fr 12:00-20:00; Sa 16:00-20:00"
+   }
+  },
+  {
+   "id": "way/392954546",
+   "lat": 44.818044,
+   "lon": 20.46274,
+   "kind": "tourism/hotel",
+   "name": "Belgrade Inn",
+   "tags": {
+    "name": "Belgrade Inn",
+    "tourism": "hotel",
+    "addr:street": "Француска",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/11844430203",
+   "lat": 44.82193,
+   "lon": 20.470548,
+   "kind": "amenity/restaurant",
+   "name": "Belgrade Kitchen Party",
+   "tags": {
+    "name": "Belgrade Kitchen Party",
+    "amenity": "restaurant",
+    "addr:street": "Херцега Стјепана",
+    "addr:housenumber": "15",
+    "addr:postcode": "11108",
+    "addr:city": "Београд",
+    "phone": "+381 643985960",
+    "website": "https://www.belgradekitchenparty.com/"
+   }
+  },
+  {
+   "id": "node/6436662311",
+   "lat": 44.816238,
+   "lon": 20.45974,
+   "kind": "tourism/hostel",
+   "name": "Belgrade Rugby League",
+   "tags": {
+    "name": "Belgrade Rugby League",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/12068261369",
+   "lat": 44.822095,
+   "lon": 20.468847,
+   "kind": "amenity/bar",
+   "name": "Belgrade Urban Distillery",
+   "tags": {
+    "name": "Belgrade Urban Distillery",
+    "amenity": "bar",
+    "addr:street": "Жоржа Клемансоа",
+    "addr:housenumber": "19",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 16:00-22:00",
+    "website": "https://belgrade-distillery.com"
+   }
+  },
+  {
+   "id": "node/5056215920",
+   "lat": 44.817789,
+   "lon": 20.471469,
+   "kind": "office/company",
+   "name": "Belgravia",
+   "tags": {
+    "name": "Belgravia",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10759926881",
+   "lat": 44.820297,
+   "lon": 20.454638,
+   "kind": "tourism/gallery",
+   "name": "Beli Anđeo",
+   "tags": {
+    "name": "Beli Anđeo",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "way/804640400",
+   "lat": 44.822544,
+   "lon": 20.446018,
+   "kind": "amenity/restaurant",
+   "name": "Bella Vista",
+   "tags": {
+    "name": "Bella Vista",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7526304270",
+   "lat": 44.814204,
+   "lon": 20.45037,
+   "kind": "amenity/community_centre",
+   "name": "Ben Akiba Comedy Club & Bar",
+   "tags": {
+    "name": "Ben Akiba Comedy Club & Bar",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/7813738507",
+   "lat": 44.814755,
+   "lon": 20.458217,
+   "kind": "amenity/restaurant",
+   "name": "Benjia",
+   "tags": {
+    "name": "Benjia",
+    "amenity": "restaurant",
+    "addr:street": "Маршала Бирјузова",
+    "addr:housenumber": "7",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+381 698418888"
+   }
+  },
+  {
+   "id": "node/10759926832",
+   "lat": 44.819991,
+   "lon": 20.454569,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "54",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+381 11 7701808",
+    "contact:website": "https://benu.rs/"
+   }
+  },
+  {
+   "id": "node/2128052356",
+   "lat": 44.827137,
+   "lon": 20.461697,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-20:00; Su 08:00-14:00",
+    "phone": "+381 62 590836",
+    "contact:website": "https://benu.rs/"
+   }
+  },
+  {
+   "id": "node/5777916135",
+   "lat": 44.808351,
+   "lon": 20.449944,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Херцеговачка",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Fr 08:30-20:30; Sa 07:00-17:00; Su 09:00-15:00",
+    "phone": "+381 11 6304261",
+    "contact:website": "https://benu.rs/"
+   }
+  },
+  {
+   "id": "node/6782874200",
+   "lat": 44.81433,
+   "lon": 20.463187,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-17:00",
+    "phone": "+381 11 3239746",
+    "contact:website": "https://benu.rs/"
+   }
+  },
+  {
+   "id": "node/9722472302",
+   "lat": 44.823438,
+   "lon": 20.455598,
+   "kind": "healthcare/laboratory",
+   "name": "Beo-lab",
+   "tags": {
+    "name": "Beo-lab",
+    "healthcare": "laboratory",
+    "phone": "0113622888",
+    "website": "https://www.beo-lab.rs/"
+   }
+  },
+  {
+   "id": "node/9722472303",
+   "lat": 44.813116,
+   "lon": 20.469711,
+   "kind": "healthcare/laboratory",
+   "name": "Beo-lab",
+   "tags": {
+    "name": "Beo-lab",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 07:00-14:00; Su off",
+    "phone": "0113622888",
+    "website": "https://www.beo-lab.rs/"
+   }
+  },
+  {
+   "id": "node/10759926870",
+   "lat": 44.82032,
+   "lon": 20.453799,
+   "kind": "shop/sports",
+   "name": "Beo-Sport",
+   "tags": {
+    "name": "Beo-Sport",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/6833041886",
+   "lat": 44.818388,
+   "lon": 20.461729,
+   "kind": "amenity/pharmacy",
+   "name": "Beograd",
+   "tags": {
+    "name": "Beograd",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/13032191903",
+   "lat": 44.820391,
+   "lon": 20.465119,
+   "kind": "shop/bakery",
+   "name": "Beogradska buregdžinica",
+   "tags": {
+    "name": "Beogradska buregdžinica",
+    "shop": "bakery",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "82a",
+    "opening_hours": "Mo-Fr 06:00-14:00; Sa-Su 07:00-14:00"
+   }
+  },
+  {
+   "id": "node/9091313143",
+   "lat": 44.812004,
+   "lon": 20.469399,
+   "kind": "shop/musical_instrument",
+   "name": "Beomelody",
+   "tags": {
+    "name": "Beomelody",
+    "shop": "musical_instrument"
+   }
+  },
+  {
+   "id": "node/7924317009",
+   "lat": 44.81537,
+   "lon": 20.462792,
+   "kind": "shop/books",
+   "name": "Beopolis",
+   "tags": {
+    "name": "Beopolis",
+    "shop": "books",
+    "addr:street": "Македонска",
+    "addr:housenumber": "22",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 12:00-20:00",
+    "phone": "+381 11 3229922",
+    "website": "https://www.beopolis.rs/"
+   }
+  },
+  {
+   "id": "node/14352313598",
+   "lat": 44.814783,
+   "lon": 20.463325,
+   "kind": "amenity/cafe",
+   "name": "Bergamot",
+   "tags": {
+    "name": "Bergamot",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13665587841",
+   "lat": 44.820844,
+   "lon": 20.467966,
+   "kind": "shop/lighting",
+   "name": "Berlight.design",
+   "tags": {
+    "name": "Berlight.design",
+    "shop": "lighting"
+   }
+  },
+  {
+   "id": "node/12349011970",
+   "lat": 44.821625,
+   "lon": 20.456273,
+   "kind": "amenity/fast_food",
+   "name": "Berliner",
+   "tags": {
+    "name": "Berliner",
+    "amenity": "fast_food",
+    "addr:street": "Цара Уроша",
+    "addr:housenumber": "18",
+    "opening_hours": "Mo-Su 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/6170154389",
+   "lat": 44.817049,
+   "lon": 20.464199,
+   "kind": "amenity/bar",
+   "name": "Beti Ford",
+   "tags": {
+    "name": "Beti Ford",
+    "amenity": "bar",
+    "opening_hours": "Tu-Th 17:00-00:00; Fr-Sa 17:00-01:00",
+    "phone": "+381 69 2285371"
+   }
+  },
+  {
+   "id": "node/13181405572",
+   "lat": 44.820783,
+   "lon": 20.463089,
+   "kind": "amenity/bar",
+   "name": "Between Espresso & Wine Bar",
+   "tags": {
+    "name": "Between Espresso & Wine Bar",
+    "amenity": "bar",
+    "addr:street": "Страхињића Бана",
+    "addr:housenumber": "59",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/10956737787",
+   "lat": 44.81437,
+   "lon": 20.469138,
+   "kind": "amenity/cafe",
+   "name": "Beverly cafe",
+   "tags": {
+    "name": "Beverly cafe",
+    "amenity": "cafe",
+    "addr:street": "Палмотићева",
+    "addr:housenumber": "25a",
+    "opening_hours": "Mo-Su 08:00-00:00"
+   }
+  },
+  {
+   "id": "node/11585368829",
+   "lat": 44.814112,
+   "lon": 20.460248,
+   "kind": "shop/confectionery",
+   "name": "Beyzade Lokum",
+   "tags": {
+    "name": "Beyzade Lokum",
+    "shop": "confectionery",
+    "addr:street": "Теразије",
+    "addr:housenumber": "10",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/5083433028",
+   "lat": 44.814547,
+   "lon": 20.455578,
+   "kind": "amenity/fast_food",
+   "name": "BG Burger & Pasta Bar",
+   "tags": {
+    "name": "BG Burger & Pasta Bar",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th 09:00-23:00; Fr 09:00-01:00; Sa 11:00-01:00; Su 11:00-23:00",
+    "phone": "+381 11 3344892"
+   }
+  },
+  {
+   "id": "node/4940658467",
+   "lat": 44.816106,
+   "lon": 20.461677,
+   "kind": "shop/photo",
+   "name": "BG Elite Foto",
+   "tags": {
+    "name": "BG Elite Foto",
+    "shop": "photo",
+    "opening_hours": "Mo-Fr 08:30-21:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/12127494829",
+   "lat": 44.82608,
+   "lon": 20.456041,
+   "kind": "tourism/hostel",
+   "name": "BGD Downtown Hostel",
+   "tags": {
+    "name": "BGD Downtown Hostel",
+    "tourism": "hostel",
+    "addr:street": "Високог Стевана",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/12469477740",
+   "lat": 44.814026,
+   "lon": 20.455076,
+   "kind": "shop/computer",
+   "name": "Bgd računarski centar",
+   "tags": {
+    "name": "Bgd računarski centar",
+    "shop": "computer",
+    "addr:street": "Краљевића Марка",
+    "addr:housenumber": "21",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+381 64 280 30 50"
+   }
+  },
+  {
+   "id": "node/6518478585",
+   "lat": 44.813784,
+   "lon": 20.463929,
+   "kind": "shop/dry_cleaning",
+   "name": "Bianco",
+   "tags": {
+    "name": "Bianco",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/12234740484",
+   "lat": 44.816784,
+   "lon": 20.456926,
+   "kind": "shop/hairdresser",
+   "name": "Bibbis hair",
+   "tags": {
+    "name": "Bibbis hair",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/6563527083",
+   "lat": 44.825033,
+   "lon": 20.456595,
+   "kind": "tourism/hostel",
+   "name": "Bicycle",
+   "tags": {
+    "name": "Bicycle",
+    "tourism": "hostel",
+    "phone": "+381658089351",
+    "website": "https://www.bicycle-hostel.com/"
+   }
+  },
+  {
+   "id": "node/11342096728",
+   "lat": 44.814394,
+   "lon": 20.459198,
+   "kind": "amenity/bar",
+   "name": "Bife",
+   "tags": {
+    "name": "Bife",
+    "amenity": "bar",
+    "opening_hours": "We-Su 16:00-01:00"
+   }
+  },
+  {
+   "id": "node/11585368840",
+   "lat": 44.815301,
+   "lon": 20.460633,
+   "kind": "shop/travel_agency",
+   "name": "Big Blue",
+   "tags": {
+    "name": "Big Blue",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/12801044222",
+   "lat": 44.810957,
+   "lon": 20.460088,
+   "kind": "amenity/fast_food",
+   "name": "Big Daddy",
+   "tags": {
+    "name": "Big Daddy",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:00-23:30"
+   }
+  },
+  {
+   "id": "node/7924350376",
+   "lat": 44.812451,
+   "lon": 20.466208,
+   "kind": "shop/books",
+   "name": "BIGZ",
+   "tags": {
+    "name": "BIGZ",
+    "shop": "books",
+    "addr:street": "Косовска",
+    "addr:housenumber": "37",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "phone": "+381 11 3230627",
+    "website": "https://www.bigzskolstvo.rs/"
+   }
+  },
+  {
+   "id": "node/13709628601",
+   "lat": 44.814307,
+   "lon": 20.461737,
+   "kind": "amenity/bicycle_repair_station",
+   "name": "Bike Direct",
+   "tags": {
+    "name": "Bike Direct",
+    "amenity": "bicycle_repair_station",
+    "addr:street": "Чумићево сокаче",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Beograd",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/12050814192",
+   "lat": 44.816095,
+   "lon": 20.461592,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bike rent",
+   "tags": {
+    "name": "Bike rent",
+    "amenity": "bicycle_rental",
+    "shop": "rental",
+    "opening_hours": "Mo off; Tu-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/6814332485",
+   "lat": 44.821259,
+   "lon": 20.454172,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikeep",
+   "tags": {
+    "name": "Bikeep",
+    "amenity": "bicycle_parking",
+    "website": "https://bikeep.com/sr/"
+   }
+  },
+  {
+   "id": "node/8804816304",
+   "lat": 44.821254,
+   "lon": 20.454177,
+   "kind": "amenity/charging_station",
+   "name": "Bikeep",
+   "tags": {
+    "name": "Bikeep",
+    "amenity": "charging_station",
+    "website": "https://bikeep.com/sr/"
+   }
+  },
+  {
+   "id": "node/12300103300",
+   "lat": 44.816301,
+   "lon": 20.457996,
+   "kind": "amenity/fast_food",
+   "name": "Bio-Vita Veganski Kiosk",
+   "tags": {
+    "name": "Bio-Vita Veganski Kiosk",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+381 63 692275"
+   }
+  },
+  {
+   "id": "node/10075495006",
+   "lat": 44.812056,
+   "lon": 20.460452,
+   "kind": "amenity/fast_food",
+   "name": "Bir's pilav",
+   "tags": {
+    "name": "Bir's pilav",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 12:00-22:00; Sa-Su 13:00-23:00",
+    "phone": "+381 62 1887571",
+    "website": "https://res.birs.rs"
+   }
+  },
+  {
+   "id": "node/5844062017",
+   "lat": 44.818041,
+   "lon": 20.455062,
+   "kind": "amenity/restaurant",
+   "name": "Birds",
+   "tags": {
+    "name": "Birds",
+    "amenity": "restaurant",
+    "opening_hours": "11:30-22:30"
+   }
+  },
+  {
+   "id": "node/10099398645",
+   "lat": 44.817416,
+   "lon": 20.459253,
+   "kind": "amenity/fast_food",
+   "name": "Biryani Central",
+   "tags": {
+    "name": "Biryani Central",
+    "amenity": "fast_food",
+    "addr:street": "Васе Чарапића",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Sa 12:00-22:00",
+    "phone": "+381 63 7237506"
+   }
+  },
+  {
+   "id": "node/11581440847",
+   "lat": 44.809169,
+   "lon": 20.45722,
+   "kind": "amenity/cafe",
+   "name": "Bistro Savski",
+   "tags": {
+    "name": "Bistro Savski",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-24:00"
+   }
+  },
+  {
+   "id": "node/9712342587",
+   "lat": 44.821285,
+   "lon": 20.461305,
+   "kind": "amenity/bar",
+   "name": "Bitters",
+   "tags": {
+    "name": "Bitters",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11346352320",
+   "lat": 44.815025,
+   "lon": 20.459586,
+   "kind": "office/publisher",
+   "name": "BIZLife",
+   "tags": {
+    "name": "BIZLife",
+    "office": "publisher",
+    "addr:street": "Кнеза Михаила",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+381 11 7152466",
+    "website": "https://bizlife.rs"
+   }
+  },
+  {
+   "id": "node/12708620913",
+   "lat": 44.82523,
+   "lon": 20.457987,
+   "kind": "amenity/cafe",
+   "name": "Black Cat",
+   "tags": {
+    "name": "Black Cat",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 12:00-22:00; Fr 12:00-24:00; Sa 14:00-24:00; Su 14:00-22:00",
+    "website": "https://anticafe.rs"
+   }
+  },
+  {
+   "id": "node/11165688805",
+   "lat": 44.818026,
+   "lon": 20.454979,
+   "kind": "tourism/hotel",
+   "name": "Black Gallo Residences",
+   "tags": {
+    "name": "Black Gallo Residences",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/12812283744",
+   "lat": 44.812444,
+   "lon": 20.453428,
+   "kind": "amenity/restaurant",
+   "name": "Black George",
+   "tags": {
+    "name": "Black George",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9687690753",
+   "lat": 44.825273,
+   "lon": 20.45617,
+   "kind": "amenity/fast_food",
+   "name": "Black White",
+   "tags": {
+    "name": "Black White",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 10:00-23:00; Su 12:00-21:00; PH closed"
+   }
+  },
+  {
+   "id": "node/11860340400",
+   "lat": 44.809976,
+   "lon": 20.466454,
+   "kind": "craft/photographer",
+   "name": "Blic & Urošević",
+   "tags": {
+    "name": "Blic & Urošević",
+    "craft": "photographer",
+    "addr:street": "Булевар краља Александра",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-15:00",
+    "phone": "+381 11 3230012",
+    "website": "https://fotoblicurosevic.rs/"
+   }
+  },
+  {
+   "id": "way/393068166",
+   "lat": 44.815811,
+   "lon": 20.465552,
+   "kind": "office/yes",
+   "name": "Blic televizija",
+   "tags": {
+    "name": "Blic televizija",
+    "office": "yes",
+    "addr:street": "Цетињска",
+    "addr:housenumber": "1",
+    "addr:city": "Београд"
+   }
+  },
+  {
+   "id": "node/4755016027",
+   "lat": 44.820926,
+   "lon": 20.459265,
+   "kind": "amenity/cafe",
+   "name": "Bloom",
+   "tags": {
+    "name": "Bloom",
+    "amenity": "cafe",
+    "addr:street": "Господар Јевремова",
+    "addr:housenumber": "23",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 08:00-16:00, Sa-Su 09:00-17:00",
+    "phone": "+38162262212",
+    "website": "https://www.bloombelgrade.com/"
+   }
+  },
+  {
+   "id": "node/11501093401",
+   "lat": 44.815814,
+   "lon": 20.462559,
+   "kind": "shop/clothes",
+   "name": "Blue Collar Vintage",
+   "tags": {
+    "name": "Blue Collar Vintage",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/7526375194",
+   "lat": 44.815977,
+   "lon": 20.455886,
+   "kind": "shop/tea",
+   "name": "Blvck sugar",
+   "tags": {
+    "name": "Blvck sugar",
+    "shop": "tea"
+   }
+  },
+  {
+   "id": "node/6786394187",
+   "lat": 44.813972,
+   "lon": 20.457911,
+   "kind": "shop/beauty",
+   "name": "Bobex",
+   "tags": {
+    "name": "Bobex",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/11036084463",
+   "lat": 44.818274,
+   "lon": 20.465284,
+   "kind": "amenity/restaurant",
+   "name": "Boem Bar",
+   "tags": {
+    "name": "Boem Bar",
+    "amenity": "restaurant",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "40b",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "phone": "+381 69 5840400",
+    "website": "https://boembar.rs"
+   }
+  },
+  {
+   "id": "node/9131128915",
+   "lat": 44.818323,
+   "lon": 20.465378,
+   "kind": "tourism/hotel",
+   "name": "Bohemian Garni",
+   "tags": {
+    "name": "Bohemian Garni",
+    "tourism": "hotel",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "40c"
+   }
+  },
+  {
+   "id": "node/12184021328",
+   "lat": 44.813129,
+   "lon": 20.452767,
+   "kind": "amenity/restaurant",
+   "name": "Bom",
+   "tags": {
+    "name": "Bom",
+    "amenity": "restaurant",
+    "addr:street": "Карађорђева",
+    "addr:housenumber": "61",
+    "opening_hours": "Mo-Tu off; We-Sa 12:00-21:00; Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/10759926839",
+   "lat": 44.820116,
+   "lon": 20.454444,
+   "kind": "shop/jewelry",
+   "name": "Bomar",
+   "tags": {
+    "name": "Bomar",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/12163401931",
+   "lat": 44.81976,
+   "lon": 20.454365,
+   "kind": "shop/watches",
+   "name": "Bomar",
+   "tags": {
+    "name": "Bomar",
+    "shop": "watches",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "54",
+    "opening_hours": "10:00-22:00",
+    "phone": "+381 62 1044444",
+    "website": "https://www.bomar.rs"
+   }
+  },
+  {
+   "id": "node/11711424089",
+   "lat": 44.820268,
+   "lon": 20.465016,
+   "kind": "amenity/cafe",
+   "name": "Bon Vivant",
+   "tags": {
+    "name": "Bon Vivant",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12539484633",
+   "lat": 44.808243,
+   "lon": 20.463797,
+   "kind": "shop/clothes",
+   "name": "Bonatti",
+   "tags": {
+    "name": "Bonatti",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12731672234",
+   "lat": 44.809961,
+   "lon": 20.459401,
+   "kind": "shop/clothes",
+   "name": "Bonatti Outlet",
+   "tags": {
+    "name": "Bonatti Outlet",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/7432860386",
+   "lat": 44.811347,
+   "lon": 20.460946,
+   "kind": "tourism/hotel",
+   "name": "Bongo",
+   "tags": {
+    "name": "Bongo",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/12909853054",
+   "lat": 44.820511,
+   "lon": 20.469019,
+   "kind": "amenity/cafe",
+   "name": "Bonjour Motherf*ckrs",
+   "tags": {
+    "name": "Bonjour Motherf*ckrs",
+    "amenity": "cafe",
+    "addr:street": "Гундулићев венац",
+    "addr:housenumber": "34",
+    "opening_hours": "Tu-Sa 08:30-17:30; Sa-Su 09:00-18:00",
+    "website": "https://www.instagram.com/bonjourmotherfck.rs/"
+   }
+  },
+  {
+   "id": "node/13790289456",
+   "lat": 44.817961,
+   "lon": 20.454451,
+   "kind": "amenity/cafe",
+   "name": "Booka store",
+   "tags": {
+    "name": "Booka store",
+    "amenity": "cafe",
+    "addr:street": "Цара Лазара",
+    "addr:housenumber": "12",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 10:00-21:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/7648656119",
+   "lat": 44.821469,
+   "lon": 20.463229,
+   "kind": "shop/books",
+   "name": "Bookastore",
+   "tags": {
+    "name": "Bookastore",
+    "shop": "books",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "68",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/12821279255",
+   "lat": 44.81975,
+   "lon": 20.455197,
+   "kind": "tourism/hotel",
+   "name": "Booking Rooms",
+   "tags": {
+    "name": "Booking Rooms",
+    "tourism": "hotel",
+    "phone": "+38163293939",
+    "website": "https://bookingbelgrade.rs/sr/booking-rooms-sr/"
+   }
+  },
+  {
+   "id": "node/5911567917",
+   "lat": 44.825376,
+   "lon": 20.461579,
+   "kind": "shop/kiosk",
+   "name": "bosanac",
+   "tags": {
+    "name": "bosanac",
+    "shop": "kiosk",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/13620001072",
+   "lat": 44.812984,
+   "lon": 20.469973,
+   "kind": "shop/electronics",
+   "name": "Bosch",
+   "tags": {
+    "name": "Bosch",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/6786399386",
+   "lat": 44.808882,
+   "lon": 20.46111,
+   "kind": "shop/electronics",
+   "name": "Bosch",
+   "tags": {
+    "name": "Bosch",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/10759926871",
+   "lat": 44.820282,
+   "lon": 20.454105,
+   "kind": "shop/fashion_accessories",
+   "name": "Bottega",
+   "tags": {
+    "name": "Bottega",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/2484928892",
+   "lat": 44.816148,
+   "lon": 20.459842,
+   "kind": "amenity/restaurant",
+   "name": "Boutique 1",
+   "tags": {
+    "name": "Boutique 1",
+    "amenity": "restaurant",
+    "addr:street": "Трг републике",
+    "addr:housenumber": "3",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Th 08:00-01:00; Fr-Sa 08:00-02:00; Su 08:00-01:00",
+    "phone": "+381 11 2621373",
+    "website": "https://boutiquerestoran.com/sr/restoran-boutique-3"
+   }
+  },
+  {
+   "id": "node/4419404789",
+   "lat": 44.819453,
+   "lon": 20.454387,
+   "kind": "amenity/restaurant",
+   "name": "Boutique 2",
+   "tags": {
+    "name": "Boutique 2",
+    "amenity": "restaurant",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "52a",
+    "opening_hours": "Mo-Th 08:00-01:00; Fr-Sa 08:00-02:00; Su 08:00-01:00",
+    "phone": "+381 60 3130178",
+    "website": "https://boutiquerestoran.com/sr/restoran-boutique-3"
+   }
+  },
+  {
+   "id": "node/12466004904",
+   "lat": 44.816518,
+   "lon": 20.45932,
+   "kind": "tourism/hotel",
+   "name": "Boutique Hotel Museum",
+   "tags": {
+    "name": "Boutique Hotel Museum",
+    "tourism": "hotel",
+    "addr:street": "Чика Љубина",
+    "addr:housenumber": "3-5",
+    "phone": "+381 11 4022100",
+    "website": "https://www.hotelmuseum.rs/"
+   }
+  },
+  {
+   "id": "node/11546993352",
+   "lat": 44.818155,
+   "lon": 20.4543,
+   "kind": "shop/clothes",
+   "name": "Bpolar",
+   "tags": {
+    "name": "Bpolar",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13564226874",
+   "lat": 44.812599,
+   "lon": 20.464632,
+   "kind": "amenity/fast_food",
+   "name": "Breakfast",
+   "tags": {
+    "name": "Breakfast",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12956036579",
+   "lat": 44.812592,
+   "lon": 20.465958,
+   "kind": "amenity/cafe",
+   "name": "Brejk",
+   "tags": {
+    "name": "Brejk",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11898498570",
+   "lat": 44.813926,
+   "lon": 20.455446,
+   "kind": "amenity/bar",
+   "name": "Bridge Pub",
+   "tags": {
+    "name": "Bridge Pub",
+    "amenity": "bar",
+    "addr:street": "Југ Богданова",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/6887360591",
+   "lat": 44.814249,
+   "lon": 20.460131,
+   "kind": "office/association",
+   "name": "British Council",
+   "tags": {
+    "name": "British Council",
+    "office": "association",
+    "addr:street": "Теразије",
+    "addr:housenumber": "8/2",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "phone": "+381 11 3023 800",
+    "website": "https://www.britishcouncil.rs/"
+   }
+  },
+  {
+   "id": "node/6660271186",
+   "lat": 44.810368,
+   "lon": 20.459454,
+   "kind": "amenity/pub",
+   "name": "British Pub",
+   "tags": {
+    "name": "British Pub",
+    "amenity": "pub",
+    "opening_hours": "Mo-Th 08:00-24:00; Fr-Sa 08:00-01:00"
+   }
+  },
+  {
+   "id": "node/9091313729",
+   "lat": 44.813798,
+   "lon": 20.453799,
+   "kind": "amenity/fast_food",
+   "name": "Brix&Buns",
+   "tags": {
+    "name": "Brix&Buns",
+    "amenity": "fast_food",
+    "addr:street": "Гаврила Принципа",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Sa 09:00-23:00; Su 12:00-20:00",
+    "website": "https://linktr.ee/brixandbuns"
+   }
+  },
+  {
+   "id": "node/10128303317",
+   "lat": 44.816579,
+   "lon": 20.467087,
+   "kind": "amenity/pub",
+   "name": "Brod",
+   "tags": {
+    "name": "Brod",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13042640116",
+   "lat": 44.816549,
+   "lon": 20.454453,
+   "kind": "office/company",
+   "name": "Bruhl",
+   "tags": {
+    "name": "Bruhl",
+    "office": "company",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "19a"
+   }
+  },
+  {
+   "id": "node/13042640128",
+   "lat": 44.816553,
+   "lon": 20.454412,
+   "kind": "office/company",
+   "name": "BT Pergrotour",
+   "tags": {
+    "name": "BT Pergrotour",
+    "office": "company",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "19a",
+    "phone": "+381 11 2028090",
+    "website": "https://www.hrgworldwide.com/"
+   }
+  },
+  {
+   "id": "node/12075649899",
+   "lat": 44.811638,
+   "lon": 20.469301,
+   "kind": "shop/travel_agency",
+   "name": "BTA",
+   "tags": {
+    "name": "BTA",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/7198360985",
+   "lat": 44.8142,
+   "lon": 20.463703,
+   "kind": "amenity/ice_cream",
+   "name": "Bubamara Gelato",
+   "tags": {
+    "name": "Bubamara Gelato",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Sa 12:00-20:00; Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/9754189418",
+   "lat": 44.816743,
+   "lon": 20.458766,
+   "kind": "shop/beverages",
+   "name": "Bubble tea store",
+   "tags": {
+    "name": "Bubble tea store",
+    "shop": "beverages"
+   }
+  },
+  {
+   "id": "node/11080839946",
+   "lat": 44.817408,
+   "lon": 20.458009,
+   "kind": "amenity/cafe",
+   "name": "Bubblin",
+   "tags": {
+    "name": "Bubblin",
+    "amenity": "cafe",
+    "addr:street": "Змај Јовина",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/12647109191",
+   "lat": 44.819057,
+   "lon": 20.455072,
+   "kind": "amenity/cafe",
+   "name": "Bukmarker",
+   "tags": {
+    "name": "Bukmarker",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3190327731",
+   "lat": 44.815089,
+   "lon": 20.469419,
+   "kind": "amenity/fast_food",
+   "name": "Bullger bar",
+   "tags": {
+    "name": "Bullger bar",
+    "amenity": "fast_food",
+    "addr:street": "Хиландарска",
+    "addr:housenumber": "32"
+   }
+  },
+  {
+   "id": "node/13233339185",
+   "lat": 44.821254,
+   "lon": 20.46575,
+   "kind": "amenity/cafe",
+   "name": "Bunny Cafe",
+   "tags": {
+    "name": "Bunny Cafe",
+    "amenity": "cafe",
+    "addr:street": "Скендербегова",
+    "addr:housenumber": "53b",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Fr 14:00-21:30; Sa-Su 10:00-21:30"
+   }
+  },
+  {
+   "id": "node/10151424610",
+   "lat": 44.81491,
+   "lon": 20.464242,
+   "kind": "amenity/cafe",
+   "name": "Bura analog bar",
+   "tags": {
+    "name": "Bura analog bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12691405214",
+   "lat": 44.812702,
+   "lon": 20.46969,
+   "kind": "amenity/bar",
+   "name": "Buratina",
+   "tags": {
+    "name": "Buratina",
+    "amenity": "bar",
+    "opening_hours": "Mo-Th,Su 17:00-24:00; Fr-Sa 17:00-01:00"
+   }
+  },
+  {
+   "id": "node/9091313730",
+   "lat": 44.817973,
+   "lon": 20.452975,
+   "kind": "amenity/fast_food",
+   "name": "Burger House Bros.",
+   "tags": {
+    "name": "Burger House Bros.",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th,Su 08:30-23:00; Fr-Sa 09:30-24:00"
+   }
+  },
+  {
+   "id": "node/7096033050",
+   "lat": 44.814983,
+   "lon": 20.463758,
+   "kind": "amenity/restaurant",
+   "name": "Burgos",
+   "tags": {
+    "name": "Burgos",
+    "amenity": "restaurant",
+    "website": "https://burgos.rs/"
+   }
+  },
+  {
+   "id": "node/4733336323",
+   "lat": 44.813136,
+   "lon": 20.46135,
+   "kind": "amenity/fast_food",
+   "name": "Burrito Madre",
+   "tags": {
+    "name": "Burrito Madre",
+    "amenity": "fast_food",
+    "addr:street": "Теразије",
+    "addr:housenumber": "27",
+    "opening_hours": "Mo-Su 09:00-01:00",
+    "website": "https://www.burritomadre.com/"
+   }
+  },
+  {
+   "id": "node/1618015900",
+   "lat": 44.813777,
+   "lon": 20.457042,
+   "kind": "shop/florist",
+   "name": "Butik Cveća",
+   "tags": {
+    "name": "Butik Cveća",
+    "shop": "florist",
+    "opening_hours": "Mo-Su 07:00-21:00"
+   }
+  },
+  {
+   "id": "node/12234721998",
+   "lat": 44.816487,
+   "lon": 20.458287,
+   "kind": "shop/shoes",
+   "name": "Buzz",
+   "tags": {
+    "name": "Buzz",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/13990650501",
+   "lat": 44.808625,
+   "lon": 20.450657,
+   "kind": "tourism/hotel",
+   "name": "BW Terra Exclusive",
+   "tags": {
+    "name": "BW Terra Exclusive",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4419386790",
+   "lat": 44.819219,
+   "lon": 20.454187,
+   "kind": "amenity/cafe",
+   "name": "Cafe & Factory",
+   "tags": {
+    "name": "Cafe & Factory",
+    "amenity": "cafe",
+    "addr:street": "Краља Петра",
+    "addr:housenumber": "23",
+    "opening_hours": "08:00-00:00",
+    "phone": "065/3675650"
+   }
+  },
+  {
+   "id": "node/13358364533",
+   "lat": 44.828309,
+   "lon": 20.454713,
+   "kind": "amenity/cafe",
+   "name": "Cafe 9 3/4",
+   "tags": {
+    "name": "Cafe 9 3/4",
+    "amenity": "cafe",
+    "addr:street": "Дунавска",
+    "addr:housenumber": "2a"
+   }
+  },
+  {
+   "id": "node/11804311761",
+   "lat": 44.81523,
+   "lon": 20.466947,
+   "kind": "amenity/cafe",
+   "name": "Café Bar Cliché",
+   "tags": {
+    "name": "Café Bar Cliché",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/4491639283",
+   "lat": 44.820261,
+   "lon": 20.465395,
+   "kind": "amenity/cafe",
+   "name": "Cafe Black Coffee 2019",
+   "tags": {
+    "name": "Cafe Black Coffee 2019",
+    "amenity": "cafe",
+    "addr:street": "Цара Душана",
+    "addr:housenumber": "84",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/5219767333",
+   "lat": 44.81825,
+   "lon": 20.466828,
+   "kind": "shop/coffee",
+   "name": "Cafe&Factory",
+   "tags": {
+    "name": "Cafe&Factory",
+    "shop": "coffee"
+   }
+  },
+  {
+   "id": "node/6670231185",
+   "lat": 44.8137,
+   "lon": 20.456612,
+   "kind": "amenity/cafe",
+   "name": "Caffe Orlean",
+   "tags": {
+    "name": "Caffe Orlean",
+    "amenity": "cafe",
+    "addr:street": "Зелени венац",
+    "addr:housenumber": "21"
+   }
+  },
+  {
+   "id": "node/12617593321",
+   "lat": 44.823598,
+   "lon": 20.457516,
+   "kind": "amenity/cafe",
+   "name": "Caffe Penzija Dorcol",
+   "tags": {
+    "name": "Caffe Penzija Dorcol",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/394693409",
+   "lat": 44.815873,
+   "lon": 20.450758,
+   "kind": "tourism/hotel",
+   "name": "Calisi",
+   "tags": {
+    "name": "Calisi",
+    "tourism": "hotel",
+    "addr:street": "Карађорђева",
+    "addr:housenumber": "35"
+   }
+  },
+  {
+   "id": "node/14447516123",
+   "lat": 44.813527,
+   "lon": 20.458396,
+   "kind": "shop/craft",
+   "name": "Calligraphy center",
+   "tags": {
+    "name": "Calligraphy center",
+    "shop": "craft"
+   }
+  },
+  {
+   "id": "node/7228541928",
+   "lat": 44.817374,
+   "lon": 20.4576,
+   "kind": "shop/clothes",
+   "name": "Calliope",
+   "tags": {
+    "name": "Calliope",
+    "shop": "clothes",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "28",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/12163411579",
+   "lat": 44.819972,
+   "lon": 20.454205,
+   "kind": "shop/clothes",
+   "name": "Calvin Klein",
+   "tags": {
+    "name": "Calvin Klein",
+    "shop": "clothes",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "54"
+   }
+  },
+  {
+   "id": "node/1990531916",
+   "lat": 44.827435,
+   "lon": 20.461381,
+   "kind": "shop/hairdresser",
+   "name": "Capelli",
+   "tags": {
+    "name": "Capelli",
+    "shop": "hairdresser",
+    "addr:street": "Мике Аласа",
+    "addr:housenumber": "24",
+    "addr:postcode": "11158",
+    "addr:city": "Београд"
+   }
+  },
+  {
+   "id": "node/9685580931",
+   "lat": 44.822413,
+   "lon": 20.462231,
+   "kind": "amenity/restaurant",
+   "name": "Car",
+   "tags": {
+    "name": "Car",
+    "amenity": "restaurant",
+    "addr:street": "Капетан Мишина",
+    "addr:housenumber": "25",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Sa 09:00-24:00, Su 12:00-24:00"
+   }
+  },
+  {
+   "id": "way/394614241",
+   "lat": 44.812967,
+   "lon": 20.453282,
+   "kind": "amenity/car_wash",
+   "name": "Car Clean BW",
+   "tags": {
+    "name": "Car Clean BW",
+    "amenity": "car_wash",
+    "addr:street": "Карађорђева",
+    "addr:housenumber": "63",
+    "opening_hours": "24/7",
+    "phone": "+381 64 3366663",
+    "website": "https://carcleanbw.com"
+   }
+  },
+  {
+   "id": "node/12710889927",
+   "lat": 44.822548,
+   "lon": 20.450833,
+   "kind": "tourism/information",
+   "name": "Carnotaurus",
+   "tags": {
+    "name": "Carnotaurus",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/12710889947",
+   "lat": 44.822057,
+   "lon": 20.451007,
+   "kind": "tourism/artwork",
+   "name": "Carnotaurus",
+   "tags": {
+    "name": "Carnotaurus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2659639977",
+   "lat": 44.82279,
+   "lon": 20.468454,
+   "kind": "shop/carpet",
+   "name": "Carpetland",
+   "tags": {
+    "name": "Carpetland",
+    "shop": "carpet",
+    "phone": "+381 11 785 28 28",
+    "website": "www.carpetland.rs"
+   }
+  },
+  {
+   "id": "node/10759926859",
+   "lat": 44.820244,
+   "lon": 20.453867,
+   "kind": "shop/bag",
+   "name": "Carpisa",
+   "tags": {
+    "name": "Carpisa",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/6836124886",
+   "lat": 44.813608,
+   "lon": 20.461128,
+   "kind": "amenity/restaurant",
+   "name": "Caruso",
+   "tags": {
+    "name": "Caruso",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4365488595",
+   "lat": 44.820083,
+   "lon": 20.462101,
+   "kind": "amenity/restaurant",
+   "name": "Casa Nova",
+   "tags": {
+    "name": "Casa Nova",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/6838849085",
+   "lat": 44.816751,
+   "lon": 20.453415,
+   "kind": "shop/travel_agency",
+   "name": "Casa Travel",
+   "tags": {
+    "name": "Casa Travel",
+    "shop": "travel_agency",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/7212713785",
+   "lat": 44.819405,
+   "lon": 20.467153,
+   "kind": "shop/bakery",
+   "name": "Casablanca",
+   "tags": {
+    "name": "Casablanca",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/12075649898",
+   "lat": 44.811593,
+   "lon": 20.469251,
+   "kind": "shop/optician",
+   "name": "Castelli",
+   "tags": {
+    "name": "Castelli",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/9091313623",
+   "lat": 44.813904,
+   "lon": 20.454094,
+   "kind": "shop/supermarket",
+   "name": "Ceger",
+   "tags": {
+    "name": "Ceger",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 06:30-22:30; Su 07:00-22:30"
+   }
+  },
+  {
+   "id": "node/12362315364",
+   "lat": 44.816818,
+   "lon": 20.457286,
+   "kind": "amenity/fast_food",
+   "name": "Češnili",
+   "tags": {
+    "name": "Češnili",
+    "amenity": "fast_food",
+    "addr:street": "Змај Јовина",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Sa 11:00-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/8086278652",
+   "lat": 44.818919,
+   "lon": 20.466201,
+   "kind": "shop/books",
+   "name": "CET",
+   "tags": {
+    "name": "CET",
+    "shop": "books",
+    "addr:street": "Скадарска",
+    "addr:housenumber": "45",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "phone": "+381 11 3243043",
+    "website": "https://cet.rs/"
+   }
+  },
+  {
+   "id": "node/8777074050",
+   "lat": 44.811505,
+   "lon": 20.461602,
+   "kind": "amenity/cafe",
+   "name": "Četiri",
+   "tags": {
+    "name": "Četiri",
+    "amenity": "cafe",
+    "addr:street": "Теразије",
+    "addr:housenumber": "36",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 07:30-22:00"
+   }
+  },
+  {
+   "id": "node/14425176103",
+   "lat": 44.817072,
+   "lon": 20.455955,
+   "kind": "amenity/fast_food",
+   "name": "Cevabdzinica Cica",
+   "tags": {
+    "name": "Cevabdzinica Cica",
+    "amenity": "fast_food",
+    "addr:housenumber": "11/4",
+    "phone": "+381 (0) 63 13 11 000",
+    "website": "www.cevabdzinicacica.rs"
+   }
+  },
+  {
+   "id": "node/13455620503",
+   "lat": 44.826194,
+   "lon": 20.45897,
+   "kind": "amenity/cafe",
+   "name": "Chaj Chel",
+   "tags": {
+    "name": "Chaj Chel",
+    "amenity": "cafe",
+    "addr:street": "Деспота Ђурђа",
+    "addr:housenumber": "5",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 13:00-23:00",
+    "website": "https://chaj-chel.com/"
+   }
+  },
+  {
+   "id": "node/12529884438",
+   "lat": 44.814804,
+   "lon": 20.465425,
+   "kind": "amenity/restaurant",
+   "name": "Chang Mao",
+   "tags": {
+    "name": "Chang Mao",
+    "amenity": "restaurant",
+    "addr:street": "Кондина",
+    "addr:housenumber": "24",
+    "opening_hours": "09:00-22:00"
+   }
+  },
+  {
+   "id": "node/5003972523",
+   "lat": 44.82561,
+   "lon": 20.461446,
+   "kind": "amenity/fast_food",
+   "name": "Chick n' Bun x Bao Fusion",
+   "tags": {
+    "name": "Chick n' Bun x Bao Fusion",
+    "amenity": "fast_food",
+    "addr:street": "Дубровачка",
+    "addr:housenumber": "17",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "Mo-Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/12163411591",
+   "lat": 44.819316,
+   "lon": 20.454214,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Box",
+   "tags": {
+    "name": "Chicken Box",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13042640124",
+   "lat": 44.816524,
+   "lon": 20.454464,
+   "kind": "office/company",
+   "name": "China Southern Airlines",
+   "tags": {
+    "name": "China Southern Airlines",
+    "office": "company",
+    "addr:street": "Топличин венац",
+    "addr:housenumber": "19a",
+    "website": "https://www.csair.com"
+   }
+  },
+  {
+   "id": "node/6670231987",
+   "lat": 44.815335,
+   "lon": 20.458913,
+   "kind": "amenity/cafe",
+   "name": "Choco Cafe",
+   "tags": {
+    "name": "Choco Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12616151188",
+   "lat": 44.818616,
+   "lon": 20.45472,
+   "kind": "amenity/cafe",
+   "name": "Christmas Corner",
+   "tags": {
+    "name": "Christmas Corner",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/8280995150",
+   "lat": 44.816175,
+   "lon": 20.462139,
+   "kind": "amenity/restaurant",
+   "name": "Chuan Chuan Xiang",
+   "tags": {
+    "name": "Chuan Chuan Xiang",
+    "amenity": "restaurant",
+    "addr:street": "Браће Југовића",
+    "addr:housenumber": "16",
+    "addr:postcode": "11000",
+    "addr:city": "Београд",
+    "opening_hours": "12:00-22:00",
+    "phone": "+381 61 1021982"
+   }
+  },
+  {
+   "id": "node/12192370616",
+   "lat": 44.82079,
+   "lon": 20.456164,
+   "kind": "amenity/restaurant",
+   "name": "Ciao… Andiamo",
+   "tags": {
+    "name": "Ciao… Andiamo",
+    "amenity": "restaurant",
+    "addr:street": "Краља Петра",
+    "addr:housenumber": "55",
+    "opening_hours": "08:00-23:00"
+   }
+  },
+  {
+   "id": "node/8914124726",
+   "lat": 44.816442,
+   "lon": 20.458729,
+   "kind": "shop/shoes",
+   "name": "Ciciban",
+   "tags": {
+    "name": "Ciciban",
+    "shop": "shoes",
+    "addr:street": "Кнеза Михаила",
+    "addr:housenumber": "18",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 10:00-16:00"
+   }
+  }
+ ]
+}

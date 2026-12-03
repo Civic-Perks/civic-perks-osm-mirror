@@ -1,0 +1,4408 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "zurich",
+ "point": {
+  "lat": 47.37444,
+  "lon": 8.54111
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:15:20.142Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:14:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/14311968419",
+   "lat": 47.371111,
+   "lon": 8.533383,
+   "kind": "tourism/information",
+   "name": "\"Witwen-Macherin\"",
+   "tags": {
+    "name": "\"Witwen-Macherin\"",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/5777113927",
+   "lat": 47.373121,
+   "lon": 8.533383,
+   "kind": "tourism/artwork",
+   "name": "\"Zwei Mädchen\" Brunnen mit Steinplastik",
+   "tags": {
+    "name": "\"Zwei Mädchen\" Brunnen mit Steinplastik",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/922501905",
+   "lat": 47.375032,
+   "lon": 8.538681,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "77",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 10:00-19:00; PH off",
+    "website": "https://www.stories.com/de_ch/"
+   }
+  },
+  {
+   "id": "node/4992787036",
+   "lat": 47.369129,
+   "lon": 8.544106,
+   "kind": "shop/clothes",
+   "name": "©ph",
+   "tags": {
+    "name": "©ph",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00; PH off",
+    "website": "https://c-p-h.ch"
+   }
+  },
+  {
+   "id": "node/639048686",
+   "lat": 47.373723,
+   "lon": 8.543038,
+   "kind": "amenity/bar",
+   "name": "01bar",
+   "tags": {
+    "name": "01bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/317769155",
+   "lat": 47.37453,
+   "lon": 8.543925,
+   "kind": "amenity/restaurant",
+   "name": "10' dieci",
+   "tags": {
+    "name": "10' dieci",
+    "amenity": "restaurant",
+    "addr:street": "Niederdorfstrasse",
+    "addr:housenumber": "40",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Nov-Mar Mo-Sa 11:30-22:00; Apr-Oct Su-Th 11:00-23:00; Apr-Oct Fr-Sa 11:00-24:00",
+    "phone": "+41 43 268 53 02",
+    "website": "https://dieci.ch/de/gelateria-zuerich-niederdorf"
+   }
+  },
+  {
+   "id": "node/273369771",
+   "lat": 47.372858,
+   "lon": 8.543824,
+   "kind": "amenity/fast_food",
+   "name": "1001",
+   "tags": {
+    "name": "1001",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th 10:30-04:00, Fr,Sa 10:30-05:00"
+   }
+  },
+  {
+   "id": "node/370835686",
+   "lat": 47.375324,
+   "lon": 8.543822,
+   "kind": "amenity/fast_food",
+   "name": "1001 Take Away",
+   "tags": {
+    "name": "1001 Take Away",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7091058320",
+   "lat": 47.372813,
+   "lon": 8.534848,
+   "kind": "shop/sports",
+   "name": "11Teamsports",
+   "tags": {
+    "name": "11Teamsports",
+    "shop": "sports",
+    "addr:street": "Löwenstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 09:00-17:00",
+    "website": "https://www.11teamsports.com/ch-de/"
+   }
+  },
+  {
+   "id": "node/9201917991",
+   "lat": 47.366384,
+   "lon": 8.538357,
+   "kind": "amenity/restaurant",
+   "name": "1Komma7",
+   "tags": {
+    "name": "1Komma7",
+    "amenity": "restaurant",
+    "addr:street": "Claridenstrasse",
+    "addr:housenumber": "14",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Tu 11:00-23:00; We-Fr 11:00-00:00",
+    "phone": "+41 44 208 24 04",
+    "website": "https://1komma7.ch"
+   }
+  },
+  {
+   "id": "node/317023457",
+   "lat": 47.36983,
+   "lon": 8.533639,
+   "kind": "amenity/pub",
+   "name": "2. Akt",
+   "tags": {
+    "name": "2. Akt",
+    "amenity": "pub",
+    "addr:street": "Selnaustrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 11:00-14:00, Tu-Th 17:00-23:00, Fr 17:00-02:00, Sa 15:00-02:00",
+    "phone": "+41 44 201 65 64",
+    "website": "https://2akt.ch/"
+   }
+  },
+  {
+   "id": "node/6137021342",
+   "lat": 47.380443,
+   "lon": 8.528709,
+   "kind": "tourism/hotel",
+   "name": "25hours Hotel Zürich Langstrasse",
+   "tags": {
+    "name": "25hours Hotel Zürich Langstrasse",
+    "tourism": "hotel",
+    "contact:website": "https://www.25hours-hotels.com/hotels/zuerich/langstrasse"
+   }
+  },
+  {
+   "id": "node/9155726060",
+   "lat": 47.377245,
+   "lon": 8.53298,
+   "kind": "shop/outdoor",
+   "name": "2nd Peak",
+   "tags": {
+    "name": "2nd Peak",
+    "shop": "outdoor",
+    "addr:street": "Freischützgasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-17:00",
+    "phone": "+41 43 243 31 39",
+    "website": "https://2ndpeak.ch/"
+   }
+  },
+  {
+   "id": "node/4954892644",
+   "lat": 47.372671,
+   "lon": 8.525521,
+   "kind": "shop/furniture",
+   "name": "2punkt2",
+   "tags": {
+    "name": "2punkt2",
+    "shop": "furniture",
+    "addr:street": "Zweierstrasse",
+    "addr:housenumber": "35",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo,Su off; Tu 11:30-18:00; We-Fr 11:30-19:00; Sa 11:00-17:00 || \"oder nach Vereinbarung\"",
+    "website": "https://www.2punkt2.ch/"
+   }
+  },
+  {
+   "id": "node/10967671101",
+   "lat": 47.366141,
+   "lon": 8.548419,
+   "kind": "amenity/doctors",
+   "name": "360° Kinderwunsch Zentrum Zürich",
+   "tags": {
+    "name": "360° Kinderwunsch Zentrum Zürich",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/370835059",
+   "lat": 47.375494,
+   "lon": 8.544079,
+   "kind": "amenity/pub",
+   "name": "5. Akt",
+   "tags": {
+    "name": "5. Akt",
+    "amenity": "pub",
+    "addr:street": "Niederdorfstrasse",
+    "addr:housenumber": "64",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Th 16:00-24:00; Fr-Sa 16:00-02:00",
+    "phone": "+41 44 251 41 33",
+    "website": "http://www.akt-niederdorf.ch/"
+   }
+  },
+  {
+   "id": "node/475991816",
+   "lat": 47.37617,
+   "lon": 8.533862,
+   "kind": "amenity/restaurant",
+   "name": "60 Seconds to Napoli",
+   "tags": {
+    "name": "60 Seconds to Napoli",
+    "amenity": "restaurant",
+    "addr:street": "Kasernenstrasse",
+    "addr:housenumber": "77a",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Su 11:30-24:00",
+    "website": "https://60secondstonapoli.de/standort/zuerich/"
+   }
+  },
+  {
+   "id": "node/9082174372",
+   "lat": 47.375275,
+   "lon": 8.543961,
+   "kind": "shop/convenience",
+   "name": "7 Day Shop",
+   "tags": {
+    "name": "7 Day Shop",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 08:00-00:00"
+   }
+  },
+  {
+   "id": "node/370839762",
+   "lat": 47.373314,
+   "lon": 8.54364,
+   "kind": "shop/convenience",
+   "name": "7 Day-Shop",
+   "tags": {
+    "name": "7 Day-Shop",
+    "shop": "convenience",
+    "addr:street": "Niederdorfstrasse",
+    "addr:housenumber": "11",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Su-Th 08:00-23:00; Fr,Sa 08:00-24:00"
+   }
+  },
+  {
+   "id": "node/633678264",
+   "lat": 47.370942,
+   "lon": 8.543194,
+   "kind": "shop/convenience",
+   "name": "7dayshop",
+   "tags": {
+    "name": "7dayshop",
+    "shop": "convenience",
+    "addr:street": "Rüdenplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.7dayshop.ch"
+   }
+  },
+  {
+   "id": "node/13324644376",
+   "lat": 47.375257,
+   "lon": 8.536187,
+   "kind": "shop/mobile_phone",
+   "name": "9 Phones",
+   "tags": {
+    "name": "9 Phones",
+    "shop": "mobile_phone",
+    "addr:street": "Migros City, 1. OG, Löwenstrasse",
+    "addr:housenumber": "31-35",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "phone": "+41 77 977 19 77",
+    "website": "https://9phones.ch"
+   }
+  },
+  {
+   "id": "node/5892967509",
+   "lat": 47.36988,
+   "lon": 8.533544,
+   "kind": "shop/beauty",
+   "name": "à la beauté",
+   "tags": {
+    "name": "à la beauté",
+    "shop": "beauty",
+    "website": "https://www.alabeaute.ch"
+   }
+  },
+  {
+   "id": "node/12133693602",
+   "lat": 47.377503,
+   "lon": 8.525862,
+   "kind": "amenity/bureau_de_change",
+   "name": "A&G Service",
+   "tags": {
+    "name": "A&G Service",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/334300587",
+   "lat": 47.377367,
+   "lon": 8.526169,
+   "kind": "amenity/restaurant",
+   "name": "Aargauerhof",
+   "tags": {
+    "name": "Aargauerhof",
+    "amenity": "restaurant",
+    "addr:street": "Hohlstrasse",
+    "addr:housenumber": "43",
+    "opening_hours": "Mo,We-Th,Sa 11:00-23:00; Tu,Fr 10:00-23:00; Su 16:00-22:00",
+    "phone": "+41 44 242 46 16",
+    "website": "https://restaurant-aargauerhof.ch/"
+   }
+  },
+  {
+   "id": "node/8194922103",
+   "lat": 47.378926,
+   "lon": 8.531786,
+   "kind": "shop/clothes",
+   "name": "Abito Allora",
+   "tags": {
+    "name": "Abito Allora",
+    "shop": "clothes",
+    "addr:street": "Europaallee",
+    "addr:housenumber": "43",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/12188663441",
+   "lat": 47.369344,
+   "lon": 8.54159,
+   "kind": "amenity/letter_box",
+   "name": "Abstimmungs-Briefkasten",
+   "tags": {
+    "name": "Abstimmungs-Briefkasten",
+    "amenity": "letter_box"
+   }
+  },
+  {
+   "id": "node/3395770455",
+   "lat": 47.369589,
+   "lon": 8.541546,
+   "kind": "amenity/fountain",
+   "name": "Abteibrunnen",
+   "tags": {
+    "name": "Abteibrunnen",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/364545032",
+   "lat": 47.382988,
+   "lon": 8.536734,
+   "kind": "amenity/college",
+   "name": "ABZ - Allgemeine Berufsschule Zürich",
+   "tags": {
+    "name": "ABZ - Allgemeine Berufsschule Zürich",
+    "amenity": "college",
+    "contact:phone": "+41 44 446 9 446",
+    "contact:website": "https://www.a-b-z.ch/"
+   }
+  },
+  {
+   "id": "node/9679343559",
+   "lat": 47.376576,
+   "lon": 8.534335,
+   "kind": "amenity/school",
+   "name": "Academia International School Zürich",
+   "tags": {
+    "name": "Academia International School Zürich",
+    "amenity": "school",
+    "contact:phone": "+41 58 440 91 00",
+    "contact:website": "https://academia-international.ch/de/campus-zuerich/"
+   }
+  },
+  {
+   "id": "node/8295190720",
+   "lat": 47.373936,
+   "lon": 8.535018,
+   "kind": "amenity/school",
+   "name": "Academic Gateway",
+   "tags": {
+    "name": "Academic Gateway",
+    "amenity": "school",
+    "addr:street": "Löwenstrasse",
+    "addr:housenumber": "17",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://academic-gateway.ch/"
+   }
+  },
+  {
+   "id": "node/9713031040",
+   "lat": 47.376601,
+   "lon": 8.533857,
+   "kind": "amenity/college",
+   "name": "Academy for Marketing and Communication",
+   "tags": {
+    "name": "Academy for Marketing and Communication",
+    "amenity": "college",
+    "contact:phone": "+41 58 123 06 30",
+    "contact:website": "https://www.sawi.com/deutschschweiz/sawi-academy-marketing-communication"
+   }
+  },
+  {
+   "id": "node/12071282142",
+   "lat": 47.373069,
+   "lon": 8.543861,
+   "kind": "amenity/cinema",
+   "name": "Academy, Zürich",
+   "tags": {
+    "name": "Academy, Zürich",
+    "amenity": "cinema",
+    "website": "https://www.cineman.ch/kinoprogramm/theatre/academy-zurich/348/"
+   }
+  },
+  {
+   "id": "node/914703086",
+   "lat": 47.375334,
+   "lon": 8.528657,
+   "kind": "amenity/restaurant",
+   "name": "Accademia del Gusto",
+   "tags": {
+    "name": "Accademia del Gusto",
+    "amenity": "restaurant",
+    "addr:street": "Rotwandstrasse",
+    "addr:housenumber": "48",
+    "opening_hours": "Mo-Fr 11:30-15:00,18:30-24:00; Sa 18:00-24:00",
+    "website": "https://www.accademiadelgusto.ch/"
+   }
+  },
+  {
+   "id": "node/2966300942",
+   "lat": 47.373127,
+   "lon": 8.536238,
+   "kind": "office/company",
+   "name": "Accenture",
+   "tags": {
+    "name": "Accenture",
+    "office": "company",
+    "addr:street": "Sihlstrasse",
+    "addr:housenumber": "34",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/4833061546",
+   "lat": 47.378788,
+   "lon": 8.538396,
+   "kind": "shop/clothes",
+   "name": "Accessorize",
+   "tags": {
+    "name": "Accessorize",
+    "shop": "clothes",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-20:00",
+    "website": "https://www.accessorize.com/"
+   }
+  },
+  {
+   "id": "node/370839943",
+   "lat": 47.373773,
+   "lon": 8.543778,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/656649674",
+   "lat": 47.377044,
+   "lon": 8.528778,
+   "kind": "amenity/restaurant",
+   "name": "Ach'i",
+   "tags": {
+    "name": "Ach'i",
+    "amenity": "restaurant",
+    "addr:street": "Brauerstrasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:00-14:30, 18:00-22:00; Sa 12:00-22:00; Su 17:00-22:00",
+    "phone": "+41 44 542 88 85",
+    "website": "https://www.achi.restaurant/"
+   }
+  },
+  {
+   "id": "node/10832154716",
+   "lat": 47.372523,
+   "lon": 8.545281,
+   "kind": "shop/clothes",
+   "name": "acood",
+   "tags": {
+    "name": "acood",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4424600896",
+   "lat": 47.377802,
+   "lon": 8.539717,
+   "kind": "amenity/fast_food",
+   "name": "Action Burger",
+   "tags": {
+    "name": "Action Burger",
+    "amenity": "fast_food",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Su-Th 09:00-22:00, Fr-Sa 09:00-00:30; PH 09:00-20:00",
+    "website": "https://actionburger.ch/"
+   }
+  },
+  {
+   "id": "node/4845833735",
+   "lat": 47.366744,
+   "lon": 8.546441,
+   "kind": "leisure/fitness_centre",
+   "name": "Activ Fitness",
+   "tags": {
+    "name": "Activ Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "Theaterstrasse",
+    "addr:housenumber": "12",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:30-22:00; Sa,Su,PH 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/4845833736",
+   "lat": 47.377675,
+   "lon": 8.544117,
+   "kind": "leisure/fitness_centre",
+   "name": "Activ Fitness",
+   "tags": {
+    "name": "Activ Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "Weinbergstrasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo, We, Fr 09:00-22:00; Tu, Th 06:30-22:00; Sa-Su 09:00-18:00",
+    "phone": "+41 44 261 04 14",
+    "website": "https://www.activfitness.ch/studios/activ-fitness-zuerich-central/"
+   }
+  },
+  {
+   "id": "node/4845833738",
+   "lat": 47.373223,
+   "lon": 8.530342,
+   "kind": "leisure/fitness_centre",
+   "name": "Activ Fitness",
+   "tags": {
+    "name": "Activ Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "Badenerstrasse",
+    "addr:housenumber": "9",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "We, Fr 09:00-22:00; Mo, Tu, Th 06:30-22:00; Sa-Su 09:00-18:00",
+    "phone": "+41 44 291 20 15",
+    "website": "https://www.activfitness.ch/Studio_Stauffacher.page"
+   }
+  },
+  {
+   "id": "node/7070435521",
+   "lat": 47.383198,
+   "lon": 8.548014,
+   "kind": "healthcare/alternative",
+   "name": "Acusana",
+   "tags": {
+    "name": "Acusana",
+    "healthcare": "alternative",
+    "addr:street": "Universitätstrasse",
+    "addr:housenumber": "89",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "phone": "+41 43 538 41 95",
+    "website": "https://www.acusana.ch"
+   }
+  },
+  {
+   "id": "node/10995816515",
+   "lat": 47.379273,
+   "lon": 8.54794,
+   "kind": "shop/copyshop",
+   "name": "Adag Print",
+   "tags": {
+    "name": "Adag Print",
+    "shop": "copyshop",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:00-18:00",
+    "website": "https://adagprint.ch"
+   }
+  },
+  {
+   "id": "node/357225677",
+   "lat": 47.372888,
+   "lon": 8.528045,
+   "kind": "amenity/fast_food",
+   "name": "Addis Ababa",
+   "tags": {
+    "name": "Addis Ababa",
+    "amenity": "fast_food",
+    "addr:street": "Strassburgstrasse",
+    "addr:housenumber": "17",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Su 11:00-23:00",
+    "website": "https://addisabebazurich.ch/"
+   }
+  },
+  {
+   "id": "node/4912995181",
+   "lat": 47.366411,
+   "lon": 8.546621,
+   "kind": "amenity/ice_cream",
+   "name": "Adea",
+   "tags": {
+    "name": "Adea",
+    "amenity": "ice_cream",
+    "addr:street": "Theaterstrasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 12:00-21:00"
+   }
+  },
+  {
+   "id": "node/3656630225",
+   "lat": 47.380032,
+   "lon": 8.543289,
+   "kind": "office/it",
+   "name": "Adfinis",
+   "tags": {
+    "name": "Adfinis",
+    "office": "it",
+    "addr:street": "Stampfenbachstrasse",
+    "addr:housenumber": "40",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa-Su off; PH off",
+    "contact:phone": "+41 43 5003890",
+    "website": "https://www.adfinis.com/"
+   }
+  },
+  {
+   "id": "node/4908992183",
+   "lat": 47.372393,
+   "lon": 8.544294,
+   "kind": "shop/tailor",
+   "name": "Adler Schneiderei & Stickerei",
+   "tags": {
+    "name": "Adler Schneiderei & Stickerei",
+    "shop": "tailor",
+    "website": "https://adlerschneiderei.ch"
+   }
+  },
+  {
+   "id": "node/11012233398",
+   "lat": 47.373454,
+   "lon": 8.539498,
+   "kind": "office/company",
+   "name": "adnexo GmbH",
+   "tags": {
+    "name": "adnexo GmbH",
+    "office": "company",
+    "phone": "+41 44 500 21 20",
+    "website": "https://adnexo.ch/"
+   }
+  },
+  {
+   "id": "node/2796347662",
+   "lat": 47.373466,
+   "lon": 8.525894,
+   "kind": "amenity/place_of_worship",
+   "name": "Adventgemeinde",
+   "tags": {
+    "name": "Adventgemeinde",
+    "amenity": "place_of_worship",
+    "addr:street": "Cramerstrasse",
+    "addr:housenumber": "11",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/6343148994",
+   "lat": 47.382807,
+   "lon": 8.543741,
+   "kind": "leisure/escape_game",
+   "name": "AdventureRooms",
+   "tags": {
+    "name": "AdventureRooms",
+    "leisure": "escape_game",
+    "addr:street": "Weinbergstrasse",
+    "addr:housenumber": "68",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "website": "https://zurich.adventurerooms.ch"
+   }
+  },
+  {
+   "id": "node/4749159173",
+   "lat": 47.378525,
+   "lon": 8.530273,
+   "kind": "office/lawyer",
+   "name": "advokatur kanonengasse",
+   "tags": {
+    "name": "advokatur kanonengasse",
+    "office": "lawyer",
+    "addr:street": "Militärstrasse",
+    "addr:housenumber": "76",
+    "addr:postcode": "8021",
+    "addr:city": "Zürich",
+    "phone": "+41 43 322 12 12",
+    "website": "https://www.kanonengasse.ch/"
+   }
+  },
+  {
+   "id": "node/9702279075",
+   "lat": 47.3805,
+   "lon": 8.543301,
+   "kind": "amenity/college",
+   "name": "aeB Akademie für Erwachsenenbildung",
+   "tags": {
+    "name": "aeB Akademie für Erwachsenenbildung",
+    "amenity": "college",
+    "contact:phone": "+41 44 361 34 34",
+    "contact:website": "https://www.aeb.ch/"
+   }
+  },
+  {
+   "id": "node/11187589658",
+   "lat": 47.372537,
+   "lon": 8.546693,
+   "kind": "office/architect",
+   "name": "Aeberli Architekten",
+   "tags": {
+    "name": "Aeberli Architekten",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/11216071006",
+   "lat": 47.376671,
+   "lon": 8.526051,
+   "kind": "shop/clothes",
+   "name": "Aelita",
+   "tags": {
+    "name": "Aelita",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/955271658",
+   "lat": 47.371387,
+   "lon": 8.543551,
+   "kind": "amenity/bar",
+   "name": "Aelpli Bar",
+   "tags": {
+    "name": "Aelpli Bar",
+    "amenity": "bar",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/270800609",
+   "lat": 47.36834,
+   "lon": 8.545898,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Oberdorfstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; PH closed",
+    "website": "https://www.aesop.com/ch/de/"
+   }
+  },
+  {
+   "id": "node/4908912453",
+   "lat": 47.370596,
+   "lon": 8.538251,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Bärengasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-19:00,Sa 10:00-18:00;PH off",
+    "website": "https://www.aesop.com/ch/de/"
+   }
+  },
+  {
+   "id": "node/270798749",
+   "lat": 47.369792,
+   "lon": 8.552981,
+   "kind": "amenity/restaurant",
+   "name": "Afghan Anar",
+   "tags": {
+    "name": "Afghan Anar",
+    "amenity": "restaurant",
+    "addr:street": "Hottingerstrasse",
+    "addr:housenumber": "27",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:30-14:00,18:00-22:00; Sa 18:00-22:00",
+    "phone": "+41 44 324 71 78",
+    "website": "https://www.afghananar.ch/"
+   }
+  },
+  {
+   "id": "node/3357441576",
+   "lat": 47.381623,
+   "lon": 8.54215,
+   "kind": "amenity/restaurant",
+   "name": "African Queen",
+   "tags": {
+    "name": "African Queen",
+    "amenity": "restaurant",
+    "addr:street": "Stampfenbachstrasse",
+    "addr:housenumber": "70",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Sa 18:00-23:00",
+    "contact:phone": "+41 43 255 01 03",
+    "contact:website": "http://www.african-queen.ch/"
+   }
+  },
+  {
+   "id": "node/5893045400",
+   "lat": 47.371614,
+   "lon": 8.540537,
+   "kind": "shop/clothes",
+   "name": "Afrod'or",
+   "tags": {
+    "name": "Afrod'or",
+    "shop": "clothes",
+    "opening_hours": "Tu-Fr 11:00-18:00; Sa 11:00-16:00; PH closed",
+    "website": "https://afrodor.com"
+   }
+  },
+  {
+   "id": "node/920508290",
+   "lat": 47.37658,
+   "lon": 8.528167,
+   "kind": "amenity/bar",
+   "name": "After Dark",
+   "tags": {
+    "name": "After Dark",
+    "amenity": "bar",
+    "addr:street": "Ankerstrasse",
+    "addr:housenumber": "119",
+    "opening_hours": "Mo-Th 16:30-24:00, Fr 16:30-03:00, Sa 18:00-03:00",
+    "website": "https://afterdark-bar.ch/"
+   }
+  },
+  {
+   "id": "node/4909012306",
+   "lat": 47.372545,
+   "lon": 8.545436,
+   "kind": "shop/clothes",
+   "name": "agathe.ch",
+   "tags": {
+    "name": "agathe.ch",
+    "shop": "clothes",
+    "opening_hours": "Mo-We,Su off; Th-Fr 10:00-18:00; Sa 10:00-16:00",
+    "website": "https://agathe.ch/"
+   }
+  },
+  {
+   "id": "node/4908912451",
+   "lat": 47.370511,
+   "lon": 8.538096,
+   "kind": "shop/clothes",
+   "name": "Agent Provocateur",
+   "tags": {
+    "name": "Agent Provocateur",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9702329021",
+   "lat": 47.371685,
+   "lon": 8.536403,
+   "kind": "amenity/college",
+   "name": "Agogis höhere Berufsbildung",
+   "tags": {
+    "name": "Agogis höhere Berufsbildung",
+    "amenity": "college",
+    "contact:phone": "+41 43 366 71 10",
+    "contact:website": "https://www.agogis.ch/"
+   }
+  },
+  {
+   "id": "node/8938913394",
+   "lat": 47.372374,
+   "lon": 8.541405,
+   "kind": "shop/jewelry",
+   "name": "Agua de Oro",
+   "tags": {
+    "name": "Agua de Oro",
+    "shop": "jewelry",
+    "addr:street": "Wohllebgasse",
+    "addr:housenumber": "7",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://aguadeoro.ch"
+   }
+  },
+  {
+   "id": "node/1442004393",
+   "lat": 47.37609,
+   "lon": 8.527852,
+   "kind": "amenity/restaurant",
+   "name": "Ah-Hua",
+   "tags": {
+    "name": "Ah-Hua",
+    "amenity": "restaurant",
+    "addr:street": "Ankerstrasse",
+    "addr:housenumber": "110",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 11:30-14:30,17:30-22:30; Sa,Su 12:00-22:30",
+    "phone": "+41 44 240 38 88",
+    "website": "https://www.ah-hua.ch/"
+   }
+  },
+  {
+   "id": "node/894788924",
+   "lat": 47.371959,
+   "lon": 8.544994,
+   "kind": "shop/gift",
+   "name": "AHA",
+   "tags": {
+    "name": "AHA",
+    "shop": "gift",
+    "opening_hours": "Sa 14:00-16:00; We-Fr 14:00-18:00",
+    "phone": "+41 76 320 33 57",
+    "website": "https://www.aha-zurich.ch/"
+   }
+  },
+  {
+   "id": "node/4869996386",
+   "lat": 47.372174,
+   "lon": 8.539139,
+   "kind": "shop/travel_agency",
+   "name": "airtours Travel Boutique",
+   "tags": {
+    "name": "airtours Travel Boutique",
+    "shop": "travel_agency",
+    "addr:street": "Augustinergasse",
+    "addr:housenumber": "17",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-18:30",
+    "website": "https://www.airtours.ch/"
+   }
+  },
+  {
+   "id": "node/10598731804",
+   "lat": 47.37633,
+   "lon": 8.545242,
+   "kind": "amenity/community_centre",
+   "name": "Akademikerhaus (AKI)",
+   "tags": {
+    "name": "Akademikerhaus (AKI)",
+    "amenity": "community_centre",
+    "opening_hours": "Mo-Sa 08:15-22:00"
+   }
+  },
+  {
+   "id": "node/11828698880",
+   "lat": 47.37386,
+   "lon": 8.527962,
+   "kind": "amenity/restaurant",
+   "name": "Akaraka",
+   "tags": {
+    "name": "Akaraka",
+    "amenity": "restaurant",
+    "addr:street": "St. Jakobstrasse",
+    "addr:housenumber": "7",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Sa 11:30-14:00, Mo-Sa 18:00-22:00; PH off",
+    "website": "https://www.lecuisine.ch/"
+   }
+  },
+  {
+   "id": "node/914812684",
+   "lat": 47.374689,
+   "lon": 8.529476,
+   "kind": "amenity/restaurant",
+   "name": "Akaraka",
+   "tags": {
+    "name": "Akaraka",
+    "amenity": "restaurant",
+    "addr:street": "Bäckerstrasse",
+    "addr:housenumber": "30",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:30-14:00,18:00-23:00; Sa 18:00-23:30",
+    "phone": "+41 79 500 9997",
+    "website": "https://www.akaraka.ch"
+   }
+  },
+  {
+   "id": "node/9650985706",
+   "lat": 47.376265,
+   "lon": 8.545214,
+   "kind": "amenity/food_sharing",
+   "name": "Aki - Hirschengraben",
+   "tags": {
+    "name": "Aki - Hirschengraben",
+    "amenity": "food_sharing",
+    "addr:street": "Hirschengraben",
+    "addr:housenumber": "86",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/3561463035",
+   "lat": 47.370758,
+   "lon": 8.541357,
+   "kind": "shop/clothes",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "clothes",
+    "website": "https://ch.akris.com/pages/zurich-boutique-akris"
+   }
+  },
+  {
+   "id": "node/1115159354",
+   "lat": 47.370951,
+   "lon": 8.539004,
+   "kind": "amenity/cafe",
+   "name": "Al Leone",
+   "tags": {
+    "name": "Al Leone",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10951893276",
+   "lat": 47.373512,
+   "lon": 8.544507,
+   "kind": "amenity/cafe",
+   "name": "Al Paso",
+   "tags": {
+    "name": "Al Paso",
+    "amenity": "cafe",
+    "addr:street": "Spitalgasse",
+    "addr:housenumber": "12",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:00-14:00",
+    "phone": "+41 44 252 33 44",
+    "website": "https://alpaso.ch/"
+   }
+  },
+  {
+   "id": "node/2888172595",
+   "lat": 47.381518,
+   "lon": 8.542222,
+   "kind": "amenity/fast_food",
+   "name": "Alba",
+   "tags": {
+    "name": "Alba",
+    "amenity": "fast_food",
+    "addr:street": "Stampfenbachstrasse",
+    "addr:housenumber": "68",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo off; Tu-Su 17:30-22:00",
+    "phone": "+41 79 758 50 50",
+    "website": "https://www.alba.pizza/"
+   }
+  },
+  {
+   "id": "node/4244051791",
+   "lat": 47.377306,
+   "lon": 8.538363,
+   "kind": "amenity/cafe",
+   "name": "Albanesi",
+   "tags": {
+    "name": "Albanesi",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Bahnhofplatz",
+    "addr:housenumber": "12",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-21:00; Su 09:30-20:00",
+    "phone": "+41 44 272 30 30",
+    "website": "https://www.albanesigroup.ch/"
+   }
+  },
+  {
+   "id": "node/271149179",
+   "lat": 47.36683,
+   "lon": 8.5481,
+   "kind": "shop/supermarket",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "shop": "supermarket",
+    "addr:street": "Stadelhoferstrasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 06:00-22:00; Su 08:00-22:00",
+    "website": "https://www.aldi-suisse.ch/"
+   }
+  },
+  {
+   "id": "node/4423175779",
+   "lat": 47.380918,
+   "lon": 8.533112,
+   "kind": "shop/supermarket",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "shop": "supermarket",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "58",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 07:30-21:00; PH off",
+    "website": "https://www.aldi-suisse.ch/"
+   }
+  },
+  {
+   "id": "node/9811125732",
+   "lat": 47.37005,
+   "lon": 8.533265,
+   "kind": "craft/tailor",
+   "name": "Aleksandra Baumann",
+   "tags": {
+    "name": "Aleksandra Baumann",
+    "craft": "tailor",
+    "opening_hours": "Mo,We-Th 11:00-19:00; Sa 11:00-16:00; PH off"
+   }
+  },
+  {
+   "id": "node/3561463033",
+   "lat": 47.370672,
+   "lon": 8.541306,
+   "kind": "shop/bag",
+   "name": "Alemi",
+   "tags": {
+    "name": "Alemi",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/4909109710",
+   "lat": 47.373769,
+   "lon": 8.546139,
+   "kind": "shop/beauty",
+   "name": "Alessandra Vacirca",
+   "tags": {
+    "name": "Alessandra Vacirca",
+    "shop": "beauty",
+    "website": "https://0432449412"
+   }
+  },
+  {
+   "id": "node/11363636518",
+   "lat": 47.370491,
+   "lon": 8.540162,
+   "kind": "shop/clothes",
+   "name": "Alexander Sachs",
+   "tags": {
+    "name": "Alexander Sachs",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+    "website": "https://www.alexander-sachs.com/"
+   }
+  },
+  {
+   "id": "node/656327571",
+   "lat": 47.374626,
+   "lon": 8.543916,
+   "kind": "amenity/bar",
+   "name": "Alexis Bar",
+   "tags": {
+    "name": "Alexis Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Th 11:00-24:00, Fr,Sa 11:00-02:00, Su 16:00-24:00"
+   }
+  },
+  {
+   "id": "node/4909023753",
+   "lat": 47.370352,
+   "lon": 8.536168,
+   "kind": "shop/clothes",
+   "name": "Alferano",
+   "tags": {
+    "name": "Alferano",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00,Sa 10:00-17:00;PH off",
+    "website": "https://alferano.com/"
+   }
+  },
+  {
+   "id": "node/4988194797",
+   "lat": 47.377121,
+   "lon": 8.539961,
+   "kind": "amenity/fountain",
+   "name": "Alfred-Escher-Brunnen",
+   "tags": {
+    "name": "Alfred-Escher-Brunnen",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/3646147294",
+   "lat": 47.376373,
+   "lon": 8.537337,
+   "kind": "office/educational_institution",
+   "name": "Allegra",
+   "tags": {
+    "name": "Allegra",
+    "office": "educational_institution",
+    "website": "https://academia-languages.ch/zuerich/"
+   }
+  },
+  {
+   "id": "node/14019839153",
+   "lat": 47.377684,
+   "lon": 8.5264,
+   "kind": "amenity/fast_food",
+   "name": "Allegrotto",
+   "tags": {
+    "name": "Allegrotto",
+    "amenity": "fast_food",
+    "addr:street": "Langstrasse",
+    "addr:housenumber": "81",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-We 11:00-23:00; Th-Su 00:00-24:00",
+    "website": "https://allegrotto-zurich.ch/"
+   }
+  },
+  {
+   "id": "node/297710735",
+   "lat": 47.366977,
+   "lon": 8.533387,
+   "kind": "amenity/pub",
+   "name": "Almodobar",
+   "tags": {
+    "name": "Almodobar",
+    "amenity": "pub",
+    "opening_hours": "Mo-We 07:30-24:00; Th-Fr 07:30-02:00; Fr-Sa 07:30-04:00",
+    "website": "https://almodobar.com/"
+   }
+  },
+  {
+   "id": "node/13004395254",
+   "lat": 47.369881,
+   "lon": 8.545087,
+   "kind": "shop/clothes",
+   "name": "Alpaka aus den Anden",
+   "tags": {
+    "name": "Alpaka aus den Anden",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4908933382",
+   "lat": 47.370806,
+   "lon": 8.543476,
+   "kind": "shop/optician",
+   "name": "Alpenglühn",
+   "tags": {
+    "name": "Alpenglühn",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 09:30-18:30; Sa 09:00-17:00; PH closed"
+   }
+  },
+  {
+   "id": "node/3983131261",
+   "lat": 47.381834,
+   "lon": 8.531405,
+   "kind": "office/company",
+   "name": "alphapay",
+   "tags": {
+    "name": "alphapay",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4833061705",
+   "lat": 47.367286,
+   "lon": 8.547538,
+   "kind": "shop/beauty",
+   "name": "Alpine White",
+   "tags": {
+    "name": "Alpine White",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 09:00-15:00",
+    "website": "https://www.alpinewhite.com/standort/zurich-stadelhofen"
+   }
+  },
+  {
+   "id": "node/10839411678",
+   "lat": 47.372735,
+   "lon": 8.529045,
+   "kind": "shop/beauty",
+   "name": "Altamiranda",
+   "tags": {
+    "name": "Altamiranda",
+    "shop": "beauty",
+    "addr:street": "Werdstrasse",
+    "addr:housenumber": "40",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "website": "https://altamiranda.ch/"
+   }
+  },
+  {
+   "id": "node/5297598013",
+   "lat": 47.376842,
+   "lon": 8.529042,
+   "kind": "amenity/nightclub",
+   "name": "Alte Kaserne",
+   "tags": {
+    "name": "Alte Kaserne",
+    "amenity": "nightclub",
+    "addr:street": "Kanonengasse",
+    "addr:housenumber": "16",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "website": "https://www.altekaserne.com/"
+   }
+  },
+  {
+   "id": "node/763169808",
+   "lat": 47.375776,
+   "lon": 8.533085,
+   "kind": "tourism/attraction",
+   "name": "Alte Militärkaserne",
+   "tags": {
+    "name": "Alte Militärkaserne",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/4687934",
+   "lat": 47.371088,
+   "lon": 8.533769,
+   "kind": "leisure/garden",
+   "name": "Alter Botanischer Garten",
+   "tags": {
+    "name": "Alter Botanischer Garten",
+    "leisure": "garden",
+    "opening_hours": "Oct 01-Feb 28 08:00-18:00; Mar 01-Sep 30 07:00-19:00",
+    "website": "https://www.bg.uzh.ch/de/besuchen/altergarten.html"
+   }
+  },
+  {
+   "id": "way/952996514",
+   "lat": 47.377294,
+   "lon": 8.556299,
+   "kind": "amenity/social_facility",
+   "name": "Alterssiedlung Wohnen am Kirchrain",
+   "tags": {
+    "name": "Alterssiedlung Wohnen am Kirchrain",
+    "amenity": "social_facility",
+    "phone": "+41 44 252 91 61",
+    "website": "https://www.kirchrainfluntern.ch/"
+   }
+  },
+  {
+   "id": "node/11613652823",
+   "lat": 47.371831,
+   "lon": 8.544492,
+   "kind": "tourism/gallery",
+   "name": "Altherr/Weiss",
+   "tags": {
+    "name": "Altherr/Weiss",
+    "tourism": "gallery",
+    "phone": "+41 79 120 07 00"
+   }
+  },
+  {
+   "id": "node/11777908596",
+   "lat": 47.369356,
+   "lon": 8.544092,
+   "kind": "amenity/bar",
+   "name": "Altstadt Bar",
+   "tags": {
+    "name": "Altstadt Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-We 07:00-22:00, Th-Fr 07:00-23:00, Sa 08:00-23:00, Su 08:00-21:00",
+    "website": "https://altstadt-bar.ch/"
+   }
+  },
+  {
+   "id": "node/760369394",
+   "lat": 47.369322,
+   "lon": 8.544035,
+   "kind": "tourism/hotel",
+   "name": "Altstadt Hotel",
+   "tags": {
+    "name": "Altstadt Hotel",
+    "tourism": "hotel",
+    "addr:street": "Kirchgasse",
+    "addr:housenumber": "4",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://hotel-altstadt.ch/"
+   }
+  },
+  {
+   "id": "node/250556223",
+   "lat": 47.372564,
+   "lon": 8.546508,
+   "kind": "leisure/playground",
+   "name": "Altstadthaus",
+   "tags": {
+    "name": "Altstadthaus",
+    "leisure": "playground",
+    "website": "https://www.altstadthaus.ch/"
+   }
+  },
+  {
+   "id": "node/13793805931",
+   "lat": 47.376091,
+   "lon": 8.538188,
+   "kind": "shop/fashion_accessories",
+   "name": "alunir",
+   "tags": {
+    "name": "alunir",
+    "shop": "fashion_accessories",
+    "opening_hours": "Mo,Tu 10:30-14:00, Mo,Tu 14:30-19:00, We-Fr 10:30-19:00, Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4424939138",
+   "lat": 47.377333,
+   "lon": 8.539666,
+   "kind": "amenity/pharmacy",
+   "name": "Amavita",
+   "tags": {
+    "name": "Amavita",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:30-21:00; Sa-Su 09:00-20:00",
+    "website": "https://www.amavita.ch/de/amavita-apotheke-shopville"
+   }
+  },
+  {
+   "id": "node/4833061651",
+   "lat": 47.375371,
+   "lon": 8.535957,
+   "kind": "amenity/pharmacy",
+   "name": "Amavita",
+   "tags": {
+    "name": "Amavita",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Löwenstrasse",
+    "addr:housenumber": "31-35",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 09:00-18:30; PH off",
+    "website": "https://www.amavita.ch/de/amavita-apotheke-lowenstrasse-zurich"
+   }
+  },
+  {
+   "id": "node/4833061654",
+   "lat": 47.36661,
+   "lon": 8.548885,
+   "kind": "amenity/pharmacy",
+   "name": "Amavita",
+   "tags": {
+    "name": "Amavita",
+    "amenity": "pharmacy",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 10:00-18:00",
+    "website": "https://www.amavita.ch/de/amavita-apotheke-drogerie-stadelhofen"
+   }
+  },
+  {
+   "id": "node/693318670",
+   "lat": 47.37669,
+   "lon": 8.539952,
+   "kind": "amenity/pharmacy",
+   "name": "Amavita",
+   "tags": {
+    "name": "Amavita",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "108",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 11:00-18:00",
+    "website": "https://www.amavita.ch/de/amavita-apotheke-bahnhofplatz-zurich"
+   }
+  },
+  {
+   "id": "node/1031293761",
+   "lat": 47.372324,
+   "lon": 8.540352,
+   "kind": "amenity/drinking_water",
+   "name": "Amazonenbrunnen",
+   "tags": {
+    "name": "Amazonenbrunnen",
+    "amenity": "drinking_water"
+   }
+  },
+  {
+   "id": "node/12321000430",
+   "lat": 47.381433,
+   "lon": 8.531426,
+   "kind": "amenity/events_venue",
+   "name": "Amboss Garage",
+   "tags": {
+    "name": "Amboss Garage",
+    "amenity": "events_venue",
+    "website": "https://ambossrampe.ch/eventlocation-mieten/"
+   }
+  },
+  {
+   "id": "node/1245160899",
+   "lat": 47.381164,
+   "lon": 8.531888,
+   "kind": "amenity/bar",
+   "name": "Amboss Rampe",
+   "tags": {
+    "name": "Amboss Rampe",
+    "amenity": "bar",
+    "shop": "alcohol",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "80",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-We 17:00-24:00; Th-Fr 16:00-02:00; Sa 18:00-02:00",
+    "website": "https://ambossrampe.ch/rampe/"
+   }
+  },
+  {
+   "id": "node/6765623991",
+   "lat": 47.381282,
+   "lon": 8.531395,
+   "kind": "amenity/restaurant",
+   "name": "Amboss Rampe",
+   "tags": {
+    "name": "Amboss Rampe",
+    "amenity": "restaurant",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "80",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 11:30-13:30,17:30-23:00; Sa 10:00-15:00,17:30-23:00; Su 10:00-15:00",
+    "phone": "+41 43 558 20 00",
+    "website": "https://ambossrampe.ch/restaurant/"
+   }
+  },
+  {
+   "id": "node/5297598014",
+   "lat": 47.377501,
+   "lon": 8.529685,
+   "kind": "amenity/clinic",
+   "name": "Ambulatorium Kanonengasse",
+   "tags": {
+    "name": "Ambulatorium Kanonengasse",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Kanonengasse",
+    "addr:housenumber": "18",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo 08:30-12:00, 13:30-16:30; We-Th 08:30-12:00; Fr 08:30-12:00, 14:00-16:30",
+    "phone": "+41 44 415 76 06",
+    "website": "https://www.stadt-zuerich.ch/med"
+   }
+  },
+  {
+   "id": "node/5297598015",
+   "lat": 47.37759,
+   "lon": 8.529932,
+   "kind": "amenity/dentist",
+   "name": "Ambulatorium Kanonengasse",
+   "tags": {
+    "name": "Ambulatorium Kanonengasse",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Kanonengasse",
+    "addr:housenumber": "18",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-12:30, 13:00-15:00; Th off",
+    "phone": "+41 44 415 76 01",
+    "website": "https://www.stadt-zuerich.ch/med"
+   }
+  },
+  {
+   "id": "node/5297598016",
+   "lat": 47.377665,
+   "lon": 8.529968,
+   "kind": "amenity/clinic",
+   "name": "Ambulatorium Kanonengasse",
+   "tags": {
+    "name": "Ambulatorium Kanonengasse",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Kanonengasse",
+    "addr:housenumber": "18",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-12:30, 14:30-19:00; Sa-Su 09:30-12:30, 13:00-16:30",
+    "phone": "+41 44 415 76 10",
+    "website": "https://www.stadt-zuerich.ch/med"
+   }
+  },
+  {
+   "id": "way/32650075",
+   "lat": 47.369883,
+   "lon": 8.532481,
+   "kind": "amenity/clinic",
+   "name": "Ambulatorium und Tagesklinik PUK",
+   "tags": {
+    "name": "Ambulatorium und Tagesklinik PUK",
+    "amenity": "clinic",
+    "addr:street": "Selnaustrasse",
+    "addr:housenumber": "9",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/10539791416",
+   "lat": 47.381963,
+   "lon": 8.535651,
+   "kind": "leisure/dance",
+   "name": "America Baila",
+   "tags": {
+    "name": "America Baila",
+    "leisure": "dance",
+    "addr:street": "Limmatstrasse",
+    "addr:housenumber": "50",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "website": "https://americabaila.com/en/"
+   }
+  },
+  {
+   "id": "node/3647668219",
+   "lat": 47.372861,
+   "lon": 8.539281,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/370843568",
+   "lat": 47.371511,
+   "lon": 8.543857,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Münstergasse",
+    "addr:housenumber": "21",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:30; PH closed"
+   }
+  },
+  {
+   "id": "node/4927011257",
+   "lat": 47.382635,
+   "lon": 8.531616,
+   "kind": "shop/cosmetics",
+   "name": "Ami Cosmetic Shop",
+   "tags": {
+    "name": "Ami Cosmetic Shop",
+    "shop": "cosmetics",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "74",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su off"
+   }
+  },
+  {
+   "id": "node/1360794125",
+   "lat": 47.377911,
+   "lon": 8.529477,
+   "kind": "amenity/restaurant",
+   "name": "Amia Neo-Brasserie",
+   "tags": {
+    "name": "Amia Neo-Brasserie",
+    "amenity": "restaurant",
+    "addr:street": "Zwinglistrasse",
+    "addr:housenumber": "7",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "website": "https://restaurantamia.ch/"
+   }
+  },
+  {
+   "id": "node/12536647918",
+   "lat": 47.37359,
+   "lon": 8.544135,
+   "kind": "amenity/restaurant",
+   "name": "Amigos Tapas",
+   "tags": {
+    "name": "Amigos Tapas",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4416196409",
+   "lat": 47.376692,
+   "lon": 8.528773,
+   "kind": "shop/hairdresser",
+   "name": "Amiro",
+   "tags": {
+    "name": "Amiro",
+    "shop": "hairdresser",
+    "addr:street": "Ankerstrasse",
+    "addr:housenumber": "124",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/13986332293",
+   "lat": 47.378676,
+   "lon": 8.549256,
+   "kind": "office/association",
+   "name": "AMIV - Akademischer Maschinenbau und Ingenieur Verein",
+   "tags": {
+    "name": "AMIV - Akademischer Maschinenbau und Ingenieur Verein",
+    "office": "association",
+    "addr:street": "Universitätstrasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "8092",
+    "addr:city": "Zürich",
+    "website": "https://amiv.ethz.ch"
+   }
+  },
+  {
+   "id": "node/12314372198",
+   "lat": 47.37879,
+   "lon": 8.549321,
+   "kind": "craft/brewery",
+   "name": "AMIV Bräu Braukommission",
+   "tags": {
+    "name": "AMIV Bräu Braukommission",
+    "craft": "brewery",
+    "website": "https://brauko.amiv.ethz.ch"
+   }
+  },
+  {
+   "id": "node/7177676346",
+   "lat": 47.372791,
+   "lon": 8.546731,
+   "kind": "healthcare/counselling",
+   "name": "amm Café Med Zürich",
+   "tags": {
+    "name": "amm Café Med Zürich",
+    "healthcare": "counselling",
+    "opening_hours": "Mo[2] 15:00-17:30; Mo[4] 15:00-17:30",
+    "website": "https://www.menschenmedizin.ch/aktivitaeten/amm-cafe-med/amm-caf%C3%A9-med-z%C3%BCrich/"
+   }
+  },
+  {
+   "id": "node/430738987",
+   "lat": 47.366203,
+   "lon": 8.532908,
+   "kind": "shop/optician",
+   "name": "Ammann Optik",
+   "tags": {
+    "name": "Ammann Optik",
+    "shop": "optician",
+    "addr:street": "Bleicherweg",
+    "addr:housenumber": "39",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo,Su off; Tu-Fr 09:00-18:30; Sa 09:00-16:00",
+    "phone": "+41 44 202 56 42",
+    "website": "https://ammannoptik.ch/"
+   }
+  },
+  {
+   "id": "node/848939003",
+   "lat": 47.37482,
+   "lon": 8.525329,
+   "kind": "shop/clothes",
+   "name": "Amok Männerröcke",
+   "tags": {
+    "name": "Amok Männerröcke",
+    "shop": "clothes",
+    "addr:street": "Ankerstrasse",
+    "addr:housenumber": "61",
+    "opening_hours": "Th-Fr 13:30-18:30; Sa 12:00-16:00",
+    "phone": "+41 44 291 20 64",
+    "website": "https://amok.ch"
+   }
+  },
+  {
+   "id": "node/5468999867",
+   "lat": 47.365523,
+   "lon": 8.547848,
+   "kind": "shop/hearing_aids",
+   "name": "Amplifon",
+   "tags": {
+    "name": "Amplifon",
+    "shop": "hearing_aids",
+    "addr:street": "Theaterstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:30-12:00, 13:00-17:30",
+    "phone": "+41 44 262 38 77",
+    "website": "https://www.amplifon.com/web/ch-de/home"
+   }
+  },
+  {
+   "id": "node/5468999868",
+   "lat": 47.376114,
+   "lon": 8.538125,
+   "kind": "shop/hearing_aids",
+   "name": "Amplifon",
+   "tags": {
+    "name": "Amplifon",
+    "shop": "hearing_aids",
+    "addr:street": "Schweizergasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:30-12:00, 13:00-17:30",
+    "phone": "+41 44 221 25 53",
+    "website": "https://www.amplifon.com/web/ch-de/home"
+   }
+  },
+  {
+   "id": "node/13872682201",
+   "lat": 47.383904,
+   "lon": 8.541582,
+   "kind": "office/government",
+   "name": "Amt für Informatik",
+   "tags": {
+    "name": "Amt für Informatik",
+    "office": "government",
+    "addr:street": "Waltersbachstrasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "8090",
+    "website": "http://afi.zh.ch"
+   }
+  },
+  {
+   "id": "way/78574925",
+   "lat": 47.374184,
+   "lon": 8.539872,
+   "kind": "amenity/townhall",
+   "name": "Amtshaus IV",
+   "tags": {
+    "name": "Amtshaus IV",
+    "amenity": "townhall"
+   }
+  },
+  {
+   "id": "node/7249274950",
+   "lat": 47.377622,
+   "lon": 8.54651,
+   "kind": "office/student_association",
+   "name": "AMZ driverless",
+   "tags": {
+    "name": "AMZ driverless",
+    "office": "student_association",
+    "addr:street": "Leonhardstrasse",
+    "addr:housenumber": "27",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://amzracing.ch/"
+   }
+  },
+  {
+   "id": "node/270938652",
+   "lat": 47.3693,
+   "lon": 8.540569,
+   "kind": "amenity/restaurant",
+   "name": "Ăn Ăn",
+   "tags": {
+    "name": "Ăn Ăn",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 10:00-23:00; Fr,Sa 10:00-00:00",
+    "website": "https://www.anan.ch/"
+   }
+  },
+  {
+   "id": "node/5150544123",
+   "lat": 47.37873,
+   "lon": 8.543728,
+   "kind": "office/company",
+   "name": "An Chinese Business School",
+   "tags": {
+    "name": "An Chinese Business School",
+    "office": "company",
+    "opening_hours": "Mo-Su 08:00-20:30",
+    "phone": "+41 76 728 98 88",
+    "website": "http://www.ancbs.com"
+   }
+  },
+  {
+   "id": "node/5922557423",
+   "lat": 47.364836,
+   "lon": 8.548048,
+   "kind": "shop/clothes",
+   "name": "Ana Blum",
+   "tags": {
+    "name": "Ana Blum",
+    "shop": "clothes",
+    "opening_hours": "Tu-Fr 10:00-18:30; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/5757290957",
+   "lat": 47.372694,
+   "lon": 8.528762,
+   "kind": "shop/books",
+   "name": "Analph",
+   "tags": {
+    "name": "Analph",
+    "shop": "books",
+    "addr:street": "Strassburgstrasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa10:00-16:30",
+    "phone": "+41 44 241 96 95",
+    "website": "https://www.analph.ch/"
+   }
+  },
+  {
+   "id": "node/4908967187",
+   "lat": 47.371634,
+   "lon": 8.543803,
+   "kind": "shop/mobile_phone",
+   "name": "Anderst",
+   "tags": {
+    "name": "Anderst",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/370844160",
+   "lat": 47.371264,
+   "lon": 8.544304,
+   "kind": "amenity/cafe",
+   "name": "Andorra",
+   "tags": {
+    "name": "Andorra",
+    "amenity": "cafe",
+    "addr:street": "Münstergasse",
+    "addr:housenumber": "20",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Th 17:00-24:00; Fr-Sa 16:00-02:00; Su 14:00-22:00",
+    "website": "https://www.andorra.ch/"
+   }
+  },
+  {
+   "id": "node/4833061523",
+   "lat": 47.37774,
+   "lon": 8.540159,
+   "kind": "shop/hairdresser",
+   "name": "André Joe Coiffure",
+   "tags": {
+    "name": "André Joe Coiffure",
+    "shop": "hairdresser",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-20:00",
+    "website": "https://andrejoe.ch/"
+   }
+  },
+  {
+   "id": "node/11216071012",
+   "lat": 47.375596,
+   "lon": 8.528704,
+   "kind": "shop/clothes",
+   "name": "Andrea Hinnen",
+   "tags": {
+    "name": "Andrea Hinnen",
+    "shop": "clothes",
+    "opening_hours": "Mo,Su off; Tu-Fr 12:00-19:00; Sa 12:00-17:00",
+    "phone": "+41 79 594 84 02",
+    "website": "https://andreahinnen.com"
+   }
+  },
+  {
+   "id": "node/4992787041",
+   "lat": 47.367998,
+   "lon": 8.545623,
+   "kind": "shop/shoes",
+   "name": "Andy Jllien",
+   "tags": {
+    "name": "Andy Jllien",
+    "shop": "shoes",
+    "opening_hours": "Tu-Fr 11:00-18:30; Sa 10:00-17:00; PH closed",
+    "website": "https://www.andyjllien.ch/"
+   }
+  },
+  {
+   "id": "node/8508158509",
+   "lat": 47.373416,
+   "lon": 8.535493,
+   "kind": "shop/beauty",
+   "name": "Angel Nails",
+   "tags": {
+    "name": "Angel Nails",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 09:30-19:30; Sa 10:00-18:00",
+    "contact:website": "https://angelnails.mytreatwell.ch/"
+   }
+  },
+  {
+   "id": "node/11649755876",
+   "lat": 47.36844,
+   "lon": 8.547014,
+   "kind": "shop/furniture",
+   "name": "Angela Weber",
+   "tags": {
+    "name": "Angela Weber",
+    "shop": "furniture",
+    "opening_hours": "We-Fr 11:00-18:30; Su-Tu off",
+    "website": "https://angelaweber.ch"
+   }
+  },
+  {
+   "id": "node/725764816",
+   "lat": 47.382246,
+   "lon": 8.534041,
+   "kind": "shop/hairdresser",
+   "name": "Anice Hairstile",
+   "tags": {
+    "name": "Anice Hairstile",
+    "shop": "hairdresser",
+    "opening_hours": "Tu-Fr 09:00-19:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/3730572126",
+   "lat": 47.365671,
+   "lon": 8.535391,
+   "kind": "leisure/fitness_centre",
+   "name": "Anida Lab",
+   "tags": {
+    "name": "Anida Lab",
+    "leisure": "fitness_centre",
+    "addr:street": "Gotthardstrasse",
+    "addr:housenumber": "40",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:30-21:30; Sa,Su 09:00-15:00",
+    "phone": "+41 78 627 34 18",
+    "website": "https://anidalab.ch"
+   }
+  },
+  {
+   "id": "node/11382040677",
+   "lat": 47.378706,
+   "lon": 8.541538,
+   "kind": "tourism/information",
+   "name": "Ankunft in Zürich",
+   "tags": {
+    "name": "Ankunft in Zürich",
+    "tourism": "information",
+    "website": "https://via-hugenotten-agzhsh.ch/"
+   }
+  },
+  {
+   "id": "node/10558422052",
+   "lat": 47.378773,
+   "lon": 8.546804,
+   "kind": "amenity/loading_dock",
+   "name": "Anlieferung ETH NO Gebäude",
+   "tags": {
+    "name": "Anlieferung ETH NO Gebäude",
+    "amenity": "loading_dock",
+    "addr:street": "Clausiusstrasse",
+    "addr:housenumber": "26",
+    "addr:postcode": "8092",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/5893045405",
+   "lat": 47.37168,
+   "lon": 8.541305,
+   "kind": "shop/clothes",
+   "name": "Anna",
+   "tags": {
+    "name": "Anna",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-18:00; PH off"
+   }
+  },
+  {
+   "id": "node/9082340500",
+   "lat": 47.370319,
+   "lon": 8.540937,
+   "kind": "shop/boutique",
+   "name": "Anna & Line Paris",
+   "tags": {
+    "name": "Anna & Line Paris",
+    "shop": "boutique",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4909012305",
+   "lat": 47.372546,
+   "lon": 8.545534,
+   "kind": "shop/clothes",
+   "name": "anna saarinen",
+   "tags": {
+    "name": "anna saarinen",
+    "shop": "clothes",
+    "opening_hours": "Mo,Su off; Tu-Fr 10:00-18:00; Sa 10:00-16:00",
+    "website": "https://annasaarinen.ch"
+   }
+  },
+  {
+   "id": "node/5300700856",
+   "lat": 47.371593,
+   "lon": 8.541556,
+   "kind": "shop/clothes",
+   "name": "Anne Fontaine",
+   "tags": {
+    "name": "Anne Fontaine",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6845207020",
+   "lat": 47.372614,
+   "lon": 8.538706,
+   "kind": "shop/clothes",
+   "name": "Annex",
+   "tags": {
+    "name": "Annex",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3085720234",
+   "lat": 47.375309,
+   "lon": 8.537448,
+   "kind": "shop/clothes",
+   "name": "Anouk",
+   "tags": {
+    "name": "Anouk",
+    "shop": "clothes",
+    "addr:street": "Seidengasse",
+    "addr:housenumber": "16",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-18:30, Sa 10:00-18:00; PH off",
+    "website": "https://www.anoukfashion.com/"
+   }
+  },
+  {
+   "id": "node/638984402",
+   "lat": 47.37309,
+   "lon": 8.542998,
+   "kind": "shop/clothes",
+   "name": "Anouk",
+   "tags": {
+    "name": "Anouk",
+    "shop": "clothes",
+    "addr:street": "Limmatquai",
+    "addr:housenumber": "76",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-19:00, Sa 10:00-18:00, PH off",
+    "website": "https://www.anoukfashion.com/"
+   }
+  },
+  {
+   "id": "node/955271880",
+   "lat": 47.371021,
+   "lon": 8.54425,
+   "kind": "shop/jewelry",
+   "name": "ANTARES",
+   "tags": {
+    "name": "ANTARES",
+    "shop": "jewelry",
+    "opening_hours": "Mo-We 11:00-18:00; Th-Fr 11:00-13:00,13:30-18:30; Sa 10:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/317024417",
+   "lat": 47.370223,
+   "lon": 8.531828,
+   "kind": "amenity/restaurant",
+   "name": "Antica Roma",
+   "tags": {
+    "name": "Antica Roma",
+    "amenity": "restaurant",
+    "addr:street": "Sihlamtsstrasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:30-14:00,18:00-22:00; Sa 18:00-22:30; Su off",
+    "phone": "+41 44 280 26 20",
+    "website": "https://www.antica-roma.ch/"
+   }
+  },
+  {
+   "id": "node/4909001328",
+   "lat": 47.372328,
+   "lon": 8.545451,
+   "kind": "shop/antiques",
+   "name": "Antik Marangoni",
+   "tags": {
+    "name": "Antik Marangoni",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/4549344892",
+   "lat": 47.379631,
+   "lon": 8.546506,
+   "kind": "shop/books",
+   "name": "Antiquariat Peter Petrej",
+   "tags": {
+    "name": "Antiquariat Peter Petrej",
+    "shop": "books",
+    "opening_hours": "We-Fr 11:00-18:30; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/4909109708",
+   "lat": 47.373581,
+   "lon": 8.545531,
+   "kind": "shop/antiques",
+   "name": "Antiquariat Wolfgang Langer",
+   "tags": {
+    "name": "Antiquariat Wolfgang Langer",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/7051886722",
+   "lat": 47.373488,
+   "lon": 8.553365,
+   "kind": "shop/antiques",
+   "name": "Antique Boutique",
+   "tags": {
+    "name": "Antique Boutique",
+    "shop": "antiques",
+    "opening_hours": "\"telefonische Anmledung\"",
+    "phone": "+41 43 243 68 04"
+   }
+  },
+  {
+   "id": "node/498462094",
+   "lat": 47.372986,
+   "lon": 8.546566,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten M. Kiener",
+   "tags": {
+    "name": "Antiquitäten M. Kiener",
+    "shop": "antiques",
+    "addr:street": "Neumarkt",
+    "addr:housenumber": "23",
+    "phone": "+41 44 262 42 21",
+    "website": "https://martinkiener.ch"
+   }
+  },
+  {
+   "id": "node/4909002559",
+   "lat": 47.372471,
+   "lon": 8.544615,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten zum Burestübli",
+   "tags": {
+    "name": "Antiquitäten zum Burestübli",
+    "shop": "antiques",
+    "opening_hours": "Mo-Tu,Su off; We-Fr 13:30-18:30; Sa 10:00-16:00",
+    "phone": "+41 44 262 12 62"
+   }
+  },
+  {
+   "id": "node/11806457676",
+   "lat": 47.381225,
+   "lon": 8.542457,
+   "kind": "tourism/hotel",
+   "name": "Aparthotel Adagio",
+   "tags": {
+    "name": "Aparthotel Adagio",
+    "tourism": "hotel",
+    "addr:street": "Stampfenbachstrasse",
+    "addr:housenumber": "60",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "24/7",
+    "phone": "+41 44 300 22 00",
+    "website": "https://all.accor.com/hotel/B5J8/index.de.shtml"
+   }
+  },
+  {
+   "id": "node/11963250714",
+   "lat": 47.379021,
+   "lon": 8.527199,
+   "kind": "shop/e-cigarette",
+   "name": "apeVape",
+   "tags": {
+    "name": "apeVape",
+    "shop": "e-cigarette"
+   }
+  },
+  {
+   "id": "node/4581580697",
+   "lat": 47.364165,
+   "lon": 8.53697,
+   "kind": "tourism/artwork",
+   "name": "Aphrodite",
+   "tags": {
+    "name": "Aphrodite",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7214247931",
+   "lat": 47.375616,
+   "lon": 8.543734,
+   "kind": "office/it",
+   "name": "Apiax AG",
+   "tags": {
+    "name": "Apiax AG",
+    "office": "it",
+    "addr:street": "Limmatquai",
+    "addr:housenumber": "122",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+41 44 500 84 80",
+    "contact:website": "https://www.apiax.com/"
+   }
+  },
+  {
+   "id": "node/5892893025",
+   "lat": 47.37098,
+   "lon": 8.541356,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:30-18:30; Sa 09:30-17:30"
+   }
+  },
+  {
+   "id": "node/4035706224",
+   "lat": 47.373492,
+   "lon": 8.552808,
+   "kind": "amenity/cafe",
+   "name": "Apo THEKE",
+   "tags": {
+    "name": "Apo THEKE",
+    "amenity": "cafe",
+    "addr:street": "Zürichbergstrasse",
+    "addr:housenumber": "17",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-22:00, Sa 09:00-16:00",
+    "website": "https://www.apotheke-zh.ch/"
+   }
+  },
+  {
+   "id": "node/11246759769",
+   "lat": 47.374844,
+   "lon": 8.545586,
+   "kind": "leisure/sauna",
+   "name": "Apollo Sauna",
+   "tags": {
+    "name": "Apollo Sauna",
+    "leisure": "sauna",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "website": "https://www.sauna-apollo.ch"
+   }
+  },
+  {
+   "id": "node/3324778715",
+   "lat": 47.37516,
+   "lon": 8.53798,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke Lintheschergasse",
+   "tags": {
+    "name": "Apotheke Lintheschergasse",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Lintheschergasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-18:00",
+    "website": "https://www.pharmaservice.ch/"
+   }
+  },
+  {
+   "id": "node/3645780293",
+   "lat": 47.369866,
+   "lon": 8.540309,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke Paradeplatz",
+   "tags": {
+    "name": "Apotheke Paradeplatz",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Poststrasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:30-19:30; Sa 09:00-17:30",
+    "website": "https://www.apotheke.ch/paradeplatz"
+   }
+  },
+  {
+   "id": "node/648956174",
+   "lat": 47.367888,
+   "lon": 8.534894,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke zur Bleiche",
+   "tags": {
+    "name": "Apotheke zur Bleiche",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bleicherweg",
+    "addr:housenumber": "46",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:30-18:30; Sa 09:00-17:00",
+    "phone": "+41 44 201 17 25",
+    "website": "https://www.apothekebleiche.ch/"
+   }
+  },
+  {
+   "id": "node/10589456771",
+   "lat": 47.375218,
+   "lon": 8.53678,
+   "kind": "office/company",
+   "name": "APP Unternehmensberatung",
+   "tags": {
+    "name": "APP Unternehmensberatung",
+    "office": "company",
+    "addr:street": "Löwenstrasse",
+    "addr:housenumber": "40",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:15-17:00",
+    "phone": "+41 58 320 36 00",
+    "website": "https://www.app.ch"
+   }
+  },
+  {
+   "id": "node/5265071566",
+   "lat": 47.373509,
+   "lon": 8.539034,
+   "kind": "shop/electronics",
+   "name": "Apple Store",
+   "tags": {
+    "name": "Apple Store",
+    "shop": "electronics",
+    "addr:street": "Rennweg",
+    "addr:housenumber": "43",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00",
+    "phone": "+41 44 213 18 00",
+    "website": "https://www.apple.com/chde/retail/rennweg/"
+   }
+  },
+  {
+   "id": "node/1855509137",
+   "lat": 47.375349,
+   "lon": 8.548913,
+   "kind": "tourism/museum",
+   "name": "Archäologisches Museum",
+   "tags": {
+    "name": "Archäologisches Museum",
+    "tourism": "museum",
+    "opening_hours": "Tu-Fr 14:00-18:00; Sa,Su 12:00-17:00; Mo,PH off",
+    "website": "https://www.archaeologische-sammlung.uzh.ch/"
+   }
+  },
+  {
+   "id": "node/5297598012",
+   "lat": 47.376529,
+   "lon": 8.529484,
+   "kind": "amenity/social_facility",
+   "name": "Arche Für Familien",
+   "tags": {
+    "name": "Arche Für Familien",
+    "amenity": "social_facility",
+    "addr:street": "Zeughausstrasse",
+    "addr:housenumber": "60",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Th 09:00-12:00, 13:30-15:30",
+    "phone": "+41 44 241 63 43",
+    "website": "https://www.archezuerich.ch/arche-fuer-familien"
+   }
+  },
+  {
+   "id": "node/7104541096",
+   "lat": 47.383718,
+   "lon": 8.539742,
+   "kind": "office/architect",
+   "name": "Archfinder",
+   "tags": {
+    "name": "Archfinder",
+    "office": "architect",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:phone": "+41 44 585 3039",
+    "contact:website": "https://arch-finder.ch/"
+   }
+  },
+  {
+   "id": "node/11988931601",
+   "lat": 47.377387,
+   "lon": 8.553217,
+   "kind": "amenity/restaurant",
+   "name": "Archimedes",
+   "tags": {
+    "name": "Archimedes",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:00-14:00",
+    "phone": "+41 44 632 62 87",
+    "website": "https://ethz.ch/de/campus/erleben/gastronomie-und-einkaufen/gastronomie/restaurants-und-cafeterias/zentrum/archimedes.html"
+   }
+  },
+  {
+   "id": "way/33854800",
+   "lat": 47.37521,
+   "lon": 8.54596,
+   "kind": "amenity/library",
+   "name": "Archiv für Zeitgeschichte der ETH Zürich",
+   "tags": {
+    "name": "Archiv für Zeitgeschichte der ETH Zürich",
+    "amenity": "library",
+    "addr:street": "Hirschengraben",
+    "addr:housenumber": "62",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "contact:website": "http://www.afz.ethz.ch/"
+   }
+  },
+  {
+   "id": "node/3060545386",
+   "lat": 47.373494,
+   "lon": 8.536905,
+   "kind": "amenity/cafe",
+   "name": "Arctic",
+   "tags": {
+    "name": "Arctic",
+    "amenity": "cafe",
+    "addr:street": "Sihlstrasse",
+    "addr:housenumber": "20",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.arcticjuicecafe.com/"
+   }
+  },
+  {
+   "id": "node/5893045412",
+   "lat": 47.371822,
+   "lon": 8.541744,
+   "kind": "shop/hairdresser",
+   "name": "Arife",
+   "tags": {
+    "name": "Arife",
+    "shop": "hairdresser",
+    "opening_hours": "Mo,Tu,Th,Fr 09:00-19:00; We 09:00-21:00; Sa 09:00-17:00; PH closed"
+   }
+  },
+  {
+   "id": "node/11350552821",
+   "lat": 47.374972,
+   "lon": 8.53821,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "addr:street": "Lintheschergasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 10:00-19:00; PH off",
+    "website": "https://www.arket.com/en_ch/stores.html"
+   }
+  },
+  {
+   "id": "node/3085740534",
+   "lat": 47.375266,
+   "lon": 8.537196,
+   "kind": "amenity/bar",
+   "name": "Armando's by Vergani",
+   "tags": {
+    "name": "Armando's by Vergani",
+    "amenity": "bar",
+    "shop": "wine",
+    "addr:street": "Seidengasse",
+    "addr:housenumber": "15",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Sa 11:30-23:00; PH off",
+    "website": "https://www.vergani.ch/loewenplatz"
+   }
+  },
+  {
+   "id": "node/3472785301",
+   "lat": 47.37753,
+   "lon": 8.533566,
+   "kind": "shop/clothes",
+   "name": "Arniko Feinraus",
+   "tags": {
+    "name": "Arniko Feinraus",
+    "shop": "clothes",
+    "addr:street": "Lagerstrasse",
+    "addr:housenumber": "16a",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00",
+    "phone": "+41 44 240 06 55",
+    "website": "https://www.arniko-feinraus.ch/"
+   }
+  },
+  {
+   "id": "node/13665204352",
+   "lat": 47.3673,
+   "lon": 8.541075,
+   "kind": "amenity/restaurant",
+   "name": "Arnold Kiosk",
+   "tags": {
+    "name": "Arnold Kiosk",
+    "amenity": "restaurant",
+    "addr:street": "Bürkliplatz",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Su open \"time not specified\"",
+    "website": "https://www.arnold-kiosk.ch/"
+   }
+  },
+  {
+   "id": "node/1569581045",
+   "lat": 47.381837,
+   "lon": 8.532282,
+   "kind": "shop/photo",
+   "name": "Ars-Imago",
+   "tags": {
+    "name": "Ars-Imago",
+    "shop": "photo",
+    "addr:street": "Josefstrasse",
+    "addr:housenumber": "53",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 11:00-19:00; Sa 11:00-17:00",
+    "website": "https://www.ars-imago.ch/"
+   }
+  },
+  {
+   "id": "node/936942732",
+   "lat": 47.377424,
+   "lon": 8.529276,
+   "kind": "amenity/bar",
+   "name": "Art 4 Bar",
+   "tags": {
+    "name": "Art 4 Bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4244059289",
+   "lat": 47.377449,
+   "lon": 8.537876,
+   "kind": "shop/hairdresser",
+   "name": "Art Coiffure Kaiser",
+   "tags": {
+    "name": "Art Coiffure Kaiser",
+    "shop": "hairdresser",
+    "opening_hours": "Tu 09:00-18:00, We-Th 09:00-19:00, Sa 08:00-18:00; PH off",
+    "website": "https://www.art-coiffure.ch/"
+   }
+  },
+  {
+   "id": "node/656327641",
+   "lat": 47.375411,
+   "lon": 8.543735,
+   "kind": "shop/beauty",
+   "name": "Art of Body",
+   "tags": {
+    "name": "Art of Body",
+    "shop": "beauty",
+    "phone": "+41 43 488 65 40"
+   }
+  },
+  {
+   "id": "node/4909023757",
+   "lat": 47.370287,
+   "lon": 8.535739,
+   "kind": "shop/hairdresser",
+   "name": "Art of ghel",
+   "tags": {
+    "name": "Art of ghel",
+    "shop": "hairdresser",
+    "addr:street": "Talstrasse",
+    "addr:housenumber": "61",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 09:00-20:00, Sa 09:00-17:00",
+    "website": "https://www.ghel.ch/salon/talstrasse/"
+   }
+  },
+  {
+   "id": "node/4833061699",
+   "lat": 47.367384,
+   "lon": 8.547,
+   "kind": "shop/art",
+   "name": "Art&frame gallery",
+   "tags": {
+    "name": "Art&frame gallery",
+    "shop": "art",
+    "opening_hours": "Sa 10:00-17:00; Tu-Fr 10:00-18:00; PH off",
+    "website": "https://artposter.ch"
+   }
+  },
+  {
+   "id": "node/1069585412",
+   "lat": 47.366352,
+   "lon": 8.547426,
+   "kind": "amenity/cinema",
+   "name": "Arthouse Le Paris",
+   "tags": {
+    "name": "Arthouse Le Paris",
+    "amenity": "cinema",
+    "addr:street": "Gottfried-Keller-Strasse",
+    "addr:housenumber": "7",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Su 11:00-23:00+",
+    "website": "https://arthouse.ch/locations/le-paris"
+   }
+  },
+  {
+   "id": "node/1069585330",
+   "lat": 47.370736,
+   "lon": 8.543626,
+   "kind": "amenity/cinema",
+   "name": "Arthouse Movie",
+   "tags": {
+    "name": "Arthouse Movie",
+    "amenity": "cinema",
+    "addr:street": "Nägelihof",
+    "addr:housenumber": "4",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.arthouse.ch/"
+   }
+  },
+  {
+   "id": "node/1069585382",
+   "lat": 47.365968,
+   "lon": 8.548859,
+   "kind": "amenity/cinema",
+   "name": "Arthouse Piccadilly 1",
+   "tags": {
+    "name": "Arthouse Piccadilly 1",
+    "amenity": "cinema",
+    "addr:street": "Mühlebachstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8008",
+    "addr:city": "Zürich",
+    "website": "https://www.arthouse.ch/"
+   }
+  },
+  {
+   "id": "node/1069585385",
+   "lat": 47.365987,
+   "lon": 8.548983,
+   "kind": "amenity/cinema",
+   "name": "Arthouse Piccadilly 2",
+   "tags": {
+    "name": "Arthouse Piccadilly 2",
+    "amenity": "cinema",
+    "addr:street": "Mühlebachstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8008",
+    "addr:city": "Zürich",
+    "website": "https://www.arthouse.ch/"
+   }
+  },
+  {
+   "id": "node/5892848333",
+   "lat": 47.372422,
+   "lon": 8.535596,
+   "kind": "shop/interior_decoration",
+   "name": "Artiana",
+   "tags": {
+    "name": "Artiana",
+    "shop": "interior_decoration",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/9097320832",
+   "lat": 47.367376,
+   "lon": 8.535088,
+   "kind": "shop/art",
+   "name": "Artifiche Poster Gallery",
+   "tags": {
+    "name": "Artifiche Poster Gallery",
+    "shop": "art",
+    "tourism": "gallery",
+    "addr:street": "Stockerstrasse",
+    "addr:housenumber": "38",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Th 11:00-15:00 || Tu 11:00-14:00 \"by appointment only\" || We 14:00-18:00 \"by appointment only\" || Th 16:00-19:00 \"by app",
+    "phone": "+41 44 387 40 44",
+    "website": "https://artifiche.com"
+   }
+  },
+  {
+   "id": "node/7044143562",
+   "lat": 47.376964,
+   "lon": 8.537471,
+   "kind": "amenity/clinic",
+   "name": "Arud Zentrum für Suchtmedizin",
+   "tags": {
+    "name": "Arud Zentrum für Suchtmedizin",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://arud.ch/"
+   }
+  },
+  {
+   "id": "node/11582545142",
+   "lat": 47.372652,
+   "lon": 8.537048,
+   "kind": "shop/wine",
+   "name": "Arvino",
+   "tags": {
+    "name": "Arvino",
+    "shop": "wine",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.arvi.ch/en/"
+   }
+  },
+  {
+   "id": "node/9473736245",
+   "lat": 47.37578,
+   "lon": 8.544688,
+   "kind": "amenity/doctors",
+   "name": "Arzt-Praxis ST Med am Central",
+   "tags": {
+    "name": "Arzt-Praxis ST Med am Central",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "phone": "+41 44 261 00 97",
+    "website": "https://www.st-med.ch/kontakt/"
+   }
+  },
+  {
+   "id": "node/2828963719",
+   "lat": 47.369123,
+   "lon": 8.552795,
+   "kind": "amenity/doctors",
+   "name": "Ärztegemeinschaft Chinesische Medizin",
+   "tags": {
+    "name": "Ärztegemeinschaft Chinesische Medizin",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Minervastrasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Th 08:00-12:30",
+    "contact:phone": "+41 44 834 00 01",
+    "contact:website": "http://www.akupunktur.ch"
+   }
+  },
+  {
+   "id": "node/9526656313",
+   "lat": 47.376198,
+   "lon": 8.537924,
+   "kind": "amenity/doctors",
+   "name": "Arzthaus",
+   "tags": {
+    "name": "Arzthaus",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "phone": "+41 44 800 39 00",
+    "website": "https://www.arzthaus.ch/"
+   }
+  },
+  {
+   "id": "node/9526638012",
+   "lat": 47.375089,
+   "lon": 8.537944,
+   "kind": "amenity/doctors",
+   "name": "Arzthaus - Zürich City",
+   "tags": {
+    "name": "Arzthaus - Zürich City",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "phone": "+41 44 800 39 00",
+    "website": "https://www.arzthaus.ch/"
+   }
+  },
+  {
+   "id": "node/9526669825",
+   "lat": 47.365761,
+   "lon": 8.547671,
+   "kind": "amenity/doctors",
+   "name": "Arzthaus - Zürich Stadelhofen",
+   "tags": {
+    "name": "Arzthaus - Zürich Stadelhofen",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 09:00-18:00; Su,PH 11:00-18:00",
+    "phone": "+41 44 555 70 00",
+    "website": "https://www.arzthaus.ch/"
+   }
+  },
+  {
+   "id": "node/9483080151",
+   "lat": 47.382506,
+   "lon": 8.54775,
+   "kind": "amenity/dojo",
+   "name": "Asia Sport Center",
+   "tags": {
+    "name": "Asia Sport Center",
+    "amenity": "dojo",
+    "addr:street": "Culmannstrasse",
+    "addr:housenumber": "56",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 17:45-22:00; Sa 10:00-16:00; Su off",
+    "phone": "+41 44 350 05 55",
+    "website": "https://asc.ch"
+   }
+  },
+  {
+   "id": "node/4496730805",
+   "lat": 47.3797,
+   "lon": 8.536974,
+   "kind": "shop/convenience",
+   "name": "Asia Store",
+   "tags": {
+    "name": "Asia Store",
+    "shop": "convenience",
+    "addr:street": "Konradstrasse",
+    "addr:housenumber": "1",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 09:00-19:30",
+    "phone": "+41 44 211 44 34",
+    "website": "https://www.asia-store.ch/"
+   }
+  },
+  {
+   "id": "way/27327908",
+   "lat": 47.372571,
+   "lon": 8.551095,
+   "kind": "amenity/university",
+   "name": "Asien-Orient-Institut",
+   "tags": {
+    "name": "Asien-Orient-Institut",
+    "amenity": "university",
+    "addr:street": "Zürichbergstrasse",
+    "addr:housenumber": "4",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/11764659292",
+   "lat": 47.381553,
+   "lon": 8.532745,
+   "kind": "shop/gift",
+   "name": "Asindri",
+   "tags": {
+    "name": "Asindri",
+    "shop": "gift",
+    "opening_hours": "Mo,Su off; Tu-Fr 11:00-19:00; Sa 10:00-17:00",
+    "website": "https://asindri.com"
+   }
+  },
+  {
+   "id": "node/4896466767",
+   "lat": 47.378826,
+   "lon": 8.527341,
+   "kind": "shop/kiosk",
+   "name": "Asmin",
+   "tags": {
+    "name": "Asmin",
+    "shop": "kiosk",
+    "addr:street": "Langstrasse",
+    "addr:housenumber": "110",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/4833061607",
+   "lat": 47.367124,
+   "lon": 8.548011,
+   "kind": "amenity/fast_food",
+   "name": "Äss Bar",
+   "tags": {
+    "name": "Äss Bar",
+    "amenity": "fast_food",
+    "addr:street": "Stadelhoferstrasse",
+    "addr:housenumber": "8",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 10:00-18:00",
+    "phone": "+41 44 592 73 13",
+    "website": "https://www.aess-bar.ch/"
+   }
+  },
+  {
+   "id": "node/3315237145",
+   "lat": 47.372642,
+   "lon": 8.543858,
+   "kind": "shop/bakery",
+   "name": "Äss-Bar Niederdorf",
+   "tags": {
+    "name": "Äss-Bar Niederdorf",
+    "shop": "bakery",
+    "addr:street": "Stüssihofstatt",
+    "addr:housenumber": "6",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 09:00-18:00 \"The shop closes early if they sell out that day.\"",
+    "phone": "+41 43 548 05 44",
+    "website": "https://www.aess-bar.ch/"
+   }
+  },
+  {
+   "id": "node/3646146895",
+   "lat": 47.376733,
+   "lon": 8.538642,
+   "kind": "office/insurance",
+   "name": "Assura",
+   "tags": {
+    "name": "Assura",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 08:30-12:00,13:00-17:00"
+   }
+  },
+  {
+   "id": "node/283458368",
+   "lat": 47.374393,
+   "lon": 8.535549,
+   "kind": "amenity/restaurant",
+   "name": "Astra",
+   "tags": {
+    "name": "Astra",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Th 11:30-24:00, Fr 11:30-01:45, Sa 19:00-01:45",
+    "website": "https://astra-kitchenbar.ch/"
+   }
+  },
+  {
+   "id": "way/1486239286",
+   "lat": 47.378356,
+   "lon": 8.549303,
+   "kind": "leisure/sports_centre",
+   "name": "ASVZ CAB Move & Relax",
+   "tags": {
+    "name": "ASVZ CAB Move & Relax",
+    "leisure": "sports_centre",
+    "addr:street": "Universitätstrasse",
+    "addr:housenumber": "6",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/13624558652",
+   "lat": 47.3748,
+   "lon": 8.548282,
+   "kind": "leisure/sports_hall",
+   "name": "ASVZ Relax Uniturm",
+   "tags": {
+    "name": "ASVZ Relax Uniturm",
+    "leisure": "sports_hall",
+    "addr:street": "Rämistrasse",
+    "addr:housenumber": "71",
+    "addr:postcode": "8092",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "way/1486239287",
+   "lat": 47.376874,
+   "lon": 8.553053,
+   "kind": "leisure/sports_centre",
+   "name": "ASVZ Sport Center Gloriarank",
+   "tags": {
+    "name": "ASVZ Sport Center Gloriarank",
+    "leisure": "sports_centre",
+    "addr:street": "Gloriastrasse",
+    "addr:housenumber": "32",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-22:45, Sa-Su 09:00-17:45",
+    "website": "https://www.asvz.ch/anlage/490960-sport-center-gloriarank"
+   }
+  },
+  {
+   "id": "node/1283388269",
+   "lat": 47.375999,
+   "lon": 8.546687,
+   "kind": "leisure/sports_centre",
+   "name": "ASVZ Sport Center Polyterrasse",
+   "tags": {
+    "name": "ASVZ Sport Center Polyterrasse",
+    "leisure": "sports_centre",
+    "addr:street": "Leonhardstrasse",
+    "addr:housenumber": "36",
+    "addr:postcode": "8092",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:30-22:45, Sa-Su 09:00-17:45",
+    "website": "https://www.asvz.ch/anlage/45594-sport-center-polyterrasse"
+   }
+  },
+  {
+   "id": "node/2447923884",
+   "lat": 47.370332,
+   "lon": 8.537667,
+   "kind": "amenity/bar",
+   "name": "Atelier",
+   "tags": {
+    "name": "Atelier",
+    "amenity": "bar",
+    "addr:street": "Talacker",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 07:45-24:00,Sa 10:00-24:00;PH off",
+    "website": "https://atelierbar.ch/"
+   }
+  },
+  {
+   "id": "node/988658188",
+   "lat": 47.380742,
+   "lon": 8.534314,
+   "kind": "shop/pottery",
+   "name": "Atelier Agave",
+   "tags": {
+    "name": "Atelier Agave",
+    "shop": "pottery",
+    "addr:street": "Josefstrasse",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 11:00-18:30; Sa 11:00-17:00; PH off",
+    "website": "https://atelieragave.com"
+   }
+  },
+  {
+   "id": "node/13327016905",
+   "lat": 47.375486,
+   "lon": 8.537497,
+   "kind": "shop/tailor",
+   "name": "Atelier Art of Schneiderei",
+   "tags": {
+    "name": "Atelier Art of Schneiderei",
+    "shop": "tailor",
+    "addr:street": "Usteristrasse",
+    "addr:housenumber": "11",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-18:30; Sa 10:00-16:00",
+    "phone": "+41 44 845 01 00",
+    "website": "https://aaos.ch"
+   }
+  },
+  {
+   "id": "node/10957734671",
+   "lat": 47.379235,
+   "lon": 8.529663,
+   "kind": "shop/repair",
+   "name": "Atelier Grünenwald",
+   "tags": {
+    "name": "Atelier Grünenwald",
+    "shop": "repair",
+    "addr:street": "Lagerstrasse",
+    "addr:housenumber": "93",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa \"by appointment\"",
+    "phone": "+41 79 738 97 51",
+    "website": "https://www.ateliergruenenwald.com/"
+   }
+  },
+  {
+   "id": "node/4909122243",
+   "lat": 47.37277,
+   "lon": 8.545063,
+   "kind": "shop/art",
+   "name": "atelier susanne keller",
+   "tags": {
+    "name": "atelier susanne keller",
+    "shop": "art",
+    "addr:street": "Froschaugasse",
+    "addr:housenumber": "5",
+    "opening_hours": "Sa 13:00-16:00 || \"or by appointment\"",
+    "phone": "+41 79 417 24 38",
+    "website": "http://www.susannekeller.ch/"
+   }
+  },
+  {
+   "id": "node/955271870",
+   "lat": 47.371089,
+   "lon": 8.544369,
+   "kind": "shop/gift",
+   "name": "Atelier Tibet",
+   "tags": {
+    "name": "Atelier Tibet",
+    "shop": "gift",
+    "addr:street": "Münstergasse",
+    "addr:housenumber": "10",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:30-18:30; Sa 10:30-17:00; Su, PH off"
+   }
+  },
+  {
+   "id": "way/320372647",
+   "lat": 47.373139,
+   "lon": 8.55443,
+   "kind": "amenity/school",
+   "name": "Atelierschule Rudolf Steiner Schule Zürich",
+   "tags": {
+    "name": "Atelierschule Rudolf Steiner Schule Zürich",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4066446464",
+   "lat": 47.372976,
+   "lon": 8.554368,
+   "kind": "amenity/school",
+   "name": "Atelierschule Zürich",
+   "tags": {
+    "name": "Atelierschule Zürich",
+    "amenity": "school",
+    "addr:street": "Plattenstrasse",
+    "addr:housenumber": "37",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "contact:phone": "+41 43 268 20 50",
+    "website": "https://www.atelierschule.ch/",
+    "contact:website": "https://www.atelierschule.ch/kontakt/sekretariat"
+   }
+  },
+  {
+   "id": "node/5282153481",
+   "lat": 47.378515,
+   "lon": 8.529727,
+   "kind": "shop/travel_agency",
+   "name": "Atlântico",
+   "tags": {
+    "name": "Atlântico",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/4244056191",
+   "lat": 47.373039,
+   "lon": 8.534249,
+   "kind": "shop/travel_agency",
+   "name": "Atlantis",
+   "tags": {
+    "name": "Atlantis",
+    "shop": "travel_agency",
+    "website": "https://www.atlantisreisen.ch/"
+   }
+  },
+  {
+   "id": "node/6715744339",
+   "lat": 47.372179,
+   "lon": 8.538951,
+   "kind": "office/foundation",
+   "name": "Atlas Stiftung",
+   "tags": {
+    "name": "Atlas Stiftung",
+    "office": "foundation",
+    "website": "https://www.atlas-stiftung.ch/"
+   }
+  },
+  {
+   "id": "node/11950611165",
+   "lat": 47.367887,
+   "lon": 8.536188,
+   "kind": "amenity/cafe",
+   "name": "Atomix",
+   "tags": {
+    "name": "Atomix",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4364350637",
+   "lat": 47.374009,
+   "lon": 8.531898,
+   "kind": "shop/clothes",
+   "name": "Attena",
+   "tags": {
+    "name": "Attena",
+    "shop": "clothes",
+    "addr:street": "Kasernenstrasse",
+    "addr:housenumber": "13",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Fr 10:00-18:00, Sa 10:00-14:00; PH off",
+    "website": "https://attena.ch/"
+   }
+  },
+  {
+   "id": "node/5246161331",
+   "lat": 47.382236,
+   "lon": 8.53452,
+   "kind": "amenity/nightclub",
+   "name": "Attica",
+   "tags": {
+    "name": "Attica",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/5893045408",
+   "lat": 47.371599,
+   "lon": 8.541362,
+   "kind": "shop/clothes",
+   "name": "Aubade",
+   "tags": {
+    "name": "Aubade",
+    "shop": "clothes",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 10:00-17:00; PH off"
+   }
+  },
+  {
+   "id": "node/2225207863",
+   "lat": 47.37099,
+   "lon": 8.539341,
+   "kind": "shop/watches",
+   "name": "Audemars Piguet",
+   "tags": {
+    "name": "Audemars Piguet",
+    "shop": "watches",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "32",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.audemarspiguet.com/"
+   }
+  },
+  {
+   "id": "node/11806564977",
+   "lat": 47.380013,
+   "lon": 8.543211,
+   "kind": "shop/hifi",
+   "name": "Audio Vinyl",
+   "tags": {
+    "name": "Audio Vinyl",
+    "shop": "hifi",
+    "opening_hours": "Tu-Fr 12:30-18:30, Sa 10:00-16:00; PH off",
+    "website": "https://audiovinyl.ch/"
+   }
+  },
+  {
+   "id": "node/1028117584",
+   "lat": 47.373347,
+   "lon": 8.54504,
+   "kind": "amenity/doctors",
+   "name": "Augenärzte FMH",
+   "tags": {
+    "name": "Augenärzte FMH",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Brunngasse",
+    "addr:housenumber": "18",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/8571259717",
+   "lat": 47.36812,
+   "lon": 8.535099,
+   "kind": "amenity/doctors",
+   "name": "Augenärztin Corina Röscheisen",
+   "tags": {
+    "name": "Augenärztin Corina Röscheisen",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Beethovenstrasse",
+    "addr:housenumber": "43",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "phone": "+41 44 201 72 48",
+    "website": "https://www.roescheisen.ch/en/"
+   }
+  },
+  {
+   "id": "node/13891551478",
+   "lat": 47.376463,
+   "lon": 8.537166,
+   "kind": "amenity/doctors",
+   "name": "Augenarztpraxis",
+   "tags": {
+    "name": "Augenarztpraxis",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/7541300501",
+   "lat": 47.374162,
+   "lon": 8.543321,
+   "kind": "amenity/doctors",
+   "name": "Augenarztzentrum Zürich",
+   "tags": {
+    "name": "Augenarztzentrum Zürich",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Limmatquai",
+    "addr:housenumber": "94",
+    "phone": "+41 44 257 10 74",
+    "website": "https://www.augenarztzentrum.ch"
+   }
+  },
+  {
+   "id": "node/9810784840",
+   "lat": 47.367013,
+   "lon": 8.546253,
+   "kind": "amenity/doctors",
+   "name": "Augencenter Dr. Selde",
+   "tags": {
+    "name": "Augencenter Dr. Selde",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00"
+   }
+  },
+  {
+   "id": "node/5917075336",
+   "lat": 47.370343,
+   "lon": 8.549369,
+   "kind": "amenity/doctors",
+   "name": "Augenpraxis beim Schauspielhaus",
+   "tags": {
+    "name": "Augenpraxis beim Schauspielhaus",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Hottingerstrasse",
+    "addr:housenumber": "2",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00",
+    "phone": "+41 44 261 00 76",
+    "website": "https://www.augenpraxis-schauspielhaus.ch"
+   }
+  },
+  {
+   "id": "node/14251481707",
+   "lat": 47.374204,
+   "lon": 8.543332,
+   "kind": "amenity/doctors",
+   "name": "Augenzentrum ONO Zürich Limmatquai",
+   "tags": {
+    "name": "Augenzentrum ONO Zürich Limmatquai",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Limmatquai",
+    "addr:housenumber": "94",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.augenzentrum-ono.ch/zentrum/limmatquai/"
+   }
+  },
+  {
+   "id": "node/3645952049",
+   "lat": 47.372333,
+   "lon": 8.540011,
+   "kind": "amenity/restaurant",
+   "name": "August",
+   "tags": {
+    "name": "August",
+    "amenity": "restaurant",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/894921267",
+   "lat": 47.370257,
+   "lon": 8.545441,
+   "kind": "shop/art",
+   "name": "August Laube Buch-und Kunstantiquariat",
+   "tags": {
+    "name": "August Laube Buch-und Kunstantiquariat",
+    "shop": "art",
+    "opening_hours": "Mo,Su off; Tu-Fr 11:00-18:00; Sa 11:00-16:00",
+    "phone": "+41 44 256 88 99",
+    "website": "https://augustlaube.ch"
+   }
+  },
+  {
+   "id": "node/4580295816",
+   "lat": 47.370503,
+   "lon": 8.534699,
+   "kind": "tourism/artwork",
+   "name": "Augustin-Pyrame-de-Candolle-Denkmal",
+   "tags": {
+    "name": "Augustin-Pyrame-de-Candolle-Denkmal",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1037402758",
+   "lat": 47.372062,
+   "lon": 8.539502,
+   "kind": "amenity/drinking_water",
+   "name": "Augustinerbrunnen",
+   "tags": {
+    "name": "Augustinerbrunnen",
+    "amenity": "drinking_water"
+   }
+  },
+  {
+   "id": "way/89469961",
+   "lat": 47.371811,
+   "lon": 8.539412,
+   "kind": "amenity/place_of_worship",
+   "name": "Augustinerkirche",
+   "tags": {
+    "name": "Augustinerkirche",
+    "amenity": "place_of_worship",
+    "addr:street": "Münzplatz",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/10162798340",
+   "lat": 47.368608,
+   "lon": 8.537791,
+   "kind": "amenity/restaurant",
+   "name": "AURA 800° Grill & Bar",
+   "tags": {
+    "name": "AURA 800° Grill & Bar",
+    "amenity": "restaurant",
+    "addr:street": "Bleicherweg",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 11:45-24:00; Sa 18:00-24:00; Su off",
+    "website": "https://www.aura-zurich.ch/grill/"
+   }
+  },
+  {
+   "id": "node/13281244439",
+   "lat": 47.368634,
+   "lon": 8.537979,
+   "kind": "amenity/conference_centre",
+   "name": "AURA Event Saal",
+   "tags": {
+    "name": "AURA Event Saal",
+    "amenity": "conference_centre",
+    "addr:street": "Bleicherweg",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://www.aura-event.ch/"
+   }
+  },
+  {
+   "id": "node/14405236275",
+   "lat": 47.364419,
+   "lon": 8.535742,
+   "kind": "amenity/clinic",
+   "name": "Aurea Aesthetics",
+   "tags": {
+    "name": "Aurea Aesthetics",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Tödistrasse",
+    "addr:housenumber": "1",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00",
+    "phone": "+41 44 323 30 60",
+    "website": "https://aurea-aesthetics.ch"
+   }
+  },
+  {
+   "id": "node/286038267",
+   "lat": 47.373204,
+   "lon": 8.537982,
+   "kind": "amenity/restaurant",
+   "name": "Aurora",
+   "tags": {
+    "name": "Aurora",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4839569966",
+   "lat": 47.381782,
+   "lon": 8.537798,
+   "kind": "amenity/car_wash",
+   "name": "Autop",
+   "tags": {
+    "name": "Autop",
+    "amenity": "car_wash",
+    "addr:street": "Sihlquai",
+    "addr:housenumber": "41",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "07:00-19:00; Sa 07:00-18:00; Su off",
+    "phone": "+41 44 272 24 42",
+    "website": "https://autop.ch/"
+   }
+  },
+  {
+   "id": "node/4460912870",
+   "lat": 47.380454,
+   "lon": 8.534821,
+   "kind": "office/financial_precautions",
+   "name": "Avadis Vorsorge AG",
+   "tags": {
+    "name": "Avadis Vorsorge AG",
+    "office": "financial_precautions",
+    "phone": "+41 58 585 33 55",
+    "website": "https://www.avadis.ch/"
+   }
+  },
+  {
+   "id": "node/632511335",
+   "lat": 47.373359,
+   "lon": 8.552156,
+   "kind": "shop/convenience",
+   "name": "Avec",
+   "tags": {
+    "name": "Avec",
+    "shop": "convenience",
+    "addr:street": "Freiestrasse",
+    "addr:housenumber": "14",
+    "addr:postcode": "8032",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 06:00-20:00; Su 08:00-20:00 \"nur mit App zugänglich\"",
+    "website": "https://avec.ch/de/"
+   }
+  },
+  {
+   "id": "node/11582226875",
+   "lat": 47.373183,
+   "lon": 8.539888,
+   "kind": "shop/clothes",
+   "name": "Avery",
+   "tags": {
+    "name": "Avery",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/338639819",
+   "lat": 47.38126,
+   "lon": 8.537777,
+   "kind": "amenity/fuel",
+   "name": "Avia Service HB",
+   "tags": {
+    "name": "Avia Service HB",
+    "amenity": "fuel",
+    "shop": "kiosk",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4833061689",
+   "lat": 47.366219,
+   "lon": 8.533696,
+   "kind": "amenity/fuel",
+   "name": "Avia Zur Palme",
+   "tags": {
+    "name": "Avia Zur Palme",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/11808000126",
+   "lat": 47.372459,
+   "lon": 8.534998,
+   "kind": "office/company",
+   "name": "avobis",
+   "tags": {
+    "name": "avobis",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/12911139602",
+   "lat": 47.371755,
+   "lon": 8.530364,
+   "kind": "office/company",
+   "name": "Axa",
+   "tags": {
+    "name": "Axa",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/14401929568",
+   "lat": 47.38121,
+   "lon": 8.542057,
+   "kind": "shop/hairdresser",
+   "name": "Ayaz",
+   "tags": {
+    "name": "Ayaz",
+    "shop": "hairdresser",
+    "opening_hours": "Tu-Fr 09:00-19:00; Sa 08:30-16:00"
+   }
+  },
+  {
+   "id": "node/279180962",
+   "lat": 47.376838,
+   "lon": 8.540909,
+   "kind": "amenity/fast_food",
+   "name": "Ayverdi's",
+   "tags": {
+    "name": "Ayverdi's",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th 11:00-23:00, Fr,Sa 11:00-04:00, Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/8044980446",
+   "lat": 47.384698,
+   "lon": 8.542676,
+   "kind": "shop/convenience",
+   "name": "Azzurro",
+   "tags": {
+    "name": "Azzurro",
+    "shop": "convenience",
+    "addr:street": "Weinbergstrasse",
+    "addr:housenumber": "95",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Tu-Th 10:00-17:30; Fr 10:00-14:30",
+    "website": "https://azzurro.ch/"
+   }
+  },
+  {
+   "id": "node/7311992696",
+   "lat": 47.373286,
+   "lon": 8.538558,
+   "kind": "office/company",
+   "name": "B Capital Partners AG",
+   "tags": {
+    "name": "B Capital Partners AG",
+    "office": "company",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "58",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/10967807769",
+   "lat": 47.370551,
+   "lon": 8.544086,
+   "kind": "craft/bookbinder",
+   "name": "B. Rohner-Zeller",
+   "tags": {
+    "name": "B. Rohner-Zeller",
+    "craft": "bookbinder",
+    "opening_hours": "open \"nach Vereinbarung\""
+   }
+  },
+  {
+   "id": "node/871794824",
+   "lat": 47.37789,
+   "lon": 8.526103,
+   "kind": "amenity/bar",
+   "name": "B9",
+   "tags": {
+    "name": "B9",
+    "amenity": "bar",
+    "addr:street": "Kernstrasse",
+    "addr:housenumber": "60",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/3645865751",
+   "lat": 47.371955,
+   "lon": 8.541102,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00; PH closed"
+   }
+  },
+  {
+   "id": "node/9082253392",
+   "lat": 47.369015,
+   "lon": 8.54032,
+   "kind": "shop/beauty",
+   "name": "Babor Institut",
+   "tags": {
+    "name": "Babor Institut",
+    "shop": "beauty",
+    "opening_hours": "Mo-We,Fr 09:00-19:00; Th 09:00-20:00; Sa 09:00-17:00; PH closed"
+   }
+  },
+  {
+   "id": "node/3075095235",
+   "lat": 47.365331,
+   "lon": 8.547529,
+   "kind": "amenity/cafe",
+   "name": "Babu's Bakery & Coffeehouse",
+   "tags": {
+    "name": "Babu's Bakery & Coffeehouse",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Theaterstrasse",
+    "addr:housenumber": "3",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-18:00, Sa 08:00-18:00, Su 09:00-17:00",
+    "website": "https://babus.ch/"
+   }
+  },
+  {
+   "id": "node/595136362",
+   "lat": 47.373094,
+   "lon": 8.534363,
+   "kind": "amenity/cafe",
+   "name": "Babu's Bakery & Coffeehouse",
+   "tags": {
+    "name": "Babu's Bakery & Coffeehouse",
+    "amenity": "cafe",
+    "addr:street": "Löwenstrasse",
+    "addr:housenumber": "1",
+    "addr:postcode": "8001",
+    "opening_hours": "Mo-Fr 07:00-17:00; Su 09:00-17:00; Sa 08:00-18:00",
+    "website": "https://www.babus.ch/"
+   }
+  },
+  {
+   "id": "node/13503353898",
+   "lat": 47.366301,
+   "lon": 8.548947,
+   "kind": "shop/bakery",
+   "name": "Bachmann",
+   "tags": {
+    "name": "Bachmann",
+    "shop": "bakery",
+    "addr:street": "Kreuzbühlstrasse",
+    "addr:housenumber": "1",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:15-20:00; Sa-Su,PH 07:00-18:00",
+    "website": "https://www.confiserie.ch/de/stadelhofen"
+   }
+  },
+  {
+   "id": "node/4424654345",
+   "lat": 47.378764,
+   "lon": 8.53979,
+   "kind": "shop/bakery",
+   "name": "Bachmann",
+   "tags": {
+    "name": "Bachmann",
+    "shop": "bakery",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa,Su 07:00-20:00"
+   }
+  },
+  {
+   "id": "node/4838594350",
+   "lat": 47.367909,
+   "lon": 8.536267,
+   "kind": "shop/pastry",
+   "name": "Bachmann",
+   "tags": {
+    "name": "Bachmann",
+    "shop": "pastry",
+    "addr:street": "Bleicherweg",
+    "addr:housenumber": "19",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-16:00",
+    "website": "https://www.confiserie.ch/de/bleicherweg"
+   }
+  },
+  {
+   "id": "node/693318643",
+   "lat": 47.376541,
+   "lon": 8.539449,
+   "kind": "amenity/cafe",
+   "name": "Bachmann",
+   "tags": {
+    "name": "Bachmann",
+    "amenity": "cafe",
+    "shop": "pastry",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "89",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:45-20:00; Sa 07:00-20:00; Su 10:00-18:00; PH off",
+    "website": "https://www.confiserie.ch/de/zuerich-bahnhofstrasse"
+   }
+  },
+  {
+   "id": "node/4833061535",
+   "lat": 47.378092,
+   "lon": 8.540344,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Conditorei Stocker",
+   "tags": {
+    "name": "Bäckerei Conditorei Stocker",
+    "shop": "bakery",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-21:00; Sa 06:30-20:00; Su 06:30-20:00",
+    "website": "https://gipfeli.ch/standorte/standorthb/"
+   }
+  },
+  {
+   "id": "node/4833061704",
+   "lat": 47.367096,
+   "lon": 8.547232,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Conditorei Stocker",
+   "tags": {
+    "name": "Bäckerei Conditorei Stocker",
+    "shop": "bakery",
+    "addr:street": "Stadelhoferstrasse",
+    "addr:housenumber": "22",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa 07:00-17:00",
+    "website": "https://gipfeli.ch/standorte/standortstadelhofen/"
+   }
+  },
+  {
+   "id": "node/792593911",
+   "lat": 47.384588,
+   "lon": 8.542758,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Conditorei Stocker",
+   "tags": {
+    "name": "Bäckerei Conditorei Stocker",
+    "shop": "bakery",
+    "addr:street": "Weinbergstrasse",
+    "addr:housenumber": "93",
+    "addr:postcode": "8006",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-18:30; Sa 06:30-13:00",
+    "phone": "+41 44 362 02 02",
+    "website": "https://gipfeli.ch/standorte/standortweinbergstrasse93/"
+   }
+  },
+  {
+   "id": "node/4848816880",
+   "lat": 47.373345,
+   "lon": 8.529299,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Hug",
+   "tags": {
+    "name": "Bäckerei Hug",
+    "shop": "bakery",
+    "addr:street": "Stauffacherstrasse",
+    "addr:housenumber": "28",
+    "addr:postcode": "8004",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 07:00-17:00",
+    "website": "https://www.baeckerei-hug.ch/filialen/standorte/zuerich-stauffacher/"
+   }
+  },
+  {
+   "id": "node/4869996404",
+   "lat": 47.365778,
+   "lon": 8.547693,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Hug",
+   "tags": {
+    "name": "Bäckerei Hug",
+    "shop": "bakery",
+    "addr:street": "Goethestrasse",
+    "addr:housenumber": "14",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa-Su 07:00-17:00",
+    "website": "https://www.baeckerei-hug.ch/filialen/standorte/zuerich-goethestrasse/"
+   }
+  },
+  {
+   "id": "node/6690265932",
+   "lat": 47.380403,
+   "lon": 8.534002,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Hug",
+   "tags": {
+    "name": "Bäckerei Hug",
+    "shop": "bakery",
+    "addr:street": "Zollstrasse",
+    "addr:housenumber": "51",
+    "addr:postcode": "8005",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 06:00-18:30; Sa,Su,PH 07:00-15:00",
+    "website": "https://www.baeckerei-hug.ch/filialen/standorte/zuerich-zollstrasse/"
+   }
+  },
+  {
+   "id": "node/270799345",
+   "lat": 47.369126,
+   "lon": 8.554538,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Konditorei Hürlimann",
+   "tags": {
+    "name": "Bäckerei Konditorei Hürlimann",
+    "shop": "bakery",
+    "addr:street": "Gemeindestrasse",
+    "addr:housenumber": "36",
+    "opening_hours": "Mo-Fr 06:00-18:30; Sa 07:00-16:00; Su off",
+    "phone": "+41 44 251 30 66",
+    "website": "https://baeckerei-huerlimann.ch/"
+   }
+  },
+  {
+   "id": "node/4496730804",
+   "lat": 47.379275,
+   "lon": 8.536619,
+   "kind": "amenity/fast_food",
+   "name": "Backwerk",
+   "tags": {
+    "name": "Backwerk",
+    "amenity": "fast_food",
+    "shop": "bakery",
+    "opening_hours": "Mo-Th 05:00-22:00; Fr 05:00-00:00; Sa 00:00-24:00; Su 00:00-22:00",
+    "website": "https://back-werk.ch/de/"
+   }
+  },
+  {
+   "id": "node/1967407885",
+   "lat": 47.375507,
+   "lon": 8.544356,
+   "kind": "shop/hairdresser",
+   "name": "Badia Z.",
+   "tags": {
+    "name": "Badia Z.",
+    "shop": "hairdresser",
+    "phone": "+41 44 251 85 85"
+   }
+  },
+  {
+   "id": "node/5894419994",
+   "lat": 47.367468,
+   "lon": 8.535588,
+   "kind": "shop/laundry",
+   "name": "Baechler",
+   "tags": {
+    "name": "Baechler",
+    "shop": "laundry",
+    "opening_hours": "Mo-Fr 07:30-18:30; PH closed; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/11835043996",
+   "lat": 47.378486,
+   "lon": 8.548552,
+   "kind": "tourism/artwork",
+   "name": "Bagues",
+   "tags": {
+    "name": "Bagues",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11835043997",
+   "lat": 47.378212,
+   "lon": 8.548551,
+   "kind": "tourism/artwork",
+   "name": "Bagues",
+   "tags": {
+    "name": "Bagues",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4424600895",
+   "lat": 47.377431,
+   "lon": 8.540021,
+   "kind": "amenity/pharmacy",
+   "name": "Bahnhof Apotheke",
+   "tags": {
+    "name": "Bahnhof Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bahnhofplatz",
+    "addr:housenumber": "15",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "07:00-24:00",
+    "website": "https://www.amavita.ch/de/amavita-bahnhof-apotheke"
+   }
+  },
+  {
+   "id": "node/11002386384",
+   "lat": 47.36692,
+   "lon": 8.548487,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bahnhof Stadelhofen",
+   "tags": {
+    "name": "Bahnhof Stadelhofen",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.publibike.ch/"
+   }
+  },
+  {
+   "id": "node/4424615152",
+   "lat": 47.378043,
+   "lon": 8.540286,
+   "kind": "amenity/place_of_worship",
+   "name": "Bahnhofkirche",
+   "tags": {
+    "name": "Bahnhofkirche",
+    "amenity": "place_of_worship",
+    "website": "https://www.bahnhofkirche.ch/"
+   }
+  },
+  {
+   "id": "node/4424615153",
+   "lat": 47.378162,
+   "lon": 8.539805,
+   "kind": "amenity/social_facility",
+   "name": "Bahnhofshilfe",
+   "tags": {
+    "name": "Bahnhofshilfe",
+    "amenity": "social_facility",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Sa 07:00-20:30; Su 08:00-20:30",
+    "website": "https://www.bahnhofhilfe.ch/"
+   }
+  },
+  {
+   "id": "node/4499941927",
+   "lat": 47.372386,
+   "lon": 8.53399,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "Sihlporte",
+    "addr:housenumber": "3",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "phone": "+41 44 668 80 00",
+    "website": "https://www.bain-company.ch/"
+   }
+  },
+  {
+   "id": "node/4424664342",
+   "lat": 47.378177,
+   "lon": 8.538039,
+   "kind": "shop/bakery",
+   "name": "Bakery Bakery",
+   "tags": {
+    "name": "Bakery Bakery",
+    "shop": "bakery",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-20:00",
+    "website": "https://bakerybakery.ch/standorte/zurich-hb"
+   }
+  },
+  {
+   "id": "node/4479056690",
+   "lat": 47.368678,
+   "lon": 8.535642,
+   "kind": "amenity/bar",
+   "name": "Balboa Bar & Gym",
+   "tags": {
+    "name": "Balboa Bar & Gym",
+    "amenity": "bar",
+    "leisure": "fitness_centre",
+    "addr:postcode": "8002",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 10:00-20:00",
+    "phone": "+41 44 770 24 26",
+    "website": "https://www.balboamove.ch/"
+   }
+  },
+  {
+   "id": "node/13327186721",
+   "lat": 47.372969,
+   "lon": 8.537979,
+   "kind": "shop/tailor",
+   "name": "Balci",
+   "tags": {
+    "name": "Balci",
+    "shop": "tailor",
+    "addr:street": "Coop City, Bahnhofstrasse",
+    "addr:housenumber": "57",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-18:00",
+    "phone": "+41 44 226 91 76"
+   }
+  },
+  {
+   "id": "node/3645707799",
+   "lat": 47.37194,
+   "lon": 8.540496,
+   "kind": "shop/tailor",
+   "name": "Balci",
+   "tags": {
+    "name": "Balci",
+    "shop": "tailor",
+    "addr:street": "Glockengasse",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00; PH closed",
+    "phone": "+4144 221 02 40"
+   }
+  },
+  {
+   "id": "node/1687388866",
+   "lat": 47.36941,
+   "lon": 8.553698,
+   "kind": "shop/optician",
+   "name": "Baldinger Optik",
+   "tags": {
+    "name": "Baldinger Optik",
+    "shop": "optician",
+    "opening_hours": "Tu 09:00-12:00,13:30-17:00; Fr 09:00-12:00,13:30-17:00",
+    "phone": "+41 44 251 94 95",
+    "website": "https://baldinger-optik.ch"
+   }
+  },
+  {
+   "id": "node/1110775170",
+   "lat": 47.37248,
+   "lon": 8.53808,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "53",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  },
+  {
+   "id": "node/7473856372",
+   "lat": 47.375651,
+   "lon": 8.538136,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/895750308",
+   "lat": 47.370502,
+   "lon": 8.543623,
+   "kind": "shop/clothes",
+   "name": "ballet-shop",
+   "tags": {
+    "name": "ballet-shop",
+    "shop": "clothes",
+    "opening_hours": "Mo-We,Fr 09:00-18:30; Th 09:00-19:00; Sa 09:00-17:00; Su off",
+    "website": "http://www.ballet-shop.ch/"
+   }
+  },
+  {
+   "id": "node/3647728098",
+   "lat": 47.372757,
+   "lon": 8.538923,
+   "kind": "shop/clothes",
+   "name": "Ballon Rouge",
+   "tags": {
+    "name": "Ballon Rouge",
+    "shop": "clothes",
+    "addr:street": "Kuttelgasse",
+    "addr:housenumber": "15",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich",
+    "website": "https://ballonrouge.ch/"
+   }
+  },
+  {
+   "id": "node/2936682613",
+   "lat": 47.368985,
+   "lon": 8.539803,
+   "kind": "shop/shoes",
+   "name": "Bally",
+   "tags": {
+    "name": "Bally",
+    "shop": "shoes",
+    "addr:street": "Bahnhofstrasse",
+    "addr:housenumber": "20",
+    "addr:postcode": "8001",
+    "addr:city": "Zürich"
+   }
+  }
+ ]
+}

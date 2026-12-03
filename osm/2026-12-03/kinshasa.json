@@ -1,0 +1,1406 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "kinshasa",
+ "point": {
+  "lat": -4.32194,
+  "lon": 15.31194
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:47:49.402Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-05-31T22:37:44Z",
+ "count": 110,
+ "places": [
+  {
+   "id": "node/6681656288",
+   "lat": -4.327482,
+   "lon": 15.311775,
+   "kind": "amenity/bank",
+   "name": "30 Juin",
+   "tags": {
+    "name": "30 Juin",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/272765008",
+   "lat": -4.325456,
+   "lon": 15.306442,
+   "kind": "tourism/hotel",
+   "name": "Africana Palace",
+   "tags": {
+    "name": "Africana Palace",
+    "tourism": "hotel",
+    "phone": "+243 825 616 958/+243 99 74 596 644",
+    "website": "https://www.africanapalace.com/"
+   }
+  },
+  {
+   "id": "node/6030026398",
+   "lat": -4.321889,
+   "lon": 15.305984,
+   "kind": "amenity/fuel",
+   "name": "Ariana Service",
+   "tags": {
+    "name": "Ariana Service",
+    "amenity": "fuel",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/13661186836",
+   "lat": -4.330146,
+   "lon": 15.307446,
+   "kind": "amenity/bar",
+   "name": "bar chez le baron",
+   "tags": {
+    "name": "bar chez le baron",
+    "amenity": "bar",
+    "addr:street": "Avenue des Huileries",
+    "opening_hours": "chaque jour de 12h à 23h"
+   }
+  },
+  {
+   "id": "node/13661161767",
+   "lat": -4.330203,
+   "lon": 15.307421,
+   "kind": "amenity/bar",
+   "name": "Bar Paint Victoire",
+   "tags": {
+    "name": "Bar Paint Victoire",
+    "amenity": "bar",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa",
+    "opening_hours": "Mo-Su,PH 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/9977007189",
+   "lat": -4.324935,
+   "lon": 15.303979,
+   "kind": "amenity/bar",
+   "name": "Baraka",
+   "tags": {
+    "name": "Baraka",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4927944268",
+   "lat": -4.320368,
+   "lon": 15.318576,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Bas-congo",
+   "tags": {
+    "name": "Bas-congo",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "way/1128043491",
+   "lat": -4.321783,
+   "lon": 15.307965,
+   "kind": "amenity/pharmacy",
+   "name": "BePharma",
+   "tags": {
+    "name": "BePharma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/440144472",
+   "lat": -4.315925,
+   "lon": 15.303779,
+   "kind": "amenity/bank",
+   "name": "BIAC",
+   "tags": {
+    "name": "BIAC",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9065877892",
+   "lat": -4.326372,
+   "lon": 15.308875,
+   "kind": "amenity/doctors",
+   "name": "Biopharma 2",
+   "tags": {
+    "name": "Biopharma 2",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Avenue Kabinda",
+    "addr:city": "Kinshasa",
+    "opening_hours": "Mo-Sa,PH 08:30-20:00"
+   }
+  },
+  {
+   "id": "node/9977007191",
+   "lat": -4.322779,
+   "lon": 15.306294,
+   "kind": "shop/supermarket",
+   "name": "Boutique",
+   "tags": {
+    "name": "Boutique",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/9977007192",
+   "lat": -4.323354,
+   "lon": 15.305839,
+   "kind": "shop/kiosk",
+   "name": "Boutique",
+   "tags": {
+    "name": "Boutique",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/13121048040",
+   "lat": -4.326765,
+   "lon": 15.314869,
+   "kind": "shop/nutrition_supplements",
+   "name": "boutique de complètement alimentaire",
+   "tags": {
+    "name": "boutique de complètement alimentaire",
+    "shop": "nutrition_supplements"
+   }
+  },
+  {
+   "id": "node/9977007186",
+   "lat": -4.324304,
+   "lon": 15.301538,
+   "kind": "shop/kiosk",
+   "name": "Boutique James",
+   "tags": {
+    "name": "Boutique James",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "way/1390076587",
+   "lat": -4.317335,
+   "lon": 15.31375,
+   "kind": "tourism/guest_house",
+   "name": "Bukaka",
+   "tags": {
+    "name": "Bukaka",
+    "tourism": "guest_house",
+    "addr:street": "Avenue Kigoma",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/8373478111",
+   "lat": -4.318909,
+   "lon": 15.321713,
+   "kind": "office/government",
+   "name": "Bureau de la zone de santé",
+   "tags": {
+    "name": "Bureau de la zone de santé",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/12484838973",
+   "lat": -4.319109,
+   "lon": 15.310974,
+   "kind": "office/government",
+   "name": "Bureau du Quartier Mongala",
+   "tags": {
+    "name": "Bureau du Quartier Mongala",
+    "office": "government",
+    "addr:street": "Rue de Nyanza",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/6030026400",
+   "lat": -4.320325,
+   "lon": 15.315783,
+   "kind": "amenity/place_of_worship",
+   "name": "C.A.C Kalembelembe Voici l'homme",
+   "tags": {
+    "name": "C.A.C Kalembelembe Voici l'homme",
+    "amenity": "place_of_worship",
+    "addr:street": "kalembelembe",
+    "addr:housenumber": "72"
+   }
+  },
+  {
+   "id": "node/8334947152",
+   "lat": -4.324569,
+   "lon": 15.301801,
+   "kind": "amenity/pharmacy",
+   "name": "Caféine",
+   "tags": {
+    "name": "Caféine",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Kalembelembe",
+    "addr:housenumber": "208",
+    "opening_hours": "Mo-Su 7:30-20:00",
+    "contact:phone": "+243898299855"
+   }
+  },
+  {
+   "id": "node/4171596934",
+   "lat": -4.317619,
+   "lon": 15.308644,
+   "kind": "office/educational_institution",
+   "name": "Campus numérique francophone de Kinshasa",
+   "tags": {
+    "name": "Campus numérique francophone de Kinshasa",
+    "office": "educational_institution",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/7806778973",
+   "lat": -4.319154,
+   "lon": 15.320755,
+   "kind": "amenity/hospital",
+   "name": "Centre d'hémodialyse",
+   "tags": {
+    "name": "Centre d'hémodialyse",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/9065877916",
+   "lat": -4.324954,
+   "lon": 15.312205,
+   "kind": "amenity/doctors",
+   "name": "Centre de Santé Champ de Boaz",
+   "tags": {
+    "name": "Centre de Santé Champ de Boaz",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Avenue de Kapanga",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/1389926517",
+   "lat": -4.321146,
+   "lon": 15.305079,
+   "kind": "amenity/clinic",
+   "name": "Centre de Santé et Maternité de Kitega",
+   "tags": {
+    "name": "Centre de Santé et Maternité de Kitega",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/9065877914",
+   "lat": -4.324606,
+   "lon": 15.312544,
+   "kind": "amenity/clinic",
+   "name": "Centre de Santé et Maternité l'Assurance Sociale",
+   "tags": {
+    "name": "Centre de Santé et Maternité l'Assurance Sociale",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenue de Kapanga",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/9065877886",
+   "lat": -4.319322,
+   "lon": 15.310995,
+   "kind": "amenity/doctors",
+   "name": "Centre de Santé et Maternité Mongala",
+   "tags": {
+    "name": "Centre de Santé et Maternité Mongala",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/9065877891",
+   "lat": -4.314976,
+   "lon": 15.308264,
+   "kind": "amenity/doctors",
+   "name": "Centre de Santé et Maternité NGBAKA",
+   "tags": {
+    "name": "Centre de Santé et Maternité NGBAKA",
+    "amenity": "doctors",
+    "addr:street": "Itaga",
+    "addr:housenumber": "116"
+   }
+  },
+  {
+   "id": "node/13121048034",
+   "lat": -4.325068,
+   "lon": 15.31705,
+   "kind": "amenity/hospital",
+   "name": "Centre de Santé la Délivrance",
+   "tags": {
+    "name": "Centre de Santé la Délivrance",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Rue de Maluku",
+    "addr:housenumber": "73",
+    "addr:postcode": "0012",
+    "addr:city": "Kinshasa",
+    "opening_hours": "24/24"
+   }
+  },
+  {
+   "id": "node/9065877897",
+   "lat": -4.313311,
+   "lon": 15.315409,
+   "kind": "amenity/doctors",
+   "name": "Centre de Santé Marial",
+   "tags": {
+    "name": "Centre de Santé Marial",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/9065877888",
+   "lat": -4.318948,
+   "lon": 15.314277,
+   "kind": "amenity/clinic",
+   "name": "Centre de Santé Mere et Enfant Barumbu",
+   "tags": {
+    "name": "Centre de Santé Mere et Enfant Barumbu",
+    "amenity": "clinic",
+    "addr:street": "avenue de la croix rouge",
+    "addr:housenumber": "82"
+   }
+  },
+  {
+   "id": "node/9065941550",
+   "lat": -4.32395,
+   "lon": 15.313727,
+   "kind": "amenity/doctors",
+   "name": "Centre de Santé Ngolo",
+   "tags": {
+    "name": "Centre de Santé Ngolo",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Avenue de Kongolo",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/1362816369",
+   "lat": -4.324097,
+   "lon": 15.312198,
+   "kind": "amenity/doctors",
+   "name": "Centre de santé Saint Pierre",
+   "tags": {
+    "name": "Centre de santé Saint Pierre",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/9065877887",
+   "lat": -4.317725,
+   "lon": 15.313293,
+   "kind": "amenity/doctors",
+   "name": "Centre Hospitalier Docteur Charles",
+   "tags": {
+    "name": "Centre Hospitalier Docteur Charles",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "avenue du Marais",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/9065877893",
+   "lat": -4.326375,
+   "lon": 15.314365,
+   "kind": "amenity/clinic",
+   "name": "Centre Hospitalier Henry Clinic",
+   "tags": {
+    "name": "Centre Hospitalier Henry Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Rue de Mbanza-Ngungu",
+    "addr:housenumber": "102",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/9065941818",
+   "lat": -4.32628,
+   "lon": 15.320998,
+   "kind": "amenity/clinic",
+   "name": "Centre Hospitalier Mbaki",
+   "tags": {
+    "name": "Centre Hospitalier Mbaki",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenue Bas-Congo",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/9065941019",
+   "lat": -4.3151,
+   "lon": 15.3192,
+   "kind": "amenity/clinic",
+   "name": "Centre Médical Bethesda",
+   "tags": {
+    "name": "Centre Médical Bethesda",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Rue de Mahenge",
+    "addr:housenumber": "24",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/9291371137",
+   "lat": -4.326299,
+   "lon": 15.30462,
+   "kind": "amenity/doctors",
+   "name": "Centre médical Caneco Lobiko",
+   "tags": {
+    "name": "Centre médical Caneco Lobiko",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Bolongo",
+    "addr:housenumber": "187"
+   }
+  },
+  {
+   "id": "node/9065877889",
+   "lat": -4.319169,
+   "lon": 15.317038,
+   "kind": "amenity/clinic",
+   "name": "Centre Médical Osd Clinc",
+   "tags": {
+    "name": "Centre Médical Osd Clinc",
+    "amenity": "clinic",
+    "addr:street": "Luambo makiadi"
+   }
+  },
+  {
+   "id": "node/2148448309",
+   "lat": -4.324974,
+   "lon": 15.30375,
+   "kind": "amenity/pub",
+   "name": "Chez le Pasteur",
+   "tags": {
+    "name": "Chez le Pasteur",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/4503815189",
+   "lat": -4.327553,
+   "lon": 15.313363,
+   "kind": "tourism/guest_house",
+   "name": "Chez moi",
+   "tags": {
+    "name": "Chez moi",
+    "tourism": "guest_house",
+    "addr:street": "Bolobo",
+    "addr:housenumber": "116"
+   }
+  },
+  {
+   "id": "node/8373478096",
+   "lat": -4.320079,
+   "lon": 15.306122,
+   "kind": "amenity/clinic",
+   "name": "Clinique la fraternité",
+   "tags": {
+    "name": "Clinique la fraternité",
+    "amenity": "clinic",
+    "addr:street": "Kitega",
+    "addr:housenumber": "157",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/479996444",
+   "lat": -4.320025,
+   "lon": 15.30499,
+   "kind": "amenity/fuel",
+   "name": "Cobil",
+   "tags": {
+    "name": "Cobil",
+    "amenity": "fuel",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/1362816363",
+   "lat": -4.322773,
+   "lon": 15.31169,
+   "kind": "amenity/school",
+   "name": "Collège Saint Pierre",
+   "tags": {
+    "name": "Collège Saint Pierre",
+    "amenity": "school",
+    "addr:street": "Avenue Kasa-Vubu",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/6030334309",
+   "lat": -4.321604,
+   "lon": 15.305334,
+   "kind": "amenity/place_of_worship",
+   "name": "Communauté Islamique du Congo",
+   "tags": {
+    "name": "Communauté Islamique du Congo",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenue Isangi"
+   }
+  },
+  {
+   "id": "way/1389927147",
+   "lat": -4.320837,
+   "lon": 15.304833,
+   "kind": "amenity/school",
+   "name": "Complexe Scolaire Loboko Naye",
+   "tags": {
+    "name": "Complexe Scolaire Loboko Naye",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/6030334307",
+   "lat": -4.327518,
+   "lon": 15.310624,
+   "kind": "amenity/restaurant",
+   "name": "Dacing Club AZ",
+   "tags": {
+    "name": "Dacing Club AZ",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/362438618",
+   "lat": -4.327334,
+   "lon": 15.307984,
+   "kind": "amenity/school",
+   "name": "Ecole Armée du Salut",
+   "tags": {
+    "name": "Ecole Armée du Salut",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1472347024",
+   "lat": -4.325706,
+   "lon": 15.304568,
+   "kind": "amenity/place_of_worship",
+   "name": "eglise",
+   "tags": {
+    "name": "eglise",
+    "amenity": "place_of_worship",
+    "addr:street": "Rue de Bukama",
+    "addr:postcode": "00243",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/476892710",
+   "lat": -4.314936,
+   "lon": 15.305801,
+   "kind": "amenity/place_of_worship",
+   "name": "Église du Dieu Vivant",
+   "tags": {
+    "name": "Église du Dieu Vivant",
+    "amenity": "place_of_worship",
+    "addr:street": "Rue du Lac Moero",
+    "addr:housenumber": "140",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6945338551",
+   "lat": -4.31444,
+   "lon": 15.30421,
+   "kind": "amenity/place_of_worship",
+   "name": "Eglise la Semence",
+   "tags": {
+    "name": "Eglise la Semence",
+    "amenity": "place_of_worship",
+    "opening_hours": "08:30-12:30,15:30-20:00"
+   }
+  },
+  {
+   "id": "way/204867789",
+   "lat": -4.320639,
+   "lon": 15.305022,
+   "kind": "amenity/place_of_worship",
+   "name": "Eglise protestante Baptiste",
+   "tags": {
+    "name": "Eglise protestante Baptiste",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/2776903610",
+   "lat": -4.325317,
+   "lon": 15.306524,
+   "kind": "amenity/atm",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1476835597",
+   "lat": -4.323168,
+   "lon": 15.307036,
+   "kind": "amenity/restaurant",
+   "name": "Espace Le 155",
+   "tags": {
+    "name": "Espace Le 155",
+    "amenity": "restaurant",
+    "addr:street": "Avenue Kabambare",
+    "addr:housenumber": "155",
+    "addr:postcode": "1020010",
+    "addr:city": "Kinshasa",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+243973238915"
+   }
+  },
+  {
+   "id": "way/547207547",
+   "lat": -4.321144,
+   "lon": 15.315729,
+   "kind": "amenity/bank",
+   "name": "FBNBank",
+   "tags": {
+    "name": "FBNBank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8349868213",
+   "lat": -4.324746,
+   "lon": 15.305808,
+   "kind": "amenity/pharmacy",
+   "name": "Fleurs de marguerite",
+   "tags": {
+    "name": "Fleurs de marguerite",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Nyangwe",
+    "addr:housenumber": "175",
+    "opening_hours": "Mo-Su 09:30-20:00",
+    "contact:phone": "+243897530216"
+   }
+  },
+  {
+   "id": "node/4708709803",
+   "lat": -4.316526,
+   "lon": 15.304085,
+   "kind": "shop/supermarket",
+   "name": "Food Market",
+   "tags": {
+    "name": "Food Market",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/1427295824",
+   "lat": -4.325038,
+   "lon": 15.316814,
+   "kind": "shop/nutrition_supplements",
+   "name": "Henock Boutique",
+   "tags": {
+    "name": "Henock Boutique",
+    "shop": "nutrition_supplements"
+   }
+  },
+  {
+   "id": "way/792110503",
+   "lat": -4.324647,
+   "lon": 15.303009,
+   "kind": "amenity/hospital",
+   "name": "Hôpital pédiatrique de Kalembelembe",
+   "tags": {
+    "name": "Hôpital pédiatrique de Kalembelembe",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Avenue Kalembelembe",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/422192695",
+   "lat": -4.325048,
+   "lon": 15.306979,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Kabe",
+   "tags": {
+    "name": "Hôtel Kabe",
+    "tourism": "hotel",
+    "addr:street": "Rue de Kibati",
+    "addr:housenumber": "166",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/5939627786",
+   "lat": -4.329142,
+   "lon": 15.305664,
+   "kind": "tourism/apartment",
+   "name": "Immeuble Marguerite",
+   "tags": {
+    "name": "Immeuble Marguerite",
+    "tourism": "apartment",
+    "addr:street": "Tshimanga",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "way/1389924632",
+   "lat": -4.324291,
+   "lon": 15.304214,
+   "kind": "amenity/university",
+   "name": "Institut National du Travail Social",
+   "tags": {
+    "name": "Institut National du Travail Social",
+    "amenity": "university",
+    "addr:street": "Avenue Kalembelembe",
+    "addr:housenumber": "185",
+    "addr:city": "Kinshasa",
+    "website": "https://www.ints-kin.net"
+   }
+  },
+  {
+   "id": "node/6282653585",
+   "lat": -4.322475,
+   "lon": 15.305172,
+   "kind": "amenity/school",
+   "name": "Institut Saint Jean Baptiste",
+   "tags": {
+    "name": "Institut Saint Jean Baptiste",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/9974921865",
+   "lat": -4.318587,
+   "lon": 15.314705,
+   "kind": "amenity/university",
+   "name": "Institut Supérieur des Sciences de Santé de la Croix-Rouge (ISSS/CR)",
+   "tags": {
+    "name": "Institut Supérieur des Sciences de Santé de la Croix-Rouge (ISSS/CR)",
+    "amenity": "university",
+    "addr:street": "Avenue de la Croix Rouge",
+    "addr:housenumber": "74",
+    "addr:city": "Kinshasa, Q. Aketi"
+   }
+  },
+  {
+   "id": "node/2079091259",
+   "lat": -4.324669,
+   "lon": 15.304726,
+   "kind": "shop/books",
+   "name": "L'Harmattan",
+   "tags": {
+    "name": "L'Harmattan",
+    "shop": "books",
+    "addr:street": "Avenue Nyangwe",
+    "addr:housenumber": "185",
+    "addr:city": "Lingwala",
+    "opening_hours": "Mo-Fr 08:30-18:00;Sa 08:30-12:00",
+    "phone": "099 869 76 03",
+    "website": "https://www.editions-harmattan.fr/catalogue/structure_pop.asp?no=171&table=structures"
+   }
+  },
+  {
+   "id": "node/3441134568",
+   "lat": -4.32817,
+   "lon": 15.304484,
+   "kind": "amenity/place_of_worship",
+   "name": "La Borne",
+   "tags": {
+    "name": "La Borne",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/670907909",
+   "lat": -4.322797,
+   "lon": 15.305003,
+   "kind": "amenity/community_centre",
+   "name": "La Palmaraie",
+   "tags": {
+    "name": "La Palmaraie",
+    "amenity": "community_centre",
+    "addr:street": "Rue de Kabalo",
+    "addr:housenumber": "177",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/13893855101",
+   "lat": -4.330997,
+   "lon": 15.307122,
+   "kind": "amenity/shelter",
+   "name": "Lotala repos",
+   "tags": {
+    "name": "Lotala repos",
+    "amenity": "shelter"
+   }
+  },
+  {
+   "id": "way/129297065",
+   "lat": -4.32295,
+   "lon": 15.310969,
+   "kind": "amenity/school",
+   "name": "Lycée Kabambare",
+   "tags": {
+    "name": "Lycée Kabambare",
+    "amenity": "school",
+    "addr:street": "Avenue Kabambare",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/4928348810",
+   "lat": -4.326035,
+   "lon": 15.306957,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Mahenge",
+   "tags": {
+    "name": "Mahenge",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "relation/19180485",
+   "lat": -4.321283,
+   "lon": 15.312397,
+   "kind": "office/government",
+   "name": "Maison Communale de Kinshasa",
+   "tags": {
+    "name": "Maison Communale de Kinshasa",
+    "office": "government",
+    "addr:street": "Avenue Kabambare",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/1338495836",
+   "lat": -4.324036,
+   "lon": 15.305047,
+   "kind": "amenity/marketplace",
+   "name": "Marché municipal de Kalembelembe",
+   "tags": {
+    "name": "Marché municipal de Kalembelembe",
+    "amenity": "marketplace",
+    "addr:street": "Avenue Kalembelembe",
+    "addr:city": "Lingwala"
+   }
+  },
+  {
+   "id": "way/129297270",
+   "lat": -4.327703,
+   "lon": 15.317103,
+   "kind": "amenity/marketplace",
+   "name": "Marché Somba Zigida",
+   "tags": {
+    "name": "Marché Somba Zigida",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/6030334308",
+   "lat": -4.321626,
+   "lon": 15.304936,
+   "kind": "tourism/hotel",
+   "name": "Minos de Londres",
+   "tags": {
+    "name": "Minos de Londres",
+    "tourism": "hotel",
+    "addr:street": "Avenue Isangi",
+    "addr:housenumber": "175",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/6306171407",
+   "lat": -4.325908,
+   "lon": 15.306649,
+   "kind": "shop/boutique",
+   "name": "Mode au centre",
+   "tags": {
+    "name": "Mode au centre",
+    "shop": "boutique",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/547207549",
+   "lat": -4.322485,
+   "lon": 15.312231,
+   "kind": "amenity/theatre",
+   "name": "Mongita",
+   "tags": {
+    "name": "Mongita",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/13758435514",
+   "lat": -4.330684,
+   "lon": 15.306598,
+   "kind": "amenity/cafe",
+   "name": "odc",
+   "tags": {
+    "name": "odc",
+    "amenity": "cafe",
+    "addr:street": "huilerie",
+    "addr:housenumber": "04",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/13758540140",
+   "lat": -4.330935,
+   "lon": 15.306798,
+   "kind": "amenity/bank",
+   "name": "ODC",
+   "tags": {
+    "name": "ODC",
+    "amenity": "bank",
+    "addr:street": "Huillerie",
+    "addr:housenumber": "1",
+    "addr:city": "Kinshasa",
+    "opening_hours": "09-17"
+   }
+  },
+  {
+   "id": "node/13658968269",
+   "lat": -4.331206,
+   "lon": 15.306838,
+   "kind": "amenity/hospital",
+   "name": "orange center digital",
+   "tags": {
+    "name": "orange center digital",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/13661951202",
+   "lat": -4.331077,
+   "lon": 15.306632,
+   "kind": "tourism/caravan_site",
+   "name": "orange digital center",
+   "tags": {
+    "name": "orange digital center",
+    "tourism": "caravan_site"
+   }
+  },
+  {
+   "id": "node/2462775044",
+   "lat": -4.330973,
+   "lon": 15.306508,
+   "kind": "office/educational_institution",
+   "name": "Orange Digital Center",
+   "tags": {
+    "name": "Orange Digital Center",
+    "office": "educational_institution",
+    "addr:street": "Avenue des Huileries",
+    "addr:city": "Kinshasa",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "website": "https://www.orangedigitalcenters.com/country/cd/home"
+   }
+  },
+  {
+   "id": "node/7856381337",
+   "lat": -4.323612,
+   "lon": 15.308555,
+   "kind": "amenity/restaurant",
+   "name": "Pacifique hotel",
+   "tags": {
+    "name": "Pacifique hotel",
+    "amenity": "restaurant",
+    "addr:street": "luvungi",
+    "opening_hours": "Mo-Su 09:00-12:00, 11:00-18:00",
+    "website": "www.pacifiquehotel.com"
+   }
+  },
+  {
+   "id": "relation/2749795",
+   "lat": -4.327807,
+   "lon": 15.305789,
+   "kind": "shop/bakery",
+   "name": "Pain Victoire",
+   "tags": {
+    "name": "Pain Victoire",
+    "shop": "bakery",
+    "addr:street": "Avenue Kabinda",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/988299069",
+   "lat": -4.32721,
+   "lon": 15.310027,
+   "kind": "amenity/place_of_worship",
+   "name": "paroisse kinshasa 1 FEPACO",
+   "tags": {
+    "name": "paroisse kinshasa 1 FEPACO",
+    "amenity": "place_of_worship",
+    "addr:street": "Rue de Mbanza-Ngungu",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/8906440664",
+   "lat": -4.321227,
+   "lon": 15.317799,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie Adenine",
+   "tags": {
+    "name": "Pharmacie Adenine",
+    "amenity": "pharmacy",
+    "addr:street": "Kindu",
+    "addr:housenumber": "54",
+    "opening_hours": "06:00-22:00",
+    "contact:phone": "+243997551724;+243824533153"
+   }
+  },
+  {
+   "id": "node/8906423081",
+   "lat": -4.319243,
+   "lon": 15.320218,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du Kasaï",
+   "tags": {
+    "name": "Pharmacie du Kasaï",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenue Kalembelembe",
+    "addr:housenumber": "25",
+    "opening_hours": "07:30-22:00",
+    "contact:phone": "+243810755985"
+   }
+  },
+  {
+   "id": "node/4927944271",
+   "lat": -4.319627,
+   "lon": 15.303157,
+   "kind": "amenity/waste_transfer_station",
+   "name": "PLC",
+   "tags": {
+    "name": "PLC",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "node/6428023085",
+   "lat": -4.319832,
+   "lon": 15.30206,
+   "kind": "leisure/park",
+   "name": "PLZ",
+   "tags": {
+    "name": "PLZ",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9065877896",
+   "lat": -4.322534,
+   "lon": 15.315843,
+   "kind": "amenity/clinic",
+   "name": "Polyclinique DIAP",
+   "tags": {
+    "name": "Polyclinique DIAP",
+    "amenity": "clinic",
+    "addr:street": "KIBATI",
+    "addr:housenumber": "76"
+   }
+  },
+  {
+   "id": "node/8914848210",
+   "lat": -4.323244,
+   "lon": 15.308764,
+   "kind": "amenity/clinic",
+   "name": "Polyclinique Obed",
+   "tags": {
+    "name": "Polyclinique Obed",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/2172461520",
+   "lat": -4.324333,
+   "lon": 15.304573,
+   "kind": "amenity/post_office",
+   "name": "Poste de Lingwala",
+   "tags": {
+    "name": "Poste de Lingwala",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/4927944275",
+   "lat": -4.330407,
+   "lon": 15.314042,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Poste-Transit",
+   "tags": {
+    "name": "Poste-Transit",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "way/547208298",
+   "lat": -4.320847,
+   "lon": 15.316787,
+   "kind": "amenity/post_office",
+   "name": "quartier boyoma",
+   "tags": {
+    "name": "quartier boyoma",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/5552327379",
+   "lat": -4.319098,
+   "lon": 15.305069,
+   "kind": "amenity/bank",
+   "name": "Rawbank",
+   "tags": {
+    "name": "Rawbank",
+    "amenity": "bank",
+    "addr:street": "Rue de Mahenge",
+    "addr:city": "kinshasa"
+   }
+  },
+  {
+   "id": "node/13121081103",
+   "lat": -4.325649,
+   "lon": 15.317227,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Chez Maman Judith",
+   "tags": {
+    "name": "Restaurant Chez Maman Judith",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11248544937",
+   "lat": -4.331778,
+   "lon": 15.314496,
+   "kind": "tourism/artwork",
+   "name": "Robo Roulage De Pont Kapi",
+   "tags": {
+    "name": "Robo Roulage De Pont Kapi",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6030026399",
+   "lat": -4.32063,
+   "lon": 15.301862,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint Jean Marie Muzei",
+   "tags": {
+    "name": "Saint Jean Marie Muzei",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/1389924633",
+   "lat": -4.32226,
+   "lon": 15.303408,
+   "kind": "amenity/school",
+   "name": "Saint Jean Marie Muzeyi",
+   "tags": {
+    "name": "Saint Jean Marie Muzeyi",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/129296881",
+   "lat": -4.323527,
+   "lon": 15.313272,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint Pierre",
+   "tags": {
+    "name": "Saint Pierre",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenue Kasa-Vubu",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/1275840552",
+   "lat": -4.323729,
+   "lon": 15.321011,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint Rombaut",
+   "tags": {
+    "name": "Saint Rombaut",
+    "amenity": "place_of_worship",
+    "addr:street": "Rue de Maluku",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/4928348811",
+   "lat": -4.328344,
+   "lon": 15.310842,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Sankuru",
+   "tags": {
+    "name": "Sankuru",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "node/2148448313",
+   "lat": -4.325073,
+   "lon": 15.305924,
+   "kind": "amenity/pub",
+   "name": "Sous les safoutiers",
+   "tags": {
+    "name": "Sous les safoutiers",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/129297066",
+   "lat": -4.322616,
+   "lon": 15.312868,
+   "kind": "leisure/stadium",
+   "name": "Stade Cardinal Malula",
+   "tags": {
+    "name": "Stade Cardinal Malula",
+    "leisure": "stadium",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "way/4402561",
+   "lat": -4.330276,
+   "lon": 15.310364,
+   "kind": "leisure/stadium",
+   "name": "Stade des Martyrs de la Pentecôte",
+   "tags": {
+    "name": "Stade des Martyrs de la Pentecôte",
+    "leisure": "stadium",
+    "addr:city": "kinshasa"
+   }
+  },
+  {
+   "id": "node/9977060283",
+   "lat": -4.332255,
+   "lon": 15.314931,
+   "kind": "amenity/fuel",
+   "name": "Station Sendwe KMOil",
+   "tags": {
+    "name": "Station Sendwe KMOil",
+    "amenity": "fuel",
+    "opening_hours": "Mo-Su,PH 09:00-22:00"
+   }
+  },
+  {
+   "id": "way/1376467075",
+   "lat": -4.325431,
+   "lon": 15.313128,
+   "kind": "amenity/fuel",
+   "name": "Station Total Service",
+   "tags": {
+    "name": "Station Total Service",
+    "amenity": "fuel",
+    "addr:street": "Avenue Kasa-Vubu",
+    "addr:city": "Kinshasa"
+   }
+  },
+  {
+   "id": "node/4927944267",
+   "lat": -4.330032,
+   "lon": 15.317332,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Type K",
+   "tags": {
+    "name": "Type K",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "node/4928348812",
+   "lat": -4.324232,
+   "lon": 15.310929,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Village",
+   "tags": {
+    "name": "Village",
+    "amenity": "waste_transfer_station"
+   }
+  },
+  {
+   "id": "way/547207548",
+   "lat": -4.321706,
+   "lon": 15.314102,
+   "kind": "amenity/school",
+   "name": "Village Bondeko",
+   "tags": {
+    "name": "Village Bondeko",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/676271965",
+   "lat": -4.326586,
+   "lon": 15.307233,
+   "kind": "amenity/fuel",
+   "name": "X-Congo",
+   "tags": {
+    "name": "X-Congo",
+    "amenity": "fuel",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "way/1369606385",
+   "lat": -4.329609,
+   "lon": 15.318437,
+   "kind": "amenity/marketplace",
+   "name": "Zigida",
+   "tags": {
+    "name": "Zigida",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/4928348808",
+   "lat": -4.312119,
+   "lon": 15.307473,
+   "kind": "amenity/waste_transfer_station",
+   "name": "Zoo",
+   "tags": {
+    "name": "Zoo",
+    "amenity": "waste_transfer_station"
+   }
+  }
+ ]
+}

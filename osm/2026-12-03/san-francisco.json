@@ -1,0 +1,4207 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "san-francisco",
+ "point": {
+  "lat": 37.775,
+  "lon": -122.41944
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:55:33.078Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:53:41Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/14346007138",
+   "lat": 37.782037,
+   "lon": -122.410878,
+   "kind": "shop/convenience",
+   "name": "1010 Market Convenience Store",
+   "tags": {
+    "name": "1010 Market Convenience Store",
+    "shop": "convenience",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1010"
+   }
+  },
+  {
+   "id": "node/4270584674",
+   "lat": 37.769057,
+   "lon": -122.417648,
+   "kind": "leisure/sports_centre",
+   "name": "10th Planet Jiu Jitsu - San Francisco",
+   "tags": {
+    "name": "10th Planet Jiu Jitsu - San Francisco",
+    "leisure": "sports_centre",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "261",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "07:30-20:30"
+   }
+  },
+  {
+   "id": "way/243466340",
+   "lat": 37.77192,
+   "lon": -122.411292,
+   "kind": "amenity/car_wash",
+   "name": "10th Street Car Wash",
+   "tags": {
+    "name": "10th Street Car Wash",
+    "amenity": "car_wash",
+    "addr:street": "Harrison Street",
+    "addr:housenumber": "1394",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/11777394319",
+   "lat": 37.772188,
+   "lon": -122.414807,
+   "kind": "shop/car_repair",
+   "name": "11th Street Auto Repair",
+   "tags": {
+    "name": "11th Street Auto Repair",
+    "shop": "car_repair",
+    "addr:street": "11th Street",
+    "addr:housenumber": "270"
+   }
+  },
+  {
+   "id": "node/6824083568",
+   "lat": 37.773936,
+   "lon": -122.416393,
+   "kind": "amenity/dojo",
+   "name": "11th Street Dojo",
+   "tags": {
+    "name": "11th Street Dojo",
+    "amenity": "dojo"
+   }
+  },
+  {
+   "id": "way/255956517",
+   "lat": 37.771486,
+   "lon": -122.416766,
+   "kind": "amenity/restaurant",
+   "name": "1601 Bar And Kitchen",
+   "tags": {
+    "name": "1601 Bar And Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2869403684",
+   "lat": 37.771903,
+   "lon": -122.413482,
+   "kind": "office/company",
+   "name": "42Floors",
+   "tags": {
+    "name": "42Floors",
+    "office": "company",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1475",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "website": "https://42floors.com/"
+   }
+  },
+  {
+   "id": "way/121024970",
+   "lat": 37.769773,
+   "lon": -122.430786,
+   "kind": "amenity/social_facility",
+   "name": "462 Duboce Apartments",
+   "tags": {
+    "name": "462 Duboce Apartments",
+    "amenity": "social_facility",
+    "addr:street": "Duboce Avenue",
+    "addr:housenumber": "462",
+    "website": "https://www.bridgehousing.com/properties/duboce"
+   }
+  },
+  {
+   "id": "way/990987746",
+   "lat": 37.781624,
+   "lon": -122.411906,
+   "kind": "leisure/dog_park",
+   "name": "50 Jones Dog Jog",
+   "tags": {
+    "name": "50 Jones Dog Jog",
+    "leisure": "dog_park",
+    "addr:street": "Jones Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/11817396091",
+   "lat": 37.780591,
+   "lon": -122.407997,
+   "kind": "shop/convenience",
+   "name": "6th Gift & More",
+   "tags": {
+    "name": "6th Gift & More",
+    "shop": "convenience",
+    "addr:street": "6th Street",
+    "addr:housenumber": "133",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/5497219655",
+   "lat": 37.776448,
+   "lon": -122.42554,
+   "kind": "shop/furniture",
+   "name": "7th Avenue",
+   "tags": {
+    "name": "7th Avenue",
+    "shop": "furniture",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "555",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "website": "https://7thavenue.co/"
+   }
+  },
+  {
+   "id": "node/4370393292",
+   "lat": 37.77686,
+   "lon": -122.408938,
+   "kind": "shop/tattoo",
+   "name": "7th Son",
+   "tags": {
+    "name": "7th Son",
+    "shop": "tattoo",
+    "addr:street": "Langton Street",
+    "addr:housenumber": "65",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/11702308292",
+   "lat": 37.782013,
+   "lon": -122.413758,
+   "kind": "office/association",
+   "name": "826 Valencia Tenderloin Center",
+   "tags": {
+    "name": "826 Valencia Tenderloin Center",
+    "office": "association"
+   }
+  },
+  {
+   "id": "way/583387614",
+   "lat": 37.774438,
+   "lon": -122.409453,
+   "kind": "amenity/bicycle_rental",
+   "name": "8th St at Ringold St",
+   "tags": {
+    "name": "8th St at Ringold St",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4396883896",
+   "lat": 37.776621,
+   "lon": -122.412348,
+   "kind": "shop/laundry",
+   "name": "8th Street Laundry",
+   "tags": {
+    "name": "8th Street Laundry",
+    "shop": "laundry",
+    "addr:street": "8th Street",
+    "addr:housenumber": "164",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/2056681979",
+   "lat": 37.770728,
+   "lon": -122.408147,
+   "kind": "shop/furniture",
+   "name": "9th Street Designer Clearance",
+   "tags": {
+    "name": "9th Street Designer Clearance",
+    "shop": "furniture",
+    "addr:street": "9th Street",
+    "addr:housenumber": "540",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Su 11:30-19:00"
+   }
+  },
+  {
+   "id": "node/4631886603",
+   "lat": 37.766888,
+   "lon": -122.418349,
+   "kind": "shop/laundry",
+   "name": "A Laundromat",
+   "tags": {
+    "name": "A Laundromat",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/4865456121",
+   "lat": 37.776881,
+   "lon": -122.423967,
+   "kind": "amenity/restaurant",
+   "name": "a Mano",
+   "tags": {
+    "name": "a Mano",
+    "amenity": "restaurant",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "450",
+    "opening_hours": "Mo-Th 11:30-21:30; Fr 11:30-22:30; Sa 11:00-22:30; Su 11:00-21:00",
+    "phone": "+1-415-506-7401",
+    "website": "https://www.amanosf.com"
+   }
+  },
+  {
+   "id": "node/9675602892",
+   "lat": 37.776736,
+   "lon": -122.4232,
+   "kind": "shop/clothes",
+   "name": "A.P.C.",
+   "tags": {
+    "name": "A.P.C.",
+    "shop": "clothes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "411",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 11:00-19:00; Su 11:00-18:00",
+    "phone": "+1 415-231-5440",
+    "website": "https://www.apc-us.com/"
+   }
+  },
+  {
+   "id": "node/358858483",
+   "lat": 37.77949,
+   "lon": -122.414208,
+   "kind": "office/security",
+   "name": "ABA Protection",
+   "tags": {
+    "name": "ABA Protection",
+    "office": "security",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1170",
+    "phone": "+1 866-233-8299",
+    "website": "https://abaprotection.com"
+   }
+  },
+  {
+   "id": "way/165846558",
+   "lat": 37.780891,
+   "lon": -122.416141,
+   "kind": "tourism/hotel",
+   "name": "Abigail Hotel",
+   "tags": {
+    "name": "Abigail Hotel",
+    "tourism": "hotel",
+    "addr:street": "McAllister Street",
+    "addr:housenumber": "246",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/3317120154",
+   "lat": 37.777038,
+   "lon": -122.422855,
+   "kind": "amenity/restaurant",
+   "name": "Absinthe Brasserie & Bar",
+   "tags": {
+    "name": "Absinthe Brasserie & Bar",
+    "amenity": "restaurant",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "398",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "We-Sa 11:30-22:00,Su 11:00-21:00",
+    "phone": "+1 415-551-1590",
+    "website": "https://www.absinthe.com/"
+   }
+  },
+  {
+   "id": "node/378440021",
+   "lat": 37.764946,
+   "lon": -122.423538,
+   "kind": "amenity/bar",
+   "name": "ABV",
+   "tags": {
+    "name": "ABV",
+    "amenity": "bar",
+    "addr:street": "16th Street",
+    "addr:housenumber": "3174",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Su 16:00-26:00",
+    "phone": "+1 415 4004748",
+    "website": "https://www.abvsf.com/"
+   }
+  },
+  {
+   "id": "way/1156811811",
+   "lat": 37.77767,
+   "lon": -122.418882,
+   "kind": "amenity/university",
+   "name": "Academy of Art University",
+   "tags": {
+    "name": "Academy of Art University",
+    "amenity": "university",
+    "website": "https://cdn-academywww.pressidium.com/wp-content/uploads/academy-art-u-campus-map.pdf?pdf=campus-map"
+   }
+  },
+  {
+   "id": "way/1156811812",
+   "lat": 37.782401,
+   "lon": -122.419419,
+   "kind": "amenity/university",
+   "name": "Academy of Art University",
+   "tags": {
+    "name": "Academy of Art University",
+    "amenity": "university",
+    "website": "https://cdn-academywww.pressidium.com/wp-content/uploads/academy-art-u-campus-map.pdf?pdf=campus-map"
+   }
+  },
+  {
+   "id": "way/256045018",
+   "lat": 37.782401,
+   "lon": -122.419409,
+   "kind": "amenity/school",
+   "name": "Academy of Art University - School of Fashion",
+   "tags": {
+    "name": "Academy of Art University - School of Fashion",
+    "amenity": "school",
+    "addr:street": "Polk Street",
+    "addr:housenumber": "625",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/4134420494",
+   "lat": 37.764363,
+   "lon": -122.419442,
+   "kind": "office/accountant",
+   "name": "Accounting & Taxes",
+   "tags": {
+    "name": "Accounting & Taxes",
+    "office": "accountant"
+   }
+  },
+  {
+   "id": "node/11705171055",
+   "lat": 37.783718,
+   "lon": -122.415205,
+   "kind": "shop/car_repair",
+   "name": "Accurate Auto Body, Inc.",
+   "tags": {
+    "name": "Accurate Auto Body, Inc.",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/2338837668",
+   "lat": 37.764776,
+   "lon": -122.422046,
+   "kind": "shop/money_lender",
+   "name": "ACE Cash Express",
+   "tags": {
+    "name": "ACE Cash Express",
+    "shop": "money_lender",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "500;502",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su off",
+    "phone": "+1-415-861-2220",
+    "website": "https://www.acecashexpress.com/locations/california/san-francisco/4619/"
+   }
+  },
+  {
+   "id": "node/13141856473",
+   "lat": 37.770933,
+   "lon": -122.412616,
+   "kind": "craft/glaziery",
+   "name": "Ace Glass Company",
+   "tags": {
+    "name": "Ace Glass Company",
+    "craft": "glaziery"
+   }
+  },
+  {
+   "id": "node/1314439506",
+   "lat": 37.767619,
+   "lon": -122.428519,
+   "kind": "shop/doityourself",
+   "name": "Ace Hardware",
+   "tags": {
+    "name": "Ace Hardware",
+    "shop": "doityourself",
+    "addr:street": "Market Street",
+    "addr:housenumber": "2075",
+    "addr:postcode": "94114-1315",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su 10:00-17:00",
+    "phone": "+1 415-934-9010"
+   }
+  },
+  {
+   "id": "node/3277643561",
+   "lat": 37.765055,
+   "lon": -122.414262,
+   "kind": "office/yes",
+   "name": "Ace Mailing",
+   "tags": {
+    "name": "Ace Mailing",
+    "office": "yes",
+    "addr:street": "16th Street",
+    "addr:housenumber": "2757",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-863-4223",
+    "website": "https://acemailingsf.com/"
+   }
+  },
+  {
+   "id": "way/219783369",
+   "lat": 37.771632,
+   "lon": -122.408551,
+   "kind": "craft/plumber",
+   "name": "Ace Plumbing and Rooter, Inc",
+   "tags": {
+    "name": "Ace Plumbing and Rooter, Inc",
+    "craft": "plumber",
+    "addr:street": "Bryant Street",
+    "addr:housenumber": "1090",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9657119194",
+   "lat": 37.776714,
+   "lon": -122.422793,
+   "kind": "shop/florist",
+   "name": "ACME Floral",
+   "tags": {
+    "name": "ACME Floral",
+    "shop": "florist",
+    "addr:street": "Gough Street",
+    "addr:housenumber": "334",
+    "opening_hours": "Tu-Sa 11:00-18:00",
+    "phone": "+1 415-937-4407",
+    "website": "https://acmefloral.com/"
+   }
+  },
+  {
+   "id": "node/14256835437",
+   "lat": 37.772337,
+   "lon": -122.429585,
+   "kind": "shop/florist",
+   "name": "Acme Floral Co.",
+   "tags": {
+    "name": "Acme Floral Co.",
+    "shop": "florist",
+    "addr:street": "Haight Street",
+    "addr:housenumber": "442"
+   }
+  },
+  {
+   "id": "way/132605462",
+   "lat": 37.771695,
+   "lon": -122.414742,
+   "kind": "shop/doityourself",
+   "name": "Action Rentals",
+   "tags": {
+    "name": "Action Rentals",
+    "shop": "doityourself",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1526",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9536589865",
+   "lat": 37.770804,
+   "lon": -122.43034,
+   "kind": "healthcare/alternative",
+   "name": "Acupuncture, Ann Perkins",
+   "tags": {
+    "name": "Acupuncture, Ann Perkins",
+    "healthcare": "alternative",
+    "phone": "+1 415 7229848"
+   }
+  },
+  {
+   "id": "node/2819626538",
+   "lat": 37.783903,
+   "lon": -122.412018,
+   "kind": "shop/car_repair",
+   "name": "Advance Auto Repair",
+   "tags": {
+    "name": "Advance Auto Repair",
+    "shop": "car_repair",
+    "addr:street": "Eddy Street",
+    "addr:housenumber": "265",
+    "addr:postcode": "94102",
+    "phone": "+1 415 5521831"
+   }
+  },
+  {
+   "id": "node/13139645471",
+   "lat": 37.773784,
+   "lon": -122.423684,
+   "kind": "amenity/ski_school",
+   "name": "Adventurous",
+   "tags": {
+    "name": "Adventurous",
+    "amenity": "ski_school"
+   }
+  },
+  {
+   "id": "way/1571253258",
+   "lat": 37.776577,
+   "lon": -122.423962,
+   "kind": "shop/clothes",
+   "name": "Aether",
+   "tags": {
+    "name": "Aether",
+    "shop": "clothes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "489",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/6381489728",
+   "lat": 37.778195,
+   "lon": -122.42925,
+   "kind": "amenity/arts_centre",
+   "name": "African American Art & Culture Complex",
+   "tags": {
+    "name": "African American Art & Culture Complex",
+    "amenity": "arts_centre",
+    "website": "https://aaacc.org/"
+   }
+  },
+  {
+   "id": "node/3873879798",
+   "lat": 37.777032,
+   "lon": -122.423171,
+   "kind": "amenity/pub",
+   "name": "Afterwork Bar",
+   "tags": {
+    "name": "Afterwork Bar",
+    "amenity": "pub",
+    "addr:street": "Gough Street",
+    "addr:housenumber": "409",
+    "opening_hours": "Mo-Th 16:00-22:00; Fr 16:00-23:00; Sa 14:00-23:00; Su 11:00-22:00",
+    "website": "https://www.afterworkbarsf.com/"
+   }
+  },
+  {
+   "id": "way/219783467",
+   "lat": 37.772294,
+   "lon": -122.407632,
+   "kind": "amenity/restaurant",
+   "name": "Agrodolce Provisions",
+   "tags": {
+    "name": "Agrodolce Provisions",
+    "amenity": "restaurant",
+    "addr:street": "Bryant Street",
+    "addr:housenumber": "1016",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Fr 12:00-16:00",
+    "website": "https://agrodolcesf.com/"
+   }
+  },
+  {
+   "id": "node/4004988133",
+   "lat": 37.77695,
+   "lon": -122.423345,
+   "kind": "shop/optician",
+   "name": "Ahlem",
+   "tags": {
+    "name": "Ahlem",
+    "shop": "optician",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "416",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "We-Su 11:00-19:00",
+    "phone": "+1 415-400-4442",
+    "website": "https://www.ahlemeyewear.com/pages/stores"
+   }
+  },
+  {
+   "id": "way/256035273",
+   "lat": 37.780542,
+   "lon": -122.411795,
+   "kind": "tourism/hotel",
+   "name": "Aida Hotel",
+   "tags": {
+    "name": "Aida Hotel",
+    "tourism": "hotel",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1083;1087"
+   }
+  },
+  {
+   "id": "node/14077454126",
+   "lat": 37.775759,
+   "lon": -122.419651,
+   "kind": "amenity/clinic",
+   "name": "AITC Immunization & Travel Clinic",
+   "tags": {
+    "name": "AITC Immunization & Travel Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Van Ness Avenue",
+    "addr:housenumber": "27",
+    "addr:postcode": "94102",
+    "opening_hours": "Mo-Fr \"by appointment\"",
+    "website": "https://www.sf.gov/location--aitc-immunization-travel-clinic"
+   }
+  },
+  {
+   "id": "node/983388331",
+   "lat": 37.778196,
+   "lon": -122.415744,
+   "kind": "amenity/bar",
+   "name": "AJ's Bar",
+   "tags": {
+    "name": "AJ's Bar",
+    "amenity": "bar",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1250"
+   }
+  },
+  {
+   "id": "way/247957676",
+   "lat": 37.774047,
+   "lon": -122.408531,
+   "kind": "amenity/fast_food",
+   "name": "AK Subs",
+   "tags": {
+    "name": "AK Subs",
+    "amenity": "fast_food",
+    "addr:street": "8th Street",
+    "addr:housenumber": "397",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 06:30-15:00",
+    "phone": "+1 415-241-9600",
+    "website": "https://www.aksubs.net/"
+   }
+  },
+  {
+   "id": "way/251379303",
+   "lat": 37.775642,
+   "lon": -122.408847,
+   "kind": "amenity/restaurant",
+   "name": "Akari Japanese Bistro",
+   "tags": {
+    "name": "Akari Japanese Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1157",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Th 11:30-14:00,17:30-21:00; Fr,Sa 11:30-14:00,17:30-22:00",
+    "website": "https://www.akari-japanese.com/"
+   }
+  },
+  {
+   "id": "node/12347128182",
+   "lat": 37.776088,
+   "lon": -122.407325,
+   "kind": "shop/trade",
+   "name": "Alameda Electrical Distributors",
+   "tags": {
+    "name": "Alameda Electrical Distributors",
+    "shop": "trade"
+   }
+  },
+  {
+   "id": "node/3321734312",
+   "lat": 37.776017,
+   "lon": -122.431495,
+   "kind": "amenity/cafe",
+   "name": "Alamo Square Cafe",
+   "tags": {
+    "name": "Alamo Square Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/261412256",
+   "lat": 37.773997,
+   "lon": -122.432362,
+   "kind": "healthcare/rehabilitation",
+   "name": "Alcohol Rehab San Francisco",
+   "tags": {
+    "name": "Alcohol Rehab San Francisco",
+    "healthcare": "rehabilitation",
+    "addr:street": "600 Steiner St",
+    "addr:housenumber": "510",
+    "addr:postcode": "94117",
+    "addr:city": "San Francisco",
+    "phone": "+1-213-433-5877",
+    "website": "http://alcoholrehabsanfrancisco.com/"
+   }
+  },
+  {
+   "id": "way/256051611",
+   "lat": 37.784261,
+   "lon": -122.419706,
+   "kind": "tourism/motel",
+   "name": "Alexis Park Tenderloin",
+   "tags": {
+    "name": "Alexis Park Tenderloin",
+    "tourism": "motel",
+    "addr:street": "Polk Street",
+    "addr:housenumber": "825"
+   }
+  },
+  {
+   "id": "node/10555829844",
+   "lat": 37.764812,
+   "lon": -122.4214,
+   "kind": "amenity/fast_food",
+   "name": "Alhamra",
+   "tags": {
+    "name": "Alhamra",
+    "amenity": "fast_food",
+    "addr:street": "16th Street",
+    "addr:housenumber": "3083",
+    "opening_hours": "11:00-23:00",
+    "phone": "+1 415-621-3935"
+   }
+  },
+  {
+   "id": "node/2895323815",
+   "lat": 37.775217,
+   "lon": -122.419518,
+   "kind": "amenity/cafe",
+   "name": "All Star Cafe",
+   "tags": {
+    "name": "All Star Cafe",
+    "amenity": "cafe",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1500",
+    "addr:postcode": "94102",
+    "opening_hours": "24/7",
+    "phone": "+1 4152529888"
+   }
+  },
+  {
+   "id": "node/8689758450",
+   "lat": 37.77633,
+   "lon": -122.415067,
+   "kind": "amenity/cafe",
+   "name": "All Star Cafe",
+   "tags": {
+    "name": "All Star Cafe",
+    "amenity": "cafe",
+    "addr:street": "9th Street",
+    "addr:housenumber": "98",
+    "addr:postcode": "94103",
+    "opening_hours": "Mo-Sa 06:15-17:45; Su 07:00-17:45",
+    "phone": "+1 415-863-4949",
+    "website": "https://www.grubhub.com/restaurant/all-star-cafe-98-9th-st-san-francisco/321637"
+   }
+  },
+  {
+   "id": "node/10897666097",
+   "lat": 37.776465,
+   "lon": -122.425254,
+   "kind": "shop/clothes",
+   "name": "Alla Prima",
+   "tags": {
+    "name": "Alla Prima",
+    "shop": "clothes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "539"
+   }
+  },
+  {
+   "id": "way/230607753",
+   "lat": 37.772569,
+   "lon": -122.421947,
+   "kind": "amenity/social_facility",
+   "name": "Allen Hotel",
+   "tags": {
+    "name": "Allen Hotel",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "way/260142662",
+   "lat": 37.783564,
+   "lon": -122.414499,
+   "kind": "tourism/hotel",
+   "name": "Allen Hotel",
+   "tags": {
+    "name": "Allen Hotel",
+    "tourism": "hotel",
+    "addr:street": "Eddy Street",
+    "addr:housenumber": "401;403;405;409;411"
+   }
+  },
+  {
+   "id": "node/11777394334",
+   "lat": 37.774057,
+   "lon": -122.410978,
+   "kind": "office/company",
+   "name": "AlloyPD",
+   "tags": {
+    "name": "AlloyPD",
+    "office": "company",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1265"
+   }
+  },
+  {
+   "id": "node/4625139243",
+   "lat": 37.781786,
+   "lon": -122.415417,
+   "kind": "amenity/fast_food",
+   "name": "Allstars Donuts & Burgers",
+   "tags": {
+    "name": "Allstars Donuts & Burgers",
+    "amenity": "fast_food",
+    "addr:street": "Golden Gate Avenue",
+    "addr:housenumber": "290",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/1994586391",
+   "lat": 37.767705,
+   "lon": -122.42795,
+   "kind": "office/insurance",
+   "name": "Allstate",
+   "tags": {
+    "name": "Allstate",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/6824083567",
+   "lat": 37.772304,
+   "lon": -122.419473,
+   "kind": "shop/medical_supply",
+   "name": "Allure Mobility & Medical Supply",
+   "tags": {
+    "name": "Allure Mobility & Medical Supply",
+    "shop": "medical_supply",
+    "phone": "+1 415 447 0000"
+   }
+  },
+  {
+   "id": "node/9735505807",
+   "lat": 37.785375,
+   "lon": -122.417823,
+   "kind": "shop/tobacco",
+   "name": "Alma's Cigarettes and Pipes",
+   "tags": {
+    "name": "Alma's Cigarettes and Pipes",
+    "shop": "tobacco",
+    "addr:street": "Larkin Street",
+    "addr:housenumber": "808"
+   }
+  },
+  {
+   "id": "way/942674800",
+   "lat": 37.782438,
+   "lon": -122.412068,
+   "kind": "amenity/place_of_worship",
+   "name": "Alsabeel Masjid Noor Al Islam",
+   "tags": {
+    "name": "Alsabeel Masjid Noor Al Islam",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4370393289",
+   "lat": 37.777056,
+   "lon": -122.410832,
+   "kind": "tourism/gallery",
+   "name": "Alter Space",
+   "tags": {
+    "name": "Alter Space",
+    "tourism": "gallery",
+    "addr:street": "Howard Street",
+    "addr:housenumber": "1158",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/11280647964",
+   "lat": 37.776047,
+   "lon": -122.426304,
+   "kind": "shop/dry_cleaning",
+   "name": "Amazing Cleaners #2",
+   "tags": {
+    "name": "Amazing Cleaners #2",
+    "shop": "dry_cleaning",
+    "addr:street": "Laguna Street",
+    "addr:housenumber": "517",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/4163679777",
+   "lat": 37.781316,
+   "lon": -122.419328,
+   "kind": "amenity/school",
+   "name": "American Academy of English",
+   "tags": {
+    "name": "American Academy of English",
+    "amenity": "school",
+    "addr:street": "Golden Gate Avenue",
+    "addr:housenumber": "530"
+   }
+  },
+  {
+   "id": "node/6645406771",
+   "lat": 37.773617,
+   "lon": -122.430919,
+   "kind": "office/yes",
+   "name": "American Board of Foot and Ankle Surgery (ABFAS)",
+   "tags": {
+    "name": "American Board of Foot and Ankle Surgery (ABFAS)",
+    "office": "yes",
+    "addr:street": "Fillmore Street",
+    "addr:housenumber": "445"
+   }
+  },
+  {
+   "id": "node/6813200437",
+   "lat": 37.780984,
+   "lon": -122.411554,
+   "kind": "amenity/restaurant",
+   "name": "American Burgers & BBQ",
+   "tags": {
+    "name": "American Burgers & BBQ",
+    "amenity": "restaurant",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1063",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10112510219",
+   "lat": 37.773055,
+   "lon": -122.421582,
+   "kind": "healthcare/blood_donation",
+   "name": "American Red Cross",
+   "tags": {
+    "name": "American Red Cross",
+    "healthcare": "blood_donation",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1663",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/251379301",
+   "lat": 37.775667,
+   "lon": -122.408625,
+   "kind": "tourism/motel",
+   "name": "Americas Best Value Inn & Suites SOMA",
+   "tags": {
+    "name": "Americas Best Value Inn & Suites SOMA",
+    "tourism": "motel"
+   }
+  },
+  {
+   "id": "node/4631688566",
+   "lat": 37.784763,
+   "lon": -122.414607,
+   "kind": "amenity/marketplace",
+   "name": "Amigos",
+   "tags": {
+    "name": "Amigos",
+    "amenity": "marketplace",
+    "addr:street": "Ellis Street",
+    "addr:housenumber": "500"
+   }
+  },
+  {
+   "id": "node/2411692096",
+   "lat": 37.777038,
+   "lon": -122.41757,
+   "kind": "amenity/cafe",
+   "name": "Andersen Bakery",
+   "tags": {
+    "name": "Andersen Bakery",
+    "amenity": "cafe",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1390",
+    "addr:postcode": "94102",
+    "opening_hours": "Mo-Fr 07:00-15:00",
+    "phone": "+1-415-757-0090",
+    "website": "https://www.andersenbakeryusa.com/"
+   }
+  },
+  {
+   "id": "node/12356353509",
+   "lat": 37.776228,
+   "lon": -122.421581,
+   "kind": "amenity/restaurant",
+   "name": "Andina",
+   "tags": {
+    "name": "Andina",
+    "amenity": "restaurant",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "205",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "website": "https://andinasf.square.site/"
+   }
+  },
+  {
+   "id": "node/11699784776",
+   "lat": 37.783719,
+   "lon": -122.413463,
+   "kind": "shop/laundry",
+   "name": "Angkor Laundry",
+   "tags": {
+    "name": "Angkor Laundry",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/3940887840",
+   "lat": 37.7671,
+   "lon": -122.412987,
+   "kind": "amenity/animal_shelter",
+   "name": "Animal Care & Control",
+   "tags": {
+    "name": "Animal Care & Control",
+    "amenity": "animal_shelter",
+    "addr:street": "15th Street",
+    "addr:housenumber": "1200",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "website": "http://www.animalshelter.sfgov.org"
+   }
+  },
+  {
+   "id": "node/9655241060",
+   "lat": 37.776828,
+   "lon": -122.424297,
+   "kind": "amenity/bar",
+   "name": "Anina",
+   "tags": {
+    "name": "Anina",
+    "amenity": "bar",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "482",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Fr 14:00-01:00; Sa 13:00-01:00; Su 13:00-19:00; Mo-Tu 16:00-22:00; We 16:00-23:00; Th 15:00-01:00",
+    "website": "https://www.aninasf.com/"
+   }
+  },
+  {
+   "id": "relation/16254617",
+   "lat": 37.768803,
+   "lon": -122.421838,
+   "kind": "amenity/place_of_worship",
+   "name": "Annunciation Greek Orthodox Cathedral",
+   "tags": {
+    "name": "Annunciation Greek Orthodox Cathedral",
+    "amenity": "place_of_worship",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "245",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1-415-864-8000",
+    "website": "https://www.annunciation.org/"
+   }
+  },
+  {
+   "id": "node/530286649",
+   "lat": 37.767672,
+   "lon": -122.428436,
+   "kind": "shop/bakery",
+   "name": "Antoine's Cookie Shop",
+   "tags": {
+    "name": "Antoine's Cookie Shop",
+    "shop": "bakery",
+    "addr:street": "Market Street",
+    "addr:housenumber": "2073",
+    "addr:postcode": "94114",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/4742267441",
+   "lat": 37.775225,
+   "lon": -122.410012,
+   "kind": "amenity/restaurant",
+   "name": "Anton's Falafel House",
+   "tags": {
+    "name": "Anton's Falafel House",
+    "amenity": "restaurant",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1198",
+    "website": "https://www.antonsfalafelhouse.com/"
+   }
+  },
+  {
+   "id": "node/9354357657",
+   "lat": 37.784962,
+   "lon": -122.420949,
+   "kind": "amenity/cinema",
+   "name": "Apple Cinemas Van Ness",
+   "tags": {
+    "name": "Apple Cinemas Van Ness",
+    "amenity": "cinema",
+    "addr:street": "Van Ness Avenue",
+    "addr:housenumber": "1000",
+    "addr:postcode": "94109",
+    "addr:city": "San Francisco",
+    "website": "https://www.applecinemas.com/"
+   }
+  },
+  {
+   "id": "node/4117790309",
+   "lat": 37.764631,
+   "lon": -122.419828,
+   "kind": "amenity/restaurant",
+   "name": "Aramex",
+   "tags": {
+    "name": "Aramex",
+    "amenity": "restaurant",
+    "website": "https://www.aramexrestaurantinc.com"
+   }
+  },
+  {
+   "id": "node/9994017064",
+   "lat": 37.777017,
+   "lon": -122.422676,
+   "kind": "amenity/restaurant",
+   "name": "Arbor",
+   "tags": {
+    "name": "Arbor",
+    "amenity": "restaurant",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "388"
+   }
+  },
+  {
+   "id": "node/3789606760",
+   "lat": 37.774555,
+   "lon": -122.41089,
+   "kind": "amenity/arts_centre",
+   "name": "arc gallery & studios",
+   "tags": {
+    "name": "arc gallery & studios",
+    "amenity": "arts_centre",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1246",
+    "addr:city": "San Francisco",
+    "website": "https://www.arc-sf.com/"
+   }
+  },
+  {
+   "id": "node/9686500596",
+   "lat": 37.776711,
+   "lon": -122.425204,
+   "kind": "shop/beauty",
+   "name": "Archer Nail Bar",
+   "tags": {
+    "name": "Archer Nail Bar",
+    "shop": "beauty",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "526",
+    "opening_hours": "We-Fr 10:00-18:00; Sa-Su 10:00-17:00",
+    "phone": "+1-415-374-7248",
+    "website": "https://archernailbar.com/"
+   }
+  },
+  {
+   "id": "node/174130096",
+   "lat": 37.768468,
+   "lon": -122.420268,
+   "kind": "amenity/fuel",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/2411576667",
+   "lat": 37.768267,
+   "lon": -122.418674,
+   "kind": "shop/interior_decoration",
+   "name": "Arden Home",
+   "tags": {
+    "name": "Arden Home",
+    "shop": "interior_decoration",
+    "addr:street": "14th Street",
+    "addr:housenumber": "233",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1-415-565-0888",
+    "website": "https://ardenhome.com/"
+   }
+  },
+  {
+   "id": "node/528511751",
+   "lat": 37.76494,
+   "lon": -122.423939,
+   "kind": "amenity/restaurant",
+   "name": "Arepas",
+   "tags": {
+    "name": "Arepas",
+    "amenity": "restaurant",
+    "addr:street": "16th Street",
+    "addr:housenumber": "3198",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/14348279709",
+   "lat": 37.781028,
+   "lon": -122.409023,
+   "kind": "shop/books",
+   "name": "Arkipelago Books",
+   "tags": {
+    "name": "Arkipelago Books",
+    "shop": "books",
+    "addr:street": "Mission Street",
+    "addr:housenumber": "1010",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo,We-Fr 11:00-18:00; Sa-Su 11:00-16:00",
+    "phone": "+1-415-795-3382",
+    "website": "https://www.arkipelagobooks.com/"
+   }
+  },
+  {
+   "id": "way/288793458",
+   "lat": 37.770378,
+   "lon": -122.407999,
+   "kind": "shop/furniture",
+   "name": "Arkitectura In-Situ",
+   "tags": {
+    "name": "Arkitectura In-Situ",
+    "shop": "furniture",
+    "addr:street": "9th Street",
+    "addr:housenumber": "560",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "website": "https://www.arksf.com/index.php?p=showrooms#sanfran"
+   }
+  },
+  {
+   "id": "node/1127135639",
+   "lat": 37.777032,
+   "lon": -122.422554,
+   "kind": "shop/wine",
+   "name": "Arlequin Wine Merchant",
+   "tags": {
+    "name": "Arlequin Wine Merchant",
+    "shop": "wine",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "372",
+    "addr:postcode": "94102",
+    "website": "https://www.arlequinwinemerchant.com/"
+   }
+  },
+  {
+   "id": "node/13621470132",
+   "lat": 37.772266,
+   "lon": -122.430291,
+   "kind": "office/architect",
+   "name": "Armour Architecture",
+   "tags": {
+    "name": "Armour Architecture",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/8869142329",
+   "lat": 37.780787,
+   "lon": -122.413376,
+   "kind": "shop/bakery",
+   "name": "Arsicault Bakery",
+   "tags": {
+    "name": "Arsicault Bakery",
+    "shop": "bakery",
+    "addr:street": "McAllister Street",
+    "addr:housenumber": "87",
+    "opening_hours": "Mo-Su 08:00-15:00",
+    "phone": "+1-415-926-5155",
+    "website": "https://arsicault-bakery.com/"
+   }
+  },
+  {
+   "id": "node/9958548305",
+   "lat": 37.767895,
+   "lon": -122.428123,
+   "kind": "shop/window_blind",
+   "name": "Art Shade Shop",
+   "tags": {
+    "name": "Art Shade Shop",
+    "shop": "window_blind"
+   }
+  },
+  {
+   "id": "way/259978990",
+   "lat": 37.784542,
+   "lon": -122.413247,
+   "kind": "tourism/hotel",
+   "name": "Artmar Hotel",
+   "tags": {
+    "name": "Artmar Hotel",
+    "tourism": "hotel",
+    "addr:street": "Ellis Street",
+    "addr:housenumber": "433",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/11401506169",
+   "lat": 37.780058,
+   "lon": -122.416062,
+   "kind": "amenity/cafe",
+   "name": "Asian Art Museum Cafe",
+   "tags": {
+    "name": "Asian Art Museum Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/24588037",
+   "lat": 37.780245,
+   "lon": -122.415998,
+   "kind": "tourism/museum",
+   "name": "Asian Art Museum of San Francisco",
+   "tags": {
+    "name": "Asian Art Museum of San Francisco",
+    "tourism": "museum",
+    "addr:street": "Larkin Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Th 13:00-20:00; Fr-Mo 10:00-17:00",
+    "phone": "+1-415-581-3500",
+    "contact:website": "http://www.asianart.org"
+   }
+  },
+  {
+   "id": "node/11933819125",
+   "lat": 37.765358,
+   "lon": -122.417754,
+   "kind": "office/ngo",
+   "name": "Asociacion Mayab",
+   "tags": {
+    "name": "Asociacion Mayab",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/432825132",
+   "lat": 37.783617,
+   "lon": -122.419414,
+   "kind": "shop/framing",
+   "name": "Aspect Custom Framing",
+   "tags": {
+    "name": "Aspect Custom Framing",
+    "shop": "framing",
+    "addr:street": "Polk Street",
+    "addr:housenumber": "731",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10047742013",
+   "lat": 37.767999,
+   "lon": -122.422745,
+   "kind": "leisure/fitness_centre",
+   "name": "Asta Yoga",
+   "tags": {
+    "name": "Asta Yoga",
+    "leisure": "fitness_centre",
+    "addr:street": "14th Street",
+    "addr:housenumber": "417",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/288794275",
+   "lat": 37.771326,
+   "lon": -122.42068,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "McCoppin Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/13510218857",
+   "lat": 37.779286,
+   "lon": -122.415749,
+   "kind": "tourism/artwork",
+   "name": "atemtuhe",
+   "tags": {
+    "name": "atemtuhe",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/363054684",
+   "lat": 37.768213,
+   "lon": -122.418083,
+   "kind": "shop/car",
+   "name": "Audi San Francisco",
+   "tags": {
+    "name": "Audi San Francisco",
+    "shop": "car",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "300",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1-888-896-1405",
+    "website": "https://www.audisanfrancisco.com/"
+   }
+  },
+  {
+   "id": "node/11699777854",
+   "lat": 37.78303,
+   "lon": -122.41138,
+   "kind": "amenity/bar",
+   "name": "Aunt Charlies Lounge",
+   "tags": {
+    "name": "Aunt Charlies Lounge",
+    "amenity": "bar",
+    "addr:street": "Turk Street",
+    "addr:housenumber": "133",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Th 12:00-22:30; Fr-Sa 12:00-23:45; Su 12:00-23:30",
+    "phone": "+1-415-441-2922",
+    "website": "https://www.auntcharlieslounge.com/"
+   }
+  },
+  {
+   "id": "way/259969259",
+   "lat": 37.785559,
+   "lon": -122.41677,
+   "kind": "shop/car_repair",
+   "name": "Auto Body Experts",
+   "tags": {
+    "name": "Auto Body Experts",
+    "shop": "car_repair",
+    "addr:street": "O'Farrell Street",
+    "addr:housenumber": "720"
+   }
+  },
+  {
+   "id": "node/6986281614",
+   "lat": 37.764885,
+   "lon": -122.416816,
+   "kind": "amenity/car_wash",
+   "name": "Auto City Car Wash",
+   "tags": {
+    "name": "Auto City Car Wash",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/6986281615",
+   "lat": 37.764889,
+   "lon": -122.416997,
+   "kind": "shop/car_repair",
+   "name": "Auto City Detail Center",
+   "tags": {
+    "name": "Auto City Detail Center",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/243357038",
+   "lat": 37.775437,
+   "lon": -122.408927,
+   "kind": "shop/car_repair",
+   "name": "Auto City Repair",
+   "tags": {
+    "name": "Auto City Repair",
+    "shop": "car_repair",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1165",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-440-5353"
+   }
+  },
+  {
+   "id": "way/243465046",
+   "lat": 37.772775,
+   "lon": -122.412461,
+   "kind": "shop/car_repair",
+   "name": "Auto Repair Center",
+   "tags": {
+    "name": "Auto Repair Center",
+    "shop": "car_repair",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1379",
+    "phone": "+1 415-863-0667"
+   }
+  },
+  {
+   "id": "node/14418809911",
+   "lat": 37.767926,
+   "lon": -122.417561,
+   "kind": "shop/car_repair",
+   "name": "Avenue Body Shop",
+   "tags": {
+    "name": "Avenue Body Shop",
+    "shop": "car_repair",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "333",
+    "phone": "+1 415-864-4417"
+   }
+  },
+  {
+   "id": "node/13966321934",
+   "lat": 37.776719,
+   "lon": -122.424998,
+   "kind": "shop/clothes",
+   "name": "Aviator Nation",
+   "tags": {
+    "name": "Aviator Nation",
+    "shop": "clothes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "520"
+   }
+  },
+  {
+   "id": "node/4631774686",
+   "lat": 37.767401,
+   "lon": -122.417539,
+   "kind": "shop/car_repair",
+   "name": "AVS Motors Auto Repair",
+   "tags": {
+    "name": "AVS Motors Auto Repair",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/4004977096",
+   "lat": 37.776845,
+   "lon": -122.42242,
+   "kind": "shop/bag",
+   "name": "Away",
+   "tags": {
+    "name": "Away",
+    "shop": "bag",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "371",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-18:00",
+    "phone": "+1 415-796-2171",
+    "website": "https://www.awaytravel.com/stores/sanfrancisco"
+   }
+  },
+  {
+   "id": "node/9708086685",
+   "lat": 37.77667,
+   "lon": -122.423808,
+   "kind": "shop/jewelry",
+   "name": "Azil Boutique",
+   "tags": {
+    "name": "Azil Boutique",
+    "shop": "jewelry",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "451"
+   }
+  },
+  {
+   "id": "node/1880217201",
+   "lat": 37.773975,
+   "lon": -122.411637,
+   "kind": "amenity/pub",
+   "name": "Azucar Lounge",
+   "tags": {
+    "name": "Azucar Lounge",
+    "amenity": "pub",
+    "addr:street": "9th Street",
+    "addr:housenumber": "299",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10309959742",
+   "lat": 37.776219,
+   "lon": -122.421633,
+   "kind": "amenity/bar",
+   "name": "B-Side",
+   "tags": {
+    "name": "B-Side",
+    "amenity": "bar",
+    "opening_hours": "We 11:30-14:00, Th,Fr 11:30-14:00, Th,Fr 17:30-20:30, Sa,Su 11:00-14:30, Sa 17:30-20:30, Su 17:00-20:00; Mo-Tu off",
+    "website": "http://www.b-sidesf.com"
+   }
+  },
+  {
+   "id": "way/1192514369",
+   "lat": 37.774829,
+   "lon": -122.420631,
+   "kind": "tourism/artwork",
+   "name": "Baby Cop",
+   "tags": {
+    "name": "Baby Cop",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13256223401",
+   "lat": 37.768825,
+   "lon": -122.415041,
+   "kind": "amenity/restaurant",
+   "name": "Bageletto",
+   "tags": {
+    "name": "Bageletto",
+    "amenity": "restaurant",
+    "addr:street": "14th Street",
+    "addr:housenumber": "76",
+    "addr:postcode": "94103",
+    "opening_hours": "Sa-Su 08:00-15:00; Mo-Fr 07:00-14:00",
+    "phone": "+1-415-869-8811",
+    "website": "https://bageletto.com"
+   }
+  },
+  {
+   "id": "node/9655240383",
+   "lat": 37.77423,
+   "lon": -122.422323,
+   "kind": "amenity/restaurant",
+   "name": "Baiano Pizzeria",
+   "tags": {
+    "name": "Baiano Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Gough Street",
+    "addr:housenumber": "100",
+    "opening_hours": "Mo-Tu 10:00-19:00; We 10:00-20:00; Th 10:00-21:00; Fr 10:00-22:00; Sa 11:00-21:00; Su 11:00-20:00; PH off",
+    "phone": "+1 415-621-1401",
+    "website": "https://www.baianopizzeria.com/"
+   }
+  },
+  {
+   "id": "node/4628752984",
+   "lat": 37.768062,
+   "lon": -122.413573,
+   "kind": "amenity/cafe",
+   "name": "Baklava Story",
+   "tags": {
+    "name": "Baklava Story",
+    "amenity": "cafe",
+    "addr:street": "Harrison Street",
+    "addr:housenumber": "1830"
+   }
+  },
+  {
+   "id": "node/7191732936",
+   "lat": 37.777901,
+   "lon": -122.420924,
+   "kind": "tourism/artwork",
+   "name": "Balanced, Unbalanced T",
+   "tags": {
+    "name": "Balanced, Unbalanced T",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/32864112",
+   "lat": 37.779245,
+   "lon": -122.411339,
+   "kind": "amenity/restaurant",
+   "name": "Bamboo Asia",
+   "tags": {
+    "name": "Bamboo Asia",
+    "amenity": "restaurant",
+    "addr:street": "7th Street",
+    "addr:housenumber": "98",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/1610908180",
+   "lat": 37.76466,
+   "lon": -122.419487,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/ca/sanfrancisco/atm-san-francisco-103843.html"
+   }
+  },
+  {
+   "id": "node/4332842867",
+   "lat": 37.775359,
+   "lon": -122.418665,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/9677951790",
+   "lat": 37.781497,
+   "lon": -122.420876,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/ca/sanfrancisco/atm-san-francisco-104106.html"
+   }
+  },
+  {
+   "id": "node/2815132110",
+   "lat": 37.776813,
+   "lon": -122.418055,
+   "kind": "amenity/cafe",
+   "name": "Bar & Bean Fusion",
+   "tags": {
+    "name": "Bar & Bean Fusion",
+    "amenity": "cafe",
+    "addr:street": "Polk Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-We 09:00-22:30; Th 09:00-23:00; Fr,Sa 09:00-23:30; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/1806978712",
+   "lat": 37.771282,
+   "lon": -122.413053,
+   "kind": "amenity/bar",
+   "name": "Bar Agricole",
+   "tags": {
+    "name": "Bar Agricole",
+    "amenity": "bar",
+    "addr:street": "11th Street",
+    "addr:housenumber": "355",
+    "addr:postcode": "94103",
+    "opening_hours": "Su-We 17:30-22:00; Th-Sa 17:30-23:00",
+    "phone": "+1 415 355 9400",
+    "website": "https://baragricole.com/"
+   }
+  },
+  {
+   "id": "node/6604031901",
+   "lat": 37.776532,
+   "lon": -122.419284,
+   "kind": "amenity/restaurant",
+   "name": "Bar Jamón",
+   "tags": {
+    "name": "Bar Jamón",
+    "amenity": "restaurant",
+    "addr:street": "Van Ness Avenue",
+    "addr:housenumber": "100",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9684320117",
+   "lat": 37.768153,
+   "lon": -122.424176,
+   "kind": "amenity/bar",
+   "name": "Bar Part Time",
+   "tags": {
+    "name": "Bar Part Time",
+    "amenity": "bar",
+    "addr:street": "14th Street",
+    "addr:housenumber": "496",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Th 17:00-23:00; Fr-Sa 17:00-01:00"
+   }
+  },
+  {
+   "id": "node/3595467793",
+   "lat": 37.771876,
+   "lon": -122.413783,
+   "kind": "amenity/restaurant",
+   "name": "Basil Canteen",
+   "tags": {
+    "name": "Basil Canteen",
+    "amenity": "restaurant",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1489",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 11:30-14:00, Mo-Su 17:00-21:00",
+    "phone": "+1 415 5523963",
+    "website": "https://www.basilcanteen.com/"
+   }
+  },
+  {
+   "id": "node/2583212731",
+   "lat": 37.775406,
+   "lon": -122.409318,
+   "kind": "amenity/restaurant",
+   "name": "Basil Thai Resaurant & Bar",
+   "tags": {
+    "name": "Basil Thai Resaurant & Bar",
+    "amenity": "restaurant",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1175",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Th 11:30-14:45,17:00-22:00; Fr 11:30-14:45,17:00-22:30; Sa 17:00-22:30; Su 17:00-22:00",
+    "phone": "+1-415-552-8999",
+    "website": "https://www.basilthai.com/"
+   }
+  },
+  {
+   "id": "node/10076131447",
+   "lat": 37.766248,
+   "lon": -122.421874,
+   "kind": "amenity/social_centre",
+   "name": "Bay Area American Indian Two-Spirits",
+   "tags": {
+    "name": "Bay Area American Indian Two-Spirits",
+    "amenity": "social_centre",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "415",
+    "addr:city": "San Francisco",
+    "website": "https://www.baaits.org/"
+   }
+  },
+  {
+   "id": "node/10028262812",
+   "lat": 37.781953,
+   "lon": -122.410334,
+   "kind": "leisure/amusement_arcade",
+   "name": "Bay Area Smash Room",
+   "tags": {
+    "name": "Bay Area Smash Room",
+    "leisure": "amusement_arcade",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1005",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 5327333",
+    "website": "https://www.bayareasmashroom.com/"
+   }
+  },
+  {
+   "id": "node/11705031999",
+   "lat": 37.784104,
+   "lon": -122.414182,
+   "kind": "amenity/social_facility",
+   "name": "Bay Area Women's and Children's Center",
+   "tags": {
+    "name": "Bay Area Women's and Children's Center",
+    "amenity": "social_facility",
+    "addr:street": "Leavenworth Street",
+    "addr:housenumber": "318"
+   }
+  },
+  {
+   "id": "node/13836990127",
+   "lat": 37.771087,
+   "lon": -122.422337,
+   "kind": "craft/electronics_repair",
+   "name": "Bay Computer",
+   "tags": {
+    "name": "Bay Computer",
+    "craft": "electronics_repair",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "151",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1 415-863-8820",
+    "website": "http://baycomputer.net/"
+   }
+  },
+  {
+   "id": "node/11144316503",
+   "lat": 37.780837,
+   "lon": -122.411684,
+   "kind": "shop/convenience",
+   "name": "Bay Food Market",
+   "tags": {
+    "name": "Bay Food Market",
+    "shop": "convenience",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1073"
+   }
+  },
+  {
+   "id": "way/942674801",
+   "lat": 37.782531,
+   "lon": -122.412086,
+   "kind": "tourism/hotel",
+   "name": "Bay Hotel",
+   "tags": {
+    "name": "Bay Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/10966439168",
+   "lat": 37.775618,
+   "lon": -122.409611,
+   "kind": "amenity/fast_food",
+   "name": "Bay of Burma",
+   "tags": {
+    "name": "Bay of Burma",
+    "amenity": "fast_food",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1174",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 11:30-14:30,17:00-21:00",
+    "website": "https://bayofburma.com/"
+   }
+  },
+  {
+   "id": "node/10131461285",
+   "lat": 37.76984,
+   "lon": -122.429137,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10234941382",
+   "lat": 37.77987,
+   "lon": -122.422547,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10236274684",
+   "lat": 37.777568,
+   "lon": -122.426586,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10555405434",
+   "lat": 37.773477,
+   "lon": -122.415938,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10698558719",
+   "lat": 37.776939,
+   "lon": -122.424649,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10713367574",
+   "lat": 37.773459,
+   "lon": -122.427112,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/11558532572",
+   "lat": 37.768862,
+   "lon": -122.413579,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/13565915733",
+   "lat": 37.764848,
+   "lon": -122.420151,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/2484268630",
+   "lat": 37.776663,
+   "lon": -122.41724,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/5497219657",
+   "lat": 37.77719,
+   "lon": -122.429576,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9740415124",
+   "lat": 37.780785,
+   "lon": -122.421853,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9750532608",
+   "lat": 37.781028,
+   "lon": -122.411674,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9956030507",
+   "lat": 37.774207,
+   "lon": -122.423853,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9966436677",
+   "lat": 37.774516,
+   "lon": -122.413883,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9966511415",
+   "lat": 37.77031,
+   "lon": -122.415459,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9966521237",
+   "lat": 37.770038,
+   "lon": -122.411877,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1019781993",
+   "lat": 37.773526,
+   "lon": -122.411887,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1019781994",
+   "lat": 37.776514,
+   "lon": -122.408103,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1041583905",
+   "lat": 37.781356,
+   "lon": -122.418411,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1042515876",
+   "lat": 37.778799,
+   "lon": -122.415975,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1051409296",
+   "lat": 37.768217,
+   "lon": -122.420358,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1051409297",
+   "lat": 37.77391,
+   "lon": -122.421068,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1053090968",
+   "lat": 37.778827,
+   "lon": -122.418149,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1057798929",
+   "lat": 37.777924,
+   "lon": -122.422862,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1061923746",
+   "lat": 37.76925,
+   "lon": -122.426972,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1086606522",
+   "lat": 37.785461,
+   "lon": -122.419335,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1088973682",
+   "lat": 37.774777,
+   "lon": -122.418961,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1088977030",
+   "lat": 37.771691,
+   "lon": -122.422301,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1093485834",
+   "lat": 37.776249,
+   "lon": -122.42619,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1093485845",
+   "lat": 37.777659,
+   "lon": -122.406269,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1093485846",
+   "lat": 37.766098,
+   "lon": -122.42667,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bay Wheels",
+   "tags": {
+    "name": "Bay Wheels",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/260345927",
+   "lat": 37.780938,
+   "lon": -122.409184,
+   "kind": "amenity/community_centre",
+   "name": "Bayanihan Community Center",
+   "tags": {
+    "name": "Bayanihan Community Center",
+    "amenity": "community_centre",
+    "website": "https://www.bayanihancc.org/"
+   }
+  },
+  {
+   "id": "node/11777394300",
+   "lat": 37.777166,
+   "lon": -122.408117,
+   "kind": "shop/trade",
+   "name": "Bearing Agencies Inc.",
+   "tags": {
+    "name": "Bearing Agencies Inc.",
+    "shop": "trade",
+    "addr:street": "7th Street",
+    "addr:housenumber": "277",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/4037744280",
+   "lat": 37.773344,
+   "lon": -122.421889,
+   "kind": "shop/furniture",
+   "name": "Bedroom & More",
+   "tags": {
+    "name": "Bedroom & More",
+    "shop": "furniture",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1676",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "\"by appointment - phone\"",
+    "phone": "+1 415-865-0933"
+   }
+  },
+  {
+   "id": "way/35176131",
+   "lat": 37.777608,
+   "lon": -122.414234,
+   "kind": "tourism/hotel",
+   "name": "BEI Hotel San Francisco",
+   "tags": {
+    "name": "BEI Hotel San Francisco",
+    "tourism": "hotel",
+    "addr:street": "8th Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1-415-626-6103",
+    "website": "https://beihotelsf.com/"
+   }
+  },
+  {
+   "id": "node/1106966263",
+   "lat": 37.768731,
+   "lon": -122.429262,
+   "kind": "amenity/restaurant",
+   "name": "Beit Rima",
+   "tags": {
+    "name": "Beit Rima",
+    "amenity": "restaurant",
+    "addr:street": "Church Street",
+    "addr:housenumber": "138",
+    "addr:postcode": "94114",
+    "phone": "+1-415-703-0270",
+    "website": "https://beitrimasf.com/locations/castro/"
+   }
+  },
+  {
+   "id": "node/9958428912",
+   "lat": 37.768067,
+   "lon": -122.429191,
+   "kind": "shop/hairdresser",
+   "name": "Beli SF",
+   "tags": {
+    "name": "Beli SF",
+    "shop": "hairdresser",
+    "addr:street": "Church Street",
+    "addr:housenumber": "190",
+    "addr:postcode": "94114-1111",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/14052475620",
+   "lat": 37.771401,
+   "lon": -122.413761,
+   "kind": "amenity/bar",
+   "name": "Bella",
+   "tags": {
+    "name": "Bella",
+    "amenity": "bar",
+    "addr:street": "11th Street",
+    "addr:housenumber": "316",
+    "opening_hours": "We-Fr 17:00-02:00; Sa 19:00-02:00",
+    "phone": "+1-415-255-9440",
+    "website": "https://bella-sf.com/"
+   }
+  },
+  {
+   "id": "node/6177260825",
+   "lat": 37.774373,
+   "lon": -122.421114,
+   "kind": "amenity/dentist",
+   "name": "Bella Smile",
+   "tags": {
+    "name": "Bella Smile",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Page Street",
+    "addr:housenumber": "20"
+   }
+  },
+  {
+   "id": "way/353732824",
+   "lat": 37.776387,
+   "lon": -122.406433,
+   "kind": "amenity/school",
+   "name": "Bessie Carmichael Elementary School",
+   "tags": {
+    "name": "Bessie Carmichael Elementary School",
+    "amenity": "school",
+    "phone": "+1-415-355-6916",
+    "website": "https://www.sfusd.edu/en/schools/school-information/bessie-carmichael.html"
+   }
+  },
+  {
+   "id": "way/25821942",
+   "lat": 37.768405,
+   "lon": -122.412808,
+   "kind": "shop/electronics",
+   "name": "Best Buy",
+   "tags": {
+    "name": "Best Buy",
+    "shop": "electronics",
+    "addr:street": "Harrison Street",
+    "addr:housenumber": "1717",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00",
+    "phone": "+1 415-626-9682",
+    "website": "http://stores.bestbuy.com/187/"
+   }
+  },
+  {
+   "id": "way/132605487",
+   "lat": 37.768935,
+   "lon": -122.412622,
+   "kind": "amenity/parking",
+   "name": "Best Buy Parking",
+   "tags": {
+    "name": "Best Buy Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4612096185",
+   "lat": 37.780604,
+   "lon": -122.409419,
+   "kind": "shop/pawnbroker",
+   "name": "Best Collateral",
+   "tags": {
+    "name": "Best Collateral",
+    "shop": "pawnbroker"
+   }
+  },
+  {
+   "id": "node/4370386790",
+   "lat": 37.777627,
+   "lon": -122.41012,
+   "kind": "shop/sports",
+   "name": "Best Kiteboarding",
+   "tags": {
+    "name": "Best Kiteboarding",
+    "shop": "sports",
+    "website": "https://www.bestkiteboarding.com/en-us/imprint/"
+   }
+  },
+  {
+   "id": "node/9705865886",
+   "lat": 37.783878,
+   "lon": -122.41611,
+   "kind": "shop/yes",
+   "name": "Best Travel",
+   "tags": {
+    "name": "Best Travel",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "relation/3493471",
+   "lat": 37.778887,
+   "lon": -122.40983,
+   "kind": "tourism/hotel",
+   "name": "Best Western Americana Hotel",
+   "tags": {
+    "name": "Best Western Americana Hotel",
+    "tourism": "hotel",
+    "addr:street": "7th Street",
+    "addr:housenumber": "121",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/32864623",
+   "lat": 37.778887,
+   "lon": -122.40983,
+   "kind": "tourism/hotel",
+   "name": "Best Western Americana Hotel",
+   "tags": {
+    "name": "Best Western Americana Hotel",
+    "tourism": "hotel",
+    "addr:street": "7th Street",
+    "addr:housenumber": "121",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/358803375",
+   "lat": 37.779821,
+   "lon": -122.426734,
+   "kind": "amenity/place_of_worship",
+   "name": "Bethel African Methodist Episcopal Church",
+   "tags": {
+    "name": "Bethel African Methodist Episcopal Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11777394338",
+   "lat": 37.774512,
+   "lon": -122.410477,
+   "kind": "leisure/fitness_centre",
+   "name": "Bhakti SF",
+   "tags": {
+    "name": "Bhakti SF",
+    "leisure": "fitness_centre",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1227",
+    "website": "https://www.bhaktisf.com"
+   }
+  },
+  {
+   "id": "way/247085040",
+   "lat": 37.775997,
+   "lon": -122.424088,
+   "kind": "amenity/biergarten",
+   "name": "Biergarten",
+   "tags": {
+    "name": "Biergarten",
+    "amenity": "biergarten",
+    "addr:street": "Octavia Street",
+    "addr:housenumber": "424",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Th 16:00-20:00; Fr 15:00-21:00; Sa 13:00-20:00; Su 13:00-19:00",
+    "website": "https://biergartensf.com/"
+   }
+  },
+  {
+   "id": "node/3136295373",
+   "lat": 37.772491,
+   "lon": -122.416486,
+   "kind": "amenity/restaurant",
+   "name": "Big Chef Tom's Belly Burgers",
+   "tags": {
+    "name": "Big Chef Tom's Belly Burgers",
+    "amenity": "restaurant",
+    "addr:street": "Howard Street",
+    "addr:housenumber": "1550",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 10:30-21:00;Sa,Su 12:00-21:00",
+    "phone": "+1 415 513 1331",
+    "website": "http://bctbellyburgers.com"
+   }
+  },
+  {
+   "id": "node/9421608838",
+   "lat": 37.764953,
+   "lon": -122.423469,
+   "kind": "amenity/restaurant",
+   "name": "Big Lantern",
+   "tags": {
+    "name": "Big Lantern",
+    "amenity": "restaurant",
+    "addr:street": "16th Street",
+    "addr:housenumber": "3170",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Th,Su 11:00-23:00; Fr,Sa 11:00-24:00",
+    "phone": "+1 415 8638100",
+    "website": "https://www.biglanternsf.com/"
+   }
+  },
+  {
+   "id": "way/255956242",
+   "lat": 37.771063,
+   "lon": -122.41766,
+   "kind": "shop/tyres",
+   "name": "Big O Tires",
+   "tags": {
+    "name": "Big O Tires",
+    "shop": "tyres",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "165"
+   }
+  },
+  {
+   "id": "node/3114366429",
+   "lat": 37.77582,
+   "lon": -122.426711,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bike Parking",
+   "tags": {
+    "name": "Bike Parking",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "way/25759141",
+   "lat": 37.778055,
+   "lon": -122.417334,
+   "kind": "amenity/theatre",
+   "name": "Bill Graham Civic Auditorium",
+   "tags": {
+    "name": "Bill Graham Civic Auditorium",
+    "amenity": "theatre",
+    "addr:street": "Grove Street",
+    "addr:housenumber": "99",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "website": "http://www.billgrahamcivicauditorium.com/"
+   }
+  },
+  {
+   "id": "node/10303527298",
+   "lat": 37.781863,
+   "lon": -122.415846,
+   "kind": "amenity/fast_food",
+   "name": "Bini's Kitchen",
+   "tags": {
+    "name": "Bini's Kitchen",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11817396093",
+   "lat": 37.779534,
+   "lon": -122.407197,
+   "kind": "amenity/fast_food",
+   "name": "Bini’s Kitchen",
+   "tags": {
+    "name": "Bini’s Kitchen",
+    "amenity": "fast_food",
+    "addr:street": "Howard Street",
+    "addr:housenumber": "1001",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/4081556948",
+   "lat": 37.777792,
+   "lon": -122.424171,
+   "kind": "amenity/bar",
+   "name": "Birba",
+   "tags": {
+    "name": "Birba",
+    "amenity": "bar",
+    "addr:street": "Grove Street",
+    "addr:housenumber": "458",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 549 7612",
+    "website": "http://www.birbawine.com/"
+   }
+  },
+  {
+   "id": "node/9583974523",
+   "lat": 37.779436,
+   "lon": -122.410421,
+   "kind": "amenity/restaurant",
+   "name": "Birdsong",
+   "tags": {
+    "name": "Birdsong",
+    "amenity": "restaurant",
+    "addr:street": "Mission Street",
+    "addr:housenumber": "1085",
+    "opening_hours": "Tu-Sa 17:00-21:00",
+    "phone": "+1-415-369-9161",
+    "website": "https://www.richtablesf.com/outdoor-dining/"
+   }
+  },
+  {
+   "id": "node/11777394304",
+   "lat": 37.775805,
+   "lon": -122.409345,
+   "kind": "craft/metal_construction",
+   "name": "Biro & Sons",
+   "tags": {
+    "name": "Biro & Sons",
+    "craft": "metal_construction",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1160",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10605374743",
+   "lat": 37.765163,
+   "lon": -122.424001,
+   "kind": "shop/tattoo",
+   "name": "Black & Blue Tattoo",
+   "tags": {
+    "name": "Black & Blue Tattoo",
+    "shop": "tattoo",
+    "addr:street": "Guerrero Street",
+    "addr:housenumber": "381"
+   }
+  },
+  {
+   "id": "node/6371909286",
+   "lat": 37.783911,
+   "lon": -122.414451,
+   "kind": "amenity/bar",
+   "name": "Black cat",
+   "tags": {
+    "name": "Black cat",
+    "amenity": "bar",
+    "addr:street": "Eddy Street",
+    "addr:housenumber": "400"
+   }
+  },
+  {
+   "id": "way/112757636",
+   "lat": 37.7703,
+   "lon": -122.422152,
+   "kind": "shop/tattoo",
+   "name": "Black Heart Tattoo",
+   "tags": {
+    "name": "Black Heart Tattoo",
+    "shop": "tattoo",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "177",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-431-2100",
+    "website": "https://www.blackhearttattoosf.com/"
+   }
+  },
+  {
+   "id": "node/10555829851",
+   "lat": 37.767807,
+   "lon": -122.422347,
+   "kind": "shop/tattoo",
+   "name": "Black Serum",
+   "tags": {
+    "name": "Black Serum",
+    "shop": "tattoo",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "310",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+14159099437"
+   }
+  },
+  {
+   "id": "node/5869727885",
+   "lat": 37.782437,
+   "lon": -122.409717,
+   "kind": "shop/art_supplies",
+   "name": "Blick Art Materials",
+   "tags": {
+    "name": "Blick Art Materials",
+    "shop": "art_supplies",
+    "addr:street": "Market Street",
+    "addr:housenumber": "979",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 10:00-18:00",
+    "phone": "+1-415-348-8600"
+   }
+  },
+  {
+   "id": "node/8410287828",
+   "lat": 37.77567,
+   "lon": -122.418133,
+   "kind": "office/company",
+   "name": "Block",
+   "tags": {
+    "name": "Block",
+    "office": "company",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1455",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "website": "https://www.block.xyz/"
+   }
+  },
+  {
+   "id": "node/9718392239",
+   "lat": 37.770027,
+   "lon": -122.426141,
+   "kind": "office/financial",
+   "name": "Block Advisers",
+   "tags": {
+    "name": "Block Advisers",
+    "office": "financial",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1998",
+    "phone": "+1-415-431-5331",
+    "website": "https://www.blockadvisors.com/local-tax-offices/california/san-francisco/1998-market-st/3543/"
+   }
+  },
+  {
+   "id": "node/761906611",
+   "lat": 37.77581,
+   "lon": -122.408816,
+   "kind": "amenity/bar",
+   "name": "Bloodhound",
+   "tags": {
+    "name": "Bloodhound",
+    "amenity": "bar",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1145",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/252232083",
+   "lat": 37.774143,
+   "lon": -122.410744,
+   "kind": "shop/copyshop",
+   "name": "Blow Up Lab",
+   "tags": {
+    "name": "Blow Up Lab",
+    "shop": "copyshop",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1257",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/2411698457",
+   "lat": 37.776314,
+   "lon": -122.423255,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe",
+    "addr:street": "Linden Street",
+    "addr:housenumber": "315",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9937968787",
+   "lat": 37.773955,
+   "lon": -122.418607,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "55",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 06:00-17:00; Sa-Su 08:00-15:00",
+    "website": "https://bluebottlecoffee.com/cafes/the-hub"
+   }
+  },
+  {
+   "id": "node/11969297507",
+   "lat": 37.770403,
+   "lon": -122.417371,
+   "kind": "shop/car",
+   "name": "BMW of San Francisco",
+   "tags": {
+    "name": "BMW of San Francisco",
+    "shop": "car",
+    "addr:street": "Howard Street",
+    "addr:housenumber": "1675"
+   }
+  },
+  {
+   "id": "node/4625185533",
+   "lat": 37.783377,
+   "lon": -122.417931,
+   "kind": "amenity/fast_food",
+   "name": "Bo & Beurre",
+   "tags": {
+    "name": "Bo & Beurre",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11263170756",
+   "lat": 37.771233,
+   "lon": -122.425368,
+   "kind": "amenity/social_centre",
+   "name": "Bob Ross LGBT Senior Center",
+   "tags": {
+    "name": "Bob Ross LGBT Senior Center",
+    "amenity": "social_centre",
+    "addr:street": "Laguna Street",
+    "addr:housenumber": "65"
+   }
+  },
+  {
+   "id": "node/6116553050",
+   "lat": 37.772793,
+   "lon": -122.422594,
+   "kind": "shop/frame",
+   "name": "Bob's Custom Framing",
+   "tags": {
+    "name": "Bob's Custom Framing",
+    "shop": "frame",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1710",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+    "phone": "+1 415-255-1595"
+   }
+  },
+  {
+   "id": "node/4567543892",
+   "lat": 37.78162,
+   "lon": -122.420827,
+   "kind": "shop/books",
+   "name": "Books Inc.",
+   "tags": {
+    "name": "Books Inc.",
+    "shop": "books",
+    "addr:street": "Van Ness Avenue",
+    "addr:housenumber": "601",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "10:00-18:00",
+    "phone": "+1-415-776-1111",
+    "website": "https://www.booksinc.net/SFOpera"
+   }
+  },
+  {
+   "id": "node/1773719072",
+   "lat": 37.78214,
+   "lon": -122.410773,
+   "kind": "shop/mobile_phone",
+   "name": "Boost Mobile",
+   "tags": {
+    "name": "Boost Mobile",
+    "shop": "mobile_phone",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1020"
+   }
+  },
+  {
+   "id": "node/11799118248",
+   "lat": 37.765003,
+   "lon": -122.418393,
+   "kind": "shop/religion",
+   "name": "Botanical Ye Chun Go",
+   "tags": {
+    "name": "Botanical Ye Chun Go",
+    "shop": "religion",
+    "addr:street": "16th Street",
+    "addr:housenumber": "2939"
+   }
+  },
+  {
+   "id": "node/9649588763",
+   "lat": 37.781836,
+   "lon": -122.415889,
+   "kind": "amenity/restaurant",
+   "name": "Boug Cali",
+   "tags": {
+    "name": "Boug Cali",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11777394298",
+   "lat": 37.777124,
+   "lon": -122.408067,
+   "kind": "office/company",
+   "name": "Box Clever",
+   "tags": {
+    "name": "Box Clever",
+    "office": "company",
+    "addr:street": "7th Street",
+    "addr:housenumber": "285",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/295086235",
+   "lat": 37.76815,
+   "lon": -122.424088,
+   "kind": "shop/bicycle",
+   "name": "Box Dog",
+   "tags": {
+    "name": "Box Dog",
+    "shop": "bicycle",
+    "addr:street": "14th Street",
+    "addr:housenumber": "494",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Fr 10:00-18:00,Sa 11:00-17:00",
+    "phone": "+1-415- 431-9627",
+    "website": "https://www.boxdogbikes.com/"
+   }
+  },
+  {
+   "id": "node/11702308288",
+   "lat": 37.782302,
+   "lon": -122.412433,
+   "kind": "amenity/social_facility",
+   "name": "Boys & Girls Club",
+   "tags": {
+    "name": "Boys & Girls Club",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "way/114304294",
+   "lat": 37.779087,
+   "lon": -122.42273,
+   "kind": "amenity/social_facility",
+   "name": "Boys & Girls Club",
+   "tags": {
+    "name": "Boys & Girls Club",
+    "amenity": "social_facility",
+    "addr:street": "Fulton Street",
+    "addr:housenumber": "380",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/3458525149",
+   "lat": 37.776823,
+   "lon": -122.424378,
+   "kind": "amenity/bar",
+   "name": "Brass Tacks",
+   "tags": {
+    "name": "Brass Tacks",
+    "amenity": "bar",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "488"
+   }
+  },
+  {
+   "id": "node/9956258786",
+   "lat": 37.78511,
+   "lon": -122.419446,
+   "kind": "shop/deli",
+   "name": "Bread and Butter",
+   "tags": {
+    "name": "Bread and Butter",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "way/256045025",
+   "lat": 37.782905,
+   "lon": -122.418897,
+   "kind": "amenity/restaurant",
+   "name": "Brenda's French Soul Food",
+   "tags": {
+    "name": "Brenda's French Soul Food",
+    "amenity": "restaurant",
+    "addr:street": "Polk Street",
+    "addr:housenumber": "652",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo, We-Su 08:00-20:00; Tu 08:00-15:00",
+    "phone": "+1 415-345-8100",
+    "website": "https://www.frenchsoulfood.com"
+   }
+  },
+  {
+   "id": "node/4631667292",
+   "lat": 37.769686,
+   "lon": -122.420303,
+   "kind": "amenity/theatre",
+   "name": "Brick and Mortar",
+   "tags": {
+    "name": "Brick and Mortar",
+    "amenity": "theatre",
+    "addr:street": "Mission Street",
+    "addr:housenumber": "1710",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 8171479",
+    "website": "https://brickandmortarmusic.com/"
+   }
+  },
+  {
+   "id": "node/3881440384",
+   "lat": 37.776496,
+   "lon": -122.425048,
+   "kind": "shop/bed",
+   "name": "Brooklinen",
+   "tags": {
+    "name": "Brooklinen",
+    "shop": "bed",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "519",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+1 646-798-7447"
+   }
+  },
+  {
+   "id": "relation/22440940",
+   "lat": 37.768815,
+   "lon": -122.417504,
+   "kind": "craft/distillery",
+   "name": "Brucato Spirits",
+   "tags": {
+    "name": "Brucato Spirits",
+    "craft": "distillery",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "275",
+    "website": "https://brucatospirits.com/"
+   }
+  },
+  {
+   "id": "way/256461082",
+   "lat": 37.766631,
+   "lon": -122.411097,
+   "kind": "amenity/post_office",
+   "name": "Bryant Street Station",
+   "tags": {
+    "name": "Bryant Street Station",
+    "amenity": "post_office",
+    "addr:street": "Bryant Street",
+    "addr:housenumber": "1600"
+   }
+  },
+  {
+   "id": "node/9934759413",
+   "lat": 37.773529,
+   "lon": -122.422169,
+   "kind": "shop/anime",
+   "name": "Bubble Sort Studios",
+   "tags": {
+    "name": "Bubble Sort Studios",
+    "shop": "anime",
+    "addr:street": "Gough Street",
+    "addr:housenumber": "76",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Sa-Su 13:00-18:00",
+    "website": "https://shop.bubblesort.io/pages/visit-in-person"
+   }
+  },
+  {
+   "id": "way/546522978",
+   "lat": 37.777798,
+   "lon": -122.428253,
+   "kind": "leisure/playground",
+   "name": "Buchanan Mall Fulton St Playground",
+   "tags": {
+    "name": "Buchanan Mall Fulton St Playground",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "way/545436376",
+   "lat": 37.780408,
+   "lon": -122.42878,
+   "kind": "leisure/playground",
+   "name": "Buchanan Mall Playground",
+   "tags": {
+    "name": "Buchanan Mall Playground",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "way/545436377",
+   "lat": 37.781142,
+   "lon": -122.428925,
+   "kind": "leisure/playground",
+   "name": "Buchanan Mall Turk St Playground",
+   "tags": {
+    "name": "Buchanan Mall Turk St Playground",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/9686506262",
+   "lat": 37.776643,
+   "lon": -122.425711,
+   "kind": "shop/clothes",
+   "name": "Buck Mason",
+   "tags": {
+    "name": "Buck Mason",
+    "shop": "clothes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "568",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-18:00",
+    "phone": "+1-415-580-7609",
+    "website": "https://www.buckmason.com/"
+   }
+  },
+  {
+   "id": "way/255960478",
+   "lat": 37.779542,
+   "lon": -122.413029,
+   "kind": "tourism/hotel",
+   "name": "Budget Inn",
+   "tags": {
+    "name": "Budget Inn",
+    "tourism": "hotel",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1139",
+    "addr:postcode": "94103",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/407728876",
+   "lat": 37.771042,
+   "lon": -122.418522,
+   "kind": "office/architect",
+   "name": "Build Group",
+   "tags": {
+    "name": "Build Group",
+    "office": "architect",
+    "addr:street": "South Van Ness Avenue",
+    "addr:housenumber": "160",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "website": "https://www.buildgc.com/office/build-group-san-francisco/"
+   }
+  },
+  {
+   "id": "node/9708086684",
+   "lat": 37.776943,
+   "lon": -122.423421,
+   "kind": "shop/shoes",
+   "name": "Bulo",
+   "tags": {
+    "name": "Bulo",
+    "shop": "shoes",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "418",
+    "opening_hours": "11:30-19:00",
+    "website": "https://buloshoes.com/"
+   }
+  },
+  {
+   "id": "node/9864838652",
+   "lat": 37.774724,
+   "lon": -122.420706,
+   "kind": "amenity/cafe",
+   "name": "Buoy",
+   "tags": {
+    "name": "Buoy",
+    "amenity": "cafe",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "22",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/432817342",
+   "lat": 37.783152,
+   "lon": -122.421122,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Van Ness Avenue",
+    "addr:housenumber": "819",
+    "addr:postcode": "94109-7809",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 06:00-23:00; Sa-Su 07:00-23:00",
+    "phone": "+1 415-775-4211",
+    "website": "https://www.bk.com/store-locator/store/restaurant_2055"
+   }
+  },
+  {
+   "id": "node/6381489710",
+   "lat": 37.778392,
+   "lon": -122.42928,
+   "kind": "amenity/theatre",
+   "name": "Buriel Clay Theatre",
+   "tags": {
+    "name": "Buriel Clay Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/9721165699",
+   "lat": 37.781604,
+   "lon": -122.416947,
+   "kind": "amenity/restaurant",
+   "name": "Burke & Black",
+   "tags": {
+    "name": "Burke & Black",
+    "amenity": "restaurant",
+    "craft": "caterer",
+    "addr:street": "Golden Gate Avenue",
+    "addr:housenumber": "380",
+    "addr:city": "San Francisco",
+    "opening_hours": "Tu-Fr 11:00-17:00; Sa 11:00-15:00; Su,Mo off",
+    "website": "https://www.burkeandblack.com/"
+   }
+  },
+  {
+   "id": "node/4010366889",
+   "lat": 37.769621,
+   "lon": -122.422181,
+   "kind": "amenity/restaurant",
+   "name": "Burma Love",
+   "tags": {
+    "name": "Burma Love",
+    "amenity": "restaurant",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "211",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Su-Th 11:30-22:00; Fr,Sa 11:30-22:30",
+    "phone": "+1-415-861-2100",
+    "website": "https://www.burmalove.co/"
+   }
+  },
+  {
+   "id": "node/1612773733",
+   "lat": 37.771072,
+   "lon": -122.413278,
+   "kind": "amenity/bar",
+   "name": "Butter",
+   "tags": {
+    "name": "Butter",
+    "amenity": "bar",
+    "addr:street": "11th Street",
+    "addr:housenumber": "354",
+    "opening_hours": "Th-Sa 18:00-02:00; Su 20:00-02:00",
+    "phone": "+1 415 863 5964",
+    "website": "https://smoothasbutter.com"
+   }
+  },
+  {
+   "id": "way/132605452",
+   "lat": 37.771304,
+   "lon": -122.41289,
+   "kind": "amenity/bar",
+   "name": "Buzzworks",
+   "tags": {
+    "name": "Buzzworks",
+    "amenity": "bar",
+    "addr:street": "11th Street",
+    "addr:housenumber": "365",
+    "website": "https://www.sfbuzzworks.com/"
+   }
+  },
+  {
+   "id": "way/356986496",
+   "lat": 37.772205,
+   "lon": -122.410121,
+   "kind": "shop/antiques",
+   "name": "C. Mariani Antiques",
+   "tags": {
+    "name": "C. Mariani Antiques",
+    "shop": "antiques",
+    "addr:street": "Harrison Street",
+    "addr:housenumber": "1301",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/260477617",
+   "lat": 37.776465,
+   "lon": -122.41268,
+   "kind": "craft/hvac",
+   "name": "C. R. Reichel Engineering Company",
+   "tags": {
+    "name": "C. R. Reichel Engineering Company",
+    "craft": "hvac",
+    "addr:street": "Natoma Street",
+    "addr:housenumber": "718",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/4625139247",
+   "lat": 37.783442,
+   "lon": -122.415758,
+   "kind": "shop/convenience",
+   "name": "Cadillac Market",
+   "tags": {
+    "name": "Cadillac Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/3660306838",
+   "lat": 37.781717,
+   "lon": -122.41865,
+   "kind": "amenity/cafe",
+   "name": "Cafe 450 Eurest Dining",
+   "tags": {
+    "name": "Cafe 450 Eurest Dining",
+    "amenity": "cafe",
+    "addr:street": "Golden Gate Avenue",
+    "addr:housenumber": "450",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 621 0874"
+   }
+  },
+  {
+   "id": "node/4637571919",
+   "lat": 37.78456,
+   "lon": -122.414252,
+   "kind": "amenity/cafe",
+   "name": "Cafe Ellis",
+   "tags": {
+    "name": "Cafe Ellis",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/647656785",
+   "lat": 37.772177,
+   "lon": -122.430731,
+   "kind": "amenity/cafe",
+   "name": "Cafe International",
+   "tags": {
+    "name": "Cafe International",
+    "amenity": "cafe",
+    "addr:street": "Haight Street"
+   }
+  },
+  {
+   "id": "node/5087510721",
+   "lat": 37.766476,
+   "lon": -122.41966,
+   "kind": "amenity/cafe",
+   "name": "Cafe La Noisette",
+   "tags": {
+    "name": "Cafe La Noisette",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10076204406",
+   "lat": 37.78511,
+   "lon": -122.417662,
+   "kind": "amenity/cafe",
+   "name": "Cafe la Rosa",
+   "tags": {
+    "name": "Cafe la Rosa",
+    "amenity": "cafe",
+    "addr:street": "O'Farrell Street",
+    "addr:housenumber": "791",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Th,Su 07:00-22:00; Fr-Sa 07:00-24:00"
+   }
+  },
+  {
+   "id": "node/647656706",
+   "lat": 37.771057,
+   "lon": -122.432071,
+   "kind": "amenity/cafe",
+   "name": "Cafe Réveille",
+   "tags": {
+    "name": "Cafe Réveille",
+    "amenity": "cafe",
+    "addr:street": "Steiner Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "94117",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Su 07:00-19:30",
+    "phone": "+1 415-789-6258",
+    "website": "https://www.cafereveille.com/lowerhaight"
+   }
+  },
+  {
+   "id": "node/3789688057",
+   "lat": 37.774511,
+   "lon": -122.41094,
+   "kind": "amenity/cafe",
+   "name": "café suspiro",
+   "tags": {
+    "name": "café suspiro",
+    "amenity": "cafe",
+    "shop": "music",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-15:00; Sa 09:00-15:00",
+    "website": "https://cafesuspiro.com/"
+   }
+  },
+  {
+   "id": "node/13894684445",
+   "lat": 37.779678,
+   "lon": -122.420677,
+   "kind": "amenity/cafe",
+   "name": "Café Valor",
+   "tags": {
+    "name": "Café Valor",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4538982447",
+   "lat": 37.77709,
+   "lon": -122.422199,
+   "kind": "shop/outdoor",
+   "name": "Cali Kites",
+   "tags": {
+    "name": "Cali Kites",
+    "shop": "outdoor",
+    "addr:street": "Hayes Street",
+    "addr:housenumber": "350",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/252232843",
+   "lat": 37.77507,
+   "lon": -122.409386,
+   "kind": "shop/carpet",
+   "name": "California Carpet & Rugs",
+   "tags": {
+    "name": "California Carpet & Rugs",
+    "shop": "carpet",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1197",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/10555405431",
+   "lat": 37.781299,
+   "lon": -122.411896,
+   "kind": "shop/money_lender",
+   "name": "California Check Cashing Stores",
+   "tags": {
+    "name": "California Check Cashing Stores",
+    "shop": "money_lender",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1098B",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "way/173725094",
+   "lat": 37.773415,
+   "lon": -122.415608,
+   "kind": "shop/motorcycle",
+   "name": "California Choppers",
+   "tags": {
+    "name": "California Choppers",
+    "shop": "motorcycle",
+    "addr:street": "Howard Street",
+    "addr:housenumber": "1490",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/13362219532",
+   "lat": 37.768124,
+   "lon": -122.41524,
+   "kind": "shop/car_repair",
+   "name": "California Detailing",
+   "tags": {
+    "name": "California Detailing",
+    "shop": "car_repair",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1825",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/158827841",
+   "lat": 37.773285,
+   "lon": -122.407391,
+   "kind": "amenity/police",
+   "name": "California Highway Patrol",
+   "tags": {
+    "name": "California Highway Patrol",
+    "amenity": "police",
+    "addr:street": "8th Street",
+    "addr:housenumber": "455",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 557-1094"
+   }
+  },
+  {
+   "id": "way/35115837",
+   "lat": 37.774578,
+   "lon": -122.416197,
+   "kind": "amenity/university",
+   "name": "California Institute of Integral Studies",
+   "tags": {
+    "name": "California Institute of Integral Studies",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/10077749892",
+   "lat": 37.785622,
+   "lon": -122.419535,
+   "kind": "shop/convenience",
+   "name": "California Produce",
+   "tags": {
+    "name": "California Produce",
+    "shop": "convenience",
+    "addr:street": "Polk Street"
+   }
+  },
+  {
+   "id": "node/6110440528",
+   "lat": 37.780328,
+   "lon": -122.420829,
+   "kind": "office/government",
+   "name": "California Public Utilities Commission",
+   "tags": {
+    "name": "California Public Utilities Commission",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/12347128183",
+   "lat": 37.776145,
+   "lon": -122.407385,
+   "kind": "shop/trade",
+   "name": "California Service Tool",
+   "tags": {
+    "name": "California Service Tool",
+    "shop": "trade"
+   }
+  },
+  {
+   "id": "node/13475649310",
+   "lat": 37.767834,
+   "lon": -122.422321,
+   "kind": "amenity/telephone",
+   "name": "Call a Republican",
+   "tags": {
+    "name": "Call a Republican",
+    "amenity": "telephone",
+    "website": "https://www.instagram.com/matterneuroscience/"
+   }
+  },
+  {
+   "id": "node/4631678024",
+   "lat": 37.768823,
+   "lon": -122.420218,
+   "kind": "shop/car_repair",
+   "name": "Call Car Collision",
+   "tags": {
+    "name": "Call Car Collision",
+    "shop": "car_repair",
+    "phone": "+1 415-861-8440",
+    "website": "https://www.callcarcollision.com/"
+   }
+  },
+  {
+   "id": "way/148175381",
+   "lat": 37.771589,
+   "lon": -122.41402,
+   "kind": "amenity/nightclub",
+   "name": "Calle-11",
+   "tags": {
+    "name": "Calle-11",
+    "amenity": "nightclub",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1501",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9735505802",
+   "lat": 37.78495,
+   "lon": -122.417738,
+   "kind": "shop/electronics",
+   "name": "Camera Heaven",
+   "tags": {
+    "name": "Camera Heaven",
+    "shop": "electronics",
+    "addr:street": "Larkin Street",
+    "addr:housenumber": "748",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 3465169"
+   }
+  },
+  {
+   "id": "way/260466858",
+   "lat": 37.777093,
+   "lon": -122.411816,
+   "kind": "amenity/social_facility",
+   "name": "Canon Barcus Community House",
+   "tags": {
+    "name": "Canon Barcus Community House",
+    "amenity": "social_facility",
+    "addr:street": "Natoma Street",
+    "addr:housenumber": "670",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/227005952",
+   "lat": 37.776358,
+   "lon": -122.412325,
+   "kind": "amenity/social_facility",
+   "name": "Canon Kip Community House",
+   "tags": {
+    "name": "Canon Kip Community House",
+    "amenity": "social_facility",
+    "addr:street": "Natoma Street",
+    "addr:housenumber": "705",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/219783433",
+   "lat": 37.771379,
+   "lon": -122.409084,
+   "kind": "craft/electrician",
+   "name": "Capitol Electric",
+   "tags": {
+    "name": "Capitol Electric",
+    "craft": "electrician",
+    "addr:street": "9th Street",
+    "addr:housenumber": "480",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/3648576377",
+   "lat": 37.784069,
+   "lon": -122.417846,
+   "kind": "amenity/fast_food",
+   "name": "Caramba",
+   "tags": {
+    "name": "Caramba",
+    "amenity": "fast_food",
+    "addr:street": "Larkin Street",
+    "addr:housenumber": "655",
+    "addr:postcode": "94109",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10065566475",
+   "lat": 37.776869,
+   "lon": -122.417552,
+   "kind": "amenity/clinic",
+   "name": "Carbon Health",
+   "tags": {
+    "name": "Carbon Health",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1390",
+    "addr:postcode": "94102",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+1 415-918-5766",
+    "website": "https://carbonhealth.com/locations/san-francisco-ca-civic-center"
+   }
+  },
+  {
+   "id": "node/5080508290",
+   "lat": 37.76982,
+   "lon": -122.426373,
+   "kind": "amenity/clinic",
+   "name": "Carbon Health",
+   "tags": {
+    "name": "Carbon Health",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Market Street",
+    "addr:housenumber": "1998",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+1 415-792-6040",
+    "website": "https://carbonhealth.com/locations/sf-castro"
+   }
+  },
+  {
+   "id": "way/1428105062",
+   "lat": 37.779052,
+   "lon": -122.418832,
+   "kind": "office/employment_agency",
+   "name": "Career Center",
+   "tags": {
+    "name": "Career Center",
+    "office": "employment_agency",
+    "website": "https://www.sf.gov/city-career-center"
+   }
+  },
+  {
+   "id": "node/528057543",
+   "lat": 37.768212,
+   "lon": -122.422385,
+   "kind": "amenity/cafe",
+   "name": "Carlin's Cafe",
+   "tags": {
+    "name": "Carlin's Cafe",
+    "amenity": "cafe",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "298",
+    "opening_hours": "Mo-Fr 06:30-16:00; Sa 06:30-14:00"
+   }
+  },
+  {
+   "id": "node/319020853",
+   "lat": 37.768287,
+   "lon": -122.422394,
+   "kind": "shop/laundry",
+   "name": "Carlin's Laundromat",
+   "tags": {
+    "name": "Carlin's Laundromat",
+    "shop": "laundry",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "286;290"
+   }
+  },
+  {
+   "id": "node/8752101308",
+   "lat": 37.775708,
+   "lon": -122.420316,
+   "kind": "amenity/theatre",
+   "name": "Caroline H. Hume Concert Hall",
+   "tags": {
+    "name": "Caroline H. Hume Concert Hall",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/243464448",
+   "lat": 37.778502,
+   "lon": -122.410494,
+   "kind": "tourism/hotel",
+   "name": "Carriage Inn",
+   "tags": {
+    "name": "Carriage Inn",
+    "tourism": "hotel",
+    "addr:street": "7th Street",
+    "addr:housenumber": "140",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/4322166640",
+   "lat": 37.765158,
+   "lon": -122.420165,
+   "kind": "shop/convenience",
+   "name": "Casa Latina Market",
+   "tags": {
+    "name": "Casa Latina Market",
+    "shop": "convenience",
+    "phone": "+1 415-431-3562"
+   }
+  },
+  {
+   "id": "way/261422847",
+   "lat": 37.775101,
+   "lon": -122.430831,
+   "kind": "tourism/hotel",
+   "name": "Casa Loma Hotel",
+   "tags": {
+    "name": "Casa Loma Hotel",
+    "tourism": "hotel",
+    "addr:street": "Fillmore Street",
+    "addr:housenumber": "600;602;604;606;608;610",
+    "addr:postcode": "94117",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/11699784771",
+   "lat": 37.782943,
+   "lon": -122.413889,
+   "kind": "amenity/restaurant",
+   "name": "Casa Mayah",
+   "tags": {
+    "name": "Casa Mayah",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13030734579",
+   "lat": 37.764386,
+   "lon": -122.421679,
+   "kind": "amenity/bar",
+   "name": "Casanova Lounge",
+   "tags": {
+    "name": "Casanova Lounge",
+    "amenity": "bar",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "527",
+    "addr:postcode": "94110",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Su 17:00-02:00"
+   }
+  },
+  {
+   "id": "node/1788820322",
+   "lat": 37.775329,
+   "lon": -122.409896,
+   "kind": "amenity/nightclub",
+   "name": "Cat Club",
+   "tags": {
+    "name": "Cat Club",
+    "amenity": "nightclub",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1190",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-703-8965",
+    "website": "https://www.sfcatclub.com"
+   }
+  },
+  {
+   "id": "node/11777394336",
+   "lat": 37.77425,
+   "lon": -122.410578,
+   "kind": "office/company",
+   "name": "Caterpillar",
+   "tags": {
+    "name": "Caterpillar",
+    "office": "company"
+   }
+  },
+  {
+   "id": "relation/7814696",
+   "lat": 37.78401,
+   "lon": -122.42526,
+   "kind": "amenity/place_of_worship",
+   "name": "Cathedral of Saint Mary of the Assumption",
+   "tags": {
+    "name": "Cathedral of Saint Mary of the Assumption",
+    "amenity": "place_of_worship",
+    "addr:street": "Gough Street",
+    "addr:housenumber": "1111",
+    "addr:postcode": "94109",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-567-2020",
+    "website": "https://smcsf.org/"
+   }
+  },
+  {
+   "id": "node/5907459285",
+   "lat": 37.764707,
+   "lon": -122.423093,
+   "kind": "amenity/restaurant",
+   "name": "Cauliflower",
+   "tags": {
+    "name": "Cauliflower",
+    "amenity": "restaurant",
+    "addr:street": "16th Street",
+    "addr:housenumber": "3147",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "way/219783442",
+   "lat": 37.771144,
+   "lon": -122.410308,
+   "kind": "office/engineer",
+   "name": "CB Engineers",
+   "tags": {
+    "name": "CB Engineers",
+    "office": "engineer",
+    "addr:street": "10th Street",
+    "addr:housenumber": "449",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10719976675",
+   "lat": 37.77603,
+   "lon": -122.421304,
+   "kind": "amenity/cafe",
+   "name": "Celamis",
+   "tags": {
+    "name": "Celamis",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4370377394",
+   "lat": 37.778221,
+   "lon": -122.409917,
+   "kind": "shop/dry_cleaning",
+   "name": "Celia's In 'N Out Cleaners",
+   "tags": {
+    "name": "Celia's In 'N Out Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "7th Street",
+    "addr:housenumber": "180",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "phone": "+1 415-503-0225"
+   }
+  },
+  {
+   "id": "node/2253307415",
+   "lat": 37.782663,
+   "lon": -122.428615,
+   "kind": "amenity/social_facility",
+   "name": "Central Gardens",
+   "tags": {
+    "name": "Central Gardens",
+    "amenity": "social_facility",
+    "addr:street": "Ellis Street",
+    "addr:housenumber": "1355",
+    "addr:postcode": "94115",
+    "addr:city": "San Francisco",
+    "phone": "+1 415 567 2967",
+    "website": "http://www.centralgardenssf.com/"
+   }
+  },
+  {
+   "id": "node/12872349010",
+   "lat": 37.765389,
+   "lon": -122.42214,
+   "kind": "amenity/social_centre",
+   "name": "Centro del Pueblo",
+   "tags": {
+    "name": "Centro del Pueblo",
+    "amenity": "social_centre",
+    "addr:street": "Valencia Street",
+    "addr:housenumber": "474",
+    "addr:city": "San Francisco"
+   }
+  },
+  {
+   "id": "node/9687188428",
+   "lat": 37.774834,
+   "lon": -122.422993,
+   "kind": "craft/electrician",
+   "name": "Century Electric",
+   "tags": {
+    "name": "Century Electric",
+    "craft": "electrician",
+    "addr:street": "Oak Street",
+    "addr:housenumber": "221",
+    "phone": "+1-415-861-6522",
+    "website": "https://www.centuryelectric.com/"
+   }
+  },
+  {
+   "id": "node/13812694781",
+   "lat": 37.776043,
+   "lon": -122.409001,
+   "kind": "amenity/restaurant",
+   "name": "Chaat Diner",
+   "tags": {
+    "name": "Chaat Diner",
+    "amenity": "restaurant",
+    "shop": "deli",
+    "addr:street": "Folsom Street",
+    "addr:housenumber": "1140",
+    "addr:postcode": "94103",
+    "addr:city": "San Francisco",
+    "opening_hours": "Mo-Fr 11:00-24:00; Sa,Su 00:00-01:00,11:00-24:00",
+    "phone": "+1-415-947-7434",
+    "website": "https://www.chaatdinersf.com/"
+   }
+  },
+  {
+   "id": "node/10007858866",
+   "lat": 37.783145,
+   "lon": -122.417973,
+   "kind": "amenity/restaurant",
+   "name": "Chambers",
+   "tags": {
+    "name": "Chambers",
+    "amenity": "restaurant",
+    "addr:street": "Eddy Street",
+    "addr:housenumber": "601",
+    "addr:city": "San Francisco",
+    "opening_hours": "Th-Fr 17:00-22:00; Sa 11:00-15:00,17:00-25:00; Su 11:00-15:00",
+    "phone": "+1 415 4965178",
+    "website": "https://www.chambers-sf.com/"
+   }
+  },
+  {
+   "id": "node/1773719073",
+   "lat": 37.780692,
+   "lon": -122.416553,
+   "kind": "amenity/restaurant",
+   "name": "Chao Pescao",
+   "tags": {
+    "name": "Chao Pescao",
+    "amenity": "restaurant",
+    "addr:street": "McAllister Street",
+    "addr:housenumber": "272",
+    "opening_hours": "Mo-Sa 11:30-20:30",
+    "phone": "+1 415-621-2200",
+    "website": "https://www.chaopescaosf.com/"
+   }
+  },
+  {
+   "id": "node/13128893195",
+   "lat": 37.779232,
+   "lon": -122.419224,
+   "kind": "tourism/information",
+   "name": "Charlotte Maillard Shultz Staircase",
+   "tags": {
+    "name": "Charlotte Maillard Shultz Staircase",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/6371947786",
+   "lat": 37.780993,
+   "lon": -122.412289,
+   "kind": "amenity/bar",
+   "name": "Charmaine's rooftop bar",
+   "tags": {
+    "name": "Charmaine's rooftop bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Th 17:00-23:00; Fr 17:00-24:00; Sa 16:00-24:00; Su 16:00-23:00",
+    "phone": "+1 415 7863467",
+    "website": "https://www.charmainessf.com"
+   }
+  },
+  {
+   "id": "node/13041719490",
+   "lat": 37.767461,
+   "lon": -122.428695,
+   "kind": "shop/florist",
+   "name": "Chartreuse by Rose",
+   "tags": {
+    "name": "Chartreuse by Rose",
+    "shop": "florist",
+    "addr:street": "Market Street",
+    "addr:housenumber": "2095"
+   }
+  }
+ ]
+}

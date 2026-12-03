@@ -1,0 +1,4658 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "vilnius",
+ "point": {
+  "lat": 54.68722,
+  "lon": 25.28
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:17:41.118Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:16:06Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/37989169",
+   "lat": 54.687972,
+   "lon": 25.278713,
+   "kind": "amenity/school",
+   "name": "„Ąžuoliuko“ muzikos mokykla",
+   "tags": {
+    "name": "„Ąžuoliuko“ muzikos mokykla",
+    "amenity": "school",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "15A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/12449973890",
+   "lat": 54.68201,
+   "lon": 25.295297,
+   "kind": "tourism/artwork",
+   "name": "„Batai“",
+   "tags": {
+    "name": "„Batai“",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14303519423",
+   "lat": 54.680232,
+   "lon": 25.274207,
+   "kind": "amenity/school",
+   "name": "„Šaltinėlio“ privati mokykla",
+   "tags": {
+    "name": "„Šaltinėlio“ privati mokykla",
+    "amenity": "school",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "12",
+    "addr:city": "Vilnius",
+    "website": "https://privatimokykla.lt/"
+   }
+  },
+  {
+   "id": "node/9972754610",
+   "lat": 54.683672,
+   "lon": 25.282473,
+   "kind": "shop/clothes",
+   "name": "10motifs",
+   "tags": {
+    "name": "10motifs",
+    "shop": "clothes",
+    "addr:street": "Totorių g.",
+    "addr:housenumber": "21",
+    "addr:postcode": "01121",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Sa 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/6766973578",
+   "lat": 54.678026,
+   "lon": 25.272545,
+   "kind": "amenity/cafe",
+   "name": "12",
+   "tags": {
+    "name": "12",
+    "amenity": "cafe",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "11",
+    "addr:postcode": "03225",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/13476784314",
+   "lat": 54.693996,
+   "lon": 25.289868,
+   "kind": "amenity/restaurant",
+   "name": "12o",
+   "tags": {
+    "name": "12o",
+    "amenity": "restaurant",
+    "addr:street": "Šeimyniškių g.",
+    "addr:housenumber": "19C",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/963757968",
+   "lat": 54.684071,
+   "lon": 25.290334,
+   "kind": "amenity/bar",
+   "name": "13 statinių",
+   "tags": {
+    "name": "13 statinių",
+    "amenity": "bar",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "12:00-23:00",
+    "phone": "+370 600 27 733"
+   }
+  },
+  {
+   "id": "node/14305880756",
+   "lat": 54.68003,
+   "lon": 25.278765,
+   "kind": "amenity/restaurant",
+   "name": "17 Bistro Bar",
+   "tags": {
+    "name": "17 Bistro Bar",
+    "amenity": "restaurant",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "01132",
+    "addr:city": "Vilnius",
+    "opening_hours": "10:00-19:00",
+    "website": "https://www.instagram.com/17_bistro_bar?psln=MXU2ZTdmZzczbWt5dg=="
+   }
+  },
+  {
+   "id": "node/3681939046",
+   "lat": 54.685311,
+   "lon": 25.275487,
+   "kind": "amenity/pub",
+   "name": "3 Staliukai ir Telikas",
+   "tags": {
+    "name": "3 Staliukai ir Telikas",
+    "amenity": "pub",
+    "addr:street": "Pamėnkalnio g.",
+    "addr:housenumber": "14",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/1664384878",
+   "lat": 54.686535,
+   "lon": 25.279729,
+   "kind": "amenity/restaurant",
+   "name": "400 laipsnių",
+   "tags": {
+    "name": "400 laipsnių",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "16",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/4634108404",
+   "lat": 54.686212,
+   "lon": 25.279629,
+   "kind": "amenity/bar",
+   "name": "4play",
+   "tags": {
+    "name": "4play",
+    "amenity": "bar",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "12",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 18:00-02:00; Th-Sa 18:00-04:00",
+    "phone": "+370 604 82237"
+   }
+  },
+  {
+   "id": "node/12098170915",
+   "lat": 54.678063,
+   "lon": 25.273921,
+   "kind": "shop/second_hand",
+   "name": "50 Cents",
+   "tags": {
+    "name": "50 Cents",
+    "shop": "second_hand",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "14B",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/10971540406",
+   "lat": 54.681109,
+   "lon": 25.284819,
+   "kind": "shop/second_hand",
+   "name": "50ct. boutique",
+   "tags": {
+    "name": "50ct. boutique",
+    "shop": "second_hand",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/963757908",
+   "lat": 54.684206,
+   "lon": 25.289701,
+   "kind": "shop/antiques",
+   "name": "6 blusos",
+   "tags": {
+    "name": "6 blusos",
+    "shop": "antiques",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/2759211001",
+   "lat": 54.683609,
+   "lon": 25.289296,
+   "kind": "amenity/pub",
+   "name": "7 Fridays",
+   "tags": {
+    "name": "7 Fridays",
+    "amenity": "pub",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "11",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-We 11:30-01:00; Th 11:30-02:00; Fr 11:30-04:00; Sa 12:00-04:00; Su 12:00-01:00",
+    "phone": "+370 640 12 274"
+   }
+  },
+  {
+   "id": "node/9006201018",
+   "lat": 54.680938,
+   "lon": 25.277015,
+   "kind": "amenity/bar",
+   "name": "7 Fridays bar Reformatų",
+   "tags": {
+    "name": "7 Fridays bar Reformatų",
+    "amenity": "bar",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "9A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/3887173597",
+   "lat": 54.682223,
+   "lon": 25.267824,
+   "kind": "office/it",
+   "name": "A-GAIN",
+   "tags": {
+    "name": "A-GAIN",
+    "office": "it",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "29A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://again.lt/"
+   }
+  },
+  {
+   "id": "node/11985700326",
+   "lat": 54.688913,
+   "lon": 25.272561,
+   "kind": "amenity/dentist",
+   "name": "About Smile",
+   "tags": {
+    "name": "About Smile",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Vasario 16-osios g.",
+    "addr:housenumber": "16",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-20:00",
+    "phone": "+37061207999",
+    "website": "https://aboutsmile.lt"
+   }
+  },
+  {
+   "id": "node/1578419764",
+   "lat": 54.688984,
+   "lon": 25.27265,
+   "kind": "amenity/restaurant",
+   "name": "Ad Astrum",
+   "tags": {
+    "name": "Ad Astrum",
+    "amenity": "restaurant",
+    "addr:street": "Vasario 16-osios g.",
+    "addr:housenumber": "16",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su off",
+    "phone": "+37061144382",
+    "website": "https://www.adastrum.lt/"
+   }
+  },
+  {
+   "id": "node/1995028603",
+   "lat": 54.677569,
+   "lon": 25.286374,
+   "kind": "shop/clothes",
+   "name": "Adatytė",
+   "tags": {
+    "name": "Adatytė",
+    "shop": "clothes",
+    "addr:street": "Rūdninkų g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-15:00",
+    "website": "https://www.adatyte.com/"
+   }
+  },
+  {
+   "id": "node/1403336847",
+   "lat": 54.687154,
+   "lon": 25.278659,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "20",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 11:00-20:00"
+   }
+  },
+  {
+   "id": "node/325183533",
+   "lat": 54.683374,
+   "lon": 25.291697,
+   "kind": "tourism/museum",
+   "name": "Adomo Mickevičiaus memorialinis muziejus",
+   "tags": {
+    "name": "Adomo Mickevičiaus memorialinis muziejus",
+    "tourism": "museum",
+    "addr:street": "Bernardinų g.",
+    "addr:housenumber": "11",
+    "addr:postcode": "01124",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Fr 10:00-17:00; Sa-Su 10:00-14:00",
+    "phone": "+370852791879",
+    "website": "https://www.muziejus.vu.lt/padaliniai/amm"
+   }
+  },
+  {
+   "id": "relation/13745371",
+   "lat": 54.682714,
+   "lon": 25.293468,
+   "kind": "leisure/park",
+   "name": "Adomo Mickevičiaus skveras",
+   "tags": {
+    "name": "Adomo Mickevičiaus skveras",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/696780968",
+   "lat": 54.680257,
+   "lon": 25.280182,
+   "kind": "amenity/library",
+   "name": "Adomo Mickevičiaus viešoji biblioteka",
+   "tags": {
+    "name": "Adomo Mickevičiaus viešoji biblioteka",
+    "amenity": "library",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "12",
+    "addr:postcode": "01132",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/11145983502",
+   "lat": 54.689504,
+   "lon": 25.273514,
+   "kind": "office/lawyer",
+   "name": "Advokato Eduardo Zaleskio kontora",
+   "tags": {
+    "name": "Advokato Eduardo Zaleskio kontora",
+    "office": "lawyer",
+    "addr:street": "Kaštonų g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01107",
+    "addr:city": "Vilnius",
+    "phone": "+37068681893",
+    "website": "http://www.zaleskislegal.lt"
+   }
+  },
+  {
+   "id": "node/11145983501",
+   "lat": 54.689469,
+   "lon": 25.273736,
+   "kind": "office/lawyer",
+   "name": "Advokato J. Gaudučio kontora",
+   "tags": {
+    "name": "Advokato J. Gaudučio kontora",
+    "office": "lawyer",
+    "addr:street": "Kaštonų g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "phone": "+37068629582"
+   }
+  },
+  {
+   "id": "node/11145983500",
+   "lat": 54.689417,
+   "lon": 25.274079,
+   "kind": "office/lawyer",
+   "name": "Advokato Jono Urbono kontora",
+   "tags": {
+    "name": "Advokato Jono Urbono kontora",
+    "office": "lawyer",
+    "addr:street": "Kaštonų g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "01107",
+    "addr:city": "Vilnius",
+    "phone": "+37061585538",
+    "website": "https://jonasurbonas.lt"
+   }
+  },
+  {
+   "id": "node/5086696568",
+   "lat": 54.68913,
+   "lon": 25.275826,
+   "kind": "office/lawyer",
+   "name": "Advokatų D. Zabielos, M. Rindino ir S. Grigo kontora",
+   "tags": {
+    "name": "Advokatų D. Zabielos, M. Rindino ir S. Grigo kontora",
+    "office": "lawyer",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "7",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "phone": "+370 5 2614033",
+    "website": "http://www.zabiela.lt"
+   }
+  },
+  {
+   "id": "node/4051962679",
+   "lat": 54.684304,
+   "lon": 25.284166,
+   "kind": "office/lawyer",
+   "name": "Advokatų kontora Triniti",
+   "tags": {
+    "name": "Advokatų kontora Triniti",
+    "office": "lawyer",
+    "addr:street": "L. Stuokos-Gucevičiaus g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "website": "https://triniti.lt/"
+   }
+  },
+  {
+   "id": "node/12615756584",
+   "lat": 54.692268,
+   "lon": 25.264168,
+   "kind": "amenity/doctors",
+   "name": "Affidea",
+   "tags": {
+    "name": "Affidea",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "addr:street": "Gynėjų g.",
+    "addr:housenumber": "14",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-13:00",
+    "phone": "+370 5 244 1188",
+    "website": "https://affidea.lt"
+   }
+  },
+  {
+   "id": "node/12095794919",
+   "lat": 54.679131,
+   "lon": 25.289918,
+   "kind": "amenity/restaurant",
+   "name": "Agni Food",
+   "tags": {
+    "name": "Agni Food",
+    "amenity": "restaurant",
+    "addr:street": "Savičiaus g.",
+    "addr:housenumber": "13",
+    "addr:postcode": "01127",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su 12:00-20:00",
+    "phone": "+37066682617"
+   }
+  },
+  {
+   "id": "node/325175308",
+   "lat": 54.683087,
+   "lon": 25.289382,
+   "kind": "shop/convenience",
+   "name": "Aibė",
+   "tags": {
+    "name": "Aibė",
+    "shop": "convenience",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "18",
+    "addr:postcode": "01123",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa, Su 09:00-21:00",
+    "phone": "+37052613628",
+    "website": "https://aibe.lt/"
+   }
+  },
+  {
+   "id": "node/4794533221",
+   "lat": 54.677936,
+   "lon": 25.279844,
+   "kind": "shop/convenience",
+   "name": "Aibė",
+   "tags": {
+    "name": "Aibė",
+    "shop": "convenience",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "32",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 09:00-20:00",
+    "phone": "+37065973408",
+    "website": "https://aibe.lt/"
+   }
+  },
+  {
+   "id": "node/1390181602",
+   "lat": 54.686213,
+   "lon": 25.286016,
+   "kind": "office/diplomatic",
+   "name": "Airijos Respublikos ambasada",
+   "tags": {
+    "name": "Airijos Respublikos ambasada",
+    "office": "diplomatic",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "1",
+    "addr:postcode": "LT-01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-12:00,14:00-16:00;PH off",
+    "contact:phone": "+370 5 262 9460",
+    "contact:website": "https://www.ireland.ie/en/lithuania/vilnius/"
+   }
+  },
+  {
+   "id": "node/7128569193",
+   "lat": 54.689187,
+   "lon": 25.266667,
+   "kind": "shop/chocolate",
+   "name": "AJ šokoladas",
+   "tags": {
+    "name": "AJ šokoladas",
+    "shop": "chocolate",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "46",
+    "addr:postcode": "01110",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-20:00",
+    "phone": "+37065514055",
+    "website": "https://ajsokoladas.lt"
+   }
+  },
+  {
+   "id": "node/4713318593",
+   "lat": 54.680511,
+   "lon": 25.288441,
+   "kind": "amenity/restaurant",
+   "name": "AJ Šokoladas",
+   "tags": {
+    "name": "AJ Šokoladas",
+    "amenity": "restaurant",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius",
+    "website": "https://www.ajsokoladas.lt/"
+   }
+  },
+  {
+   "id": "node/1341152768",
+   "lat": 54.681905,
+   "lon": 25.286333,
+   "kind": "shop/books",
+   "name": "Akademinė knyga",
+   "tags": {
+    "name": "Akademinė knyga",
+    "shop": "books",
+    "addr:street": "Universiteto g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su off",
+    "phone": "+37052661680",
+    "website": "https://humanitas.lt/"
+   }
+  },
+  {
+   "id": "node/12769436970",
+   "lat": 54.685607,
+   "lon": 25.27745,
+   "kind": "amenity/cafe",
+   "name": "Akcentai Vilnius",
+   "tags": {
+    "name": "Akcentai Vilnius",
+    "amenity": "cafe",
+    "addr:street": "A. Smetonos g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01116",
+    "addr:city": "Vilnius",
+    "opening_hours": "24/7",
+    "phone": "+37066371326",
+    "website": "https://akcentai.com/"
+   }
+  },
+  {
+   "id": "node/2348218009",
+   "lat": 54.68886,
+   "lon": 25.275738,
+   "kind": "amenity/pub",
+   "name": "Akivarai",
+   "tags": {
+    "name": "Akivarai",
+    "amenity": "pub",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Th 18:00-02:00, Fr,Sa 18:00-05:00"
+   }
+  },
+  {
+   "id": "node/2334729656",
+   "lat": 54.679794,
+   "lon": 25.277749,
+   "kind": "amenity/pub",
+   "name": "Akvariumas",
+   "tags": {
+    "name": "Akvariumas",
+    "amenity": "pub",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "2",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/2365571423",
+   "lat": 54.679977,
+   "lon": 25.278717,
+   "kind": "amenity/pub",
+   "name": "Alaus biblioteka",
+   "tags": {
+    "name": "Alaus biblioteka",
+    "amenity": "pub",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Su 17:00-24:00",
+    "phone": "+37064569782",
+    "website": "https://www.alausbiblioteka.lt/pages/baras"
+   }
+  },
+  {
+   "id": "node/9876579828",
+   "lat": 54.683278,
+   "lon": 25.295331,
+   "kind": "amenity/bar",
+   "name": "Alaus Dėžė",
+   "tags": {
+    "name": "Alaus Dėžė",
+    "amenity": "bar",
+    "addr:street": "Maironio g.",
+    "addr:housenumber": "2A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 16:00-00:00; Fr-Su 11:30-00:00"
+   }
+  },
+  {
+   "id": "node/621129002",
+   "lat": 54.693637,
+   "lon": 25.268973,
+   "kind": "amenity/pub",
+   "name": "Alaus namai",
+   "tags": {
+    "name": "Alaus namai",
+    "amenity": "pub",
+    "addr:street": "A. Goštauto g.",
+    "addr:housenumber": "8",
+    "addr:postcode": "01108",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-We 12:00-24:00; Th 12:00-25:00; Fr 12:00-01:00; Sa 15:00-28:00; Su 15:00-23:00",
+    "phone": "+370 687 28930",
+    "website": "https://alausnamai.lt/"
+   }
+  },
+  {
+   "id": "node/5275570528",
+   "lat": 54.684008,
+   "lon": 25.27886,
+   "kind": "amenity/bar",
+   "name": "Alchemikas",
+   "tags": {
+    "name": "Alchemikas",
+    "amenity": "bar",
+    "addr:street": "Islandijos g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "01402",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-Th 18:00-02:00; Fr-Sa 18:00-03:00"
+   }
+  },
+  {
+   "id": "node/10799524880",
+   "lat": 54.685786,
+   "lon": 25.275568,
+   "kind": "healthcare/alternative",
+   "name": "Alfredo Maruškos klinika",
+   "tags": {
+    "name": "Alfredo Maruškos klinika",
+    "healthcare": "alternative",
+    "addr:street": "Pamėnkalnio g.",
+    "addr:housenumber": "5",
+    "addr:postcode": "01116",
+    "addr:city": "Vilnius",
+    "phone": "+37052610113",
+    "website": "http://amklinika.lt"
+   }
+  },
+  {
+   "id": "node/14039633554",
+   "lat": 54.684174,
+   "lon": 25.27924,
+   "kind": "shop/bakery",
+   "name": "Ali",
+   "tags": {
+    "name": "Ali",
+    "shop": "bakery",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "31",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/4899566964",
+   "lat": 54.684007,
+   "lon": 25.279221,
+   "kind": "shop/chocolate",
+   "name": "Ali šokoladinė",
+   "tags": {
+    "name": "Ali šokoladinė",
+    "shop": "chocolate",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "31",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "website": "https://alisokoladine.lt/lt/"
+   }
+  },
+  {
+   "id": "node/4107390794",
+   "lat": 54.67923,
+   "lon": 25.288759,
+   "kind": "shop/clothes",
+   "name": "Alpakos",
+   "tags": {
+    "name": "Alpakos",
+    "shop": "clothes",
+    "addr:street": "Savičiaus g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "way/112377899",
+   "lat": 54.682089,
+   "lon": 25.285993,
+   "kind": "tourism/attraction",
+   "name": "Alumnato kiemas",
+   "tags": {
+    "name": "Alumnato kiemas",
+    "tourism": "attraction",
+    "addr:street": "Universiteto g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/963774634",
+   "lat": 54.679263,
+   "lon": 25.287105,
+   "kind": "amenity/pub",
+   "name": "Amatininkai",
+   "tags": {
+    "name": "Amatininkai",
+    "amenity": "pub",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "19",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 10:00-05:00; Fr-Sa 10:00-07:00; Su 10:00-05:00"
+   }
+  },
+  {
+   "id": "node/12100916528",
+   "lat": 54.682665,
+   "lon": 25.289297,
+   "kind": "shop/gift",
+   "name": "Amatų Namai",
+   "tags": {
+    "name": "Amatų Namai",
+    "shop": "gift",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "22",
+    "addr:city": "Vilnius",
+    "opening_hours": "11:00-20:00",
+    "website": "https://www.localhouse.lt"
+   }
+  },
+  {
+   "id": "node/5691405421",
+   "lat": 54.684072,
+   "lon": 25.286477,
+   "kind": "shop/jewelry",
+   "name": "Ambermuse",
+   "tags": {
+    "name": "Ambermuse",
+    "shop": "jewelry",
+    "addr:street": "S. Daukanto a.",
+    "addr:housenumber": "2A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "relation/1916612",
+   "lat": 54.685096,
+   "lon": 25.284984,
+   "kind": "tourism/hotel",
+   "name": "Amberton hotel",
+   "tags": {
+    "name": "Amberton hotel",
+    "tourism": "hotel",
+    "addr:street": "L. Stuokos-Gucevičiaus g.",
+    "addr:housenumber": "1",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/441284597",
+   "lat": 54.680705,
+   "lon": 25.266492,
+   "kind": "amenity/restaurant",
+   "name": "American pizza burger",
+   "tags": {
+    "name": "American pizza burger",
+    "amenity": "restaurant",
+    "addr:street": "Švitrigailos g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "03222",
+    "addr:city": "Vilnius",
+    "website": "https://americanpizza.lt/"
+   }
+  },
+  {
+   "id": "node/4107442302",
+   "lat": 54.682797,
+   "lon": 25.279931,
+   "kind": "amenity/restaurant",
+   "name": "Amigo",
+   "tags": {
+    "name": "Amigo",
+    "amenity": "restaurant",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "28",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu,We 17:00-23:00; Th 17:00-24:00; Fr 17:00-02:00, Sa 14:00-02:00, Su 14:00-23:00; Mo off",
+    "phone": "+37062647477",
+    "website": "https://amigo.lt"
+   }
+  },
+  {
+   "id": "way/229569142",
+   "lat": 54.680544,
+   "lon": 25.273227,
+   "kind": "amenity/bar",
+   "name": "Amy Winehouse",
+   "tags": {
+    "name": "Amy Winehouse",
+    "amenity": "bar",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "14A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/1428733292",
+   "lat": 54.687935,
+   "lon": 25.266425,
+   "kind": "shop/beauty",
+   "name": "AnaBella",
+   "tags": {
+    "name": "AnaBella",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/2121911084",
+   "lat": 54.679658,
+   "lon": 25.286972,
+   "kind": "tourism/hotel",
+   "name": "Angel apartments",
+   "tags": {
+    "name": "Angel apartments",
+    "tourism": "hotel",
+    "addr:street": "Stiklių g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01131",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/3085776776",
+   "lat": 54.682253,
+   "lon": 25.289997,
+   "kind": "shop/tattoo",
+   "name": "Angis tattoo",
+   "tags": {
+    "name": "Angis tattoo",
+    "shop": "tattoo",
+    "opening_hours": "Mo-Fr 12:00-18:00+"
+   }
+  },
+  {
+   "id": "node/12375767718",
+   "lat": 54.69741,
+   "lon": 25.276944,
+   "kind": "amenity/clinic",
+   "name": "Antėja",
+   "tags": {
+    "name": "Antėja",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Lvivo g.",
+    "addr:housenumber": "37",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-19:00, Sa 09:00-13:00",
+    "phone": "+37070055511",
+    "website": "https://anteja.lt"
+   }
+  },
+  {
+   "id": "node/4879693522",
+   "lat": 54.694309,
+   "lon": 25.276985,
+   "kind": "shop/clothes",
+   "name": "Antistresas",
+   "tags": {
+    "name": "Antistresas",
+    "shop": "clothes",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "12",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00",
+    "phone": "+370 600 75 977",
+    "website": "https://tejasalonas.lt/"
+   }
+  },
+  {
+   "id": "node/10799524877",
+   "lat": 54.686841,
+   "lon": 25.274617,
+   "kind": "office/government",
+   "name": "Antstolio Vytauto Mitkaus kontora",
+   "tags": {
+    "name": "Antstolio Vytauto Mitkaus kontora",
+    "office": "government",
+    "addr:street": "A. Stulginskio g.",
+    "addr:housenumber": "5",
+    "addr:postcode": "01115",
+    "addr:city": "Vilnius",
+    "phone": "+37052734216"
+   }
+  },
+  {
+   "id": "node/11519475569",
+   "lat": 54.694412,
+   "lon": 25.29345,
+   "kind": "shop/hairdresser",
+   "name": "ANY1",
+   "tags": {
+    "name": "ANY1",
+    "shop": "hairdresser",
+    "addr:street": "Raitininkų g.",
+    "addr:housenumber": "4A",
+    "addr:postcode": "09236",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 10:00-18:00",
+    "phone": "+370 687 66111",
+    "website": "https://any1barbershop.lt/"
+   }
+  },
+  {
+   "id": "way/112381897",
+   "lat": 54.681533,
+   "lon": 25.284672,
+   "kind": "tourism/hotel",
+   "name": "Apia",
+   "tags": {
+    "name": "Apia",
+    "tourism": "hotel",
+    "addr:street": "Šv. Ignoto g.",
+    "addr:housenumber": "12",
+    "addr:postcode": "01144",
+    "addr:city": "Vilnius",
+    "phone": "+37052123426"
+   }
+  },
+  {
+   "id": "way/1500300106",
+   "lat": 54.682304,
+   "lon": 25.264473,
+   "kind": "tourism/gallery",
+   "name": "apiece",
+   "tags": {
+    "name": "apiece",
+    "tourism": "gallery",
+    "opening_hours": "24/7",
+    "website": "https://www.apiece.lt/exhibitions/"
+   }
+  },
+  {
+   "id": "way/24571589",
+   "lat": 54.692388,
+   "lon": 25.283889,
+   "kind": "office/government",
+   "name": "Aplinkos apsaugos departamento Vilniaus valdyba",
+   "tags": {
+    "name": "Aplinkos apsaugos departamento Vilniaus valdyba",
+    "office": "government",
+    "addr:street": "A. Juozapavičiaus g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "09311",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 08:00-12:00,12:45-17:00; Fr 08:00-12:00,12:45-15:45",
+    "website": "https://aad.lrv.lt/lt/"
+   }
+  },
+  {
+   "id": "node/8038804964",
+   "lat": 54.682689,
+   "lon": 25.27616,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheca Vaistinė",
+   "tags": {
+    "name": "Apotheca Vaistinė",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "K. Kalinausko g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "03107",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+370 640 59579"
+   }
+  },
+  {
+   "id": "way/879450792",
+   "lat": 54.690514,
+   "lon": 25.275185,
+   "kind": "amenity/school",
+   "name": "Apvalaus kvadrato mokykla",
+   "tags": {
+    "name": "Apvalaus kvadrato mokykla",
+    "amenity": "school",
+    "addr:street": "Šermukšnių g.",
+    "addr:housenumber": "6A",
+    "addr:city": "Vilnius",
+    "website": "https://akmokykla.lt/#"
+   }
+  },
+  {
+   "id": "node/13098151952",
+   "lat": 54.685236,
+   "lon": 25.298294,
+   "kind": "tourism/information",
+   "name": "Ar visi keliai veda į Vilniaus Kreivąją pilį?",
+   "tags": {
+    "name": "Ar visi keliai veda į Vilniaus Kreivąją pilį?",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/12083734069",
+   "lat": 54.68009,
+   "lon": 25.276921,
+   "kind": "amenity/restaurant",
+   "name": "Ararat",
+   "tags": {
+    "name": "Ararat",
+    "amenity": "restaurant",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01118",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-16:00; Sa-Su 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/4720663191",
+   "lat": 54.681862,
+   "lon": 25.267229,
+   "kind": "shop/hairdresser",
+   "name": "Arkos Studija",
+   "tags": {
+    "name": "Arkos Studija",
+    "shop": "hairdresser",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "29",
+    "addr:postcode": "03109",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-16:00",
+    "phone": "+370 645 24 770",
+    "website": "https://sites.google.com/view/arkos-studija/"
+   }
+  },
+  {
+   "id": "node/6916586621",
+   "lat": 54.687384,
+   "lon": 25.274767,
+   "kind": "tourism/gallery",
+   "name": "Armeno Babayano galerija",
+   "tags": {
+    "name": "Armeno Babayano galerija",
+    "tourism": "gallery",
+    "addr:street": "A. Stulginskio g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/3627447041",
+   "lat": 54.680066,
+   "lon": 25.286374,
+   "kind": "shop/gift",
+   "name": "Aromatų sodas",
+   "tags": {
+    "name": "Aromatų sodas",
+    "shop": "gift",
+    "addr:street": "Stiklių g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "opening_hours": "11:00-19:00"
+   }
+  },
+  {
+   "id": "node/2452627178",
+   "lat": 54.685385,
+   "lon": 25.2779,
+   "kind": "shop/outdoor",
+   "name": "Arsenal",
+   "tags": {
+    "name": "Arsenal",
+    "shop": "outdoor",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00; Su off",
+    "website": "http://arsenal.lt/"
+   }
+  },
+  {
+   "id": "node/13994620202",
+   "lat": 54.693414,
+   "lon": 25.26929,
+   "kind": "amenity/cafe",
+   "name": "Art Cafe",
+   "tags": {
+    "name": "Art Cafe",
+    "amenity": "cafe",
+    "addr:street": "A. Goštauto g.",
+    "addr:housenumber": "8",
+    "addr:postcode": "01108",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:30-17:30; Sa-Su 11:30-15:00",
+    "phone": "+370 630 74300",
+    "website": "https://www.instagram.com/art_cafe_vilnius"
+   }
+  },
+  {
+   "id": "way/89594156",
+   "lat": 54.687017,
+   "lon": 25.262842,
+   "kind": "tourism/hotel",
+   "name": "Art city inn",
+   "tags": {
+    "name": "Art city inn",
+    "tourism": "hotel",
+    "addr:street": "J. Jasinskio g.",
+    "addr:housenumber": "14",
+    "addr:postcode": "01112",
+    "addr:city": "Vilnius",
+    "website": "https://www.artcityinn.lt/"
+   }
+  },
+  {
+   "id": "node/4945648359",
+   "lat": 54.68185,
+   "lon": 25.289461,
+   "kind": "tourism/hotel",
+   "name": "Artagonist",
+   "tags": {
+    "name": "Artagonist",
+    "tourism": "hotel",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "34",
+    "addr:city": "Vilnius",
+    "phone": "+37052430000",
+    "website": "https://www.artagonist.lt/"
+   }
+  },
+  {
+   "id": "node/12842083373",
+   "lat": 54.694366,
+   "lon": 25.282856,
+   "kind": "amenity/bank",
+   "name": "Artea",
+   "tags": {
+    "name": "Artea",
+    "amenity": "bank",
+    "addr:street": "Šeimyniškių g.",
+    "addr:housenumber": "1A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 8:00-16:45; Fr 8:00-15:30; Sa-Su off",
+    "phone": "(0-610) 44447",
+    "website": "https://www.artea.lt/lt"
+   }
+  },
+  {
+   "id": "node/13787385769",
+   "lat": 54.694498,
+   "lon": 25.279525,
+   "kind": "amenity/bank",
+   "name": "Artea",
+   "tags": {
+    "name": "Artea",
+    "amenity": "bank",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "14A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "way/61692040",
+   "lat": 54.68333,
+   "lon": 25.282295,
+   "kind": "tourism/hotel",
+   "name": "Artis Centrum Hotels",
+   "tags": {
+    "name": "Artis Centrum Hotels",
+    "tourism": "hotel",
+    "addr:street": "Totorių g.",
+    "addr:housenumber": "23",
+    "addr:postcode": "01120",
+    "addr:city": "Vilnius",
+    "phone": "+37052660366",
+    "website": "https://artis.centrumhotels.com"
+   }
+  },
+  {
+   "id": "node/8241427017",
+   "lat": 54.692792,
+   "lon": 25.280959,
+   "kind": "shop/butcher",
+   "name": "Arvi firminė parduotuvė",
+   "tags": {
+    "name": "Arvi firminė parduotuvė",
+    "shop": "butcher",
+    "addr:street": "Kalvarijų g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "09310",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/5363183165",
+   "lat": 54.679214,
+   "lon": 25.289178,
+   "kind": "shop/art",
+   "name": "ARZA Galerija",
+   "tags": {
+    "name": "ARZA Galerija",
+    "shop": "art",
+    "addr:street": "Savičiaus g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "website": "http://arzagallery.eu/"
+   }
+  },
+  {
+   "id": "node/1276493437",
+   "lat": 54.686385,
+   "lon": 25.278448,
+   "kind": "amenity/restaurant",
+   "name": "Asia Tasty",
+   "tags": {
+    "name": "Asia Tasty",
+    "amenity": "restaurant",
+    "addr:street": "Jogailos g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-20:30; Sa,Su 12:00-20:30"
+   }
+  },
+  {
+   "id": "node/679352863",
+   "lat": 54.689936,
+   "lon": 25.26207,
+   "kind": "amenity/restaurant",
+   "name": "Asia Tasty",
+   "tags": {
+    "name": "Asia Tasty",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "64",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/13703216945",
+   "lat": 54.687365,
+   "lon": 25.281773,
+   "kind": "amenity/restaurant",
+   "name": "Asia Viet",
+   "tags": {
+    "name": "Asia Viet",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo 11:00-17:00; Tu-Sa 10:30-20:00",
+    "website": "https://www.asiaviet.lt/"
+   }
+  },
+  {
+   "id": "node/4555556157",
+   "lat": 54.69434,
+   "lon": 25.28031,
+   "kind": "amenity/clinic",
+   "name": "Asmeda",
+   "tags": {
+    "name": "Asmeda",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 8:00-19:00; Sa 09:00-14:00",
+    "phone": "+37061285580",
+    "website": "https://asmeda.lt/"
+   }
+  },
+  {
+   "id": "node/2826315618",
+   "lat": 54.677453,
+   "lon": 25.287283,
+   "kind": "amenity/restaurant",
+   "name": "Astoria Brasserie",
+   "tags": {
+    "name": "Astoria Brasserie",
+    "amenity": "restaurant",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "35",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/13074782384",
+   "lat": 54.67981,
+   "lon": 25.278378,
+   "kind": "tourism/artwork",
+   "name": "Atlantas",
+   "tags": {
+    "name": "Atlantas",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13074782385",
+   "lat": 54.679808,
+   "lon": 25.278329,
+   "kind": "tourism/artwork",
+   "name": "Atlantas",
+   "tags": {
+    "name": "Atlantas",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/669545269",
+   "lat": 54.68394,
+   "lon": 25.28966,
+   "kind": "tourism/hotel",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "tourism": "hotel",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "8",
+    "addr:postcode": "01403",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/5048802888",
+   "lat": 54.689223,
+   "lon": 25.27587,
+   "kind": "shop/clothes",
+   "name": "Atsikeli ir varai",
+   "tags": {
+    "name": "Atsikeli ir varai",
+    "shop": "clothes",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "phone": "+370 673 20402",
+    "website": "http://atsikeliirvarai.lt/"
+   }
+  },
+  {
+   "id": "node/4351307291",
+   "lat": 54.684353,
+   "lon": 25.292285,
+   "kind": "amenity/theatre",
+   "name": "Atviras ratas",
+   "tags": {
+    "name": "Atviras ratas",
+    "amenity": "theatre",
+    "addr:street": "Šiltadaržio g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "phone": "+37065253531",
+    "website": "https://atvirasratas.lt/"
+   }
+  },
+  {
+   "id": "node/9024751217",
+   "lat": 54.68,
+   "lon": 25.286482,
+   "kind": "amenity/cafe",
+   "name": "Augustas & Barbora love story café",
+   "tags": {
+    "name": "Augustas & Barbora love story café",
+    "amenity": "cafe",
+    "addr:street": "Stiklių g.",
+    "addr:housenumber": "7A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 10:00-22:00; Fr-Su 10:00-23:00"
+   }
+  },
+  {
+   "id": "node/8929653017",
+   "lat": 54.679319,
+   "lon": 25.288542,
+   "kind": "amenity/restaurant",
+   "name": "Augustin",
+   "tags": {
+    "name": "Augustin",
+    "amenity": "restaurant",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "18",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00",
+    "phone": "+370 641 38803",
+    "website": "https://augustin.lt/"
+   }
+  },
+  {
+   "id": "way/29493864",
+   "lat": 54.688309,
+   "lon": 25.270383,
+   "kind": "leisure/park",
+   "name": "Aukų g. skveras",
+   "tags": {
+    "name": "Aukų g. skveras",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/1651537982",
+   "lat": 54.690652,
+   "lon": 25.280936,
+   "kind": "amenity/car_rental",
+   "name": "Autobanga",
+   "tags": {
+    "name": "Autobanga",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/5121675021",
+   "lat": 54.696454,
+   "lon": 25.282081,
+   "kind": "craft/shoemaker",
+   "name": "Avalynės taisymas",
+   "tags": {
+    "name": "Avalynės taisymas",
+    "craft": "shoemaker",
+    "addr:street": "Kalvarijų g.",
+    "addr:housenumber": "37",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Fr 11:00-18:00; Sa 09:00-12:00",
+    "phone": "+37064762866"
+   }
+  },
+  {
+   "id": "node/13706800309",
+   "lat": 54.689185,
+   "lon": 25.268481,
+   "kind": "office/diplomatic",
+   "name": "Azerbaidžano Respublikos ambasada",
+   "tags": {
+    "name": "Azerbaidžano Respublikos ambasada",
+    "office": "diplomatic",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "35",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/7195741085",
+   "lat": 54.685259,
+   "lon": 25.284523,
+   "kind": "shop/beauty",
+   "name": "Azia spa",
+   "tags": {
+    "name": "Azia spa",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/12840631103",
+   "lat": 54.682323,
+   "lon": 25.290467,
+   "kind": "shop/massage",
+   "name": "Azia Spa",
+   "tags": {
+    "name": "Azia Spa",
+    "shop": "massage",
+    "website": "https://aziaspa.lt"
+   }
+  },
+  {
+   "id": "node/10969018109",
+   "lat": 54.678843,
+   "lon": 25.282946,
+   "kind": "shop/massage",
+   "name": "Azia SPA",
+   "tags": {
+    "name": "Azia SPA",
+    "shop": "massage",
+    "addr:street": "Šv. Mikalojaus g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa 10:00-22:00; Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/3461138847",
+   "lat": 54.689736,
+   "lon": 25.277289,
+   "kind": "tourism/museum",
+   "name": "B. Grincevičiutės memorialinis butas-muziejus Beatričės namai",
+   "tags": {
+    "name": "B. Grincevičiutės memorialinis butas-muziejus Beatričės namai",
+    "tourism": "museum",
+    "addr:street": "A. Vienuolio g.",
+    "addr:housenumber": "12",
+    "addr:postcode": "01104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Fr 15:00-19:00; Sa-Su 11:00-19:00",
+    "phone": "+370 5 261 7422",
+    "website": "https://bn.vilniausmuziejus.lt/"
+   }
+  },
+  {
+   "id": "node/7770030385",
+   "lat": 54.68945,
+   "lon": 25.26673,
+   "kind": "amenity/restaurant",
+   "name": "Babble",
+   "tags": {
+    "name": "Babble",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "39",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Th 16:00-23:00, Fr 11:00-24:00, Sa 00:00-02:00,10:00-24:00, Su 00:00-02:00,10:00-16:00",
+    "phone": "+37066909546",
+    "website": "https://www.babble.lt/"
+   }
+  },
+  {
+   "id": "node/10282615610",
+   "lat": 54.678439,
+   "lon": 25.284912,
+   "kind": "amenity/cafe",
+   "name": "Backstage Cafe",
+   "tags": {
+    "name": "Backstage Cafe",
+    "amenity": "cafe",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 08:30-18:00"
+   }
+  },
+  {
+   "id": "way/117871716",
+   "lat": 54.694537,
+   "lon": 25.275935,
+   "kind": "amenity/stripclub",
+   "name": "Bada Bing",
+   "tags": {
+    "name": "Bada Bing",
+    "amenity": "stripclub",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "11",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/12064750969",
+   "lat": 54.680879,
+   "lon": 25.290056,
+   "kind": "amenity/bar",
+   "name": "Baking mad",
+   "tags": {
+    "name": "Baking mad",
+    "amenity": "bar",
+    "addr:street": "Bokšto g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01126",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 12:00-21:00"
+   }
+  },
+  {
+   "id": "node/6913585685",
+   "lat": 54.677468,
+   "lon": 25.274112,
+   "kind": "shop/furniture",
+   "name": "Bali Wood",
+   "tags": {
+    "name": "Bali Wood",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/5613906421",
+   "lat": 54.681988,
+   "lon": 25.289459,
+   "kind": "shop/gift",
+   "name": "balta balta",
+   "tags": {
+    "name": "balta balta",
+    "shop": "gift",
+    "opening_hours": "Mo-Fr 10:00-14:00,15:00-18:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "way/53836351",
+   "lat": 54.677262,
+   "lon": 25.273209,
+   "kind": "office/diplomatic",
+   "name": "Baltarusijos Respublikos ambasada",
+   "tags": {
+    "name": "Baltarusijos Respublikos ambasada",
+    "office": "diplomatic",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "13",
+    "addr:postcode": "03225",
+    "addr:city": "Vilnius",
+    "website": "http://lithuania.mfa.gov.by/lt/"
+   }
+  },
+  {
+   "id": "node/12666429802",
+   "lat": 54.694215,
+   "lon": 25.288707,
+   "kind": "shop/beverages",
+   "name": "Baltas Dobilas",
+   "tags": {
+    "name": "Baltas Dobilas",
+    "shop": "beverages",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/2121911074",
+   "lat": 54.681374,
+   "lon": 25.285099,
+   "kind": "amenity/pub",
+   "name": "Baltas Ūsas",
+   "tags": {
+    "name": "Baltas Ūsas",
+    "amenity": "pub",
+    "addr:street": "Šv. Ignoto g.",
+    "addr:housenumber": "16",
+    "addr:postcode": "01144",
+    "addr:city": "Vilnius",
+    "opening_hours": "Th-Sa 18:00-24:00"
+   }
+  },
+  {
+   "id": "way/24571305",
+   "lat": 54.693292,
+   "lon": 25.273412,
+   "kind": "amenity/food_court",
+   "name": "Baltasis Tiltas Food Hall",
+   "tags": {
+    "name": "Baltasis Tiltas Food Hall",
+    "amenity": "food_court",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Sa 11:00-23:00; Su,Mo 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/268631931",
+   "lat": 54.681521,
+   "lon": 25.280819,
+   "kind": "amenity/restaurant",
+   "name": "Balti drambliai",
+   "tags": {
+    "name": "Balti drambliai",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 11:00-24:00; Fr 11:00-23:00; Sa 11:00-02:00; Su 12:00-24:00",
+    "phone": "+370 5 262 0875",
+    "website": "http://baltidrambliai.lt/"
+   }
+  },
+  {
+   "id": "node/840401805",
+   "lat": 54.694947,
+   "lon": 25.27752,
+   "kind": "shop/weapons",
+   "name": "Baltic Arms",
+   "tags": {
+    "name": "Baltic Arms",
+    "shop": "weapons"
+   }
+  },
+  {
+   "id": "node/2092984870",
+   "lat": 54.682801,
+   "lon": 25.289068,
+   "kind": "shop/gift",
+   "name": "Baltic souvenir",
+   "tags": {
+    "name": "Baltic souvenir",
+    "shop": "gift",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "19",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/1471950350",
+   "lat": 54.692339,
+   "lon": 25.270422,
+   "kind": "shop/travel_agency",
+   "name": "Baltic tours",
+   "tags": {
+    "name": "Baltic tours",
+    "shop": "travel_agency",
+    "addr:postcode": "01108",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+370 5 266 1616",
+    "website": "https://baltictours.lt/"
+   }
+  },
+  {
+   "id": "node/11131967095",
+   "lat": 54.68294,
+   "lon": 25.291488,
+   "kind": "tourism/gallery",
+   "name": "Baltijos gintaro meno centras",
+   "tags": {
+    "name": "Baltijos gintaro meno centras",
+    "tourism": "gallery",
+    "addr:street": "Šv. Mykolo g.",
+    "addr:housenumber": "12",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+370 607 89131",
+    "website": "http://www.ambergallery.lt/baltijos-gintaro-meno-centras-2/"
+   }
+  },
+  {
+   "id": "node/4423470059",
+   "lat": 54.68898,
+   "lon": 25.27582,
+   "kind": "office/company",
+   "name": "Baltos lankos",
+   "tags": {
+    "name": "Baltos lankos",
+    "office": "company",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "website": "https://www.baltoslankos.lt/"
+   }
+  },
+  {
+   "id": "node/892447908",
+   "lat": 54.679212,
+   "lon": 25.289077,
+   "kind": "amenity/restaurant",
+   "name": "Balzac",
+   "tags": {
+    "name": "Balzac",
+    "amenity": "restaurant",
+    "addr:street": "Savičiaus g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 11:30-23:00; Fr 11:30-24:00; Sa 12:00-24:00; Su 12:00-21:00",
+    "website": "http://www.balzac.lt/"
+   }
+  },
+  {
+   "id": "node/3260619146",
+   "lat": 54.696413,
+   "lon": 25.279469,
+   "kind": "tourism/artwork",
+   "name": "Banga",
+   "tags": {
+    "name": "Banga",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1756187176",
+   "lat": 54.678552,
+   "lon": 25.285249,
+   "kind": "tourism/artwork",
+   "name": "Barbora",
+   "tags": {
+    "name": "Barbora",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2479873899",
+   "lat": 54.684215,
+   "lon": 25.279489,
+   "kind": "amenity/bar",
+   "name": "Bardakas",
+   "tags": {
+    "name": "Bardakas",
+    "amenity": "bar",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "22",
+    "addr:postcode": "01119",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-We 18:00-01:00, Th 18:00-02:00, Fr,Sa 18:00-04:00"
+   }
+  },
+  {
+   "id": "node/3147758905",
+   "lat": 54.680301,
+   "lon": 25.285931,
+   "kind": "shop/hairdresser",
+   "name": "Barzdaskučiai",
+   "tags": {
+    "name": "Barzdaskučiai",
+    "shop": "hairdresser",
+    "addr:street": "Žydų g.",
+    "addr:housenumber": "2",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su,Mo 11:00-20:00; Tu,We 10:00-19:00; Th-Sa 10:00-20:00",
+    "website": "https://barzdaskuciai.lt/"
+   }
+  },
+  {
+   "id": "node/4281454017",
+   "lat": 54.684075,
+   "lon": 25.279239,
+   "kind": "shop/hairdresser",
+   "name": "Barzdaskučiai",
+   "tags": {
+    "name": "Barzdaskučiai",
+    "shop": "hairdresser",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "31",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 10:00-20:00, Fr 10:00-24:00, Sa 00:00-02:00,10:00-24:00, Su 00:00-02:00,11:00-19:00",
+    "website": "https://barzdaskuciai.lt/"
+   }
+  },
+  {
+   "id": "node/11967519433",
+   "lat": 54.689477,
+   "lon": 25.266512,
+   "kind": "shop/hairdresser",
+   "name": "Barzdočius",
+   "tags": {
+    "name": "Barzdočius",
+    "shop": "hairdresser",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "41",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "website": "https://www.barzdocius.lt"
+   }
+  },
+  {
+   "id": "node/10282900289",
+   "lat": 54.689648,
+   "lon": 25.266104,
+   "kind": "shop/shoe_repair",
+   "name": "Batas",
+   "tags": {
+    "name": "Batas",
+    "shop": "shoe_repair",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "43",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "phone": "+37065950173",
+    "website": "https://avalynes-taisykla.lt"
+   }
+  },
+  {
+   "id": "node/948810622",
+   "lat": 54.68281,
+   "lon": 25.292239,
+   "kind": "tourism/museum",
+   "name": "Bažnytinio paveldo muziejus",
+   "tags": {
+    "name": "Bažnytinio paveldo muziejus",
+    "tourism": "museum",
+    "addr:street": "Maironio g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "website": "https://www.bpmuziejus.lt/"
+   }
+  },
+  {
+   "id": "node/13283004455",
+   "lat": 54.685935,
+   "lon": 25.298455,
+   "kind": "tourism/information",
+   "name": "Be kalvų nebūtų ir pilių",
+   "tags": {
+    "name": "Be kalvų nebūtų ir pilių",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11167389511",
+   "lat": 54.684397,
+   "lon": 25.279495,
+   "kind": "craft/brewery",
+   "name": "Bear and Boar - Brewery Taproom",
+   "tags": {
+    "name": "Bear and Boar - Brewery Taproom",
+    "craft": "brewery",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "22",
+    "addr:postcode": "01402",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 18:00-23:00; Fr 18:00-02:00; Sa 16:00-02:00; Su 16:00-00:00"
+   }
+  },
+  {
+   "id": "node/11130680368",
+   "lat": 54.689872,
+   "lon": 25.289014,
+   "kind": "shop/beauty",
+   "name": "Beauty Peak",
+   "tags": {
+    "name": "Beauty Peak",
+    "shop": "beauty",
+    "addr:street": "Olimpiečių g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "09235",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00",
+    "phone": "+37069000036",
+    "website": "https://beautypeak.lt"
+   }
+  },
+  {
+   "id": "node/14127650401",
+   "lat": 54.687055,
+   "lon": 25.284875,
+   "kind": "tourism/hostel",
+   "name": "Bed&Blues",
+   "tags": {
+    "name": "Bed&Blues",
+    "tourism": "hostel",
+    "addr:street": "Tilto g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01101",
+    "addr:city": "Vilnius",
+    "phone": "+370 6153 5257"
+   }
+  },
+  {
+   "id": "node/13081926412",
+   "lat": 54.682581,
+   "lon": 25.266775,
+   "kind": "amenity/dentist",
+   "name": "Beelara",
+   "tags": {
+    "name": "Beelara",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "M. K. Čiurlionio g.",
+    "addr:housenumber": "3",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/3804553714",
+   "lat": 54.693234,
+   "lon": 25.273491,
+   "kind": "amenity/bar",
+   "name": "Beer garden",
+   "tags": {
+    "name": "Beer garden",
+    "amenity": "bar",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 07:00-22:00; Fr 07:00-23:00; Sa 08:00-23:00; Su 08:00-22:00"
+   }
+  },
+  {
+   "id": "node/1994942167",
+   "lat": 54.678091,
+   "lon": 25.284856,
+   "kind": "amenity/pub",
+   "name": "Beerhouse Craft Kitchen",
+   "tags": {
+    "name": "Beerhouse Craft Kitchen",
+    "amenity": "pub",
+    "addr:street": "Mėsinių g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "01133",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/4873505122",
+   "lat": 54.682158,
+   "lon": 25.29054,
+   "kind": "amenity/cafe",
+   "name": "Beigelistai",
+   "tags": {
+    "name": "Beigelistai",
+    "amenity": "cafe",
+    "addr:street": "Literatų g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+37067782562",
+    "website": "http://www.beigelistai.lt/"
+   }
+  },
+  {
+   "id": "node/5622758221",
+   "lat": 54.683989,
+   "lon": 25.27726,
+   "kind": "shop/bakery",
+   "name": "Beigelių krautuvėlė",
+   "tags": {
+    "name": "Beigelių krautuvėlė",
+    "shop": "bakery",
+    "opening_hours": "Mo-Th 10:00-19:00; Fr-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/14113936583",
+   "lat": 54.678424,
+   "lon": 25.277537,
+   "kind": "amenity/restaurant",
+   "name": "BEK",
+   "tags": {
+    "name": "BEK",
+    "amenity": "restaurant",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "23",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/6885466118",
+   "lat": 54.688497,
+   "lon": 25.267837,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "44A",
+    "addr:postcode": "01110",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+370 620 89104",
+    "website": "https://www.benu.lt"
+   }
+  },
+  {
+   "id": "way/1571168774",
+   "lat": 54.696378,
+   "lon": 25.276977,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "7A",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "opening_hours": "Sa,Su 10:00-19:00; Mo-Fr 08:00-21:00",
+    "phone": "+370 610 34249",
+    "website": "https://www.benu.lt"
+   }
+  },
+  {
+   "id": "node/1494313750",
+   "lat": 54.683611,
+   "lon": 25.291295,
+   "kind": "tourism/guest_house",
+   "name": "Bernardinų B&B",
+   "tags": {
+    "name": "Bernardinų B&B",
+    "tourism": "guest_house",
+    "addr:street": "Bernardinų g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "phone": "+37052615134",
+    "website": "https://bernardinuhouse.com/"
+   }
+  },
+  {
+   "id": "node/12858966663",
+   "lat": 54.683273,
+   "lon": 25.295486,
+   "kind": "amenity/bar",
+   "name": "Bernardinų kiemas",
+   "tags": {
+    "name": "Bernardinų kiemas",
+    "amenity": "bar",
+    "addr:street": "Maironio g.",
+    "addr:housenumber": "2A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/2479779508",
+   "lat": 54.683725,
+   "lon": 25.29734,
+   "kind": "amenity/fountain",
+   "name": "Bernardinų parko „šokantis“ fontanas",
+   "tags": {
+    "name": "Bernardinų parko „šokantis“ fontanas",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "way/1387073308",
+   "lat": 54.685105,
+   "lon": 25.294288,
+   "kind": "leisure/garden",
+   "name": "Bernardinų parko botanikos sodas",
+   "tags": {
+    "name": "Bernardinų parko botanikos sodas",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "relation/8031046",
+   "lat": 54.683679,
+   "lon": 25.296198,
+   "kind": "leisure/park",
+   "name": "Bernardinų sodas",
+   "tags": {
+    "name": "Bernardinų sodas",
+    "leisure": "park",
+    "opening_hours": "Nov-Mar: 07:00-22:00; Apr-Oct: 06:00-23:00"
+   }
+  },
+  {
+   "id": "node/1694433146",
+   "lat": 54.688343,
+   "lon": 25.277433,
+   "kind": "amenity/restaurant",
+   "name": "Bernelių užeiga",
+   "tags": {
+    "name": "Bernelių užeiga",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "19",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 11:00-22:00",
+    "phone": "+370 663 60232",
+    "website": "https://berneliuuzeiga.lt/berneliai-vilniuje/"
+   }
+  },
+  {
+   "id": "node/11988059537",
+   "lat": 54.683882,
+   "lon": 25.289608,
+   "kind": "amenity/restaurant",
+   "name": "Bernelių Užeiga",
+   "tags": {
+    "name": "Bernelių Užeiga",
+    "amenity": "restaurant",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "10",
+    "addr:postcode": "01124",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-00:00",
+    "website": "https://berneliuuzeiga.lt"
+   }
+  },
+  {
+   "id": "node/325194220",
+   "lat": 54.681914,
+   "lon": 25.292462,
+   "kind": "tourism/hotel",
+   "name": "Best Eastern Mabre Residence Hotel",
+   "tags": {
+    "name": "Best Eastern Mabre Residence Hotel",
+    "tourism": "hotel",
+    "addr:street": "Maironio g.",
+    "addr:housenumber": "13",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/55389132",
+   "lat": 54.6944,
+   "lon": 25.278095,
+   "kind": "tourism/hotel",
+   "name": "Best Western Vilnius",
+   "tags": {
+    "name": "Best Western Vilnius",
+    "tourism": "hotel",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "14",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "phone": "+37052739595",
+    "website": "http://vilniushotel.eu/EN/Best-Western-in-Lithuania/Vilnius"
+   }
+  },
+  {
+   "id": "node/11773084543",
+   "lat": 54.685371,
+   "lon": 25.295593,
+   "kind": "amenity/bicycle_wash",
+   "name": "BikeWash",
+   "tags": {
+    "name": "BikeWash",
+    "amenity": "bicycle_wash",
+    "shop": "coffee",
+    "website": "https://bikewash.lt/"
+   }
+  },
+  {
+   "id": "node/7281991691",
+   "lat": 54.695019,
+   "lon": 25.292626,
+   "kind": "shop/bicycle",
+   "name": "Bikko",
+   "tags": {
+    "name": "Bikko",
+    "shop": "bicycle",
+    "addr:street": "Šeimyniškių g.",
+    "addr:housenumber": "21",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00",
+    "website": "https://www.bikko.lt/"
+   }
+  },
+  {
+   "id": "node/12465452501",
+   "lat": 54.687741,
+   "lon": 25.275431,
+   "kind": "amenity/bar",
+   "name": "Billiard Club \"Fuksas\"",
+   "tags": {
+    "name": "Billiard Club \"Fuksas\"",
+    "amenity": "bar",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "28",
+    "addr:postcode": "01104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-We 12:00-00:00; Th 12:00-01:00; Fr 12:00-03:00; Sa 13:00-03:00; Su 13:00-00:00",
+    "phone": "+37052608926",
+    "website": "https://www.fuksas.lt/"
+   }
+  },
+  {
+   "id": "node/11485702269",
+   "lat": 54.681804,
+   "lon": 25.27838,
+   "kind": "shop/health_food",
+   "name": "Biopapa",
+   "tags": {
+    "name": "Biopapa",
+    "shop": "health_food",
+    "addr:postcode": "01117",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+37068615177",
+    "website": "https://www.biopapa.lt/"
+   }
+  },
+  {
+   "id": "node/11659881971",
+   "lat": 54.676858,
+   "lon": 25.284761,
+   "kind": "amenity/cafe",
+   "name": "Biržu Duona",
+   "tags": {
+    "name": "Biržu Duona",
+    "amenity": "cafe",
+    "addr:street": "Rūdninkų g.",
+    "addr:housenumber": "12",
+    "addr:postcode": "01135",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-09:00; Sa 09:00-21:00; Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/13283017966",
+   "lat": 54.691857,
+   "lon": 25.271733,
+   "kind": "shop/bakery",
+   "name": "Biržų duona",
+   "tags": {
+    "name": "Biržų duona",
+    "shop": "bakery",
+    "addr:street": "Vasario 16-osios g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:30-19:30; Sa 07:30-19:30; Su 10:00-19:30",
+    "phone": "+370 649 33 067",
+    "website": "https://www.birzuduona.lt"
+   }
+  },
+  {
+   "id": "node/13285285130",
+   "lat": 54.688705,
+   "lon": 25.268061,
+   "kind": "shop/bakery",
+   "name": "Biržų duona",
+   "tags": {
+    "name": "Biržų duona",
+    "shop": "bakery",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "44A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 08:00-19:00; Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/4514401490",
+   "lat": 54.678947,
+   "lon": 25.277819,
+   "kind": "amenity/cafe",
+   "name": "Biržų duona",
+   "tags": {
+    "name": "Biržų duona",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 09:00-21:00; Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/12000217964",
+   "lat": 54.692752,
+   "lon": 25.28094,
+   "kind": "shop/bakery",
+   "name": "Biržų Duona",
+   "tags": {
+    "name": "Biržų Duona",
+    "shop": "bakery",
+    "addr:street": "Kalvarijų g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "09310",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 08:00-19:00; Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/1390181604",
+   "lat": 54.68084,
+   "lon": 25.285292,
+   "kind": "amenity/restaurant",
+   "name": "Bistro 18",
+   "tags": {
+    "name": "Bistro 18",
+    "amenity": "restaurant",
+    "addr:street": "Stiklių g.",
+    "addr:housenumber": "18",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo 12:00-23:00; Tu closed; We-Su 12:00-23:00",
+    "phone": "+370 601 18 880",
+    "website": "https://www.bistro18.eu"
+   }
+  },
+  {
+   "id": "node/2164188470",
+   "lat": 54.678118,
+   "lon": 25.273015,
+   "kind": "shop/mobile_phone",
+   "name": "Bitė",
+   "tags": {
+    "name": "Bitė",
+    "shop": "mobile_phone",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "11",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-18:00",
+    "website": "https://www.bite.lt/"
+   }
+  },
+  {
+   "id": "node/2164188471",
+   "lat": 54.694035,
+   "lon": 25.275833,
+   "kind": "shop/mobile_phone",
+   "name": "Bitė",
+   "tags": {
+    "name": "Bitė",
+    "shop": "mobile_phone",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "website": "https://www.bite.lt/"
+   }
+  },
+  {
+   "id": "node/9444129709",
+   "lat": 54.690875,
+   "lon": 25.2644,
+   "kind": "office/advertising_agency",
+   "name": "Bitutės",
+   "tags": {
+    "name": "Bitutės",
+    "office": "advertising_agency",
+    "addr:street": "Gynėjų g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius",
+    "phone": "+37052498320",
+    "website": "https://www.bitutes.lt/"
+   }
+  },
+  {
+   "id": "node/5624014521",
+   "lat": 54.676848,
+   "lon": 25.281125,
+   "kind": "amenity/restaurant",
+   "name": "Bizarre",
+   "tags": {
+    "name": "Bizarre",
+    "amenity": "restaurant",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "38",
+    "addr:postcode": "01136",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su 12:00-16:00, Mo-Fr 17:00-24:00, Sa 12:00-24:00",
+    "phone": "+370 612 64 444",
+    "website": "https://www.bizarre.lt/"
+   }
+  },
+  {
+   "id": "node/1432729884",
+   "lat": 54.68563,
+   "lon": 25.275599,
+   "kind": "shop/hairdresser",
+   "name": "Blanco / beauty",
+   "tags": {
+    "name": "Blanco / beauty",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/3392818657",
+   "lat": 54.690665,
+   "lon": 25.277744,
+   "kind": "shop/hairdresser",
+   "name": "Blessed",
+   "tags": {
+    "name": "Blessed",
+    "shop": "hairdresser",
+    "addr:street": "A. Goštauto g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00; PH closed"
+   }
+  },
+  {
+   "id": "node/10282085356",
+   "lat": 54.690657,
+   "lon": 25.280825,
+   "kind": "shop/beauty",
+   "name": "Blink",
+   "tags": {
+    "name": "Blink",
+    "shop": "beauty",
+    "addr:street": "Žygimantų g.",
+    "addr:housenumber": "14",
+    "addr:postcode": "01102",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/4097005742",
+   "lat": 54.679733,
+   "lon": 25.283109,
+   "kind": "amenity/restaurant",
+   "name": "Blue Lotus",
+   "tags": {
+    "name": "Blue Lotus",
+    "amenity": "restaurant",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "24",
+    "addr:postcode": "01130",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:30-23:00, Sa 12:00-24:00, Su 12:00-22:00",
+    "phone": "+370 626 27196",
+    "website": "https://www.bluelotus.lt/"
+   }
+  },
+  {
+   "id": "node/3640468865",
+   "lat": 54.685959,
+   "lon": 25.279373,
+   "kind": "amenity/pub",
+   "name": "Bluesynė",
+   "tags": {
+    "name": "Bluesynė",
+    "amenity": "pub",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "21",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/10773936583",
+   "lat": 54.689211,
+   "lon": 25.266543,
+   "kind": "amenity/studio",
+   "name": "BM TV",
+   "tags": {
+    "name": "BM TV",
+    "amenity": "studio",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "46",
+    "addr:postcode": "01110",
+    "addr:city": "Vilnius",
+    "phone": "+370 694 73 750",
+    "website": "https://www.bmtv.lt"
+   }
+  },
+  {
+   "id": "node/5806674239",
+   "lat": 54.682561,
+   "lon": 25.265555,
+   "kind": "amenity/restaurant",
+   "name": "Bobos daržas",
+   "tags": {
+    "name": "Bobos daržas",
+    "amenity": "restaurant",
+    "addr:street": "M. K. Čiurlionio g.",
+    "addr:housenumber": "7",
+    "addr:postcode": "03104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00",
+    "phone": "+37068466010"
+   }
+  },
+  {
+   "id": "node/10671732274",
+   "lat": 54.678041,
+   "lon": 25.279755,
+   "kind": "shop/alcohol",
+   "name": "Bocella",
+   "tags": {
+    "name": "Bocella",
+    "shop": "alcohol",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "32",
+    "addr:postcode": "01141",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "node/2053270656",
+   "lat": 54.689833,
+   "lon": 25.289675,
+   "kind": "amenity/restaurant",
+   "name": "Böff Steakhouse",
+   "tags": {
+    "name": "Böff Steakhouse",
+    "amenity": "restaurant",
+    "addr:street": "Olimpiečių g.",
+    "addr:housenumber": "1",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:30-22:00; Sa,Su 12:30-22:00",
+    "phone": "+370 663 50969",
+    "website": "https://www.boff.lt/"
+   }
+  },
+  {
+   "id": "node/12016509462",
+   "lat": 54.680614,
+   "lon": 25.290501,
+   "kind": "shop/beauty",
+   "name": "Bokšto SPA",
+   "tags": {
+    "name": "Bokšto SPA",
+    "shop": "beauty",
+    "addr:street": "Bokšto g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+370 665 00666",
+    "website": "https://www.bokstospa.lt/"
+   }
+  },
+  {
+   "id": "node/4304424392",
+   "lat": 54.679726,
+   "lon": 25.283919,
+   "kind": "amenity/restaurant",
+   "name": "Bon chop",
+   "tags": {
+    "name": "Bon chop",
+    "amenity": "restaurant",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "11",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-19:00; Mo off"
+   }
+  },
+  {
+   "id": "node/9670216512",
+   "lat": 54.685096,
+   "lon": 25.279624,
+   "kind": "amenity/restaurant",
+   "name": "Bonocosi",
+   "tags": {
+    "name": "Bonocosi",
+    "amenity": "restaurant",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "18",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 13:00-22:00",
+    "website": "https://www.bonocosi.lt/"
+   }
+  },
+  {
+   "id": "node/5449001280",
+   "lat": 54.688378,
+   "lon": 25.273133,
+   "kind": "amenity/restaurant",
+   "name": "Bonocosì",
+   "tags": {
+    "name": "Bonocosì",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "31",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 13:00-23:00; Su 13:00-22:00",
+    "phone": "+37063386616",
+    "website": "https://www.bonocosi.lt"
+   }
+  },
+  {
+   "id": "node/1580407374",
+   "lat": 54.680564,
+   "lon": 25.277783,
+   "kind": "shop/beauty",
+   "name": "Bordo",
+   "tags": {
+    "name": "Bordo",
+    "shop": "beauty",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "22D",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/1283195523",
+   "lat": 54.680667,
+   "lon": 25.269638,
+   "kind": "amenity/restaurant",
+   "name": "Borsch",
+   "tags": {
+    "name": "Borsch",
+    "amenity": "restaurant",
+    "addr:street": "Algirdo g.",
+    "addr:housenumber": "5",
+    "addr:postcode": "03219",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00",
+    "phone": "+370 5 260 3344",
+    "website": "https://www.borsch.lt/"
+   }
+  },
+  {
+   "id": "node/3272870647",
+   "lat": 54.685064,
+   "lon": 25.281209,
+   "kind": "amenity/bar",
+   "name": "Botanikas",
+   "tags": {
+    "name": "Botanikas",
+    "amenity": "bar",
+    "addr:street": "Labdarių g.",
+    "addr:housenumber": "8",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/6744535183",
+   "lat": 54.678478,
+   "lon": 25.287764,
+   "kind": "amenity/bar",
+   "name": "Botanist",
+   "tags": {
+    "name": "Botanist",
+    "amenity": "bar",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "24",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/4107390505",
+   "lat": 54.679961,
+   "lon": 25.278339,
+   "kind": "amenity/bar",
+   "name": "Brandy lounge",
+   "tags": {
+    "name": "Brandy lounge",
+    "amenity": "bar",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01132",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/7124500785",
+   "lat": 54.678955,
+   "lon": 25.277686,
+   "kind": "amenity/cafe",
+   "name": "BREW Specialty Coffee",
+   "tags": {
+    "name": "BREW Specialty Coffee",
+    "amenity": "cafe",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "19",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-20:00",
+    "website": "https://www.brew.lt/"
+   }
+  },
+  {
+   "id": "node/1317050314",
+   "lat": 54.684252,
+   "lon": 25.277761,
+   "kind": "amenity/restaurant",
+   "name": "Briusly",
+   "tags": {
+    "name": "Briusly",
+    "amenity": "restaurant",
+    "addr:street": "Islandijos g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "website": "http://briusly.lt/"
+   }
+  },
+  {
+   "id": "node/2811970436",
+   "lat": 54.679998,
+   "lon": 25.28371,
+   "kind": "shop/antiques",
+   "name": "Brocante Antiques",
+   "tags": {
+    "name": "Brocante Antiques",
+    "shop": "antiques",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "13",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/3605341815",
+   "lat": 54.692979,
+   "lon": 25.264714,
+   "kind": "amenity/cafe",
+   "name": "Brokolis",
+   "tags": {
+    "name": "Brokolis",
+    "amenity": "cafe",
+    "addr:street": "Gynėjų g.",
+    "addr:housenumber": "16",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/5126368021",
+   "lat": 54.679238,
+   "lon": 25.289397,
+   "kind": "amenity/pub",
+   "name": "Bromas",
+   "tags": {
+    "name": "Bromas",
+    "amenity": "pub",
+    "addr:street": "Savičiaus g.",
+    "addr:housenumber": "11",
+    "addr:postcode": "01127",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 17:00-24:00",
+    "phone": "+37067716037"
+   }
+  },
+  {
+   "id": "node/4732866521",
+   "lat": 54.679305,
+   "lon": 25.288687,
+   "kind": "amenity/restaurant",
+   "name": "Brond",
+   "tags": {
+    "name": "Brond",
+    "amenity": "restaurant",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "18",
+    "addr:postcode": "01127",
+    "addr:city": "Vilnius",
+    "opening_hours": "Tu-Th 17:00-22:00;Fr 17:00-23:00;Sa 12:00-23:00",
+    "phone": "+370 613 49599",
+    "website": "https://brond.lt/"
+   }
+  },
+  {
+   "id": "node/904065861",
+   "lat": 54.694763,
+   "lon": 25.278381,
+   "kind": "amenity/bar",
+   "name": "Bronx",
+   "tags": {
+    "name": "Bronx",
+    "amenity": "bar",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "12",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/12798453501",
+   "lat": 54.68632,
+   "lon": 25.279375,
+   "kind": "amenity/restaurant",
+   "name": "Brussels Mussels",
+   "tags": {
+    "name": "Brussels Mussels",
+    "amenity": "restaurant",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "17",
+    "addr:postcode": "01402",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo,Tu 11:00-23:00; We-Fr 11:00-24:00; Sa 00:00-01:00,11:00-24:00; Su 00:00-01:00,11:00-22:00",
+    "phone": "+37061793777",
+    "website": "https://brusselsmussels.lt"
+   }
+  },
+  {
+   "id": "node/6884271985",
+   "lat": 54.693308,
+   "lon": 25.289299,
+   "kind": "amenity/restaurant",
+   "name": "Brussels Mussels",
+   "tags": {
+    "name": "Brussels Mussels",
+    "amenity": "restaurant",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "5",
+    "addr:postcode": "09234",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-We 11:00-23:00; Th-Sa 11:00-24:00; Su 11:00-22:00",
+    "phone": "+37061793777",
+    "website": "https://brusselsmussels.lt"
+   }
+  },
+  {
+   "id": "node/10236808070",
+   "lat": 54.68974,
+   "lon": 25.264996,
+   "kind": "shop/hairdresser",
+   "name": "Brutal Barber",
+   "tags": {
+    "name": "Brutal Barber",
+    "shop": "hairdresser",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "47",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su 11:00-18:00; Mo-Sa 10:00-20:00",
+    "phone": "+37067713142",
+    "website": "https://brutalbarber.lt"
+   }
+  },
+  {
+   "id": "node/14030657810",
+   "lat": 54.680429,
+   "lon": 25.282425,
+   "kind": "amenity/restaurant",
+   "name": "Buffoon",
+   "tags": {
+    "name": "Buffoon",
+    "amenity": "restaurant",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "28",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/13753075274",
+   "lat": 54.688228,
+   "lon": 25.264545,
+   "kind": "amenity/cafe",
+   "name": "Buitis",
+   "tags": {
+    "name": "Buitis",
+    "amenity": "cafe",
+    "addr:street": "J. Jasinskio g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/11645410052",
+   "lat": 54.680351,
+   "lon": 25.293895,
+   "kind": "shop/deli",
+   "name": "Burtai",
+   "tags": {
+    "name": "Burtai",
+    "shop": "deli",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/6766973577",
+   "lat": 54.678112,
+   "lon": 25.272973,
+   "kind": "shop/hairdresser",
+   "name": "Buržua",
+   "tags": {
+    "name": "Buržua",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/828564091",
+   "lat": 54.684588,
+   "lon": 25.282385,
+   "kind": "amenity/pub",
+   "name": "Būsi trečias",
+   "tags": {
+    "name": "Būsi trečias",
+    "amenity": "pub",
+    "addr:street": "Totorių g.",
+    "addr:housenumber": "18",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-Th 11:00-24:00, Fr,Sa 11:00-02:00",
+    "phone": "+370 5 231 2698"
+   }
+  },
+  {
+   "id": "way/110022851",
+   "lat": 54.688877,
+   "lon": 25.294182,
+   "kind": "tourism/museum",
+   "name": "Buvusi areštinė",
+   "tags": {
+    "name": "Buvusi areštinė",
+    "tourism": "museum",
+    "addr:street": "T. Kosciuškos g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "01100",
+    "addr:city": "Vilnius",
+    "opening_hours": "closed",
+    "phone": "+370 (5) 248 6100",
+    "website": "https://www.lnm.lt/buvusi-arestine/"
+   }
+  },
+  {
+   "id": "node/14371631098",
+   "lat": 54.680357,
+   "lon": 25.290569,
+   "kind": "amenity/events_venue",
+   "name": "Buvusi šv. Elžbietos koplyčia",
+   "tags": {
+    "name": "Buvusi šv. Elžbietos koplyčia",
+    "amenity": "events_venue",
+    "website": "https://bokstoskveras.lt/renginiai/"
+   }
+  },
+  {
+   "id": "relation/15521581",
+   "lat": 54.687595,
+   "lon": 25.290253,
+   "kind": "tourism/attraction",
+   "name": "Buvusios Šv. Onos ir Šv. Barboros bažnyčios pamatai",
+   "tags": {
+    "name": "Buvusios Šv. Onos ir Šv. Barboros bažnyčios pamatai",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/12013181828",
+   "lat": 54.683735,
+   "lon": 25.26468,
+   "kind": "tourism/artwork",
+   "name": "Bӓrlie",
+   "tags": {
+    "name": "Bӓrlie",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/487135883",
+   "lat": 54.695843,
+   "lon": 25.271297,
+   "kind": "leisure/park",
+   "name": "Č. Sugiharos sakurų parkas",
+   "tags": {
+    "name": "Č. Sugiharos sakurų parkas",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/10006450478",
+   "lat": 54.693347,
+   "lon": 25.264693,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gynėjų g.",
+    "addr:housenumber": "16",
+    "addr:postcode": "01108",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 07:30-18:00",
+    "phone": "869857468",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/10230272290",
+   "lat": 54.687198,
+   "lon": 25.281679,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/10230272291",
+   "lat": 54.686024,
+   "lon": 25.28508,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 09:00-22:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/10234648931",
+   "lat": 54.677794,
+   "lon": 25.287808,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "30",
+    "addr:city": "Vilnius",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/10261918517",
+   "lat": 54.69467,
+   "lon": 25.289802,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Šeimyniškių g.",
+    "addr:housenumber": "19",
+    "addr:postcode": "09200",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 09:00-20:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/12840624700",
+   "lat": 54.680113,
+   "lon": 25.288537,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "10",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su 08:00-22:00",
+    "phone": "+37052401502",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "node/13740401992",
+   "lat": 54.692286,
+   "lon": 25.280641,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Kalvarijų g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "09310",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa-Su 08:00-23:00",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "node/13740898257",
+   "lat": 54.696086,
+   "lon": 25.276759,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "7A",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "node/13740898258",
+   "lat": 54.695878,
+   "lon": 25.278808,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "3",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "node/1664385219",
+   "lat": 54.687543,
+   "lon": 25.276624,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "24",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-21:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/1747162081",
+   "lat": 54.689406,
+   "lon": 25.265525,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "52",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 08:00-21:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/1994946425",
+   "lat": 54.68497,
+   "lon": 25.288401,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Šventaragio g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "01122",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+37052401502",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "node/268633631",
+   "lat": 54.686081,
+   "lon": 25.279381,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "19",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 07:00-22:00; Fr 07:00-23:00; Sa 08:00-23:00; Su 08:00-22:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/2811970431",
+   "lat": 54.679166,
+   "lon": 25.283666,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "18",
+    "addr:postcode": "01130",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 07:00-23:00, Fr,Sa 08:00-24:00, Su 08:00-23:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/4345780430",
+   "lat": 54.683861,
+   "lon": 25.27923,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "31",
+    "addr:postcode": "01402",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa 08:00-23:00; Su 08:00-22:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/4450781894",
+   "lat": 54.678825,
+   "lon": 25.277319,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "19",
+    "addr:postcode": "01141",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su 08:00-22:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/5089470378",
+   "lat": 54.688401,
+   "lon": 25.273006,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "31",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/5379200923",
+   "lat": 54.690742,
+   "lon": 25.263331,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "51",
+    "addr:postcode": "01109",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa-Su 10:00-18:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/6356485956",
+   "lat": 54.680523,
+   "lon": 25.274011,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Teatro g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "03108",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/7798427048",
+   "lat": 54.682552,
+   "lon": 25.265189,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "V. Kudirkos g.",
+    "addr:housenumber": "1",
+    "addr:postcode": "03104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 08:00-21:00",
+    "phone": "+370 699 77541",
+    "website": "https://www.caffeine.lt"
+   }
+  },
+  {
+   "id": "node/904067271",
+   "lat": 54.680101,
+   "lon": 25.280884,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "11",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-19:00",
+    "phone": "+37069977541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/963757953",
+   "lat": 54.684169,
+   "lon": 25.289353,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01123",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su 08:00-22:00",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "way/1133130823",
+   "lat": 54.688645,
+   "lon": 25.271965,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Lukiškių a.",
+    "addr:housenumber": "18",
+    "addr:city": "Vilnius",
+    "opening_hours": "08:00-19:00",
+    "website": "https://caffeine.lt"
+   }
+  },
+  {
+   "id": "way/509741531",
+   "lat": 54.693277,
+   "lon": 25.27353,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "6",
+    "addr:postcode": "09309",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa-Su 08:00-23:00",
+    "phone": "+370 699 75541",
+    "website": "https://caffeine.lt/"
+   }
+  },
+  {
+   "id": "node/10235467447",
+   "lat": 54.689892,
+   "lon": 25.262569,
+   "kind": "amenity/pharmacy",
+   "name": "Camelia",
+   "tags": {
+    "name": "Camelia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "60",
+    "addr:postcode": "01110",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-19:00"
+   }
+  },
+  {
+   "id": "node/4423464664",
+   "lat": 54.688382,
+   "lon": 25.275456,
+   "kind": "amenity/pharmacy",
+   "name": "Camelia",
+   "tags": {
+    "name": "Camelia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/690843199",
+   "lat": 54.677927,
+   "lon": 25.271111,
+   "kind": "amenity/pharmacy",
+   "name": "Camelia",
+   "tags": {
+    "name": "Camelia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Algirdo g.",
+    "addr:housenumber": "16",
+    "addr:postcode": "03218",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/2759175651",
+   "lat": 54.687674,
+   "lon": 25.275836,
+   "kind": "amenity/restaurant",
+   "name": "Can can",
+   "tags": {
+    "name": "Can can",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "26",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/640410417",
+   "lat": 54.693555,
+   "lon": 25.276574,
+   "kind": "amenity/restaurant",
+   "name": "Can Can Pizza",
+   "tags": {
+    "name": "Can Can Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-22:00",
+    "phone": "+37065920737",
+    "website": "https://cancan.lt/"
+   }
+  },
+  {
+   "id": "node/908796990",
+   "lat": 54.67794,
+   "lon": 25.273206,
+   "kind": "amenity/restaurant",
+   "name": "Can Can Pizza",
+   "tags": {
+    "name": "Can Can Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "11",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/9373242682",
+   "lat": 54.694029,
+   "lon": 25.275714,
+   "kind": "shop/confectionery",
+   "name": "Candy POP",
+   "tags": {
+    "name": "Candy POP",
+    "shop": "confectionery",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "opening_hours": "10:00-22:00",
+    "website": "https://candypop.lt/"
+   }
+  },
+  {
+   "id": "node/13647858705",
+   "lat": 54.682217,
+   "lon": 25.281815,
+   "kind": "shop/gift",
+   "name": "Cantika",
+   "tags": {
+    "name": "Cantika",
+    "shop": "gift",
+    "addr:street": "Šv. Ignoto g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "phone": "+370 618 60228",
+    "website": "https://cantika.lt"
+   }
+  },
+  {
+   "id": "node/10279901008",
+   "lat": 54.695749,
+   "lon": 25.275251,
+   "kind": "office/estate_agent",
+   "name": "Capital Smart",
+   "tags": {
+    "name": "Capital Smart",
+    "office": "estate_agent",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "18",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "phone": "+37061866650",
+    "website": "https://www.capital.lt"
+   }
+  },
+  {
+   "id": "node/13063977601",
+   "lat": 54.696812,
+   "lon": 25.282013,
+   "kind": "amenity/social_facility",
+   "name": "Caritas",
+   "tags": {
+    "name": "Caritas",
+    "amenity": "social_facility",
+    "addr:street": "Kalvarijų g.",
+    "addr:housenumber": "39",
+    "addr:postcode": "09313",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/11179396806",
+   "lat": 54.689128,
+   "lon": 25.265824,
+   "kind": "shop/beauty",
+   "name": "Carolina",
+   "tags": {
+    "name": "Carolina",
+    "shop": "beauty",
+    "addr:street": "A. Rotundo g.",
+    "addr:housenumber": "2",
+    "addr:city": "Vilnius",
+    "phone": "+37067921110",
+    "website": "https://www.carolina.lt"
+   }
+  },
+  {
+   "id": "node/2303146277",
+   "lat": 54.687223,
+   "lon": 25.282094,
+   "kind": "amenity/restaurant",
+   "name": "Carre",
+   "tags": {
+    "name": "Carre",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "phone": "+37068790159"
+   }
+  },
+  {
+   "id": "node/14131262176",
+   "lat": 54.68009,
+   "lon": 25.283621,
+   "kind": "amenity/restaurant",
+   "name": "Casa Della Pasta",
+   "tags": {
+    "name": "Casa Della Pasta",
+    "amenity": "restaurant",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "13",
+    "addr:postcode": "01130",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/6766973581",
+   "lat": 54.677919,
+   "lon": 25.272556,
+   "kind": "shop/hairdresser_supply",
+   "name": "Cascada",
+   "tags": {
+    "name": "Cascada",
+    "shop": "hairdresser_supply",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/325120770",
+   "lat": 54.687853,
+   "lon": 25.276443,
+   "kind": "amenity/casino",
+   "name": "Casino Olympic",
+   "tags": {
+    "name": "Casino Olympic",
+    "amenity": "casino",
+    "opening_hours": "Mo-Fr 00:00-05:00,15:00-24:00, Sa,Su 00:00-06:00,15:00-24:00"
+   }
+  },
+  {
+   "id": "node/12092076033",
+   "lat": 54.685058,
+   "lon": 25.288746,
+   "kind": "tourism/artwork",
+   "name": "Castle map of Vilnius",
+   "tags": {
+    "name": "Castle map of Vilnius",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5086696565",
+   "lat": 54.689527,
+   "lon": 25.276563,
+   "kind": "amenity/language_school",
+   "name": "Centro Hispania",
+   "tags": {
+    "name": "Centro Hispania",
+    "amenity": "language_school",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "phone": "+370 602 32 331"
+   }
+  },
+  {
+   "id": "node/10908735405",
+   "lat": 54.687955,
+   "lon": 25.269955,
+   "kind": "tourism/hostel",
+   "name": "Centro Hostel",
+   "tags": {
+    "name": "Centro Hostel",
+    "tourism": "hostel",
+    "addr:street": "Aukų g.",
+    "addr:housenumber": "3",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/679367563",
+   "lat": 54.691539,
+   "lon": 25.263727,
+   "kind": "amenity/restaurant",
+   "name": "Centro kolonos",
+   "tags": {
+    "name": "Centro kolonos",
+    "amenity": "restaurant",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "51",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/8038746960",
+   "lat": 54.68266,
+   "lon": 25.275809,
+   "kind": "amenity/clinic",
+   "name": "Centro poliklinika",
+   "tags": {
+    "name": "Centro poliklinika",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "K. Kalinausko g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "03107",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-20:00",
+    "phone": "+370 5 244 2244",
+    "website": "https://www.pylimas.lt/"
+   }
+  },
+  {
+   "id": "relation/13463808",
+   "lat": 54.68335,
+   "lon": 25.276454,
+   "kind": "amenity/clinic",
+   "name": "Centro poliklinika",
+   "tags": {
+    "name": "Centro poliklinika",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01117",
+    "addr:city": "Vilnius",
+    "website": "https://www.pylimas.lt/"
+   }
+  },
+  {
+   "id": "node/5325179701",
+   "lat": 54.688398,
+   "lon": 25.27499,
+   "kind": "amenity/clinic",
+   "name": "Centro poliklinika, Lukiškių filialas",
+   "tags": {
+    "name": "Centro poliklinika, Lukiškių filialas",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "27",
+    "addr:postcode": "01104",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-20:00",
+    "phone": "+370 5 2514058"
+   }
+  },
+  {
+   "id": "node/12101055454",
+   "lat": 54.696427,
+   "lon": 25.276133,
+   "kind": "amenity/restaurant",
+   "name": "Chačapuri",
+   "tags": {
+    "name": "Chačapuri",
+    "amenity": "restaurant",
+    "addr:street": "Konstitucijos pr.",
+    "addr:housenumber": "7A",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-20:45, Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "way/1090775917",
+   "lat": 54.681205,
+   "lon": 25.288879,
+   "kind": "amenity/restaurant",
+   "name": "Chačapuri",
+   "tags": {
+    "name": "Chačapuri",
+    "amenity": "restaurant",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "23",
+    "addr:postcode": "01123",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:00",
+    "phone": "+37052405851"
+   }
+  },
+  {
+   "id": "node/6505759386",
+   "lat": 54.678289,
+   "lon": 25.278068,
+   "kind": "amenity/cafe",
+   "name": "Chaika",
+   "tags": {
+    "name": "Chaika",
+    "amenity": "cafe",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "21B",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa-Su 11:00-20:00",
+    "phone": "+370 673 22629",
+    "website": "https://chaika.lt/"
+   }
+  },
+  {
+   "id": "way/62066707",
+   "lat": 54.69548,
+   "lon": 25.284848,
+   "kind": "tourism/apartment",
+   "name": "Chapters co-living",
+   "tags": {
+    "name": "Chapters co-living",
+    "tourism": "apartment",
+    "addr:street": "Slucko g.",
+    "addr:housenumber": "8",
+    "addr:postcode": "09312",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/2282022445",
+   "lat": 54.693709,
+   "lon": 25.276322,
+   "kind": "amenity/restaurant",
+   "name": "Charlie pizza",
+   "tags": {
+    "name": "Charlie pizza",
+    "amenity": "restaurant",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su-We 10:00-24:00, Th-Sa 10:00-01:00"
+   }
+  },
+  {
+   "id": "node/963757927",
+   "lat": 54.683988,
+   "lon": 25.289659,
+   "kind": "amenity/restaurant",
+   "name": "Charlie pizza",
+   "tags": {
+    "name": "Charlie pizza",
+    "amenity": "restaurant",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "8",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-24:00; Sa-Su 10:00-24:00",
+    "website": "https://www.charliepizza.lt"
+   }
+  },
+  {
+   "id": "node/13304722886",
+   "lat": 54.677865,
+   "lon": 25.272517,
+   "kind": "shop/stationery",
+   "name": "Charlot",
+   "tags": {
+    "name": "Charlot",
+    "shop": "stationery",
+    "addr:street": "Mindaugo g.",
+    "addr:housenumber": "11",
+    "addr:postcode": "03225",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/5335244422",
+   "lat": 54.680002,
+   "lon": 25.279521,
+   "kind": "amenity/pub",
+   "name": "Cheers pub",
+   "tags": {
+    "name": "Cheers pub",
+    "amenity": "pub",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "7",
+    "addr:postcode": "01132",
+    "addr:city": "Vilnius",
+    "opening_hours": "Su,Mo 19:00-03:00, Tu,We 19:00-04:00, Th-Sa 19:00-05:00"
+   }
+  },
+  {
+   "id": "node/3755639779",
+   "lat": 54.679558,
+   "lon": 25.270501,
+   "kind": "amenity/restaurant",
+   "name": "Cheng Long",
+   "tags": {
+    "name": "Cheng Long",
+    "amenity": "restaurant",
+    "addr:street": "A. Vivulskio g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:30-22:00; Sa 11:30-22:00; Su off"
+   }
+  },
+  {
+   "id": "node/2572568027",
+   "lat": 54.694698,
+   "lon": 25.284183,
+   "kind": "tourism/apartment",
+   "name": "Chili Studio apartment",
+   "tags": {
+    "name": "Chili Studio apartment",
+    "tourism": "apartment",
+    "addr:street": "Lvivo g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "09313",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/3154027434",
+   "lat": 54.695115,
+   "lon": 25.287836,
+   "kind": "amenity/fast_food",
+   "name": "Chopped",
+   "tags": {
+    "name": "Chopped",
+    "amenity": "fast_food",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "24",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00",
+    "phone": "+370 626 02 450",
+    "website": "https://www.chopped.lt/"
+   }
+  },
+  {
+   "id": "node/13894006096",
+   "lat": 54.680493,
+   "lon": 25.28835,
+   "kind": "tourism/apartment",
+   "name": "Christophor Residence",
+   "tags": {
+    "name": "Christophor Residence",
+    "tourism": "apartment",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "01128",
+    "addr:city": "Vilnius",
+    "website": "https://www.christophor.lt/"
+   }
+  },
+  {
+   "id": "node/2815603719",
+   "lat": 54.677458,
+   "lon": 25.284203,
+   "kind": "amenity/bar",
+   "name": "Cigar House",
+   "tags": {
+    "name": "Cigar House",
+    "amenity": "bar",
+    "addr:street": "Dysnos g.",
+    "addr:housenumber": "7",
+    "addr:city": "Vilnius",
+    "website": "http://cigarai.lt/"
+   }
+  },
+  {
+   "id": "node/3053032882",
+   "lat": 54.691789,
+   "lon": 25.283593,
+   "kind": "amenity/cafe",
+   "name": "Čiop Čiop",
+   "tags": {
+    "name": "Čiop Čiop",
+    "amenity": "cafe",
+    "addr:street": "Žvejų g.",
+    "addr:housenumber": "2",
+    "addr:postcode": "09311",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/1767996734",
+   "lat": 54.686968,
+   "lon": 25.281697,
+   "kind": "amenity/bank",
+   "name": "Citadele",
+   "tags": {
+    "name": "Citadele",
+    "amenity": "bank",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-22:00; Sa 10:30-19:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/1432729904",
+   "lat": 54.6872,
+   "lon": 25.275085,
+   "kind": "shop/clothes",
+   "name": "City",
+   "tags": {
+    "name": "City",
+    "shop": "clothes",
+    "addr:street": "A. Stulginskio g.",
+    "addr:housenumber": "4",
+    "addr:postcode": "01115",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:30-19:30; Sa 11:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/3371902368",
+   "lat": 54.68002,
+   "lon": 25.277521,
+   "kind": "amenity/restaurant",
+   "name": "City Chef",
+   "tags": {
+    "name": "City Chef",
+    "amenity": "restaurant",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "1",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Th 11:00-24:00, Fr 11:00-24:00+, Sa 12:00-24:00+, Su 12:00-24:00",
+    "phone": "+370 656 88 926",
+    "website": "https://citychef.lt/"
+   }
+  },
+  {
+   "id": "node/14134692401",
+   "lat": 54.686728,
+   "lon": 25.283917,
+   "kind": "tourism/hotel",
+   "name": "City Nest Vilnius Oldtown",
+   "tags": {
+    "name": "City Nest Vilnius Oldtown",
+    "tourism": "hotel",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "5A",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/10236808075",
+   "lat": 54.689191,
+   "lon": 25.268283,
+   "kind": "shop/beauty",
+   "name": "City Wax Vilnius",
+   "tags": {
+    "name": "City Wax Vilnius",
+    "shop": "beauty",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "35",
+    "addr:postcode": "01108",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:30-20:00; Sa 09:30-18:00; Su 11:00-17:00",
+    "phone": "+37052048755",
+    "website": "https://citywaxvilnius.lt/"
+   }
+  },
+  {
+   "id": "node/4208730551",
+   "lat": 54.6891,
+   "lon": 25.277201,
+   "kind": "amenity/car_sharing",
+   "name": "CityBee",
+   "tags": {
+    "name": "CityBee",
+    "amenity": "car_sharing"
+   }
+  },
+  {
+   "id": "node/4208730552",
+   "lat": 54.686819,
+   "lon": 25.278716,
+   "kind": "amenity/car_sharing",
+   "name": "CityBee",
+   "tags": {
+    "name": "CityBee",
+    "amenity": "car_sharing"
+   }
+  },
+  {
+   "id": "node/4208730553",
+   "lat": 54.6866,
+   "lon": 25.275059,
+   "kind": "amenity/car_sharing",
+   "name": "CityBee",
+   "tags": {
+    "name": "CityBee",
+    "amenity": "car_sharing"
+   }
+  },
+  {
+   "id": "node/4208730555",
+   "lat": 54.680895,
+   "lon": 25.283261,
+   "kind": "amenity/car_sharing",
+   "name": "CityBee",
+   "tags": {
+    "name": "CityBee",
+    "amenity": "car_sharing"
+   }
+  },
+  {
+   "id": "node/4356147291",
+   "lat": 54.677537,
+   "lon": 25.284312,
+   "kind": "amenity/cafe",
+   "name": "Coffee Circus Piano",
+   "tags": {
+    "name": "Coffee Circus Piano",
+    "amenity": "cafe",
+    "addr:street": "Mėsinių g.",
+    "addr:housenumber": "3",
+    "addr:city": "Vilnius",
+    "phone": "+370 605 78446"
+   }
+  },
+  {
+   "id": "node/12911332448",
+   "lat": 54.680025,
+   "lon": 25.2797,
+   "kind": "shop/cannabis",
+   "name": "Coffee Shop Vilnius",
+   "tags": {
+    "name": "Coffee Shop Vilnius",
+    "shop": "cannabis",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "7",
+    "addr:postcode": "01132",
+    "addr:city": "Vilnius",
+    "website": "https://cbditaly.lt"
+   }
+  },
+  {
+   "id": "node/10292996093",
+   "lat": 54.690646,
+   "lon": 25.281071,
+   "kind": "shop/coffee",
+   "name": "coffeeshop.lt",
+   "tags": {
+    "name": "coffeeshop.lt",
+    "shop": "coffee",
+    "addr:street": "Žygimantų g.",
+    "addr:housenumber": "14",
+    "addr:postcode": "01102",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "phone": "+37067406402",
+    "website": "https://coffeeshop.lt"
+   }
+  },
+  {
+   "id": "node/669923987",
+   "lat": 54.690429,
+   "lon": 25.280239,
+   "kind": "tourism/hotel",
+   "name": "Congress",
+   "tags": {
+    "name": "Congress",
+    "tourism": "hotel",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "2",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/6916403019",
+   "lat": 54.690644,
+   "lon": 25.280285,
+   "kind": "amenity/restaurant",
+   "name": "Congress",
+   "tags": {
+    "name": "Congress",
+    "amenity": "restaurant",
+    "addr:street": "Vilniaus g.",
+    "addr:housenumber": "2",
+    "addr:city": "Vilnius",
+    "website": "https://congress.lt/restoranas/"
+   }
+  },
+  {
+   "id": "node/1276020230",
+   "lat": 54.686673,
+   "lon": 25.281439,
+   "kind": "tourism/hotel",
+   "name": "Congress Avenue",
+   "tags": {
+    "name": "Congress Avenue",
+    "tourism": "hotel",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "12",
+    "addr:city": "Vilnius",
+    "phone": "+370 5 212 17 16",
+    "website": "https://www.congressavenue.lt/"
+   }
+  },
+  {
+   "id": "node/4258114011",
+   "lat": 54.686269,
+   "lon": 25.27964,
+   "kind": "office/diplomatic",
+   "name": "Consulat di Monaco",
+   "tags": {
+    "name": "Consulat di Monaco",
+    "office": "diplomatic",
+    "phone": "+370 5 269 0068"
+   }
+  },
+  {
+   "id": "node/10263039292",
+   "lat": 54.681763,
+   "lon": 25.268561,
+   "kind": "office/company",
+   "name": "Convious",
+   "tags": {
+    "name": "Convious",
+    "office": "company",
+    "addr:street": "J. Basanavičiaus g.",
+    "addr:housenumber": "26",
+    "addr:postcode": "03244",
+    "addr:city": "Vilnius",
+    "website": "https://www.convious.com/"
+   }
+  },
+  {
+   "id": "node/5089470376",
+   "lat": 54.688484,
+   "lon": 25.272437,
+   "kind": "shop/copyshop",
+   "name": "Copy Pro",
+   "tags": {
+    "name": "Copy Pro",
+    "shop": "copyshop",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "33",
+    "addr:postcode": "01503",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+370 5 260 0522;+370 688 02 504",
+    "website": "https://www.copypro.lt/"
+   }
+  },
+  {
+   "id": "node/12036405769",
+   "lat": 54.680652,
+   "lon": 25.277705,
+   "kind": "shop/copyshop",
+   "name": "CopyPro",
+   "tags": {
+    "name": "CopyPro",
+    "shop": "copyshop",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "22D",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-19:00",
+    "phone": "+37067453554"
+   }
+  },
+  {
+   "id": "node/14442203361",
+   "lat": 54.687359,
+   "lon": 25.267265,
+   "kind": "shop/travel_agency",
+   "name": "Corel Travel",
+   "tags": {
+    "name": "Corel Travel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/7594266799",
+   "lat": 54.687041,
+   "lon": 25.281697,
+   "kind": "shop/clothes",
+   "name": "COS",
+   "tags": {
+    "name": "COS",
+    "shop": "clothes",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
+    "phone": "+370 5219 0012",
+    "website": "https://www.cosstores.com/en_eur/index.html"
+   }
+  },
+  {
+   "id": "way/488934056",
+   "lat": 54.692694,
+   "lon": 25.289395,
+   "kind": "tourism/hotel",
+   "name": "Courtyard by Marriott",
+   "tags": {
+    "name": "Courtyard by Marriott",
+    "tourism": "hotel",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "3",
+    "addr:postcode": "09234",
+    "addr:city": "Vilnius",
+    "phone": "+37052070707",
+    "website": "https://www.marriott.com/hotels/travel/vnocy-courtyard-vilnius-city-center/"
+   }
+  },
+  {
+   "id": "node/441292042",
+   "lat": 54.681325,
+   "lon": 25.285186,
+   "kind": "amenity/restaurant",
+   "name": "Cozy",
+   "tags": {
+    "name": "Cozy",
+    "amenity": "restaurant",
+    "addr:street": "Šv. Ignoto g.",
+    "addr:housenumber": "16",
+    "addr:postcode": "01144",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 09:00-01:00"
+   }
+  },
+  {
+   "id": "node/5126368121",
+   "lat": 54.686594,
+   "lon": 25.283398,
+   "kind": "amenity/bar",
+   "name": "Craft & Draft",
+   "tags": {
+    "name": "Craft & Draft",
+    "amenity": "bar",
+    "addr:street": "Gedimino pr.",
+    "addr:housenumber": "5",
+    "addr:postcode": "01103",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-We 09:00-18:00; Th-Fr 16:00-03:00; Sa 12:00-03:00; Su 14:00-23:00",
+    "phone": "+37060577555",
+    "website": "https://craft-draft.business.site/"
+   }
+  },
+  {
+   "id": "node/4264705115",
+   "lat": 54.678113,
+   "lon": 25.287782,
+   "kind": "amenity/pub",
+   "name": "Crazy Bull",
+   "tags": {
+    "name": "Crazy Bull",
+    "amenity": "pub",
+    "addr:street": "Didžioji g.",
+    "addr:housenumber": "28",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 15:00-07:00",
+    "phone": "+370 676 82015"
+   }
+  },
+  {
+   "id": "node/5086696562",
+   "lat": 54.689331,
+   "lon": 25.276424,
+   "kind": "office/company",
+   "name": "Creditreform Lietuva",
+   "tags": {
+    "name": "Creditreform Lietuva",
+    "office": "company",
+    "addr:street": "A. Jakšto g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "01105",
+    "addr:city": "Vilnius",
+    "phone": "+370 52 66 13 80"
+   }
+  },
+  {
+   "id": "node/10216944617",
+   "lat": 54.694294,
+   "lon": 25.288909,
+   "kind": "amenity/cafe",
+   "name": "Crustum",
+   "tags": {
+    "name": "Crustum",
+    "amenity": "cafe",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 09:00-21:00",
+    "phone": "+370 652 65309",
+    "website": "https://www.crustum.lt"
+   }
+  },
+  {
+   "id": "node/11366664203",
+   "lat": 54.693686,
+   "lon": 25.276374,
+   "kind": "shop/bakery",
+   "name": "Crustum",
+   "tags": {
+    "name": "Crustum",
+    "shop": "bakery",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+370 656 20250",
+    "website": "https://www.crustum.lt"
+   }
+  },
+  {
+   "id": "node/1738416744",
+   "lat": 54.684426,
+   "lon": 25.289776,
+   "kind": "shop/bakery",
+   "name": "Crustum",
+   "tags": {
+    "name": "Crustum",
+    "shop": "bakery",
+    "addr:street": "Pilies g.",
+    "addr:housenumber": "4",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:30-21:00; Sa-Su 08:00-21:00",
+    "phone": "+370 640 82727",
+    "website": "https://www.crustum.lt"
+   }
+  },
+  {
+   "id": "node/4624248492",
+   "lat": 54.679254,
+   "lon": 25.283586,
+   "kind": "amenity/cafe",
+   "name": "Crustum kepyklėlė",
+   "tags": {
+    "name": "Crustum kepyklėlė",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Vokiečių g.",
+    "addr:housenumber": "18A",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 07:30-21:00; Sa-Su 08:00-21:00",
+    "phone": "+370 641 39922",
+    "website": "https://www.crustum.lt"
+   }
+  },
+  {
+   "id": "way/24569934",
+   "lat": 54.693836,
+   "lon": 25.276504,
+   "kind": "shop/mall",
+   "name": "CUP",
+   "tags": {
+    "name": "CUP",
+    "shop": "mall",
+    "addr:street": "Upės g.",
+    "addr:housenumber": "9",
+    "addr:postcode": "09308",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "website": "https://cup.lt"
+   }
+  },
+  {
+   "id": "node/12044021071",
+   "lat": 54.680074,
+   "lon": 25.279277,
+   "kind": "amenity/cafe",
+   "name": "Cuproom café",
+   "tags": {
+    "name": "Cuproom café",
+    "amenity": "cafe",
+    "addr:street": "Trakų g.",
+    "addr:housenumber": "6",
+    "addr:city": "Vilnius",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-19:00; Su 12:00-18:00",
+    "phone": "(+370 656 53690"
+   }
+  },
+  {
+   "id": "node/12666429801",
+   "lat": 54.694303,
+   "lon": 25.288678,
+   "kind": "shop/hairdresser",
+   "name": "Cut Code",
+   "tags": {
+    "name": "Cut Code",
+    "shop": "hairdresser",
+    "addr:street": "Rinktinės g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius"
+   }
+  },
+  {
+   "id": "node/11060075205",
+   "lat": 54.684392,
+   "lon": 25.276732,
+   "kind": "amenity/cafe",
+   "name": "Cvi parkas",
+   "tags": {
+    "name": "Cvi parkas",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 16:00-23:00"
+   }
+  },
+  {
+   "id": "node/13086372506",
+   "lat": 54.686602,
+   "lon": 25.275962,
+   "kind": "amenity/internet_cafe",
+   "name": "Cyber Club Casta",
+   "tags": {
+    "name": "Cyber Club Casta",
+    "amenity": "internet_cafe",
+    "leisure": "amusement_arcade",
+    "addr:street": "A. Smetonos g.",
+    "addr:housenumber": "5",
+    "addr:city": "Vilnius",
+    "opening_hours": "24/7",
+    "phone": "+370 637 97 999",
+    "website": "https://casta.lt"
+   }
+  },
+  {
+   "id": "node/9041711702",
+   "lat": 54.676993,
+   "lon": 25.280132,
+   "kind": "shop/bicycle",
+   "name": "Cyclerija",
+   "tags": {
+    "name": "Cyclerija",
+    "shop": "bicycle",
+    "addr:street": "Pylimo g.",
+    "addr:housenumber": "31",
+    "addr:postcode": "01309",
+    "addr:city": "Vilnius",
+    "opening_hours": "\"appointment\"",
+    "website": "https://www.cyclerija.lt/"
+   }
+  },
+  {
+   "id": "node/2421218062",
+   "lat": 54.677889,
+   "lon": 25.287452,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cyclocity",
+   "tags": {
+    "name": "Cyclocity",
+    "amenity": "bicycle_rental",
+    "website": "https://www.cyclocity.lt/"
+   }
+  },
+  {
+   "id": "node/2421218065",
+   "lat": 54.680891,
+   "lon": 25.288537,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cyclocity",
+   "tags": {
+    "name": "Cyclocity",
+    "amenity": "bicycle_rental",
+    "website": "https://www.cyclocity.lt/"
+   }
+  },
+  {
+   "id": "node/2421218066",
+   "lat": 54.68094,
+   "lon": 25.282079,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cyclocity",
+   "tags": {
+    "name": "Cyclocity",
+    "amenity": "bicycle_rental",
+    "website": "https://www.cyclocity.lt/"
+   }
+  },
+  {
+   "id": "node/2421218068",
+   "lat": 54.684471,
+   "lon": 25.28937,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cyclocity",
+   "tags": {
+    "name": "Cyclocity",
+    "amenity": "bicycle_rental",
+    "website": "https://www.cyclocity.lt/"
+   }
+  }
+ ]
+}

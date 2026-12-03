@@ -1,0 +1,2769 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "dublin",
+ "point": {
+  "lat": 53.34972,
+  "lon": -6.26028
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T22:19:22.287Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:18:08Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/562072082",
+   "lat": 53.350879,
+   "lon": -6.252911,
+   "kind": "amenity/pub",
+   "name": "74 Talbot",
+   "tags": {
+    "name": "74 Talbot",
+    "amenity": "pub",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "74",
+    "addr:postcode": "D01 E4H9",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/559854619",
+   "lat": 53.34361,
+   "lon": -6.264254,
+   "kind": "amenity/restaurant",
+   "name": "Acapulco",
+   "tags": {
+    "name": "Acapulco",
+    "amenity": "restaurant",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "7",
+    "addr:city": "Dublin",
+    "website": "https://www.acapulco.ie/"
+   }
+  },
+  {
+   "id": "node/310407960",
+   "lat": 53.344095,
+   "lon": -6.265975,
+   "kind": "amenity/atm",
+   "name": "AIB",
+   "tags": {
+    "name": "AIB",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/442397196",
+   "lat": 53.348429,
+   "lon": -6.268937,
+   "kind": "amenity/bank",
+   "name": "AIB",
+   "tags": {
+    "name": "AIB",
+    "amenity": "bank",
+    "addr:street": "Capel Street",
+    "website": "https://branches.aib.ie/dublin/dublin-city/126/128-capel-street"
+   }
+  },
+  {
+   "id": "node/559335996",
+   "lat": 53.345427,
+   "lon": -6.263221,
+   "kind": "amenity/atm",
+   "name": "AIB",
+   "tags": {
+    "name": "AIB",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/387223189",
+   "lat": 53.349416,
+   "lon": -6.244434,
+   "kind": "amenity/restaurant",
+   "name": "Akaka Poké",
+   "tags": {
+    "name": "Akaka Poké",
+    "amenity": "restaurant",
+    "addr:street": "Mayor Street Lower",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/567740010",
+   "lat": 53.344871,
+   "lon": -6.265129,
+   "kind": "amenity/restaurant",
+   "name": "Al Vesuvio",
+   "tags": {
+    "name": "Al Vesuvio",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 16:00-22:00; Fr 13:00-17:00; Su 13:00-22:00",
+    "website": "https://www.alvesuviopizzeria.com/"
+   }
+  },
+  {
+   "id": "node/470326920",
+   "lat": 53.350517,
+   "lon": -6.265653,
+   "kind": "shop/supermarket",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "shop": "supermarket",
+    "addr:street": "Parnell Street",
+    "addr:housenumber": "38-41",
+    "addr:postcode": "D01 F295",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 09:00-22:00; Sa,Su,PH 09:00-21:00",
+    "website": "https://stores.aldi.ie/dublin/dublin/unit-6-7-king-39-s-court-parnell-street"
+   }
+  },
+  {
+   "id": "node/631980187",
+   "lat": 53.346844,
+   "lon": -6.265217,
+   "kind": "amenity/cafe",
+   "name": "Amir's Delights",
+   "tags": {
+    "name": "Amir's Delights",
+    "amenity": "cafe",
+    "addr:street": "Great Strand Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/581596659",
+   "lat": 53.354194,
+   "lon": -6.24487,
+   "kind": "shop/car_repair",
+   "name": "Arch Motors",
+   "tags": {
+    "name": "Arch Motors",
+    "shop": "car_repair",
+    "addr:street": "Seville Terrace",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/279915988",
+   "lat": 53.347252,
+   "lon": -6.260933,
+   "kind": "amenity/pub",
+   "name": "Arlington Bar & Restaurant",
+   "tags": {
+    "name": "Arlington Bar & Restaurant",
+    "amenity": "pub",
+    "addr:street": "Bachelors Walk",
+    "addr:housenumber": "23-25",
+    "addr:postcode": "D01 E8P4",
+    "addr:city": "Dublin",
+    "website": "https://www.arlington.ie/dining/"
+   }
+  },
+  {
+   "id": "node/278857697",
+   "lat": 53.339552,
+   "lon": -6.266343,
+   "kind": "tourism/hostel",
+   "name": "Avalon House",
+   "tags": {
+    "name": "Avalon House",
+    "tourism": "hostel",
+    "addr:street": "Aungier Street",
+    "addr:housenumber": "55",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/650230745",
+   "lat": 53.348848,
+   "lon": -6.266874,
+   "kind": "shop/toys",
+   "name": "Banba Toymaster",
+   "tags": {
+    "name": "Banba Toymaster",
+    "shop": "toys",
+    "addr:street": "Mary Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/256896366",
+   "lat": 53.340028,
+   "lon": -6.262009,
+   "kind": "amenity/atm",
+   "name": "Bank of Ireland",
+   "tags": {
+    "name": "Bank of Ireland",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/298514836",
+   "lat": 53.351496,
+   "lon": -6.250401,
+   "kind": "amenity/atm",
+   "name": "Bank of Ireland",
+   "tags": {
+    "name": "Bank of Ireland",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/559292399",
+   "lat": 53.345175,
+   "lon": -6.259454,
+   "kind": "amenity/atm",
+   "name": "Bank of Ireland",
+   "tags": {
+    "name": "Bank of Ireland",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/559292402",
+   "lat": 53.34505,
+   "lon": -6.259405,
+   "kind": "amenity/atm",
+   "name": "Bank of Ireland",
+   "tags": {
+    "name": "Bank of Ireland",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/635273448",
+   "lat": 53.349263,
+   "lon": -6.270465,
+   "kind": "amenity/pub",
+   "name": "Bar 1661",
+   "tags": {
+    "name": "Bar 1661",
+    "amenity": "pub",
+    "addr:street": "Green Street",
+    "addr:housenumber": "1-6",
+    "addr:postcode": "D07 YT6H",
+    "addr:city": "Dublin",
+    "website": "https://bar1661.ie"
+   }
+  },
+  {
+   "id": "node/632980279",
+   "lat": 53.346409,
+   "lon": -6.264977,
+   "kind": "amenity/restaurant",
+   "name": "Bar Italia",
+   "tags": {
+    "name": "Bar Italia",
+    "amenity": "restaurant",
+    "addr:street": "Ormond Quay Lower",
+    "addr:housenumber": "26",
+    "addr:postcode": "D01 CA21",
+    "addr:city": "Dublin",
+    "phone": "+35318741000",
+    "website": "https://www.baritalia.ie/"
+   }
+  },
+  {
+   "id": "node/311298974",
+   "lat": 53.349491,
+   "lon": -6.267063,
+   "kind": "shop/outdoor",
+   "name": "Basecamp",
+   "tags": {
+    "name": "Basecamp",
+    "shop": "outdoor",
+    "addr:street": "Jervis Street",
+    "addr:housenumber": "1-4",
+    "phone": "+353 1 443 0800",
+    "website": "https://basecamp.ie"
+   }
+  },
+  {
+   "id": "node/559854621",
+   "lat": 53.343815,
+   "lon": -6.264257,
+   "kind": "amenity/cafe",
+   "name": "Bear Markt Coffee",
+   "tags": {
+    "name": "Bear Markt Coffee",
+    "amenity": "cafe",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "3",
+    "addr:city": "Dublin",
+    "website": "https://www.bearmarket.ie/pages/georges-st-coffee-shop"
+   }
+  },
+  {
+   "id": "node/470326939",
+   "lat": 53.353638,
+   "lon": -6.259416,
+   "kind": "shop/alcohol",
+   "name": "Bevvie's",
+   "tags": {
+    "name": "Bevvie's",
+    "shop": "alcohol",
+    "addr:street": "Parnell Street",
+    "addr:housenumber": "144",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/310407690",
+   "lat": 53.343728,
+   "lon": -6.268921,
+   "kind": "amenity/cafe",
+   "name": "Bittersweet Cafe",
+   "tags": {
+    "name": "Bittersweet Cafe",
+    "amenity": "cafe",
+    "addr:housenumber": "Unit 3",
+    "opening_hours": "PH,Mo-Su 07:00-19:00",
+    "phone": "+353877371690"
+   }
+  },
+  {
+   "id": "node/641810199",
+   "lat": 53.342526,
+   "lon": -6.263007,
+   "kind": "amenity/cafe",
+   "name": "Blazing Salads",
+   "tags": {
+    "name": "Blazing Salads",
+    "amenity": "cafe",
+    "addr:street": "Drury Street",
+    "addr:housenumber": "42",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "+353 1 671 9552",
+    "website": "https://www.blazingsalads.com/"
+   }
+  },
+  {
+   "id": "node/503792316",
+   "lat": 53.356796,
+   "lon": -6.268361,
+   "kind": "amenity/bicycle_rental",
+   "name": "Blessington Street",
+   "tags": {
+    "name": "Blessington Street",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/480606957",
+   "lat": 53.351165,
+   "lon": -6.269807,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bolton Street",
+   "tags": {
+    "name": "Bolton Street",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/429638456",
+   "lat": 53.343903,
+   "lon": -6.256487,
+   "kind": "tourism/attraction",
+   "name": "Book of Kells",
+   "tags": {
+    "name": "Book of Kells",
+    "tourism": "attraction",
+    "addr:street": "College Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 08:30-17:00; Su 09:00-17:00",
+    "contact:phone": "+353 1 896 2308",
+    "website": "https://www.visittrinity.ie/book-of-kells-experience/"
+   }
+  },
+  {
+   "id": "node/561234336",
+   "lat": 53.350908,
+   "lon": -6.252741,
+   "kind": "shop/books",
+   "name": "Bookmart & Gamexchange",
+   "tags": {
+    "name": "Bookmart & Gamexchange",
+    "shop": "books",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "73"
+   }
+  },
+  {
+   "id": "node/632653332",
+   "lat": 53.348237,
+   "lon": -6.271791,
+   "kind": "amenity/cafe",
+   "name": "Brendan's",
+   "tags": {
+    "name": "Brendan's",
+    "amenity": "cafe",
+    "addr:street": "Mary's Lane",
+    "addr:housenumber": "11-10",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 06:00-15:00; Sa 07:00-15:00"
+   }
+  },
+  {
+   "id": "node/470326926",
+   "lat": 53.3508,
+   "lon": -6.264897,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Parnell Street"
+   }
+  },
+  {
+   "id": "node/642439081",
+   "lat": 53.345605,
+   "lon": -6.26404,
+   "kind": "amenity/cafe",
+   "name": "Buzz",
+   "tags": {
+    "name": "Buzz",
+    "amenity": "cafe",
+    "addr:street": "Temple Bar",
+    "addr:housenumber": "3",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/480606969",
+   "lat": 53.346708,
+   "lon": -6.265073,
+   "kind": "amenity/cafe",
+   "name": "Caffe Cagliostro",
+   "tags": {
+    "name": "Caffe Cagliostro",
+    "amenity": "cafe",
+    "addr:street": "Millennium Walkway",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Th 08:00-18:00, Sa 09:00-19:30, Su 10:00-17:30",
+    "phone": "+35318880860",
+    "website": "https://www.wallacewinebars.ie/caffe-cagliostro/"
+   }
+  },
+  {
+   "id": "node/631980911",
+   "lat": 53.346831,
+   "lon": -6.265348,
+   "kind": "shop/hairdresser",
+   "name": "Carlos Barber",
+   "tags": {
+    "name": "Carlos Barber",
+    "shop": "hairdresser",
+    "addr:street": "Great Strand Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/467744892",
+   "lat": 53.359118,
+   "lon": -6.259121,
+   "kind": "shop/alcohol",
+   "name": "Carolan's",
+   "tags": {
+    "name": "Carolan's",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/310407929",
+   "lat": 53.344277,
+   "lon": -6.265827,
+   "kind": "shop/gift",
+   "name": "Carroll's",
+   "tags": {
+    "name": "Carroll's",
+    "shop": "gift",
+    "addr:street": "Dame Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo 10:00-19:00; Tu,We 10:00-19:30; Th-Sa 10:00-20:00; Su 10:00-19:30",
+    "website": "https://www.carrollsirishgifts.com/"
+   }
+  },
+  {
+   "id": "node/498686677",
+   "lat": 53.352211,
+   "lon": -6.260236,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cathal Brugha Street",
+   "tags": {
+    "name": "Cathal Brugha Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/480606959",
+   "lat": 53.351227,
+   "lon": -6.26376,
+   "kind": "shop/convenience",
+   "name": "Centra",
+   "tags": {
+    "name": "Centra",
+    "shop": "convenience",
+    "addr:street": "Parnell Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 06:30-23:00; Sa-Su 07:00-23:00",
+    "website": "https://centra.ie/locate/leinster/dublin/1/parnell-st."
+   }
+  },
+  {
+   "id": "node/635273555",
+   "lat": 53.350989,
+   "lon": -6.270383,
+   "kind": "shop/convenience",
+   "name": "Centra",
+   "tags": {
+    "name": "Centra",
+    "shop": "convenience",
+    "addr:street": "North King Street",
+    "addr:housenumber": "4,6",
+    "addr:city": "Dublin",
+    "opening_hours": "24/7",
+    "phone": "+353 1 878 7435",
+    "website": "https://centra.ie/locate/leinster/dublin/7/north-king-street"
+   }
+  },
+  {
+   "id": "node/559854620",
+   "lat": 53.343477,
+   "lon": -6.264247,
+   "kind": "amenity/fast_food",
+   "name": "Charlie's",
+   "tags": {
+    "name": "Charlie's",
+    "amenity": "fast_food",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "9",
+    "addr:city": "Dublin",
+    "phone": "+353 1 6793565",
+    "website": "https://www.patrickforeilly.com/"
+   }
+  },
+  {
+   "id": "node/567747851",
+   "lat": 53.345123,
+   "lon": -6.265647,
+   "kind": "amenity/fast_food",
+   "name": "Charlie's II Oriental Express",
+   "tags": {
+    "name": "Charlie's II Oriental Express",
+    "amenity": "fast_food",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/559854616",
+   "lat": 53.343555,
+   "lon": -6.26425,
+   "kind": "amenity/fast_food",
+   "name": "Charlie's Malay & Chinese Cafe",
+   "tags": {
+    "name": "Charlie's Malay & Chinese Cafe",
+    "amenity": "fast_food",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "8",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/249430226",
+   "lat": 53.350416,
+   "lon": -6.255729,
+   "kind": "shop/chemist",
+   "name": "Chemist Warehouse",
+   "tags": {
+    "name": "Chemist Warehouse",
+    "shop": "chemist",
+    "addr:street": "Talbot Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 08:00-19:00; Su 10:00-18:00; PH 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/434153461",
+   "lat": 53.34236,
+   "lon": -6.270334,
+   "kind": "amenity/parking",
+   "name": "Christchurch Car Park",
+   "tags": {
+    "name": "Christchurch Car Park",
+    "amenity": "parking",
+    "website": "https://www.q-park.ie/en-gb/cities/dublin/christchurch/"
+   }
+  },
+  {
+   "id": "node/428509753",
+   "lat": 53.343338,
+   "lon": -6.270035,
+   "kind": "amenity/bicycle_rental",
+   "name": "Christchurch Place",
+   "tags": {
+    "name": "Christchurch Place",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/370213807",
+   "lat": 53.348337,
+   "lon": -6.277081,
+   "kind": "amenity/restaurant",
+   "name": "Christophe's",
+   "tags": {
+    "name": "Christophe's",
+    "amenity": "restaurant",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/635273505",
+   "lat": 53.350475,
+   "lon": -6.270858,
+   "kind": "amenity/social_facility",
+   "name": "Citizens Information",
+   "tags": {
+    "name": "Citizens Information",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "node/505357370",
+   "lat": 53.340883,
+   "lon": -6.262542,
+   "kind": "amenity/bicycle_rental",
+   "name": "Clarendon Row",
+   "tags": {
+    "name": "Clarendon Row",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/339209506",
+   "lat": 53.33924,
+   "lon": -6.257172,
+   "kind": "tourism/hotel",
+   "name": "Cliff Town House",
+   "tags": {
+    "name": "Cliff Town House",
+    "tourism": "hotel",
+    "addr:street": "St. Stephen's Green",
+    "addr:housenumber": "22",
+    "addr:city": "Dublin",
+    "phone": "+353 1 638 3939",
+    "website": "https://cliff.ie/clifftownhouse/"
+   }
+  },
+  {
+   "id": "node/249430780",
+   "lat": 53.348001,
+   "lon": -6.257987,
+   "kind": "tourism/hotel",
+   "name": "Clifton Court Hotel",
+   "tags": {
+    "name": "Clifton Court Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/310406627",
+   "lat": 53.344266,
+   "lon": -6.265036,
+   "kind": "amenity/ice_cream",
+   "name": "Cloud Nine",
+   "tags": {
+    "name": "Cloud Nine",
+    "amenity": "ice_cream",
+    "addr:street": "Dame Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/278857890",
+   "lat": 53.344813,
+   "lon": -6.26233,
+   "kind": "amenity/nightclub",
+   "name": "Club M",
+   "tags": {
+    "name": "Club M",
+    "amenity": "nightclub",
+    "addr:street": "Cope Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Th off; Fr-Sa 23:00-03:00; Su off",
+    "phone": "+353 1 671 5622",
+    "website": "https://clubm.ie/"
+   }
+  },
+  {
+   "id": "node/305305686",
+   "lat": 53.344333,
+   "lon": -6.262582,
+   "kind": "amenity/post_box",
+   "name": "College Green",
+   "tags": {
+    "name": "College Green",
+    "amenity": "post_box"
+   }
+  },
+  {
+   "id": "node/467744862",
+   "lat": 53.345077,
+   "lon": -6.262895,
+   "kind": "shop/tattoo",
+   "name": "Connected Ink",
+   "tags": {
+    "name": "Connected Ink",
+    "shop": "tattoo",
+    "addr:street": "Crown Alley",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/387223272",
+   "lat": 53.349413,
+   "lon": -6.243773,
+   "kind": "amenity/cafe",
+   "name": "Cool Hand Coffee Roasters IFSC",
+   "tags": {
+    "name": "Cool Hand Coffee Roasters IFSC",
+    "amenity": "cafe",
+    "addr:street": "Mayor Square",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/305312854",
+   "lat": 53.343552,
+   "lon": -6.261946,
+   "kind": "shop/outdoor",
+   "name": "Cotswold Outdoor",
+   "tags": {
+    "name": "Cotswold Outdoor",
+    "shop": "outdoor",
+    "addr:street": "Saint Andrew Street",
+    "addr:housenumber": "10-12",
+    "addr:city": "Dublin",
+    "phone": "+353 1 437 0129",
+    "website": "https://www.cotswoldoutdoor.ie/stores/dublin-city.html"
+   }
+  },
+  {
+   "id": "node/429383562",
+   "lat": 53.3444,
+   "lon": -6.269057,
+   "kind": "amenity/marketplace",
+   "name": "Cow's Lane Market",
+   "tags": {
+    "name": "Cow's Lane Market",
+    "amenity": "marketplace",
+    "opening_hours": "Sa"
+   }
+  },
+  {
+   "id": "node/498686676",
+   "lat": 53.348212,
+   "lon": -6.254357,
+   "kind": "amenity/bicycle_rental",
+   "name": "Custom House",
+   "tags": {
+    "name": "Custom House",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/479695448",
+   "lat": 53.347968,
+   "lon": -6.248068,
+   "kind": "amenity/bicycle_rental",
+   "name": "Custom House Quay",
+   "tags": {
+    "name": "Custom House Quay",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/428509755",
+   "lat": 53.34395,
+   "lon": -6.266596,
+   "kind": "amenity/bicycle_rental",
+   "name": "Dame Street",
+   "tags": {
+    "name": "Dame Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/310408293",
+   "lat": 53.343457,
+   "lon": -6.26987,
+   "kind": "amenity/bar",
+   "name": "Dausie's Bar",
+   "tags": {
+    "name": "Dausie's Bar",
+    "amenity": "bar",
+    "addr:street": "Lord Edward Street",
+    "addr:housenumber": "5-7",
+    "addr:postcode": "D02 P634",
+    "addr:city": "Dublin",
+    "phone": "+353 1 475 1122",
+    "website": "https://www.thebuckleycollection.ie/dausies-bar"
+   }
+  },
+  {
+   "id": "node/632564177",
+   "lat": 53.349978,
+   "lon": -6.27438,
+   "kind": "shop/convenience",
+   "name": "Daybreak",
+   "tags": {
+    "name": "Daybreak",
+    "shop": "convenience",
+    "addr:street": "North King Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-21:00; Su 08:00-21:00"
+   }
+  },
+  {
+   "id": "node/631694926",
+   "lat": 53.346748,
+   "lon": -6.266739,
+   "kind": "amenity/place_of_worship",
+   "name": "Destiny Christian Church",
+   "tags": {
+    "name": "Destiny Christian Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Great Strand Street",
+    "addr:housenumber": "64",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/279912235",
+   "lat": 53.35095,
+   "lon": -6.260327,
+   "kind": "tourism/information",
+   "name": "Discover Ireland Centre",
+   "tags": {
+    "name": "Discover Ireland Centre",
+    "tourism": "information",
+    "addr:street": "O'Connell Street Upper",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "phone": "+353 1 6057700",
+    "website": "https://www.discoverireland.ie/Activities-Adventure/dublin-discover-ireland-centre-o-connell-street/48292"
+   }
+  },
+  {
+   "id": "node/559854612",
+   "lat": 53.343106,
+   "lon": -6.264221,
+   "kind": "amenity/restaurant",
+   "name": "Dollars",
+   "tags": {
+    "name": "Dollars",
+    "amenity": "restaurant",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "16",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/638382332",
+   "lat": 53.341237,
+   "lon": -6.264482,
+   "kind": "tourism/hotel",
+   "name": "Drury Court Hotel",
+   "tags": {
+    "name": "Drury Court Hotel",
+    "tourism": "hotel",
+    "addr:street": "Stephen Street Lower",
+    "addr:city": "Dublin",
+    "phone": "+35314751988",
+    "website": "http://www.drurycourthotel.com/"
+   }
+  },
+  {
+   "id": "node/446782287",
+   "lat": 53.342832,
+   "lon": -6.263253,
+   "kind": "amenity/parking",
+   "name": "Drury Street Car Park",
+   "tags": {
+    "name": "Drury Street Car Park",
+    "amenity": "parking",
+    "addr:street": "Drury Street",
+    "addr:housenumber": "36-37",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Tu 07:00-12:00; Fr 07:00-01:00; Sa 08:00-01:00; Su 12:00-19:00",
+    "phone": "+353 1 671 0032",
+    "website": "https://drurystreetcarpark.ie/"
+   }
+  },
+  {
+   "id": "node/133459368",
+   "lat": 53.354458,
+   "lon": -6.262223,
+   "kind": "amenity/post_depot",
+   "name": "Dublin 1 Delivery Office",
+   "tags": {
+    "name": "Dublin 1 Delivery Office",
+    "amenity": "post_depot",
+    "addr:street": "Rutland Place",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/467744912",
+   "lat": 53.357459,
+   "lon": -6.251068,
+   "kind": "shop/electronics",
+   "name": "Dublin Electrical Wholesalers Ltd.",
+   "tags": {
+    "name": "Dublin Electrical Wholesalers Ltd.",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/567736390",
+   "lat": 53.344974,
+   "lon": -6.266629,
+   "kind": "shop/ticket",
+   "name": "Dublin Theatre Festival",
+   "tags": {
+    "name": "Dublin Theatre Festival",
+    "shop": "ticket",
+    "addr:street": "Essex Street East",
+    "addr:housenumber": "44",
+    "addr:city": "Dublin",
+    "website": "https://dublintheatrefestival.ie"
+   }
+  },
+  {
+   "id": "node/549665009",
+   "lat": 53.344278,
+   "lon": -6.266599,
+   "kind": "amenity/fast_food",
+   "name": "Eddie Rocket's",
+   "tags": {
+    "name": "Eddie Rocket's",
+    "amenity": "fast_food",
+    "addr:street": "Dame Street",
+    "addr:housenumber": "77",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-We 00:00-01:00,11:30-24:00; Th 00:00-02:00,11:30-24:00; Fr 00:00-04:00,11:30-24:00; Sa 00:00-04:00,10:00-24:00; Su 00",
+    "phone": "+353 1 611 1696",
+    "website": "https://www.eddierockets.ie/click-collect/dame-street/"
+   }
+  },
+  {
+   "id": "node/632980303",
+   "lat": 53.344981,
+   "lon": -6.265638,
+   "kind": "amenity/restaurant",
+   "name": "Eden",
+   "tags": {
+    "name": "Eden",
+    "amenity": "restaurant",
+    "addr:street": "Sycamore Street",
+    "addr:city": "Dublin",
+    "phone": "+353 1 670 3330"
+   }
+  },
+  {
+   "id": "node/441270663",
+   "lat": 53.343054,
+   "lon": -6.263406,
+   "kind": "amenity/bicycle_rental",
+   "name": "Exchequer Street",
+   "tags": {
+    "name": "Exchequer Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/567736394",
+   "lat": 53.345205,
+   "lon": -6.266006,
+   "kind": "amenity/restaurant",
+   "name": "Falafel and Kebab",
+   "tags": {
+    "name": "Falafel and Kebab",
+    "amenity": "restaurant",
+    "addr:street": "Essex Street East",
+    "addr:housenumber": "11",
+    "addr:city": "Dublin",
+    "website": "https://www.falafeldublin.ie/"
+   }
+  },
+  {
+   "id": "node/446781985",
+   "lat": 53.343118,
+   "lon": -6.263292,
+   "kind": "amenity/restaurant",
+   "name": "Fallon & Byrne",
+   "tags": {
+    "name": "Fallon & Byrne",
+    "amenity": "restaurant",
+    "shop": "supermarket",
+    "addr:street": "Exchequer Street",
+    "addr:housenumber": "11-17",
+    "addr:city": "Dublin",
+    "website": "https://www.fallonandbyrne.com/our-restaurants/"
+   }
+  },
+  {
+   "id": "node/434153497",
+   "lat": 53.344298,
+   "lon": -6.266292,
+   "kind": "amenity/restaurant",
+   "name": "Forno 500",
+   "tags": {
+    "name": "Forno 500",
+    "amenity": "restaurant",
+    "addr:street": "Dame Street",
+    "addr:housenumber": "74",
+    "addr:city": "Dublin",
+    "phone": "+353 1 6794555",
+    "website": "https://www.forno500.ie/"
+   }
+  },
+  {
+   "id": "node/641811578",
+   "lat": 53.344606,
+   "lon": -6.261121,
+   "kind": "amenity/taxi",
+   "name": "Foster Place",
+   "tags": {
+    "name": "Foster Place",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/298085721",
+   "lat": 53.34437,
+   "lon": -6.260502,
+   "kind": "amenity/fountain",
+   "name": "Four Angels Fountain",
+   "tags": {
+    "name": "Four Angels Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/503792320",
+   "lat": 53.344561,
+   "lon": -6.263318,
+   "kind": "amenity/bicycle_rental",
+   "name": "Fownes Street Upper",
+   "tags": {
+    "name": "Fownes Street Upper",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/559854618",
+   "lat": 53.343717,
+   "lon": -6.26421,
+   "kind": "amenity/studio",
+   "name": "Future Sounds",
+   "tags": {
+    "name": "Future Sounds",
+    "amenity": "studio",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "4",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/559485126",
+   "lat": 53.345697,
+   "lon": -6.262128,
+   "kind": "amenity/restaurant",
+   "name": "Gallagher's Boxty House",
+   "tags": {
+    "name": "Gallagher's Boxty House",
+    "amenity": "restaurant",
+    "addr:street": "Temple Bar",
+    "addr:housenumber": "20-21",
+    "addr:postcode": "D02 ET66",
+    "addr:city": "Dublin",
+    "phone": "+353 1 6772762",
+    "website": "https://www.boxtyhouse.ie/"
+   }
+  },
+  {
+   "id": "node/493042377",
+   "lat": 53.354583,
+   "lon": -6.256981,
+   "kind": "shop/dry_cleaning",
+   "name": "Gardiner Street Dry Cleaners",
+   "tags": {
+    "name": "Gardiner Street Dry Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Gardiner Street Middle",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 08:00-19:00, Su 10:00-18:00",
+    "phone": "+353 1 8618765"
+   }
+  },
+  {
+   "id": "node/487750491",
+   "lat": 53.347478,
+   "lon": -6.25234,
+   "kind": "amenity/bicycle_rental",
+   "name": "Georges Quay",
+   "tags": {
+    "name": "Georges Quay",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/567713135",
+   "lat": 53.343894,
+   "lon": -6.264701,
+   "kind": "amenity/ice_cream",
+   "name": "Gino's Gelato",
+   "tags": {
+    "name": "Gino's Gelato",
+    "amenity": "ice_cream",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "90",
+    "addr:city": "Dublin",
+    "website": "https://www.ginosgelato.com/"
+   }
+  },
+  {
+   "id": "node/442056537",
+   "lat": 53.340752,
+   "lon": -6.267572,
+   "kind": "amenity/bicycle_rental",
+   "name": "Golden Lane",
+   "tags": {
+    "name": "Golden Lane",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/434378090",
+   "lat": 53.355101,
+   "lon": -6.262808,
+   "kind": "amenity/college",
+   "name": "Grafton College of Management Sciences",
+   "tags": {
+    "name": "Grafton College of Management Sciences",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/480606986",
+   "lat": 53.34703,
+   "lon": -6.273033,
+   "kind": "amenity/bicycle_rental",
+   "name": "Greek Street",
+   "tags": {
+    "name": "Greek Street",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/631980968",
+   "lat": 53.346876,
+   "lon": -6.265066,
+   "kind": "shop/supermarket",
+   "name": "Han Sung Asian Market",
+   "tags": {
+    "name": "Han Sung Asian Market",
+    "shop": "supermarket",
+    "addr:street": "Great Strand Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 12:00-19:30",
+    "website": "https://hansungdublin.com/"
+   }
+  },
+  {
+   "id": "node/505357374",
+   "lat": 53.34344,
+   "lon": -6.274396,
+   "kind": "amenity/bicycle_rental",
+   "name": "High Street",
+   "tags": {
+    "name": "High Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/367411336",
+   "lat": 53.341993,
+   "lon": -6.26461,
+   "kind": "amenity/pub",
+   "name": "Hogan’s Bar",
+   "tags": {
+    "name": "Hogan’s Bar",
+    "amenity": "pub",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "36",
+    "addr:postcode": "D02 AX50",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/278857703",
+   "lat": 53.345785,
+   "lon": -6.261151,
+   "kind": "shop/gift",
+   "name": "House of Names",
+   "tags": {
+    "name": "House of Names",
+    "shop": "gift",
+    "addr:street": "Fleet Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/111929646",
+   "lat": 53.348589,
+   "lon": -6.246185,
+   "kind": "amenity/parking",
+   "name": "IFSC Car Park",
+   "tags": {
+    "name": "IFSC Car Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/560470678",
+   "lat": 53.350944,
+   "lon": -6.252515,
+   "kind": "amenity/cafe",
+   "name": "Insomnia",
+   "tags": {
+    "name": "Insomnia",
+    "amenity": "cafe",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "70"
+   }
+  },
+  {
+   "id": "node/631713936",
+   "lat": 53.347568,
+   "lon": -6.26567,
+   "kind": "amenity/cafe",
+   "name": "Insomnia",
+   "tags": {
+    "name": "Insomnia",
+    "amenity": "cafe",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/298514522",
+   "lat": 53.351103,
+   "lon": -6.252957,
+   "kind": "office/newspaper",
+   "name": "Irish Independent",
+   "tags": {
+    "name": "Irish Independent",
+    "office": "newspaper",
+    "addr:street": "Talbot Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/133459155",
+   "lat": 53.349311,
+   "lon": -6.255817,
+   "kind": "amenity/parking",
+   "name": "Irish Life Car Park",
+   "tags": {
+    "name": "Irish Life Car Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/434153487",
+   "lat": 53.342149,
+   "lon": -6.254844,
+   "kind": "amenity/bar",
+   "name": "J P Mooneys",
+   "tags": {
+    "name": "J P Mooneys",
+    "amenity": "bar",
+    "addr:street": "Nassau Street",
+    "addr:housenumber": "1",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/366363183",
+   "lat": 53.34124,
+   "lon": -6.261265,
+   "kind": "shop/clothes",
+   "name": "Jack Wills",
+   "tags": {
+    "name": "Jack Wills",
+    "shop": "clothes",
+    "addr:city": "Dublin",
+    "website": "https://www.jackwills.com/dublinjw-store-2264"
+   }
+  },
+  {
+   "id": "node/567263632",
+   "lat": 53.348651,
+   "lon": -6.254757,
+   "kind": "tourism/artwork",
+   "name": "James Connolly Memorial",
+   "tags": {
+    "name": "James Connolly Memorial",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/480118876",
+   "lat": 53.34883,
+   "lon": -6.26658,
+   "kind": "amenity/post_box",
+   "name": "Jervis St. (Mary Street)",
+   "tags": {
+    "name": "Jervis St. (Mary Street)",
+    "amenity": "post_box"
+   }
+  },
+  {
+   "id": "node/505363642",
+   "lat": 53.348262,
+   "lon": -6.26654,
+   "kind": "amenity/bicycle_rental",
+   "name": "Jervis Street",
+   "tags": {
+    "name": "Jervis Street",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/603833916",
+   "lat": 53.349091,
+   "lon": -6.259945,
+   "kind": "tourism/artwork",
+   "name": "Jim Larkin",
+   "tags": {
+    "name": "Jim Larkin",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/632939835",
+   "lat": 53.340601,
+   "lon": -6.259625,
+   "kind": "amenity/arts_centre",
+   "name": "Kerlin Gallery",
+   "tags": {
+    "name": "Kerlin Gallery",
+    "amenity": "arts_centre",
+    "phone": "+353 1 670 9093",
+    "website": "https://www.kerlingallery.com/"
+   }
+  },
+  {
+   "id": "node/642426233",
+   "lat": 53.342267,
+   "lon": -6.255447,
+   "kind": "shop/department_store",
+   "name": "Kilkenny Design",
+   "tags": {
+    "name": "Kilkenny Design",
+    "shop": "department_store",
+    "addr:street": "Nassau Street",
+    "addr:housenumber": "6",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 08:30-18:30, Su 10:00-18:30",
+    "phone": "+353 1 6777066",
+    "website": "https://www.kilkennyshop.com/"
+   }
+  },
+  {
+   "id": "node/559854617",
+   "lat": 53.343646,
+   "lon": -6.264256,
+   "kind": "shop/bakery",
+   "name": "Krust Bakery",
+   "tags": {
+    "name": "Krust Bakery",
+    "shop": "bakery",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "5",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/446782704",
+   "lat": 53.34193,
+   "lon": -6.264341,
+   "kind": "amenity/restaurant",
+   "name": "L'Gueuleton",
+   "tags": {
+    "name": "L'Gueuleton",
+    "amenity": "restaurant",
+    "addr:street": "Fade Street",
+    "addr:housenumber": "1",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 12:30-15:30,17:30-10:00, Su 12:00-15:30,17:30-09:00",
+    "phone": "+353 1 6753708",
+    "website": "https://www.lgueuleton.com/"
+   }
+  },
+  {
+   "id": "node/278857702",
+   "lat": 53.345788,
+   "lon": -6.261948,
+   "kind": "amenity/restaurant",
+   "name": "La Gondola",
+   "tags": {
+    "name": "La Gondola",
+    "amenity": "restaurant",
+    "addr:street": "Bedford Row",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/446782461",
+   "lat": 53.342303,
+   "lon": -6.262921,
+   "kind": "amenity/restaurant",
+   "name": "La Maison",
+   "tags": {
+    "name": "La Maison",
+    "amenity": "restaurant",
+    "addr:street": "Castle Market",
+    "addr:city": "Dublin",
+    "website": "https://lamaisondublin.com/"
+   }
+  },
+  {
+   "id": "node/279912234",
+   "lat": 53.351062,
+   "lon": -6.260424,
+   "kind": "amenity/restaurant",
+   "name": "La Pizza",
+   "tags": {
+    "name": "La Pizza",
+    "amenity": "restaurant",
+    "addr:street": "O'Connell Street Upper",
+    "addr:housenumber": "14a-15",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/130156802",
+   "lat": 53.350192,
+   "lon": -6.252762,
+   "kind": "amenity/pub",
+   "name": "Le Monde Café Bar",
+   "tags": {
+    "name": "Le Monde Café Bar",
+    "amenity": "pub",
+    "addr:street": "Store Street",
+    "addr:housenumber": "21",
+    "addr:postcode": "D01 T9R2",
+    "addr:city": "Dublin",
+    "phone": "+353 1 8134700",
+    "website": "https://www.beresfordhotelifsc.com/en/bar/"
+   }
+  },
+  {
+   "id": "node/505357360",
+   "lat": 53.342118,
+   "lon": -6.254363,
+   "kind": "amenity/bicycle_rental",
+   "name": "Leinster Street South",
+   "tags": {
+    "name": "Leinster Street South",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/434153460",
+   "lat": 53.343027,
+   "lon": -6.269975,
+   "kind": "amenity/fast_food",
+   "name": "Leo Burdock's",
+   "tags": {
+    "name": "Leo Burdock's",
+    "amenity": "fast_food",
+    "addr:street": "Werburgh Street",
+    "addr:housenumber": "2",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "website": "https://www.leoburdock.com/"
+   }
+  },
+  {
+   "id": "node/434379755",
+   "lat": 53.351227,
+   "lon": -6.263305,
+   "kind": "shop/supermarket",
+   "name": "Lidl",
+   "tags": {
+    "name": "Lidl",
+    "shop": "supermarket",
+    "addr:street": "Moore Street",
+    "addr:postcode": "D01 H308",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-21:00",
+    "website": "https://www.lidl.ie/s/en-IE/storesearch/dublin/dublin-1/parnell-moore-street/"
+   }
+  },
+  {
+   "id": "node/560642590",
+   "lat": 53.344359,
+   "lon": -6.249346,
+   "kind": "amenity/pharmacy",
+   "name": "Lombard Pharmacy",
+   "tags": {
+    "name": "Lombard Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Lombard Street East",
+    "addr:housenumber": "32",
+    "opening_hours": "Mo-Fr 08:00-18:30",
+    "phone": "+353 1 677 0781",
+    "website": "https://lombardpharmacy.ie/"
+   }
+  },
+  {
+   "id": "node/311343801",
+   "lat": 53.348436,
+   "lon": -6.264318,
+   "kind": "shop/supermarket",
+   "name": "M&S Foodhall",
+   "tags": {
+    "name": "M&S Foodhall",
+    "shop": "supermarket",
+    "addr:street": "Liffey Street Upper",
+    "addr:city": "Dublin",
+    "website": "https://www.marksandspencer.com/ie/c/food"
+   }
+  },
+  {
+   "id": "node/489185700",
+   "lat": 53.344643,
+   "lon": -6.249162,
+   "kind": "office/quango",
+   "name": "MABS",
+   "tags": {
+    "name": "MABS",
+    "office": "quango",
+    "addr:street": "Lombard Street East",
+    "addr:housenumber": "26",
+    "website": "https://www.mabs.ie/en/about/find-a-mabs-office/dublin-south-mabs-lombard-street/"
+   }
+  },
+  {
+   "id": "node/310407193",
+   "lat": 53.343112,
+   "lon": -6.263575,
+   "kind": "amenity/restaurant",
+   "name": "Madame Pho",
+   "tags": {
+    "name": "Madame Pho",
+    "amenity": "restaurant",
+    "addr:street": "Exchequer Street",
+    "addr:housenumber": "7-9",
+    "addr:city": "Dublin",
+    "website": "https://madamepho.ie/"
+   }
+  },
+  {
+   "id": "node/631808699",
+   "lat": 53.347264,
+   "lon": -6.265531,
+   "kind": "amenity/restaurant",
+   "name": "Madegg",
+   "tags": {
+    "name": "Madegg",
+    "amenity": "restaurant",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/467744840",
+   "lat": 53.35142,
+   "lon": -6.26055,
+   "kind": "amenity/pub",
+   "name": "Madigan’s",
+   "tags": {
+    "name": "Madigan’s",
+    "amenity": "pub",
+    "addr:street": "O'Connell Street Upper",
+    "addr:housenumber": "19",
+    "addr:postcode": "D01 E796",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/636958169",
+   "lat": 53.351411,
+   "lon": -6.249791,
+   "kind": "amenity/pub",
+   "name": "Madigan's Bar & Grill",
+   "tags": {
+    "name": "Madigan's Bar & Grill",
+    "amenity": "pub",
+    "addr:street": "Amiens Street",
+    "addr:postcode": "D01 V6V6",
+    "addr:city": "Dublin",
+    "website": "https://www.madigansconnollystation.com/"
+   }
+  },
+  {
+   "id": "node/387223332",
+   "lat": 53.348867,
+   "lon": -6.243722,
+   "kind": "shop/department_store",
+   "name": "Marks & Spencer",
+   "tags": {
+    "name": "Marks & Spencer",
+    "shop": "department_store",
+    "addr:street": "Excise Walk",
+    "addr:city": "Dublin",
+    "website": "https://www.marksandspencer.com/ie/stores/clarion-quay-simply-food-7388"
+   }
+  },
+  {
+   "id": "node/470326932",
+   "lat": 53.350953,
+   "lon": -6.264442,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Parnell Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/631823520",
+   "lat": 53.346757,
+   "lon": -6.263432,
+   "kind": "tourism/artwork",
+   "name": "Meeting Place",
+   "tags": {
+    "name": "Meeting Place",
+    "tourism": "artwork",
+    "website": "http://www.talkingstatuesdublin.ie/statues/meeting-place/"
+   }
+  },
+  {
+   "id": "node/505357368",
+   "lat": 53.341181,
+   "lon": -6.257717,
+   "kind": "amenity/bicycle_rental",
+   "name": "Molesworth Street",
+   "tags": {
+    "name": "Molesworth Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/503792319",
+   "lat": 53.35642,
+   "lon": -6.258579,
+   "kind": "amenity/bicycle_rental",
+   "name": "Mountjoy Square West",
+   "tags": {
+    "name": "Mountjoy Square West",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/632948575",
+   "lat": 53.344493,
+   "lon": -6.249251,
+   "kind": "shop/yes",
+   "name": "Nichols",
+   "tags": {
+    "name": "Nichols",
+    "shop": "yes",
+    "addr:street": "Lombard Street East",
+    "addr:city": "Dublin",
+    "website": "https://www.nichols.ie/locations/lombard-street"
+   }
+  },
+  {
+   "id": "node/560470677",
+   "lat": 53.351033,
+   "lon": -6.252013,
+   "kind": "shop/hardware",
+   "name": "O'Brien's Hardware",
+   "tags": {
+    "name": "O'Brien's Hardware",
+    "shop": "hardware",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "66",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/306276661",
+   "lat": 53.347097,
+   "lon": -6.254074,
+   "kind": "amenity/pub",
+   "name": "O'Reilly's",
+   "tags": {
+    "name": "O'Reilly's",
+    "amenity": "pub",
+    "addr:street": "George's Quay",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/470326898",
+   "lat": 53.348117,
+   "lon": -6.277076,
+   "kind": "tourism/museum",
+   "name": "Old Jameson Distillery",
+   "tags": {
+    "name": "Old Jameson Distillery",
+    "tourism": "museum",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Su 09:00-17:30",
+    "website": "http://www.tours.jamesonwhiskey.com/Home/The-Old-Jameson-Distillery-Dublin.aspx"
+   }
+  },
+  {
+   "id": "node/366363185",
+   "lat": 53.34058,
+   "lon": -6.257329,
+   "kind": "amenity/restaurant",
+   "name": "One Pico",
+   "tags": {
+    "name": "One Pico",
+    "amenity": "restaurant",
+    "addr:street": "Molesworth Place",
+    "addr:housenumber": "5-6",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 12:00-14:45, 17:30-22:00, Su 12:30-16:00, 17:00-20:00",
+    "phone": "+353 1 676 0300",
+    "website": "https://www.onepico.com/"
+   }
+  },
+  {
+   "id": "node/480606956",
+   "lat": 53.346085,
+   "lon": -6.268291,
+   "kind": "amenity/bicycle_rental",
+   "name": "Ormond Quay Upper",
+   "tags": {
+    "name": "Ormond Quay Upper",
+    "amenity": "bicycle_rental",
+    "website": "http://www.dublinbikes.ie/"
+   }
+  },
+  {
+   "id": "node/567713119",
+   "lat": 53.343613,
+   "lon": -6.264671,
+   "kind": "shop/charity",
+   "name": "Oxfam",
+   "tags": {
+    "name": "Oxfam",
+    "shop": "charity",
+    "addr:street": "South Great George's Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 09:30-18:00; Su 13:00-17:00",
+    "website": "https://www.oxfamireland.org/shops/georges-street"
+   }
+  },
+  {
+   "id": "node/561234337",
+   "lat": 53.350982,
+   "lon": -6.252286,
+   "kind": "shop/bookmaker",
+   "name": "Paddy Power",
+   "tags": {
+    "name": "Paddy Power",
+    "shop": "bookmaker",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "69",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 10:30-18:00"
+   }
+  },
+  {
+   "id": "node/582756469",
+   "lat": 53.350616,
+   "lon": -6.265399,
+   "kind": "amenity/pharmacy",
+   "name": "Parnell Pharmacy",
+   "tags": {
+    "name": "Parnell Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/480606958",
+   "lat": 53.350824,
+   "lon": -6.265528,
+   "kind": "amenity/bicycle_rental",
+   "name": "Parnell Street",
+   "tags": {
+    "name": "Parnell Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/442056199",
+   "lat": 53.344304,
+   "lon": -6.250614,
+   "kind": "amenity/bicycle_rental",
+   "name": "Pearse Street",
+   "tags": {
+    "name": "Pearse Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/445431806",
+   "lat": 53.341194,
+   "lon": -6.260695,
+   "kind": "amenity/atm",
+   "name": "Permanent TSB",
+   "tags": {
+    "name": "Permanent TSB",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/445431810",
+   "lat": 53.34115,
+   "lon": -6.260649,
+   "kind": "amenity/bank",
+   "name": "Permanent TSB",
+   "tags": {
+    "name": "Permanent TSB",
+    "amenity": "bank",
+    "addr:street": "Grafton Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "website": "https://www.ptsb.ie/"
+   }
+  },
+  {
+   "id": "node/480606960",
+   "lat": 53.348994,
+   "lon": -6.260489,
+   "kind": "amenity/bicycle_rental",
+   "name": "Princes Street / O'Connell Street",
+   "tags": {
+    "name": "Princes Street / O'Connell Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/279367505",
+   "lat": 53.344949,
+   "lon": -6.266325,
+   "kind": "amenity/arts_centre",
+   "name": "Project Arts Centre",
+   "tags": {
+    "name": "Project Arts Centre",
+    "amenity": "arts_centre",
+    "addr:street": "Essex Street East",
+    "addr:housenumber": "39",
+    "addr:city": "Dublin",
+    "website": "https://projectartscentre.ie/"
+   }
+  },
+  {
+   "id": "node/387501657",
+   "lat": 53.349405,
+   "lon": -6.244311,
+   "kind": "amenity/fast_food",
+   "name": "Quack'n Wok",
+   "tags": {
+    "name": "Quack'n Wok",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/630730533",
+   "lat": 53.353843,
+   "lon": -6.261469,
+   "kind": "shop/art",
+   "name": "RedSpace/The Joy Gallery",
+   "tags": {
+    "name": "RedSpace/The Joy Gallery",
+    "shop": "art",
+    "addr:street": "Rutland Place",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/631822364",
+   "lat": 53.345668,
+   "lon": -6.262592,
+   "kind": "shop/fishing",
+   "name": "Rory's Fishing Tackle",
+   "tags": {
+    "name": "Rory's Fishing Tackle",
+    "shop": "fishing",
+    "addr:street": "Temple Bar",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 09:30-18:00; Su 11:00-16:30; PH 11:00-16:00",
+    "website": "https://www.rorys.ie/"
+   }
+  },
+  {
+   "id": "node/635060745",
+   "lat": 53.343954,
+   "lon": -6.274023,
+   "kind": "tourism/attraction",
+   "name": "Saint Audoen's Gate",
+   "tags": {
+    "name": "Saint Audoen's Gate",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/644666356",
+   "lat": 53.358214,
+   "lon": -6.254657,
+   "kind": "amenity/restaurant",
+   "name": "Savoy Takeaway",
+   "tags": {
+    "name": "Savoy Takeaway",
+    "amenity": "restaurant",
+    "addr:street": "Fitzgibbon Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/581596662",
+   "lat": 53.354267,
+   "lon": -6.24475,
+   "kind": "shop/car_repair",
+   "name": "Seville Motors",
+   "tags": {
+    "name": "Seville Motors",
+    "shop": "car_repair",
+    "addr:street": "Seville Terrace",
+    "addr:city": "Dublin",
+    "phone": "+353 1 8744400"
+   }
+  },
+  {
+   "id": "node/305312829",
+   "lat": 53.345976,
+   "lon": -6.269599,
+   "kind": "amenity/pub",
+   "name": "Sin É",
+   "tags": {
+    "name": "Sin É",
+    "amenity": "pub",
+    "addr:street": "Ormond Quay Upper",
+    "addr:housenumber": "14",
+    "addr:postcode": "D07 YK6A",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-We 15:00-01:00, Th 15:00-02:30, Fr-Sa 15:00-15:30, Su 15:00-01:00",
+    "phone": "+353 1 555 4036"
+   }
+  },
+  {
+   "id": "node/446782627",
+   "lat": 53.3424,
+   "lon": -6.262826,
+   "kind": "amenity/restaurant",
+   "name": "Smokin Bones",
+   "tags": {
+    "name": "Smokin Bones",
+    "amenity": "restaurant",
+    "addr:street": "Castle Market",
+    "addr:housenumber": "4-5",
+    "addr:city": "Dublin",
+    "website": "https://smokinbones.ie/"
+   }
+  },
+  {
+   "id": "node/311299258",
+   "lat": 53.349601,
+   "lon": -6.267115,
+   "kind": "shop/toys",
+   "name": "Smyths",
+   "tags": {
+    "name": "Smyths",
+    "shop": "toys",
+    "addr:street": "Jervis Street",
+    "opening_hours": "Mo-We 09:00-18:00; Th 09:00-21:00; Fr-Sa 09:00-18:00; Su 11:00-18:00",
+    "website": "https://www.smythstoys.com/"
+   }
+  },
+  {
+   "id": "node/311100348",
+   "lat": 53.347211,
+   "lon": -6.263258,
+   "kind": "shop/convenience",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "convenience",
+    "addr:street": "Liffey Street Lower",
+    "addr:city": "Dublin",
+    "phone": "+353 1 872 0694",
+    "website": "https://www.spar.ie/"
+   }
+  },
+  {
+   "id": "node/470326863",
+   "lat": 53.354255,
+   "lon": -6.2572,
+   "kind": "shop/convenience",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "convenience",
+    "addr:street": "Gardiner Street Middle",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Su 06:00-23:00"
+   }
+  },
+  {
+   "id": "node/479100381",
+   "lat": 53.344639,
+   "lon": -6.267262,
+   "kind": "shop/convenience",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "convenience",
+    "addr:street": "Parliament Street",
+    "addr:housenumber": "10",
+    "addr:city": "Dublin",
+    "website": "https://www.spar.ie/store_locator/spar-parliament-st/"
+   }
+  },
+  {
+   "id": "node/549665002",
+   "lat": 53.344019,
+   "lon": -6.264689,
+   "kind": "shop/convenience",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "convenience",
+    "addr:street": "Dame Street",
+    "addr:housenumber": "21",
+    "addr:postcode": "D02E267",
+    "addr:city": "Dublin",
+    "opening_hours": "24/7",
+    "website": "https://www.spar.ie/"
+   }
+  },
+  {
+   "id": "node/560648802",
+   "lat": 53.343798,
+   "lon": -6.255902,
+   "kind": "tourism/artwork",
+   "name": "Sphere Within Sphere",
+   "tags": {
+    "name": "Sphere Within Sphere",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/567736392",
+   "lat": 53.345217,
+   "lon": -6.265919,
+   "kind": "amenity/cafe",
+   "name": "Stage Door",
+   "tags": {
+    "name": "Stage Door",
+    "amenity": "cafe",
+    "addr:street": "Essex Street East",
+    "addr:housenumber": "10B-11",
+    "addr:postcode": "D02 PW83",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/387527184",
+   "lat": 53.349395,
+   "lon": -6.247849,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Custom House Quay",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa,Su,PH 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/631808722",
+   "lat": 53.347351,
+   "lon": -6.265284,
+   "kind": "tourism/apartment",
+   "name": "Stay City Dublin",
+   "tags": {
+    "name": "Stay City Dublin",
+    "tourism": "apartment",
+    "addr:city": "Dublin",
+    "website": "http://www.staydublin.com"
+   }
+  },
+  {
+   "id": "node/503224344",
+   "lat": 53.340618,
+   "lon": -6.265841,
+   "kind": "shop/supermarket",
+   "name": "Super Asia",
+   "tags": {
+    "name": "Super Asia",
+    "shop": "supermarket",
+    "addr:street": "Aungier Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/479695447",
+   "lat": 53.351045,
+   "lon": -6.252634,
+   "kind": "amenity/bicycle_rental",
+   "name": "Talbot Street",
+   "tags": {
+    "name": "Talbot Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/626129705",
+   "lat": 53.345631,
+   "lon": -6.263607,
+   "kind": "tourism/museum",
+   "name": "Temple Bar Gallery",
+   "tags": {
+    "name": "Temple Bar Gallery",
+    "tourism": "museum",
+    "addr:street": "Temple Bar",
+    "addr:city": "Dublin",
+    "opening_hours": "Tu-Fr 11:00-18:00; Sa,Su 12:00-16:00",
+    "website": "https://www.templebargallery.com/"
+   }
+  },
+  {
+   "id": "node/311344008",
+   "lat": 53.348072,
+   "lon": -6.265225,
+   "kind": "shop/supermarket",
+   "name": "Tesco",
+   "tags": {
+    "name": "Tesco",
+    "shop": "supermarket",
+    "addr:street": "Mary Street",
+    "addr:city": "Dublin",
+    "website": "https://www.tesco.ie/store-locator/dublin/jervis-street-shopping-centre"
+   }
+  },
+  {
+   "id": "node/434379754",
+   "lat": 53.351565,
+   "lon": -6.263809,
+   "kind": "shop/supermarket",
+   "name": "Tesco Metro",
+   "tags": {
+    "name": "Tesco Metro",
+    "shop": "supermarket",
+    "addr:street": "Parnell Street",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 09:00-22:00",
+    "website": "https://www.tesco.ie/"
+   }
+  },
+  {
+   "id": "node/291776562",
+   "lat": 53.347844,
+   "lon": -6.263717,
+   "kind": "amenity/cafe",
+   "name": "The Bagel Bar",
+   "tags": {
+    "name": "The Bagel Bar",
+    "amenity": "cafe",
+    "addr:street": "Liffey Street Lower",
+    "addr:city": "Dublin",
+    "website": "https://www.thebagelbars.com/the-bagel-bar-liffey-street-dublin"
+   }
+  },
+  {
+   "id": "node/305313396",
+   "lat": 53.34461,
+   "lon": -6.268633,
+   "kind": "shop/bakery",
+   "name": "The Bakery",
+   "tags": {
+    "name": "The Bakery",
+    "shop": "bakery",
+    "addr:street": "Essex Street West",
+    "addr:city": "Dublin",
+    "opening_hours": "Fr 06:30-16:00; Mo-Tu,Th 07:30-16:00; We 07:30-15:00"
+   }
+  },
+  {
+   "id": "node/583412898",
+   "lat": 53.340516,
+   "lon": -6.265857,
+   "kind": "amenity/cafe",
+   "name": "The Bald Barista",
+   "tags": {
+    "name": "The Bald Barista",
+    "amenity": "cafe",
+    "addr:street": "Aungier Street",
+    "addr:housenumber": "68",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:30-16:00; Su 10:00-16:00",
+    "contact:phone": "+353 86 337 2963"
+   }
+  },
+  {
+   "id": "node/256880420",
+   "lat": 53.344578,
+   "lon": -6.266638,
+   "kind": "leisure/sauna",
+   "name": "The Boilerhouse",
+   "tags": {
+    "name": "The Boilerhouse",
+    "leisure": "sauna",
+    "addr:street": "Crane Lane",
+    "addr:city": "Dublin",
+    "contact:phone": "+353 1 6773130",
+    "website": "https://www.the-boilerhouse.com/"
+   }
+  },
+  {
+   "id": "node/650240084",
+   "lat": 53.354707,
+   "lon": -6.263471,
+   "kind": "amenity/restaurant",
+   "name": "The Castle Team Rooms",
+   "tags": {
+    "name": "The Castle Team Rooms",
+    "amenity": "restaurant",
+    "website": "https://castletearooms.com/"
+   }
+  },
+  {
+   "id": "node/467744856",
+   "lat": 53.350573,
+   "lon": -6.254887,
+   "kind": "amenity/pub",
+   "name": "The Celt",
+   "tags": {
+    "name": "The Celt",
+    "amenity": "pub",
+    "addr:street": "Talbot Street",
+    "addr:housenumber": "81",
+    "addr:postcode": "D01 YK51",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Th 11:30-23:30; Fr-Sa 11:30-00:30; Su 12:00-23:30",
+    "website": "https://thecelt.ie"
+   }
+  },
+  {
+   "id": "node/649027802",
+   "lat": 53.354915,
+   "lon": -6.246704,
+   "kind": "tourism/artwork",
+   "name": "The Five Lamps",
+   "tags": {
+    "name": "The Five Lamps",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/279363883",
+   "lat": 53.345192,
+   "lon": -6.266104,
+   "kind": "amenity/cafe",
+   "name": "The Joy of Chá",
+   "tags": {
+    "name": "The Joy of Chá",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/467744894",
+   "lat": 53.35896,
+   "lon": -6.257793,
+   "kind": "shop/dry_cleaning",
+   "name": "The Laundry Room",
+   "tags": {
+    "name": "The Laundry Room",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/559335987",
+   "lat": 53.345612,
+   "lon": -6.263996,
+   "kind": "tourism/gallery",
+   "name": "The Library Project",
+   "tags": {
+    "name": "The Library Project",
+    "tourism": "gallery",
+    "addr:street": "Temple Bar",
+    "addr:housenumber": "4",
+    "addr:city": "Dublin",
+    "opening_hours": "Tu-Fr 11:00-18:00; Sa-Su 12:00-18:00; PH closed"
+   }
+  },
+  {
+   "id": "node/310406922",
+   "lat": 53.343113,
+   "lon": -6.263972,
+   "kind": "shop/beauty",
+   "name": "the Loft",
+   "tags": {
+    "name": "the Loft",
+    "shop": "beauty",
+    "addr:street": "Exchequer Street",
+    "addr:housenumber": "1",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/132775981",
+   "lat": 53.344202,
+   "lon": -6.249004,
+   "kind": "tourism/guest_house",
+   "name": "The Lombard Townhouse",
+   "tags": {
+    "name": "The Lombard Townhouse",
+    "tourism": "guest_house",
+    "addr:street": "Lombard Street East",
+    "addr:housenumber": "1",
+    "addr:city": "Dublin",
+    "website": "https://thelombard.ie/accommodation"
+   }
+  },
+  {
+   "id": "node/583412899",
+   "lat": 53.343119,
+   "lon": -6.270051,
+   "kind": "amenity/pub",
+   "name": "The Lord Edward",
+   "tags": {
+    "name": "The Lord Edward",
+    "amenity": "pub",
+    "addr:street": "Christchurch Place",
+    "addr:housenumber": "23",
+    "addr:postcode": "D08 RK00",
+    "addr:city": "Dublin",
+    "phone": "+35314542420",
+    "website": "http://www.lordedward.ie"
+   }
+  },
+  {
+   "id": "node/613230592",
+   "lat": 53.347383,
+   "lon": -6.263319,
+   "kind": "amenity/pub",
+   "name": "The Lotts",
+   "tags": {
+    "name": "The Lotts",
+    "amenity": "pub",
+    "addr:street": "Liffey Street Lower",
+    "addr:housenumber": "9",
+    "addr:postcode": "D01 E3F9",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/310408465",
+   "lat": 53.342062,
+   "lon": -6.264064,
+   "kind": "amenity/restaurant",
+   "name": "The Market Bar",
+   "tags": {
+    "name": "The Market Bar",
+    "amenity": "restaurant",
+    "addr:street": "Fade Street",
+    "addr:housenumber": "14a",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Th 12:00-23:30, Fr-Sa 12:00-01:30, Su 12:00-23:00",
+    "phone": "+353 1 6139094",
+    "website": "https://www.marketbar.ie/"
+   }
+  },
+  {
+   "id": "node/633611975",
+   "lat": 53.342857,
+   "lon": -6.261027,
+   "kind": "shop/hairdresser",
+   "name": "The Natural Cut",
+   "tags": {
+    "name": "The Natural Cut",
+    "shop": "hairdresser",
+    "addr:street": "Wicklow Street",
+    "addr:housenumber": "33-34",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 10:00-18:30; Su off",
+    "phone": "+353 1 679 7130",
+    "website": "http://www.thenaturalcut.ie/"
+   }
+  },
+  {
+   "id": "node/279367508",
+   "lat": 53.344923,
+   "lon": -6.266528,
+   "kind": "amenity/theatre",
+   "name": "The New Theatre",
+   "tags": {
+    "name": "The New Theatre",
+    "amenity": "theatre",
+    "addr:street": "Essex Street East",
+    "addr:housenumber": "43",
+    "addr:city": "Dublin",
+    "website": "https://thenewtheatre.com/"
+   }
+  },
+  {
+   "id": "node/467744860",
+   "lat": 53.345132,
+   "lon": -6.262675,
+   "kind": "amenity/pub",
+   "name": "The Old Storehouse",
+   "tags": {
+    "name": "The Old Storehouse",
+    "amenity": "pub",
+    "addr:street": "Crown Alley",
+    "addr:housenumber": "3",
+    "addr:postcode": "D02 CX67",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 12:00-24:00, Fr,Sa 11:00-02:00, Su 11:00-24:00",
+    "website": "https://theoldstorehouse.ie/"
+   }
+  },
+  {
+   "id": "node/559485123",
+   "lat": 53.345643,
+   "lon": -6.263355,
+   "kind": "amenity/bar",
+   "name": "The Quays Bar",
+   "tags": {
+    "name": "The Quays Bar",
+    "amenity": "bar",
+    "addr:street": "Temple Bar Square",
+    "addr:housenumber": "10-13",
+    "addr:postcode": "D02 EW63",
+    "addr:city": "Dublin",
+    "website": "https://quaysdublin.ie/"
+   }
+  },
+  {
+   "id": "node/583411333",
+   "lat": 53.341885,
+   "lon": -6.264156,
+   "kind": "amenity/pub",
+   "name": "The Secret Bar / The Bar With No Name",
+   "tags": {
+    "name": "The Secret Bar / The Bar With No Name",
+    "amenity": "pub",
+    "addr:street": "Fade Street",
+    "addr:housenumber": "3",
+    "addr:city": "Dublin",
+    "website": "https://www.kellysdublin.com/food-and-drink/"
+   }
+  },
+  {
+   "id": "node/366363184",
+   "lat": 53.341414,
+   "lon": -6.261517,
+   "kind": "tourism/hotel",
+   "name": "The Westbury Hotel",
+   "tags": {
+    "name": "The Westbury Hotel",
+    "tourism": "hotel",
+    "addr:street": "Balfe Street",
+    "addr:postcode": "D02CH66",
+    "addr:city": "Dublin",
+    "contact:phone": "+353 1 646 3300",
+    "website": "https://www.doylecollection.com/hotels/the-westbury-hotel"
+   }
+  },
+  {
+   "id": "node/282342105",
+   "lat": 53.345276,
+   "lon": -6.248348,
+   "kind": "amenity/pub",
+   "name": "The Wind Jammer",
+   "tags": {
+    "name": "The Wind Jammer",
+    "amenity": "pub",
+    "addr:street": "Lombard Street East",
+    "addr:housenumber": "18",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Su 07:00-24:00"
+   }
+  },
+  {
+   "id": "node/503224346",
+   "lat": 53.340586,
+   "lon": -6.265425,
+   "kind": "amenity/pub",
+   "name": "Thomas Moore Inn",
+   "tags": {
+    "name": "Thomas Moore Inn",
+    "amenity": "pub",
+    "addr:street": "Aungier Street",
+    "addr:housenumber": "12",
+    "addr:postcode": "D02 CR90",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/496300868",
+   "lat": 53.339791,
+   "lon": -6.259489,
+   "kind": "amenity/restaurant",
+   "name": "Three Story",
+   "tags": {
+    "name": "Three Story",
+    "amenity": "restaurant",
+    "addr:street": "St. Stephen's Green",
+    "addr:city": "Dublin",
+    "website": "https://threestorey.ie/"
+   }
+  },
+  {
+   "id": "node/279363879",
+   "lat": 53.345617,
+   "lon": -6.261222,
+   "kind": "amenity/restaurant",
+   "name": "Thunder Road Cafe",
+   "tags": {
+    "name": "Thunder Road Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Fleet Street",
+    "addr:housenumber": "52-57",
+    "addr:postcode": "D02 A375",
+    "addr:city": "Dublin",
+    "website": "https://www.thunderroadcafe.com/"
+   }
+  },
+  {
+   "id": "node/562072093",
+   "lat": 53.350687,
+   "lon": -6.252841,
+   "kind": "shop/hairdresser",
+   "name": "Top Fade Barbers",
+   "tags": {
+    "name": "Top Fade Barbers",
+    "shop": "hairdresser",
+    "addr:street": "Store Street",
+    "addr:housenumber": "7A",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo,We-Sa 09:30-19:00; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/549666011",
+   "lat": 53.354348,
+   "lon": -6.257258,
+   "kind": "shop/greengrocer",
+   "name": "Tops in Pops",
+   "tags": {
+    "name": "Tops in Pops",
+    "shop": "greengrocer",
+    "addr:street": "Gardiner Street Middle",
+    "addr:housenumber": "2",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/446783098",
+   "lat": 53.339629,
+   "lon": -6.256154,
+   "kind": "amenity/restaurant",
+   "name": "Town Bar and Grill",
+   "tags": {
+    "name": "Town Bar and Grill",
+    "amenity": "restaurant",
+    "addr:street": "Kildare Street",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/480606954",
+   "lat": 53.345967,
+   "lon": -6.254412,
+   "kind": "amenity/bicycle_rental",
+   "name": "Townsend Street",
+   "tags": {
+    "name": "Townsend Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/460836900",
+   "lat": 53.34481,
+   "lon": -6.267631,
+   "kind": "amenity/pub",
+   "name": "Turk's Head",
+   "tags": {
+    "name": "Turk's Head",
+    "amenity": "pub",
+    "addr:street": "Parliament Street",
+    "addr:housenumber": "27-30",
+    "addr:postcode": "D02 DP90",
+    "addr:city": "Dublin"
+   }
+  },
+  {
+   "id": "node/298514968",
+   "lat": 53.3515,
+   "lon": -6.249743,
+   "kind": "amenity/atm",
+   "name": "Ulster Bank",
+   "tags": {
+    "name": "Ulster Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/330260791",
+   "lat": 53.347408,
+   "lon": -6.254405,
+   "kind": "amenity/atm",
+   "name": "Ulster Bank",
+   "tags": {
+    "name": "Ulster Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/644667535",
+   "lat": 53.358863,
+   "lon": -6.254555,
+   "kind": "amenity/restaurant",
+   "name": "Wallace’s Asti",
+   "tags": {
+    "name": "Wallace’s Asti",
+    "amenity": "restaurant",
+    "addr:street": "Russell Street",
+    "addr:housenumber": "15",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Fr 12:30-22:30, Sa-Su 17:00-22:00",
+    "phone": "+353 1 8847500",
+    "website": "https://www.wallacewinebars.ie/?page_id=337"
+   }
+  },
+  {
+   "id": "node/480606968",
+   "lat": 53.346396,
+   "lon": -6.265164,
+   "kind": "amenity/restaurant",
+   "name": "Wallace’s Taverna",
+   "tags": {
+    "name": "Wallace’s Taverna",
+    "amenity": "restaurant",
+    "addr:street": "Bloom Lane",
+    "addr:housenumber": "1",
+    "addr:postcode": "D01 C850",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Sa 12:30-22:30, Su 12:30-22:00",
+    "phone": "+353 1 8730040",
+    "website": "https://www.wallacewinebars.ie/wallaces-taverna/"
+   }
+  },
+  {
+   "id": "node/467744850",
+   "lat": 53.345913,
+   "lon": -6.259418,
+   "kind": "shop/clothes",
+   "name": "Weavers of Ireland",
+   "tags": {
+    "name": "Weavers of Ireland",
+    "shop": "clothes",
+    "addr:street": "Westmoreland Street",
+    "addr:housenumber": "9",
+    "addr:city": "Dublin",
+    "website": "https://weaversofireland.com/"
+   }
+  },
+  {
+   "id": "node/311099928",
+   "lat": 53.350267,
+   "lon": -6.267469,
+   "kind": "amenity/pub",
+   "name": "Woolshed Baa & Grill",
+   "tags": {
+    "name": "Woolshed Baa & Grill",
+    "amenity": "pub",
+    "addr:street": "Parnell Street",
+    "addr:postcode": "D01 K5N8",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Tu 12:00-23:30; We 12:00-02:30; Th 12:00-02:00; Fr-Sa 12:00-01:00; Su 12:00-23:00",
+    "phone": "+35318724325",
+    "website": "https://www.woolshedbaa.com/dublin"
+   }
+  },
+  {
+   "id": "node/582754944",
+   "lat": 53.350859,
+   "lon": -6.265627,
+   "kind": "shop/supermarket",
+   "name": "XL Parnell Street",
+   "tags": {
+    "name": "XL Parnell Street",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/559854611",
+   "lat": 53.343314,
+   "lon": -6.264234,
+   "kind": "amenity/restaurant",
+   "name": "Yamamori Izakaya",
+   "tags": {
+    "name": "Yamamori Izakaya",
+    "amenity": "restaurant",
+    "addr:street": "George's Street Great South",
+    "addr:housenumber": "12-13",
+    "addr:city": "Dublin",
+    "opening_hours": "Mo-Su 17:30-03:00",
+    "phone": "+353 1 6458001",
+    "website": "https://www.yamamori.ie/izakaya/"
+   }
+  },
+  {
+   "id": "node/479100377",
+   "lat": 53.344887,
+   "lon": -6.267334,
+   "kind": "amenity/fast_food",
+   "name": "Zaytoon",
+   "tags": {
+    "name": "Zaytoon",
+    "amenity": "fast_food",
+    "addr:street": "Parliament Street",
+    "addr:housenumber": "14/15",
+    "addr:city": "Dublin",
+    "opening_hours": "Su-Th 12:00-04:00; Fr-Sa 12:00-05:00",
+    "phone": "+353 1 677 3595",
+    "website": "https://www.zaytoon.ie/"
+   }
+  }
+ ]
+}

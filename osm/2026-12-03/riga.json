@@ -1,0 +1,4864 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "riga",
+ "point": {
+  "lat": 56.9475,
+  "lon": 24.10694
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:14:27.383Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:13:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/10232129575",
+   "lat": 56.944602,
+   "lon": 24.119675,
+   "kind": "office/yes",
+   "name": "\"Rīgas satiksmes\" klientu apkalpošanas centrs",
+   "tags": {
+    "name": "\"Rīgas satiksmes\" klientu apkalpošanas centrs",
+    "office": "yes",
+    "addr:street": "Spīķeru iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/445460362",
+   "lat": 56.949284,
+   "lon": 24.105903,
+   "kind": "amenity/pub",
+   "name": "13 krēsli",
+   "tags": {
+    "name": "13 krēsli",
+    "amenity": "pub",
+    "addr:street": "Jauniela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/382382211",
+   "lat": 56.948593,
+   "lon": 24.105885,
+   "kind": "tourism/museum",
+   "name": "1991. gada barikāžu muzejs",
+   "tags": {
+    "name": "1991. gada barikāžu muzejs",
+    "tourism": "museum",
+    "addr:street": "Krāmu iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "phone": "+371 67 213525",
+    "website": "http://barikades.lv"
+   }
+  },
+  {
+   "id": "node/4832550339",
+   "lat": 56.951521,
+   "lon": 24.107543,
+   "kind": "amenity/restaurant",
+   "name": "3 Pavāru restorāns",
+   "tags": {
+    "name": "3 Pavāru restorāns",
+    "amenity": "restaurant",
+    "addr:street": "Torņa iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 17:00-23:00"
+   }
+  },
+  {
+   "id": "node/8262714432",
+   "lat": 56.948961,
+   "lon": 24.112034,
+   "kind": "shop/clothes",
+   "name": "6. septembris",
+   "tags": {
+    "name": "6. septembris",
+    "shop": "clothes",
+    "addr:street": "Mucenieku iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/6723697885",
+   "lat": 56.954416,
+   "lon": 24.120704,
+   "kind": "amenity/restaurant",
+   "name": "67 Grill & Lounge",
+   "tags": {
+    "name": "67 Grill & Lounge",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "67",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/7272257567",
+   "lat": 56.939665,
+   "lon": 24.096915,
+   "kind": "shop/hairdresser",
+   "name": "88 barber shop",
+   "tags": {
+    "name": "88 barber shop",
+    "shop": "hairdresser",
+    "addr:street": "Akmeņu iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 11:00-19:00; Su 11:00+"
+   }
+  },
+  {
+   "id": "node/1712457965",
+   "lat": 56.943661,
+   "lon": 24.123264,
+   "kind": "amenity/pharmacy",
+   "name": "A Aptieka",
+   "tags": {
+    "name": "A Aptieka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Emīlijas Benjamiņas iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/11761050069",
+   "lat": 56.95058,
+   "lon": 24.121288,
+   "kind": "shop/beauty",
+   "name": "A&D Nails",
+   "tags": {
+    "name": "A&D Nails",
+    "shop": "beauty",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 00:00-24:00"
+   }
+  },
+  {
+   "id": "way/152452179",
+   "lat": 56.943675,
+   "lon": 24.114829,
+   "kind": "shop/mall",
+   "name": "Abava",
+   "tags": {
+    "name": "Abava",
+    "shop": "mall",
+    "addr:street": "Centrāltirgus iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 07:30-17:00"
+   }
+  },
+  {
+   "id": "node/13279261744",
+   "lat": 56.947886,
+   "lon": 24.112182,
+   "kind": "amenity/fast_food",
+   "name": "Abra. Burgers and beer",
+   "tags": {
+    "name": "Abra. Burgers and beer",
+    "amenity": "fast_food",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-We 10:00-21:00; Th-Sa 10:00-23:00; Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/13563077226",
+   "lat": 56.954774,
+   "lon": 24.120153,
+   "kind": "shop/clothes",
+   "name": "Aeronautica militaire",
+   "tags": {
+    "name": "Aeronautica militaire",
+    "shop": "clothes",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "63",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-18:00",
+    "website": "https://aeronauticamilitare.lv/"
+   }
+  },
+  {
+   "id": "node/13615005069",
+   "lat": 56.94792,
+   "lon": 24.104495,
+   "kind": "office/notary",
+   "name": "Agra Šeibe",
+   "tags": {
+    "name": "Agra Šeibe",
+    "office": "notary",
+    "addr:street": "Palasta iela",
+    "addr:housenumber": "9",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo 13:00-18:00; Tu 10:00-15:00; We 13:00-18:00; Th-Fr 10:00-15:00",
+    "phone": "+371 67221133",
+    "website": "https://www.latvijasnotars.lv/agra.seibe"
+   }
+  },
+  {
+   "id": "node/13752619047",
+   "lat": 56.941713,
+   "lon": 24.09443,
+   "kind": "shop/convenience",
+   "name": "Aibe",
+   "tags": {
+    "name": "Aibe",
+    "shop": "convenience",
+    "addr:street": "Uzvaras bulvāris",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/13611887001",
+   "lat": 56.956688,
+   "lon": 24.111363,
+   "kind": "office/notary",
+   "name": "Aigars Kaupe",
+   "tags": {
+    "name": "Aigars Kaupe",
+    "office": "notary",
+    "addr:street": "Andreja Pumpura iela",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa-Su off",
+    "phone": "+371 67334460",
+    "website": "https://www.latvijasnotars.lv/aigars.kaupe"
+   }
+  },
+  {
+   "id": "node/12703495918",
+   "lat": 56.947695,
+   "lon": 24.122075,
+   "kind": "shop/mobile_phone_accessories",
+   "name": "Aioo",
+   "tags": {
+    "name": "Aioo",
+    "shop": "mobile_phone_accessories",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/9325124117",
+   "lat": 56.95248,
+   "lon": 24.123487,
+   "kind": "office/company",
+   "name": "Aizdevums.lv",
+   "tags": {
+    "name": "Aizdevums.lv",
+    "office": "company",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "19",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-16:00; Su closed"
+   }
+  },
+  {
+   "id": "node/4482225190",
+   "lat": 56.956615,
+   "lon": 24.114412,
+   "kind": "office/government",
+   "name": "Aizsardzības ministrija",
+   "tags": {
+    "name": "Aizsardzības ministrija",
+    "office": "government",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "10/12",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/5964975550",
+   "lat": 56.95615,
+   "lon": 24.117947,
+   "kind": "office/it",
+   "name": "Aizsargstikli",
+   "tags": {
+    "name": "Aizsargstikli",
+    "office": "it",
+    "craft": "electronics_repair",
+    "addr:street": "Baznīcas iela",
+    "addr:housenumber": "9/11",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 12:00-20:00",
+    "website": "https://aizsargstikli.lv/"
+   }
+  },
+  {
+   "id": "node/2038207368",
+   "lat": 56.946902,
+   "lon": 24.112775,
+   "kind": "amenity/bar",
+   "name": "Aka Latviešu virtuve",
+   "tags": {
+    "name": "Aka Latviešu virtuve",
+    "amenity": "bar",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "37",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "We-Su 14:00-23:00",
+    "phone": "+37167880898"
+   }
+  },
+  {
+   "id": "node/11663569052",
+   "lat": 56.949767,
+   "lon": 24.123576,
+   "kind": "shop/clothes",
+   "name": "Akcents",
+   "tags": {
+    "name": "Akcents",
+    "shop": "clothes",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/9256208494",
+   "lat": 56.952909,
+   "lon": 24.101868,
+   "kind": "office/company",
+   "name": "AKE loģistika",
+   "tags": {
+    "name": "AKE loģistika",
+    "office": "company",
+    "addr:street": "Citadeles iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12830017189",
+   "lat": 56.946802,
+   "lon": 24.119656,
+   "kind": "shop/jewelry",
+   "name": "Akmeņu avots",
+   "tags": {
+    "name": "Akmeņu avots",
+    "shop": "jewelry",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/9933083220",
+   "lat": 56.950455,
+   "lon": 24.12453,
+   "kind": "shop/jewelry",
+   "name": "Akmeņu avots",
+   "tags": {
+    "name": "Akmeņu avots",
+    "shop": "jewelry",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4795470036",
+   "lat": 56.94659,
+   "lon": 24.107179,
+   "kind": "amenity/cafe",
+   "name": "Al Qasr",
+   "tags": {
+    "name": "Al Qasr",
+    "amenity": "cafe",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "28",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/2049517273",
+   "lat": 56.94695,
+   "lon": 24.109681,
+   "kind": "amenity/restaurant",
+   "name": "Alaverdi",
+   "tags": {
+    "name": "Alaverdi",
+    "amenity": "restaurant",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12668805317",
+   "lat": 56.947336,
+   "lon": 24.112628,
+   "kind": "amenity/bar",
+   "name": "Alchimist Bar",
+   "tags": {
+    "name": "Alchimist Bar",
+    "amenity": "bar",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1756930108",
+   "lat": 56.941857,
+   "lon": 24.121339,
+   "kind": "shop/furniture",
+   "name": "Aljante",
+   "tags": {
+    "name": "Aljante",
+    "shop": "furniture",
+    "addr:street": "Kārļa Mīlenbaha iela",
+    "addr:housenumber": "13",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/9742012444",
+   "lat": 56.950128,
+   "lon": 24.103415,
+   "kind": "amenity/bicycle_rental",
+   "name": "Alluretours.lv",
+   "tags": {
+    "name": "Alluretours.lv",
+    "amenity": "bicycle_rental",
+    "office": "guide",
+    "addr:street": "Pils iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "website": "https://www.alluretours.lv/"
+   }
+  },
+  {
+   "id": "node/4296107291",
+   "lat": 56.951694,
+   "lon": 24.115689,
+   "kind": "office/company",
+   "name": "Also Cloud Latvia",
+   "tags": {
+    "name": "Also Cloud Latvia",
+    "office": "company",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1493809245",
+   "lat": 56.950893,
+   "lon": 24.102698,
+   "kind": "amenity/restaurant",
+   "name": "Alus arsenāls",
+   "tags": {
+    "name": "Alus arsenāls",
+    "amenity": "restaurant",
+    "addr:street": "Pils laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 12:00-23:00; Fr,Sa 12:00-24:00; Su 13:00-23:00",
+    "phone": "+371 27544315",
+    "website": "https://www.alus-arsenals.lv/"
+   }
+  },
+  {
+   "id": "node/7813155685",
+   "lat": 56.951419,
+   "lon": 24.120565,
+   "kind": "amenity/cafe",
+   "name": "Amalija",
+   "tags": {
+    "name": "Amalija",
+    "amenity": "cafe",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "2M",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "10:00-19:00"
+   }
+  },
+  {
+   "id": "node/6871537349",
+   "lat": 56.942478,
+   "lon": 24.091917,
+   "kind": "shop/beauty",
+   "name": "Amarina",
+   "tags": {
+    "name": "Amarina",
+    "shop": "beauty",
+    "addr:street": "Valguma iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/7090420860",
+   "lat": 56.957987,
+   "lon": 24.111005,
+   "kind": "shop/beauty",
+   "name": "Ambassade de la Beaute",
+   "tags": {
+    "name": "Ambassade de la Beaute",
+    "shop": "beauty",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+37127702734",
+    "website": "https://ambassadedelabeaute.lv/"
+   }
+  },
+  {
+   "id": "node/6576490815",
+   "lat": 56.949123,
+   "lon": 24.112488,
+   "kind": "amenity/restaurant",
+   "name": "Amber",
+   "tags": {
+    "name": "Amber",
+    "amenity": "restaurant",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "22",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1826029331",
+   "lat": 56.949228,
+   "lon": 24.10714,
+   "kind": "shop/gift",
+   "name": "Amber Line",
+   "tags": {
+    "name": "Amber Line",
+    "shop": "gift",
+    "addr:street": "Šķūņu iela",
+    "addr:housenumber": "13",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4795706056",
+   "lat": 56.948433,
+   "lon": 24.106427,
+   "kind": "shop/jewelry",
+   "name": "Amber Line",
+   "tags": {
+    "name": "Amber Line",
+    "shop": "jewelry",
+    "addr:street": "Tirgoņu iela",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/4832540401",
+   "lat": 56.951435,
+   "lon": 24.108903,
+   "kind": "shop/jewelry",
+   "name": "Amber Line",
+   "tags": {
+    "name": "Amber Line",
+    "shop": "jewelry",
+    "addr:street": "Torņa iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/10960230304",
+   "lat": 56.949109,
+   "lon": 24.112082,
+   "kind": "shop/jewelry",
+   "name": "Amber Queen",
+   "tags": {
+    "name": "Amber Queen",
+    "shop": "jewelry",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "23",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "10:00-19:00"
+   }
+  },
+  {
+   "id": "node/4805300590",
+   "lat": 56.94845,
+   "lon": 24.105958,
+   "kind": "shop/jewelry",
+   "name": "Amber Queen",
+   "tags": {
+    "name": "Amber Queen",
+    "shop": "jewelry",
+    "addr:street": "Krāmu iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4805301028",
+   "lat": 56.948553,
+   "lon": 24.105974,
+   "kind": "shop/jewelry",
+   "name": "Amber with soul",
+   "tags": {
+    "name": "Amber with soul",
+    "shop": "jewelry",
+    "addr:street": "Krāmu iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/886748797",
+   "lat": 56.946773,
+   "lon": 24.107983,
+   "kind": "shop/clothes",
+   "name": "Ambre Furs",
+   "tags": {
+    "name": "Ambre Furs",
+    "shop": "clothes",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-17:00",
+    "phone": "+371 67226653"
+   }
+  },
+  {
+   "id": "node/9983362909",
+   "lat": 56.943152,
+   "lon": 24.123767,
+   "kind": "tourism/hotel",
+   "name": "Amella",
+   "tags": {
+    "name": "Amella",
+    "tourism": "hotel",
+    "addr:street": "Emīlijas Benjamiņas iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 66778870",
+    "website": "https://www.hotelamella.lv/"
+   }
+  },
+  {
+   "id": "node/13261695047",
+   "lat": 56.949984,
+   "lon": 24.124053,
+   "kind": "shop/car",
+   "name": "American Auto Import",
+   "tags": {
+    "name": "American Auto Import",
+    "shop": "car",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+371 25700699",
+    "website": "https://aaimport.lv/"
+   }
+  },
+  {
+   "id": "node/11581926135",
+   "lat": 56.955571,
+   "lon": 24.099001,
+   "kind": "shop/beauty",
+   "name": "AMI",
+   "tags": {
+    "name": "AMI",
+    "shop": "beauty",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1190742875",
+   "lat": 56.95438,
+   "lon": 24.108966,
+   "kind": "shop/travel_agency",
+   "name": "Amida",
+   "tags": {
+    "name": "Amida",
+    "shop": "travel_agency",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1388988806",
+   "lat": 56.949055,
+   "lon": 24.109531,
+   "kind": "amenity/restaurant",
+   "name": "Amplua",
+   "tags": {
+    "name": "Amplua",
+    "amenity": "restaurant",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/13520208671",
+   "lat": 56.947575,
+   "lon": 24.114342,
+   "kind": "shop/cannabis",
+   "name": "AmsterGrams",
+   "tags": {
+    "name": "AmsterGrams",
+    "shop": "cannabis",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "32",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Tu 11:00-21:00; Fr 11:00-22:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/10969157469",
+   "lat": 56.957834,
+   "lon": 24.107156,
+   "kind": "shop/jewelry",
+   "name": "Amulets",
+   "tags": {
+    "name": "Amulets",
+    "shop": "jewelry",
+    "addr:street": "Kalpaka bulvāris",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 10:00-17:00; Fr 10:00-16:00",
+    "website": "https://www.amulets.lv"
+   }
+  },
+  {
+   "id": "node/12875333012",
+   "lat": 56.951745,
+   "lon": 24.123168,
+   "kind": "amenity/cafe",
+   "name": "And Bubble Tea",
+   "tags": {
+    "name": "And Bubble Tea",
+    "amenity": "cafe",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "28A",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "12:00-19:00"
+   }
+  },
+  {
+   "id": "node/12995615502",
+   "lat": 56.948715,
+   "lon": 24.111248,
+   "kind": "amenity/cafe",
+   "name": "And Bubble Tea",
+   "tags": {
+    "name": "And Bubble Tea",
+    "amenity": "cafe",
+    "addr:street": "Riharda Vāgnera iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-20:00"
+   }
+  },
+  {
+   "id": "node/3644610773",
+   "lat": 56.950531,
+   "lon": 24.122074,
+   "kind": "amenity/pub",
+   "name": "Andalūzijas suns",
+   "tags": {
+    "name": "Andalūzijas suns",
+    "amenity": "pub",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "83",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 10:00-01:00; Fr 10:00-03:00; Sa 11:00-03:00; Su 11:00-01:00",
+    "phone": "+371 67288418",
+    "website": "http://www.andaluzijassuns.lv/"
+   }
+  },
+  {
+   "id": "node/10955741530",
+   "lat": 56.954448,
+   "lon": 24.118378,
+   "kind": "tourism/museum",
+   "name": "Andreja Upīša memoriālais muzejs",
+   "tags": {
+    "name": "Andreja Upīša memoriālais muzejs",
+    "tourism": "museum",
+    "addr:street": "Brīvības iela",
+    "addr:housenumber": "38",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-Sa 10:00-17:00; Jun-Aug We 12:00-19:00; Su-Mo off",
+    "phone": "+371 67289767",
+    "website": "http://upisamuzejs.lv/"
+   }
+  },
+  {
+   "id": "node/4959793667",
+   "lat": 56.953017,
+   "lon": 24.119994,
+   "kind": "shop/hairdresser",
+   "name": "Andrey Silchenko",
+   "tags": {
+    "name": "Andrey Silchenko",
+    "shop": "hairdresser",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo,Sa 10:00-19:00; Tu-Th 10:00-20:00; Fr 09:00-20:00; Su closed",
+    "phone": "+371 67 284 449",
+    "website": "http://www.andreysilchenko.ru/riga"
+   }
+  },
+  {
+   "id": "node/5124057654",
+   "lat": 56.948504,
+   "lon": 24.112348,
+   "kind": "shop/hairdresser",
+   "name": "Andrey Silchenko",
+   "tags": {
+    "name": "Andrey Silchenko",
+    "shop": "hairdresser",
+    "addr:street": "Teātra iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo, Sa 10:00-19:00; Tu-Th 10:00-20:00; Fr 09:00-20:00",
+    "phone": "+371 672 27398",
+    "website": "http://www.andreysilchenko.ru/riga",
+    "contact:website": "http://www.andreysilchenko.ru"
+   }
+  },
+  {
+   "id": "node/11581926131",
+   "lat": 56.955111,
+   "lon": 24.098985,
+   "kind": "shop/hairdresser",
+   "name": "Andrey Silchenko hair salon",
+   "tags": {
+    "name": "Andrey Silchenko hair salon",
+    "shop": "hairdresser",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 09:00-21:00"
+   }
+  },
+  {
+   "id": "way/171926518",
+   "lat": 56.949764,
+   "lon": 24.101925,
+   "kind": "amenity/place_of_worship",
+   "name": "Anglikāņu baznīca",
+   "tags": {
+    "name": "Anglikāņu baznīca",
+    "amenity": "place_of_worship",
+    "addr:street": "Anglikāņu iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11264991823",
+   "lat": 56.950279,
+   "lon": 24.119708,
+   "kind": "shop/anime",
+   "name": "Aniimeshop",
+   "tags": {
+    "name": "Aniimeshop",
+    "shop": "anime",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 11:00-18:45; Sa 12:00-18:30; Su 12:00-17:30",
+    "website": "https://aniimeshop.com/"
+   }
+  },
+  {
+   "id": "node/12703495928",
+   "lat": 56.947394,
+   "lon": 24.121159,
+   "kind": "shop/anime",
+   "name": "Animaji",
+   "tags": {
+    "name": "Animaji",
+    "shop": "anime",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/10959232816",
+   "lat": 56.947094,
+   "lon": 24.110047,
+   "kind": "amenity/cafe",
+   "name": "Antidote specialty coffee hinzugefügt",
+   "tags": {
+    "name": "Antidote specialty coffee hinzugefügt",
+    "amenity": "cafe",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 09:00-19:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/14235692382",
+   "lat": 56.9491,
+   "lon": 24.122338,
+   "kind": "shop/gift",
+   "name": "Antika",
+   "tags": {
+    "name": "Antika",
+    "shop": "gift",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12066174859",
+   "lat": 56.948903,
+   "lon": 24.112396,
+   "kind": "shop/antiques",
+   "name": "Antiqua",
+   "tags": {
+    "name": "Antiqua",
+    "shop": "antiques",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "25",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/13202624151",
+   "lat": 56.949708,
+   "lon": 24.124889,
+   "kind": "tourism/hotel",
+   "name": "Aparthotel Aurum",
+   "tags": {
+    "name": "Aparthotel Aurum",
+    "tourism": "hotel",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "113",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12886376858",
+   "lat": 56.949251,
+   "lon": 24.121955,
+   "kind": "shop/clothes",
+   "name": "Apavi un apģērbi",
+   "tags": {
+    "name": "Apavi un apģērbi",
+    "shop": "clothes",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "9",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/13274558432",
+   "lat": 56.948049,
+   "lon": 24.118654,
+   "kind": "amenity/bar",
+   "name": "Aperitivo",
+   "tags": {
+    "name": "Aperitivo",
+    "amenity": "bar",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "33",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1300023690",
+   "lat": 56.944963,
+   "lon": 24.114952,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheka",
+   "tags": {
+    "name": "Apotheka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Prāgas iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa,Su 08:00-17:00",
+    "phone": "+371 67 814 246",
+    "website": "https://www.apotheka.lv"
+   }
+  },
+  {
+   "id": "node/1732414973",
+   "lat": 56.952254,
+   "lon": 24.12303,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheka",
+   "tags": {
+    "name": "Apotheka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su closed",
+    "phone": "+371 67 281 188",
+    "website": "https://www.apotheka.lv"
+   }
+  },
+  {
+   "id": "node/5124850515",
+   "lat": 56.949988,
+   "lon": 24.110653,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheka",
+   "tags": {
+    "name": "Apotheka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-17:00; Su closed",
+    "phone": "+371 67 215 101",
+    "website": "https://www.apotheka.lv"
+   }
+  },
+  {
+   "id": "node/12090219642",
+   "lat": 56.957001,
+   "lon": 24.11505,
+   "kind": "shop/greengrocer",
+   "name": "Apricot",
+   "tags": {
+    "name": "Apricot",
+    "shop": "greengrocer",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa,Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/10793499414",
+   "lat": 56.94803,
+   "lon": 24.109942,
+   "kind": "tourism/gallery",
+   "name": "Apsīda",
+   "tags": {
+    "name": "Apsīda",
+    "tourism": "gallery",
+    "addr:street": "Skārņu iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12116822705",
+   "lat": 56.947313,
+   "lon": 24.109928,
+   "kind": "shop/massage",
+   "name": "Aqua villa",
+   "tags": {
+    "name": "Aqua villa",
+    "shop": "massage",
+    "addr:street": "Pēterbaznīcas iela",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 26 800 888",
+    "website": "https://aquavillaspa.lv"
+   }
+  },
+  {
+   "id": "node/2041593806",
+   "lat": 56.946219,
+   "lon": 24.109915,
+   "kind": "amenity/restaurant",
+   "name": "Arcada",
+   "tags": {
+    "name": "Arcada",
+    "amenity": "restaurant",
+    "addr:street": "Peitavas iela",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4294827473",
+   "lat": 56.948983,
+   "lon": 24.089112,
+   "kind": "office/notary",
+   "name": "Argita Gustafssone",
+   "tags": {
+    "name": "Argita Gustafssone",
+    "office": "notary",
+    "addr:street": "Balasta dambis",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-14:00; Sa-Su off",
+    "phone": "+371 67210252",
+    "website": "https://www.latvijasnotars.lv/argita.gustafssone"
+   }
+  },
+  {
+   "id": "node/4502686189",
+   "lat": 56.95455,
+   "lon": 24.107437,
+   "kind": "office/government",
+   "name": "Ārlietu ministrija",
+   "tags": {
+    "name": "Ārlietu ministrija",
+    "office": "government",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://www.mfa.gov.lv/"
+   }
+  },
+  {
+   "id": "node/5025110121",
+   "lat": 56.954088,
+   "lon": 24.11864,
+   "kind": "office/government",
+   "name": "Ārlietu Ministrija",
+   "tags": {
+    "name": "Ārlietu Ministrija",
+    "office": "government",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "57",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo 12:30-16:00; Tu,Th,Fr 09:00-12:00",
+    "phone": "+371 80 005 905",
+    "website": "https://www.mfa.gov.lv/"
+   }
+  },
+  {
+   "id": "node/3720374465",
+   "lat": 56.956534,
+   "lon": 24.11718,
+   "kind": "craft/shoemaker",
+   "name": "Armors",
+   "tags": {
+    "name": "Armors",
+    "craft": "shoemaker",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "53",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/3720374466",
+   "lat": 56.95654,
+   "lon": 24.117183,
+   "kind": "craft/locksmith",
+   "name": "Armors",
+   "tags": {
+    "name": "Armors",
+    "craft": "locksmith",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "53",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/13615005059",
+   "lat": 56.954319,
+   "lon": 24.120241,
+   "kind": "office/notary",
+   "name": "Arnis Krēgers",
+   "tags": {
+    "name": "Arnis Krēgers",
+    "office": "notary",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "62",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:30-13:00,14:00-16:30; Sa-Su off",
+    "phone": "+371 67385040",
+    "website": "https://www.latvijasnotars.lv/arnis.kregers"
+   }
+  },
+  {
+   "id": "node/13204689332",
+   "lat": 56.950131,
+   "lon": 24.126082,
+   "kind": "shop/jewelry",
+   "name": "Arno",
+   "tags": {
+    "name": "Arno",
+    "shop": "jewelry",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1826852499",
+   "lat": 56.950826,
+   "lon": 24.107817,
+   "kind": "shop/art",
+   "name": "Ars Tela",
+   "tags": {
+    "name": "Ars Tela",
+    "shop": "art",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "18",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11168958349",
+   "lat": 56.951779,
+   "lon": 24.124791,
+   "kind": "office/government",
+   "name": "AS \"Pasažieru vilciens\"",
+   "tags": {
+    "name": "AS \"Pasažieru vilciens\"",
+    "office": "government",
+    "addr:street": "Pērses iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "website": "https://pv.lv"
+   }
+  },
+  {
+   "id": "node/479764426",
+   "lat": 56.949427,
+   "lon": 24.104054,
+   "kind": "amenity/bank",
+   "name": "AS Latvijas attīstības finanšu institūcija \"Altum\"",
+   "tags": {
+    "name": "AS Latvijas attīstības finanšu institūcija \"Altum\"",
+    "amenity": "bank",
+    "office": "government",
+    "addr:street": "Doma laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:30-17:00"
+   }
+  },
+  {
+   "id": "node/12973960046",
+   "lat": 56.947449,
+   "lon": 24.114386,
+   "kind": "shop/convenience",
+   "name": "Asian alley",
+   "tags": {
+    "name": "Asian alley",
+    "shop": "convenience",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "32",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 10:30-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/12357777573",
+   "lat": 56.956244,
+   "lon": 24.112566,
+   "kind": "tourism/gallery",
+   "name": "Asni",
+   "tags": {
+    "name": "Asni",
+    "tourism": "gallery",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "17A",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "We-Fr 14:00-19:00, Sa 12:00-18:00",
+    "phone": "+371 29147500;+371 20525940",
+    "website": "https://www.galerijaasni.com/"
+   }
+  },
+  {
+   "id": "node/3752443087",
+   "lat": 56.951279,
+   "lon": 24.109944,
+   "kind": "amenity/restaurant",
+   "name": "Astor",
+   "tags": {
+    "name": "Astor",
+    "amenity": "restaurant",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/501606070",
+   "lat": 56.957765,
+   "lon": 24.110813,
+   "kind": "amenity/restaurant",
+   "name": "Asura",
+   "tags": {
+    "name": "Asura",
+    "amenity": "restaurant",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "12:00-24:00",
+    "phone": "+37167398160",
+    "website": "https://www.yakuza.lv/en"
+   }
+  },
+  {
+   "id": "node/12061161129",
+   "lat": 56.948839,
+   "lon": 24.110954,
+   "kind": "shop/tattoo",
+   "name": "Atelier 23",
+   "tags": {
+    "name": "Atelier 23",
+    "shop": "tattoo",
+    "addr:street": "Riharda Vāgnera iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "way/114013771",
+   "lat": 56.94055,
+   "lon": 24.120863,
+   "kind": "amenity/place_of_worship",
+   "name": "Atklāsme",
+   "tags": {
+    "name": "Atklāsme",
+    "amenity": "place_of_worship",
+    "addr:street": "Lastādijas iela",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/7032370958",
+   "lat": 56.956142,
+   "lon": 24.118177,
+   "kind": "shop/travel_agency",
+   "name": "Atlantic Travel",
+   "tags": {
+    "name": "Atlantic Travel",
+    "shop": "travel_agency",
+    "addr:street": "Baznīcas iela",
+    "addr:housenumber": "9/11",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/9328762372",
+   "lat": 56.948682,
+   "lon": 24.119339,
+   "kind": "shop/travel_agency",
+   "name": "Atlantic Travel",
+   "tags": {
+    "name": "Atlantic Travel",
+    "shop": "travel_agency",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4801718023",
+   "lat": 56.949505,
+   "lon": 24.110408,
+   "kind": "amenity/bar",
+   "name": "Atspulgs",
+   "tags": {
+    "name": "Atspulgs",
+    "amenity": "bar",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "22",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 20:00-06:00 open \"till the last customer\""
+   }
+  },
+  {
+   "id": "node/12778305052",
+   "lat": 56.945429,
+   "lon": 24.10999,
+   "kind": "shop/hifi",
+   "name": "Audio deluxe",
+   "tags": {
+    "name": "Audio deluxe",
+    "shop": "hifi",
+    "addr:street": "Kungu iela",
+    "addr:housenumber": "25",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+371 29 444 168"
+   }
+  },
+  {
+   "id": "node/5918082450",
+   "lat": 56.954952,
+   "lon": 24.106017,
+   "kind": "amenity/clinic",
+   "name": "Auglības klīnika \"MAMA Rīga\"",
+   "tags": {
+    "name": "Auglības klīnika \"MAMA Rīga\"",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Vingrotāju iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12064646852",
+   "lat": 56.950665,
+   "lon": 24.10728,
+   "kind": "shop/houseware",
+   "name": "Augusts studio",
+   "tags": {
+    "name": "Augusts studio",
+    "shop": "houseware",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-Fr 12:00-19:00; Sa 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/4344769021",
+   "lat": 56.946731,
+   "lon": 24.113797,
+   "kind": "amenity/pub",
+   "name": "Aussie Pub",
+   "tags": {
+    "name": "Aussie Pub",
+    "amenity": "pub",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "43",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-03:00",
+    "phone": "+371 67 223 406",
+    "website": "https://www.aussiepubriga.com/"
+   }
+  },
+  {
+   "id": "node/14374648402",
+   "lat": 56.954667,
+   "lon": 24.110108,
+   "kind": "amenity/driving_school",
+   "name": "Autoskola Einšteins Rīga",
+   "tags": {
+    "name": "Autoskola Einšteins Rīga",
+    "amenity": "driving_school",
+    "addr:street": "Kalpaka bulvāris",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "way/135805292",
+   "lat": 56.945476,
+   "lon": 24.111895,
+   "kind": "tourism/hotel",
+   "name": "Avalon",
+   "tags": {
+    "name": "Avalon",
+    "tourism": "hotel",
+    "phone": "+371 67169999",
+    "website": "https://hotelavalon.eu/"
+   }
+  },
+  {
+   "id": "node/1676040585",
+   "lat": 56.95534,
+   "lon": 24.101071,
+   "kind": "amenity/restaurant",
+   "name": "Ave Luna",
+   "tags": {
+    "name": "Ave Luna",
+    "amenity": "restaurant",
+    "addr:street": "Citadeles iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1446594021",
+   "lat": 56.955077,
+   "lon": 24.10113,
+   "kind": "amenity/arts_centre",
+   "name": "Ave Sol",
+   "tags": {
+    "name": "Ave Sol",
+    "amenity": "arts_centre",
+    "addr:street": "Citadeles iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1190742817",
+   "lat": 56.954226,
+   "lon": 24.109291,
+   "kind": "office/diplomatic",
+   "name": "Azerbaidžānas vēstniecība",
+   "tags": {
+    "name": "Azerbaidžānas vēstniecība",
+    "office": "diplomatic",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 6714 28 92",
+    "website": "https://riga.mfa.gov.az"
+   }
+  },
+  {
+   "id": "node/452610878",
+   "lat": 56.949259,
+   "lon": 24.10371,
+   "kind": "amenity/restaurant",
+   "name": "B Bārs Restorāns",
+   "tags": {
+    "name": "B Bārs Restorāns",
+    "amenity": "restaurant",
+    "addr:street": "Doma laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 67228842",
+    "website": "https://bbars.lv/"
+   }
+  },
+  {
+   "id": "node/11978330243",
+   "lat": 56.956823,
+   "lon": 24.115927,
+   "kind": "amenity/restaurant",
+   "name": "BABO",
+   "tags": {
+    "name": "BABO",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "42",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "phone": "+371 26126266",
+    "website": "https://www.instagram.com/babo.riga/"
+   }
+  },
+  {
+   "id": "node/4758354382",
+   "lat": 56.951155,
+   "lon": 24.106248,
+   "kind": "amenity/restaurant",
+   "name": "Bad Burrito",
+   "tags": {
+    "name": "Bad Burrito",
+    "amenity": "restaurant",
+    "addr:street": "Aldaru iela",
+    "addr:housenumber": "11 k-6",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "11:00-22:00"
+   }
+  },
+  {
+   "id": "node/12703551214",
+   "lat": 56.947471,
+   "lon": 24.12261,
+   "kind": "shop/bag",
+   "name": "Bag city",
+   "tags": {
+    "name": "Bag city",
+    "shop": "bag",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14370836402",
+   "lat": 56.957281,
+   "lon": 24.11325,
+   "kind": "shop/party",
+   "name": "Balonu Pasaule",
+   "tags": {
+    "name": "Balonu Pasaule",
+    "shop": "party",
+    "addr:street": "Jeruzalemes iela",
+    "addr:housenumber": "2/4",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14407620058",
+   "lat": 56.94832,
+   "lon": 24.108835,
+   "kind": "amenity/restaurant",
+   "name": "Baltā Kaza",
+   "tags": {
+    "name": "Baltā Kaza",
+    "amenity": "restaurant",
+    "addr:street": "Skārņu iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 11:00-23:00; Fr-Su 10:00-23:00"
+   }
+  },
+  {
+   "id": "node/4263224262",
+   "lat": 56.948323,
+   "lon": 24.119551,
+   "kind": "tourism/hostel",
+   "name": "Baltic City Hostel",
+   "tags": {
+    "name": "Baltic City Hostel",
+    "tourism": "hostel",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12703495931",
+   "lat": 56.947011,
+   "lon": 24.121503,
+   "kind": "shop/computer",
+   "name": "Baltic data",
+   "tags": {
+    "name": "Baltic data",
+    "shop": "computer",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/7058679441",
+   "lat": 56.947338,
+   "lon": 24.107588,
+   "kind": "shop/gift",
+   "name": "Baltic gifts",
+   "tags": {
+    "name": "Baltic gifts",
+    "shop": "gift",
+    "addr:street": "Kungu iela",
+    "addr:housenumber": "7/9",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/6617344396",
+   "lat": 56.946952,
+   "lon": 24.109998,
+   "kind": "amenity/bank",
+   "name": "Baltic international bank",
+   "tags": {
+    "name": "Baltic international bank",
+    "amenity": "bank",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/6011703187",
+   "lat": 56.948665,
+   "lon": 24.123168,
+   "kind": "shop/travel_agency",
+   "name": "Baltic Top Tour",
+   "tags": {
+    "name": "Baltic Top Tour",
+    "shop": "travel_agency",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "91/93",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+371 25888677",
+    "website": "https://www.toptour.lv/"
+   }
+  },
+  {
+   "id": "node/11146478805",
+   "lat": 56.947697,
+   "lon": 24.111542,
+   "kind": "shop/watches",
+   "name": "Balticwatches",
+   "tags": {
+    "name": "Balticwatches",
+    "shop": "watches",
+    "addr:street": "Jāņa iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 11:00-18:00",
+    "website": "https://balticwatches.com/ru/watches"
+   }
+  },
+  {
+   "id": "node/4429266787",
+   "lat": 56.947174,
+   "lon": 24.108438,
+   "kind": "shop/jewelry",
+   "name": "Baltu rotas",
+   "tags": {
+    "name": "Baltu rotas",
+    "shop": "jewelry",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 10:00-19:00; May-Aug Su 10:00-17:00",
+    "phone": "+371 67220270",
+    "website": "https://balturotas.lv/"
+   }
+  },
+  {
+   "id": "node/12703551211",
+   "lat": 56.947535,
+   "lon": 24.121064,
+   "kind": "shop/jewelry",
+   "name": "Baltzelts",
+   "tags": {
+    "name": "Baltzelts",
+    "shop": "jewelry",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/3606870257",
+   "lat": 56.951623,
+   "lon": 24.106192,
+   "kind": "amenity/bar",
+   "name": "Balzambārs",
+   "tags": {
+    "name": "Balzambārs",
+    "amenity": "bar",
+    "addr:street": "Torņa iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Sa 12:00-02:00; Mo-Th 11:00-23:00; Fr 11:00-02:00",
+    "website": "https://www.bbars.lv/"
+   }
+  },
+  {
+   "id": "node/5646244287",
+   "lat": 56.949726,
+   "lon": 24.126027,
+   "kind": "amenity/restaurant",
+   "name": "Banana Leaf",
+   "tags": {
+    "name": "Banana Leaf",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "113A",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-We,Su 12:00-23:00; Th-Sa 12:00-24:00",
+    "phone": "+371-28909000",
+    "website": "https://www.facebook.com/Banana-Leaf-2049010615380873/"
+   }
+  },
+  {
+   "id": "node/12073274432",
+   "lat": 56.952363,
+   "lon": 24.120258,
+   "kind": "shop/hifi",
+   "name": "Bang & Olufsen",
+   "tags": {
+    "name": "Bang & Olufsen",
+    "shop": "hifi",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "69",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su off",
+    "contact:phone": "+371 29 600 300"
+   }
+  },
+  {
+   "id": "node/4429374335",
+   "lat": 56.948098,
+   "lon": 24.111237,
+   "kind": "shop/clothes",
+   "name": "BangBang Shop & Coffee",
+   "tags": {
+    "name": "BangBang Shop & Coffee",
+    "shop": "clothes",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "18/20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+371 67223687",
+    "website": "http://www.bangbangshop.lv"
+   }
+  },
+  {
+   "id": "node/10961455650",
+   "lat": 56.948836,
+   "lon": 24.11915,
+   "kind": "shop/pawnbroker",
+   "name": "Banknote",
+   "tags": {
+    "name": "Banknote",
+    "shop": "pawnbroker",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "08:00-20:00"
+   }
+  },
+  {
+   "id": "node/1748229195",
+   "lat": 56.948681,
+   "lon": 24.125174,
+   "kind": "shop/pawnbroker",
+   "name": "Banknote",
+   "tags": {
+    "name": "Banknote",
+    "shop": "pawnbroker",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "119",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 10:00-19:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13279261742",
+   "lat": 56.947715,
+   "lon": 24.122823,
+   "kind": "amenity/fast_food",
+   "name": "Bao Burger & Poke Bowl",
+   "tags": {
+    "name": "Bao Burger & Poke Bowl",
+    "amenity": "fast_food",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:30"
+   }
+  },
+  {
+   "id": "node/13279261743",
+   "lat": 56.947913,
+   "lon": 24.111867,
+   "kind": "amenity/fast_food",
+   "name": "Bao Burger & Poke Bowl",
+   "tags": {
+    "name": "Bao Burger & Poke Bowl",
+    "amenity": "fast_food",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-We 10:00-21:00; Th-Sa 10:00-23:00; Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/4805301033",
+   "lat": 56.948763,
+   "lon": 24.105859,
+   "kind": "shop/hairdresser",
+   "name": "Barbershop tattoo",
+   "tags": {
+    "name": "Barbershop tattoo",
+    "shop": "hairdresser",
+    "addr:street": "Jauniela",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/9722237068",
+   "lat": 56.957293,
+   "lon": 24.105054,
+   "kind": "tourism/artwork",
+   "name": "Bārenīte",
+   "tags": {
+    "name": "Bārenīte",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9795753217",
+   "lat": 56.950514,
+   "lon": 24.107635,
+   "kind": "amenity/restaurant",
+   "name": "Barents",
+   "tags": {
+    "name": "Barents",
+    "amenity": "restaurant",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-Sa 18:00-23:00"
+   }
+  },
+  {
+   "id": "node/7653472863",
+   "lat": 56.949006,
+   "lon": 24.10733,
+   "kind": "amenity/restaurant",
+   "name": "Barn.fries",
+   "tags": {
+    "name": "Barn.fries",
+    "amenity": "restaurant",
+    "addr:street": "Šķūņu iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4307295131",
+   "lat": 56.94488,
+   "lon": 24.114714,
+   "kind": "amenity/bar",
+   "name": "Bārs",
+   "tags": {
+    "name": "Bārs",
+    "amenity": "bar",
+    "addr:street": "Prāgas iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "08:00-22:00"
+   }
+  },
+  {
+   "id": "way/1419373599",
+   "lat": 56.951616,
+   "lon": 24.110559,
+   "kind": "leisure/park",
+   "name": "Bastejkalna parks",
+   "tags": {
+    "name": "Bastejkalna parks",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2405450455",
+   "lat": 56.951862,
+   "lon": 24.111793,
+   "kind": "amenity/ferry_terminal",
+   "name": "Bastejkalns",
+   "tags": {
+    "name": "Bastejkalns",
+    "amenity": "ferry_terminal",
+    "website": "https://www.kmk.lv/"
+   }
+  },
+  {
+   "id": "node/8925099781",
+   "lat": 56.952074,
+   "lon": 24.109415,
+   "kind": "amenity/cafe",
+   "name": "Bastejs",
+   "tags": {
+    "name": "Bastejs",
+    "amenity": "cafe",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:30-19:00; Sa,Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/1041843646",
+   "lat": 56.958064,
+   "lon": 24.108953,
+   "kind": "shop/beauty",
+   "name": "Bastet",
+   "tags": {
+    "name": "Bastet",
+    "shop": "beauty",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+371 22 666 620"
+   }
+  },
+  {
+   "id": "node/13556723107",
+   "lat": 56.950646,
+   "lon": 24.109479,
+   "kind": "office/advertising_agency",
+   "name": "Bauer Media Group",
+   "tags": {
+    "name": "Bauer Media Group",
+    "office": "advertising_agency",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "website": "https://www.bauermediaoutdoor.lv"
+   }
+  },
+  {
+   "id": "node/4396683583",
+   "lat": 56.953282,
+   "lon": 24.119487,
+   "kind": "shop/art",
+   "name": "bazar't",
+   "tags": {
+    "name": "bazar't",
+    "shop": "art",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "63",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 12:00-19:00",
+    "website": "https://bazart.lv/"
+   }
+  },
+  {
+   "id": "node/13602054507",
+   "lat": 56.949545,
+   "lon": 24.122554,
+   "kind": "shop/art",
+   "name": "Bazar't",
+   "tags": {
+    "name": "Bazar't",
+    "shop": "art",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 12:00-19:00",
+    "phone": "+371 25548307",
+    "website": "https://bazart.lv/lv"
+   }
+  },
+  {
+   "id": "node/9008712348",
+   "lat": 56.951775,
+   "lon": 24.115706,
+   "kind": "office/advertising_agency",
+   "name": "BDF",
+   "tags": {
+    "name": "BDF",
+    "office": "advertising_agency",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "contact:website": "https://bdf.lv/"
+   }
+  },
+  {
+   "id": "node/12703495910",
+   "lat": 56.947331,
+   "lon": 24.122563,
+   "kind": "shop/tailor",
+   "name": "Beātes darbnīca",
+   "tags": {
+    "name": "Beātes darbnīca",
+    "shop": "tailor",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/12011797919",
+   "lat": 56.9491,
+   "lon": 24.124667,
+   "kind": "shop/cosmetics",
+   "name": "Beauty Point",
+   "tags": {
+    "name": "Beauty Point",
+    "shop": "cosmetics",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "102",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4657876593",
+   "lat": 56.950199,
+   "lon": 24.124656,
+   "kind": "shop/cosmetics",
+   "name": "Beautyfor",
+   "tags": {
+    "name": "Beautyfor",
+    "shop": "cosmetics",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/7934956154",
+   "lat": 56.942821,
+   "lon": 24.089123,
+   "kind": "amenity/kindergarten",
+   "name": "BeBe.lv",
+   "tags": {
+    "name": "BeBe.lv",
+    "amenity": "kindergarten",
+    "addr:street": "Trijādības iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga",
+    "website": "https://bebe.lv/service/trijadibas/"
+   }
+  },
+  {
+   "id": "node/5273793921",
+   "lat": 56.949748,
+   "lon": 24.110512,
+   "kind": "amenity/bar",
+   "name": "Beer House",
+   "tags": {
+    "name": "Beer House",
+    "amenity": "bar",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 12:00-02:00"
+   }
+  },
+  {
+   "id": "node/12073274431",
+   "lat": 56.951789,
+   "lon": 24.120678,
+   "kind": "shop/massage",
+   "name": "Beer SPA",
+   "tags": {
+    "name": "Beer SPA",
+    "shop": "massage",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "75",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 11:00-20:00; Su off",
+    "contact:website": "https://www.elizabetesspa.lv"
+   }
+  },
+  {
+   "id": "node/3304009880",
+   "lat": 56.947459,
+   "lon": 24.121126,
+   "kind": "shop/bakery",
+   "name": "Beķereja Bazaar",
+   "tags": {
+    "name": "Beķereja Bazaar",
+    "shop": "bakery",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-21:00; Su 10:00-21:00",
+    "phone": "29489450",
+    "website": "https://bazaarbakery.com/"
+   }
+  },
+  {
+   "id": "node/11816674069",
+   "lat": 56.953616,
+   "lon": 24.121322,
+   "kind": "amenity/restaurant",
+   "name": "Bella Napoli",
+   "tags": {
+    "name": "Bella Napoli",
+    "amenity": "restaurant",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "website": "https://www.bellanapoli.lv"
+   }
+  },
+  {
+   "id": "node/1825364328",
+   "lat": 56.950109,
+   "lon": 24.109637,
+   "kind": "shop/variety_store",
+   "name": "Bella Rosa",
+   "tags": {
+    "name": "Bella Rosa",
+    "shop": "variety_store",
+    "addr:street": "Mazā Smilšu iela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11178717369",
+   "lat": 56.945876,
+   "lon": 24.106558,
+   "kind": "shop/furniture",
+   "name": "Bellus softroom",
+   "tags": {
+    "name": "Bellus softroom",
+    "shop": "furniture",
+    "addr:street": "11. novembra krastmala",
+    "addr:housenumber": "29",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1153453531",
+   "lat": 56.954525,
+   "lon": 24.118547,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Brīvības iela",
+    "addr:housenumber": "40",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-16:00",
+    "contact:phone": "+371 67 289 761",
+    "contact:website": "https://benu.lv/"
+   }
+  },
+  {
+   "id": "node/1472265839",
+   "lat": 56.95058,
+   "lon": 24.125594,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-17:00",
+    "contact:phone": "+371 67 282 539",
+    "contact:website": "https://benu.lv/"
+   }
+  },
+  {
+   "id": "node/1835377987",
+   "lat": 56.948197,
+   "lon": 24.112322,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 10:00-21:00",
+    "contact:phone": "+371 67 018 059",
+    "contact:website": "https://benu.lv/"
+   }
+  },
+  {
+   "id": "node/2900997406",
+   "lat": 56.941903,
+   "lon": 24.094798,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Uzvaras bulvāris",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-20:00;Sa 09:00-17:00",
+    "contact:phone": "+371 67 371 214",
+    "contact:website": "https://benu.lv/"
+   }
+  },
+  {
+   "id": "node/510780930",
+   "lat": 56.946335,
+   "lon": 24.10606,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Grēcinieku iela",
+    "addr:housenumber": "34",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo,We 09:00-16:00; Fr 09:00-15:00",
+    "contact:phone": "+37167212334",
+    "contact:website": "https://benu.lv/"
+   }
+  },
+  {
+   "id": "node/7546142863",
+   "lat": 56.950917,
+   "lon": 24.110534,
+   "kind": "office/government",
+   "name": "BEREC",
+   "tags": {
+    "name": "BEREC",
+    "office": "government",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 60007600",
+    "website": "https://berec.europa.eu"
+   }
+  },
+  {
+   "id": "way/206689189",
+   "lat": 56.950374,
+   "lon": 24.122826,
+   "kind": "amenity/marketplace",
+   "name": "Berga bazārs",
+   "tags": {
+    "name": "Berga bazārs",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/12809540519",
+   "lat": 56.949967,
+   "lon": 24.121746,
+   "kind": "shop/clothes",
+   "name": "Bergs",
+   "tags": {
+    "name": "Bergs",
+    "shop": "clothes",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00",
+    "website": "https://www.bergs.lv/"
+   }
+  },
+  {
+   "id": "node/1926571907",
+   "lat": 56.950373,
+   "lon": 24.122391,
+   "kind": "tourism/hotel",
+   "name": "Bergs",
+   "tags": {
+    "name": "Bergs",
+    "tourism": "hotel",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "83/85",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11581926138",
+   "lat": 56.955527,
+   "lon": 24.099887,
+   "kind": "shop/toys",
+   "name": "berniem.eu",
+   "tags": {
+    "name": "berniem.eu",
+    "shop": "toys",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 12:00-16:00",
+    "phone": "+37124337730",
+    "website": "http://berniem.eu"
+   }
+  },
+  {
+   "id": "node/4819764843",
+   "lat": 56.950229,
+   "lon": 24.109575,
+   "kind": "office/financial",
+   "name": "Berzins Investment LTD",
+   "tags": {
+    "name": "Berzins Investment LTD",
+    "office": "financial",
+    "addr:street": "Mazā Smilšu iela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4424973084",
+   "lat": 56.951964,
+   "lon": 24.116895,
+   "kind": "amenity/restaurant",
+   "name": "Bibliotēka №1 Restorāns",
+   "tags": {
+    "name": "Bibliotēka №1 Restorāns",
+    "amenity": "restaurant",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 12:00-24:00; Su 11:00-16:00,17:00-24:00",
+    "phone": "+371 20225000",
+    "website": "https://www.restoransbiblioteka.lv/"
+   }
+  },
+  {
+   "id": "node/14370836405",
+   "lat": 56.957204,
+   "lon": 24.113483,
+   "kind": "office/yes",
+   "name": "Biedrība \"Ascendum\" (Satori)",
+   "tags": {
+    "name": "Biedrība \"Ascendum\" (Satori)",
+    "office": "yes",
+    "addr:street": "Jeruzalemes iela",
+    "addr:housenumber": "2/4",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4982396422",
+   "lat": 56.947142,
+   "lon": 24.112125,
+   "kind": "amenity/cafe",
+   "name": "Big Bad Bagels",
+   "tags": {
+    "name": "Big Bad Bagels",
+    "amenity": "cafe",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 08:00-18:00; Fr-Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/4307295129",
+   "lat": 56.944904,
+   "lon": 24.114356,
+   "kind": "shop/cosmetics",
+   "name": "Biofresh",
+   "tags": {
+    "name": "Biofresh",
+    "shop": "cosmetics",
+    "addr:street": "Prāgas iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12090207302",
+   "lat": 56.95472,
+   "lon": 24.121223,
+   "kind": "amenity/cafe",
+   "name": "Bistro balts",
+   "tags": {
+    "name": "Bistro balts",
+    "amenity": "cafe",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "67",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12484733191",
+   "lat": 56.951937,
+   "lon": 24.122369,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Balts",
+   "tags": {
+    "name": "Bistro Balts",
+    "amenity": "fast_food",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 11:00-19:00; Su closed"
+   }
+  },
+  {
+   "id": "node/3424505858",
+   "lat": 56.94729,
+   "lon": 24.121378,
+   "kind": "shop/mobile_phone",
+   "name": "Bite",
+   "tags": {
+    "name": "Bite",
+    "shop": "mobile_phone",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+37125545427"
+   }
+  },
+  {
+   "id": "way/1565575821",
+   "lat": 56.947088,
+   "lon": 24.119174,
+   "kind": "shop/mobile_phone",
+   "name": "Bite",
+   "tags": {
+    "name": "Bite",
+    "shop": "mobile_phone",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+371 25 545 827"
+   }
+  },
+  {
+   "id": "node/14002333284",
+   "lat": 56.949291,
+   "lon": 24.101946,
+   "kind": "amenity/restaurant",
+   "name": "Bite Me",
+   "tags": {
+    "name": "Bite Me",
+    "amenity": "restaurant",
+    "addr:street": "11. novembra krastmala",
+    "addr:housenumber": "9",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-We 11:00-20:00; Th-Sa 11:00-22:00; Su 11:00-20:00",
+    "phone": "61112100",
+    "website": "https://www.instagram.com/biteme.riga/"
+   }
+  },
+  {
+   "id": "node/771460554",
+   "lat": 56.949125,
+   "lon": 24.102094,
+   "kind": "amenity/restaurant",
+   "name": "Black Buffalo",
+   "tags": {
+    "name": "Black Buffalo",
+    "amenity": "restaurant",
+    "addr:street": "Miesnieku iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-Fr 15:00-23:00; Sa 12:00-22:00; Su 12:00-21:00",
+    "website": "https://www.blackbuffalo.lv/home/"
+   }
+  },
+  {
+   "id": "node/9890485312",
+   "lat": 56.949671,
+   "lon": 24.111239,
+   "kind": "shop/gift",
+   "name": "Black Cat Gift Shop",
+   "tags": {
+    "name": "Black Cat Gift Shop",
+    "shop": "gift",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "26",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "way/45548901",
+   "lat": 56.948641,
+   "lon": 24.108977,
+   "kind": "amenity/bar",
+   "name": "Black Magic",
+   "tags": {
+    "name": "Black Magic",
+    "amenity": "bar",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:30-22:00",
+    "phone": "+371 67 222 877",
+    "website": "https://www.blackmagic.lv/"
+   }
+  },
+  {
+   "id": "node/13722711897",
+   "lat": 56.948702,
+   "lon": 24.125322,
+   "kind": "shop/hairdresser",
+   "name": "Blade & Craft",
+   "tags": {
+    "name": "Blade & Craft",
+    "shop": "hairdresser",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "119",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/1870939179",
+   "lat": 56.949043,
+   "lon": 24.10675,
+   "kind": "tourism/hostel",
+   "name": "Blue Bird Hostel",
+   "tags": {
+    "name": "Blue Bird Hostel",
+    "tourism": "hostel",
+    "addr:street": "Tirgoņu iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+37126303075",
+    "website": "https://bluebird.lv/en/hostel/"
+   }
+  },
+  {
+   "id": "node/1937653121",
+   "lat": 56.956019,
+   "lon": 24.109367,
+   "kind": "amenity/bar",
+   "name": "Blues House",
+   "tags": {
+    "name": "Blues House",
+    "amenity": "bar",
+    "addr:street": "Jura Alunāna iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "We-Th 17:00-24:00; Fr-Sa 17:00-26:00",
+    "phone": "24553797",
+    "website": "https://www.facebook.com/BluesHouseRiga/"
+   }
+  },
+  {
+   "id": "node/4813944113",
+   "lat": 56.950187,
+   "lon": 24.105524,
+   "kind": "office/financial",
+   "name": "BluOr Bank",
+   "tags": {
+    "name": "BluOr Bank",
+    "office": "financial",
+    "addr:street": "Jēkaba iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "way/168955855",
+   "lat": 56.950529,
+   "lon": 24.106131,
+   "kind": "amenity/bank",
+   "name": "BluOr Banka",
+   "tags": {
+    "name": "BluOr Banka",
+    "amenity": "bank",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Sa,Su,PH off"
+   }
+  },
+  {
+   "id": "node/13556812755",
+   "lat": 56.953167,
+   "lon": 24.119642,
+   "kind": "shop/clothes",
+   "name": "BOGGI Milano",
+   "tags": {
+    "name": "BOGGI Milano",
+    "shop": "clothes",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "63",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:30-19:30; Sa 11:00-18:00; Su 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/4678873090",
+   "lat": 56.95009,
+   "lon": 24.122464,
+   "kind": "shop/clothes",
+   "name": "Bogner",
+   "tags": {
+    "name": "Bogner",
+    "shop": "clothes",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "85A",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12244529601",
+   "lat": 56.950828,
+   "lon": 24.12104,
+   "kind": "shop/shoes",
+   "name": "Bon bon",
+   "tags": {
+    "name": "Bon bon",
+    "shop": "shoes",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/583577535",
+   "lat": 56.946614,
+   "lon": 24.110381,
+   "kind": "amenity/pub",
+   "name": "Bon-Vivant",
+   "tags": {
+    "name": "Bon-Vivant",
+    "amenity": "pub",
+    "addr:street": "Mārstaļu iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Su-Th 12:00-23:00, Fr,Sa 12:00-01:00",
+    "phone": "67226585",
+    "website": "https://www.bonvivant.lv/"
+   }
+  },
+  {
+   "id": "node/11581926137",
+   "lat": 56.955587,
+   "lon": 24.099507,
+   "kind": "shop/hairdresser",
+   "name": "Bordo",
+   "tags": {
+    "name": "Bordo",
+    "shop": "hairdresser",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "phone": "+371 22819316"
+   }
+  },
+  {
+   "id": "node/13622889654",
+   "lat": 56.951459,
+   "lon": 24.122047,
+   "kind": "shop/games",
+   "name": "Brain Games",
+   "tags": {
+    "name": "Brain Games",
+    "shop": "games",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/5104205340",
+   "lat": 56.952649,
+   "lon": 24.122318,
+   "kind": "shop/clothes",
+   "name": "Brand.Evi",
+   "tags": {
+    "name": "Brand.Evi",
+    "shop": "clothes",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "87",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 12:00-20:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/13500883822",
+   "lat": 56.947562,
+   "lon": 24.122097,
+   "kind": "shop/perfumery",
+   "name": "Brandberry.eu",
+   "tags": {
+    "name": "Brandberry.eu",
+    "shop": "perfumery",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/2506501899",
+   "lat": 56.947724,
+   "lon": 24.109766,
+   "kind": "tourism/artwork",
+   "name": "Brēmenes muzikanti",
+   "tags": {
+    "name": "Brēmenes muzikanti",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/886748934",
+   "lat": 56.947806,
+   "lon": 24.110027,
+   "kind": "amenity/restaurant",
+   "name": "Brēmenes Muzikanti Krogs",
+   "tags": {
+    "name": "Brēmenes Muzikanti Krogs",
+    "amenity": "restaurant",
+    "addr:street": "Skārņu iela",
+    "addr:housenumber": "22",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "11:30-23",
+    "phone": "+37125538391"
+   }
+  },
+  {
+   "id": "node/12835806508",
+   "lat": 56.951993,
+   "lon": 24.123154,
+   "kind": "shop/hairdresser",
+   "name": "Brigita",
+   "tags": {
+    "name": "Brigita",
+    "shop": "hairdresser",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "28A",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo,Su closed; Tu-Fr 08:00-20:00; Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/12973918667",
+   "lat": 56.949378,
+   "lon": 24.112073,
+   "kind": "shop/beauty",
+   "name": "Brilliant",
+   "tags": {
+    "name": "Brilliant",
+    "shop": "beauty",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "22",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/10764701555",
+   "lat": 56.950648,
+   "lon": 24.112419,
+   "kind": "tourism/information",
+   "name": "Brīvības piemineklis",
+   "tags": {
+    "name": "Brīvības piemineklis",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/9019907980",
+   "lat": 56.950283,
+   "lon": 24.125822,
+   "kind": "shop/hairdresser",
+   "name": "Bros and Blades",
+   "tags": {
+    "name": "Bros and Blades",
+    "shop": "hairdresser",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:00-16:00",
+    "phone": "+371 2002 5838"
+   }
+  },
+  {
+   "id": "way/130003538",
+   "lat": 56.949743,
+   "lon": 24.109876,
+   "kind": "amenity/restaurant",
+   "name": "Brucciato",
+   "tags": {
+    "name": "Brucciato",
+    "amenity": "restaurant",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "11B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "We-Th 12:00-23:00, Fr-Sa 12:00-0:00, Su 12:00-21:00",
+    "phone": "+37127001434",
+    "website": "https://brucciato.lv"
+   }
+  },
+  {
+   "id": "node/12337618326",
+   "lat": 56.953947,
+   "lon": 24.121976,
+   "kind": "shop/optician",
+   "name": "Bruno",
+   "tags": {
+    "name": "Bruno",
+    "shop": "optician",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "16/18",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su closed"
+   }
+  },
+  {
+   "id": "node/11154674344",
+   "lat": 56.950753,
+   "lon": 24.120643,
+   "kind": "amenity/cafe",
+   "name": "Bubble Tea Riga",
+   "tags": {
+    "name": "Bubble Tea Riga",
+    "amenity": "cafe",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/12578193802",
+   "lat": 56.94895,
+   "lon": 24.110618,
+   "kind": "shop/e-cigarette",
+   "name": "Bud",
+   "tags": {
+    "name": "Bud",
+    "shop": "e-cigarette",
+    "addr:street": "Riharda Vāgnera iela",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 13:00-21:00",
+    "phone": "+371 26738419",
+    "website": "https://budstore.lv/"
+   }
+  },
+  {
+   "id": "node/14095943391",
+   "lat": 56.948513,
+   "lon": 24.112061,
+   "kind": "amenity/restaurant",
+   "name": "Bukhara",
+   "tags": {
+    "name": "Bukhara",
+    "amenity": "restaurant",
+    "addr:street": "Riharda Vāgnera iela",
+    "addr:housenumber": "16",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Su-Th 12:00-22:00, Fr,Sa 12:00-02:00"
+   }
+  },
+  {
+   "id": "node/4832453399",
+   "lat": 56.950916,
+   "lon": 24.125686,
+   "kind": "shop/clothes",
+   "name": "Burda",
+   "tags": {
+    "name": "Burda",
+    "shop": "clothes",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/6617343796",
+   "lat": 56.949103,
+   "lon": 24.106477,
+   "kind": "amenity/restaurant",
+   "name": "Burger Corner",
+   "tags": {
+    "name": "Burger Corner",
+    "amenity": "restaurant",
+    "addr:street": "Tirgoņu iela",
+    "addr:housenumber": "5/7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 65975217",
+    "website": "https://www.facebook.com/BurgerCornerRiga/"
+   }
+  },
+  {
+   "id": "node/11663652996",
+   "lat": 56.948436,
+   "lon": 24.120261,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/8989450701",
+   "lat": 56.947441,
+   "lon": 24.112909,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Su-We 11:00-24:00, Th 11:00-02:00, Fr,Sa 11:00-05:00"
+   }
+  },
+  {
+   "id": "node/10960213243",
+   "lat": 56.947899,
+   "lon": 24.112017,
+   "kind": "amenity/food_court",
+   "name": "Burzma",
+   "tags": {
+    "name": "Burzma",
+    "amenity": "food_court",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-We 10:00-21:00; Th-Sa 10:00-23:00; Su 10:00-21:00",
+    "website": "https://burzma.lv"
+   }
+  },
+  {
+   "id": "node/10287370695",
+   "lat": 56.951063,
+   "lon": 24.123118,
+   "kind": "amenity/restaurant",
+   "name": "Buržujs",
+   "tags": {
+    "name": "Buržujs",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "84",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu-Fr 12:00-22:00; Su 10:00-18:00",
+    "phone": "+37129343355",
+    "website": "https://burzujs.lv"
+   }
+  },
+  {
+   "id": "node/1153453413",
+   "lat": 56.954958,
+   "lon": 24.118691,
+   "kind": "shop/computer",
+   "name": "C&C",
+   "tags": {
+    "name": "C&C",
+    "shop": "computer",
+    "addr:street": "Brīvības iela",
+    "addr:housenumber": "31",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/12128310901",
+   "lat": 56.948014,
+   "lon": 24.114061,
+   "kind": "amenity/cafe",
+   "name": "Cadets de Gascogne",
+   "tags": {
+    "name": "Cadets de Gascogne",
+    "amenity": "cafe",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "30",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "07:00-22:00"
+   }
+  },
+  {
+   "id": "node/1810155162",
+   "lat": 56.95177,
+   "lon": 24.109151,
+   "kind": "amenity/cafe",
+   "name": "Cadets de Gascogne",
+   "tags": {
+    "name": "Cadets de Gascogne",
+    "amenity": "cafe",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+371 26 192 741",
+    "website": "https://cadets.lv/"
+   }
+  },
+  {
+   "id": "node/12038043877",
+   "lat": 56.9477,
+   "lon": 24.121742,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "website": "https://caffeine.lv/"
+   }
+  },
+  {
+   "id": "node/2571008568",
+   "lat": 56.952153,
+   "lon": 24.122805,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 08:30-21:00",
+    "phone": "+371 27 757 342",
+    "website": "https://caffeine.lv/"
+   }
+  },
+  {
+   "id": "node/445460383",
+   "lat": 56.949777,
+   "lon": 24.111494,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "28",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/4504777599",
+   "lat": 56.949891,
+   "lon": 24.118889,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-21:00",
+    "phone": "+371 27 757 343",
+    "website": "http://coffee-inn.lv/"
+   }
+  },
+  {
+   "id": "node/472352636",
+   "lat": 56.94881,
+   "lon": 24.113464,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "24",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 07:00-22:30; Sa 07:00-23:00; Su 07:00-22:00",
+    "website": "https://caffeine.lv/"
+   }
+  },
+  {
+   "id": "node/4816482224",
+   "lat": 56.956092,
+   "lon": 24.118067,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Baznīcas iela",
+    "addr:housenumber": "9/11",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-21:00; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/8262687199",
+   "lat": 56.947181,
+   "lon": 24.1128,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-22:00",
+    "website": "https://caffeine.lv/"
+   }
+  },
+  {
+   "id": "way/1565575825",
+   "lat": 56.946915,
+   "lon": 24.11993,
+   "kind": "amenity/cafe",
+   "name": "Caffeine",
+   "tags": {
+    "name": "Caffeine",
+    "amenity": "cafe",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 06:30-22:00; Sa 06:30-22:00; Su 07:30-21:30",
+    "website": "https://caffeine.lv/"
+   }
+  },
+  {
+   "id": "node/4832541294",
+   "lat": 56.951461,
+   "lon": 24.108488,
+   "kind": "amenity/cafe",
+   "name": "Calabria",
+   "tags": {
+    "name": "Calabria",
+    "amenity": "cafe",
+    "addr:street": "Torņa iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 11:00-21:00; Fr,Sa 11:00-23:00; Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/569925824",
+   "lat": 56.948808,
+   "lon": 24.109049,
+   "kind": "amenity/nightclub",
+   "name": "Call Me",
+   "tags": {
+    "name": "Call Me",
+    "amenity": "nightclub",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "17:00-05:00"
+   }
+  },
+  {
+   "id": "node/12703495923",
+   "lat": 56.947762,
+   "lon": 24.121403,
+   "kind": "shop/confectionery",
+   "name": "Candy pop",
+   "tags": {
+    "name": "Candy pop",
+    "shop": "confectionery",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/10963821940",
+   "lat": 56.946381,
+   "lon": 24.110111,
+   "kind": "amenity/restaurant",
+   "name": "Cappadocia",
+   "tags": {
+    "name": "Cappadocia",
+    "amenity": "restaurant",
+    "addr:street": "Mārstaļu iela",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14070797518",
+   "lat": 56.950067,
+   "lon": 24.102868,
+   "kind": "tourism/hotel",
+   "name": "Carillon Aparthotel",
+   "tags": {
+    "name": "Carillon Aparthotel",
+    "tourism": "hotel",
+    "addr:street": "Pils iela",
+    "addr:housenumber": "13",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12376375582",
+   "lat": 56.949502,
+   "lon": 24.10845,
+   "kind": "tourism/artwork",
+   "name": "Carnikavas muižas kapitelis",
+   "tags": {
+    "name": "Carnikavas muižas kapitelis",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1810155173",
+   "lat": 56.951433,
+   "lon": 24.109049,
+   "kind": "amenity/bar",
+   "name": "Cartel Bar",
+   "tags": {
+    "name": "Cartel Bar",
+    "amenity": "bar",
+    "addr:street": "Torņa iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/9993603505",
+   "lat": 56.948052,
+   "lon": 24.111469,
+   "kind": "amenity/restaurant",
+   "name": "Casa Argentina",
+   "tags": {
+    "name": "Casa Argentina",
+    "amenity": "restaurant",
+    "addr:street": "Teātra iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 15:00-23:00, Fr-Su 12:00-23:00",
+    "phone": "+371 26 648 683"
+   }
+  },
+  {
+   "id": "node/5046791112",
+   "lat": 56.948782,
+   "lon": 24.108639,
+   "kind": "amenity/restaurant",
+   "name": "CASA DELLA PASTA",
+   "tags": {
+    "name": "CASA DELLA PASTA",
+    "amenity": "restaurant",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/494381226",
+   "lat": 56.957539,
+   "lon": 24.111271,
+   "kind": "amenity/restaurant",
+   "name": "Casa Nostra",
+   "tags": {
+    "name": "Casa Nostra",
+    "amenity": "restaurant",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "10B",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Su-Th 12:00-22:00; Fr,Sa 12:00-23:00",
+    "phone": "+37166956609",
+    "website": "https://www.casanostrariga.com"
+   }
+  },
+  {
+   "id": "node/3065050656",
+   "lat": 56.951085,
+   "lon": 24.115145,
+   "kind": "leisure/indoor_play",
+   "name": "Catch Pixel",
+   "tags": {
+    "name": "Catch Pixel",
+    "leisure": "indoor_play",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "website": "https://catch-pixel.com/lv/sakums/"
+   }
+  },
+  {
+   "id": "node/687049854",
+   "lat": 56.956274,
+   "lon": 24.112659,
+   "kind": "amenity/cafe",
+   "name": "CC A F.",
+   "tags": {
+    "name": "CC A F.",
+    "amenity": "cafe",
+    "addr:street": "Krišjāņa Valdemāra iela",
+    "addr:housenumber": "17A",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "website": "https://www.ccafconceptcacao.com/"
+   }
+  },
+  {
+   "id": "node/12703569537",
+   "lat": 56.946949,
+   "lon": 24.121459,
+   "kind": "shop/shoes",
+   "name": "CCC",
+   "tags": {
+    "name": "CCC",
+    "shop": "shoes",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+371 28309651",
+    "website": "https://ccc.eu/lv"
+   }
+  },
+  {
+   "id": "node/5223196022",
+   "lat": 56.951194,
+   "lon": 24.12291,
+   "kind": "amenity/bar",
+   "name": "Čē",
+   "tags": {
+    "name": "Čē",
+    "amenity": "bar",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "82",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 16:00-01:00; Fr-Sa 16:00-02:00; Su 16:00-24:00"
+   }
+  },
+  {
+   "id": "node/4821533189",
+   "lat": 56.957229,
+   "lon": 24.112471,
+   "kind": "shop/hairdresser",
+   "name": "Central Barber Shop",
+   "tags": {
+    "name": "Central Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "41/43",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Tu 10:00:00-20:00; We 10:00-18:00; Th-Fr 10:00:00-20:00; Sa 12:00-18:00",
+    "phone": "28 003 666",
+    "website": "https://centralbarbershop.lv/"
+   }
+  },
+  {
+   "id": "node/1309328014",
+   "lat": 56.947254,
+   "lon": 24.123306,
+   "kind": "tourism/hostel",
+   "name": "Central Park Hostel",
+   "tags": {
+    "name": "Central Park Hostel",
+    "tourism": "hostel",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "103",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+37167112911",
+    "website": "www.centralparkhostel.lv"
+   }
+  },
+  {
+   "id": "node/12811526177",
+   "lat": 56.950279,
+   "lon": 24.108534,
+   "kind": "office/government",
+   "name": "Centrālā finanšu un līgumu aģentūra",
+   "tags": {
+    "name": "Centrālā finanšu un līgumu aģentūra",
+    "office": "government",
+    "addr:street": "Meistaru iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:30-17:00"
+   }
+  },
+  {
+   "id": "node/13528320326",
+   "lat": 56.944998,
+   "lon": 24.121492,
+   "kind": "healthcare/laboratory",
+   "name": "Centrālā laboratōrija",
+   "tags": {
+    "name": "Centrālā laboratōrija",
+    "healthcare": "laboratory",
+    "addr:street": "Emīlijas Benjamiņas iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Tu,Th-Fr 08:00-16:00; We 08:00-18:30; Su off"
+   }
+  },
+  {
+   "id": "node/11169345855",
+   "lat": 56.950317,
+   "lon": 24.105949,
+   "kind": "office/government",
+   "name": "Centrālā vēlēšanu komiteja",
+   "tags": {
+    "name": "Centrālā vēlēšanu komiteja",
+    "office": "government",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "website": "https://www.cvk.lv/"
+   }
+  },
+  {
+   "id": "way/1030885743",
+   "lat": 56.945425,
+   "lon": 24.119488,
+   "kind": "amenity/bicycle_parking",
+   "name": "Centrālās stacijas velostāvvieta",
+   "tags": {
+    "name": "Centrālās stacijas velostāvvieta",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "way/92054399",
+   "lat": 56.943938,
+   "lon": 24.116656,
+   "kind": "amenity/marketplace",
+   "name": "Centrāltirgus",
+   "tags": {
+    "name": "Centrāltirgus",
+    "amenity": "marketplace",
+    "phone": "+371 67229985",
+    "website": "https://www.rct.lv/"
+   }
+  },
+  {
+   "id": "node/2315336613",
+   "lat": 56.943983,
+   "lon": 24.11723,
+   "kind": "amenity/cafe",
+   "name": "Cepelīns",
+   "tags": {
+    "name": "Cepelīns",
+    "amenity": "cafe",
+    "addr:street": "Nēģu iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11166982355",
+   "lat": 56.94875,
+   "lon": 24.118042,
+   "kind": "office/government",
+   "name": "CERT.lv",
+   "tags": {
+    "name": "CERT.lv",
+    "office": "government",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "29",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+37167085888",
+    "website": "https://cert.lv"
+   }
+  },
+  {
+   "id": "node/11673317589",
+   "lat": 56.954048,
+   "lon": 24.12157,
+   "kind": "shop/shoes",
+   "name": "Četras zoles",
+   "tags": {
+    "name": "Četras zoles",
+    "shop": "shoes",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "13",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/9847684362",
+   "lat": 56.946068,
+   "lon": 24.116429,
+   "kind": "amenity/restaurant",
+   "name": "Chat",
+   "tags": {
+    "name": "Chat",
+    "amenity": "restaurant",
+    "addr:street": "13. janvāra iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 25 729 739; +371 67 210 157",
+    "website": "https://www.chat.restaurant"
+   }
+  },
+  {
+   "id": "node/445460385",
+   "lat": 56.949311,
+   "lon": 24.11169,
+   "kind": "shop/convenience",
+   "name": "Chicco e bacco",
+   "tags": {
+    "name": "Chicco e bacco",
+    "shop": "convenience",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "19",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/14414994734",
+   "lat": 56.951349,
+   "lon": 24.121182,
+   "kind": "amenity/childcare",
+   "name": "Childcare.lv",
+   "tags": {
+    "name": "Childcare.lv",
+    "amenity": "childcare",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/3304009893",
+   "lat": 56.946882,
+   "lon": 24.119153,
+   "kind": "amenity/cafe",
+   "name": "Čili pica",
+   "tags": {
+    "name": "Čili pica",
+    "amenity": "cafe",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+371 26623937",
+    "website": "https://cilipizza.lv/"
+   }
+  },
+  {
+   "id": "node/11778489139",
+   "lat": 56.951341,
+   "lon": 24.121783,
+   "kind": "amenity/restaurant",
+   "name": "Čili Pizza",
+   "tags": {
+    "name": "Čili Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+371 29 233 205",
+    "contact:website": "https://cilipizza.lv"
+   }
+  },
+  {
+   "id": "node/2110390830",
+   "lat": 56.948255,
+   "lon": 24.119815,
+   "kind": "tourism/hostel",
+   "name": "Cinnamon Sally's backpacker hostel",
+   "tags": {
+    "name": "Cinnamon Sally's backpacker hostel",
+    "tourism": "hostel",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 09:00-00:00",
+    "phone": "+37122042280",
+    "website": "https://www.cinnamonsally.com/"
+   }
+  },
+  {
+   "id": "node/1588926693",
+   "lat": 56.95263,
+   "lon": 24.100824,
+   "kind": "shop/convenience",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "shop": "convenience",
+    "addr:street": "Muitas iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 06:00-23:00; Fr-Sa 00:00-24:00; Su 00:00-23:00"
+   }
+  },
+  {
+   "id": "node/1588926696",
+   "lat": 56.952595,
+   "lon": 24.100599,
+   "kind": "amenity/fuel",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "amenity": "fuel",
+    "addr:street": "Muitas iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7",
+    "website": "https://www.circlek.lv"
+   }
+  },
+  {
+   "id": "node/1970049777",
+   "lat": 56.955496,
+   "lon": 24.097442,
+   "kind": "amenity/fuel",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "amenity": "fuel",
+    "addr:street": "Eksporta iela",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7",
+    "website": "https://www.circlek.lv"
+   }
+  },
+  {
+   "id": "node/2249638232",
+   "lat": 56.955629,
+   "lon": 24.097173,
+   "kind": "amenity/car_wash",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "amenity": "car_wash",
+    "addr:street": "Eksporta iela",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4795300669",
+   "lat": 56.949886,
+   "lon": 24.110715,
+   "kind": "shop/convenience",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "shop": "convenience",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6788950136",
+   "lat": 56.955647,
+   "lon": 24.097363,
+   "kind": "shop/convenience",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "shop": "convenience",
+    "addr:street": "Eksporta iela",
+    "addr:housenumber": "1C",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14216360971",
+   "lat": 56.946738,
+   "lon": 24.119312,
+   "kind": "amenity/atm",
+   "name": "Citadele",
+   "tags": {
+    "name": "Citadele",
+    "amenity": "atm",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1673703274",
+   "lat": 56.95353,
+   "lon": 24.100444,
+   "kind": "amenity/bank",
+   "name": "Citadele",
+   "tags": {
+    "name": "Citadele",
+    "amenity": "bank",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "2A",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/1738078261",
+   "lat": 56.943249,
+   "lon": 24.116724,
+   "kind": "tourism/hotel",
+   "name": "City Westa Hotel Viesnīca",
+   "tags": {
+    "name": "City Westa Hotel Viesnīca",
+    "tourism": "hotel",
+    "addr:street": "Spīķeru iela",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "24/7",
+    "phone": "+37129996461"
+   }
+  },
+  {
+   "id": "node/12154906534",
+   "lat": 56.946825,
+   "lon": 24.113724,
+   "kind": "amenity/pub",
+   "name": "Clayton McNamaras Drinking Emporium",
+   "tags": {
+    "name": "Clayton McNamaras Drinking Emporium",
+    "amenity": "pub",
+    "addr:street": "Vaļņu iela",
+    "addr:housenumber": "41",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 14:00-02:00"
+   }
+  },
+  {
+   "id": "node/1446066287",
+   "lat": 56.953695,
+   "lon": 24.120851,
+   "kind": "shop/vacant",
+   "name": "Coffee Inn",
+   "tags": {
+    "name": "Coffee Inn",
+    "shop": "vacant",
+    "addr:street": "Tērbatas iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 07:00-21:00; Fr 07:00-22:00; Sa 09:00-21:00; Su 09:00-20:00",
+    "phone": "+371 27799072",
+    "website": "http://coffee-inn.lv/"
+   }
+  },
+  {
+   "id": "node/4414648014",
+   "lat": 56.943758,
+   "lon": 24.115249,
+   "kind": "amenity/cafe",
+   "name": "Coffee Tower",
+   "tags": {
+    "name": "Coffee Tower",
+    "amenity": "cafe",
+    "addr:street": "Centrāltirgus iela",
+    "addr:housenumber": "3 k-2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4414667574",
+   "lat": 56.947691,
+   "lon": 24.114707,
+   "kind": "amenity/cafe",
+   "name": "Coffee Tower",
+   "tags": {
+    "name": "Coffee Tower",
+    "amenity": "cafe",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "5A",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4414687840",
+   "lat": 56.954611,
+   "lon": 24.12082,
+   "kind": "amenity/cafe",
+   "name": "Coffee Tower",
+   "tags": {
+    "name": "Coffee Tower",
+    "amenity": "cafe",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "67",
+    "addr:postcode": "LV-1011",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/11958906043",
+   "lat": 56.950096,
+   "lon": 24.124326,
+   "kind": "amenity/cafe",
+   "name": "Cofyz",
+   "tags": {
+    "name": "Cofyz",
+    "amenity": "cafe",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "96",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-19:00"
+   }
+  },
+  {
+   "id": "node/5177732424",
+   "lat": 56.942655,
+   "lon": 24.096301,
+   "kind": "shop/tattoo",
+   "name": "Collective art & tattoo studio",
+   "tags": {
+    "name": "Collective art & tattoo studio",
+    "shop": "tattoo",
+    "addr:street": "Kuģu iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1048",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo 13:00-19:00; Tu-Fr 10:00-19:00; Sa 10:00-15:00",
+    "phone": "+371 67401854",
+    "website": "https://www.collectivearttattoostudio.com/"
+   }
+  },
+  {
+   "id": "node/1676131836",
+   "lat": 56.94922,
+   "lon": 24.108685,
+   "kind": "amenity/pub",
+   "name": "Colonel Brew pub & kitchen",
+   "tags": {
+    "name": "Colonel Brew pub & kitchen",
+    "amenity": "pub",
+    "addr:street": "Meistaru iela",
+    "addr:housenumber": "23",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/5522404623",
+   "lat": 56.950605,
+   "lon": 24.107858,
+   "kind": "office/diplomatic",
+   "name": "Consular Section of the Embassy of Russia",
+   "tags": {
+    "name": "Consular Section of the Embassy of Russia",
+    "office": "diplomatic",
+    "addr:street": "Smilšu iela",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "contact:phone": "+371 672 12579",
+    "contact:website": "https://latvia.mid.ru/ru/"
+   }
+  },
+  {
+   "id": "node/11104446270",
+   "lat": 56.949073,
+   "lon": 24.108575,
+   "kind": "amenity/cafe",
+   "name": "Conta specialty coffee",
+   "tags": {
+    "name": "Conta specialty coffee",
+    "amenity": "cafe",
+    "addr:street": "Laipu iela",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-We 09:00-19:00; Th-Su 08:00-19:00",
+    "phone": "+37127275531",
+    "website": "https://contariga.com/"
+   }
+  },
+  {
+   "id": "node/1190742886",
+   "lat": 56.950962,
+   "lon": 24.115301,
+   "kind": "shop/copyshop",
+   "name": "Copy PRO",
+   "tags": {
+    "name": "Copy PRO",
+    "shop": "copyshop",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+37167211560",
+    "website": "https://www.copypro.lv"
+   }
+  },
+  {
+   "id": "node/4803432121",
+   "lat": 56.9489,
+   "lon": 24.103517,
+   "kind": "tourism/museum",
+   "name": "Cosmos Ilūziju Muzejs",
+   "tags": {
+    "name": "Cosmos Ilūziju Muzejs",
+    "tourism": "museum",
+    "addr:street": "Doma laukums",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "website": "https://www.iluzijumuzejs.lv/"
+   }
+  },
+  {
+   "id": "node/4600535394",
+   "lat": 56.946236,
+   "lon": 24.116792,
+   "kind": "amenity/cafe",
+   "name": "Costa",
+   "tags": {
+    "name": "Costa",
+    "amenity": "cafe",
+    "addr:street": "13. janvāra iela",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/7356598869",
+   "lat": 56.947556,
+   "lon": 24.122353,
+   "kind": "amenity/cafe",
+   "name": "Costa",
+   "tags": {
+    "name": "Costa",
+    "amenity": "cafe",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 08:30-21:00"
+   }
+  },
+  {
+   "id": "node/1826001038",
+   "lat": 56.947885,
+   "lon": 24.10696,
+   "kind": "amenity/cafe",
+   "name": "Costa Coffee",
+   "tags": {
+    "name": "Costa Coffee",
+    "amenity": "cafe",
+    "addr:street": "Kungu iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 07:30-21:00; Sa 08:00-22:00; Su 08:00-21:00; Fr 07:30-22:00"
+   }
+  },
+  {
+   "id": "node/452517380",
+   "lat": 56.94979,
+   "lon": 24.110982,
+   "kind": "amenity/cafe",
+   "name": "Costa Coffee",
+   "tags": {
+    "name": "Costa Coffee",
+    "amenity": "cafe",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "26",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th,Su 08:00-21:00; Fr-Sa 08:00-22:00"
+   }
+  },
+  {
+   "id": "node/5104205337",
+   "lat": 56.951915,
+   "lon": 24.12227,
+   "kind": "amenity/cafe",
+   "name": "Costa Coffee",
+   "tags": {
+    "name": "Costa Coffee",
+    "amenity": "cafe",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa,Su 08:30-18:00"
+   }
+  },
+  {
+   "id": "node/12703495919",
+   "lat": 56.947703,
+   "lon": 24.122151,
+   "kind": "shop/mobile_phone_accessories",
+   "name": "Cover me",
+   "tags": {
+    "name": "Cover me",
+    "shop": "mobile_phone_accessories",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/12703495938",
+   "lat": 56.946744,
+   "lon": 24.12043,
+   "kind": "shop/mobile_phone_accessories",
+   "name": "Cover me",
+   "tags": {
+    "name": "Cover me",
+    "shop": "mobile_phone_accessories",
+    "addr:street": "Stacijas laukums",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/10961455636",
+   "lat": 56.951725,
+   "lon": 24.115745,
+   "kind": "amenity/driving_school",
+   "name": "Credo autoprieks",
+   "tags": {
+    "name": "Credo autoprieks",
+    "amenity": "driving_school",
+    "addr:street": "Merķeļa iela",
+    "addr:housenumber": "21",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 67 220 800"
+   }
+  },
+  {
+   "id": "node/4608379090",
+   "lat": 56.947569,
+   "lon": 24.121789,
+   "kind": "shop/clothes",
+   "name": "Cropp",
+   "tags": {
+    "name": "Cropp",
+    "shop": "clothes",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/12116815105",
+   "lat": 56.948399,
+   "lon": 24.11007,
+   "kind": "amenity/cafe",
+   "name": "Cruffins",
+   "tags": {
+    "name": "Cruffins",
+    "amenity": "cafe",
+    "addr:street": "Kalēju iela",
+    "addr:housenumber": "9/11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4429286059",
+   "lat": 56.947375,
+   "lon": 24.111085,
+   "kind": "amenity/cafe",
+   "name": "Crumble Cake",
+   "tags": {
+    "name": "Crumble Cake",
+    "amenity": "cafe",
+    "addr:street": "Jāņa iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+371 29147071"
+   }
+  },
+  {
+   "id": "node/846552843",
+   "lat": 56.948994,
+   "lon": 24.105899,
+   "kind": "amenity/bar",
+   "name": "Cuba Cafe",
+   "tags": {
+    "name": "Cuba Cafe",
+    "amenity": "bar",
+    "addr:street": "Jauniela",
+    "addr:housenumber": "15",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/445460322",
+   "lat": 56.947376,
+   "lon": 24.112828,
+   "kind": "amenity/bar",
+   "name": "Cyber Club",
+   "tags": {
+    "name": "Cyber Club",
+    "amenity": "bar",
+    "addr:street": "Audēju iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 00:00-24:00"
+   }
+  },
+  {
+   "id": "node/5631905521",
+   "lat": 56.950966,
+   "lon": 24.122856,
+   "kind": "amenity/restaurant",
+   "name": "Cydonia",
+   "tags": {
+    "name": "Cydonia",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "84",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 11:00-22:00",
+    "website": "https://www.cydonia.lv/"
+   }
+  },
+  {
+   "id": "node/11581926132",
+   "lat": 56.955188,
+   "lon": 24.098985,
+   "kind": "shop/interior_decoration",
+   "name": "D.E.B.C",
+   "tags": {
+    "name": "D.E.B.C",
+    "shop": "interior_decoration",
+    "addr:street": "Republikas laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/4795706263",
+   "lat": 56.948693,
+   "lon": 24.106387,
+   "kind": "shop/gift",
+   "name": "D.E.B.C Salons",
+   "tags": {
+    "name": "D.E.B.C Salons",
+    "shop": "gift",
+    "addr:street": "Tirgoņu iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14424328886",
+   "lat": 56.955975,
+   "lon": 24.109543,
+   "kind": "office/notary",
+   "name": "Dace Selecka",
+   "tags": {
+    "name": "Dace Selecka",
+    "office": "notary",
+    "addr:street": "Jura Alunāna iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo 12:00-17:00; Tu-We 09:00-14:00; Th 12:00-17:00; Fr 09:00-14:00; Sa-Su off",
+    "phone": "+371 28777303",
+    "website": "https://www.latvijasnotars.lv/dace.selecka"
+   }
+  },
+  {
+   "id": "node/1808934500",
+   "lat": 56.9493,
+   "lon": 24.1038,
+   "kind": "amenity/restaurant",
+   "name": "Daily",
+   "tags": {
+    "name": "Daily",
+    "amenity": "restaurant",
+    "addr:street": "Doma laukums",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/3752443088",
+   "lat": 56.951083,
+   "lon": 24.110383,
+   "kind": "amenity/restaurant",
+   "name": "Daily",
+   "tags": {
+    "name": "Daily",
+    "amenity": "restaurant",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "12",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/470042248",
+   "lat": 56.952835,
+   "lon": 24.113097,
+   "kind": "amenity/fast_food",
+   "name": "Daily",
+   "tags": {
+    "name": "Daily",
+    "amenity": "fast_food",
+    "addr:street": "Raiņa bulvāris",
+    "addr:housenumber": "8",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 29432885",
+    "website": "https://daily.lv/"
+   }
+  },
+  {
+   "id": "node/1676128974",
+   "lat": 56.94793,
+   "lon": 24.106572,
+   "kind": "amenity/restaurant",
+   "name": "Daily Special",
+   "tags": {
+    "name": "Daily Special",
+    "amenity": "restaurant",
+    "addr:street": "Rātslaukums",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa,Su off",
+    "website": "https://daily.lv/"
+   }
+  },
+  {
+   "id": "node/1676128975",
+   "lat": 56.947922,
+   "lon": 24.106419,
+   "kind": "amenity/cafe",
+   "name": "Daily Special",
+   "tags": {
+    "name": "Daily Special",
+    "amenity": "cafe",
+    "addr:street": "Rātslaukums",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa,Su off",
+    "website": "https://daily.lv/"
+   }
+  },
+  {
+   "id": "node/12703569531",
+   "lat": 56.947242,
+   "lon": 24.12197,
+   "kind": "shop/bag",
+   "name": "Daniele Donati",
+   "tags": {
+    "name": "Daniele Donati",
+    "shop": "bag",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4793722219",
+   "lat": 56.950052,
+   "lon": 24.102402,
+   "kind": "office/diplomatic",
+   "name": "Dānijas vēstniecība",
+   "tags": {
+    "name": "Dānijas vēstniecība",
+    "office": "diplomatic",
+    "addr:street": "Pils iela",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "+371 67226210",
+    "website": "https://letland.um.dk"
+   }
+  },
+  {
+   "id": "node/4307295132",
+   "lat": 56.944956,
+   "lon": 24.114304,
+   "kind": "shop/mobile_phone",
+   "name": "Datamarket",
+   "tags": {
+    "name": "Datamarket",
+    "shop": "mobile_phone",
+    "addr:street": "Prāgas iela",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/14370836401",
+   "lat": 56.957352,
+   "lon": 24.112348,
+   "kind": "office/it",
+   "name": "Dativa",
+   "tags": {
+    "name": "Dativa",
+    "office": "it",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "41/43",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/10248606264",
+   "lat": 56.947042,
+   "lon": 24.116043,
+   "kind": "office/government",
+   "name": "Daudznozaru specializētā prokuratūra",
+   "tags": {
+    "name": "Daudznozaru specializētā prokuratūra",
+    "office": "government",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "7",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "phone": "67044700"
+   }
+  },
+  {
+   "id": "node/6572702600",
+   "lat": 56.946757,
+   "lon": 24.114827,
+   "kind": "amenity/bar",
+   "name": "De Commerce Gastro Pub 1871",
+   "tags": {
+    "name": "De Commerce Gastro Pub 1871",
+    "amenity": "bar",
+    "addr:street": "Aspazijas bulvāris",
+    "addr:housenumber": "38",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/4223400311",
+   "lat": 56.942957,
+   "lon": 24.124778,
+   "kind": "shop/gift",
+   "name": "Deficīts",
+   "tags": {
+    "name": "Deficīts",
+    "shop": "gift",
+    "addr:street": "Emīlijas Benjamiņas iela",
+    "addr:housenumber": "19",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/2112189973",
+   "lat": 56.957055,
+   "lon": 24.112238,
+   "kind": "shop/florist",
+   "name": "DEKO ALIANSE",
+   "tags": {
+    "name": "DEKO ALIANSE",
+    "shop": "florist",
+    "addr:street": "Elizabetes iela",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/12384411631",
+   "lat": 56.956735,
+   "lon": 24.105864,
+   "kind": "tourism/artwork",
+   "name": "Dekoratīva grieķu stila akmens vāze",
+   "tags": {
+    "name": "Dekoratīva grieķu stila akmens vāze",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4813948103",
+   "lat": 56.948118,
+   "lon": 24.109262,
+   "kind": "tourism/museum",
+   "name": "Dekoratīvās mākslas un dizaina muzejs",
+   "tags": {
+    "name": "Dekoratīvās mākslas un dizaina muzejs",
+    "tourism": "museum",
+    "addr:street": "Skārņu iela",
+    "addr:housenumber": "10",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Tu,Th-Su 11:00-17:00; We 11:00-19:00",
+    "phone": "+371 67 222 235",
+    "website": "https://www.lnmm.lv/dekorativas-makslas-un-dizaina-muzejs"
+   }
+  },
+  {
+   "id": "node/5272795021",
+   "lat": 56.948157,
+   "lon": 24.107657,
+   "kind": "amenity/cafe",
+   "name": "Deli Dose",
+   "tags": {
+    "name": "Deli Dose",
+    "amenity": "cafe",
+    "addr:street": "Kaļķu iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+371 20 580 500",
+    "website": "https://delidose.lv/"
+   }
+  },
+  {
+   "id": "node/3903319391",
+   "lat": 56.956844,
+   "lon": 24.116589,
+   "kind": "amenity/restaurant",
+   "name": "delicio",
+   "tags": {
+    "name": "delicio",
+    "amenity": "restaurant",
+    "addr:street": "Dzirnavu iela",
+    "addr:housenumber": "49",
+    "addr:postcode": "LV-1010",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/12703551204",
+   "lat": 56.947482,
+   "lon": 24.122084,
+   "kind": "shop/clothes",
+   "name": "Denim dream",
+   "tags": {
+    "name": "Denim dream",
+    "shop": "clothes",
+    "addr:street": "Satekles iela",
+    "addr:housenumber": "2B",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "10:00-21:00",
+    "phone": "+37120372325",
+    "website": "https://www.denimdream.com/LV/lv"
+   }
+  },
+  {
+   "id": "node/4863823680",
+   "lat": 56.951394,
+   "lon": 24.12191,
+   "kind": "amenity/dentist",
+   "name": "Dental Art",
+   "tags": {
+    "name": "Dental Art",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Krišjāņa Barona iela",
+    "addr:housenumber": "20",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga"
+   }
+  },
+  {
+   "id": "node/13093838776",
+   "lat": 56.948803,
+   "lon": 24.121549,
+   "kind": "amenity/dentist",
+   "name": "Dental Medical",
+   "tags": {
+    "name": "Dental Medical",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Marijas iela",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su off",
+    "phone": "+37127715777",
+    "website": "https://dentalmedical.lv/"
+   }
+  },
+  {
+   "id": "node/1446592429",
+   "lat": 56.952697,
+   "lon": 24.106087,
+   "kind": "amenity/dentist",
+   "name": "Dentiks",
+   "tags": {
+    "name": "Dentiks",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Zigfrīda Annas Meierovica bulvāris",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00",
+    "website": "https://www.dentiks.lv/lv.html"
+   }
+  },
+  {
+   "id": "node/4457817192",
+   "lat": 56.950512,
+   "lon": 24.102741,
+   "kind": "amenity/bar",
+   "name": "Depeche Mode bārs",
+   "tags": {
+    "name": "Depeche Mode bārs",
+    "amenity": "bar",
+    "addr:street": "Mazā Pils iela",
+    "addr:housenumber": "5",
+    "addr:postcode": "LV-1050",
+    "addr:city": "Rīga",
+    "opening_hours": "We-Th 18:00-22:00; Fr-Sa 18:00-02:00",
+    "website": "https://www.facebook.com/dmbarriga/"
+   }
+  },
+  {
+   "id": "node/11950606460",
+   "lat": 56.954505,
+   "lon": 24.120774,
+   "kind": "amenity/vending_machine",
+   "name": "Depozīta punkts",
+   "tags": {
+    "name": "Depozīta punkts",
+    "amenity": "vending_machine"
+   }
+  }
+ ]
+}

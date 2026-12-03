@@ -1,0 +1,4232 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "honolulu",
+ "point": {
+  "lat": 21.30472,
+  "lon": -157.85722
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.904Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/5750490921",
+   "lat": 21.309088,
+   "lon": -157.860214,
+   "kind": "shop/supermarket",
+   "name": "‘Umeke Market & Deli",
+   "tags": {
+    "name": "‘Umeke Market & Deli",
+    "shop": "supermarket",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1001",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://www.umekemarkethawaii.com/"
+   }
+  },
+  {
+   "id": "node/4873077343",
+   "lat": 21.308831,
+   "lon": -157.861531,
+   "kind": "leisure/fitness_centre",
+   "name": "24 Hour Fitness",
+   "tags": {
+    "name": "24 Hour Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/11147368396",
+   "lat": 21.298083,
+   "lon": -157.861325,
+   "kind": "amenity/ice_cream",
+   "name": "7 Gradi",
+   "tags": {
+    "name": "7 Gradi",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Th 12:00-21:00; Sa 11:00-22:00; Su 11:00-20:00"
+   }
+  },
+  {
+   "id": "node/10688046115",
+   "lat": 21.309036,
+   "lon": -157.861042,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1040",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "website": "https://7elevenhawaii.com/location/the-bishop-store/"
+   }
+  },
+  {
+   "id": "node/9735902847",
+   "lat": 21.302807,
+   "lon": -157.858177,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/834055938",
+   "lat": 21.305073,
+   "lon": -157.850766,
+   "kind": "amenity/parking",
+   "name": "800 Mauka Plaza Parking",
+   "tags": {
+    "name": "800 Mauka Plaza Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/367340171",
+   "lat": 21.30241,
+   "lon": -157.85641,
+   "kind": "amenity/parking",
+   "name": "801 South Street Building A Parking",
+   "tags": {
+    "name": "801 South Street Building A Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/367340172",
+   "lat": 21.302807,
+   "lon": -157.855923,
+   "kind": "amenity/parking",
+   "name": "801 South Street Building B Parking",
+   "tags": {
+    "name": "801 South Street Building B Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4953779946",
+   "lat": 21.29831,
+   "lon": -157.861018,
+   "kind": "amenity/cafe",
+   "name": "9 Bar Hnl",
+   "tags": {
+    "name": "9 Bar Hnl",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/303877901",
+   "lat": 21.29502,
+   "lon": -157.858882,
+   "kind": "office/government",
+   "name": "AAFES Building",
+   "tags": {
+    "name": "AAFES Building",
+    "office": "government",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "919",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14134263329",
+   "lat": 21.305803,
+   "lon": -157.859723,
+   "kind": "tourism/information",
+   "name": "Aboard the H.M.S. Resolution",
+   "tags": {
+    "name": "Aboard the H.M.S. Resolution",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/289828127",
+   "lat": 21.309387,
+   "lon": -157.859937,
+   "kind": "tourism/hotel",
+   "name": "AC HOTEL BY MARRIOTT HONOLULU",
+   "tags": {
+    "name": "AC HOTEL BY MARRIOTT HONOLULU",
+    "tourism": "hotel",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-599-6006",
+    "website": "https://www.marriott.com/en-us/hotels/hnlac-ac-hotel-honolulu/overview/"
+   }
+  },
+  {
+   "id": "way/146458613",
+   "lat": 21.299063,
+   "lon": -157.848143,
+   "kind": "office/school",
+   "name": "Administration",
+   "tags": {
+    "name": "Administration",
+    "office": "school"
+   }
+  },
+  {
+   "id": "node/5593386765",
+   "lat": 21.299588,
+   "lon": -157.855744,
+   "kind": "leisure/amusement_arcade",
+   "name": "Adventure VR",
+   "tags": {
+    "name": "Adventure VR",
+    "leisure": "amusement_arcade",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "760",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "http://adventure-vr.com"
+   }
+  },
+  {
+   "id": "node/7016670185",
+   "lat": 21.311152,
+   "lon": -157.864479,
+   "kind": "shop/tattoo",
+   "name": "Ahimsa Tattoo",
+   "tags": {
+    "name": "Ahimsa Tattoo",
+    "shop": "tattoo",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "925",
+    "addr:postcode": "96817",
+    "opening_hours": "Tu-Sa 13:00-20:00",
+    "website": "https://www.ahimsatattoos.com/"
+   }
+  },
+  {
+   "id": "node/7675124587",
+   "lat": 21.307591,
+   "lon": -157.860991,
+   "kind": "amenity/restaurant",
+   "name": "Alakea Steak",
+   "tags": {
+    "name": "Alakea Steak",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7856262049",
+   "lat": 21.299767,
+   "lon": -157.853106,
+   "kind": "shop/car",
+   "name": "Alfa Romeo",
+   "tags": {
+    "name": "Alfa Romeo",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/142312050",
+   "lat": 21.305402,
+   "lon": -157.860161,
+   "kind": "amenity/courthouse",
+   "name": "Ali'iolani Hale",
+   "tags": {
+    "name": "Ali'iolani Hale",
+    "amenity": "courthouse",
+    "addr:street": "South King Street",
+    "addr:housenumber": "417",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/9719526791",
+   "lat": 21.31155,
+   "lon": -157.859731,
+   "kind": "amenity/cafe",
+   "name": "Aliʻi Coffee",
+   "tags": {
+    "name": "Aliʻi Coffee",
+    "amenity": "cafe",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "35",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-532-7928"
+   }
+  },
+  {
+   "id": "node/14134198392",
+   "lat": 21.311793,
+   "lon": -157.8635,
+   "kind": "shop/houseware",
+   "name": "All Good Trading Store",
+   "tags": {
+    "name": "All Good Trading Store",
+    "shop": "houseware",
+    "website": "https://allgoodss.com/"
+   }
+  },
+  {
+   "id": "node/9824049717",
+   "lat": 21.300818,
+   "lon": -157.856829,
+   "kind": "amenity/restaurant",
+   "name": "Aloha Beer Company",
+   "tags": {
+    "name": "Aloha Beer Company",
+    "amenity": "restaurant",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "700"
+   }
+  },
+  {
+   "id": "node/5119800822",
+   "lat": 21.305546,
+   "lon": -157.851592,
+   "kind": "amenity/restaurant",
+   "name": "Aloha Cones",
+   "tags": {
+    "name": "Aloha Cones",
+    "amenity": "restaurant",
+    "addr:street": "Kinau Street",
+    "addr:housenumber": "725",
+    "website": "https://www.alohaconeshawaii.com/"
+   }
+  },
+  {
+   "id": "way/479819790",
+   "lat": 21.303598,
+   "lon": -157.850964,
+   "kind": "amenity/bank",
+   "name": "Aloha Pacific Federal Credit Union",
+   "tags": {
+    "name": "Aloha Pacific Federal Credit Union",
+    "amenity": "bank",
+    "addr:street": "South Hotel Street",
+    "addr:housenumber": "832",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/496676912",
+   "lat": 21.309274,
+   "lon": -157.862389,
+   "kind": "amenity/bank",
+   "name": "Aloha Pacific Federal Credit Union",
+   "tags": {
+    "name": "Aloha Pacific Federal Credit Union",
+    "amenity": "bank",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "988",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-17:00; Sa,Su off",
+    "phone": "+1 808 531 7111",
+    "website": "alohapacific.com"
+   }
+  },
+  {
+   "id": "way/459969419",
+   "lat": 21.310988,
+   "lon": -157.855424,
+   "kind": "amenity/fuel",
+   "name": "Aloha Petroleum",
+   "tags": {
+    "name": "Aloha Petroleum",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/14134351642",
+   "lat": 21.307075,
+   "lon": -157.865863,
+   "kind": "amenity/cafe",
+   "name": "Aloha Tortilla Factory & Cafe",
+   "tags": {
+    "name": "Aloha Tortilla Factory & Cafe",
+    "amenity": "cafe",
+    "addr:street": "Aloha Tower Drive",
+    "addr:housenumber": "1",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-We 11:00-16:00; Th-Su off",
+    "phone": "+1 808-983-9983",
+    "website": "https://alohatortillafactory.square.site/"
+   }
+  },
+  {
+   "id": "way/61956192",
+   "lat": 21.30706,
+   "lon": -157.866012,
+   "kind": "amenity/clock",
+   "name": "Aloha Tower",
+   "tags": {
+    "name": "Aloha Tower",
+    "amenity": "clock",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/14134339599",
+   "lat": 21.30698,
+   "lon": -157.866022,
+   "kind": "tourism/information",
+   "name": "Aloha Tower — The Story of a Landmark",
+   "tags": {
+    "name": "Aloha Tower — The Story of a Landmark",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/1554537522",
+   "lat": 21.306642,
+   "lon": -157.865603,
+   "kind": "amenity/marketplace",
+   "name": "Aloha Tower Marketplace",
+   "tags": {
+    "name": "Aloha Tower Marketplace",
+    "amenity": "marketplace",
+    "addr:street": "Aloha Tower Drive",
+    "addr:housenumber": "1",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-356-5224",
+    "website": "https://alohatower.com/"
+   }
+  },
+  {
+   "id": "node/6377287044",
+   "lat": 21.308188,
+   "lon": -157.861072,
+   "kind": "amenity/atm",
+   "name": "American Savings Bank",
+   "tags": {
+    "name": "American Savings Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/307666187",
+   "lat": 21.295691,
+   "lon": -157.852416,
+   "kind": "shop/antiques",
+   "name": "Antique Alley",
+   "tags": {
+    "name": "Antique Alley",
+    "shop": "antiques",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "1030",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "website": "https://www.portaloha.com/antiquealley/"
+   }
+  },
+  {
+   "id": "way/1551623592",
+   "lat": 21.307329,
+   "lon": -157.857298,
+   "kind": "tourism/artwork",
+   "name": "Aquarius",
+   "tags": {
+    "name": "Aquarius",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8492192235",
+   "lat": 21.299528,
+   "lon": -157.852474,
+   "kind": "amenity/cafe",
+   "name": "Artizen by MW",
+   "tags": {
+    "name": "Artizen by MW",
+    "amenity": "cafe",
+    "addr:street": "Kapiolani Boulevard",
+    "addr:housenumber": "888",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 10:30-19:00; Su off",
+    "phone": "+1-808-524-0499",
+    "website": "https://artizenbymw.com/"
+   }
+  },
+  {
+   "id": "node/9823974317",
+   "lat": 21.298143,
+   "lon": -157.861422,
+   "kind": "amenity/cafe",
+   "name": "Arvo Cafe",
+   "tags": {
+    "name": "Arvo Cafe",
+    "amenity": "cafe",
+    "addr:street": "Coral Street",
+    "addr:housenumber": "324"
+   }
+  },
+  {
+   "id": "node/5532610121",
+   "lat": 21.297637,
+   "lon": -157.853846,
+   "kind": "amenity/restaurant",
+   "name": "Asahi Grill Ward",
+   "tags": {
+    "name": "Asahi Grill Ward",
+    "amenity": "restaurant",
+    "addr:street": "Ward Avenue",
+    "addr:housenumber": "515",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 06:30-22:00",
+    "phone": "+1-808-593-2800",
+    "website": "https://www.asahigrillhawaii.com/"
+   }
+  },
+  {
+   "id": "node/12319166301",
+   "lat": 21.309252,
+   "lon": -157.86088,
+   "kind": "tourism/hotel",
+   "name": "Aston at the Executive Centre",
+   "tags": {
+    "name": "Aston at the Executive Centre",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1477273004",
+   "lat": 21.296187,
+   "lon": -157.850261,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/7645080861",
+   "lat": 21.299872,
+   "lon": -157.853192,
+   "kind": "shop/car",
+   "name": "Audi of Honolulu",
+   "tags": {
+    "name": "Audi of Honolulu",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/11643651480",
+   "lat": 21.308974,
+   "lon": -157.86152,
+   "kind": "office/diplomatic",
+   "name": "Australian Consulate-General",
+   "tags": {
+    "name": "Australian Consulate-General",
+    "office": "diplomatic",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-529-8100",
+    "website": "https://usa.embassy.gov.au"
+   }
+  },
+  {
+   "id": "node/14134250393",
+   "lat": 21.307577,
+   "lon": -157.861069,
+   "kind": "shop/bakery",
+   "name": "Baker Dudes",
+   "tags": {
+    "name": "Baker Dudes",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/5616118023",
+   "lat": 21.301064,
+   "lon": -157.865042,
+   "kind": "shop/flooring",
+   "name": "Bamboo Flooring Hawaii",
+   "tags": {
+    "name": "Bamboo Flooring Hawaii",
+    "shop": "flooring",
+    "addr:street": "Channel Street",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/1649874022",
+   "lat": 21.308778,
+   "lon": -157.862083,
+   "kind": "amenity/bank",
+   "name": "Bank of Hawaii",
+   "tags": {
+    "name": "Bank of Hawaii",
+    "amenity": "bank",
+    "addr:street": "South King Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/4873114781",
+   "lat": 21.308824,
+   "lon": -157.861931,
+   "kind": "amenity/atm",
+   "name": "Bank of Hawaii",
+   "tags": {
+    "name": "Bank of Hawaii",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5262782767",
+   "lat": 21.311795,
+   "lon": -157.863905,
+   "kind": "amenity/bank",
+   "name": "Bank of Hawaii",
+   "tags": {
+    "name": "Bank of Hawaii",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6377287052",
+   "lat": 21.301606,
+   "lon": -157.847746,
+   "kind": "amenity/atm",
+   "name": "Bank of Hawaii",
+   "tags": {
+    "name": "Bank of Hawaii",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/290622699",
+   "lat": 21.309575,
+   "lon": -157.862736,
+   "kind": "amenity/parking",
+   "name": "Bankoh Parking Center",
+   "tags": {
+    "name": "Bankoh Parking Center",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6312124615",
+   "lat": 21.311528,
+   "lon": -157.862482,
+   "kind": "amenity/bar",
+   "name": "Bar 35",
+   "tags": {
+    "name": "Bar 35",
+    "amenity": "bar",
+    "addr:street": "North Hotel Street",
+    "addr:housenumber": "35",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1 808-537-3535",
+    "website": "https://www.bar35hawaii.com/"
+   }
+  },
+  {
+   "id": "node/6906510131",
+   "lat": 21.308007,
+   "lon": -157.863635,
+   "kind": "amenity/bar",
+   "name": "Bar Leather Apron",
+   "tags": {
+    "name": "Bar Leather Apron",
+    "amenity": "bar",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "745",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+18085240808",
+    "website": "https://www.barleatherapron.com"
+   }
+  },
+  {
+   "id": "node/14134372583",
+   "lat": 21.306788,
+   "lon": -157.864976,
+   "kind": "shop/books",
+   "name": "Barnes & Noble",
+   "tags": {
+    "name": "Barnes & Noble",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/7856262041",
+   "lat": 21.299652,
+   "lon": -157.853021,
+   "kind": "shop/car",
+   "name": "Bentley",
+   "tags": {
+    "name": "Bentley",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/4733214222",
+   "lat": 21.298773,
+   "lon": -157.861377,
+   "kind": "amenity/restaurant",
+   "name": "BEVY",
+   "tags": {
+    "name": "BEVY",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4517516392",
+   "lat": 21.307537,
+   "lon": -157.861693,
+   "kind": "amenity/restaurant",
+   "name": "BIC Tacos",
+   "tags": {
+    "name": "BIC Tacos",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2972644818",
+   "lat": 21.296821,
+   "lon": -157.860857,
+   "kind": "shop/bicycle",
+   "name": "Bike Factory",
+   "tags": {
+    "name": "Bike Factory",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/11135730463",
+   "lat": 21.309267,
+   "lon": -157.862031,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/11147368391",
+   "lat": 21.297185,
+   "lon": -157.863832,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/11147368400",
+   "lat": 21.296225,
+   "lon": -157.86297,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12872266015",
+   "lat": 21.30592,
+   "lon": -157.860112,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/14134221493",
+   "lat": 21.307823,
+   "lon": -157.862151,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/5628104524",
+   "lat": 21.311417,
+   "lon": -157.861183,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://gobiki.org/"
+   }
+  },
+  {
+   "id": "node/5807348153",
+   "lat": 21.308244,
+   "lon": -157.858746,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://gobiki.org/"
+   }
+  },
+  {
+   "id": "node/5808398253",
+   "lat": 21.303673,
+   "lon": -157.849373,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://gobiki.org/"
+   }
+  },
+  {
+   "id": "node/7631031233",
+   "lat": 21.302174,
+   "lon": -157.850362,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://gobiki.org/"
+   }
+  },
+  {
+   "id": "node/9362993020",
+   "lat": 21.312191,
+   "lon": -157.858034,
+   "kind": "amenity/bicycle_rental",
+   "name": "Biki",
+   "tags": {
+    "name": "Biki",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12289370559",
+   "lat": 21.314429,
+   "lon": -157.861103,
+   "kind": "shop/jewelry",
+   "name": "Bin Ching Jade Center",
+   "tags": {
+    "name": "Bin Ching Jade Center",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "way/290792683",
+   "lat": 21.308638,
+   "lon": -157.860259,
+   "kind": "amenity/parking",
+   "name": "Bishop Square",
+   "tags": {
+    "name": "Bishop Square",
+    "amenity": "parking",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1003",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "phone": "+1 808 544 0011"
+   }
+  },
+  {
+   "id": "node/14134195799",
+   "lat": 21.311062,
+   "lon": -157.861853,
+   "kind": "shop/tattoo",
+   "name": "Black Cat Tattoo",
+   "tags": {
+    "name": "Black Cat Tattoo",
+    "shop": "tattoo",
+    "addr:street": "Nu'uanu Avenue",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-524-7580",
+    "website": "https://www.blackcattattoohonolulu.com/"
+   }
+  },
+  {
+   "id": "node/14190542467",
+   "lat": 21.311967,
+   "lon": -157.862352,
+   "kind": "amenity/bar",
+   "name": "Black Orchid",
+   "tags": {
+    "name": "Black Orchid",
+    "amenity": "bar",
+    "addr:street": "Smith Street",
+    "addr:housenumber": "1112",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Th 17:00-24:00; Fr-Sa 17:00-01:00",
+    "phone": "+1 808-583-3092"
+   }
+  },
+  {
+   "id": "node/6906469049",
+   "lat": 21.310407,
+   "lon": -157.863553,
+   "kind": "amenity/pub",
+   "name": "Black Shamrock Tavern",
+   "tags": {
+    "name": "Black Shamrock Tavern",
+    "amenity": "pub",
+    "addr:street": "Nuuanu Avenue",
+    "addr:housenumber": "902",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo 14:00-22:00, Tu-Th 12:00-22:00, Fr-Sa 12:00-24:00, Su off",
+    "phone": "+1-808-777-3000",
+    "website": "https://www.blackshamrocktavern.com/"
+   }
+  },
+  {
+   "id": "node/9574856716",
+   "lat": 21.300831,
+   "lon": -157.859307,
+   "kind": "leisure/axe_throwing",
+   "name": "Blade & Timber Axe Throwing",
+   "tags": {
+    "name": "Blade & Timber Axe Throwing",
+    "leisure": "axe_throwing",
+    "addr:street": "Keawe Street",
+    "addr:housenumber": "506",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-We 16:00-21:00, Th 16:00-22:00, Fr 14:00-22:00, Sa 10:00-22:00, Su 12:00-20:00",
+    "phone": "+18082081709",
+    "website": "https://bladeandtimber.com/"
+   }
+  },
+  {
+   "id": "node/11030881178",
+   "lat": 21.30919,
+   "lon": -157.862505,
+   "kind": "office/lawyer",
+   "name": "Blake Goodman, PC, Bankruptcy & Debt Settlement Attorneys",
+   "tags": {
+    "name": "Blake Goodman, PC, Bankruptcy & Debt Settlement Attorneys",
+    "office": "lawyer",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "900",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-517-5446",
+    "website": "https://www.debtfreehawaii.com/"
+   }
+  },
+  {
+   "id": "node/11401118870",
+   "lat": 21.311024,
+   "lon": -157.864174,
+   "kind": "amenity/fast_food",
+   "name": "Blondies Vegan Brand Proteins + Cafe",
+   "tags": {
+    "name": "Blondies Vegan Brand Proteins + Cafe",
+    "amenity": "fast_food",
+    "addr:street": "Smith Street",
+    "addr:housenumber": "918",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-798-0303",
+    "website": "https://www.blondiesvegankitchenfoodtruckhawaii.com/"
+   }
+  },
+  {
+   "id": "node/9347787838",
+   "lat": 21.300291,
+   "lon": -157.854239,
+   "kind": "shop/car_repair",
+   "name": "BMW",
+   "tags": {
+    "name": "BMW",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/307663627",
+   "lat": 21.300121,
+   "lon": -157.854235,
+   "kind": "shop/car",
+   "name": "BMW of Honolulu",
+   "tags": {
+    "name": "BMW of Honolulu",
+    "shop": "car",
+    "addr:street": "Kapiolani Boulevard",
+    "addr:housenumber": "767",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14133765516",
+   "lat": 21.304719,
+   "lon": -157.850927,
+   "kind": "amenity/restaurant",
+   "name": "Bo's Kitchen",
+   "tags": {
+    "name": "Bo's Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/293666183",
+   "lat": 21.297353,
+   "lon": -157.860425,
+   "kind": "shop/bicycle",
+   "name": "Boca Hawaii",
+   "tags": {
+    "name": "Boca Hawaii",
+    "shop": "bicycle",
+    "addr:street": "Cooke Street",
+    "addr:housenumber": "330",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/12552417801",
+   "lat": 21.297333,
+   "lon": -157.853082,
+   "kind": "shop/deli",
+   "name": "bocconcino",
+   "tags": {
+    "name": "bocconcino",
+    "shop": "deli",
+    "addr:street": "Kawaiahao Street",
+    "addr:housenumber": "978",
+    "addr:postcode": "96814",
+    "phone": "+1 808-200-2830",
+    "website": "https://bocconcinohi.com"
+   }
+  },
+  {
+   "id": "node/8195531796",
+   "lat": 21.296394,
+   "lon": -157.851919,
+   "kind": "leisure/fitness_centre",
+   "name": "Body Balance",
+   "tags": {
+    "name": "Body Balance",
+    "leisure": "fitness_centre",
+    "addr:street": "Waimanu Street",
+    "addr:housenumber": "1019",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "website": "https://bodybalancehonolulu.com"
+   }
+  },
+  {
+   "id": "node/14023935440",
+   "lat": 21.294835,
+   "lon": -157.854744,
+   "kind": "leisure/fitness_centre",
+   "name": "Body Fit Training",
+   "tags": {
+    "name": "Body Fit Training",
+    "leisure": "fitness_centre",
+    "addr:street": "Auahi Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Th 05:00-19:00; Fr 05:00-18:30; Sa-Su 07:00-12:00",
+    "phone": "+1-808-460-6020",
+    "website": "https://www.bodyfittraining.com/location/honolulu"
+   }
+  },
+  {
+   "id": "node/14250261702",
+   "lat": 21.300677,
+   "lon": -157.856325,
+   "kind": "shop/books",
+   "name": "Book Off",
+   "tags": {
+    "name": "Book Off",
+    "shop": "books",
+    "addr:street": "Cooke Street",
+    "addr:housenumber": "716",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "way/828546853",
+   "lat": 21.315325,
+   "lon": -157.858982,
+   "kind": "shop/funeral_directors",
+   "name": "Borthwick Mortuary",
+   "tags": {
+    "name": "Borthwick Mortuary",
+    "shop": "funeral_directors"
+   }
+  },
+  {
+   "id": "node/2972631050",
+   "lat": 21.296788,
+   "lon": -157.856625,
+   "kind": "office/coworking",
+   "name": "BoxJelly",
+   "tags": {
+    "name": "BoxJelly",
+    "office": "coworking",
+    "addr:street": "Kamani Street",
+    "addr:housenumber": "307A",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-769-6921",
+    "website": "https://theboxjelly.com/"
+   }
+  },
+  {
+   "id": "node/14134195394",
+   "lat": 21.312102,
+   "lon": -157.862983,
+   "kind": "shop/bakery",
+   "name": "Bread House Bakery",
+   "tags": {
+    "name": "Bread House Bakery",
+    "shop": "bakery",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1041",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/6579520185",
+   "lat": 21.306969,
+   "lon": -157.864987,
+   "kind": "amenity/cafe",
+   "name": "Burgers on Bishop",
+   "tags": {
+    "name": "Burgers on Bishop",
+    "amenity": "cafe",
+    "addr:street": "Fort Street",
+    "addr:housenumber": "745",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "website": "https://www.burgersonbishop.com/lunch"
+   }
+  },
+  {
+   "id": "node/2903614201",
+   "lat": 21.307929,
+   "lon": -157.861496,
+   "kind": "amenity/cafe",
+   "name": "Cafe Central",
+   "tags": {
+    "name": "Cafe Central",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5444052489",
+   "lat": 21.307787,
+   "lon": -157.860096,
+   "kind": "amenity/cafe",
+   "name": "Cafe Julia",
+   "tags": {
+    "name": "Cafe Julia",
+    "amenity": "cafe",
+    "addr:street": "Richards Street",
+    "addr:housenumber": "1040",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 11:00-14:00; Sa-Su off",
+    "phone": "+1-808-533-3334",
+    "website": "https://www.cafejuliahawaii.com/"
+   }
+  },
+  {
+   "id": "node/13389696051",
+   "lat": 21.299495,
+   "lon": -157.854488,
+   "kind": "amenity/cafe",
+   "name": "Café VNTG",
+   "tags": {
+    "name": "Café VNTG",
+    "amenity": "cafe",
+    "addr:street": "Waimanu Street",
+    "addr:housenumber": "875",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 06:00-14:00",
+    "phone": "+1 855 868 4462",
+    "website": "https://www.vntg.inc/cafe"
+   }
+  },
+  {
+   "id": "way/293593315",
+   "lat": 21.311786,
+   "lon": -157.857006,
+   "kind": "amenity/fast_food",
+   "name": "Cafeteria",
+   "tags": {
+    "name": "Cafeteria",
+    "amenity": "fast_food",
+    "addr:street": "Queen Emma Street",
+    "addr:housenumber": "1302",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/152436931",
+   "lat": 21.308857,
+   "lon": -157.858237,
+   "kind": "tourism/museum",
+   "name": "Capitol Modern",
+   "tags": {
+    "name": "Capitol Modern",
+    "tourism": "museum",
+    "addr:street": "South Hotel Street",
+    "addr:housenumber": "250",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 10:00-16:00; PH off",
+    "phone": "+1 808 586 0900",
+    "website": "https://www.capitolmodern.org/"
+   }
+  },
+  {
+   "id": "relation/11361694",
+   "lat": 21.3109,
+   "lon": -157.857979,
+   "kind": "amenity/parking",
+   "name": "Capitol Place",
+   "tags": {
+    "name": "Capitol Place",
+    "amenity": "parking",
+    "addr:street": "Queen Emma Street",
+    "addr:housenumber": "1200",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/430143958",
+   "lat": 21.310722,
+   "lon": -157.859594,
+   "kind": "amenity/place_of_worship",
+   "name": "Cathedral Basilica of Our Lady of Peace",
+   "tags": {
+    "name": "Cathedral Basilica of Our Lady of Peace",
+    "amenity": "place_of_worship",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1184",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808-536-7036",
+    "website": "https://honolulucathedral.org/"
+   }
+  },
+  {
+   "id": "way/496123139",
+   "lat": 21.310885,
+   "lon": -157.859356,
+   "kind": "office/religion",
+   "name": "Catholic Diocese of Honolulu",
+   "tags": {
+    "name": "Catholic Diocese of Honolulu",
+    "office": "religion"
+   }
+  },
+  {
+   "id": "node/14071659925",
+   "lat": 21.310612,
+   "lon": -157.852581,
+   "kind": "leisure/park",
+   "name": "Ceasar and Eleanor Gomes Mini Park",
+   "tags": {
+    "name": "Ceasar and Eleanor Gomes Mini Park",
+    "leisure": "park",
+    "addr:street": "Pele Street",
+    "addr:housenumber": "1518",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14134259397",
+   "lat": 21.307771,
+   "lon": -157.860644,
+   "kind": "amenity/bank",
+   "name": "Central Pacific Bank",
+   "tags": {
+    "name": "Central Pacific Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5221464369",
+   "lat": 21.31237,
+   "lon": -157.861787,
+   "kind": "amenity/restaurant",
+   "name": "Char Hung Sut",
+   "tags": {
+    "name": "Char Hung Sut",
+    "amenity": "restaurant",
+    "addr:street": "North Pauahi Street",
+    "addr:housenumber": "64",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-538-3335",
+    "website": "https://charhungsutrestaurant.com/"
+   }
+  },
+  {
+   "id": "node/3664132886",
+   "lat": 21.299677,
+   "lon": -157.85714,
+   "kind": "amenity/charging_station",
+   "name": "ChargePoint",
+   "tags": {
+    "name": "ChargePoint",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/14134195797",
+   "lat": 21.30764,
+   "lon": -157.86237,
+   "kind": "office/financial_advisor",
+   "name": "Charles Schwab",
+   "tags": {
+    "name": "Charles Schwab",
+    "office": "financial_advisor",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "841",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 08:30-17:00; Sa-Su off",
+    "phone": "+1-808-532-9780",
+    "website": "https://www.schwab.com/branches/honolulu?branch_id=1011"
+   }
+  },
+  {
+   "id": "node/8668128620",
+   "lat": 21.312862,
+   "lon": -157.862752,
+   "kind": "amenity/fast_food",
+   "name": "Chau’s Fresh Fruit",
+   "tags": {
+    "name": "Chau’s Fresh Fruit",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/14134283120",
+   "lat": 21.311103,
+   "lon": -157.861823,
+   "kind": "craft/window_construction",
+   "name": "Cherry Creek Windows and Doors",
+   "tags": {
+    "name": "Cherry Creek Windows and Doors",
+    "craft": "window_construction",
+    "addr:street": "Nu'uanu Avenue",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "website": "https://www.cherrycreekwindows.com/hi"
+   }
+  },
+  {
+   "id": "way/487541402",
+   "lat": 21.303042,
+   "lon": -157.846398,
+   "kind": "amenity/fast_food",
+   "name": "Chick-fil-A",
+   "tags": {
+    "name": "Chick-fil-A",
+    "amenity": "fast_food",
+    "addr:street": "S Beretania St",
+    "addr:housenumber": "1056",
+    "opening_hours": "Mo-Sa 06:00-21:00",
+    "phone": "+1 808-460-7660"
+   }
+  },
+  {
+   "id": "node/11408614402",
+   "lat": 21.312072,
+   "lon": -157.863381,
+   "kind": "amenity/parking_entrance",
+   "name": "Chinatown Municipal Parking",
+   "tags": {
+    "name": "Chinatown Municipal Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/14134283121",
+   "lat": 21.310391,
+   "lon": -157.861465,
+   "kind": "shop/jewelry",
+   "name": "Chong's Jewelry and Watch",
+   "tags": {
+    "name": "Chong's Jewelry and Watch",
+    "shop": "jewelry",
+    "craft": "watchmaker",
+    "addr:street": "South Hotel Street",
+    "addr:housenumber": "58",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 11:00-16:30; Sa 11:00-16:00; Su off",
+    "phone": "+1 808-536-4705",
+    "website": "https://chongsjewelry.com/"
+   }
+  },
+  {
+   "id": "node/14134246107",
+   "lat": 21.312186,
+   "lon": -157.863205,
+   "kind": "shop/florist",
+   "name": "Cindy's Lei & Flower Shoppe",
+   "tags": {
+    "name": "Cindy's Lei & Flower Shoppe",
+    "shop": "florist",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1034",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 07:00-18:00; Su 07:00-16:00",
+    "phone": "+1 877-536-0007",
+    "website": "https://www.cindysleishoppe.com/"
+   }
+  },
+  {
+   "id": "node/6997388372",
+   "lat": 21.306703,
+   "lon": -157.862832,
+   "kind": "office/diplomatic",
+   "name": "Consulate General of New Zealand",
+   "tags": {
+    "name": "Consulate General of New Zealand",
+    "office": "diplomatic",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "733",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:00-17:00; Dec 23-31 off",
+    "phone": "+1 808 6755555",
+    "website": "https://www.mfat.govt.nz/en/countries-and-regions/north-america/united-states-of-america/new-zealand-consulate-general-honolulu/"
+   }
+  },
+  {
+   "id": "node/8652550530",
+   "lat": 21.3095,
+   "lon": -157.853173,
+   "kind": "shop/yes",
+   "name": "Corner Store",
+   "tags": {
+    "name": "Corner Store",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/14023935433",
+   "lat": 21.295395,
+   "lon": -157.854043,
+   "kind": "amenity/cafe",
+   "name": "Cotti Coffee",
+   "tags": {
+    "name": "Cotti Coffee",
+    "amenity": "cafe",
+    "addr:street": "Auahi Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-888-0038",
+    "website": "https://cotti.com"
+   }
+  },
+  {
+   "id": "node/12059153399",
+   "lat": 21.307542,
+   "lon": -157.862472,
+   "kind": "office/lawyer",
+   "name": "Cronin, Fried, Sekiya, Kekina & Fairbanks",
+   "tags": {
+    "name": "Cronin, Fried, Sekiya, Kekina & Fairbanks",
+    "office": "lawyer",
+    "addr:street": "Bishop Street, Suite 501",
+    "addr:housenumber": "841",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-12:00; Su off",
+    "phone": "+1-808-524-1433",
+    "website": "https://www.croninfried.com/"
+   }
+  },
+  {
+   "id": "node/14134278544",
+   "lat": 21.309392,
+   "lon": -157.86095,
+   "kind": "shop/convenience",
+   "name": "CU",
+   "tags": {
+    "name": "CU",
+    "shop": "convenience",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1088",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 06:00-23:00; Sa 07:00-23:00; Su 07:00-22:00",
+    "website": "https://www.nicetocuhawaii.com/"
+   }
+  },
+  {
+   "id": "node/13578076301",
+   "lat": 21.314865,
+   "lon": -157.860556,
+   "kind": "amenity/parking",
+   "name": "Cultural Plaza Parking Lot",
+   "tags": {
+    "name": "Cultural Plaza Parking Lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/14134147258",
+   "lat": 21.312589,
+   "lon": -157.862556,
+   "kind": "shop/gift",
+   "name": "Cute Hawaii Gifts",
+   "tags": {
+    "name": "Cute Hawaii Gifts",
+    "shop": "gift",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1120",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/238686937",
+   "lat": 21.296614,
+   "lon": -157.861429,
+   "kind": "shop/car",
+   "name": "Cutter Chevrolet",
+   "tags": {
+    "name": "Cutter Chevrolet",
+    "shop": "car",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "711",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 08:30-20:00; Su 09:00-17:00",
+    "phone": "+1 808-564-9894",
+    "website": "https://www.cutterchevy.com"
+   }
+  },
+  {
+   "id": "node/10688046117",
+   "lat": 21.310203,
+   "lon": -157.861299,
+   "kind": "shop/variety_store",
+   "name": "Daiso Japan",
+   "tags": {
+    "name": "Daiso Japan",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Sa 08:00-18:00; Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/7678019607",
+   "lat": 21.310542,
+   "lon": -157.860449,
+   "kind": "shop/beauty",
+   "name": "Dashing Diva",
+   "tags": {
+    "name": "Dashing Diva",
+    "shop": "beauty",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1146",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 521 8808",
+    "website": "http://www.dashingdivashawaii.com"
+   }
+  },
+  {
+   "id": "node/14023935432",
+   "lat": 21.295498,
+   "lon": -157.854296,
+   "kind": "amenity/cafe",
+   "name": "Dean and Deluca",
+   "tags": {
+    "name": "Dean and Deluca",
+    "amenity": "cafe",
+    "addr:street": "Auahi Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "phone": "+1-808-367-0300",
+    "website": "https://www.deandeluca-hawaii.com/location/kakaako-koula-store/"
+   }
+  },
+  {
+   "id": "node/7793424562",
+   "lat": 21.305992,
+   "lon": -157.860587,
+   "kind": "office/government",
+   "name": "Department of Commerence and Consumer Affairs Business Registration",
+   "tags": {
+    "name": "Department of Commerence and Consumer Affairs Business Registration",
+    "office": "government",
+    "addr:street": "Merchant Street",
+    "addr:housenumber": "335",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+1 808 586 2727"
+   }
+  },
+  {
+   "id": "way/126582552",
+   "lat": 21.30428,
+   "lon": -157.861231,
+   "kind": "office/government",
+   "name": "Department of Labor and Industrial Relations",
+   "tags": {
+    "name": "Department of Labor and Industrial Relations",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4248344544",
+   "lat": 21.312307,
+   "lon": -157.862654,
+   "kind": "amenity/college",
+   "name": "DeRose Method Hawaii",
+   "tags": {
+    "name": "DeRose Method Hawaii",
+    "amenity": "college",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1109",
+    "phone": "+1 808 7799712",
+    "website": "http://www.derosemethodhawaii.com"
+   }
+  },
+  {
+   "id": "node/14134164807",
+   "lat": 21.312661,
+   "lon": -157.862454,
+   "kind": "shop/beauty",
+   "name": "Diane's Beauty Salon and Spa",
+   "tags": {
+    "name": "Diane's Beauty Salon and Spa",
+    "shop": "beauty",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1120",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14134255209",
+   "lat": 21.30566,
+   "lon": -157.859764,
+   "kind": "tourism/information",
+   "name": "Display of Courage",
+   "tags": {
+    "name": "Display of Courage",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/500345510",
+   "lat": 21.309025,
+   "lon": -157.858753,
+   "kind": "amenity/courthouse",
+   "name": "District Court - Traffic",
+   "tags": {
+    "name": "District Court - Traffic",
+    "amenity": "courthouse",
+    "addr:street": "Alakea Street",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/9347781698",
+   "lat": 21.311225,
+   "lon": -157.863152,
+   "kind": "shop/clothes",
+   "name": "Do’s Journal",
+   "tags": {
+    "name": "Do’s Journal",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/147104940",
+   "lat": 21.308648,
+   "lon": -157.850695,
+   "kind": "leisure/park",
+   "name": "Dole Park",
+   "tags": {
+    "name": "Dole Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/7675619617",
+   "lat": 21.307328,
+   "lon": -157.86173,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9824063417",
+   "lat": 21.296791,
+   "lon": -157.851121,
+   "kind": "amenity/restaurant",
+   "name": "Doraku Sushi",
+   "tags": {
+    "name": "Doraku Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Kapiolani Boulevard",
+    "addr:housenumber": "1009"
+   }
+  },
+  {
+   "id": "node/5733570614",
+   "lat": 21.300441,
+   "lon": -157.859889,
+   "kind": "shop/supermarket",
+   "name": "Down To Earth",
+   "tags": {
+    "name": "Down To Earth",
+    "shop": "supermarket",
+    "addr:street": "Keawe Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 06:30-22:00",
+    "phone": "+1 808 465-2512",
+    "website": "https://www.downtoearth.org/our-stores/store-locations/kakaako-oahu"
+   }
+  },
+  {
+   "id": "node/10762988930",
+   "lat": 21.309061,
+   "lon": -157.862549,
+   "kind": "amenity/cafe",
+   "name": "Downtown Coffee",
+   "tags": {
+    "name": "Downtown Coffee",
+    "amenity": "cafe",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "900",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://www.dtcoffee.com/"
+   }
+  },
+  {
+   "id": "node/4294120193",
+   "lat": 21.310897,
+   "lon": -157.860773,
+   "kind": "amenity/dentist",
+   "name": "Downtown Dental Group",
+   "tags": {
+    "name": "Downtown Dental Group",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Bethel Street",
+    "addr:housenumber": "1139"
+   }
+  },
+  {
+   "id": "node/14252994001",
+   "lat": 21.310794,
+   "lon": -157.862116,
+   "kind": "office/government",
+   "name": "Downtown Satellite City Hall",
+   "tags": {
+    "name": "Downtown Satellite City Hall",
+    "office": "government",
+    "addr:street": "Nuuanu Avenue",
+    "addr:housenumber": "1041",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:15-16:00"
+   }
+  },
+  {
+   "id": "way/289828122",
+   "lat": 21.310837,
+   "lon": -157.861581,
+   "kind": "leisure/park",
+   "name": "Dr. Sun Yat-Sen Memorial Park",
+   "tags": {
+    "name": "Dr. Sun Yat-Sen Memorial Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11129547301",
+   "lat": 21.310157,
+   "lon": -157.860968,
+   "kind": "amenity/cafe",
+   "name": "Drip Studio HNL",
+   "tags": {
+    "name": "Drip Studio HNL",
+    "amenity": "cafe",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1114",
+    "addr:postcode": "96813-2707",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:00-14:00; Sa-Su,PH 08:00-13:00",
+    "phone": "+1 808 200 7124",
+    "website": "https://dripstudiohnl.com"
+   }
+  },
+  {
+   "id": "node/6463696286",
+   "lat": 21.30176,
+   "lon": -157.850948,
+   "kind": "office/estate_agent",
+   "name": "Duc Ong Equity First Realty Hawaii, LLC",
+   "tags": {
+    "name": "Duc Ong Equity First Realty Hawaii, LLC",
+    "office": "estate_agent",
+    "addr:street": "Ward Avenue",
+    "addr:housenumber": "932",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1-808-278-0285",
+    "website": "https://kakaakocondoexpert.com/"
+   }
+  },
+  {
+   "id": "way/240877390",
+   "lat": 21.315359,
+   "lon": -157.857487,
+   "kind": "leisure/garden",
+   "name": "Economic Garden",
+   "tags": {
+    "name": "Economic Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/5035958621",
+   "lat": 21.297227,
+   "lon": -157.861115,
+   "kind": "amenity/car_rental",
+   "name": "Envy Rent",
+   "tags": {
+    "name": "Envy Rent",
+    "amenity": "car_rental",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "704",
+    "addr:postcode": "96813",
+    "opening_hours": "Mo-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/4343766092",
+   "lat": 21.30762,
+   "lon": -157.856958,
+   "kind": "tourism/artwork",
+   "name": "Father Damien Statue",
+   "tags": {
+    "name": "Father Damien Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9735902848",
+   "lat": 21.302688,
+   "lon": -157.858095,
+   "kind": "amenity/post_office",
+   "name": "FedEx Office",
+   "tags": {
+    "name": "FedEx Office",
+    "amenity": "post_office",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/7856262044",
+   "lat": 21.299544,
+   "lon": -157.85292,
+   "kind": "shop/car",
+   "name": "Ferrari",
+   "tags": {
+    "name": "Ferrari",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/5824610155",
+   "lat": 21.311201,
+   "lon": -157.862014,
+   "kind": "amenity/restaurant",
+   "name": "Fete",
+   "tags": {
+    "name": "Fete",
+    "amenity": "restaurant",
+    "addr:street": "North Hotel Street",
+    "addr:housenumber": "2",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-369-1390",
+    "website": "https://www.fetehawaii.com/"
+   }
+  },
+  {
+   "id": "way/820372807",
+   "lat": 21.310312,
+   "lon": -157.859696,
+   "kind": "office/financial",
+   "name": "Finanace Factors Center",
+   "tags": {
+    "name": "Finanace Factors Center",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/289828117",
+   "lat": 21.308775,
+   "lon": -157.862553,
+   "kind": "amenity/bank",
+   "name": "Financial Plaza of the Pacific ASB Tower",
+   "tags": {
+    "name": "Financial Plaza of the Pacific ASB Tower",
+    "amenity": "bank",
+    "addr:street": "South King Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/455365820",
+   "lat": 21.301292,
+   "lon": -157.846802,
+   "kind": "amenity/place_of_worship",
+   "name": "First Chinese Church of Christ",
+   "tags": {
+    "name": "First Chinese Church of Christ",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4826249869",
+   "lat": 21.310682,
+   "lon": -157.862886,
+   "kind": "amenity/atm",
+   "name": "First Hawaiian Bank",
+   "tags": {
+    "name": "First Hawaiian Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1649874035",
+   "lat": 21.307865,
+   "lon": -157.861378,
+   "kind": "amenity/bank",
+   "name": "First Hawaiian Bank Headquarters Branch",
+   "tags": {
+    "name": "First Hawaiian Bank Headquarters Branch",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/487541406",
+   "lat": 21.303359,
+   "lon": -157.8472,
+   "kind": "amenity/place_of_worship",
+   "name": "First United Methodist Church",
+   "tags": {
+    "name": "First United Methodist Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14134250764",
+   "lat": 21.309889,
+   "lon": -157.861363,
+   "kind": "shop/stationery",
+   "name": "Fisher Hawaii",
+   "tags": {
+    "name": "Fisher Hawaii",
+    "shop": "stationery",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1072",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:30-16:00; Sa 09:00-15:00; Su off",
+    "phone": "+1-808-524-0700",
+    "website": "https://store.fisherhawaii.net/"
+   }
+  },
+  {
+   "id": "way/146458593",
+   "lat": 21.299666,
+   "lon": -157.859077,
+   "kind": "shop/stationery",
+   "name": "Fisher Hawaii",
+   "tags": {
+    "name": "Fisher Hawaii",
+    "shop": "stationery",
+    "addr:street": "Pohukaina Street",
+    "addr:housenumber": "690",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 524 8770",
+    "website": "http://fisherhawaii.biz/"
+   }
+  },
+  {
+   "id": "node/5073969509",
+   "lat": 21.306994,
+   "lon": -157.861173,
+   "kind": "amenity/bank",
+   "name": "FNL Insurance Company, LTD",
+   "tags": {
+    "name": "FNL Insurance Company, LTD",
+    "amenity": "bank",
+    "addr:street": "Merchant Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/12289370557",
+   "lat": 21.31452,
+   "lon": -157.861297,
+   "kind": "amenity/restaurant",
+   "name": "Fook Lam Restaurant",
+   "tags": {
+    "name": "Fook Lam Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "North Beretania Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "96817",
+    "opening_hours": "We-Mo 08:00-14:00",
+    "phone": "+18085858583;+18085239168"
+   }
+  },
+  {
+   "id": "node/13411703129",
+   "lat": 21.302986,
+   "lon": -157.854142,
+   "kind": "amenity/place_of_worship",
+   "name": "Formation Church",
+   "tags": {
+    "name": "Formation Church",
+    "amenity": "place_of_worship",
+    "addr:street": "S King Street",
+    "addr:housenumber": "705",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://www.formationhawaii.org/"
+   }
+  },
+  {
+   "id": "node/9335953555",
+   "lat": 21.310757,
+   "lon": -157.860185,
+   "kind": "amenity/restaurant",
+   "name": "Fort Street Cafe",
+   "tags": {
+    "name": "Fort Street Cafe",
+    "amenity": "restaurant",
+    "addr:street": "fort Street mall",
+    "addr:housenumber": "1152"
+   }
+  },
+  {
+   "id": "way/1149561008",
+   "lat": 21.310996,
+   "lon": -157.859419,
+   "kind": "leisure/park",
+   "name": "Fort Street Mall Mini Park",
+   "tags": {
+    "name": "Fort Street Mall Mini Park",
+    "leisure": "park",
+    "addr:street": "Fort Street",
+    "addr:housenumber": "1199",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/9362994819",
+   "lat": 21.312242,
+   "lon": -157.857773,
+   "kind": "amenity/cafe",
+   "name": "Fortune Tea",
+   "tags": {
+    "name": "Fortune Tea",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/496676963",
+   "lat": 21.304195,
+   "lon": -157.85471,
+   "kind": "office/government",
+   "name": "Frank Fasi Honolulu Municipal Building",
+   "tags": {
+    "name": "Frank Fasi Honolulu Municipal Building",
+    "office": "government",
+    "addr:street": "South King Street",
+    "addr:housenumber": "650",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:45-16:30",
+    "website": "https://www.honolulu.gov/"
+   }
+  },
+  {
+   "id": "node/7856262047",
+   "lat": 21.299598,
+   "lon": -157.85296,
+   "kind": "shop/car",
+   "name": "Genesis",
+   "tags": {
+    "name": "Genesis",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/10086048715",
+   "lat": 21.311218,
+   "lon": -157.86103,
+   "kind": "shop/interior_decoration",
+   "name": "Ginger 13",
+   "tags": {
+    "name": "Ginger 13",
+    "shop": "interior_decoration",
+    "opening_hours": "Mo,Su off; Tu-Fr 11:00-17:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/5824610255",
+   "lat": 21.311271,
+   "lon": -157.86207,
+   "kind": "amenity/restaurant",
+   "name": "Giovedi",
+   "tags": {
+    "name": "Giovedi",
+    "amenity": "restaurant",
+    "addr:street": "North Hotel Street",
+    "addr:housenumber": "10",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo off; Tu-We,Su 17:00-22:00; Th-Sa 17:00-23:00",
+    "phone": "+1 808-723-9049",
+    "website": "https://www.giovedihawaii.com/"
+   }
+  },
+  {
+   "id": "node/13568269076",
+   "lat": 21.299528,
+   "lon": -157.854509,
+   "kind": "craft/glaziery",
+   "name": "GLZR",
+   "tags": {
+    "name": "GLZR",
+    "craft": "glaziery",
+    "addr:street": "Waimanu Street",
+    "addr:housenumber": "875",
+    "addr:postcode": "96813-5271",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "phone": "+1-855-704-5277",
+    "website": "https://www.glzr.co/"
+   }
+  },
+  {
+   "id": "node/9347773173",
+   "lat": 21.312055,
+   "lon": -157.863887,
+   "kind": "amenity/restaurant",
+   "name": "Golden Palace",
+   "tags": {
+    "name": "Golden Palace",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1361012147",
+   "lat": 21.302104,
+   "lon": -157.84601,
+   "kind": "shop/charity",
+   "name": "Goodwill",
+   "tags": {
+    "name": "Goodwill",
+    "shop": "charity",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "1075",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+18085211798",
+    "website": "https://www.goodwillhawaii.org/"
+   }
+  },
+  {
+   "id": "node/14134195751",
+   "lat": 21.312051,
+   "lon": -157.863067,
+   "kind": "shop/yes",
+   "name": "Guan Hua Company",
+   "tags": {
+    "name": "Guan Hua Company",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/7671792269",
+   "lat": 21.299998,
+   "lon": -157.860436,
+   "kind": "shop/supermarket",
+   "name": "H Mart",
+   "tags": {
+    "name": "H Mart",
+    "shop": "supermarket",
+    "addr:street": "Keawe Street",
+    "addr:housenumber": "458",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+1 808 219 0924",
+    "website": "https://www.hmart.com/storelocator/index/index/id/73/"
+   }
+  },
+  {
+   "id": "node/7856262039",
+   "lat": 21.299814,
+   "lon": -157.853022,
+   "kind": "shop/hairdresser",
+   "name": "Hair Honolulu",
+   "tags": {
+    "name": "Hair Honolulu",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "way/483308287",
+   "lat": 21.300133,
+   "lon": -157.858695,
+   "kind": "amenity/parking",
+   "name": "Halekauwila Place Parking",
+   "tags": {
+    "name": "Halekauwila Place Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/8334407477",
+   "lat": 21.297167,
+   "lon": -157.852923,
+   "kind": "amenity/pub",
+   "name": "Hana Koa Brewing Company",
+   "tags": {
+    "name": "Hana Koa Brewing Company",
+    "amenity": "pub",
+    "craft": "brewery",
+    "addr:street": "Kawaiahao Street",
+    "addr:housenumber": "962",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Th 12:00-22:00; Fr-Sa 11:00-23:00; Su 10:00-21:00",
+    "phone": "+1-808-591-2337",
+    "website": "https://www.hanakoabrewing.com/"
+   }
+  },
+  {
+   "id": "node/13368792727",
+   "lat": 21.300098,
+   "lon": -157.858452,
+   "kind": "amenity/cafe",
+   "name": "Hana Tea",
+   "tags": {
+    "name": "Hana Tea",
+    "amenity": "cafe",
+    "addr:street": "Halekauwila Street",
+    "addr:housenumber": "665",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Su 11:00-19:00",
+    "phone": "+1 808-535-5585;+1 808-232-8049;+1 808-535-8835",
+    "website": "https://www.hanatea808.com"
+   }
+  },
+  {
+   "id": "node/11147368392",
+   "lat": 21.297865,
+   "lon": -157.861139,
+   "kind": "amenity/fast_food",
+   "name": "Hank’s Hautedogs",
+   "tags": {
+    "name": "Hank’s Hautedogs",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th 11:00-16:00; Fr-Sa 11:00-19:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/13810138983",
+   "lat": 21.295467,
+   "lon": -157.854215,
+   "kind": "amenity/cafe",
+   "name": "Happy Lemon",
+   "tags": {
+    "name": "Happy Lemon",
+    "amenity": "cafe",
+    "addr:street": "Auahi Street",
+    "addr:housenumber": "1000",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-367-1037",
+    "website": "https://www.happylemonusa.com/"
+   }
+  },
+  {
+   "id": "way/1458235707",
+   "lat": 21.311325,
+   "lon": -157.8653,
+   "kind": "amenity/police",
+   "name": "Harbor Police Station",
+   "tags": {
+    "name": "Harbor Police Station",
+    "amenity": "police",
+    "addr:street": "Nimitz Highway",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/452622384",
+   "lat": 21.314134,
+   "lon": -157.856978,
+   "kind": "amenity/kindergarten",
+   "name": "Harris Preschool",
+   "tags": {
+    "name": "Harris Preschool",
+    "amenity": "kindergarten",
+    "addr:street": "South Vineyard Boulevard",
+    "addr:housenumber": "20",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 532 4175"
+   }
+  },
+  {
+   "id": "way/452622385",
+   "lat": 21.314484,
+   "lon": -157.857241,
+   "kind": "amenity/place_of_worship",
+   "name": "Harris United Methodist Church",
+   "tags": {
+    "name": "Harris United Methodist Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/148014807",
+   "lat": 21.306557,
+   "lon": -157.865597,
+   "kind": "amenity/university",
+   "name": "Hawai‘i Pacific University",
+   "tags": {
+    "name": "Hawai‘i Pacific University",
+    "amenity": "university",
+    "addr:street": "Aloha Tower Drive",
+    "addr:housenumber": "1",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 544-0200",
+    "website": "https://www.hpu.edu"
+   }
+  },
+  {
+   "id": "node/10172138241",
+   "lat": 21.304869,
+   "lon": -157.859158,
+   "kind": "office/government",
+   "name": "Hawaiʻi Criminal Justice Data Center",
+   "tags": {
+    "name": "Hawaiʻi Criminal Justice Data Center",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/12289370558",
+   "lat": 21.314618,
+   "lon": -157.860897,
+   "kind": "office/religion",
+   "name": "Hawaii Chinese Christian Mission Gospel Center",
+   "tags": {
+    "name": "Hawaii Chinese Christian Mission Gospel Center",
+    "office": "religion"
+   }
+  },
+  {
+   "id": "node/4124448429",
+   "lat": 21.305475,
+   "lon": -157.855646,
+   "kind": "office/government",
+   "name": "Hawaii Department of Accounting and General Services",
+   "tags": {
+    "name": "Hawaii Department of Accounting and General Services",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/161726897",
+   "lat": 21.309267,
+   "lon": -157.855512,
+   "kind": "office/government",
+   "name": "Hawaii Department of Education",
+   "tags": {
+    "name": "Hawaii Department of Education",
+    "office": "government",
+    "addr:street": "Miller Street",
+    "addr:housenumber": "1390",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/4124448428",
+   "lat": 21.305705,
+   "lon": -157.855356,
+   "kind": "office/government",
+   "name": "Hawaii Department of Land & Natural Resources",
+   "tags": {
+    "name": "Hawaii Department of Land & Natural Resources",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11140202165",
+   "lat": 21.311446,
+   "lon": -157.861576,
+   "kind": "amenity/trade_school",
+   "name": "Hawaii Institute Of Hair Design",
+   "tags": {
+    "name": "Hawaii Institute Of Hair Design",
+    "amenity": "trade_school"
+   }
+  },
+  {
+   "id": "node/7767850578",
+   "lat": 21.303794,
+   "lon": -157.856788,
+   "kind": "tourism/museum",
+   "name": "Hawaii Mission Houses Museum",
+   "tags": {
+    "name": "Hawaii Mission Houses Museum",
+    "tourism": "museum",
+    "addr:street": "South King Street",
+    "addr:housenumber": "553",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Sa 10:00-16:00",
+    "phone": "+1 808 447 3910",
+    "website": "https://www.missionhouses.org/"
+   }
+  },
+  {
+   "id": "way/1157702664",
+   "lat": 21.309166,
+   "lon": -157.86258,
+   "kind": "amenity/university",
+   "name": "Hawaii Pacific University at Pioneer Plaza",
+   "tags": {
+    "name": "Hawaii Pacific University at Pioneer Plaza",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "way/830440951",
+   "lat": 21.306316,
+   "lon": -157.857921,
+   "kind": "office/government",
+   "name": "Hawaii State Archives",
+   "tags": {
+    "name": "Hawaii State Archives",
+    "office": "government",
+    "addr:street": "South King Street",
+    "addr:housenumber": "364",
+    "addr:postcode": "96815",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa-Su,PH off",
+    "phone": "+1 808-586-0329",
+    "website": "https://ags.hawaii.gov/archives/"
+   }
+  },
+  {
+   "id": "relation/1267925",
+   "lat": 21.307343,
+   "lon": -157.857301,
+   "kind": "office/government",
+   "name": "Hawaii State Capitol",
+   "tags": {
+    "name": "Hawaii State Capitol",
+    "office": "government",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "415",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/134104671",
+   "lat": 21.307678,
+   "lon": -157.855813,
+   "kind": "office/government",
+   "name": "Hawaii State Department of Health",
+   "tags": {
+    "name": "Hawaii State Department of Health",
+    "office": "government",
+    "addr:street": "Punchbowl Street",
+    "addr:housenumber": "1250",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-586-4400",
+    "website": "https://health.hawaii.gov/"
+   }
+  },
+  {
+   "id": "node/7678700961",
+   "lat": 21.307164,
+   "lon": -157.861438,
+   "kind": "amenity/bank",
+   "name": "Hawaii State Federal Credit Union",
+   "tags": {
+    "name": "Hawaii State Federal Credit Union",
+    "amenity": "bank",
+    "addr:street": "Alakea Street",
+    "addr:housenumber": "1099",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+1 808 426 4370",
+    "website": "https://www.hawaiistatefcu.com/locations-atms/main-branch/"
+   }
+  },
+  {
+   "id": "way/822061016",
+   "lat": 21.302559,
+   "lon": -157.859888,
+   "kind": "amenity/bank",
+   "name": "Hawaii State Federal Credit Union",
+   "tags": {
+    "name": "Hawaii State Federal Credit Union",
+    "amenity": "bank",
+    "addr:street": "Halekauwila Street",
+    "addr:housenumber": "560",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "phone": "+1 808 447 7810",
+    "website": "https://www.hawaiistatefcu.com/locations-atms/main-branch/"
+   }
+  },
+  {
+   "id": "way/162292392",
+   "lat": 21.305259,
+   "lon": -157.855408,
+   "kind": "tourism/memorial",
+   "name": "Hawaii State Law Enforcement Memorial (Future)",
+   "tags": {
+    "name": "Hawaii State Law Enforcement Memorial (Future)",
+    "tourism": "memorial"
+   }
+  },
+  {
+   "id": "relation/11351641",
+   "lat": 21.305909,
+   "lon": -157.857543,
+   "kind": "amenity/library",
+   "name": "Hawaii State Library",
+   "tags": {
+    "name": "Hawaii State Library",
+    "amenity": "library",
+    "addr:street": "South King Street",
+    "addr:housenumber": "478",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo,Tu,We,Sa 09:00-16:00; Th 09:00-19:00; Fr 11:00-16:00"
+   }
+  },
+  {
+   "id": "way/290245000",
+   "lat": 21.311015,
+   "lon": -157.861268,
+   "kind": "amenity/theatre",
+   "name": "Hawaii Theatre",
+   "tags": {
+    "name": "Hawaii Theatre",
+    "amenity": "theatre",
+    "addr:street": "Bethel Street",
+    "addr:housenumber": "1130",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14134195752",
+   "lat": 21.311849,
+   "lon": -157.863809,
+   "kind": "shop/art",
+   "name": "Hawaiian Asian Art",
+   "tags": {
+    "name": "Hawaiian Asian Art",
+    "shop": "art",
+    "addr:street": "North King Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/14134171371",
+   "lat": 21.308671,
+   "lon": -157.862901,
+   "kind": "office/company",
+   "name": "Hawaiian Host Group",
+   "tags": {
+    "name": "Hawaiian Host Group",
+    "office": "company",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "851",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808-848-0500",
+    "website": "https://www.hawaiianhostgroup.com/"
+   }
+  },
+  {
+   "id": "way/1306014644",
+   "lat": 21.314105,
+   "lon": -157.853504,
+   "kind": "shop/candles",
+   "name": "Hawaiian Paradise Candies",
+   "tags": {
+    "name": "Hawaiian Paradise Candies",
+    "shop": "candles",
+    "addr:street": "South School Street",
+    "addr:housenumber": "128",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-599-8777"
+   }
+  },
+  {
+   "id": "way/459512214",
+   "lat": 21.30415,
+   "lon": -157.849592,
+   "kind": "amenity/fuel",
+   "name": "Hele",
+   "tags": {
+    "name": "Hele",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/462057949",
+   "lat": 21.302765,
+   "lon": -157.853308,
+   "kind": "amenity/fuel",
+   "name": "Hele",
+   "tags": {
+    "name": "Hele",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/14060380531",
+   "lat": 21.298639,
+   "lon": -157.85633,
+   "kind": "leisure/sports_centre",
+   "name": "HiClimb | Rock Climbing and Yoga",
+   "tags": {
+    "name": "HiClimb | Rock Climbing and Yoga",
+    "leisure": "sports_centre",
+    "addr:street": "Ilaniwai Street",
+    "addr:housenumber": "825",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://www.hawaiiclimb.com/"
+   }
+  },
+  {
+   "id": "node/4233840300",
+   "lat": 21.297622,
+   "lon": -157.861467,
+   "kind": "amenity/restaurant",
+   "name": "Highway Inn",
+   "tags": {
+    "name": "Highway Inn",
+    "amenity": "restaurant",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "680",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 954 4955",
+    "website": "https://www.myhighwayinn.com/"
+   }
+  },
+  {
+   "id": "node/13451231054",
+   "lat": 21.304156,
+   "lon": -157.849761,
+   "kind": "amenity/atm",
+   "name": "Hilt Bitcoin ATM",
+   "tags": {
+    "name": "Hilt Bitcoin ATM",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "website": "https://www.hiltventures.com/honolulu-beretania-atm"
+   }
+  },
+  {
+   "id": "node/14134173127",
+   "lat": 21.312383,
+   "lon": -157.862468,
+   "kind": "amenity/restaurant",
+   "name": "HK Cafe",
+   "tags": {
+    "name": "HK Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1113",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/9382837975",
+   "lat": 21.294866,
+   "lon": -157.852956,
+   "kind": "amenity/fast_food",
+   "name": "Holey Grail",
+   "tags": {
+    "name": "Holey Grail",
+    "amenity": "fast_food",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "1001",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "07:00-21:00",
+    "website": "https://holeygraildonuts.com/"
+   }
+  },
+  {
+   "id": "node/12289370554",
+   "lat": 21.31433,
+   "lon": -157.861247,
+   "kind": "healthcare/physiotherapist",
+   "name": "HolistiCare Physical Therapy, LLC",
+   "tags": {
+    "name": "HolistiCare Physical Therapy, LLC",
+    "healthcare": "physiotherapist"
+   }
+  },
+  {
+   "id": "node/9861710278",
+   "lat": 21.310586,
+   "lon": -157.863085,
+   "kind": "amenity/bank",
+   "name": "HomeStreet Bank",
+   "tags": {
+    "name": "HomeStreet Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/487541387",
+   "lat": 21.305069,
+   "lon": -157.852262,
+   "kind": "shop/furniture",
+   "name": "HomeWorld Furniture",
+   "tags": {
+    "name": "HomeWorld Furniture",
+    "shop": "furniture",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "702",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 10:30-18:30, Tu off",
+    "website": "https://www.homeworld.com/"
+   }
+  },
+  {
+   "id": "node/7764578028",
+   "lat": 21.310447,
+   "lon": -157.858031,
+   "kind": "shop/car",
+   "name": "Honda",
+   "tags": {
+    "name": "Honda",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/10688046119",
+   "lat": 21.314764,
+   "lon": -157.860947,
+   "kind": "amenity/restaurant",
+   "name": "Hong Kong Noodle House",
+   "tags": {
+    "name": "Hong Kong Noodle House",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12393219350",
+   "lat": 21.301975,
+   "lon": -157.8622,
+   "kind": "shop/appliance",
+   "name": "Honolulu Appliance Repair Pro",
+   "tags": {
+    "name": "Honolulu Appliance Repair Pro",
+    "shop": "appliance",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "500",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+1 808-518-2966",
+    "website": "https://honoluluappliancerepairpro.com/"
+   }
+  },
+  {
+   "id": "way/293666182",
+   "lat": 21.297242,
+   "lon": -157.860565,
+   "kind": "craft/brewery",
+   "name": "Honolulu Beer Works",
+   "tags": {
+    "name": "Honolulu Beer Works",
+    "craft": "brewery",
+    "addr:street": "Cooke Street",
+    "addr:housenumber": "328",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00",
+    "phone": "+1 808-589-2337",
+    "website": "https://www.honolulubeerworks.com/"
+   }
+  },
+  {
+   "id": "way/819275045",
+   "lat": 21.306149,
+   "lon": -157.853141,
+   "kind": "office/water_utility",
+   "name": "Honolulu Board of Water Supply",
+   "tags": {
+    "name": "Honolulu Board of Water Supply",
+    "office": "water_utility"
+   }
+  },
+  {
+   "id": "node/2925400707",
+   "lat": 21.307197,
+   "lon": -157.862966,
+   "kind": "amenity/cafe",
+   "name": "Honolulu Cafe",
+   "tags": {
+    "name": "Honolulu Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/134282874",
+   "lat": 21.302598,
+   "lon": -157.858913,
+   "kind": "office/government",
+   "name": "Honolulu Fire Department Headquarters",
+   "tags": {
+    "name": "Honolulu Fire Department Headquarters",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/302533173",
+   "lat": 21.311199,
+   "lon": -157.858939,
+   "kind": "amenity/fire_station",
+   "name": "Honolulu Fire Deptartment Central Station",
+   "tags": {
+    "name": "Honolulu Fire Deptartment Central Station",
+    "amenity": "fire_station",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "104",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/307660454",
+   "lat": 21.296579,
+   "lon": -157.852218,
+   "kind": "shop/furniture",
+   "name": "Honolulu Furniture Company",
+   "tags": {
+    "name": "Honolulu Furniture Company",
+    "shop": "furniture",
+    "addr:street": "Cummins Street",
+    "addr:housenumber": "527",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "website": "https://www.honolulufurniturecompany.com/"
+   }
+  },
+  {
+   "id": "way/61956010",
+   "lat": 21.305267,
+   "lon": -157.856992,
+   "kind": "amenity/townhall",
+   "name": "Honolulu Hale",
+   "tags": {
+    "name": "Honolulu Hale",
+    "amenity": "townhall",
+    "addr:street": "South King Street",
+    "addr:housenumber": "530",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/62602973",
+   "lat": 21.302708,
+   "lon": -157.847768,
+   "kind": "office/educational_institution",
+   "name": "Honolulu Museum of Art School",
+   "tags": {
+    "name": "Honolulu Museum of Art School",
+    "office": "educational_institution",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/5038210927",
+   "lat": 21.303339,
+   "lon": -157.850118,
+   "kind": "amenity/clinic",
+   "name": "Honolulu Plastic Surgery Center",
+   "tags": {
+    "name": "Honolulu Plastic Surgery Center",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Ward Avenue",
+    "addr:housenumber": "1100",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1-808-725-2114",
+    "website": "http://honoluluplasticsurgerycenter.com/"
+   }
+  },
+  {
+   "id": "relation/11382168",
+   "lat": 21.303999,
+   "lon": -157.851477,
+   "kind": "amenity/police",
+   "name": "Honolulu Police Department Headquarters",
+   "tags": {
+    "name": "Honolulu Police Department Headquarters",
+    "amenity": "police",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "801",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://honolulupd.org"
+   }
+  },
+  {
+   "id": "node/5908797485",
+   "lat": 21.304064,
+   "lon": -157.851284,
+   "kind": "tourism/museum",
+   "name": "Honolulu Police Department Museum",
+   "tags": {
+    "name": "Honolulu Police Department Museum",
+    "tourism": "museum",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "801",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "website": "http://www.honolulupd.org/community/index.php?page=museum"
+   }
+  },
+  {
+   "id": "node/7785909095",
+   "lat": 21.30386,
+   "lon": -157.851294,
+   "kind": "shop/convenience",
+   "name": "Honolulu Police Department Snack Shop",
+   "tags": {
+    "name": "Honolulu Police Department Snack Shop",
+    "shop": "convenience",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "801",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 06:30-21:30",
+    "phone": "+1 808 523 0280",
+    "website": "https://honolulupd.org"
+   }
+  },
+  {
+   "id": "node/14133743506",
+   "lat": 21.304603,
+   "lon": -157.850833,
+   "kind": "office/association",
+   "name": "Honolulu Police Relief Association",
+   "tags": {
+    "name": "Honolulu Police Relief Association",
+    "office": "association"
+   }
+  },
+  {
+   "id": "way/488212530",
+   "lat": 21.309227,
+   "lon": -157.857078,
+   "kind": "amenity/theatre",
+   "name": "Honolulu Theatre for Youth @ Tenney Theatre",
+   "tags": {
+    "name": "Honolulu Theatre for Youth @ Tenney Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/1040082130",
+   "lat": 21.314152,
+   "lon": -157.858785,
+   "kind": "shop/funeral_directors",
+   "name": "Hosoi Chapel",
+   "tags": {
+    "name": "Hosoi Chapel",
+    "shop": "funeral_directors"
+   }
+  },
+  {
+   "id": "way/495467882",
+   "lat": 21.29727,
+   "lon": -157.856713,
+   "kind": "craft/brewery",
+   "name": "Howzit Brewing",
+   "tags": {
+    "name": "Howzit Brewing",
+    "craft": "brewery"
+   }
+  },
+  {
+   "id": "way/292622176",
+   "lat": 21.306927,
+   "lon": -157.85958,
+   "kind": "leisure/bandstand",
+   "name": "ʻIolani Bandstand",
+   "tags": {
+    "name": "ʻIolani Bandstand",
+    "leisure": "bandstand",
+    "website": "https://www.iolanipalace.org/sacred-palace/palace-grounds/keliiponi-hale-the-coronation-pavilion/"
+   }
+  },
+  {
+   "id": "way/67136074",
+   "lat": 21.306815,
+   "lon": -157.858766,
+   "kind": "tourism/museum",
+   "name": "ʻIolani Palace",
+   "tags": {
+    "name": "ʻIolani Palace",
+    "tourism": "museum",
+    "addr:street": "South King Street",
+    "addr:housenumber": "364",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Sa 09:00-16:00; PH off",
+    "phone": "+1 808-522-0822",
+    "website": "https://www.iolanipalace.org/"
+   }
+  },
+  {
+   "id": "way/67136075",
+   "lat": 21.306756,
+   "lon": -157.858782,
+   "kind": "leisure/park",
+   "name": "ʻIolani Palace Grounds",
+   "tags": {
+    "name": "ʻIolani Palace Grounds",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13519566769",
+   "lat": 21.294397,
+   "lon": -157.858056,
+   "kind": "amenity/fast_food",
+   "name": "ʻŌmaʻo Man",
+   "tags": {
+    "name": "ʻŌmaʻo Man",
+    "amenity": "fast_food",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "1011",
+    "addr:postcode": "96814-4908",
+    "addr:city": "Honolulu",
+    "opening_hours": "Sa 07:30-12:00",
+    "website": "https://www.omaomanhawaii.com"
+   }
+  },
+  {
+   "id": "node/2972073090",
+   "lat": 21.297021,
+   "lon": -157.85693,
+   "kind": "amenity/clinic",
+   "name": "Island Natural Medicine, LLC",
+   "tags": {
+    "name": "Island Natural Medicine, LLC",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Kamani Street",
+    "addr:housenumber": "318",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/11677572923",
+   "lat": 21.311027,
+   "lon": -157.860557,
+   "kind": "amenity/restaurant",
+   "name": "J. Dolan's Pub",
+   "tags": {
+    "name": "J. Dolan's Pub",
+    "amenity": "restaurant",
+    "addr:street": "Bethel Street",
+    "addr:housenumber": "1147"
+   }
+  },
+  {
+   "id": "node/11624420001",
+   "lat": 21.298977,
+   "lon": -157.853086,
+   "kind": "amenity/fast_food",
+   "name": "Jack in the Box",
+   "tags": {
+    "name": "Jack in the Box",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4450009140",
+   "lat": 21.308409,
+   "lon": -157.860567,
+   "kind": "amenity/fast_food",
+   "name": "Jack in the Box",
+   "tags": {
+    "name": "Jack in the Box",
+    "amenity": "fast_food",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1001",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 06:00-17:00; Sa 07:00-15:00; Su closed",
+    "phone": "+1-808-523-9884",
+    "website": "https://locations.jackinthebox.com/us/hi/honolulu/1001-bishop-st"
+   }
+  },
+  {
+   "id": "node/7856262048",
+   "lat": 21.299299,
+   "lon": -157.852718,
+   "kind": "shop/car",
+   "name": "Jaguar",
+   "tags": {
+    "name": "Jaguar",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/14127572420",
+   "lat": 21.311002,
+   "lon": -157.853403,
+   "kind": "shop/car_repair",
+   "name": "Jiffy Lube",
+   "tags": {
+    "name": "Jiffy Lube",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/833273503",
+   "lat": 21.303665,
+   "lon": -157.853469,
+   "kind": "office/government",
+   "name": "Joint Traffic Management Center",
+   "tags": {
+    "name": "Joint Traffic Management Center",
+    "office": "government",
+    "addr:street": "South King Street",
+    "addr:housenumber": "710",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "website": "https://www8.honolulu.gov/dts/jtmc/"
+   }
+  },
+  {
+   "id": "way/146458588",
+   "lat": 21.301565,
+   "lon": -157.860914,
+   "kind": "amenity/parking",
+   "name": "Judiciary Complex Parking Structure",
+   "tags": {
+    "name": "Judiciary Complex Parking Structure",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4662320772",
+   "lat": 21.301709,
+   "lon": -157.848567,
+   "kind": "amenity/restaurant",
+   "name": "Junpuu",
+   "tags": {
+    "name": "Junpuu",
+    "amenity": "restaurant",
+    "addr:street": "South King Street",
+    "addr:housenumber": "1010",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "11:00-21:00"
+   }
+  },
+  {
+   "id": "node/14134173160",
+   "lat": 21.305634,
+   "lon": -157.859622,
+   "kind": "tourism/information",
+   "name": "Ka 'Au Wa'a Peleleu",
+   "tags": {
+    "name": "Ka 'Au Wa'a Peleleu",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/1548572992",
+   "lat": 21.296556,
+   "lon": -157.857668,
+   "kind": "leisure/park",
+   "name": "Ka La‘i o Kukuluāe‘o Park",
+   "tags": {
+    "name": "Ka La‘i o Kukuluāe‘o Park",
+    "leisure": "park",
+    "addr:street": "Auahi Street",
+    "addr:housenumber": "828",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "06:00-21:00"
+   }
+  },
+  {
+   "id": "node/7787908568",
+   "lat": 21.303365,
+   "lon": -157.854959,
+   "kind": "amenity/restaurant",
+   "name": "Kabuki Restaurant",
+   "tags": {
+    "name": "Kabuki Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Kapiolani Boulevard",
+    "addr:housenumber": "600",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 11:00-14:00,05:00-21:30",
+    "phone": "+1 808 545 5995"
+   }
+  },
+  {
+   "id": "node/11147395932",
+   "lat": 21.298171,
+   "lon": -157.861198,
+   "kind": "shop/clothes",
+   "name": "Kahala",
+   "tags": {
+    "name": "Kahala",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9573846208",
+   "lat": 21.294617,
+   "lon": -157.858742,
+   "kind": "amenity/marketplace",
+   "name": "Kakaako Farmers Marketplace",
+   "tags": {
+    "name": "Kakaako Farmers Marketplace",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "way/496676976",
+   "lat": 21.302883,
+   "lon": -157.859043,
+   "kind": "amenity/fire_station",
+   "name": "Kakaako Fire Station",
+   "tags": {
+    "name": "Kakaako Fire Station",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "way/1116603038",
+   "lat": 21.29577,
+   "lon": -157.861336,
+   "kind": "leisure/park",
+   "name": "Kakaako Makai Gateway Park",
+   "tags": {
+    "name": "Kakaako Makai Gateway Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9434803317",
+   "lat": 21.29947,
+   "lon": -157.859147,
+   "kind": "tourism/artwork",
+   "name": "Kakaako Street Art",
+   "tags": {
+    "name": "Kakaako Street Art",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/444705093",
+   "lat": 21.311365,
+   "lon": -157.85845,
+   "kind": "leisure/park",
+   "name": "Kamalii Mini Park",
+   "tags": {
+    "name": "Kamalii Mini Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/441864509",
+   "lat": 21.31265,
+   "lon": -157.854639,
+   "kind": "leisure/park",
+   "name": "Kamāmalu Playground",
+   "tags": {
+    "name": "Kamāmalu Playground",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/142219242",
+   "lat": 21.304346,
+   "lon": -157.857816,
+   "kind": "amenity/place_of_worship",
+   "name": "Kawaiaha'o Church",
+   "tags": {
+    "name": "Kawaiaha'o Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Punchbowl Street",
+    "addr:housenumber": "957",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/285099505",
+   "lat": 21.303391,
+   "lon": -157.857969,
+   "kind": "amenity/school",
+   "name": "Kawaiaha'o Church School",
+   "tags": {
+    "name": "Kawaiaha'o Church School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1547376104",
+   "lat": 21.300436,
+   "lon": -157.856072,
+   "kind": "leisure/park",
+   "name": "Kawaiahao Mini Park",
+   "tags": {
+    "name": "Kawaiahao Mini Park",
+    "leisure": "park",
+    "addr:street": "Kawaiahao Street",
+    "addr:housenumber": "739",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/490258423",
+   "lat": 21.295346,
+   "lon": -157.85211,
+   "kind": "amenity/kindergarten",
+   "name": "KCAA Muriel Preschool",
+   "tags": {
+    "name": "KCAA Muriel Preschool",
+    "amenity": "kindergarten",
+    "addr:street": "Kawaiahao Street",
+    "addr:housenumber": "1045",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "website": "https://kcaapreschools.org/muriel-preschool-kakaako/"
+   }
+  },
+  {
+   "id": "node/14133756229",
+   "lat": 21.304486,
+   "lon": -157.850793,
+   "kind": "amenity/childcare",
+   "name": "Kid's Gym",
+   "tags": {
+    "name": "Kid's Gym",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/1557641236",
+   "lat": 21.30572,
+   "lon": -157.859669,
+   "kind": "tourism/artwork",
+   "name": "King Kamehameha the Great Statue",
+   "tags": {
+    "name": "King Kamehameha the Great Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1557641253",
+   "lat": 21.30534,
+   "lon": -157.859911,
+   "kind": "tourism/museum",
+   "name": "King Kamehameha V Judiciary History Center",
+   "tags": {
+    "name": "King Kamehameha V Judiciary History Center",
+    "tourism": "museum",
+    "website": "https://www.jhchawaii.net/"
+   }
+  },
+  {
+   "id": "node/9900815888",
+   "lat": 21.302413,
+   "lon": -157.852229,
+   "kind": "amenity/studio",
+   "name": "KITV-4",
+   "tags": {
+    "name": "KITV-4",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/4467668230",
+   "lat": 21.307526,
+   "lon": -157.863293,
+   "kind": "amenity/restaurant",
+   "name": "Komala Curry House",
+   "tags": {
+    "name": "Komala Curry House",
+    "amenity": "restaurant",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "700",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 10:30-15:00",
+    "phone": "+1 808 498-7484"
+   }
+  },
+  {
+   "id": "node/4784122460",
+   "lat": 21.309593,
+   "lon": -157.86314,
+   "kind": "amenity/theatre",
+   "name": "Kumu Kahua Theatre",
+   "tags": {
+    "name": "Kumu Kahua Theatre",
+    "amenity": "theatre",
+    "addr:street": "Merchant Street",
+    "addr:housenumber": "46",
+    "addr:city": "Honolulu",
+    "phone": "+1 808-536-4441",
+    "website": "https://www.kumukahua.org/"
+   }
+  },
+  {
+   "id": "node/10688046118",
+   "lat": 21.309965,
+   "lon": -157.860938,
+   "kind": "amenity/fast_food",
+   "name": "L&L Drive-Inn",
+   "tags": {
+    "name": "L&L Drive-Inn",
+    "amenity": "fast_food",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1111",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 06:30-20:00; Sa 07:00-19:30; Su 07:00-19:00",
+    "phone": "+1 808-521-8891",
+    "website": "https://www.hawaiianbarbecue.com/locations/downtown"
+   }
+  },
+  {
+   "id": "node/6377287057",
+   "lat": 21.307643,
+   "lon": -157.86133,
+   "kind": "amenity/fast_food",
+   "name": "L&L Hawaiian Barbecue",
+   "tags": {
+    "name": "L&L Hawaiian Barbecue",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7856262045",
+   "lat": 21.299408,
+   "lon": -157.852805,
+   "kind": "shop/car",
+   "name": "Land Rover",
+   "tags": {
+    "name": "Land Rover",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/307666184",
+   "lat": 21.295465,
+   "lon": -157.852227,
+   "kind": "shop/household_linen",
+   "name": "Lava Lining",
+   "tags": {
+    "name": "Lava Lining",
+    "shop": "household_linen",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "1034",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "website": "http://nexttimelavaline.com"
+   }
+  },
+  {
+   "id": "node/12341090663",
+   "lat": 21.309051,
+   "lon": -157.862707,
+   "kind": "office/lawyer",
+   "name": "Law Office of James J. Stone",
+   "tags": {
+    "name": "Law Office of James J. Stone",
+    "office": "lawyer",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "900",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "phone": "+1 808-223-7810",
+    "website": "https://nulaw.net/"
+   }
+  },
+  {
+   "id": "node/14134368877",
+   "lat": 21.306378,
+   "lon": -157.865345,
+   "kind": "amenity/pub",
+   "name": "Lē'ahi Brewing Company",
+   "tags": {
+    "name": "Lē'ahi Brewing Company",
+    "amenity": "pub",
+    "addr:street": "Aloha Tower Drive",
+    "addr:housenumber": "1",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo,Th,Sa-Su 15:00-19:30; Tu-We off; Fr 15:00-20:00",
+    "website": "https://leahibrewingcompany.com/"
+   }
+  },
+  {
+   "id": "node/13174805460",
+   "lat": 21.314736,
+   "lon": -157.860997,
+   "kind": "amenity/restaurant",
+   "name": "Lee Ho Fook",
+   "tags": {
+    "name": "Lee Ho Fook",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Tu 10:00-18:30; We 10:00-15:00; Th-Sa 10:00-18:30; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4608594894",
+   "lat": 21.314225,
+   "lon": -157.861533,
+   "kind": "amenity/restaurant",
+   "name": "Legend Seafood Restaurant",
+   "tags": {
+    "name": "Legend Seafood Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "North Beretania Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 10:00-14:00,17:30-21:00; Su 08:00-14:00,17:30-21:00",
+    "phone": "+1808-532-1868",
+    "website": "https://www.legendseafoodhonolulu.com/"
+   }
+  },
+  {
+   "id": "node/14134275909",
+   "lat": 21.307195,
+   "lon": -157.861079,
+   "kind": "office/lawyer",
+   "name": "Leu & Okuda",
+   "tags": {
+    "name": "Leu & Okuda",
+    "office": "lawyer",
+    "addr:street": "Merchant Street",
+    "addr:housenumber": "222",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/367341080",
+   "lat": 21.302294,
+   "lon": -157.855299,
+   "kind": "shop/car",
+   "name": "Lexus Pre-Owned",
+   "tags": {
+    "name": "Lexus Pre-Owned",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/7738549037",
+   "lat": 21.310755,
+   "lon": -157.863809,
+   "kind": "amenity/cafe",
+   "name": "Local Joe",
+   "tags": {
+    "name": "Local Joe",
+    "amenity": "cafe",
+    "addr:street": "Marin Lane",
+    "addr:housenumber": "110",
+    "opening_hours": "Mo-Fr 06:30-17:00, Sa 08:00-13:00"
+   }
+  },
+  {
+   "id": "node/6759806393",
+   "lat": 21.301962,
+   "lon": -157.86266,
+   "kind": "shop/chemist",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/7207073398",
+   "lat": 21.297212,
+   "lon": -157.855253,
+   "kind": "amenity/pharmacy",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Halekauwila Street",
+    "addr:housenumber": "988",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "+1 808 913 6996",
+    "website": "https://www.cvs.com/store-locator/details-directions/10740"
+   }
+  },
+  {
+   "id": "node/7733295100",
+   "lat": 21.312767,
+   "lon": -157.858054,
+   "kind": "amenity/pharmacy",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Pali Highway",
+    "addr:housenumber": "1630",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "phone": "+1 808 536 5542",
+    "website": "https://www.cvs.com/store-locator/cvs-pharmacy-address/1330+Pali+Highway-Honolulu-HI-96813/storeid=9228?WT.mc_id=LS_GOOGLE_PHOTO_PT9228"
+   }
+  },
+  {
+   "id": "node/7747818750",
+   "lat": 21.301617,
+   "lon": -157.847511,
+   "kind": "amenity/pharmacy",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "South King Street",
+    "addr:housenumber": "1030",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-591-8402",
+    "website": "https://www.cvs.com/store-locator/honolulu-hi-pharmacies/1030-s-king-st-honolulu-hi-96814/storeid=10081"
+   }
+  },
+  {
+   "id": "way/289500471",
+   "lat": 21.3128,
+   "lon": -157.857986,
+   "kind": "shop/chemist",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "shop": "chemist",
+    "addr:street": "Pali Highway",
+    "addr:housenumber": "1630",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "phone": "+1 808 536 5542",
+    "website": "https://www.cvs.com/store-locator/cvs-pharmacy-address/1330+Pali+Highway-Honolulu-HI-96813/storeid=9228?WT.mc_id=LS_GOOGLE_PHOTO_PT9228"
+   }
+  },
+  {
+   "id": "way/305658494",
+   "lat": 21.30167,
+   "lon": -157.847599,
+   "kind": "shop/chemist",
+   "name": "Longs Drugs",
+   "tags": {
+    "name": "Longs Drugs",
+    "shop": "chemist",
+    "addr:street": "South King Street",
+    "addr:housenumber": "1030",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Su 05:00-24:00",
+    "phone": "+1-808-591-8402",
+    "website": "https://www.cvs.com/store-locator/honolulu-hi-pharmacies/1030-s-king-st-honolulu-hi-96814/storeid=10081"
+   }
+  },
+  {
+   "id": "node/11147395907",
+   "lat": 21.298127,
+   "lon": -157.86137,
+   "kind": "shop/chocolate",
+   "name": "Lonohana Chocolate",
+   "tags": {
+    "name": "Lonohana Chocolate",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/7856262040",
+   "lat": 21.299816,
+   "lon": -157.853149,
+   "kind": "shop/car",
+   "name": "Lotus",
+   "tags": {
+    "name": "Lotus",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/5750422422",
+   "lat": 21.311706,
+   "lon": -157.862301,
+   "kind": "amenity/restaurant",
+   "name": "Lucky Belly",
+   "tags": {
+    "name": "Lucky Belly",
+    "amenity": "restaurant",
+    "addr:street": "North Hotel Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/367803763",
+   "lat": 21.30672,
+   "lon": -157.855127,
+   "kind": "amenity/theatre",
+   "name": "Mabel Smyth Auditorium",
+   "tags": {
+    "name": "Mabel Smyth Auditorium",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/14134275335",
+   "lat": 21.309135,
+   "lon": -157.862457,
+   "kind": "amenity/restaurant",
+   "name": "Madame Saigon",
+   "tags": {
+    "name": "Madame Saigon",
+    "amenity": "restaurant",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "900",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808-523-3000",
+    "website": "https://www.madamesaigon.co/"
+   }
+  },
+  {
+   "id": "way/146458604",
+   "lat": 21.303214,
+   "lon": -157.860495,
+   "kind": "amenity/parking",
+   "name": "Makai Parking Garage",
+   "tags": {
+    "name": "Makai Parking Garage",
+    "amenity": "parking",
+    "addr:street": "Halekauwila Street",
+    "addr:housenumber": "530",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 07:00-17:00",
+    "phone": "+1 808 586 0352"
+   }
+  },
+  {
+   "id": "way/459512215",
+   "lat": 21.304227,
+   "lon": -157.849806,
+   "kind": "shop/convenience",
+   "name": "Mako's",
+   "tags": {
+    "name": "Mako's",
+    "shop": "convenience",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "882"
+   }
+  },
+  {
+   "id": "node/7016670186",
+   "lat": 21.308785,
+   "lon": -157.861061,
+   "kind": "amenity/restaurant",
+   "name": "Mama T's Ital Kitchen - Umeke Market",
+   "tags": {
+    "name": "Mama T's Ital Kitchen - Umeke Market",
+    "amenity": "restaurant",
+    "addr:street": "Bishop Street",
+    "addr:housenumber": "1001",
+    "addr:postcode": "96813",
+    "opening_hours": "Mo-Fr 08:00-14:30"
+   }
+  },
+  {
+   "id": "node/7704518984",
+   "lat": 21.313595,
+   "lon": -157.858428,
+   "kind": "amenity/restaurant",
+   "name": "Mandoo House",
+   "tags": {
+    "name": "Mandoo House",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14134171372",
+   "lat": 21.308983,
+   "lon": -157.862722,
+   "kind": "shop/jewelry",
+   "name": "Margie's Jewelers",
+   "tags": {
+    "name": "Margie's Jewelers",
+    "shop": "jewelry",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "900",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/13042380982",
+   "lat": 21.311228,
+   "lon": -157.862281,
+   "kind": "amenity/restaurant",
+   "name": "Maria Bonita's",
+   "tags": {
+    "name": "Maria Bonita's",
+    "amenity": "restaurant",
+    "addr:street": "North Hotel Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "way/1459225816",
+   "lat": 21.311998,
+   "lon": -157.865573,
+   "kind": "leisure/marina",
+   "name": "Marine Spill Response Barge",
+   "tags": {
+    "name": "Marine Spill Response Barge",
+    "leisure": "marina"
+   }
+  },
+  {
+   "id": "way/1459225815",
+   "lat": 21.311308,
+   "lon": -157.865666,
+   "kind": "leisure/marina",
+   "name": "Marine Spill Response Vessel",
+   "tags": {
+    "name": "Marine Spill Response Vessel",
+    "leisure": "marina"
+   }
+  },
+  {
+   "id": "way/820787930",
+   "lat": 21.311378,
+   "lon": -157.860805,
+   "kind": "amenity/parking",
+   "name": "Mark's Garage",
+   "tags": {
+    "name": "Mark's Garage",
+    "amenity": "parking",
+    "addr:street": "South Pauahi Street",
+    "addr:housenumber": "22",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Th 05:30-24:00; Fr 05:30-24:00; Sa 06:30-24:00",
+    "phone": "+1 808 545 8184",
+    "website": "https://parking.com/honolulu/lot/marks-garage"
+   }
+  },
+  {
+   "id": "node/5729057244",
+   "lat": 21.310033,
+   "lon": -157.861169,
+   "kind": "amenity/fast_food",
+   "name": "Marugame Udon",
+   "tags": {
+    "name": "Marugame Udon",
+    "amenity": "fast_food",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1104",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-16:00",
+    "phone": "+1 808-545-3000",
+    "website": "https://www.marugameudon.com/locations/downtown-honolulu/"
+   }
+  },
+  {
+   "id": "node/7856262043",
+   "lat": 21.299709,
+   "lon": -157.853067,
+   "kind": "shop/car",
+   "name": "Maserati",
+   "tags": {
+    "name": "Maserati",
+    "shop": "car",
+    "website": "https://www.maseratiofhawaii.com/"
+   }
+  },
+  {
+   "id": "node/14135299299",
+   "lat": 21.31278,
+   "lon": -157.862762,
+   "kind": "amenity/marketplace",
+   "name": "Maunakea Marketplace",
+   "tags": {
+    "name": "Maunakea Marketplace",
+    "amenity": "marketplace",
+    "shop": "mall",
+    "addr:street": "Maunakea Street",
+    "addr:housenumber": "1120",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu"
+   }
+  },
+  {
+   "id": "node/7785909108",
+   "lat": 21.310592,
+   "lon": -157.863073,
+   "kind": "shop/auction",
+   "name": "McClain’s Ultimate Attic",
+   "tags": {
+    "name": "McClain’s Ultimate Attic",
+    "shop": "auction",
+    "addr:street": "North King Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 782 9922"
+   }
+  },
+  {
+   "id": "node/2623238127",
+   "lat": 21.309861,
+   "lon": -157.861009,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Fort Street Mall",
+    "addr:housenumber": "1101",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 06:00-19:30; Sa-Su 06:00-18:00",
+    "phone": "+1 808-532-1596",
+    "website": "https://www.mcdonalds.com/us/en-us/location/hi/honolulu/1101-fort-street-mall/5763.html"
+   }
+  },
+  {
+   "id": "way/492450462",
+   "lat": 21.302394,
+   "lon": -157.846516,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "South Beretania Street",
+    "addr:housenumber": "1055",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "opening_hours": "24/7",
+    "website": "https://www.mcdonalds.com/us/en-us/location/hi/honolulu/1055-s-beretania-st/1969.html"
+   }
+  },
+  {
+   "id": "way/66833120",
+   "lat": 21.298524,
+   "lon": -157.848519,
+   "kind": "amenity/school",
+   "name": "McKinley High School",
+   "tags": {
+    "name": "McKinley High School",
+    "amenity": "school",
+    "addr:street": "South King Street",
+    "addr:housenumber": "1039",
+    "addr:postcode": "96814",
+    "addr:city": "Honolulu",
+    "phone": "+1-808-594-0400"
+   }
+  },
+  {
+   "id": "node/14134174364",
+   "lat": 21.310519,
+   "lon": -157.862796,
+   "kind": "amenity/bank",
+   "name": "Mechanics Bank",
+   "tags": {
+    "name": "Mechanics Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12369320168",
+   "lat": 21.311928,
+   "lon": -157.86089,
+   "kind": "amenity/restaurant",
+   "name": "Mei Sum Dim Sum",
+   "tags": {
+    "name": "Mei Sum Dim Sum",
+    "amenity": "restaurant",
+    "addr:street": "Nuuanu Ave",
+    "addr:housenumber": "1170",
+    "addr:postcode": "96817",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo, Tu, Th, Fr 09:00-20:00; Sa, Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/12289370561",
+   "lat": 21.314297,
+   "lon": -157.861293,
+   "kind": "shop/trade",
+   "name": "Mei’s Kitchen Equipment",
+   "tags": {
+    "name": "Mei’s Kitchen Equipment",
+    "shop": "trade"
+   }
+  },
+  {
+   "id": "way/968029159",
+   "lat": 21.300366,
+   "lon": -157.853168,
+   "kind": "shop/car",
+   "name": "Mercedes-Benz",
+   "tags": {
+    "name": "Mercedes-Benz",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/6377287050",
+   "lat": 21.307129,
+   "lon": -157.865746,
+   "kind": "amenity/cafe",
+   "name": "Mexican Coffee",
+   "tags": {
+    "name": "Mexican Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13580491429",
+   "lat": 21.309206,
+   "lon": -157.863201,
+   "kind": "craft/caterer",
+   "name": "Middle Eats",
+   "tags": {
+    "name": "Middle Eats",
+    "craft": "caterer",
+    "addr:street": "Merchant Street",
+    "addr:housenumber": "55",
+    "addr:postcode": "96813-4333",
+    "addr:city": "Honolulu",
+    "opening_hours": "Tu-Fr 10:00-20:00; Sa 11:00-20:00",
+    "phone": "+1-808-420-4777",
+    "website": "https://middleeats808.com/"
+   }
+  },
+  {
+   "id": "node/7856262046",
+   "lat": 21.299666,
+   "lon": -157.852921,
+   "kind": "shop/beauty",
+   "name": "Mikiʻao Nail Bar",
+   "tags": {
+    "name": "Mikiʻao Nail Bar",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/821716548",
+   "lat": 21.313311,
+   "lon": -157.858429,
+   "kind": "shop/funeral_directors",
+   "name": "Milliani Memorial Park & Mortuary",
+   "tags": {
+    "name": "Milliani Memorial Park & Mortuary",
+    "shop": "funeral_directors",
+    "addr:street": "South Kukui Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "96813",
+    "addr:city": "Honolulu",
+    "phone": "+1 808 538 6207",
+    "website": "https://www.mililanimemorial.com/downtown-chapel"
+   }
+  },
+  {
+   "id": "node/11624420003",
+   "lat": 21.299452,
+   "lon": -157.853242,
+   "kind": "amenity/restaurant",
+   "name": "Million",
+   "tags": {
+    "name": "Million",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4627917747",
+   "lat": 21.301491,
+   "lon": -157.862545,
+   "kind": "amenity/restaurant",
+   "name": "Mimi's Place",
+   "tags": {
+    "name": "Mimi's Place",
+    "amenity": "restaurant",
+    "addr:street": "Ala Moana Boulevard",
+    "addr:housenumber": "500",
+    "addr:city": "Honolulu",
+    "opening_hours": "Mo-Fr 11:00-14:00, Tu-Sa 17:00-22:00"
+   }
+  },
+  {
+   "id": "node/9882327274",
+   "lat": 21.296288,
+   "lon": -157.856261,
+   "kind": "amenity/restaurant",
+   "name": "Mo-Mo Paradise",
+   "tags": {
+    "name": "Mo-Mo Paradise",
+    "amenity": "restaurant",
+    "opening_hours": "11:00-21:00",
+    "phone": "+1 808-492-1117"
+   }
+  },
+  {
+   "id": "node/5841474921",
+   "lat": 21.298409,
+   "lon": -157.861732,
+   "kind": "amenity/restaurant",
+   "name": "Moku Kitchen",
+   "tags": {
+    "name": "Moku Kitchen",
+    "amenity": "restaurant"
+   }
+  }
+ ]
+}

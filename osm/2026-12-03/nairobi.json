@@ -1,0 +1,3867 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "nairobi",
+ "point": {
+  "lat": -1.28639,
+  "lon": 36.81722
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:48:42.906Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:47:33Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/5013388221",
+   "lat": -1.28571,
+   "lon": 36.824835,
+   "kind": "amenity/bus_station",
+   "name": "46 Bus station",
+   "tags": {
+    "name": "46 Bus station",
+    "amenity": "bus_station",
+    "addr:street": "City Hall Way"
+   }
+  },
+  {
+   "id": "node/5003136023",
+   "lat": -1.286842,
+   "lon": 36.819992,
+   "kind": "amenity/restaurant",
+   "name": "89 Eateries",
+   "tags": {
+    "name": "89 Eateries",
+    "amenity": "restaurant",
+    "addr:street": "Cardinal Otunga Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5535975715",
+   "lat": -1.281096,
+   "lon": 36.817181,
+   "kind": "amenity/bank",
+   "name": "ABC Bank",
+   "tags": {
+    "name": "ABC Bank",
+    "amenity": "bank",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "College House,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/100841053",
+   "lat": -1.282023,
+   "lon": 36.818068,
+   "kind": "amenity/bank",
+   "name": "ABC Bank",
+   "tags": {
+    "name": "ABC Bank",
+    "amenity": "bank",
+    "addr:street": "Koinage Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8415744318",
+   "lat": -1.291959,
+   "lon": 36.819696,
+   "kind": "amenity/clinic",
+   "name": "ABRA Health Services",
+   "tags": {
+    "name": "ABRA Health Services",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/1507596943",
+   "lat": -1.278945,
+   "lon": 36.816382,
+   "kind": "amenity/bank",
+   "name": "Absa",
+   "tags": {
+    "name": "Absa",
+    "amenity": "bank",
+    "addr:street": "Harry Thuku Road",
+    "addr:housenumber": "30197",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1721401326",
+   "lat": -1.284787,
+   "lon": 36.81771,
+   "kind": "amenity/bank",
+   "name": "Absa",
+   "tags": {
+    "name": "Absa",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/123617560",
+   "lat": -1.291434,
+   "lon": 36.812152,
+   "kind": "tourism/guest_house",
+   "name": "ACK Guest House",
+   "tags": {
+    "name": "ACK Guest House",
+    "tourism": "guest_house",
+    "addr:street": "Bishop Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/248992300",
+   "lat": -1.281071,
+   "lon": 36.811815,
+   "kind": "amenity/parking",
+   "name": "ADD car park",
+   "tags": {
+    "name": "ADD car park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/248992782",
+   "lat": -1.280802,
+   "lon": 36.812234,
+   "kind": "amenity/parking",
+   "name": "ADD parking",
+   "tags": {
+    "name": "ADD parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/9387763017",
+   "lat": -1.285737,
+   "lon": 36.819805,
+   "kind": "amenity/college",
+   "name": "Africa Digital Media Institute",
+   "tags": {
+    "name": "Africa Digital Media Institute",
+    "amenity": "college",
+    "website": "https://admi.ac.ke/"
+   }
+  },
+  {
+   "id": "node/4950292269",
+   "lat": -1.28294,
+   "lon": 36.817994,
+   "kind": "shop/travel_agency",
+   "name": "African Sermon Safaris",
+   "tags": {
+    "name": "African Sermon Safaris",
+    "shop": "travel_agency",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "200",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:15-17:00; Sa,Su,PH closed",
+    "phone": "+254-072-288-4748",
+    "website": "https://africansermonsafaris.com/"
+   }
+  },
+  {
+   "id": "way/860344833",
+   "lat": -1.287155,
+   "lon": 36.810414,
+   "kind": "amenity/place_of_worship",
+   "name": "AIC Milimani",
+   "tags": {
+    "name": "AIC Milimani",
+    "amenity": "place_of_worship",
+    "addr:street": "State House CRE",
+    "addr:city": "Nairobi",
+    "website": "https://aicmilimani.org/"
+   }
+  },
+  {
+   "id": "node/14180890935",
+   "lat": -1.286818,
+   "lon": 36.827006,
+   "kind": "office/telecommunication",
+   "name": "airtel",
+   "tags": {
+    "name": "airtel",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/14174992630",
+   "lat": -1.282484,
+   "lon": 36.817838,
+   "kind": "shop/mobile_phone",
+   "name": "Airtel",
+   "tags": {
+    "name": "Airtel",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/14177412778",
+   "lat": -1.284256,
+   "lon": 36.819552,
+   "kind": "amenity/restaurant",
+   "name": "Al Yusra Restaurant",
+   "tags": {
+    "name": "Al Yusra Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5555073729",
+   "lat": -1.283402,
+   "lon": 36.821575,
+   "kind": "amenity/restaurant",
+   "name": "Al Yusra Restaurant",
+   "tags": {
+    "name": "Al Yusra Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Banda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14133696989",
+   "lat": -1.28255,
+   "lon": 36.823968,
+   "kind": "amenity/fast_food",
+   "name": "Alabama fish and chips",
+   "tags": {
+    "name": "Alabama fish and chips",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/105268971",
+   "lat": -1.289336,
+   "lon": 36.813508,
+   "kind": "amenity/place_of_worship",
+   "name": "All Saints Cathedral",
+   "tags": {
+    "name": "All Saints Cathedral",
+    "amenity": "place_of_worship",
+    "addr:street": "Kenyatta Avenue",
+    "addr:postcode": "P.O Box 40539 Nairobi, Nairobi City",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14157863448",
+   "lat": -1.282587,
+   "lon": 36.816513,
+   "kind": "amenity/community_centre",
+   "name": "Alliance Française de Nairobi",
+   "tags": {
+    "name": "Alliance Française de Nairobi",
+    "amenity": "community_centre",
+    "addr:street": "Utalii Lane",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-13:00; PH off"
+   }
+  },
+  {
+   "id": "node/5001805026",
+   "lat": -1.285299,
+   "lon": 36.826642,
+   "kind": "amenity/fast_food",
+   "name": "Altona Fish & Chips",
+   "tags": {
+    "name": "Altona Fish & Chips",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5555072695",
+   "lat": -1.285917,
+   "lon": 36.82309,
+   "kind": "office/insurance",
+   "name": "Amaco Insurance",
+   "tags": {
+    "name": "Amaco Insurance",
+    "office": "insurance",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5536006612",
+   "lat": -1.284372,
+   "lon": 36.81812,
+   "kind": "shop/car",
+   "name": "Amazon Motors Ltd",
+   "tags": {
+    "name": "Amazon Motors Ltd",
+    "shop": "car",
+    "addr:street": "Loita Street",
+    "addr:postcode": "P. O. Box 30232 Loita St, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1507544234",
+   "lat": -1.285462,
+   "lon": 36.825877,
+   "kind": "amenity/bus_station",
+   "name": "Ambassador Bus Stage",
+   "tags": {
+    "name": "Ambassador Bus Stage",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/1507553629",
+   "lat": -1.285548,
+   "lon": 36.826176,
+   "kind": "tourism/hotel",
+   "name": "Ambassador Hotel",
+   "tags": {
+    "name": "Ambassador Hotel",
+    "tourism": "hotel",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5924128087",
+   "lat": -1.284286,
+   "lon": 36.819203,
+   "kind": "amenity/restaurant",
+   "name": "Ammara Africa",
+   "tags": {
+    "name": "Ammara Africa",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5070531026",
+   "lat": -1.284235,
+   "lon": 36.823529,
+   "kind": "shop/electronics",
+   "name": "Anisuma",
+   "tags": {
+    "name": "Anisuma",
+    "shop": "electronics",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073808",
+   "lat": -1.286208,
+   "lon": 36.821611,
+   "kind": "amenity/restaurant",
+   "name": "Ankara Food Court",
+   "tags": {
+    "name": "Ankara Food Court",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5555073820",
+   "lat": -1.286422,
+   "lon": 36.820177,
+   "kind": "amenity/restaurant",
+   "name": "Antonio's Grill",
+   "tags": {
+    "name": "Antonio's Grill",
+    "amenity": "restaurant",
+    "addr:street": "Cardinal Otunga Street",
+    "addr:postcode": "P.O. Box 14194, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12157907153",
+   "lat": -1.282895,
+   "lon": 36.821901,
+   "kind": "shop/clothes",
+   "name": "Anupi Fashions Ltd",
+   "tags": {
+    "name": "Anupi Fashions Ltd",
+    "shop": "clothes",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/10946386224",
+   "lat": -1.286948,
+   "lon": 36.80972,
+   "kind": "amenity/restaurant",
+   "name": "Argenti",
+   "tags": {
+    "name": "Argenti",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14133696990",
+   "lat": -1.282512,
+   "lon": 36.823921,
+   "kind": "amenity/fast_food",
+   "name": "Arizona fish and chips",
+   "tags": {
+    "name": "Arizona fish and chips",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4974963309",
+   "lat": -1.286331,
+   "lon": 36.827211,
+   "kind": "tourism/hotel",
+   "name": "Arkland Palace Hotel",
+   "tags": {
+    "name": "Arkland Palace Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14018207459",
+   "lat": -1.284428,
+   "lon": 36.822367,
+   "kind": "amenity/cafe",
+   "name": "Art Cafe",
+   "tags": {
+    "name": "Art Cafe",
+    "amenity": "cafe",
+    "opening_hours": "07:00-00:00"
+   }
+  },
+  {
+   "id": "node/7226573385",
+   "lat": -1.282843,
+   "lon": 36.821862,
+   "kind": "amenity/cafe",
+   "name": "Artcaffé",
+   "tags": {
+    "name": "Artcaffé",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10001300617",
+   "lat": -1.28459,
+   "lon": 36.818635,
+   "kind": "amenity/cafe",
+   "name": "ArtCaffe - Chester House",
+   "tags": {
+    "name": "ArtCaffe - Chester House",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5555073946",
+   "lat": -1.284524,
+   "lon": 36.819342,
+   "kind": "amenity/restaurant",
+   "name": "Artlantic cafe",
+   "tags": {
+    "name": "Artlantic cafe",
+    "amenity": "restaurant",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "11",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5336131021",
+   "lat": -1.281025,
+   "lon": 36.818799,
+   "kind": "amenity/bus_station",
+   "name": "Arusha shuttle",
+   "tags": {
+    "name": "Arusha shuttle",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/10994122586",
+   "lat": -1.279792,
+   "lon": 36.817591,
+   "kind": "amenity/restaurant",
+   "name": "Arziki",
+   "tags": {
+    "name": "Arziki",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5552467931",
+   "lat": -1.282931,
+   "lon": 36.818789,
+   "kind": "amenity/restaurant",
+   "name": "Atasi Cafe",
+   "tags": {
+    "name": "Atasi Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Biashara Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/249016945",
+   "lat": -1.289015,
+   "lon": 36.826858,
+   "kind": "leisure/garden",
+   "name": "August 7th Memorial Park",
+   "tags": {
+    "name": "August 7th Memorial Park",
+    "leisure": "garden",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14200767075",
+   "lat": -1.281825,
+   "lon": 36.819985,
+   "kind": "shop/car_repair",
+   "name": "Auto Express",
+   "tags": {
+    "name": "Auto Express",
+    "shop": "car_repair",
+    "website": "https://auto-xpress.co.ke/"
+   }
+  },
+  {
+   "id": "node/14433625203",
+   "lat": -1.284374,
+   "lon": 36.824424,
+   "kind": "amenity/restaurant",
+   "name": "Avenida Lounge",
+   "tags": {
+    "name": "Avenida Lounge",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4414817189",
+   "lat": -1.283259,
+   "lon": 36.823828,
+   "kind": "amenity/restaurant",
+   "name": "Azuri",
+   "tags": {
+    "name": "Azuri",
+    "amenity": "restaurant",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/13729963881",
+   "lat": -1.282909,
+   "lon": 36.824348,
+   "kind": "shop/mobile_phone_accessories",
+   "name": "B12 Alchemist",
+   "tags": {
+    "name": "B12 Alchemist",
+    "shop": "mobile_phone_accessories",
+    "addr:street": "Tomboya street",
+    "phone": "0742725569"
+   }
+  },
+  {
+   "id": "node/5552396279",
+   "lat": -1.283544,
+   "lon": 36.825378,
+   "kind": "amenity/bus_station",
+   "name": "Bahimia SACCO",
+   "tags": {
+    "name": "Bahimia SACCO",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/123614146",
+   "lat": -1.292329,
+   "lon": 36.815715,
+   "kind": "tourism/hotel",
+   "name": "BAKARI HOTEL",
+   "tags": {
+    "name": "BAKARI HOTEL",
+    "tourism": "hotel",
+    "addr:housenumber": "PO Box 2345 00100 NRB Location:Isleigh Section Three Cathedral Rd, Nairobi City"
+   }
+  },
+  {
+   "id": "node/5555073930",
+   "lat": -1.285287,
+   "lon": 36.819129,
+   "kind": "amenity/restaurant",
+   "name": "Bakers Inn",
+   "tags": {
+    "name": "Bakers Inn",
+    "amenity": "restaurant",
+    "addr:street": "Kenyatta Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396270",
+   "lat": -1.281517,
+   "lon": 36.825177,
+   "kind": "amenity/bank",
+   "name": "Bank of Africa",
+   "tags": {
+    "name": "Bank of Africa",
+    "amenity": "bank",
+    "addr:street": "River Road",
+    "addr:housenumber": "Ideal Building,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5563456288",
+   "lat": -1.287423,
+   "lon": 36.824476,
+   "kind": "amenity/bank",
+   "name": "Bank of Africa",
+   "tags": {
+    "name": "Bank of Africa",
+    "amenity": "bank",
+    "addr:street": "Taifa Road",
+    "addr:housenumber": "Reinsurance Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/123415719",
+   "lat": -1.283907,
+   "lon": 36.821646,
+   "kind": "amenity/bank",
+   "name": "Bank of India",
+   "tags": {
+    "name": "Bank of India",
+    "amenity": "bank",
+    "addr:street": "Kenyatta Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/512474153",
+   "lat": -1.287563,
+   "lon": 36.820499,
+   "kind": "amenity/place_of_worship",
+   "name": "Baptistery & Confessions",
+   "tags": {
+    "name": "Baptistery & Confessions",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/1537496328",
+   "lat": -1.2853,
+   "lon": 36.823428,
+   "kind": "amenity/bank",
+   "name": "Barclays",
+   "tags": {
+    "name": "Barclays",
+    "amenity": "bank",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555079932",
+   "lat": -1.288972,
+   "lon": 36.824933,
+   "kind": "amenity/bank",
+   "name": "Barclays",
+   "tags": {
+    "name": "Barclays",
+    "amenity": "bank",
+    "addr:street": "Harambee Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/125222986",
+   "lat": -1.282315,
+   "lon": 36.819049,
+   "kind": "amenity/bank",
+   "name": "Barclays",
+   "tags": {
+    "name": "Barclays",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14157155399",
+   "lat": -1.285292,
+   "lon": 36.820576,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "website": "http://bata.com/"
+   }
+  },
+  {
+   "id": "node/14432990159",
+   "lat": -1.283577,
+   "lon": 36.824736,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/14433625202",
+   "lat": -1.284384,
+   "lon": 36.824544,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5552457019",
+   "lat": -1.282007,
+   "lon": 36.8215,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555072684",
+   "lat": -1.285493,
+   "lon": 36.824728,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:street": "Mama Ngina Street",
+    "addr:housenumber": "Hilton House,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5563456287",
+   "lat": -1.287197,
+   "lon": 36.824348,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:street": "Taifa Road",
+    "addr:housenumber": "Reinsurance Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5803677653",
+   "lat": -1.284032,
+   "lon": 36.824059,
+   "kind": "shop/optician",
+   "name": "Baus Optical",
+   "tags": {
+    "name": "Baus Optical",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/14175197878",
+   "lat": -1.284128,
+   "lon": 36.818642,
+   "kind": "shop/beauty",
+   "name": "Beauty Box by Lintons",
+   "tags": {
+    "name": "Beauty Box by Lintons",
+    "shop": "beauty",
+    "website": "https://www.lintonsbeauty.com/"
+   }
+  },
+  {
+   "id": "node/1284303752",
+   "lat": -1.285263,
+   "lon": 36.819235,
+   "kind": "amenity/cafe",
+   "name": "Bejo's",
+   "tags": {
+    "name": "Bejo's",
+    "amenity": "cafe",
+    "addr:street": "Koinage Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14398519301",
+   "lat": -1.282867,
+   "lon": 36.816915,
+   "kind": "office/company",
+   "name": "Benadax holdings",
+   "tags": {
+    "name": "Benadax holdings",
+    "office": "company",
+    "addr:street": "Koinage Street"
+   }
+  },
+  {
+   "id": "node/12102701778",
+   "lat": -1.280514,
+   "lon": 36.817021,
+   "kind": "amenity/bench",
+   "name": "Benvh",
+   "tags": {
+    "name": "Benvh",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "way/125107771",
+   "lat": -1.28077,
+   "lon": 36.821534,
+   "kind": "tourism/hotel",
+   "name": "Best Western Plus Meridian",
+   "tags": {
+    "name": "Best Western Plus Meridian",
+    "tourism": "hotel",
+    "addr:street": "Murang'a Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14413322779",
+   "lat": -1.286307,
+   "lon": 36.827103,
+   "kind": "shop/copyshop",
+   "name": "Bestever Prints",
+   "tags": {
+    "name": "Bestever Prints",
+    "shop": "copyshop",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-16:00; Su off",
+    "phone": "+254 792 865541;+254 110 947460",
+    "website": "https://besteverdesign.co.ke"
+   }
+  },
+  {
+   "id": "way/247396175",
+   "lat": -1.289141,
+   "lon": 36.808447,
+   "kind": "amenity/hospital",
+   "name": "Better Living Hospital",
+   "tags": {
+    "name": "Better Living Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Milimani Road",
+    "addr:city": "Nairobi",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/254814024",
+   "lat": -1.289087,
+   "lon": 36.808224,
+   "kind": "amenity/parking",
+   "name": "Better Living Hospital Car Park",
+   "tags": {
+    "name": "Better Living Hospital Car Park",
+    "amenity": "parking",
+    "addr:street": "Milimani Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14312782688",
+   "lat": -1.29219,
+   "lon": 36.811133,
+   "kind": "office/government",
+   "name": "Betting Control & Licensing Board",
+   "tags": {
+    "name": "Betting Control & Licensing Board",
+    "office": "government",
+    "addr:street": "1st Ngong Avenue",
+    "addr:housenumber": "43977",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00; PH off",
+    "website": "https://www.gamingcontrol.com"
+   }
+  },
+  {
+   "id": "node/5383781979",
+   "lat": -1.29541,
+   "lon": 36.816024,
+   "kind": "amenity/restaurant",
+   "name": "BHB",
+   "tags": {
+    "name": "BHB",
+    "amenity": "restaurant",
+    "addr:street": "Upper Hill Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/4792408379",
+   "lat": -1.281285,
+   "lon": 36.819938,
+   "kind": "tourism/artwork",
+   "name": "Birth in park Statue",
+   "tags": {
+    "name": "Birth in park Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5555073943",
+   "lat": -1.283925,
+   "lon": 36.818551,
+   "kind": "amenity/restaurant",
+   "name": "Black Forest House",
+   "tags": {
+    "name": "Black Forest House",
+    "amenity": "restaurant",
+    "addr:street": "Koinage Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8416368117",
+   "lat": -1.291835,
+   "lon": 36.819623,
+   "kind": "amenity/clinic",
+   "name": "Blessed to Bless Medical Clinic",
+   "tags": {
+    "name": "Blessed to Bless Medical Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/8415980317",
+   "lat": -1.281317,
+   "lon": 36.81545,
+   "kind": "amenity/clinic",
+   "name": "Bliss GVS Health Care (college House)",
+   "tags": {
+    "name": "Bliss GVS Health Care (college House)",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/12733987491",
+   "lat": -1.28153,
+   "lon": 36.824366,
+   "kind": "shop/curtain",
+   "name": "Bliston Enterprises",
+   "tags": {
+    "name": "Bliston Enterprises",
+    "shop": "curtain",
+    "addr:street": "River Road",
+    "addr:housenumber": "15",
+    "addr:postcode": "00600",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+254733523393"
+   }
+  },
+  {
+   "id": "node/1418962728",
+   "lat": -1.280395,
+   "lon": 36.813227,
+   "kind": "amenity/public_building",
+   "name": "BLOCK B",
+   "tags": {
+    "name": "BLOCK B",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "node/5552467923",
+   "lat": -1.283582,
+   "lon": 36.821872,
+   "kind": "amenity/restaurant",
+   "name": "Bobos rest",
+   "tags": {
+    "name": "Bobos rest",
+    "amenity": "restaurant",
+    "addr:street": "Banda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552467930",
+   "lat": -1.283056,
+   "lon": 36.818492,
+   "kind": "shop/travel_agency",
+   "name": "Bonfire Adventures",
+   "tags": {
+    "name": "Bonfire Adventures",
+    "shop": "travel_agency",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "Yala Towers,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "relation/19046129",
+   "lat": -1.283203,
+   "lon": 36.812243,
+   "kind": "tourism/hostel",
+   "name": "Box",
+   "tags": {
+    "name": "Box",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/5378551754",
+   "lat": -1.294795,
+   "lon": 36.812483,
+   "kind": "office/government",
+   "name": "Brand Kenya Board",
+   "tags": {
+    "name": "Brand Kenya Board",
+    "office": "government",
+    "addr:street": "Ragati Road/Upper Hill Road"
+   }
+  },
+  {
+   "id": "way/113187448",
+   "lat": -1.283413,
+   "lon": 36.818908,
+   "kind": "amenity/restaurant",
+   "name": "Bridges Organic Restaurant",
+   "tags": {
+    "name": "Bridges Organic Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Tubman Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/4888026733",
+   "lat": -1.295636,
+   "lon": 36.81667,
+   "kind": "amenity/library",
+   "name": "British Council Kenya",
+   "tags": {
+    "name": "British Council Kenya",
+    "amenity": "library",
+    "addr:street": "Upper Hill Road",
+    "addr:housenumber": "5",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/558314856",
+   "lat": -1.296004,
+   "lon": 36.817229,
+   "kind": "office/diplomatic",
+   "name": "British High Commission",
+   "tags": {
+    "name": "British High Commission",
+    "office": "diplomatic",
+    "addr:street": "Upper Hill Road",
+    "addr:city": "Nairobi",
+    "opening_hours": "open \"By appointment only\";PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-high-commission-nairobi"
+   }
+  },
+  {
+   "id": "node/14154786173",
+   "lat": -1.283456,
+   "lon": 36.81628,
+   "kind": "amenity/restaurant",
+   "name": "Buffet House N Restaurant",
+   "tags": {
+    "name": "Buffet House N Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5416191461",
+   "lat": -1.290863,
+   "lon": 36.807471,
+   "kind": "amenity/bar",
+   "name": "Burrito Bar",
+   "tags": {
+    "name": "Burrito Bar",
+    "amenity": "bar",
+    "addr:street": "Valley Road",
+    "addr:housenumber": "Aden Valley,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396291",
+   "lat": -1.284453,
+   "lon": 36.826176,
+   "kind": "amenity/bus_station",
+   "name": "Buruburu SACCO",
+   "tags": {
+    "name": "Buruburu SACCO",
+    "amenity": "bus_station",
+    "addr:street": "Accra Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/13722611723",
+   "lat": -1.284677,
+   "lon": 36.822974,
+   "kind": "amenity/cafe",
+   "name": "Cafe AMKA",
+   "tags": {
+    "name": "Cafe AMKA",
+    "amenity": "cafe",
+    "addr:street": "Standard Street",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+254748701585",
+    "website": "https://cafeamka.co.ke/"
+   }
+  },
+  {
+   "id": "node/5552396299",
+   "lat": -1.28419,
+   "lon": 36.824835,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Deli",
+   "tags": {
+    "name": "Cafe Deli",
+    "amenity": "restaurant",
+    "addr:street": "Moi Avenue",
+    "addr:housenumber": "40",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073751",
+   "lat": -1.285485,
+   "lon": 36.820684,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Deli",
+   "tags": {
+    "name": "Cafe Deli",
+    "amenity": "restaurant",
+    "addr:street": "Kenyatta Avenue",
+    "addr:housenumber": "680 Building,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555074048",
+   "lat": -1.286537,
+   "lon": 36.825526,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Deli & Delicatessen 2.0",
+   "tags": {
+    "name": "Cafe Deli & Delicatessen 2.0",
+    "amenity": "restaurant",
+    "addr:street": "Nkurumah Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073817",
+   "lat": -1.286252,
+   "lon": 36.821472,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Helena",
+   "tags": {
+    "name": "Cafe Helena",
+    "amenity": "restaurant",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073779",
+   "lat": -1.285106,
+   "lon": 36.822182,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Pronto",
+   "tags": {
+    "name": "Cafe Pronto",
+    "amenity": "restaurant",
+    "addr:street": "Kaunda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396300",
+   "lat": -1.283728,
+   "lon": 36.825534,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Sun Burner",
+   "tags": {
+    "name": "Cafe Sun Burner",
+    "amenity": "restaurant",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073721",
+   "lat": -1.283819,
+   "lon": 36.823281,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Sun Burner",
+   "tags": {
+    "name": "Cafe Sun Burner",
+    "amenity": "restaurant",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12771059766",
+   "lat": -1.284852,
+   "lon": 36.82433,
+   "kind": "shop/yes",
+   "name": "Camera Stuff Kenya",
+   "tags": {
+    "name": "Camera Stuff Kenya",
+    "shop": "yes",
+    "website": "https://camerastuffkenya.com/"
+   }
+  },
+  {
+   "id": "node/8415749517",
+   "lat": -1.284998,
+   "lon": 36.821774,
+   "kind": "amenity/clinic",
+   "name": "Canaan Health Providers (Nairobi)",
+   "tags": {
+    "name": "Canaan Health Providers (Nairobi)",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Sa-Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/5378551752",
+   "lat": -1.294317,
+   "lon": 36.813251,
+   "kind": "amenity/bureau_de_change",
+   "name": "Capital Hill Forex Bureau Ltd",
+   "tags": {
+    "name": "Capital Hill Forex Bureau Ltd",
+    "amenity": "bureau_de_change",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5378545308",
+   "lat": -1.295829,
+   "lon": 36.812673,
+   "kind": "amenity/police",
+   "name": "Capitol Hill police station",
+   "tags": {
+    "name": "Capitol Hill police station",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "way/248994452",
+   "lat": -1.277719,
+   "lon": 36.811677,
+   "kind": "amenity/parking",
+   "name": "Car park",
+   "tags": {
+    "name": "Car park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/14432771114",
+   "lat": -1.284371,
+   "lon": 36.827269,
+   "kind": "shop/mobile_phone",
+   "name": "Carlcare service Luthuli complex",
+   "tags": {
+    "name": "Carlcare service Luthuli complex",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/762025979",
+   "lat": -1.281664,
+   "lon": 36.817029,
+   "kind": "shop/supermarket",
+   "name": "Carrefour",
+   "tags": {
+    "name": "Carrefour",
+    "shop": "supermarket",
+    "opening_hours": "07:00-21:30"
+   }
+  },
+  {
+   "id": "node/8539480701",
+   "lat": -1.283256,
+   "lon": 36.82702,
+   "kind": "amenity/training",
+   "name": "Cataoca EA",
+   "tags": {
+    "name": "Cataoca EA",
+    "amenity": "training",
+    "phone": "254 723 260972",
+    "website": "https://cataoca-ea.business.site"
+   }
+  },
+  {
+   "id": "node/4418027289",
+   "lat": -1.286767,
+   "lon": 36.820258,
+   "kind": "shop/books",
+   "name": "Catholic Bookstore",
+   "tags": {
+    "name": "Catholic Bookstore",
+    "shop": "books",
+    "addr:street": "Cardinal Otunga Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/101814712",
+   "lat": -1.287246,
+   "lon": 36.81993,
+   "kind": "amenity/school",
+   "name": "Catholic Parochial School",
+   "tags": {
+    "name": "Catholic Parochial School",
+    "amenity": "school",
+    "addr:street": "Cardinal Otunga Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/106302138",
+   "lat": -1.290038,
+   "lon": 36.824972,
+   "kind": "amenity/bank",
+   "name": "Central Bank of Kenya",
+   "tags": {
+    "name": "Central Bank of Kenya",
+    "amenity": "bank",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:housenumber": "60000",
+    "addr:postcode": "00200",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:45-14:00"
+   }
+  },
+  {
+   "id": "way/1547921388",
+   "lat": -1.278687,
+   "lon": 36.812241,
+   "kind": "amenity/restaurant",
+   "name": "Central Catering Unit",
+   "tags": {
+    "name": "Central Catering Unit",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/314452231",
+   "lat": -1.285388,
+   "lon": 36.811501,
+   "kind": "amenity/hospital",
+   "name": "Central hospital",
+   "tags": {
+    "name": "Central hospital",
+    "amenity": "hospital",
+    "healthcare": "counselling"
+   }
+  },
+  {
+   "id": "way/4742142",
+   "lat": -1.284975,
+   "lon": 36.815556,
+   "kind": "leisure/park",
+   "name": "Central Park",
+   "tags": {
+    "name": "Central Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/1507571841",
+   "lat": -1.290076,
+   "lon": 36.823052,
+   "kind": "amenity/bank",
+   "name": "CFC Stanbic Bank",
+   "tags": {
+    "name": "CFC Stanbic Bank",
+    "amenity": "bank",
+    "addr:street": "Harambee Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073724",
+   "lat": -1.283702,
+   "lon": 36.822318,
+   "kind": "amenity/bank",
+   "name": "CFC Stanbic Kimathi Street",
+   "tags": {
+    "name": "CFC Stanbic Kimathi Street",
+    "amenity": "bank",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14175197876",
+   "lat": -1.284,
+   "lon": 36.818583,
+   "kind": "office/financial",
+   "name": "Chai SACCO Ltd",
+   "tags": {
+    "name": "Chai SACCO Ltd",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/5555074077",
+   "lat": -1.286639,
+   "lon": 36.826869,
+   "kind": "amenity/bank",
+   "name": "Chai SACCO Society Limited",
+   "tags": {
+    "name": "Chai SACCO Society Limited",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12161574592",
+   "lat": -1.2791,
+   "lon": 36.816308,
+   "kind": "amenity/arts_centre",
+   "name": "Chandaria Centre for Performing Arts",
+   "tags": {
+    "name": "Chandaria Centre for Performing Arts",
+    "amenity": "arts_centre",
+    "website": "https://dca.uonbi.ac.ke/basic-page/chandaria-centre-performing-arts"
+   }
+  },
+  {
+   "id": "node/5552467929",
+   "lat": -1.28235,
+   "lon": 36.821108,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "addr:street": "Tubman Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/9970068387",
+   "lat": -1.281005,
+   "lon": 36.821615,
+   "kind": "shop/travel_agency",
+   "name": "Chauffeurs Kenya",
+   "tags": {
+    "name": "Chauffeurs Kenya",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Su 06:30-17:30",
+    "phone": "+254794585277",
+    "website": "https://www.Chauffeurs.co.ke"
+   }
+  },
+  {
+   "id": "node/5555073931",
+   "lat": -1.284702,
+   "lon": 36.818547,
+   "kind": "tourism/guest_house",
+   "name": "Chester House Apartments",
+   "tags": {
+    "name": "Chester House Apartments",
+    "tourism": "guest_house",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "3rd Flr, Chester House,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5536040835",
+   "lat": -1.284741,
+   "lon": 36.824773,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn Union Towers",
+   "tags": {
+    "name": "Chicken Inn Union Towers",
+    "amenity": "fast_food",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi",
+    "phone": "+254700323323",
+    "website": "https://chickeninn.co.ke/"
+   }
+  },
+  {
+   "id": "node/7390889675",
+   "lat": -1.285159,
+   "lon": 36.819503,
+   "kind": "office/consulting",
+   "name": "ChooseKenya Consult",
+   "tags": {
+    "name": "ChooseKenya Consult",
+    "office": "consulting",
+    "phone": "+254 721 869336; +254 750 716111; +254 704106603",
+    "website": "https://www.choosekenya.co.ke/"
+   }
+  },
+  {
+   "id": "node/5552396289",
+   "lat": -1.283958,
+   "lon": 36.825622,
+   "kind": "amenity/bus_station",
+   "name": "City Bus",
+   "tags": {
+    "name": "City Bus",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14435622330",
+   "lat": -1.28335,
+   "lon": 36.824966,
+   "kind": "amenity/hospital",
+   "name": "city health hospital",
+   "tags": {
+    "name": "city health hospital",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "node/8415829118",
+   "lat": -1.283257,
+   "lon": 36.822875,
+   "kind": "amenity/clinic",
+   "name": "City Health Limited",
+   "tags": {
+    "name": "City Health Limited",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/14286001157",
+   "lat": -1.283646,
+   "lon": 36.819381,
+   "kind": "amenity/marketplace",
+   "name": "City Market",
+   "tags": {
+    "name": "City Market",
+    "amenity": "marketplace",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Su 06:00-21:00"
+   }
+  },
+  {
+   "id": "way/80754219",
+   "lat": -1.28359,
+   "lon": 36.819506,
+   "kind": "amenity/marketplace",
+   "name": "City Market",
+   "tags": {
+    "name": "City Market",
+    "amenity": "marketplace",
+    "addr:street": "Market Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/579848505",
+   "lat": -1.283912,
+   "lon": 36.819108,
+   "kind": "amenity/parking",
+   "name": "City Market Car Park",
+   "tags": {
+    "name": "City Market Car Park",
+    "amenity": "parking",
+    "addr:street": "Market Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555704621",
+   "lat": -1.293636,
+   "lon": 36.821388,
+   "kind": "shop/car",
+   "name": "City point motors",
+   "tags": {
+    "name": "City point motors",
+    "shop": "car",
+    "addr:street": "Uhuru Highway",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1507565817",
+   "lat": -1.290864,
+   "lon": 36.824914,
+   "kind": "amenity/post_office",
+   "name": "City Square Post Office",
+   "tags": {
+    "name": "City Square Post Office",
+    "amenity": "post_office",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:postcode": "00200",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa 09:00-13:00; Su 14:00-16:00; PH closed",
+    "website": "https://posta.co.ke/"
+   }
+  },
+  {
+   "id": "node/4259252770",
+   "lat": -1.282842,
+   "lon": 36.822176,
+   "kind": "amenity/restaurant",
+   "name": "City Star",
+   "tags": {
+    "name": "City Star",
+    "amenity": "restaurant",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Sa 07:00-20:00; Su 10:00-18:00; PH open"
+   }
+  },
+  {
+   "id": "node/5555072685",
+   "lat": -1.285715,
+   "lon": 36.824247,
+   "kind": "shop/shoes",
+   "name": "City Walk",
+   "tags": {
+    "name": "City Walk",
+    "shop": "shoes",
+    "addr:street": "City Hall Way",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/6285776988",
+   "lat": -1.282927,
+   "lon": 36.818413,
+   "kind": "amenity/restaurant",
+   "name": "CJ’s Koinage Street",
+   "tags": {
+    "name": "CJ’s Koinage Street",
+    "amenity": "restaurant",
+    "opening_hours": "06:00-23:00",
+    "website": "https://cjs.co.ke/"
+   }
+  },
+  {
+   "id": "way/123359626",
+   "lat": -1.282907,
+   "lon": 36.822588,
+   "kind": "amenity/pub",
+   "name": "Club Rumourz",
+   "tags": {
+    "name": "Club Rumourz",
+    "amenity": "pub",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12162323701",
+   "lat": -1.285717,
+   "lon": 36.82612,
+   "kind": "amenity/nightclub",
+   "name": "Club Sabina",
+   "tags": {
+    "name": "Club Sabina",
+    "amenity": "nightclub",
+    "addr:street": "Moi Avenue"
+   }
+  },
+  {
+   "id": "node/1507584909",
+   "lat": -1.291189,
+   "lon": 36.821668,
+   "kind": "amenity/bank",
+   "name": "Co-operative Bank",
+   "tags": {
+    "name": "Co-operative Bank",
+    "amenity": "bank",
+    "addr:street": "Parliament Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5380567800",
+   "lat": -1.295947,
+   "lon": 36.817906,
+   "kind": "amenity/bank",
+   "name": "Co-operative Bank of Kenya",
+   "tags": {
+    "name": "Co-operative Bank of Kenya",
+    "amenity": "bank",
+    "addr:street": "Kilimanjaro Avenue",
+    "addr:housenumber": "KUSCCO Centre",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1719356119",
+   "lat": -1.283516,
+   "lon": 36.825252,
+   "kind": "amenity/bank",
+   "name": "Co-operative Bank Tom Mboya",
+   "tags": {
+    "name": "Co-operative Bank Tom Mboya",
+    "amenity": "bank",
+    "addr:street": "Tom Mboya Street",
+    "addr:housenumber": "El-Roi Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555072717",
+   "lat": -1.28508,
+   "lon": 36.824662,
+   "kind": "amenity/bank",
+   "name": "Co-operative Bank,Mama Ngina",
+   "tags": {
+    "name": "Co-operative Bank,Mama Ngina",
+    "amenity": "bank",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5743459821",
+   "lat": -1.281747,
+   "lon": 36.823787,
+   "kind": "tourism/apartment",
+   "name": "Coast",
+   "tags": {
+    "name": "Coast",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/968549617",
+   "lat": -1.283188,
+   "lon": 36.823763,
+   "kind": "amenity/cafe",
+   "name": "Coffee World",
+   "tags": {
+    "name": "Coffee World",
+    "amenity": "cafe",
+    "addr:street": "Mondlane Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/100138880",
+   "lat": -1.281643,
+   "lon": 36.81689,
+   "kind": "shop/mall",
+   "name": "Comet Mall",
+   "tags": {
+    "name": "Comet Mall",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "way/101987531",
+   "lat": -1.285359,
+   "lon": 36.821815,
+   "kind": "amenity/bank",
+   "name": "Commercial Bank of Afica",
+   "tags": {
+    "name": "Commercial Bank of Afica",
+    "amenity": "bank",
+    "addr:street": "Wabera Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14263425571",
+   "lat": -1.29052,
+   "lon": 36.823046,
+   "kind": "office/government",
+   "name": "Competition Authority of Kenya",
+   "tags": {
+    "name": "Competition Authority of Kenya",
+    "office": "government",
+    "addr:street": "Harambee Avenue",
+    "addr:postcode": "36265",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "website": "https://www.cak.go.ke"
+   }
+  },
+  {
+   "id": "node/14202006256",
+   "lat": -1.28814,
+   "lon": 36.826382,
+   "kind": "amenity/bank",
+   "name": "Consolidated Bank",
+   "tags": {
+    "name": "Consolidated Bank",
+    "amenity": "bank",
+    "website": "https://www.consolidated-bank.com/"
+   }
+  },
+  {
+   "id": "node/5536006836",
+   "lat": -1.283164,
+   "lon": 36.81819,
+   "kind": "amenity/bank",
+   "name": "Consolidated Bank",
+   "tags": {
+    "name": "Consolidated Bank",
+    "amenity": "bank",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "51133",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa 09:00-13:00",
+    "website": "http://www.consolidated-bank.com"
+   }
+  },
+  {
+   "id": "way/125105888",
+   "lat": -1.281871,
+   "lon": 36.826773,
+   "kind": "amenity/bank",
+   "name": "Consolidated Bank",
+   "tags": {
+    "name": "Consolidated Bank",
+    "amenity": "bank",
+    "addr:street": "River Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/125336246",
+   "lat": -1.291171,
+   "lon": 36.809571,
+   "kind": "office/diplomatic",
+   "name": "Consular Section of the Embassy of Israel",
+   "tags": {
+    "name": "Consular Section of the Embassy of Israel",
+    "office": "diplomatic",
+    "addr:street": "Bishop Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14100690501",
+   "lat": -1.285613,
+   "lon": 36.824135,
+   "kind": "amenity/bank",
+   "name": "Coop Bank",
+   "tags": {
+    "name": "Coop Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14183743543",
+   "lat": -1.286677,
+   "lon": 36.825355,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank",
+   "tags": {
+    "name": "Cooperative Bank",
+    "amenity": "bank",
+    "website": "https://www.co-opbank.co.ke/"
+   }
+  },
+  {
+   "id": "node/5555073804",
+   "lat": -1.286426,
+   "lon": 36.820965,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank City Hall Annexe",
+   "tags": {
+    "name": "Cooperative Bank City Hall Annexe",
+    "amenity": "bank",
+    "addr:street": "Kaunda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14183440588",
+   "lat": -1.289395,
+   "lon": 36.826658,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank of Kenya",
+   "tags": {
+    "name": "Cooperative Bank of Kenya",
+    "amenity": "bank",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:30-16:00; Sa 08:30-13:00",
+    "website": "https://www.co-opbank.co.ke/"
+   }
+  },
+  {
+   "id": "node/14185128240",
+   "lat": -1.292307,
+   "lon": 36.820878,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank of Kenya",
+   "tags": {
+    "name": "Cooperative Bank of Kenya",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5535975914",
+   "lat": -1.281965,
+   "lon": 36.815745,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank of Kenya",
+   "tags": {
+    "name": "Cooperative Bank of Kenya",
+    "amenity": "bank",
+    "addr:street": "University Way",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1720973298",
+   "lat": -1.282991,
+   "lon": 36.821988,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank, Kimathi Street Branch",
+   "tags": {
+    "name": "Cooperative Bank, Kimathi Street Branch",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1720973301",
+   "lat": -1.281725,
+   "lon": 36.821136,
+   "kind": "amenity/bank",
+   "name": "Cooperative Bank, Moi Avenue branch",
+   "tags": {
+    "name": "Cooperative Bank, Moi Avenue branch",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/532822660",
+   "lat": -1.294107,
+   "lon": 36.812414,
+   "kind": "amenity/parking",
+   "name": "Cooperative parking lot",
+   "tags": {
+    "name": "Cooperative parking lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/123458414",
+   "lat": -1.290945,
+   "lon": 36.820981,
+   "kind": "amenity/townhall",
+   "name": "County Hall Building",
+   "tags": {
+    "name": "County Hall Building",
+    "amenity": "townhall",
+    "addr:street": "Harambee Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12395478618",
+   "lat": -1.287463,
+   "lon": 36.811511,
+   "kind": "amenity/toilets",
+   "name": "County houses",
+   "tags": {
+    "name": "County houses",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/1240015179",
+   "lat": -1.281904,
+   "lon": 36.816124,
+   "kind": "amenity/community_centre",
+   "name": "Cultural Council of Embassy of the Islamic Republic of Iran",
+   "tags": {
+    "name": "Cultural Council of Embassy of the Islamic Republic of Iran",
+    "amenity": "community_centre",
+    "addr:street": "Utalii Lane",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1420048698",
+   "lat": -1.279778,
+   "lon": 36.812702,
+   "kind": "shop/computer",
+   "name": "cyber",
+   "tags": {
+    "name": "cyber",
+    "shop": "computer",
+    "opening_hours": "Mo-Fr 08:30-20:00"
+   }
+  },
+  {
+   "id": "way/123451915",
+   "lat": -1.281224,
+   "lon": 36.824742,
+   "kind": "tourism/hotel",
+   "name": "Decasa hotel",
+   "tags": {
+    "name": "Decasa hotel",
+    "tourism": "hotel",
+    "addr:street": "River Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/4992148929",
+   "lat": -1.285009,
+   "lon": 36.824192,
+   "kind": "tourism/artwork",
+   "name": "Dedan Kimathi Statue",
+   "tags": {
+    "name": "Dedan Kimathi Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/247402113",
+   "lat": -1.288885,
+   "lon": 36.809503,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402114",
+   "lat": -1.288625,
+   "lon": 36.81036,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402115",
+   "lat": -1.288741,
+   "lon": 36.811067,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402116",
+   "lat": -1.288517,
+   "lon": 36.810794,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402117",
+   "lat": -1.288901,
+   "lon": 36.810394,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402118",
+   "lat": -1.289075,
+   "lon": 36.809143,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402119",
+   "lat": -1.288278,
+   "lon": 36.809879,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/247402120",
+   "lat": -1.288382,
+   "lon": 36.8102,
+   "kind": "amenity/public_building",
+   "name": "Delamare Flats",
+   "tags": {
+    "name": "Delamare Flats",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "node/4529826560",
+   "lat": -1.294277,
+   "lon": 36.810076,
+   "kind": "office/company",
+   "name": "Delight Cabs Ltd",
+   "tags": {
+    "name": "Delight Cabs Ltd",
+    "office": "company",
+    "addr:street": "3rd Avenue Ngong",
+    "addr:housenumber": "46021",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "opening_hours": "24/7",
+    "phone": "+254202305697",
+    "website": "https://www.delightcabs.co.ke/"
+   }
+  },
+  {
+   "id": "node/5555073927",
+   "lat": -1.284967,
+   "lon": 36.818376,
+   "kind": "amenity/bank",
+   "name": "Development Bank",
+   "tags": {
+    "name": "Development Bank",
+    "amenity": "bank",
+    "addr:street": "Loita Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555072715",
+   "lat": -1.285955,
+   "lon": 36.823982,
+   "kind": "office/courier",
+   "name": "DHL Express International House",
+   "tags": {
+    "name": "DHL Express International House",
+    "office": "courier",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi",
+    "website": "https://www.dhl.com/ke-en/home.html"
+   }
+  },
+  {
+   "id": "node/5555073722",
+   "lat": -1.283335,
+   "lon": 36.822444,
+   "kind": "amenity/bank",
+   "name": "Diamond Trust Bank",
+   "tags": {
+    "name": "Diamond Trust Bank",
+    "amenity": "bank",
+    "addr:street": "Kimathi Street",
+    "addr:housenumber": "Ground Floor, Nation centre,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073805",
+   "lat": -1.285998,
+   "lon": 36.822073,
+   "kind": "amenity/bank",
+   "name": "Diamond Trust Bank",
+   "tags": {
+    "name": "Diamond Trust Bank",
+    "amenity": "bank",
+    "addr:street": "Mama Ngina Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396274",
+   "lat": -1.284029,
+   "lon": 36.825188,
+   "kind": "amenity/college",
+   "name": "Dima College",
+   "tags": {
+    "name": "Dima College",
+    "amenity": "college",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14063639472",
+   "lat": -1.287004,
+   "lon": 36.818032,
+   "kind": "office/government",
+   "name": "Directorate of Immigration Services",
+   "tags": {
+    "name": "Directorate of Immigration Services",
+    "office": "government",
+    "addr:street": "Kenyatta Avenue/Uhuru Highway",
+    "addr:housenumber": "30191",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH closed",
+    "website": "https://immigration.go.ke/"
+   }
+  },
+  {
+   "id": "node/5555073958",
+   "lat": -1.283246,
+   "lon": 36.818056,
+   "kind": "amenity/nightclub",
+   "name": "Dolce Club",
+   "tags": {
+    "name": "Dolce Club",
+    "amenity": "nightclub",
+    "addr:street": "Koinage Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5536015512",
+   "lat": -1.285157,
+   "lon": 36.819164,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "Emperor Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073964",
+   "lat": -1.287397,
+   "lon": 36.81838,
+   "kind": "amenity/parking",
+   "name": "Donald Car Park",
+   "tags": {
+    "name": "Donald Car Park",
+    "amenity": "parking",
+    "addr:street": "Posta Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555072702",
+   "lat": -1.285464,
+   "lon": 36.822958,
+   "kind": "amenity/restaurant",
+   "name": "Dormans Coffee",
+   "tags": {
+    "name": "Dormans Coffee",
+    "amenity": "restaurant",
+    "addr:street": "Mama Ngina Street",
+    "addr:housenumber": "Ground Floor, Jubilee Exchange House,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5924128588",
+   "lat": -1.283526,
+   "lon": 36.818339,
+   "kind": "amenity/bank",
+   "name": "DTB",
+   "tags": {
+    "name": "DTB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5555073740",
+   "lat": -1.28443,
+   "lon": 36.820951,
+   "kind": "amenity/bank",
+   "name": "Dubai Bank",
+   "tags": {
+    "name": "Dubai Bank",
+    "amenity": "bank",
+    "addr:street": "Kenyatta Avenue",
+    "addr:housenumber": "JKUAT Towers",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5536006827",
+   "lat": -1.283538,
+   "lon": 36.817604,
+   "kind": "amenity/bank",
+   "name": "Dyer & Blair Investment Bank Ltd",
+   "tags": {
+    "name": "Dyer & Blair Investment Bank Ltd",
+    "amenity": "bank",
+    "addr:street": "Loita Street",
+    "addr:housenumber": "10th Floor, Pension Towers,",
+    "addr:postcode": "P.O Box 45396 Loita St, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552492022",
+   "lat": -1.281983,
+   "lon": 36.823001,
+   "kind": "amenity/bus_station",
+   "name": "Eastleigh",
+   "tags": {
+    "name": "Eastleigh",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396282",
+   "lat": -1.282576,
+   "lon": 36.823871,
+   "kind": "amenity/bus_station",
+   "name": "Eastleigh Commuter Services",
+   "tags": {
+    "name": "Eastleigh Commuter Services",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396276",
+   "lat": -1.283816,
+   "lon": 36.825238,
+   "kind": "amenity/bus_station",
+   "name": "Eastleigh/Ngara/Mlango",
+   "tags": {
+    "name": "Eastleigh/Ngara/Mlango",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8883032998",
+   "lat": -1.28224,
+   "lon": 36.823739,
+   "kind": "shop/supermarket",
+   "name": "Eastmatt",
+   "tags": {
+    "name": "Eastmatt",
+    "shop": "supermarket",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/123451919",
+   "lat": -1.281165,
+   "lon": 36.824975,
+   "kind": "shop/supermarket",
+   "name": "Eastmatt",
+   "tags": {
+    "name": "Eastmatt",
+    "shop": "supermarket",
+    "addr:street": "River Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1720711114",
+   "lat": -1.283276,
+   "lon": 36.823143,
+   "kind": "shop/supermarket",
+   "name": "Ebrahims Supermarket",
+   "tags": {
+    "name": "Ebrahims Supermarket",
+    "shop": "supermarket",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14142626084",
+   "lat": -1.284554,
+   "lon": 36.823344,
+   "kind": "shop/electronics",
+   "name": "Ebraim electronics",
+   "tags": {
+    "name": "Ebraim electronics",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/13228060354",
+   "lat": -1.285814,
+   "lon": 36.82248,
+   "kind": "amenity/cafe",
+   "name": "Eco Cafe",
+   "tags": {
+    "name": "Eco Cafe",
+    "amenity": "cafe",
+    "addr:street": "Mama Ngina Street",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+254 716 889988",
+    "website": "https://maps.app.goo.gl/R3Kf8LLhrfWt4HNV9?g_st=ipc"
+   }
+  },
+  {
+   "id": "node/5555072682",
+   "lat": -1.282348,
+   "lon": 36.823248,
+   "kind": "amenity/bank",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "bank",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073778",
+   "lat": -1.285669,
+   "lon": 36.821276,
+   "kind": "amenity/bank",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/9122802917",
+   "lat": -1.282517,
+   "lon": 36.820734,
+   "kind": "amenity/recycling",
+   "name": "Efic Consultancy Ltd",
+   "tags": {
+    "name": "Efic Consultancy Ltd",
+    "amenity": "recycling",
+    "phone": "+254705782994"
+   }
+  },
+  {
+   "id": "node/3641057152",
+   "lat": -1.284392,
+   "lon": 36.825587,
+   "kind": "office/educational_institution",
+   "name": "Egerton University",
+   "tags": {
+    "name": "Egerton University",
+    "office": "educational_institution",
+    "addr:street": "Moi Avenue"
+   }
+  },
+  {
+   "id": "node/14031696078",
+   "lat": -1.286034,
+   "lon": 36.823802,
+   "kind": "shop/ticket",
+   "name": "EgyptAir",
+   "tags": {
+    "name": "EgyptAir",
+    "shop": "ticket",
+    "addr:street": "City Hall Way",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/5552396290",
+   "lat": -1.284156,
+   "lon": 36.826224,
+   "kind": "amenity/bus_station",
+   "name": "Embassava SACCO",
+   "tags": {
+    "name": "Embassava SACCO",
+    "amenity": "bus_station",
+    "addr:street": "Accra Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/697756756",
+   "lat": -1.283391,
+   "lon": 36.819034,
+   "kind": "tourism/hotel",
+   "name": "Embassy",
+   "tags": {
+    "name": "Embassy",
+    "tourism": "hotel",
+    "addr:street": "Tubman Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1294403071",
+   "lat": -1.285174,
+   "lon": 36.822394,
+   "kind": "office/diplomatic",
+   "name": "Embassy of Austria",
+   "tags": {
+    "name": "Embassy of Austria",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/294843059",
+   "lat": -1.287309,
+   "lon": 36.809002,
+   "kind": "office/diplomatic",
+   "name": "Embassy of Ethiopia",
+   "tags": {
+    "name": "Embassy of Ethiopia",
+    "office": "diplomatic",
+    "addr:street": "State House CRE",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555074091",
+   "lat": -1.287716,
+   "lon": 36.825632,
+   "kind": "office/diplomatic",
+   "name": "Embassy of the Democratic Republic of Congo",
+   "tags": {
+    "name": "Embassy of the Democratic Republic of Congo",
+    "office": "diplomatic",
+    "addr:street": "Harambee Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/4832073523",
+   "lat": -1.284561,
+   "lon": 36.813801,
+   "kind": "office/diplomatic",
+   "name": "Embassy of the United Arab Emirates",
+   "tags": {
+    "name": "Embassy of the United Arab Emirates",
+    "office": "diplomatic",
+    "addr:street": "Nyerere Road",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+254-709991999"
+   }
+  },
+  {
+   "id": "node/14435622331",
+   "lat": -1.283295,
+   "lon": 36.824903,
+   "kind": "shop/shoes",
+   "name": "emirates shoe collection",
+   "tags": {
+    "name": "emirates shoe collection",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5536015513",
+   "lat": -1.285175,
+   "lon": 36.819089,
+   "kind": "shop/mall",
+   "name": "Emperor Plaza",
+   "tags": {
+    "name": "Emperor Plaza",
+    "shop": "mall",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "Emperor Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5383782003",
+   "lat": -1.291827,
+   "lon": 36.812568,
+   "kind": "amenity/parking",
+   "name": "Engineers Board of Kenya",
+   "tags": {
+    "name": "Engineers Board of Kenya",
+    "amenity": "parking",
+    "addr:street": "Ngong Road",
+    "addr:housenumber": "Transcom House Annex, First Floor, Ngong Road,P.O.Box 30324, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8418135317",
+   "lat": -1.282133,
+   "lon": 36.817868,
+   "kind": "amenity/clinic",
+   "name": "Equity Afia Biashara Street",
+   "tags": {
+    "name": "Equity Afia Biashara Street",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Th 09:00-17:00; Fr 00:00-17:00"
+   }
+  },
+  {
+   "id": "node/14163633624",
+   "lat": -1.285406,
+   "lon": 36.823282,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5378551721",
+   "lat": -1.293711,
+   "lon": 36.812508,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank",
+    "addr:housenumber": "Madison Insurance House, Ground Floor, P.O. Box 47382 Upper Hill Rd, Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073993",
+   "lat": -1.288985,
+   "lon": 36.82522,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank",
+    "addr:street": "Harambee Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555074049",
+   "lat": -1.287291,
+   "lon": 36.826202,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-17:00; Sa 08:00-13:00"
+   }
+  },
+  {
+   "id": "way/123312852",
+   "lat": -1.283425,
+   "lon": 36.824491,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/554007283",
+   "lat": -1.282617,
+   "lon": 36.819232,
+   "kind": "amenity/bank",
+   "name": "Equity Bank",
+   "tags": {
+    "name": "Equity Bank",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/123354238",
+   "lat": -1.2825,
+   "lon": 36.821581,
+   "kind": "amenity/bank",
+   "name": "Equity Bnak",
+   "tags": {
+    "name": "Equity Bnak",
+    "amenity": "bank",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/4984233687",
+   "lat": -1.279925,
+   "lon": 36.823951,
+   "kind": "tourism/hotel",
+   "name": "Eron Hotel",
+   "tags": {
+    "name": "Eron Hotel",
+    "tourism": "hotel",
+    "addr:street": "Kirinyaga Road"
+   }
+  },
+  {
+   "id": "node/5416191466",
+   "lat": -1.289891,
+   "lon": 36.809169,
+   "kind": "office/government",
+   "name": "Ethics and Anti - Corruption Commission",
+   "tags": {
+    "name": "Ethics and Anti - Corruption Commission",
+    "office": "government",
+    "addr:street": "Jakaya Kikwete/Valley Road Junction",
+    "addr:postcode": "61130",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "website": "https://eacc.go.ke/en/default/"
+   }
+  },
+  {
+   "id": "node/14028866721",
+   "lat": -1.286088,
+   "lon": 36.820408,
+   "kind": "shop/ticket",
+   "name": "Ethopian Airlines",
+   "tags": {
+    "name": "Ethopian Airlines",
+    "shop": "ticket",
+    "addr:street": "Muindi Mbingu street",
+    "website": "https://www.ethiopianairlines.com/ke"
+   }
+  },
+  {
+   "id": "node/10780953136",
+   "lat": -1.292314,
+   "lon": 36.819839,
+   "kind": "amenity/clinic",
+   "name": "Euraka clinic",
+   "tags": {
+    "name": "Euraka clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/8428500817",
+   "lat": -1.292219,
+   "lon": 36.819827,
+   "kind": "amenity/clinic",
+   "name": "Euraka Medical Centre",
+   "tags": {
+    "name": "Euraka Medical Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/125105877",
+   "lat": -1.281718,
+   "lon": 36.826427,
+   "kind": "tourism/guest_house",
+   "name": "Evamay (K) Ltd",
+   "tags": {
+    "name": "Evamay (K) Ltd",
+    "tourism": "guest_house",
+    "addr:street": "River Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8432644717",
+   "lat": -1.292146,
+   "lon": 36.8198,
+   "kind": "amenity/clinic",
+   "name": "Exselle Health Care",
+   "tags": {
+    "name": "Exselle Health Care",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/14183683083",
+   "lat": -1.2857,
+   "lon": 36.822471,
+   "kind": "shop/mobile_phone",
+   "name": "Extelcom shop",
+   "tags": {
+    "name": "Extelcom shop",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/12157124485",
+   "lat": -1.28072,
+   "lon": 36.82116,
+   "kind": "leisure/fitness_centre",
+   "name": "Fahari Gym and Sports",
+   "tags": {
+    "name": "Fahari Gym and Sports",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/5552467941",
+   "lat": -1.280296,
+   "lon": 36.818614,
+   "kind": "amenity/bank",
+   "name": "Faida Investment Bank",
+   "tags": {
+    "name": "Faida Investment Bank",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/83245285",
+   "lat": -1.277952,
+   "lon": 36.816611,
+   "kind": "tourism/hotel",
+   "name": "Fairmont The Norfolk",
+   "tags": {
+    "name": "Fairmont The Norfolk",
+    "tourism": "hotel",
+    "addr:street": "Harry Thuku Road",
+    "addr:city": "Nairobi",
+    "phone": "+254 20 2265000",
+    "website": "https://www.fairmont.com/norfolk-hotel-nairobi/"
+   }
+  },
+  {
+   "id": "way/125333515",
+   "lat": -1.292343,
+   "lon": 36.808592,
+   "kind": "tourism/hotel",
+   "name": "Fairview Apartments",
+   "tags": {
+    "name": "Fairview Apartments",
+    "tourism": "hotel",
+    "addr:street": "Bishop Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/1573928545",
+   "lat": -1.291826,
+   "lon": 36.8103,
+   "kind": "tourism/hotel",
+   "name": "Fairview Hotel",
+   "tags": {
+    "name": "Fairview Hotel",
+    "tourism": "hotel",
+    "addr:street": "Bishop Road, Upper Hill",
+    "addr:housenumber": "40842",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/125329554",
+   "lat": -1.292277,
+   "lon": 36.810451,
+   "kind": "leisure/swimming_pool",
+   "name": "Fairview Hotel Swimming pool",
+   "tags": {
+    "name": "Fairview Hotel Swimming pool",
+    "leisure": "swimming_pool",
+    "addr:street": "2nd Avenue Ngong",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5448172432",
+   "lat": -1.285879,
+   "lon": 36.826237,
+   "kind": "amenity/bank",
+   "name": "Family Bank",
+   "tags": {
+    "name": "Family Bank",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555072683",
+   "lat": -1.282401,
+   "lon": 36.823304,
+   "kind": "amenity/bank",
+   "name": "Family Bank",
+   "tags": {
+    "name": "Family Bank",
+    "amenity": "bank",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555074050",
+   "lat": -1.28762,
+   "lon": 36.82636,
+   "kind": "amenity/bank",
+   "name": "Family Bank",
+   "tags": {
+    "name": "Family Bank",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa 08:00-12:00",
+    "website": "https://familybank.co.ke/"
+   }
+  },
+  {
+   "id": "node/5555073818",
+   "lat": -1.286593,
+   "lon": 36.820894,
+   "kind": "amenity/bank",
+   "name": "Family Bank - City Hall Annex",
+   "tags": {
+    "name": "Family Bank - City Hall Annex",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073765",
+   "lat": -1.282111,
+   "lon": 36.819443,
+   "kind": "amenity/bank",
+   "name": "Family Bank Fourways",
+   "tags": {
+    "name": "Family Bank Fourways",
+    "amenity": "bank",
+    "addr:street": "Muindi Mbingu Street",
+    "addr:city": "Nairobi",
+    "website": "https://familybank.co.ke/"
+   }
+  },
+  {
+   "id": "way/206376129",
+   "lat": -1.282822,
+   "lon": 36.811408,
+   "kind": "amenity/place_of_worship",
+   "name": "Fanusi",
+   "tags": {
+    "name": "Fanusi",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14113086447",
+   "lat": -1.28586,
+   "lon": 36.823645,
+   "kind": "office/courier",
+   "name": "FedEx",
+   "tags": {
+    "name": "FedEx",
+    "office": "courier",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/14113086446",
+   "lat": -1.282776,
+   "lon": 36.818299,
+   "kind": "office/courier",
+   "name": "FedEx Express Nairobi",
+   "tags": {
+    "name": "FedEx Express Nairobi",
+    "office": "courier"
+   }
+  },
+  {
+   "id": "node/5555073932",
+   "lat": -1.28457,
+   "lon": 36.818873,
+   "kind": "amenity/restaurant",
+   "name": "Fiesta Restaurants",
+   "tags": {
+    "name": "Fiesta Restaurants",
+    "amenity": "restaurant",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "Chester House, 3rd Floor,",
+    "addr:postcode": "P. O Box No. 57104, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1418962711",
+   "lat": -1.280459,
+   "lon": 36.813108,
+   "kind": "amenity/public_building",
+   "name": "Finance Section",
+   "tags": {
+    "name": "Finance Section",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "node/12166895796",
+   "lat": -1.281999,
+   "lon": 36.823556,
+   "kind": "tourism/hotel",
+   "name": "Fire Hotel",
+   "tags": {
+    "name": "Fire Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/687441030",
+   "lat": -1.282964,
+   "lon": 36.821052,
+   "kind": "amenity/bank",
+   "name": "First Community Bank",
+   "tags": {
+    "name": "First Community Bank",
+    "amenity": "bank",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12160705301",
+   "lat": -1.282108,
+   "lon": 36.818559,
+   "kind": "amenity/fast_food",
+   "name": "Fish and Chicken",
+   "tags": {
+    "name": "Fish and Chicken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/14174840828",
+   "lat": -1.281029,
+   "lon": 36.817038,
+   "kind": "amenity/fast_food",
+   "name": "FNKY BRGR",
+   "tags": {
+    "name": "FNKY BRGR",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5380567787",
+   "lat": -1.296111,
+   "lon": 36.815263,
+   "kind": "office/ngo",
+   "name": "Ford Foundation",
+   "tags": {
+    "name": "Ford Foundation",
+    "office": "ngo",
+    "addr:street": "Upper Hill Road",
+    "addr:housenumber": "Rahimtulla Towers, 12th Floor, P.O. Box 41081, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/9987946648",
+   "lat": -1.282268,
+   "lon": 36.822605,
+   "kind": "amenity/bank",
+   "name": "Forex Brokers Kenya",
+   "tags": {
+    "name": "Forex Brokers Kenya",
+    "amenity": "bank",
+    "addr:street": "Moi Avenue",
+    "addr:housenumber": "13th Floor",
+    "addr:city": "Nairobi",
+    "opening_hours": "24/7",
+    "phone": "+254 786 930 302",
+    "website": "https://forexbroker.co.ke/"
+   }
+  },
+  {
+   "id": "node/13971848215",
+   "lat": -1.288207,
+   "lon": 36.812655,
+   "kind": "amenity/social_club",
+   "name": "Freemasons hall Nairoi",
+   "tags": {
+    "name": "Freemasons hall Nairoi",
+    "amenity": "social_club"
+   }
+  },
+  {
+   "id": "node/5535385222",
+   "lat": -1.277169,
+   "lon": 36.821312,
+   "kind": "shop/furniture",
+   "name": "Furniture Elegance",
+   "tags": {
+    "name": "Furniture Elegance",
+    "shop": "furniture",
+    "addr:street": "Murang'a Road",
+    "addr:housenumber": "Paramount Plaza,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14238135609",
+   "lat": -1.283075,
+   "lon": 36.820177,
+   "kind": "shop/camera",
+   "name": "Future Link Technologies",
+   "tags": {
+    "name": "Future Link Technologies",
+    "shop": "camera"
+   }
+  },
+  {
+   "id": "way/101811140",
+   "lat": -1.288051,
+   "lon": 36.820964,
+   "kind": "amenity/restaurant",
+   "name": "Garden Square Restaurant",
+   "tags": {
+    "name": "Garden Square Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "City Hall Way",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14049686001",
+   "lat": -1.284207,
+   "lon": 36.820847,
+   "kind": "shop/bakery",
+   "name": "Geco Café",
+   "tags": {
+    "name": "Geco Café",
+    "shop": "bakery",
+    "addr:street": "Banda Street"
+   }
+  },
+  {
+   "id": "node/8420929917",
+   "lat": -1.292106,
+   "lon": 36.819725,
+   "kind": "amenity/clinic",
+   "name": "Genessaret Clinic",
+   "tags": {
+    "name": "Genessaret Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/123352670",
+   "lat": -1.282468,
+   "lon": 36.822812,
+   "kind": "shop/mall",
+   "name": "Giant Mark Shopping Mall",
+   "tags": {
+    "name": "Giant Mark Shopping Mall",
+    "shop": "mall",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555073933",
+   "lat": -1.284492,
+   "lon": 36.819255,
+   "kind": "amenity/restaurant",
+   "name": "Gibsons Coffee",
+   "tags": {
+    "name": "Gibsons Coffee",
+    "amenity": "restaurant",
+    "addr:street": "Koinage Street",
+    "addr:housenumber": "11,",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552467925",
+   "lat": -1.283697,
+   "lon": 36.821752,
+   "kind": "amenity/restaurant",
+   "name": "Gibsons Coffee House",
+   "tags": {
+    "name": "Gibsons Coffee House",
+    "amenity": "restaurant",
+    "addr:street": "Banda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5383793221",
+   "lat": -1.289914,
+   "lon": 36.811594,
+   "kind": "amenity/clinic",
+   "name": "Gilead Medical Centre",
+   "tags": {
+    "name": "Gilead Medical Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Ngong Road",
+    "addr:housenumber": "NSSF building, West wing, Block A, Basement1, Shop 12, P.O. Box, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552467818",
+   "lat": -1.284206,
+   "lon": 36.820601,
+   "kind": "amenity/bank",
+   "name": "Giro Commercial Bank",
+   "tags": {
+    "name": "Giro Commercial Bank",
+    "amenity": "bank",
+    "addr:street": "Banda Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396285",
+   "lat": -1.282852,
+   "lon": 36.824694,
+   "kind": "amenity/bus_station",
+   "name": "Githurai Zimmerman",
+   "tags": {
+    "name": "Githurai Zimmerman",
+    "amenity": "bus_station",
+    "addr:street": "Timboroa Lane",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/12090408180",
+   "lat": -1.284714,
+   "lon": 36.827061,
+   "kind": "shop/electronics",
+   "name": "Gitonga",
+   "tags": {
+    "name": "Gitonga",
+    "shop": "electronics",
+    "addr:street": "Luthuli Avenue",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+254 07 4679 8798",
+    "website": "https://maliexpress.co.ke/"
+   }
+  },
+  {
+   "id": "way/125142631",
+   "lat": -1.278913,
+   "lon": 36.820122,
+   "kind": "shop/mall",
+   "name": "Globe Business Complex",
+   "tags": {
+    "name": "Globe Business Complex",
+    "shop": "mall",
+    "addr:street": "Globe Roundabout",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/962038826",
+   "lat": -1.278678,
+   "lon": 36.821243,
+   "kind": "leisure/park",
+   "name": "Globe Roundabout",
+   "tags": {
+    "name": "Globe Roundabout",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/10680322438",
+   "lat": -1.279663,
+   "lon": 36.82246,
+   "kind": "amenity/cafe",
+   "name": "GM Hotel",
+   "tags": {
+    "name": "GM Hotel",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1240015205",
+   "lat": -1.282318,
+   "lon": 36.816552,
+   "kind": "amenity/community_centre",
+   "name": "Goethe-Institut",
+   "tags": {
+    "name": "Goethe-Institut",
+    "amenity": "community_centre",
+    "addr:street": "Monrovia Street",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-12:00; PH closed"
+   }
+  },
+  {
+   "id": "node/10019164417",
+   "lat": -1.283671,
+   "lon": 36.824013,
+   "kind": "tourism/attraction",
+   "name": "Good person",
+   "tags": {
+    "name": "Good person",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/14133696991",
+   "lat": -1.285561,
+   "lon": 36.82458,
+   "kind": "amenity/pharmacy",
+   "name": "Goodlife pharmacy",
+   "tags": {
+    "name": "Goodlife pharmacy",
+    "amenity": "pharmacy",
+    "website": "https://www.goodlifepharm.com/"
+   }
+  },
+  {
+   "id": "node/12162052302",
+   "lat": -1.285417,
+   "lon": 36.819067,
+   "kind": "amenity/pharmacy",
+   "name": "GoodLife Pharmacy",
+   "tags": {
+    "name": "GoodLife Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Kenyatta Avenue"
+   }
+  },
+  {
+   "id": "node/14309811004",
+   "lat": -1.286042,
+   "lon": 36.819515,
+   "kind": "office/advertising_agency",
+   "name": "Government Advertising Agency",
+   "tags": {
+    "name": "Government Advertising Agency",
+    "office": "advertising_agency",
+    "addr:street": "Kenyatta Avenue",
+    "addr:postcode": "30025",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH off",
+    "website": "https://www.gaa.go.ke"
+   }
+  },
+  {
+   "id": "way/242988645",
+   "lat": -1.292287,
+   "lon": 36.822522,
+   "kind": "office/government",
+   "name": "Government Press",
+   "tags": {
+    "name": "Government Press",
+    "office": "government",
+    "addr:street": "Haile Selassie Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/126903895",
+   "lat": -1.278346,
+   "lon": 36.823244,
+   "kind": "amenity/parking",
+   "name": "Green Belt Car Bazzar",
+   "tags": {
+    "name": "Green Belt Car Bazzar",
+    "amenity": "parking",
+    "addr:street": "Murang'a Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/126903901",
+   "lat": -1.278159,
+   "lon": 36.823167,
+   "kind": "amenity/car_wash",
+   "name": "Green Belt Car Bazzar",
+   "tags": {
+    "name": "Green Belt Car Bazzar",
+    "amenity": "car_wash",
+    "addr:street": "Murang'a Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/123415972",
+   "lat": -1.282446,
+   "lon": 36.820692,
+   "kind": "amenity/restaurant",
+   "name": "Greenview Restaurant",
+   "tags": {
+    "name": "Greenview Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Tubman Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1843448612",
+   "lat": -1.282856,
+   "lon": 36.826071,
+   "kind": "tourism/hotel",
+   "name": "Greton Hotel",
+   "tags": {
+    "name": "Greton Hotel",
+    "tourism": "hotel",
+    "addr:street": "Tsavo Road",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/1720973303",
+   "lat": -1.282646,
+   "lon": 36.8216,
+   "kind": "amenity/atm",
+   "name": "GT Bank",
+   "tags": {
+    "name": "GT Bank",
+    "amenity": "atm",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552467927",
+   "lat": -1.284551,
+   "lon": 36.820614,
+   "kind": "amenity/bank",
+   "name": "Gulf African Bank",
+   "tags": {
+    "name": "Gulf African Bank",
+    "amenity": "bank",
+    "addr:street": "Kenyatta Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14432642461",
+   "lat": -1.284641,
+   "lon": 36.826746,
+   "kind": "shop/electronics",
+   "name": "Gulshin traders",
+   "tags": {
+    "name": "Gulshin traders",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/30215021",
+   "lat": -1.28293,
+   "lon": 36.81596,
+   "kind": "amenity/restaurant",
+   "name": "Habesha II Ethiopian",
+   "tags": {
+    "name": "Habesha II Ethiopian",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/100841056",
+   "lat": -1.282179,
+   "lon": 36.818143,
+   "kind": "amenity/bank",
+   "name": "Habib Bank AG Zurich",
+   "tags": {
+    "name": "Habib Bank AG Zurich",
+    "amenity": "bank",
+    "addr:street": "Koinage Street",
+    "addr:postcode": "P. O.Box 43157, 15 Koinange St, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5383781991",
+   "lat": -1.289784,
+   "lon": 36.811511,
+   "kind": "amenity/pharmacy",
+   "name": "Haltons Pharmacy",
+   "tags": {
+    "name": "Haltons Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Kenyatta Avenue",
+    "addr:housenumber": "Ground Flr, NSSF Building Block A, Bishop Rd, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/3959095303",
+   "lat": -1.284163,
+   "lon": 36.821145,
+   "kind": "office/yes",
+   "name": "Hamilton Harrison & Mathews",
+   "tags": {
+    "name": "Hamilton Harrison & Mathews",
+    "office": "yes",
+    "addr:street": "Kenyatta Avenue",
+    "addr:postcode": "00100",
+    "addr:city": "Nairobi",
+    "phone": "+254 703068000",
+    "website": "https://www.hhm.co.ke"
+   }
+  },
+  {
+   "id": "node/5552396280",
+   "lat": -1.28304,
+   "lon": 36.824304,
+   "kind": "amenity/bus_station",
+   "name": "Hannover Trans",
+   "tags": {
+    "name": "Hannover Trans",
+    "amenity": "bus_station",
+    "addr:street": "Tom Mboya Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/8429512817",
+   "lat": -1.292066,
+   "lon": 36.819752,
+   "kind": "amenity/clinic",
+   "name": "Havans Medical Centre",
+   "tags": {
+    "name": "Havans Medical Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/14133696992",
+   "lat": -1.285631,
+   "lon": 36.824422,
+   "kind": "shop/health_food",
+   "name": "Healthy U",
+   "tags": {
+    "name": "Healthy U",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "node/14435622325",
+   "lat": -1.283519,
+   "lon": 36.825169,
+   "kind": "amenity/fast_food",
+   "name": "Heavenly wings",
+   "tags": {
+    "name": "Heavenly wings",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/14133696983",
+   "lat": -1.282878,
+   "lon": 36.824409,
+   "kind": "amenity/driver_training",
+   "name": "Heltz driving school",
+   "tags": {
+    "name": "Heltz driving school",
+    "amenity": "driver_training"
+   }
+  },
+  {
+   "id": "node/12162032301",
+   "lat": -1.286707,
+   "lon": 36.813611,
+   "kind": "office/company",
+   "name": "Heritage Insurance Company",
+   "tags": {
+    "name": "Heritage Insurance Company",
+    "office": "company",
+    "addr:street": "Nyerere Road"
+   }
+  },
+  {
+   "id": "node/5555074092",
+   "lat": -1.288451,
+   "lon": 36.826006,
+   "kind": "office/diplomatic",
+   "name": "High Commission of India",
+   "tags": {
+    "name": "High Commission of India",
+    "office": "diplomatic",
+    "addr:street": "Harambee Avenue",
+    "addr:housenumber": "3",
+    "addr:postcode": "PO Box 30074-00100 Nairobi",
+    "addr:city": "Nairobi",
+    "phone": "+254(0)20-2222566",
+    "website": "https://www.hcinairobi.gov.in"
+   }
+  },
+  {
+   "id": "node/30215039",
+   "lat": -1.294255,
+   "lon": 36.816365,
+   "kind": "tourism/hotel",
+   "name": "High Point Hotel",
+   "tags": {
+    "name": "High Point Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14095405608",
+   "lat": -1.281584,
+   "lon": 36.816264,
+   "kind": "office/financial",
+   "name": "Higher Education Loans Board",
+   "tags": {
+    "name": "Higher Education Loans Board",
+    "office": "financial",
+    "addr:street": "University Way",
+    "addr:postcode": "69489",
+    "addr:city": "Nairobi",
+    "opening_hours": "Mo-Fr 08:00-17:00; PH closed",
+    "website": "https://www.helb.co.ke/"
+   }
+  },
+  {
+   "id": "node/5552492027",
+   "lat": -1.285014,
+   "lon": 36.823905,
+   "kind": "amenity/restaurant",
+   "name": "Highlands Corner House",
+   "tags": {
+    "name": "Highlands Corner House",
+    "amenity": "restaurant",
+    "addr:street": "Kimathi Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5555074052",
+   "lat": -1.286753,
+   "lon": 36.82592,
+   "kind": "amenity/restaurant",
+   "name": "Highlands Platinum",
+   "tags": {
+    "name": "Highlands Platinum",
+    "amenity": "restaurant",
+    "addr:street": "Moi Avenue",
+    "addr:housenumber": "Commerce Hse,",
+    "addr:postcode": "P. O. Box 55381-00200, Nairobi",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552492021",
+   "lat": -1.281576,
+   "lon": 36.822306,
+   "kind": "amenity/restaurant",
+   "name": "Highlands Restraunt",
+   "tags": {
+    "name": "Highlands Restraunt",
+    "amenity": "restaurant",
+    "addr:street": "Government Lane",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5552396298",
+   "lat": -1.284365,
+   "lon": 36.825087,
+   "kind": "amenity/restaurant",
+   "name": "Higlands Cafe",
+   "tags": {
+    "name": "Higlands Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Moi Avenue",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14428685258",
+   "lat": -1.284823,
+   "lon": 36.82633,
+   "kind": "shop/electronics",
+   "name": "Hisense",
+   "tags": {
+    "name": "Hisense",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "way/101814681",
+   "lat": -1.28721,
+   "lon": 36.820673,
+   "kind": "amenity/place_of_worship",
+   "name": "Holy Family Basilica",
+   "tags": {
+    "name": "Holy Family Basilica",
+    "amenity": "place_of_worship",
+    "addr:street": "City Hall Way",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "way/512475728",
+   "lat": -1.286931,
+   "lon": 36.820392,
+   "kind": "amenity/community_centre",
+   "name": "Holy Family Cathedral Hall",
+   "tags": {
+    "name": "Holy Family Cathedral Hall",
+    "amenity": "community_centre",
+    "addr:street": "Koinage Street",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/14154348995",
+   "lat": -1.288661,
+   "lon": 36.807998,
+   "kind": "amenity/studio",
+   "name": "Hope Channel Kenya",
+   "tags": {
+    "name": "Hope Channel Kenya",
+    "amenity": "studio",
+    "website": "https://hck.co.ke/watch"
+   }
+  },
+  {
+   "id": "node/5918999668",
+   "lat": -1.28431,
+   "lon": 36.823634,
+   "kind": "amenity/restaurant",
+   "name": "Hot Dishes",
+   "tags": {
+    "name": "Hot Dishes",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9101385798",
+   "lat": -1.282897,
+   "lon": 36.827285,
+   "kind": "amenity/restaurant",
+   "name": "Hot Dishes",
+   "tags": {
+    "name": "Hot Dishes",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6105235685",
+   "lat": -1.2859,
+   "lon": 36.820386,
+   "kind": "amenity/restaurant",
+   "name": "Hot dishes restaurant",
+   "tags": {
+    "name": "Hot dishes restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Standard street",
+    "opening_hours": "Mo-Fr 06:00-20:00",
+    "phone": "+254101078783",
+    "website": "www.Hotdishes.co.ke"
+   }
+  },
+  {
+   "id": "node/8148455478",
+   "lat": -1.286435,
+   "lon": 36.820407,
+   "kind": "amenity/restaurant",
+   "name": "Hot dishes restaurant",
+   "tags": {
+    "name": "Hot dishes restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Cardinal Otunga st",
+    "opening_hours": "Mo-Sa 06:00-20:00",
+    "phone": "+254782333444",
+    "website": "www.Hotdishes.co.ke"
+   }
+  },
+  {
+   "id": "way/123701923",
+   "lat": -1.283885,
+   "lon": 36.826687,
+   "kind": "tourism/hotel",
+   "name": "Hotel Accra",
+   "tags": {
+    "name": "Hotel Accra",
+    "tourism": "hotel",
+    "addr:street": "Gaberone Lane",
+    "addr:city": "Nairobi"
+   }
+  },
+  {
+   "id": "node/5448172340",
+   "lat": -1.282469,
+   "lon": 36.826134,
+   "kind": "tourism/hotel",
+   "name": "Hotel Africana 2006",
+   "tags": {
+    "name": "Hotel Africana 2006",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/3294733098",
+   "lat": -1.282474,
+   "lon": 36.825075,
+   "kind": "tourism/hotel",
+   "name": "Hotel Green Court",
+   "tags": {
+    "name": "Hotel Green Court",
+    "tourism": "hotel",
+    "addr:street": "Latema Road",
+    "addr:city": "Nairobi"
+   }
+  }
+ ]
+}

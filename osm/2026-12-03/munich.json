@@ -1,0 +1,4529 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "munich",
+ "point": {
+  "lat": 48.1375,
+  "lon": 11.575
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:13:34.664Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:12:02Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4394004331",
+   "lat": 48.132152,
+   "lon": 11.573355,
+   "kind": "amenity/fountain",
+   "name": "\"7\" The Seven",
+   "tags": {
+    "name": "\"7\" The Seven",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/1022941683",
+   "lat": 48.134761,
+   "lon": 11.57444,
+   "kind": "amenity/cafe",
+   "name": "»Zum Stiftl« Stehausschank",
+   "tags": {
+    "name": "»Zum Stiftl« Stehausschank",
+    "amenity": "cafe",
+    "addr:street": "Prälat-Zistl-Straße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo off; Tu-Fr 10:00-22:00; Sa 09:00-22:00; Su 09:00-18:00",
+    "phone": "+49 89 26 01 88 74",
+    "website": "https://www.zum-stiftl.de/restaurant/am-viktualienmarkt/"
+   }
+  },
+  {
+   "id": "node/672719543",
+   "lat": 48.137799,
+   "lon": 11.566869,
+   "kind": "office/publisher",
+   "name": "[inne]halten",
+   "tags": {
+    "name": "[inne]halten",
+    "office": "publisher",
+    "website": "https://www.michaelsbund.de/innehalten/"
+   }
+  },
+  {
+   "id": "node/4355357893",
+   "lat": 48.136318,
+   "lon": 11.572498,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/14352191626",
+   "lat": 48.13533,
+   "lon": 11.581041,
+   "kind": "shop/pawnbroker",
+   "name": "089 Autopfand München",
+   "tags": {
+    "name": "089 Autopfand München",
+    "shop": "pawnbroker",
+    "addr:street": "Tal",
+    "addr:housenumber": "44",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "phone": "+49 89 38164500",
+    "website": "https://089autopfand.de/"
+   }
+  },
+  {
+   "id": "node/853298554",
+   "lat": 48.142165,
+   "lon": 11.569925,
+   "kind": "amenity/nightclub",
+   "name": "089 Bar",
+   "tags": {
+    "name": "089 Bar",
+    "amenity": "nightclub",
+    "addr:street": "Maximiliansplatz",
+    "addr:housenumber": "5",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 21:00-05:00, Fr,Sa 21:00-07:00",
+    "phone": "+49 89 55077766",
+    "website": "https://089-bar.de/"
+   }
+  },
+  {
+   "id": "node/5216424021",
+   "lat": 48.136746,
+   "lon": 11.579624,
+   "kind": "shop/gift",
+   "name": "1001 sense",
+   "tags": {
+    "name": "1001 sense",
+    "shop": "gift",
+    "addr:street": "Ledererstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/6734665055",
+   "lat": 48.135065,
+   "lon": 11.580323,
+   "kind": "shop/tattoo",
+   "name": "13 Munich",
+   "tags": {
+    "name": "13 Munich",
+    "shop": "tattoo",
+    "addr:street": "Westenriederstraße",
+    "addr:housenumber": "45",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:00-20:00",
+    "contact:phone": "+49 89 9017 2513",
+    "contact:website": "https://13munich.de/"
+   }
+  },
+  {
+   "id": "node/13065126008",
+   "lat": 48.137401,
+   "lon": 11.575873,
+   "kind": "shop/jewelry",
+   "name": "1884 Bernsteinladen",
+   "tags": {
+    "name": "1884 Bernsteinladen",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/7234289357",
+   "lat": 48.139854,
+   "lon": 11.561359,
+   "kind": "tourism/hotel",
+   "name": "25hours hotel",
+   "tags": {
+    "name": "25hours hotel",
+    "tourism": "hotel",
+    "addr:street": "Bahnhofplatz",
+    "addr:housenumber": "1",
+    "website": "https://25hours-hotels.com/de/munich/the-royal-bavarian/"
+   }
+  },
+  {
+   "id": "node/5216451421",
+   "lat": 48.136724,
+   "lon": 11.580543,
+   "kind": "shop/furniture",
+   "name": "4955 interior",
+   "tags": {
+    "name": "4955 interior",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/9687411072",
+   "lat": 48.130805,
+   "lon": 11.581781,
+   "kind": "tourism/artwork",
+   "name": "4S",
+   "tags": {
+    "name": "4S",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2283339405",
+   "lat": 48.136415,
+   "lon": 11.571835,
+   "kind": "amenity/restaurant",
+   "name": "60 seconds to napoli",
+   "tags": {
+    "name": "60 seconds to napoli",
+    "amenity": "restaurant",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "contact:phone": "+49 89 23707762",
+    "contact:website": "https://60secondstonapoli.de/standort/muenchen-restaurant/"
+   }
+  },
+  {
+   "id": "node/2335134111",
+   "lat": 48.128933,
+   "lon": 11.569762,
+   "kind": "shop/clothes",
+   "name": "7. Himmel",
+   "tags": {
+    "name": "7. Himmel",
+    "shop": "clothes",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "17",
+    "addr:postcode": "80469",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/10900309574",
+   "lat": 48.131456,
+   "lon": 11.571987,
+   "kind": "amenity/cafe",
+   "name": "A small café",
+   "tags": {
+    "name": "A small café",
+    "amenity": "cafe",
+    "addr:street": "Müllerstraße",
+    "addr:housenumber": "17",
+    "addr:postcode": "80469",
+    "opening_hours": "Mo-Th 09:00-16:00; Fr 09:00-18:00; Sa-Su 09:30-18:00",
+    "website": "https://www.asmallcafefornow.com/"
+   }
+  },
+  {
+   "id": "node/1138801623",
+   "lat": 48.129337,
+   "lon": 11.569582,
+   "kind": "shop/art",
+   "name": "A-M-H-Laden",
+   "tags": {
+    "name": "A-M-H-Laden",
+    "shop": "art",
+    "craft": "handicraft",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 13:00-17:00"
+   }
+  },
+  {
+   "id": "node/6966131885",
+   "lat": 48.139745,
+   "lon": 11.576942,
+   "kind": "shop/watches",
+   "name": "A. Lange & Söhne",
+   "tags": {
+    "name": "A. Lange & Söhne",
+    "shop": "watches",
+    "addr:street": "Perusastraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/1576533289",
+   "lat": 48.133912,
+   "lon": 11.571497,
+   "kind": "amenity/monastery",
+   "name": "A. Schulschwesternbv. U.L.FR., Theredis-Gerhardinger-Gymnasiumnam Anger, Studentinnenheim",
+   "tags": {
+    "name": "A. Schulschwesternbv. U.L.FR., Theredis-Gerhardinger-Gymnasiumnam Anger, Studentinnenheim",
+    "amenity": "monastery",
+    "addr:street": "Unterer Anger",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/5460278883",
+   "lat": 48.136205,
+   "lon": 11.572076,
+   "kind": "office/company",
+   "name": "A.T. Kearney",
+   "tags": {
+    "name": "A.T. Kearney",
+    "office": "company",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "8",
+    "website": "https://www.kearney.com/"
+   }
+  },
+  {
+   "id": "node/14116462985",
+   "lat": 48.139961,
+   "lon": 11.566674,
+   "kind": "shop/wigs",
+   "name": "A+C Zweithaar",
+   "tags": {
+    "name": "A+C Zweithaar",
+    "shop": "wigs",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "4",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Tu,Th,Fr 10:00-18:00; We 10:00-13:00, Mo,Sa,Su,PH off",
+    "contact:phone": "+49 89 123 456 78",
+    "contact:website": "https://www.zweithaar-stachus.com/"
+   }
+  },
+  {
+   "id": "node/6489546657",
+   "lat": 48.134446,
+   "lon": 11.570802,
+   "kind": "amenity/restaurant",
+   "name": "Abacco's",
+   "tags": {
+    "name": "Abacco's",
+    "amenity": "restaurant",
+    "addr:street": "Oberanger",
+    "addr:housenumber": "31",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th,Su 11:30-23:30; Fr,Sa 11:30-00:30",
+    "phone": "+49 89 24 21 24 44",
+    "website": "https://www.abaccos-steakhouse.de/muenchen"
+   }
+  },
+  {
+   "id": "node/9946914088",
+   "lat": 48.140938,
+   "lon": 11.567734,
+   "kind": "amenity/nightclub",
+   "name": "ABC Alte Börse Club",
+   "tags": {
+    "name": "ABC Alte Börse Club",
+    "amenity": "nightclub",
+    "addr:street": "Lenbachplatz",
+    "addr:housenumber": "2a",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Fr-Sa 22:00-5:00",
+    "website": "https://abc-munich.com/"
+   }
+  },
+  {
+   "id": "node/4534759588",
+   "lat": 48.139737,
+   "lon": 11.578897,
+   "kind": "shop/ticket",
+   "name": "Abendkasse Bayerische Staatsoper",
+   "tags": {
+    "name": "Abendkasse Bayerische Staatsoper",
+    "shop": "ticket",
+    "addr:street": "Max-Joseph-Platz",
+    "addr:housenumber": "2",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "opening_hours": "\"Eine Stunde vor der Vorstellungsbegin\"",
+    "contact:website": "https://www.staatsoper.de/"
+   }
+  },
+  {
+   "id": "node/1138722196",
+   "lat": 48.132718,
+   "lon": 11.565513,
+   "kind": "shop/clothes",
+   "name": "Abendkleider München",
+   "tags": {
+    "name": "Abendkleider München",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/1823304289",
+   "lat": 48.145516,
+   "lon": 11.569618,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/291642187",
+   "lat": 48.140138,
+   "lon": 11.586551,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/297922621",
+   "lat": 48.135353,
+   "lon": 11.586769,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/299100563",
+   "lat": 48.138589,
+   "lon": 11.583092,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4280902903",
+   "lat": 48.139428,
+   "lon": 11.589105,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4280902905",
+   "lat": 48.139571,
+   "lon": 11.588764,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4280902911",
+   "lat": 48.141027,
+   "lon": 11.589098,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4281059467",
+   "lat": 48.139761,
+   "lon": 11.58693,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4403343013",
+   "lat": 48.134183,
+   "lon": 11.583315,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4403343020",
+   "lat": 48.141061,
+   "lon": 11.589902,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4471538785",
+   "lat": 48.139595,
+   "lon": 11.590257,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/4480569856",
+   "lat": 48.131127,
+   "lon": 11.570878,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/5138540003",
+   "lat": 48.142438,
+   "lon": 11.567866,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/8995818811",
+   "lat": 48.143893,
+   "lon": 11.57841,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/8995847160",
+   "lat": 48.136083,
+   "lon": 11.576595,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/8995847191",
+   "lat": 48.143064,
+   "lon": 11.577979,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/8995847209",
+   "lat": 48.142893,
+   "lon": 11.577464,
+   "kind": "amenity/vending_machine",
+   "name": "Abendzeitung",
+   "tags": {
+    "name": "Abendzeitung",
+    "amenity": "vending_machine",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/45420685",
+   "lat": 48.132762,
+   "lon": 11.562998,
+   "kind": "leisure/playground",
+   "name": "Abenteuerspielplatz",
+   "tags": {
+    "name": "Abenteuerspielplatz",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/6386067180",
+   "lat": 48.129713,
+   "lon": 11.573954,
+   "kind": "shop/convenience",
+   "name": "abgefüllt & unverpackt",
+   "tags": {
+    "name": "abgefüllt & unverpackt",
+    "shop": "convenience",
+    "addr:street": "Fraunhoferstraße",
+    "addr:housenumber": "23",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:30-19:00; Sa 11:30-15:00",
+    "phone": "+498999122370",
+    "website": "https://www.aundu.net/"
+   }
+  },
+  {
+   "id": "node/1514845734",
+   "lat": 48.12888,
+   "lon": 11.576744,
+   "kind": "shop/clothes",
+   "name": "About Given",
+   "tags": {
+    "name": "About Given",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-19:30; Sa 11:00-19:00",
+    "phone": "+49 89 18912825",
+    "website": "https://aboutgiven.de/"
+   }
+  },
+  {
+   "id": "node/12809445693",
+   "lat": 48.147853,
+   "lon": 11.575162,
+   "kind": "office/employment_agency",
+   "name": "Above the Line",
+   "tags": {
+    "name": "Above the Line",
+    "office": "employment_agency",
+    "addr:street": "Theresienstraße",
+    "addr:housenumber": "31",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:phone": "+49 89 599 084-0",
+    "contact:website": "https://www.abovetheline.de/"
+   }
+  },
+  {
+   "id": "node/3143516975",
+   "lat": 48.13311,
+   "lon": 11.575916,
+   "kind": "shop/furniture",
+   "name": "abovo",
+   "tags": {
+    "name": "abovo",
+    "shop": "furniture",
+    "addr:street": "Rumfordstraße",
+    "addr:housenumber": "8",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 11:00-16:30",
+    "contact:phone": "+49 89 26 01 80 00",
+    "contact:website": "https://www.abovohome.com/"
+   }
+  },
+  {
+   "id": "node/10922684374",
+   "lat": 48.135666,
+   "lon": 11.568128,
+   "kind": "shop/cosmetics",
+   "name": "Abril Peltz",
+   "tags": {
+    "name": "Abril Peltz",
+    "shop": "cosmetics",
+    "opening_hours": "Tu-Fr 09:00-12:00, 13:00-19:00; Sa 09:00-12:00, 13:00-16:00",
+    "website": "https://abrilpeltz.de/"
+   }
+  },
+  {
+   "id": "node/7775849841",
+   "lat": 48.145404,
+   "lon": 11.568731,
+   "kind": "office/research",
+   "name": "acatech",
+   "tags": {
+    "name": "acatech",
+    "office": "research",
+    "addr:street": "Karolinenplatz",
+    "addr:housenumber": "4",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "phone": "+49 89 52 03 09 0"
+   }
+  },
+  {
+   "id": "node/4857733222",
+   "lat": 48.131835,
+   "lon": 11.57663,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician",
+    "addr:street": "Gärtnerplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "contact:phone": "+49 89 380 356 20",
+    "contact:website": "https://www.aceandtate.com/de/stores/deutschland/muenchen/gaertnerplatz-1"
+   }
+  },
+  {
+   "id": "node/1825586959",
+   "lat": 48.14275,
+   "lon": 11.574442,
+   "kind": "shop/clothes",
+   "name": "Acne Studios",
+   "tags": {
+    "name": "Acne Studios",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9116892498",
+   "lat": 48.137527,
+   "lon": 11.562309,
+   "kind": "shop/variety_store",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "variety_store",
+    "addr:street": "Schwanthalerstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "website": "https://www.action.com"
+   }
+  },
+  {
+   "id": "node/6066654425",
+   "lat": 48.134119,
+   "lon": 11.565795,
+   "kind": "shop/travel_agency",
+   "name": "ADAC Geschäftsstelle",
+   "tags": {
+    "name": "ADAC Geschäftsstelle",
+    "shop": "travel_agency",
+    "addr:street": "Sendlinger-Tor-Platz",
+    "addr:housenumber": "9",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00",
+    "phone": "+49 89 217 66 62 35",
+    "website": "https://www.adac.de/der-adac/regionalclubs/suedbayern/geschaeftsstellen-reisebueros/muenchen-mitte/"
+   }
+  },
+  {
+   "id": "node/13201275370",
+   "lat": 48.138979,
+   "lon": 11.564006,
+   "kind": "shop/clothes",
+   "name": "add.",
+   "tags": {
+    "name": "add.",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/291642171",
+   "lat": 48.139646,
+   "lon": 11.586849,
+   "kind": "shop/hairdresser",
+   "name": "Adler",
+   "tags": {
+    "name": "Adler",
+    "shop": "hairdresser",
+    "addr:street": "Sankt-Anna-Straße",
+    "addr:housenumber": "13",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "We-Fr 08:45-17:30; Sa 08:45-14:00"
+   }
+  },
+  {
+   "id": "node/2093487719",
+   "lat": 48.135536,
+   "lon": 11.571794,
+   "kind": "amenity/pharmacy",
+   "name": "Adler Apotheke",
+   "tags": {
+    "name": "Adler Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Dultstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/1644987309",
+   "lat": 48.138331,
+   "lon": 11.561304,
+   "kind": "amenity/casino",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "amenity": "casino",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "Mo-Sa 09:00-03:00; Su 11:00-03:00"
+   }
+  },
+  {
+   "id": "node/6080482453",
+   "lat": 48.137519,
+   "lon": 11.561457,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "Mo-Sa 10:00-03:00; Su,PH 11:00-03:00"
+   }
+  },
+  {
+   "id": "node/6080493131",
+   "lat": 48.137522,
+   "lon": 11.563177,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "Mo-Sa 10:00-03:00; Su,PH 11:00-03:00"
+   }
+  },
+  {
+   "id": "node/6524200081",
+   "lat": 48.139144,
+   "lon": 11.560389,
+   "kind": "amenity/dentist",
+   "name": "Adnan Darwish",
+   "tags": {
+    "name": "Adnan Darwish",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "27",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "contact:phone": "+49 89 593575"
+   }
+  },
+  {
+   "id": "node/6651538428",
+   "lat": 48.131674,
+   "lon": 11.579749,
+   "kind": "amenity/music_school",
+   "name": "adpianum",
+   "tags": {
+    "name": "adpianum",
+    "amenity": "music_school",
+    "opening_hours": "Mo-Fr 08:00-21:00"
+   }
+  },
+  {
+   "id": "node/648549135",
+   "lat": 48.136373,
+   "lon": 11.576788,
+   "kind": "shop/butcher",
+   "name": "Adrian Klobeck",
+   "tags": {
+    "name": "Adrian Klobeck",
+    "shop": "butcher",
+    "addr:street": "Viktualienmarkt",
+    "addr:housenumber": "2",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 07:00-18:30; Sa 07:00-16:30"
+   }
+  },
+  {
+   "id": "node/4748930692",
+   "lat": 48.137827,
+   "lon": 11.576683,
+   "kind": "shop/fashion_accessories",
+   "name": "Aenderei 3.0",
+   "tags": {
+    "name": "Aenderei 3.0",
+    "shop": "fashion_accessories",
+    "opening_hours": "Tu-Fr 13:00-19:00; Sa 12:00-18:00",
+    "phone": "+49 89 54818181",
+    "website": "https://www.muenchenticket.de/"
+   }
+  },
+  {
+   "id": "node/701444312",
+   "lat": 48.135157,
+   "lon": 11.5703,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "25",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/11553450530",
+   "lat": 48.13971,
+   "lon": 11.566899,
+   "kind": "amenity/doctors",
+   "name": "Aestheticum Stachus",
+   "tags": {
+    "name": "Aestheticum Stachus",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "4",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo,Tu 08:30-18:30, We,Th 08:00-18:00, Fr 08:00-17:00",
+    "contact:phone": "+49 89 597 927",
+    "contact:website": "https://aestheticum-stachus.de/"
+   }
+  },
+  {
+   "id": "node/4315542597",
+   "lat": 48.136231,
+   "lon": 11.572283,
+   "kind": "amenity/doctors",
+   "name": "Aesthetify",
+   "tags": {
+    "name": "Aesthetify",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/10937241667",
+   "lat": 48.137849,
+   "lon": 11.560171,
+   "kind": "shop/supermarket",
+   "name": "African Food Shop",
+   "tags": {
+    "name": "African Food Shop",
+    "shop": "supermarket",
+    "addr:street": "Senefelderstraße",
+    "addr:housenumber": "9",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "contact:phone": "+49 89 787 978 44"
+   }
+  },
+  {
+   "id": "node/870421811",
+   "lat": 48.137464,
+   "lon": 11.577332,
+   "kind": "shop/clothes",
+   "name": "Agent Provocateur",
+   "tags": {
+    "name": "Agent Provocateur",
+    "shop": "clothes",
+    "addr:street": "Burgstraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "contact:phone": "+49 89 5457 2672"
+   }
+  },
+  {
+   "id": "node/305433496",
+   "lat": 48.136692,
+   "lon": 11.566242,
+   "kind": "amenity/fuel",
+   "name": "Agip",
+   "tags": {
+    "name": "Agip",
+    "amenity": "fuel",
+    "addr:street": "Josephspitalstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "phone": "+49 89 55869253",
+    "website": "https://www.enistation.de/de-DE/home.page"
+   }
+  },
+  {
+   "id": "node/5216353221",
+   "lat": 48.13433,
+   "lon": 11.565575,
+   "kind": "office/employment_agency",
+   "name": "ahead personal",
+   "tags": {
+    "name": "ahead personal",
+    "office": "employment_agency",
+    "addr:street": "Sonnenstraße",
+    "addr:housenumber": "32",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://www.ahead-personal.com/standorte/muenchen/"
+   }
+  },
+  {
+   "id": "node/7004187487",
+   "lat": 48.136837,
+   "lon": 11.56885,
+   "kind": "shop/funeral_directors",
+   "name": "Ahorn Grieneisen",
+   "tags": {
+    "name": "Ahorn Grieneisen",
+    "shop": "funeral_directors",
+    "website": "https://www.ahorngrieneisen.de/"
+   }
+  },
+  {
+   "id": "node/701376163",
+   "lat": 48.13925,
+   "lon": 11.562152,
+   "kind": "amenity/pharmacy",
+   "name": "Ahorn-Apotheke",
+   "tags": {
+    "name": "Ahorn-Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:30-18:30",
+    "contact:phone": "+49 89 520 359-0",
+    "contact:website": "https://www.ahorn-apotheke.international/"
+   }
+  },
+  {
+   "id": "node/7041608064",
+   "lat": 48.139645,
+   "lon": 11.576404,
+   "kind": "shop/clothes",
+   "name": "Aigner Handtaschen",
+   "tags": {
+    "name": "Aigner Handtaschen",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:30-16:00",
+    "phone": "+49 89 99190170"
+   }
+  },
+  {
+   "id": "node/305686063",
+   "lat": 48.133043,
+   "lon": 11.585393,
+   "kind": "office/estate_agent",
+   "name": "Aigner Immobilien",
+   "tags": {
+    "name": "Aigner Immobilien",
+    "office": "estate_agent",
+    "addr:street": "Steinsdorfstraße",
+    "addr:housenumber": "18",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "contact:website": "https://aigner-immobilien.de/"
+   }
+  },
+  {
+   "id": "node/9674784117",
+   "lat": 48.143275,
+   "lon": 11.575135,
+   "kind": "amenity/restaurant",
+   "name": "Aimy",
+   "tags": {
+    "name": "Aimy",
+    "amenity": "restaurant",
+    "addr:postcode": "80333",
+    "opening_hours": "Mo-Fr 11:30-15:00, 18:00-23:00; Sa 18:00-00:00",
+    "contact:phone": "+49 89 452 127 55",
+    "contact:website": "https://aimy-restaurant.de/"
+   }
+  },
+  {
+   "id": "node/2730676459",
+   "lat": 48.134189,
+   "lon": 11.570978,
+   "kind": "tourism/artwork",
+   "name": "Airborne",
+   "tags": {
+    "name": "Airborne",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8863468760",
+   "lat": 48.13364,
+   "lon": 11.581252,
+   "kind": "amenity/restaurant",
+   "name": "AIVI Eatery",
+   "tags": {
+    "name": "AIVI Eatery",
+    "amenity": "restaurant",
+    "addr:street": "Rumfordstraße",
+    "addr:housenumber": "42",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 12:00-15:00,18:00-22:00; Sa 18:00-23:00",
+    "phone": "+49 89 55263752",
+    "website": "https://aivi-eatery.com/"
+   }
+  },
+  {
+   "id": "node/3279354133",
+   "lat": 48.139139,
+   "lon": 11.590852,
+   "kind": "shop/beauty",
+   "name": "AK The Beauty Star",
+   "tags": {
+    "name": "AK The Beauty Star",
+    "shop": "beauty",
+    "addr:street": "Robert-Koch-Straße",
+    "addr:housenumber": "16",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00",
+    "phone": "+49 89 20 94 81 06",
+    "website": "https://akthebeautystar.de"
+   }
+  },
+  {
+   "id": "node/11410423422",
+   "lat": 48.137458,
+   "lon": 11.578546,
+   "kind": "amenity/fraternity",
+   "name": "Akademischer Gesangverein München",
+   "tags": {
+    "name": "Akademischer Gesangverein München",
+    "amenity": "fraternity",
+    "addr:street": "Ledererstraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "website": "https://www.agv-muenchen.de"
+   }
+  },
+  {
+   "id": "node/1108423729",
+   "lat": 48.132854,
+   "lon": 11.574607,
+   "kind": "amenity/restaurant",
+   "name": "Akimy",
+   "tags": {
+    "name": "Akimy",
+    "amenity": "restaurant",
+    "addr:street": "Corneliusstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:30-15:00, 17:30-23:00; Sa 12:30-15:00, 17:30-24:00; Su 12:30-15:00, 17:30-23:00",
+    "contact:phone": "+49 89 327 918 68",
+    "contact:website": "https://akimy.de/"
+   }
+  },
+  {
+   "id": "node/2285922404",
+   "lat": 48.139075,
+   "lon": 11.577179,
+   "kind": "shop/clothes",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/409497602",
+   "lat": 48.129803,
+   "lon": 11.570099,
+   "kind": "shop/bicycle",
+   "name": "Aktiv-Rad",
+   "tags": {
+    "name": "Aktiv-Rad",
+    "shop": "bicycle",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "7",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "contact:phone": "+49 89 266506",
+    "contact:website": "https://www.aktivrad.de/"
+   }
+  },
+  {
+   "id": "node/9254585750",
+   "lat": 48.136236,
+   "lon": 11.563814,
+   "kind": "shop/convenience",
+   "name": "Al arabi",
+   "tags": {
+    "name": "Al arabi",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/3523553767",
+   "lat": 48.130745,
+   "lon": 11.578402,
+   "kind": "office/educational_institution",
+   "name": "Al Espanol",
+   "tags": {
+    "name": "Al Espanol",
+    "office": "educational_institution",
+    "addr:street": "Baaderstraße",
+    "addr:housenumber": "44a",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "website": "https://www.al-espanol.de/"
+   }
+  },
+  {
+   "id": "node/1204289825",
+   "lat": 48.137266,
+   "lon": 11.560718,
+   "kind": "shop/supermarket",
+   "name": "Al Medina",
+   "tags": {
+    "name": "Al Medina",
+    "shop": "supermarket",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "20",
+    "addr:postcode": "80336",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/1644987379",
+   "lat": 48.137504,
+   "lon": 11.560694,
+   "kind": "shop/mobile_phone",
+   "name": "Al Raneen",
+   "tags": {
+    "name": "Al Raneen",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/559533229",
+   "lat": 48.137261,
+   "lon": 11.562296,
+   "kind": "amenity/restaurant",
+   "name": "Al Teatro",
+   "tags": {
+    "name": "Al Teatro",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 17:00-01:00"
+   }
+  },
+  {
+   "id": "node/1138788502",
+   "lat": 48.13067,
+   "lon": 11.570105,
+   "kind": "shop/gift",
+   "name": "Aladin",
+   "tags": {
+    "name": "Aladin",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/13769710002",
+   "lat": 48.141499,
+   "lon": 11.560816,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental",
+    "addr:street": "Bahnhofplatz",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Su 07:00-19:00"
+   }
+  },
+  {
+   "id": "node/2343791359",
+   "lat": 48.141505,
+   "lon": 11.576277,
+   "kind": "shop/antiques",
+   "name": "Alan Morvan",
+   "tags": {
+    "name": "Alan Morvan",
+    "shop": "antiques",
+    "addr:street": "Salvatorstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-13:00,14:30-18:00; Sa 10:00-13:00"
+   }
+  },
+  {
+   "id": "node/3744472225",
+   "lat": 48.137281,
+   "lon": 11.561336,
+   "kind": "amenity/fast_food",
+   "name": "Albaraka",
+   "tags": {
+    "name": "Albaraka",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11029428198",
+   "lat": 48.140797,
+   "lon": 11.575533,
+   "kind": "shop/houseware",
+   "name": "Alessi",
+   "tags": {
+    "name": "Alessi",
+    "shop": "houseware",
+    "addr:street": "Theatinerstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "contact:phone": "+49 89 206 028 80"
+   }
+  },
+  {
+   "id": "node/297933537",
+   "lat": 48.136522,
+   "lon": 11.587874,
+   "kind": "office/yes",
+   "name": "Alex' s Computerservice",
+   "tags": {
+    "name": "Alex' s Computerservice",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/1478901293",
+   "lat": 48.133773,
+   "lon": 11.575729,
+   "kind": "shop/fabric",
+   "name": "Alexa's",
+   "tags": {
+    "name": "Alexa's",
+    "shop": "fabric",
+    "addr:street": "Utzschneiderstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Th,Fr 11:00-19:00; Sa 11:00-18:00",
+    "contact:website": "https://www.alexas.de/"
+   }
+  },
+  {
+   "id": "node/10699359003",
+   "lat": 48.133085,
+   "lon": 11.57126,
+   "kind": "amenity/theatre",
+   "name": "Alexander Krist Table Magic Theater",
+   "tags": {
+    "name": "Alexander Krist Table Magic Theater",
+    "amenity": "theatre",
+    "addr:street": "Unterer Anger",
+    "addr:housenumber": "3",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "phone": "+49 89 54809950",
+    "website": "https://krist-live.de/"
+   }
+  },
+  {
+   "id": "node/8040495899",
+   "lat": 48.134677,
+   "lon": 11.571715,
+   "kind": "amenity/kindergarten",
+   "name": "Alexander Moksel Kindergarten",
+   "tags": {
+    "name": "Alexander Moksel Kindergarten",
+    "amenity": "kindergarten",
+    "addr:street": "Sankt-Jakobs-Platz",
+    "addr:housenumber": "18",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 07:30-17:00; Fr 07:30-14:30",
+    "contact:website": "https://www.ikg-m.de/schule-und-erziehung/kita/"
+   }
+  },
+  {
+   "id": "node/11347909060",
+   "lat": 48.129546,
+   "lon": 11.578809,
+   "kind": "craft/gardener",
+   "name": "Alexander Over Landschaftsarchitekten und Stadtplaner",
+   "tags": {
+    "name": "Alexander Over Landschaftsarchitekten und Stadtplaner",
+    "craft": "gardener"
+   }
+  },
+  {
+   "id": "node/3664093243",
+   "lat": 48.142837,
+   "lon": 11.586975,
+   "kind": "amenity/parking",
+   "name": "Alexander Wacker Haus",
+   "tags": {
+    "name": "Alexander Wacker Haus",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2498525086",
+   "lat": 48.138989,
+   "lon": 11.574849,
+   "kind": "shop/shoes",
+   "name": "alexander2",
+   "tags": {
+    "name": "alexander2",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 10:30-18:00"
+   }
+  },
+  {
+   "id": "node/703979510",
+   "lat": 48.133452,
+   "lon": 11.582909,
+   "kind": "shop/dry_cleaning",
+   "name": "Alfa Reinigung",
+   "tags": {
+    "name": "Alfa Reinigung",
+    "shop": "dry_cleaning",
+    "addr:street": "Zweibrückenstraße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 07:00-19:00, Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "way/334551269",
+   "lat": 48.139326,
+   "lon": 11.565658,
+   "kind": "shop/dry_cleaning",
+   "name": "Alfa Reinigung",
+   "tags": {
+    "name": "Alfa Reinigung",
+    "shop": "dry_cleaning",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/11356725964",
+   "lat": 48.138654,
+   "lon": 11.560985,
+   "kind": "amenity/restaurant",
+   "name": "ali baba Restaurant",
+   "tags": {
+    "name": "ali baba Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "contact:website": "https://www.alibaba-muenchen.com/"
+   }
+  },
+  {
+   "id": "node/12887509577",
+   "lat": 48.133589,
+   "lon": 11.563239,
+   "kind": "healthcare/psychotherapist",
+   "name": "Ali Zojaji",
+   "tags": {
+    "name": "Ali Zojaji",
+    "healthcare": "psychotherapist",
+    "addr:street": "Nußbaumstraße",
+    "addr:housenumber": "14",
+    "phone": "+49 89 46224369"
+   }
+  },
+  {
+   "id": "node/1138788496",
+   "lat": 48.131177,
+   "lon": 11.568569,
+   "kind": "healthcare/psychotherapist",
+   "name": "Alice Boetsch",
+   "tags": {
+    "name": "Alice Boetsch",
+    "healthcare": "psychotherapist",
+    "addr:street": "Müllerstraße",
+    "addr:housenumber": "41",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "\"nach Vereinbarung\"",
+    "contact:website": "https://psychotherapie-boetsch.de/"
+   }
+  },
+  {
+   "id": "node/8176199556",
+   "lat": 48.146911,
+   "lon": 11.576961,
+   "kind": "shop/fashion_accessories",
+   "name": "Alida Hutdesign",
+   "tags": {
+    "name": "Alida Hutdesign",
+    "shop": "fashion_accessories",
+    "addr:street": "Fürstenstraße",
+    "addr:housenumber": "17",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "website": "https://www.alida-hutdesign.de/"
+   }
+  },
+  {
+   "id": "way/271119780",
+   "lat": 48.139369,
+   "lon": 11.564782,
+   "kind": "amenity/fast_food",
+   "name": "Alis",
+   "tags": {
+    "name": "Alis",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 09:30-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/5216351123",
+   "lat": 48.136683,
+   "lon": 11.57661,
+   "kind": "amenity/fast_food",
+   "name": "Alis Superfood",
+   "tags": {
+    "name": "Alis Superfood",
+    "amenity": "fast_food",
+    "addr:street": "Marienplatz",
+    "addr:housenumber": "16",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "website": "https://alissuperfood.com/"
+   }
+  },
+  {
+   "id": "node/5698909621",
+   "lat": 48.139217,
+   "lon": 11.561751,
+   "kind": "amenity/dentist",
+   "name": "AllDent Zahnzentrum",
+   "tags": {
+    "name": "AllDent Zahnzentrum",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "21",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-20:00",
+    "contact:website": "https://www.alldent-zahnzentrum.de/"
+   }
+  },
+  {
+   "id": "way/388187792",
+   "lat": 48.140495,
+   "lon": 11.579904,
+   "kind": "amenity/place_of_worship",
+   "name": "Allerheiligen Hofkirche",
+   "tags": {
+    "name": "Allerheiligen Hofkirche",
+    "amenity": "place_of_worship",
+    "addr:street": "Marstallplatz",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "website": "https://www.residenz-muenchen.de/deutsch/ahkirche/"
+   }
+  },
+  {
+   "id": "way/48605346",
+   "lat": 48.13568,
+   "lon": 11.567844,
+   "kind": "amenity/place_of_worship",
+   "name": "Allerheiligenkirche am Kreuz",
+   "tags": {
+    "name": "Allerheiligenkirche am Kreuz",
+    "amenity": "place_of_worship",
+    "addr:street": "Kreuzstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/7069542125",
+   "lat": 48.136493,
+   "lon": 11.577719,
+   "kind": "shop/clothes",
+   "name": "Almenrausch",
+   "tags": {
+    "name": "Almenrausch",
+    "shop": "clothes",
+    "addr:street": "Tal",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/4945999000",
+   "lat": 48.129211,
+   "lon": 11.576759,
+   "kind": "shop/jewelry",
+   "name": "Almstadt Schmuck",
+   "tags": {
+    "name": "Almstadt Schmuck",
+    "shop": "jewelry",
+    "addr:street": "Baaderstraße",
+    "addr:housenumber": "64",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-19:00, Sa11:00-16:00, Su Off",
+    "phone": "+49 89 12555761"
+   }
+  },
+  {
+   "id": "node/2401521399",
+   "lat": 48.135534,
+   "lon": 11.581337,
+   "kind": "shop/clothes",
+   "name": "Almwelt",
+   "tags": {
+    "name": "Almwelt",
+    "shop": "clothes",
+    "addr:street": "Tal",
+    "addr:housenumber": "39",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "contact:phone": "+49 89 216 678 00",
+    "contact:website": "https://trachtenshop.de/standorte/muenchen-mitte"
+   }
+  },
+  {
+   "id": "node/12360077097",
+   "lat": 48.135622,
+   "lon": 11.565682,
+   "kind": "shop/supermarket",
+   "name": "Alnatura Super Natur Markt",
+   "tags": {
+    "name": "Alnatura Super Natur Markt",
+    "shop": "supermarket",
+    "addr:street": "Sonnenstraße",
+    "addr:housenumber": "23",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su,PH off",
+    "contact:phone": "+49 89 324936200"
+   }
+  },
+  {
+   "id": "node/1813648594",
+   "lat": 48.129496,
+   "lon": 11.569663,
+   "kind": "shop/bakery",
+   "name": "Alof",
+   "tags": {
+    "name": "Alof",
+    "shop": "bakery",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 07:00-19:00",
+    "phone": "+49 89 37955694"
+   }
+  },
+  {
+   "id": "way/93331646",
+   "lat": 48.138931,
+   "lon": 11.559033,
+   "kind": "tourism/hotel",
+   "name": "aloft",
+   "tags": {
+    "name": "aloft",
+    "tourism": "hotel",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "37",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "phone": "+49 89 540 237 0",
+    "website": "https://www.marriott.com/en-us/hotels/mucal-aloft-munich/overview/"
+   }
+  },
+  {
+   "id": "node/11361355789",
+   "lat": 48.128836,
+   "lon": 11.574665,
+   "kind": "tourism/hotel",
+   "name": "Alpami Glockenbach",
+   "tags": {
+    "name": "Alpami Glockenbach",
+    "tourism": "hotel",
+    "addr:street": "Fraunhoferstraße",
+    "addr:housenumber": "32",
+    "phone": "+49 89 38030699",
+    "website": "https://www.alpami.de/munich"
+   }
+  },
+  {
+   "id": "node/916461957",
+   "lat": 48.132532,
+   "lon": 11.566672,
+   "kind": "amenity/fast_food",
+   "name": "Alpen Bistro Imbiss",
+   "tags": {
+    "name": "Alpen Bistro Imbiss",
+    "amenity": "fast_food",
+    "addr:street": "Thalkirchner Straße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:30-22:00; Sa,Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/583897535",
+   "lat": 48.13823,
+   "lon": 11.56219,
+   "kind": "tourism/hotel",
+   "name": "Alpen Hotel",
+   "tags": {
+    "name": "Alpen Hotel",
+    "tourism": "hotel",
+    "addr:street": "Adolf-Kolping-Straße",
+    "addr:housenumber": "14",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "contact:phone": "+49 89 559 33-0",
+    "contact:website": "https://www.alpenhotel-muenchen.de/"
+   }
+  },
+  {
+   "id": "node/6651599405",
+   "lat": 48.130883,
+   "lon": 11.572371,
+   "kind": "shop/clothes",
+   "name": "Alpenmädel",
+   "tags": {
+    "name": "Alpenmädel",
+    "shop": "clothes",
+    "opening_hours": "We 12:00-18:00; Fr 11:30-18:00; Sa 11:00-16:00",
+    "phone": "+49 89 2324 1590",
+    "website": "http://www.alpenmaedel.de"
+   }
+  },
+  {
+   "id": "node/1517358997",
+   "lat": 48.128708,
+   "lon": 11.572026,
+   "kind": "office/film_distributor",
+   "name": "Alpenrepublik",
+   "tags": {
+    "name": "Alpenrepublik",
+    "office": "film_distributor",
+    "addr:street": "Ickstattstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "phone": "+49 89 309076940",
+    "website": "https://www.alpenrepublik.eu/"
+   }
+  },
+  {
+   "id": "way/18956760",
+   "lat": 48.135257,
+   "lon": 11.589055,
+   "kind": "tourism/museum",
+   "name": "Alpines Museum",
+   "tags": {
+    "name": "Alpines Museum",
+    "tourism": "museum",
+    "addr:street": "Praterinsel",
+    "addr:housenumber": "5",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "phone": "+49 89 211224-0",
+    "website": "https://www.alpenverein.de/museum"
+   }
+  },
+  {
+   "id": "node/2476952680",
+   "lat": 48.130758,
+   "lon": 11.573024,
+   "kind": "shop/travel_agency",
+   "name": "ALPS Biketours GmbH",
+   "tags": {
+    "name": "ALPS Biketours GmbH",
+    "shop": "travel_agency",
+    "office": "company",
+    "addr:street": "Fraunhoferstraße",
+    "addr:housenumber": "11a",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 10:00-12:00, 14:00-17:00, Fr 10:00-15:00",
+    "phone": "+49 89 125036830"
+   }
+  },
+  {
+   "id": "node/10100799779",
+   "lat": 48.140894,
+   "lon": 11.567592,
+   "kind": "tourism/attraction",
+   "name": "Alte Börse",
+   "tags": {
+    "name": "Alte Börse",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/6593502840",
+   "lat": 48.134349,
+   "lon": 11.566524,
+   "kind": "office/insurance",
+   "name": "Alte Leipziger Hallesche",
+   "tags": {
+    "name": "Alte Leipziger Hallesche",
+    "office": "insurance",
+    "addr:street": "Sonnenstraße",
+    "addr:housenumber": "33",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/13078280722",
+   "lat": 48.136893,
+   "lon": 11.576928,
+   "kind": "tourism/information",
+   "name": "Alte Rathaus",
+   "tags": {
+    "name": "Alte Rathaus",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/3098196075",
+   "lat": 48.134404,
+   "lon": 11.573272,
+   "kind": "amenity/social_facility",
+   "name": "Alten- und Service-Zentrum Altstadt",
+   "tags": {
+    "name": "Alten- und Service-Zentrum Altstadt",
+    "amenity": "social_facility",
+    "addr:street": "Sebastiansplatz",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 09:30-17:30; Fr 09:30-15:00",
+    "contact:phone": "+49 89 264046",
+    "contact:website": "https://www.asz-altstadt.de/"
+   }
+  },
+  {
+   "id": "node/291103857",
+   "lat": 48.141297,
+   "lon": 11.585803,
+   "kind": "amenity/nursing_home",
+   "name": "Alten-und Service-Zentrum",
+   "tags": {
+    "name": "Alten-und Service-Zentrum",
+    "amenity": "nursing_home",
+    "addr:street": "Christophstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "phone": "+49 89 23730",
+    "website": "https://www.brk-muenchen.de"
+   }
+  },
+  {
+   "id": "way/144135867",
+   "lat": 48.141732,
+   "lon": 11.564111,
+   "kind": "leisure/park",
+   "name": "Alter Botanischer Garten",
+   "tags": {
+    "name": "Alter Botanischer Garten",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5418220511",
+   "lat": 48.138204,
+   "lon": 11.578015,
+   "kind": "tourism/attraction",
+   "name": "Alter Hof",
+   "tags": {
+    "name": "Alter Hof",
+    "tourism": "attraction",
+    "addr:street": "Alter Hof",
+    "addr:housenumber": "3",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/12867058771",
+   "lat": 48.136548,
+   "lon": 11.575594,
+   "kind": "tourism/viewpoint",
+   "name": "Alter Peter - Aussichtsturm",
+   "tags": {
+    "name": "Alter Peter - Aussichtsturm",
+    "tourism": "viewpoint",
+    "addr:street": "Rindermarkt",
+    "addr:housenumber": "1",
+    "addr:city": "München",
+    "opening_hours": "Apr-Oct: 09:00-19:30; Nov-Mar: Mo-Fr 09:00-18:30; Sa,PH,Su 09:00-19:30; Jan 01,easter -2 days,easter -47 days,Dec 25 off",
+    "website": "https://www.muenchen.de/sehenswuerdigkeiten/kirchen-und-kloester/st-peter"
+   }
+  },
+  {
+   "id": "node/700957664",
+   "lat": 48.135786,
+   "lon": 11.571177,
+   "kind": "amenity/restaurant",
+   "name": "Altes Hackerhaus",
+   "tags": {
+    "name": "Altes Hackerhaus",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "contact:phone": "+49 89 2605026",
+    "contact:website": "https://www.hackerhaus.de/wirtshaus/"
+   }
+  },
+  {
+   "id": "way/4054817",
+   "lat": 48.136817,
+   "lon": 11.577059,
+   "kind": "tourism/attraction",
+   "name": "Altes Rathaus",
+   "tags": {
+    "name": "Altes Rathaus",
+    "tourism": "attraction",
+    "addr:street": "Marienplatz",
+    "addr:housenumber": "15",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Su-Fr 09:00-21:30"
+   }
+  },
+  {
+   "id": "node/14148844633",
+   "lat": 48.135121,
+   "lon": 11.583411,
+   "kind": "office/lawyer",
+   "name": "Altmann Stössel Dick Patentanwälte",
+   "tags": {
+    "name": "Altmann Stössel Dick Patentanwälte",
+    "office": "lawyer",
+    "addr:street": "Isartorplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "contact:phone": "+49 89 212 160 0",
+    "website": "https://asd-patent.com/kontakt"
+   }
+  },
+  {
+   "id": "node/11729200436",
+   "lat": 48.137992,
+   "lon": 11.564137,
+   "kind": "amenity/restaurant",
+   "name": "Altmünchner Gesellenhaus",
+   "tags": {
+    "name": "Altmünchner Gesellenhaus",
+    "amenity": "restaurant",
+    "addr:street": "Adolf-Kolping-Straße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:00-23:00; Su 16:00-23:00",
+    "contact:phone": "+49 89 592 068",
+    "contact:website": "https://www.altmuenchnergesellenhaus.de/"
+   }
+  },
+  {
+   "id": "node/11608655503",
+   "lat": 48.129727,
+   "lon": 11.570055,
+   "kind": "shop/interior_decoration",
+   "name": "Alva Morgaine",
+   "tags": {
+    "name": "Alva Morgaine",
+    "shop": "interior_decoration",
+    "opening_hours": "Tu-Fr 11:00-18:30, Sa 11:00-16:00",
+    "phone": "+49 89 1225 3355",
+    "website": "https://alva-morgaine.de"
+   }
+  },
+  {
+   "id": "node/14110785386",
+   "lat": 48.139249,
+   "lon": 11.56208,
+   "kind": "amenity/fast_food",
+   "name": "ALZAEEM",
+   "tags": {
+    "name": "ALZAEEM",
+    "amenity": "fast_food",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "phone": "+49 172 7705259",
+    "website": "https://zaeem.de/"
+   }
+  },
+  {
+   "id": "node/746746515",
+   "lat": 48.13348,
+   "lon": 11.568581,
+   "kind": "tourism/hotel",
+   "name": "Am Sendlinger Tor",
+   "tags": {
+    "name": "Am Sendlinger Tor",
+    "tourism": "hotel",
+    "addr:street": "Oberanger",
+    "addr:housenumber": "47",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "phone": "+49 89 59993904",
+    "website": "https://www.hotel-am-sendlinger-tor.de/"
+   }
+  },
+  {
+   "id": "node/393480717",
+   "lat": 48.147796,
+   "lon": 11.576733,
+   "kind": "amenity/taxi",
+   "name": "Amalienstraße",
+   "tags": {
+    "name": "Amalienstraße",
+    "amenity": "taxi",
+    "phone": "+49 89 216120"
+   }
+  },
+  {
+   "id": "node/12596436164",
+   "lat": 48.145178,
+   "lon": 11.575865,
+   "kind": "office/it",
+   "name": "Amazon Web Services",
+   "tags": {
+    "name": "Amazon Web Services",
+    "office": "it",
+    "addr:street": "Oskar-von-Miller-Ring",
+    "addr:housenumber": "20",
+    "addr:postcode": "80333",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/11762284928",
+   "lat": 48.145178,
+   "lon": 11.577124,
+   "kind": "shop/hairdresser",
+   "name": "Amba",
+   "tags": {
+    "name": "Amba",
+    "shop": "hairdresser",
+    "addr:street": "Kardinal-Döpfner-Straße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "contact:phone": "+49 89 24210498",
+    "contact:website": "https://www.amba-hair.com/"
+   }
+  },
+  {
+   "id": "node/417004538",
+   "lat": 48.138122,
+   "lon": 11.560875,
+   "kind": "tourism/hotel",
+   "name": "Ambiente",
+   "tags": {
+    "name": "Ambiente",
+    "tourism": "hotel",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "contact:phone": "+49 89 54517-0",
+    "contact:website": "https://www.hotel-ambiente-muenchen.de/"
+   }
+  },
+  {
+   "id": "node/3739707090",
+   "lat": 48.138606,
+   "lon": 11.58351,
+   "kind": "shop/art",
+   "name": "American Contemporary Art Gallery",
+   "tags": {
+    "name": "American Contemporary Art Gallery",
+    "shop": "art",
+    "tourism": "gallery",
+    "addr:street": "Maximilianstraße",
+    "addr:housenumber": "29",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "opening_hours": "\"Nach Vereinbarung geöffnet\"",
+    "phone": "+49 89 29161200",
+    "website": "https://americancontemporaryartgallery.com/"
+   }
+  },
+  {
+   "id": "node/1813635279",
+   "lat": 48.135193,
+   "lon": 11.570387,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "25",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/1813637790",
+   "lat": 48.13164,
+   "lon": 11.576662,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 11:00-19:00; PH,Su off"
+   }
+  },
+  {
+   "id": "way/34102628",
+   "lat": 48.144357,
+   "lon": 11.567901,
+   "kind": "amenity/arts_centre",
+   "name": "Amerikahaus",
+   "tags": {
+    "name": "Amerikahaus",
+    "amenity": "arts_centre",
+    "tourism": "gallery",
+    "office": "foundation",
+    "addr:street": "Karolinenplatz",
+    "addr:housenumber": "3",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-17:00; We 10:00-20:00",
+    "phone": "+49 89 552537-0",
+    "website": "https://www.amerikahaus.de/"
+   }
+  },
+  {
+   "id": "node/3212361602",
+   "lat": 48.144407,
+   "lon": 11.568114,
+   "kind": "amenity/library",
+   "name": "Amerikahaus-Bibliothek",
+   "tags": {
+    "name": "Amerikahaus-Bibliothek",
+    "amenity": "library",
+    "addr:street": "Karolinenplatz",
+    "addr:housenumber": "3",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Jan-Dec: Mo-Fr 14:00-18:00",
+    "phone": "+49 89 55253720",
+    "website": "https://www.amerikahaus.de/recherchezentrum/recherchieren-im-amerikahaus"
+   }
+  },
+  {
+   "id": "node/5056921058",
+   "lat": 48.131156,
+   "lon": 11.563755,
+   "kind": "amenity/fast_food",
+   "name": "Amici dela Pizza",
+   "tags": {
+    "name": "Amici dela Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Maistraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "We-Mo 11:00-22:45; Tu off",
+    "website": "amicidelapizza.de"
+   }
+  },
+  {
+   "id": "node/6569156486",
+   "lat": 48.132891,
+   "lon": 11.589487,
+   "kind": "amenity/community_centre",
+   "name": "Ampere im Muffatwerk",
+   "tags": {
+    "name": "Ampere im Muffatwerk",
+    "amenity": "community_centre",
+    "addr:street": "Zellstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "81667",
+    "opening_hours": "\"bei Veranstaltungen\"",
+    "contact:phone": "+49 89 458 750 10",
+    "website": "https://www.muffatwerk.de/de/pages/ampere",
+    "contact:website": "https://www.muffatwerk.de/de/pages/ampere"
+   }
+  },
+  {
+   "id": "node/4217498796",
+   "lat": 48.136354,
+   "lon": 11.565382,
+   "kind": "shop/hearing_aids",
+   "name": "amplifion",
+   "tags": {
+    "name": "amplifion",
+    "shop": "hearing_aids",
+    "opening_hours": "Mo-Th 09:00-13:00, Mo,Tu,Th 14:00-17:00, Fr 09:00-14:00, We 14:00-18:00"
+   }
+  },
+  {
+   "id": "node/11575981503",
+   "lat": 48.140482,
+   "lon": 11.570318,
+   "kind": "amenity/courthouse",
+   "name": "Amtsgericht München Zivilverfahren",
+   "tags": {
+    "name": "Amtsgericht München Zivilverfahren",
+    "amenity": "courthouse",
+    "addr:street": "Pacellistraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80333",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/409497628",
+   "lat": 48.12983,
+   "lon": 11.567098,
+   "kind": "amenity/restaurant",
+   "name": "An Nam",
+   "tags": {
+    "name": "An Nam",
+    "amenity": "restaurant",
+    "addr:street": "Pestalozzistraße",
+    "addr:housenumber": "32",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 11:00-15:00,18:00-23:30",
+    "website": "https://annam32.com/"
+   }
+  },
+  {
+   "id": "node/656252938",
+   "lat": 48.138236,
+   "lon": 11.573775,
+   "kind": "amenity/restaurant",
+   "name": "Andechser am Dom",
+   "tags": {
+    "name": "Andechser am Dom",
+    "amenity": "restaurant",
+    "addr:street": "Frauenplatz",
+    "addr:housenumber": "7",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Su-We 10:00-24:00; Th-Sa 10:00-01:00",
+    "contact:phone": "+49 89 2429 2920",
+    "contact:website": "https://www.andechser-am-dom.de/"
+   }
+  },
+  {
+   "id": "node/878845147",
+   "lat": 48.141577,
+   "lon": 11.576083,
+   "kind": "craft/tailor",
+   "name": "Änderei und Schneiderung an der Glückstraße",
+   "tags": {
+    "name": "Änderei und Schneiderung an der Glückstraße",
+    "craft": "tailor",
+    "addr:street": "Glückstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+49 89 24210155",
+    "website": "https://www.hofschneider.net/"
+   }
+  },
+  {
+   "id": "node/1516063006",
+   "lat": 48.127636,
+   "lon": 11.575454,
+   "kind": "shop/tailor",
+   "name": "Änderungsschneiderei Thanasia Stavrula",
+   "tags": {
+    "name": "Änderungsschneiderei Thanasia Stavrula",
+    "shop": "tailor",
+    "opening_hours": "Mo-We 08:30-18:00; Th,Fr 09:00-18:30; Sa 09:30-14:30"
+   }
+  },
+  {
+   "id": "node/297933552",
+   "lat": 48.13614,
+   "lon": 11.587621,
+   "kind": "office/yes",
+   "name": "Andreas Kirmayer Malereibetrieb",
+   "tags": {
+    "name": "Andreas Kirmayer Malereibetrieb",
+    "office": "yes",
+    "craft": "painter",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "34",
+    "addr:city": "München",
+    "phone": "+49 89 296227"
+   }
+  },
+  {
+   "id": "node/7024234079",
+   "lat": 48.139269,
+   "lon": 11.581393,
+   "kind": "office/advertising_agency",
+   "name": "andreschaefer SEO München",
+   "tags": {
+    "name": "andreschaefer SEO München",
+    "office": "advertising_agency",
+    "addr:street": "Maximilianstraße",
+    "addr:housenumber": "13",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "website": "https://www.andreschaeferseo.de/seo-muenchen/"
+   }
+  },
+  {
+   "id": "node/952135958",
+   "lat": 48.132413,
+   "lon": 11.566633,
+   "kind": "amenity/restaurant",
+   "name": "Andy's Krablergarten",
+   "tags": {
+    "name": "Andy's Krablergarten",
+    "amenity": "restaurant",
+    "addr:street": "Thalkirchner Straße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 12:00-23:30",
+    "contact:phone": "+49 89 26019148",
+    "contact:website": "http://andyskrablergarten.de"
+   }
+  },
+  {
+   "id": "way/838542021",
+   "lat": 48.132414,
+   "lon": 11.566221,
+   "kind": "leisure/outdoor_seating",
+   "name": "Andy's Krablergarten",
+   "tags": {
+    "name": "Andy's Krablergarten",
+    "leisure": "outdoor_seating",
+    "addr:street": "Thalkirchner Straße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "12:00-23:30",
+    "contact:website": "http://www.andyskrablergarten.de/"
+   }
+  },
+  {
+   "id": "node/4847745049",
+   "lat": 48.135306,
+   "lon": 11.574104,
+   "kind": "shop/clothes",
+   "name": "Angermaier",
+   "tags": {
+    "name": "Angermaier",
+    "shop": "clothes",
+    "addr:street": "Rosental",
+    "addr:housenumber": "10",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00",
+    "phone": "+49 89 501 677",
+    "website": "https://www.trachten-angermaier.de/Angermaier-Trachten-Muenchen/"
+   }
+  },
+  {
+   "id": "node/2335094125",
+   "lat": 48.130704,
+   "lon": 11.570398,
+   "kind": "amenity/pharmacy",
+   "name": "Angertor Apotheke",
+   "tags": {
+    "name": "Angertor Apotheke",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:00-18:30; Sa 09:00-13:00",
+    "contact:phone": "+49 89 26023430"
+   }
+  },
+  {
+   "id": "node/703266501",
+   "lat": 48.138358,
+   "lon": 11.574595,
+   "kind": "shop/wine",
+   "name": "Angrid Brandtl",
+   "tags": {
+    "name": "Angrid Brandtl",
+    "shop": "wine"
+   }
+  },
+  {
+   "id": "node/10311279673",
+   "lat": 48.14721,
+   "lon": 11.577794,
+   "kind": "shop/interior_decoration",
+   "name": "Anice",
+   "tags": {
+    "name": "Anice",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/305717980",
+   "lat": 48.134106,
+   "lon": 11.584978,
+   "kind": "amenity/restaurant",
+   "name": "Anjappar",
+   "tags": {
+    "name": "Anjappar",
+    "amenity": "restaurant",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "14",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "contact:website": "https://anjapparmunich.de"
+   }
+  },
+  {
+   "id": "node/7128487229",
+   "lat": 48.136425,
+   "lon": 11.570027,
+   "kind": "amenity/restaurant",
+   "name": "Anne's",
+   "tags": {
+    "name": "Anne's",
+    "amenity": "restaurant",
+    "addr:street": "Hotterstraße",
+    "addr:housenumber": "16",
+    "addr:postcode": "80331",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 09:00-21:00; Su 09:00-20:00",
+    "phone": "+49 176 66281651"
+   }
+  },
+  {
+   "id": "node/1813634382",
+   "lat": 48.13192,
+   "lon": 11.563943,
+   "kind": "shop/clothes",
+   "name": "Ansorge Kinderwagen und-mode",
+   "tags": {
+    "name": "Ansorge Kinderwagen und-mode",
+    "shop": "clothes",
+    "addr:street": "Lindwurmstraße",
+    "addr:housenumber": "17",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/6437122451",
+   "lat": 48.146555,
+   "lon": 11.576158,
+   "kind": "shop/antiques",
+   "name": "Antiquariat Brehmer",
+   "tags": {
+    "name": "Antiquariat Brehmer",
+    "shop": "antiques",
+    "addr:street": "Amalienstraße",
+    "addr:housenumber": "14a-16",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 11:00-13:00; Su,PH off",
+    "contact:phone": "+49 89 490 03937",
+    "contact:website": "https://www.antiquariat-brehmer.de/"
+   }
+  },
+  {
+   "id": "node/5418229130",
+   "lat": 48.14073,
+   "lon": 11.578879,
+   "kind": "tourism/attraction",
+   "name": "Antiquarium",
+   "tags": {
+    "name": "Antiquarium",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/8176199558",
+   "lat": 48.147313,
+   "lon": 11.577211,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten Brunsch",
+   "tags": {
+    "name": "Antiquitäten Brunsch",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 14:00-18:00; Sa \"nach telefonischer Vereinbarung\"; PH off"
+   }
+  },
+  {
+   "id": "node/10922684372",
+   "lat": 48.135616,
+   "lon": 11.568105,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten Gründerzeit",
+   "tags": {
+    "name": "Antiquitäten Gründerzeit",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-16:00",
+    "phone": "+49 89 263115"
+   }
+  },
+  {
+   "id": "node/297163612",
+   "lat": 48.141171,
+   "lon": 11.584006,
+   "kind": "shop/antiques",
+   "name": "Antiquitäten Preller",
+   "tags": {
+    "name": "Antiquitäten Preller",
+    "shop": "antiques",
+    "addr:street": "Christophstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Tu,Th-Fr 11:00-13:30,14:30-18:00; Sa 11:00-15:00",
+    "contact:phone": "+49 89 297983"
+   }
+  },
+  {
+   "id": "node/312885965",
+   "lat": 48.134226,
+   "lon": 11.583813,
+   "kind": "shop/furniture",
+   "name": "Anton Doll",
+   "tags": {
+    "name": "Anton Doll",
+    "shop": "furniture",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:00-17:30",
+    "contact:phone": "+49 89 416 163 661",
+    "contact:website": "https://www.antondoll.de"
+   }
+  },
+  {
+   "id": "node/331603030",
+   "lat": 48.138716,
+   "lon": 11.588387,
+   "kind": "amenity/doctors",
+   "name": "Anton Gaissinger",
+   "tags": {
+    "name": "Anton Gaissinger",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "47",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo 11:30-15:30; Tu-Th 09:00-12:00, Tu,Th 15:00-18:00 || \"Termine nach Vereinbarung\"",
+    "contact:phone": "+49 89 297063",
+    "contact:website": "https://www.augenarzt-im-lehel.de/"
+   }
+  },
+  {
+   "id": "node/3538013126",
+   "lat": 48.128398,
+   "lon": 11.570511,
+   "kind": "shop/leather",
+   "name": "Antonetty",
+   "tags": {
+    "name": "Antonetty",
+    "shop": "leather",
+    "craft": "handicraft",
+    "addr:street": "Klenzestraße",
+    "addr:housenumber": "56",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00",
+    "phone": "+49 89 269129",
+    "website": "https://www.antonetty.de/"
+   }
+  },
+  {
+   "id": "node/12037532571",
+   "lat": 48.136014,
+   "lon": 11.569249,
+   "kind": "amenity/restaurant",
+   "name": "Anyong! Korean Street Food",
+   "tags": {
+    "name": "Anyong! Korean Street Food",
+    "amenity": "restaurant",
+    "addr:street": "Brunnstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "opening_hours": "Mo-Su 11:30-22:00",
+    "phone": "+49 89 41343245"
+   }
+  },
+  {
+   "id": "node/6183589885",
+   "lat": 48.137967,
+   "lon": 11.564561,
+   "kind": "amenity/restaurant",
+   "name": "Anzi Kitchen",
+   "tags": {
+    "name": "Anzi Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Sonnenstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:30-22:00; Su,PH 12:00-22:00",
+    "contact:phone": "+49 89 599 788 91"
+   }
+  },
+  {
+   "id": "node/3751088039",
+   "lat": 48.145608,
+   "lon": 11.583253,
+   "kind": "shop/art",
+   "name": "Apartment der Kunst",
+   "tags": {
+    "name": "Apartment der Kunst",
+    "shop": "art",
+    "tourism": "gallery",
+    "opening_hours": "Tu-Th 11:00-16:00; Fr 10:00-13:30",
+    "phone": "+49 89 37963499",
+    "website": "http://www.apartmentofart.org"
+   }
+  },
+  {
+   "id": "node/10922684365",
+   "lat": 48.13518,
+   "lon": 11.567863,
+   "kind": "shop/jewelry",
+   "name": "Apis",
+   "tags": {
+    "name": "Apis",
+    "shop": "jewelry",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 11:00-15:00",
+    "phone": "+49 89 2916 2125",
+    "website": "https://www.apis-schmuckatelier.de"
+   }
+  },
+  {
+   "id": "node/6503377520",
+   "lat": 48.132082,
+   "lon": 11.579554,
+   "kind": "amenity/restaurant",
+   "name": "apla’funky",
+   "tags": {
+    "name": "apla’funky",
+    "amenity": "restaurant",
+    "addr:postcode": "80469",
+    "opening_hours": "Mo-Sa 17:00-01:00",
+    "website": "https://aplafunky.de"
+   }
+  },
+  {
+   "id": "node/14286394958",
+   "lat": 48.140941,
+   "lon": 11.576748,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "addr:street": "Theatinerstraße",
+    "addr:housenumber": "32",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/13074525289",
+   "lat": 48.137585,
+   "lon": 11.573918,
+   "kind": "shop/optician",
+   "name": "Apollo-Optik",
+   "tags": {
+    "name": "Apollo-Optik",
+    "shop": "optician",
+    "addr:street": "Kaufingerstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "contact:phone": "+49 89 330 666 10",
+    "contact:website": "https://www.apollo.de/filialen/munchen/kaufingerstr-12-6039"
+   }
+  },
+  {
+   "id": "node/14252882066",
+   "lat": 48.136179,
+   "lon": 11.589942,
+   "kind": "office/lawyer",
+   "name": "APON partners Rechtsanwälte GmbH & Co. KG",
+   "tags": {
+    "name": "APON partners Rechtsanwälte GmbH & Co. KG",
+    "office": "lawyer",
+    "addr:street": "Praterinsel",
+    "addr:housenumber": "4",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "phone": "+49 89 6931520 0",
+    "website": "https://www.aponpartners.de/"
+   }
+  },
+  {
+   "id": "node/254057466",
+   "lat": 48.131331,
+   "lon": 11.576308,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke am Gärtnerplatz",
+   "tags": {
+    "name": "Apotheke am Gärtnerplatz",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Corneliusstraße",
+    "addr:housenumber": "16",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:30-18:30; Sa 09:00-14:00",
+    "contact:phone": "+49 89 201 47 27",
+    "contact:website": "https://www.gaertnerplatz-apotheke.de"
+   }
+  },
+  {
+   "id": "node/291364414",
+   "lat": 48.13955,
+   "lon": 11.588461,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheke am Thierschplatz",
+   "tags": {
+    "name": "Apotheke am Thierschplatz",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "55",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-13:00",
+    "phone": "+49 89 221774",
+    "website": "https://www.apotheke-am-thierschplatz.de/"
+   }
+  },
+  {
+   "id": "node/13363392149",
+   "lat": 48.141382,
+   "lon": 11.579592,
+   "kind": "tourism/attraction",
+   "name": "Apothekenhof",
+   "tags": {
+    "name": "Apothekenhof",
+    "tourism": "attraction",
+    "website": "https://www.residenz-muenchen.de/deutsch/hoefe/index.htm#apothekenhof"
+   }
+  },
+  {
+   "id": "node/5868949087",
+   "lat": 48.133742,
+   "lon": 11.585798,
+   "kind": "tourism/apartment",
+   "name": "Appartment München Isartor",
+   "tags": {
+    "name": "Appartment München Isartor",
+    "tourism": "apartment",
+    "addr:street": "Ländstraße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80538",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/447786252",
+   "lat": 48.136885,
+   "lon": 11.574469,
+   "kind": "shop/electronics",
+   "name": "Apple Store",
+   "tags": {
+    "name": "Apple Store",
+    "shop": "electronics",
+    "addr:street": "Rosenstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su,PH off",
+    "contact:phone": "+49 89 242145000",
+    "contact:website": "https://www.apple.com/de/retail/rosenstrasse/"
+   }
+  },
+  {
+   "id": "node/1813648645",
+   "lat": 48.147379,
+   "lon": 11.57716,
+   "kind": "amenity/bar",
+   "name": "Aquitaine Vinothèque",
+   "tags": {
+    "name": "Aquitaine Vinothèque",
+    "amenity": "bar",
+    "addr:street": "Theresienstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "We-Fr 15:00-20:00; Sa,Su,PH off",
+    "contact:phone": "+49 89 284 028",
+    "contact:website": "https://aquitaine.de/"
+   }
+  },
+  {
+   "id": "node/5069667678",
+   "lat": 48.141527,
+   "lon": 11.584651,
+   "kind": "shop/interior_decoration",
+   "name": "AR Interior Design",
+   "tags": {
+    "name": "AR Interior Design",
+    "shop": "interior_decoration",
+    "addr:street": "Seitzstraße",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/2205792696",
+   "lat": 48.140785,
+   "lon": 11.576353,
+   "kind": "amenity/cafe",
+   "name": "Aran",
+   "tags": {
+    "name": "Aran",
+    "amenity": "cafe",
+    "addr:street": "Theatinerstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "contact:phone": "+49 89 255 469 82",
+    "contact:website": "https://www.aran.coop/standorte/muenchen-5-hoefe/"
+   }
+  },
+  {
+   "id": "node/11036183944",
+   "lat": 48.136772,
+   "lon": 11.588672,
+   "kind": "craft/cleaning",
+   "name": "ARB - Arche Reinigung Bayern GmbH",
+   "tags": {
+    "name": "ARB - Arche Reinigung Bayern GmbH",
+    "craft": "cleaning",
+    "addr:street": "Steinsdorfstraße",
+    "addr:housenumber": "1a",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "phone": "+49 89 6932077-0",
+    "website": "https://arche-reinigung.de"
+   }
+  },
+  {
+   "id": "node/4217520989",
+   "lat": 48.140444,
+   "lon": 11.576501,
+   "kind": "shop/clothes",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "clothes",
+    "addr:street": "Theatinerstraße",
+    "addr:housenumber": "36",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "contact:website": "https://stores.arcteryx.com/munchen"
+   }
+  },
+  {
+   "id": "way/370226776",
+   "lat": 48.147558,
+   "lon": 11.574617,
+   "kind": "tourism/museum",
+   "name": "Architekturgalerie München",
+   "tags": {
+    "name": "Architekturgalerie München",
+    "tourism": "museum",
+    "opening_hours": "Mo-We 09:30-19:00; Th,Fr 09:30-19:30; Sa 09:30-18:00",
+    "website": "https://www.architekturgalerie-muenchen.de/galerie/konzept.html"
+   }
+  },
+  {
+   "id": "way/91010431",
+   "lat": 48.140308,
+   "lon": 11.571308,
+   "kind": "amenity/library",
+   "name": "Archiv des Erzbistums München und Freising",
+   "tags": {
+    "name": "Archiv des Erzbistums München und Freising",
+    "amenity": "library",
+    "addr:street": "Karmeliterstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80333",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/10110164374",
+   "lat": 48.140365,
+   "lon": 11.571187,
+   "kind": "amenity/library",
+   "name": "Archiv und Bibliothek des Erzbistums München und Freising",
+   "tags": {
+    "name": "Archiv und Bibliothek des Erzbistums München und Freising",
+    "amenity": "library",
+    "opening_hours": "Tu,We,Th 09:00-16:00; PH off",
+    "website": "https://www.erzbistum-muenchen.de/archiv-und-bibliothek"
+   }
+  },
+  {
+   "id": "node/4475140962",
+   "lat": 48.135502,
+   "lon": 11.580102,
+   "kind": "leisure/fitness_centre",
+   "name": "ardor",
+   "tags": {
+    "name": "ardor",
+    "leisure": "fitness_centre",
+    "addr:street": "Tal",
+    "addr:housenumber": "32",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "contact:website": "https://www.ardorstudios.de/"
+   }
+  },
+  {
+   "id": "node/10311277062",
+   "lat": 48.143592,
+   "lon": 11.578424,
+   "kind": "shop/motorcycle",
+   "name": "Ares",
+   "tags": {
+    "name": "Ares",
+    "shop": "motorcycle",
+    "addr:street": "Odeonsplatz",
+    "addr:housenumber": "12",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "contact:website": "https://aresatelier.com/"
+   }
+  },
+  {
+   "id": "node/292910963",
+   "lat": 48.141302,
+   "lon": 11.577371,
+   "kind": "tourism/artwork",
+   "name": "Argumente",
+   "tags": {
+    "name": "Argumente",
+    "tourism": "artwork",
+    "website": "https://www.brunowank.de/werke/argumente"
+   }
+  },
+  {
+   "id": "node/10937241671",
+   "lat": 48.13839,
+   "lon": 11.559985,
+   "kind": "shop/supermarket",
+   "name": "Ariana",
+   "tags": {
+    "name": "Ariana",
+    "shop": "supermarket",
+    "addr:street": "Senefelderstraße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80336",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/10937241672",
+   "lat": 48.138296,
+   "lon": 11.55997,
+   "kind": "shop/travel_agency",
+   "name": "Ariana",
+   "tags": {
+    "name": "Ariana",
+    "shop": "travel_agency",
+    "addr:street": "Senefelderstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-14:00"
+   }
+  },
+  {
+   "id": "node/13869032954",
+   "lat": 48.14797,
+   "lon": 11.575078,
+   "kind": "shop/art",
+   "name": "Ariane Laue",
+   "tags": {
+    "name": "Ariane Laue",
+    "shop": "art",
+    "addr:street": "Theresienstraße",
+    "addr:housenumber": "33",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "We-Fr 11:00-18:00; \"nach Vereinbarung\"",
+    "contact:phone": "+49 89 280 09 72",
+    "contact:website": "https://arianelaue.de"
+   }
+  },
+  {
+   "id": "node/4954435136",
+   "lat": 48.147487,
+   "lon": 11.58007,
+   "kind": "tourism/artwork",
+   "name": "Aristoteles",
+   "tags": {
+    "name": "Aristoteles",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/291745034",
+   "lat": 48.140026,
+   "lon": 11.588393,
+   "kind": "amenity/restaurant",
+   "name": "Arisu",
+   "tags": {
+    "name": "Arisu",
+    "amenity": "restaurant",
+    "addr:street": "Triftstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 11:00-15:00,18:00-22:00, Sa 18:00-22:00",
+    "phone": "+49 89 24243594",
+    "website": "https://www.a-ri-su.de/"
+   }
+  },
+  {
+   "id": "way/1097530158",
+   "lat": 48.138019,
+   "lon": 11.568532,
+   "kind": "leisure/outdoor_seating",
+   "name": "Arkadengarten",
+   "tags": {
+    "name": "Arkadengarten",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "node/5566882425",
+   "lat": 48.138149,
+   "lon": 11.575052,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/297922628",
+   "lat": 48.136906,
+   "lon": 11.58802,
+   "kind": "shop/newsagent",
+   "name": "Armita",
+   "tags": {
+    "name": "Armita",
+    "shop": "newsagent",
+    "opening_hours": "Mo-Fr 07:00-17:00"
+   }
+  },
+  {
+   "id": "node/10202080492",
+   "lat": 48.135368,
+   "lon": 11.571552,
+   "kind": "office/notary",
+   "name": "Arne Henn",
+   "tags": {
+    "name": "Arne Henn",
+    "office": "notary"
+   }
+  },
+  {
+   "id": "node/297933541",
+   "lat": 48.13408,
+   "lon": 11.584015,
+   "kind": "shop/hairdresser",
+   "name": "Arno Mitsch Friseure",
+   "tags": {
+    "name": "Arno Mitsch Friseure",
+    "shop": "hairdresser",
+    "addr:street": "Thierschstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "\"Nach Vereinbarung\"",
+    "contact:phone": "+49 89 745 613 67",
+    "contact:website": "https://www.friseur-arno-mitsch.de/"
+   }
+  },
+  {
+   "id": "node/5862775989",
+   "lat": 48.14793,
+   "lon": 11.573469,
+   "kind": "amenity/university",
+   "name": "Arnold Sommerfeld Center",
+   "tags": {
+    "name": "Arnold Sommerfeld Center",
+    "amenity": "university",
+    "contact:website": "https://www.theorie.physik.uni-muenchen.de"
+   }
+  },
+  {
+   "id": "node/1717779804",
+   "lat": 48.131101,
+   "lon": 11.577054,
+   "kind": "shop/art",
+   "name": "art:ig",
+   "tags": {
+    "name": "art:ig",
+    "shop": "art",
+    "opening_hours": "Tu-Fr 11:00-19:30; Sa 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/6386765714",
+   "lat": 48.147002,
+   "lon": 11.577226,
+   "kind": "shop/art",
+   "name": "Artdepot Asia Lifestyle China Culture",
+   "tags": {
+    "name": "Artdepot Asia Lifestyle China Culture",
+    "shop": "art",
+    "opening_hours": "Mo-Fr 15:00-18:00; PH off",
+    "contact:phone": "+49 89 461 38888"
+   }
+  },
+  {
+   "id": "way/87406566",
+   "lat": 48.134444,
+   "lon": 11.580639,
+   "kind": "office/estate_agent",
+   "name": "ARTE Immobilien Group",
+   "tags": {
+    "name": "ARTE Immobilien Group",
+    "office": "estate_agent",
+    "addr:street": "Frauenstraße",
+    "addr:housenumber": "38",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "website": "https://www.gerschlauer.de/"
+   }
+  },
+  {
+   "id": "node/11011130684",
+   "lat": 48.144019,
+   "lon": 11.578899,
+   "kind": "shop/antiques",
+   "name": "Artefacts Arts Antiques Design",
+   "tags": {
+    "name": "Artefacts Arts Antiques Design",
+    "shop": "antiques",
+    "addr:street": "Galeriestraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "phone": "+49 89 222 056"
+   }
+  },
+  {
+   "id": "node/2335104072",
+   "lat": 48.129419,
+   "lon": 11.569649,
+   "kind": "shop/clothes",
+   "name": "Artefakt",
+   "tags": {
+    "name": "Artefakt",
+    "shop": "clothes",
+    "opening_hours": "Tu-Fr 11:00-18:30; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/3698778629",
+   "lat": 48.137681,
+   "lon": 11.580973,
+   "kind": "shop/furniture",
+   "name": "Artfundus",
+   "tags": {
+    "name": "Artfundus",
+    "shop": "furniture",
+    "addr:street": "Neuturmstraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-16:00",
+    "contact:phone": "+49 89 2605548",
+    "contact:website": "https://www.artfundus.com/"
+   }
+  },
+  {
+   "id": "node/2279994988",
+   "lat": 48.135564,
+   "lon": 11.57723,
+   "kind": "shop/hairdresser",
+   "name": "Artista",
+   "tags": {
+    "name": "Artista",
+    "shop": "hairdresser",
+    "addr:street": "Heiliggeiststraße",
+    "addr:housenumber": "7",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Tu-Fr 10:00-19:00; Sa 09:00-15:00",
+    "phone": "+49 89 2010707"
+   }
+  },
+  {
+   "id": "node/340085129",
+   "lat": 48.137344,
+   "lon": 11.577559,
+   "kind": "amenity/arts_centre",
+   "name": "Artothek & Bildersaal",
+   "tags": {
+    "name": "Artothek & Bildersaal",
+    "amenity": "arts_centre",
+    "tourism": "gallery",
+    "addr:street": "Burgstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "We 14:00-19:00, Th 13:00-18:00, Fr 14:00-18:00; PH off",
+    "contact:phone": "+49 89 23321630",
+    "contact:website": "https://artothek-muenchen.de"
+   }
+  },
+  {
+   "id": "node/6421452197",
+   "lat": 48.146526,
+   "lon": 11.577239,
+   "kind": "shop/fabric",
+   "name": "artsinfabrics",
+   "tags": {
+    "name": "artsinfabrics",
+    "shop": "fabric",
+    "addr:street": "Fürstenstraße",
+    "addr:housenumber": "6",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 11:00-16:00",
+    "contact:phone": "+49 89 200 61107",
+    "contact:website": "https://artsinfabrics.com/"
+   }
+  },
+  {
+   "id": "node/4217489891",
+   "lat": 48.140151,
+   "lon": 11.576384,
+   "kind": "amenity/clinic",
+   "name": "Ärztehaus Theatinerstr. 36",
+   "tags": {
+    "name": "Ärztehaus Theatinerstr. 36",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:postcode": "80333"
+   }
+  },
+  {
+   "id": "node/4217428795",
+   "lat": 48.14128,
+   "lon": 11.577031,
+   "kind": "amenity/doctors",
+   "name": "Arzthaus Theatinerstraße 29",
+   "tags": {
+    "name": "Arzthaus Theatinerstraße 29",
+    "amenity": "doctors",
+    "healthcare": "centre"
+   }
+  },
+  {
+   "id": "node/8629314564",
+   "lat": 48.135146,
+   "lon": 11.586196,
+   "kind": "craft/dressmaker",
+   "name": "Asalman ??",
+   "tags": {
+    "name": "Asalman ??",
+    "craft": "dressmaker",
+    "addr:street": "Adelgundenstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80538",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/13051571526",
+   "lat": 48.135295,
+   "lon": 11.570078,
+   "kind": "shop/mall",
+   "name": "Asamhof Passage",
+   "tags": {
+    "name": "Asamhof Passage",
+    "shop": "mall",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9868826558",
+   "lat": 48.139039,
+   "lon": 11.578312,
+   "kind": "office/estate_agent",
+   "name": "asgari immobilien",
+   "tags": {
+    "name": "asgari immobilien",
+    "office": "estate_agent",
+    "addr:street": "Maximilianstraße",
+    "addr:housenumber": "2",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+49 89 24244695",
+    "website": "https://asgari-immobilien.de"
+   }
+  },
+  {
+   "id": "node/1193048078",
+   "lat": 48.128819,
+   "lon": 11.575129,
+   "kind": "amenity/restaurant",
+   "name": "Asia",
+   "tags": {
+    "name": "Asia",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:00-15:00,17:00-22:00; Sa,Su,PH 17:00-22:00"
+   }
+  },
+  {
+   "id": "node/13022162726",
+   "lat": 48.133354,
+   "lon": 11.583666,
+   "kind": "amenity/restaurant",
+   "name": "Asia Bites Isartor",
+   "tags": {
+    "name": "Asia Bites Isartor",
+    "amenity": "restaurant",
+    "addr:street": "Zweibrückenstraße",
+    "addr:housenumber": "7",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 10:30-18:00; Fr 10:30-15:00; Sa 11:00-15:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/10958005654",
+   "lat": 48.132924,
+   "lon": 11.576687,
+   "kind": "amenity/restaurant",
+   "name": "Asia Cuisine",
+   "tags": {
+    "name": "Asia Cuisine",
+    "amenity": "restaurant",
+    "addr:street": "Buttermelcherstraße",
+    "addr:housenumber": "2a",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:30-15:00, 17:00-22:00",
+    "contact:phone": "+49 89 23889796",
+    "contact:website": "https://asia-cuisine-muc.de/"
+   }
+  },
+  {
+   "id": "node/11631745169",
+   "lat": 48.14132,
+   "lon": 11.561936,
+   "kind": "shop/supermarket",
+   "name": "Asia Markt City",
+   "tags": {
+    "name": "Asia Markt City",
+    "shop": "supermarket",
+    "addr:street": "Elisenstraße",
+    "addr:housenumber": "3",
+    "addr:postcode": "80335",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "phone": "+49 89 37015248",
+    "website": "https://asiamarktcity.com"
+   }
+  },
+  {
+   "id": "node/6602511046",
+   "lat": 48.139248,
+   "lon": 11.562229,
+   "kind": "amenity/restaurant",
+   "name": "Asia Viet",
+   "tags": {
+    "name": "Asia Viet",
+    "amenity": "restaurant",
+    "addr:street": "Bayerstraße",
+    "addr:housenumber": "15",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:00-22:00",
+    "contact:phone": "+49 89 5906 8703",
+    "contact:website": "https://asia-viet-restaurant.eatbu.com/"
+   }
+  },
+  {
+   "id": "way/346567454",
+   "lat": 48.140692,
+   "lon": 11.560921,
+   "kind": "amenity/fast_food",
+   "name": "asiagourmet",
+   "tags": {
+    "name": "asiagourmet",
+    "amenity": "fast_food",
+    "addr:street": "Bahnhofplatz",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "contact:website": "https://www.asiagourmet.de/"
+   }
+  },
+  {
+   "id": "node/4344183816",
+   "lat": 48.128982,
+   "lon": 11.581651,
+   "kind": "tourism/attraction",
+   "name": "Asmus Bremer",
+   "tags": {
+    "name": "Asmus Bremer",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/12355427043",
+   "lat": 48.137537,
+   "lon": 11.570387,
+   "kind": "amenity/doctors",
+   "name": "Ästhetik Zentrum Munich (AEZM)",
+   "tags": {
+    "name": "Ästhetik Zentrum Munich (AEZM)",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Altheimer Eck",
+    "addr:housenumber": "10",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/2169663919",
+   "lat": 48.140556,
+   "lon": 11.572699,
+   "kind": "amenity/cinema",
+   "name": "astor@Cinema Lounge",
+   "tags": {
+    "name": "astor@Cinema Lounge",
+    "amenity": "cinema",
+    "addr:street": "Promenadeplatz",
+    "addr:housenumber": "2-6",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "phone": "+49 89 2120811",
+    "website": "https://www.astor-cinemalounge.de/"
+   }
+  },
+  {
+   "id": "node/388387658",
+   "lat": 48.136901,
+   "lon": 11.5637,
+   "kind": "amenity/cinema",
+   "name": "Atelier",
+   "tags": {
+    "name": "Atelier",
+    "amenity": "cinema",
+    "addr:street": "Sonnenstraße",
+    "addr:housenumber": "12",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 16:30-24:00; Sa 00:00-01:00,14:30-01:00, Su 14:30-24:00",
+    "phone": "+49 89 591918",
+    "website": "https://www.city-kinos.de/"
+   }
+  },
+  {
+   "id": "node/10313139568",
+   "lat": 48.138344,
+   "lon": 11.581207,
+   "kind": "shop/jewelry",
+   "name": "Atelier Patrick Muff",
+   "tags": {
+    "name": "Atelier Patrick Muff",
+    "shop": "jewelry",
+    "addr:street": "Am Kosttor",
+    "addr:housenumber": "2",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/10922684366",
+   "lat": 48.135398,
+   "lon": 11.568,
+   "kind": "shop/tailor",
+   "name": "Athanasia Kosta",
+   "tags": {
+    "name": "Athanasia Kosta",
+    "shop": "tailor",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00",
+    "phone": "+49 89 2307 6686"
+   }
+  },
+  {
+   "id": "way/1280337381",
+   "lat": 48.133591,
+   "lon": 11.567322,
+   "kind": "amenity/fast_food",
+   "name": "Au's Superfood",
+   "tags": {
+    "name": "Au's Superfood",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5720008116",
+   "lat": 48.13948,
+   "lon": 11.562689,
+   "kind": "shop/hearing_aids",
+   "name": "audilogik",
+   "tags": {
+    "name": "audilogik",
+    "shop": "hearing_aids",
+    "opening_hours": "Mo-We 09:00-13:00,14:00-18:00; Th 09:00-13:00,14:00-19:00; Fr 09:00-15:00; Sa,Su,PH off"
+   }
+  },
+  {
+   "id": "way/17952908",
+   "lat": 48.132723,
+   "lon": 11.587012,
+   "kind": "leisure/park",
+   "name": "Auf der Insel",
+   "tags": {
+    "name": "Auf der Insel",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/701344630",
+   "lat": 48.134475,
+   "lon": 11.567323,
+   "kind": "amenity/fountain",
+   "name": "Auffliegende Vögel",
+   "tags": {
+    "name": "Auffliegende Vögel",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/6651583884",
+   "lat": 48.1305,
+   "lon": 11.572893,
+   "kind": "office/estate_agent",
+   "name": "Aufrecht Immobilien",
+   "tags": {
+    "name": "Aufrecht Immobilien",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/14407420801",
+   "lat": 48.13995,
+   "lon": 11.572675,
+   "kind": "tourism/artwork",
+   "name": "Aufsteigendes Pferd mit Reiter",
+   "tags": {
+    "name": "Aufsteigendes Pferd mit Reiter",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5908423063",
+   "lat": 48.135329,
+   "lon": 11.585185,
+   "kind": "shop/art",
+   "name": "Auge & Hand",
+   "tags": {
+    "name": "Auge & Hand",
+    "shop": "art",
+    "addr:street": "Mannhardtstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Tu-Fr 15:00-18:30; \"und nach Vereinbarung\"",
+    "contact:phone": "+49 172 9311791"
+   }
+  },
+  {
+   "id": "way/241324011",
+   "lat": 48.135289,
+   "lon": 11.562586,
+   "kind": "amenity/clinic",
+   "name": "Augenklinik der Universität München",
+   "tags": {
+    "name": "Augenklinik der Universität München",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Mathildenstraße",
+    "addr:housenumber": "8",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 07:00-17:00; Fr 07:00-15:00; Sa,Su 09:00-21:00",
+    "contact:phone": "+49 89 5160-3811",
+    "contact:website": "https://www.lmu-klinikum.de/augenklinik"
+   }
+  },
+  {
+   "id": "node/11052354027",
+   "lat": 48.139612,
+   "lon": 11.562918,
+   "kind": "amenity/doctors",
+   "name": "Augenzentrum Eckert",
+   "tags": {
+    "name": "Augenzentrum Eckert",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Schützenstraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+49 89 4521 4636",
+    "contact:website": "https://augenzentrum-eckert.de/standorte/muenchen-mitte/"
+   }
+  },
+  {
+   "id": "node/295993624",
+   "lat": 48.138203,
+   "lon": 11.574021,
+   "kind": "amenity/restaurant",
+   "name": "Augustiner am Dom",
+   "tags": {
+    "name": "Augustiner am Dom",
+    "amenity": "restaurant",
+    "addr:street": "Frauenplatz",
+    "addr:housenumber": "8",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "contact:phone": "+49 89 23238480",
+    "contact:website": "https://www.augustineramdom.de"
+   }
+  },
+  {
+   "id": "way/79817244",
+   "lat": 48.137535,
+   "lon": 11.579405,
+   "kind": "amenity/restaurant",
+   "name": "Augustiner am Platzl",
+   "tags": {
+    "name": "Augustiner am Platzl",
+    "amenity": "restaurant",
+    "addr:street": "Orlandostraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-We 10:00-23:00; Th-Sa 10:00-24:00; Su off",
+    "contact:phone": "+49 89 2111356",
+    "contact:website": "https://augustiner-am-platzl.de"
+   }
+  },
+  {
+   "id": "node/2879920304",
+   "lat": 48.138454,
+   "lon": 11.572266,
+   "kind": "amenity/restaurant",
+   "name": "Augustiner Klosterwirt",
+   "tags": {
+    "name": "Augustiner Klosterwirt",
+    "amenity": "restaurant",
+    "addr:street": "Augustinerstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 09:30-24:00",
+    "phone": "+49 89 55054466",
+    "contact:phone": "+49 89 550 544 66",
+    "contact:website": "https://augustiner-klosterwirt.de/"
+   }
+  },
+  {
+   "id": "node/559536142",
+   "lat": 48.138405,
+   "lon": 11.568804,
+   "kind": "amenity/restaurant",
+   "name": "Augustiner Stammhaus",
+   "tags": {
+    "name": "Augustiner Stammhaus",
+    "amenity": "restaurant",
+    "addr:street": "Neuhauser Straße",
+    "addr:housenumber": "27",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:00-23:59; Su 10:00-15:00",
+    "contact:phone": "+49 89 23183257",
+    "contact:website": "https://www.augustiner-restaurant.com"
+   }
+  },
+  {
+   "id": "node/9047980483",
+   "lat": 48.138091,
+   "lon": 11.574115,
+   "kind": "amenity/pub",
+   "name": "Augustiner Stehausschank",
+   "tags": {
+    "name": "Augustiner Stehausschank",
+    "amenity": "pub",
+    "addr:street": "Frauenplatz",
+    "addr:housenumber": "9",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 10:00-22:00",
+    "contact:phone": "+49 89 291 94 50",
+    "contact:website": "https://www.bratwurst-gloeckl.de/"
+   }
+  },
+  {
+   "id": "node/4727762060",
+   "lat": 48.132161,
+   "lon": 11.579953,
+   "kind": "shop/beauty",
+   "name": "aura",
+   "tags": {
+    "name": "aura",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/409497616",
+   "lat": 48.129391,
+   "lon": 11.569632,
+   "kind": "amenity/bar",
+   "name": "Auroom",
+   "tags": {
+    "name": "Auroom",
+    "amenity": "bar",
+    "addr:street": "Hans-Sachs-Straße",
+    "addr:housenumber": "20",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "We-Sa 19:00+",
+    "contact:phone": "+49 89 20 00 90 90"
+   }
+  },
+  {
+   "id": "node/3921899442",
+   "lat": 48.13037,
+   "lon": 11.575968,
+   "kind": "shop/clothes",
+   "name": "Auryn - Fair Fashion & Toys",
+   "tags": {
+    "name": "Auryn - Fair Fashion & Toys",
+    "shop": "clothes",
+    "addr:street": "Reichenbachstraße",
+    "addr:housenumber": "31",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+    "website": "https://auryn-shop.com/"
+   }
+  },
+  {
+   "id": "node/4236813532",
+   "lat": 48.143936,
+   "lon": 11.574589,
+   "kind": "amenity/parking_entrance",
+   "name": "Ausfahrt Siemens Tiefgarage",
+   "tags": {
+    "name": "Ausfahrt Siemens Tiefgarage",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4217510193",
+   "lat": 48.137975,
+   "lon": 11.578148,
+   "kind": "tourism/museum",
+   "name": "Ausstellung Münchner Kaiserburg",
+   "tags": {
+    "name": "Ausstellung Münchner Kaiserburg",
+    "tourism": "museum",
+    "addr:street": "Alter Hof",
+    "addr:housenumber": "1",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "website": "https://museen-in-bayern.de/infopoint/muencher-kaiserburg"
+   }
+  },
+  {
+   "id": "node/13799238201",
+   "lat": 48.131078,
+   "lon": 11.563681,
+   "kind": "amenity/doctors",
+   "name": "AVI Hausarztpraxis",
+   "tags": {
+    "name": "AVI Hausarztpraxis",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Maistraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "Mo,Th,Fr 08:00-13:00, Tu,We 08:00-12:30,14:30-18:00, Th 14:00-17:00, Mo 14:00-18:00",
+    "contact:phone": "+49 89 125 095 14-0",
+    "contact:website": "https://www.avimedical.com/standorte/muenchen-sendlinger-tor/"
+   }
+  },
+  {
+   "id": "node/291642176",
+   "lat": 48.139851,
+   "lon": 11.586663,
+   "kind": "amenity/doctors",
+   "name": "avi Lehel",
+   "tags": {
+    "name": "avi Lehel",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Sankt-Anna-Straße",
+    "addr:housenumber": "15",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "website": "https://www.avimedical.com/"
+   }
+  },
+  {
+   "id": "node/9492760963",
+   "lat": 48.141696,
+   "lon": 11.561008,
+   "kind": "amenity/doctors",
+   "name": "Avi Medical",
+   "tags": {
+    "name": "Avi Medical",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Luisenstraße",
+    "addr:housenumber": "1",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "opening_hours": "Mo 07:30-13:00; Mo 13:30-17:30; Tu 08:00-17:00; We 08:00-12:00; We 14:00-20:00; Th 08:00-18:00; Fr 08:00-13:30",
+    "contact:phone": "+49 89 125 019 390",
+    "contact:website": "https://www.avimedical.com"
+   }
+  },
+  {
+   "id": "node/5882322905",
+   "lat": 48.134327,
+   "lon": 11.577856,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "Frauenstraße",
+    "addr:housenumber": "18",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 10:00-14:00",
+    "contact:phone": "+49 89 244 454 23",
+    "contact:website": "https://secure.avis.de/"
+   }
+  },
+  {
+   "id": "node/11301733978",
+   "lat": 48.130298,
+   "lon": 11.568605,
+   "kind": "amenity/place_of_worship",
+   "name": "Aviva Europa",
+   "tags": {
+    "name": "Aviva Europa",
+    "amenity": "place_of_worship",
+    "addr:street": "Holzstraße",
+    "addr:housenumber": "9",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "website": "https://avivaeu.org"
+   }
+  },
+  {
+   "id": "node/1645015666",
+   "lat": 48.138296,
+   "lon": 11.560912,
+   "kind": "tourism/hotel",
+   "name": "AWA Hotel",
+   "tags": {
+    "name": "AWA Hotel",
+    "tourism": "hotel",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "contact:phone": "+49 89 904 218 585",
+    "contact:website": "https://www.awa-hotel.com/"
+   }
+  },
+  {
+   "id": "node/12102913194",
+   "lat": 48.143073,
+   "lon": 11.585418,
+   "kind": "amenity/recycling",
+   "name": "AWM",
+   "tags": {
+    "name": "AWM",
+    "amenity": "recycling",
+    "opening_hours": "Mo-Sa 07:00-19:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/699726380",
+   "lat": 48.141036,
+   "lon": 11.573302,
+   "kind": "shop/art",
+   "name": "Axel Juhasz",
+   "tags": {
+    "name": "Axel Juhasz",
+    "shop": "art",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/9254553894",
+   "lat": 48.136234,
+   "lon": 11.563941,
+   "kind": "shop/hairdresser",
+   "name": "Aydun Deniz",
+   "tags": {
+    "name": "Aydun Deniz",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Sa 08:30-19:00"
+   }
+  },
+  {
+   "id": "node/11052623054",
+   "lat": 48.140657,
+   "lon": 11.56875,
+   "kind": "amenity/vending_machine",
+   "name": "Az",
+   "tags": {
+    "name": "Az",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/2546598965",
+   "lat": 48.139162,
+   "lon": 11.578542,
+   "kind": "amenity/restaurant",
+   "name": "Azuki",
+   "tags": {
+    "name": "Azuki",
+    "amenity": "restaurant",
+    "addr:street": "Hofgraben",
+    "addr:housenumber": "9",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "contact:phone": "+49 89 41327560",
+    "contact:website": "https://azukimunich.com/"
+   }
+  },
+  {
+   "id": "way/116642290",
+   "lat": 48.136671,
+   "lon": 11.56059,
+   "kind": "tourism/hotel",
+   "name": "B&B Hotel München-City",
+   "tags": {
+    "name": "B&B Hotel München-City",
+    "tourism": "hotel",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "28",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "phone": "+49 6146 8153731",
+    "website": "https://www.hotel-bb.com/de"
+   }
+  },
+  {
+   "id": "node/2473619289",
+   "lat": 48.134226,
+   "lon": 11.582335,
+   "kind": "amenity/bicycle_parking",
+   "name": "B+R Isartor",
+   "tags": {
+    "name": "B+R Isartor",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4141865289",
+   "lat": 48.134086,
+   "lon": 11.582453,
+   "kind": "amenity/bicycle_parking",
+   "name": "B+R Isartor",
+   "tags": {
+    "name": "B+R Isartor",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4357668753",
+   "lat": 48.132011,
+   "lon": 11.579755,
+   "kind": "craft/carpenter",
+   "name": "ba Möbeldesign",
+   "tags": {
+    "name": "ba Möbeldesign",
+    "craft": "carpenter",
+    "addr:street": "Baaderstraße",
+    "addr:housenumber": "22",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Th,Fr 14:00-18:00; Sa 11:00-16:00",
+    "phone": "+498997391726",
+    "website": "https://ba-moebeldesign.de"
+   }
+  },
+  {
+   "id": "node/7203712186",
+   "lat": 48.141004,
+   "lon": 11.576404,
+   "kind": "shop/clothes",
+   "name": "ba&sh",
+   "tags": {
+    "name": "ba&sh",
+    "shop": "clothes",
+    "addr:street": "Theatinerstraße",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/945913069",
+   "lat": 48.129232,
+   "lon": 11.577132,
+   "kind": "amenity/cafe",
+   "name": "Baader Cafe",
+   "tags": {
+    "name": "Baader Cafe",
+    "amenity": "cafe",
+    "addr:street": "Baaderstraße",
+    "addr:housenumber": "47",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 09:30-01:00",
+    "contact:phone": "+49 89 2010 638",
+    "contact:website": "https://baadercafe.de/"
+   }
+  },
+  {
+   "id": "node/4356624237",
+   "lat": 48.143655,
+   "lon": 11.564201,
+   "kind": "amenity/restaurant",
+   "name": "BaalBek",
+   "tags": {
+    "name": "BaalBek",
+    "amenity": "restaurant",
+    "addr:street": "Karlstraße",
+    "addr:housenumber": "27",
+    "addr:postcode": "80333",
+    "addr:city": "München",
+    "opening_hours": "Su-Sa 15:00-23:00",
+    "contact:website": "https://restaurant-baalbek.de/"
+   }
+  },
+  {
+   "id": "node/3049250124",
+   "lat": 48.136423,
+   "lon": 11.563505,
+   "kind": "amenity/restaurant",
+   "name": "Bab Al Yemen",
+   "tags": {
+    "name": "Bab Al Yemen",
+    "amenity": "restaurant",
+    "addr:street": "Landwehrstraße",
+    "addr:housenumber": "8",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "contact:website": "https://alyemen.xn--gnstigbestellen-zvb.de/"
+   }
+  },
+  {
+   "id": "node/298716828",
+   "lat": 48.138268,
+   "lon": 11.588211,
+   "kind": "shop/kiosk",
+   "name": "Babas Kiosk",
+   "tags": {
+    "name": "Babas Kiosk",
+    "shop": "kiosk",
+    "addr:street": "Pfarrstraße",
+    "addr:housenumber": "16",
+    "addr:postcode": "80538",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/4217578990",
+   "lat": 48.137292,
+   "lon": 11.561978,
+   "kind": "shop/supermarket",
+   "name": "Babylon Shop",
+   "tags": {
+    "name": "Babylon Shop",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/11145961905",
+   "lat": 48.139204,
+   "lon": 11.568501,
+   "kind": "shop/interior_decoration",
+   "name": "Baccarat",
+   "tags": {
+    "name": "Baccarat",
+    "shop": "interior_decoration",
+    "addr:street": "Neuhauser Straße",
+    "addr:housenumber": "18",
+    "addr:postcode": "80331",
+    "addr:city": "München"
+   }
+  },
+  {
+   "id": "node/2493656053",
+   "lat": 48.135091,
+   "lon": 11.580168,
+   "kind": "shop/deli",
+   "name": "Bachmeier Feinkost",
+   "tags": {
+    "name": "Bachmeier Feinkost",
+    "shop": "deli",
+    "addr:street": "Westenriederstraße",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 11:30-01:00"
+   }
+  },
+  {
+   "id": "node/13279569218",
+   "lat": 48.136175,
+   "lon": 11.579374,
+   "kind": "tourism/artwork",
+   "name": "Bäcker mit der Lanze",
+   "tags": {
+    "name": "Bäcker mit der Lanze",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/959517103",
+   "lat": 48.135319,
+   "lon": 11.581148,
+   "kind": "shop/bakery",
+   "name": "Backerei",
+   "tags": {
+    "name": "Backerei",
+    "shop": "bakery",
+    "addr:street": "Tal",
+    "addr:housenumber": "46",
+    "opening_hours": "Mo-Fr 06:30-18:00; Sa 07:00-18:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/312868614",
+   "lat": 48.133973,
+   "lon": 11.583326,
+   "kind": "shop/bakery",
+   "name": "Bäckerei - Konditorei Ziegler",
+   "tags": {
+    "name": "Bäckerei - Konditorei Ziegler",
+    "shop": "bakery",
+    "addr:street": "Isartorplatz",
+    "addr:housenumber": "6",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 06:00-14:00",
+    "contact:phone": "+49 89 223355",
+    "contact:website": "https://www.baeckerei-ziegler.de/"
+   }
+  },
+  {
+   "id": "node/1945760971",
+   "lat": 48.13759,
+   "lon": 11.580977,
+   "kind": "shop/bakery",
+   "name": "Bäckerei E. Knapp & R. Wenig",
+   "tags": {
+    "name": "Bäckerei E. Knapp & R. Wenig",
+    "shop": "bakery",
+    "addr:street": "Neuturmstraße",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Sa 07:30-19:00",
+    "website": "https://www.hofbraeuhaus-kunstmuehle.de/"
+   }
+  },
+  {
+   "id": "node/13078516718",
+   "lat": 48.132159,
+   "lon": 11.564419,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Konditorei Ziegler GmbH",
+   "tags": {
+    "name": "Bäckerei Konditorei Ziegler GmbH",
+    "shop": "bakery",
+    "addr:street": "Lindwurmstraße",
+    "addr:housenumber": "13",
+    "addr:postcode": "80337",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 06:00-18:00, Sa 06:00-16:00, Su 08:00-14:00",
+    "website": "https://www.baeckerei-ziegler.de/"
+   }
+  },
+  {
+   "id": "node/409497565",
+   "lat": 48.131935,
+   "lon": 11.567335,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Ziegler",
+   "tags": {
+    "name": "Bäckerei Ziegler",
+    "shop": "bakery",
+    "addr:street": "Müllerstraße",
+    "addr:housenumber": "51",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa 06:00-18:00; Su 08:00-13:00"
+   }
+  },
+  {
+   "id": "node/656252904",
+   "lat": 48.136335,
+   "lon": 11.57548,
+   "kind": "shop/bakery",
+   "name": "Bäckerei Zöttl",
+   "tags": {
+    "name": "Bäckerei Zöttl",
+    "shop": "bakery",
+    "addr:street": "Rindermarkt",
+    "addr:housenumber": "1",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 06:30-19:00; Sa 07:00-19:00",
+    "contact:phone": "+49 89 85 63 06 03",
+    "contact:website": "https://zoettl.de/baeckereien/"
+   }
+  },
+  {
+   "id": "node/11191747652",
+   "lat": 48.134684,
+   "lon": 11.576258,
+   "kind": "shop/bakery",
+   "name": "Bäckerliesl",
+   "tags": {
+    "name": "Bäckerliesl",
+    "shop": "bakery",
+    "addr:street": "Viktualienmarkt",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Tu-Fr 07:00-17:00 ; Sa 07:00-13:00 ; Mo,Su,PH off",
+    "contact:phone": "+49 89 268 774"
+   }
+  },
+  {
+   "id": "node/12915459413",
+   "lat": 48.131559,
+   "lon": 11.581765,
+   "kind": "office/architect",
+   "name": "Backmann van Aaken",
+   "tags": {
+    "name": "Backmann van Aaken",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/1813651773",
+   "lat": 48.133839,
+   "lon": 11.56378,
+   "kind": "amenity/fast_food",
+   "name": "Backs Streetfood Bakery",
+   "tags": {
+    "name": "Backs Streetfood Bakery",
+    "amenity": "fast_food",
+    "addr:street": "Mathildenstraße",
+    "addr:housenumber": "7",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Mo-Th 08:00-16:30",
+    "website": "http://www.backs-bio.de/"
+   }
+  },
+  {
+   "id": "node/12169637128",
+   "lat": 48.144314,
+   "lon": 11.576747,
+   "kind": "amenity/cafe",
+   "name": "Backspielhaus",
+   "tags": {
+    "name": "Backspielhaus",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Jägerstraße",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Fr 06:30-15:00"
+   }
+  },
+  {
+   "id": "way/271129787",
+   "lat": 48.138277,
+   "lon": 11.565487,
+   "kind": "shop/bakery",
+   "name": "Backstube",
+   "tags": {
+    "name": "Backstube",
+    "shop": "bakery",
+    "opening_hours": "Mo-Sa 06:00-20:00"
+   }
+  },
+  {
+   "id": "node/1645040508",
+   "lat": 48.137282,
+   "lon": 11.558979,
+   "kind": "shop/bakery",
+   "name": "Backwerk",
+   "tags": {
+    "name": "Backwerk",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 06:00-20:00; Sa 06:30-16:00"
+   }
+  },
+  {
+   "id": "node/2631573784",
+   "lat": 48.13331,
+   "lon": 11.583538,
+   "kind": "shop/bakery",
+   "name": "Backwerk",
+   "tags": {
+    "name": "Backwerk",
+    "shop": "bakery",
+    "addr:street": "Zweibrückenstraße",
+    "addr:housenumber": "7",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa 07:00-16:00; Su 07:00-16:00"
+   }
+  },
+  {
+   "id": "way/271119772",
+   "lat": 48.139445,
+   "lon": 11.564583,
+   "kind": "shop/bakery",
+   "name": "Backwerk",
+   "tags": {
+    "name": "Backwerk",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su,PH 08:00-19:00"
+   }
+  },
+  {
+   "id": "node/11363867664",
+   "lat": 48.137691,
+   "lon": 11.561178,
+   "kind": "amenity/stripclub",
+   "name": "Bad Angel",
+   "tags": {
+    "name": "Bad Angel",
+    "amenity": "stripclub",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "11a",
+    "addr:postcode": "80336",
+    "addr:city": "München",
+    "opening_hours": "Su-We 21:00-06:00; Th-Sa 20:00-08:00",
+    "website": "https://www.badangel-club.com/"
+   }
+  },
+  {
+   "id": "node/11472479409",
+   "lat": 48.133489,
+   "lon": 11.583414,
+   "kind": "shop/bag",
+   "name": "Bags & More",
+   "tags": {
+    "name": "Bags & More",
+    "shop": "bag",
+    "addr:street": "Zweibrückenstraße",
+    "addr:housenumber": "5",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-19:30; Su,PH off",
+    "contact:phone": "+49 89 210 438 24"
+   }
+  },
+  {
+   "id": "node/703294148",
+   "lat": 48.138084,
+   "lon": 11.575399,
+   "kind": "shop/florist",
+   "name": "Bahlmann Blumenbinderei",
+   "tags": {
+    "name": "Bahlmann Blumenbinderei",
+    "shop": "florist",
+    "addr:street": "Marienplatz",
+    "addr:housenumber": "8",
+    "addr:postcode": "80331",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 09:30-18:30",
+    "contact:phone": "+49 89 225 561",
+    "contact:website": "https://www.bahlmann.flowers/"
+   }
+  },
+  {
+   "id": "node/4499924647",
+   "lat": 48.140062,
+   "lon": 11.567032,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "Karlsplatz",
+    "addr:housenumber": "1",
+    "addr:postcode": "80335",
+    "addr:city": "München",
+    "contact:phone": "+49 89 512 30",
+    "contact:website": "https://www.bain.com/de/"
+   }
+  },
+  {
+   "id": "node/11684928967",
+   "lat": 48.138987,
+   "lon": 11.579988,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "addr:street": "Maximilianstraße",
+    "addr:housenumber": "10",
+    "addr:postcode": "80539",
+    "addr:city": "München",
+    "opening_hours": "Mo-Fr 10:00-19:00, Sa 10:00-18:00",
+    "phone": "+49 89 203010600"
+   }
+  },
+  {
+   "id": "node/6008114102",
+   "lat": 48.140335,
+   "lon": 11.577339,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "addr:street": "Residenzstraße",
+    "addr:housenumber": "18",
+    "addr:city": "München",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/863401425",
+   "lat": 48.140334,
+   "lon": 11.58881,
+   "kind": "amenity/ice_cream",
+   "name": "Ballabeni",
+   "tags": {
+    "name": "Ballabeni",
+    "amenity": "ice_cream",
+    "addr:street": "Triftstraße",
+    "addr:housenumber": "4",
+    "addr:postcode": "80538",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 11:30-21:00",
+    "website": "https://ballabeni.de"
+   }
+  },
+  {
+   "id": "node/5068473121",
+   "lat": 48.135266,
+   "lon": 11.568643,
+   "kind": "office/lawyer",
+   "name": "Bals & Vogel",
+   "tags": {
+    "name": "Bals & Vogel",
+    "office": "lawyer",
+    "addr:street": "Sendlinger Straße",
+    "addr:housenumber": "42a",
+    "addr:postcode": "80331"
+   }
+  },
+  {
+   "id": "node/3497515265",
+   "lat": 48.129702,
+   "lon": 11.567842,
+   "kind": "amenity/restaurant",
+   "name": "Bami House",
+   "tags": {
+    "name": "Bami House",
+    "amenity": "restaurant",
+    "addr:street": "Holzstraße",
+    "addr:housenumber": "19",
+    "addr:postcode": "80469",
+    "addr:city": "München",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "website": "https://bamihouse.simplywebshop.de/storedata/listStore"
+   }
+  }
+ ]
+}

@@ -1,0 +1,977 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "jeddah",
+ "point": {
+  "lat": 21.52917,
+  "lon": 39.16111
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:34:43.165Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-05-31T22:37:44Z",
+ "count": 81,
+ "places": [
+  {
+   "id": "node/4344878391",
+   "lat": 21.537174,
+   "lon": 39.165729,
+   "kind": "amenity/restaurant",
+   "name": "Abe's Kusina",
+   "tags": {
+    "name": "Abe's Kusina",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4344940489",
+   "lat": 21.538229,
+   "lon": 39.165334,
+   "kind": "shop/travel_agency",
+   "name": "Al Ahram Travel Agency",
+   "tags": {
+    "name": "Al Ahram Travel Agency",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/4340834691",
+   "lat": 21.527414,
+   "lon": 39.170079,
+   "kind": "amenity/veterinary",
+   "name": "Al Hamra Pet Care",
+   "tags": {
+    "name": "Al Hamra Pet Care",
+    "amenity": "veterinary"
+   }
+  },
+  {
+   "id": "node/4345673599",
+   "lat": 21.538312,
+   "lon": 39.165516,
+   "kind": "amenity/pharmacy",
+   "name": "Al Wasfah Modern Pharmacy",
+   "tags": {
+    "name": "Al Wasfah Modern Pharmacy",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/5302283725",
+   "lat": 21.522468,
+   "lon": 39.161698,
+   "kind": "amenity/cafe",
+   "name": "Alert Coffee & Chocolate Obsession",
+   "tags": {
+    "name": "Alert Coffee & Chocolate Obsession",
+    "amenity": "cafe",
+    "website": "https://www.instagram.com/alertspecialitycoffee/"
+   }
+  },
+  {
+   "id": "node/4344845390",
+   "lat": 21.537224,
+   "lon": 39.165703,
+   "kind": "shop/hairdresser",
+   "name": "Barber Shop",
+   "tags": {
+    "name": "Barber Shop",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4644381055",
+   "lat": 21.519979,
+   "lon": 39.156679,
+   "kind": "amenity/ice_cream",
+   "name": "Baskin-Robbins",
+   "tags": {
+    "name": "Baskin-Robbins",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/3051815253",
+   "lat": 21.519287,
+   "lon": 39.164589,
+   "kind": "amenity/restaurant",
+   "name": "Brasa de Brazil",
+   "tags": {
+    "name": "Brasa de Brazil",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12459480655",
+   "lat": 21.522255,
+   "lon": 39.162619,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-04:00",
+    "website": "https://ksa.burgerking.delivery/"
+   }
+  },
+  {
+   "id": "node/1497731211",
+   "lat": 21.519905,
+   "lon": 39.155429,
+   "kind": "shop/clothes",
+   "name": "Centre Point",
+   "tags": {
+    "name": "Centre Point",
+    "shop": "clothes",
+    "addr:street": "Falasteen Street"
+   }
+  },
+  {
+   "id": "node/13809555499",
+   "lat": 21.524105,
+   "lon": 39.167003,
+   "kind": "amenity/cafe",
+   "name": "Costa",
+   "tags": {
+    "name": "Costa",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1497744277",
+   "lat": 21.525656,
+   "lon": 39.167851,
+   "kind": "amenity/hospital",
+   "name": "Dr. Soliman Fakeeh Hospital (12,588 patient )",
+   "tags": {
+    "name": "Dr. Soliman Fakeeh Hospital (12,588 patient )",
+    "amenity": "hospital",
+    "addr:street": "Falasteen Street",
+    "phone": "+966 12 6655000"
+   }
+  },
+  {
+   "id": "node/4344805690",
+   "lat": 21.536975,
+   "lon": 39.165814,
+   "kind": "shop/convenience",
+   "name": "Family Store",
+   "tags": {
+    "name": "Family Store",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4340873692",
+   "lat": 21.527518,
+   "lon": 39.161307,
+   "kind": "amenity/restaurant",
+   "name": "Fuddruckers",
+   "tags": {
+    "name": "Fuddruckers",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4223234989",
+   "lat": 21.521575,
+   "lon": 39.166874,
+   "kind": "tourism/artwork",
+   "name": "Home",
+   "tags": {
+    "name": "Home",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5464254867",
+   "lat": 21.5288,
+   "lon": 39.172435,
+   "kind": "office/diplomatic",
+   "name": "Honorary Consulate of the Czech Republic",
+   "tags": {
+    "name": "Honorary Consulate of the Czech Republic",
+    "office": "diplomatic",
+    "opening_hours": "Su-Th 09:00-13:00",
+    "contact:phone": "+966 12 6684 568",
+    "website": "https://www.mzv.cz/jnp/cz/o_ministerstvu/adresar_diplomatickych_misi/ceske_urady_v_zahranici/saudska_arabie_honorarni_konzulat_dzidda.html"
+   }
+  },
+  {
+   "id": "node/3278307161",
+   "lat": 21.53545,
+   "lon": 39.165377,
+   "kind": "amenity/restaurant",
+   "name": "Koreana",
+   "tags": {
+    "name": "Koreana",
+    "amenity": "restaurant",
+    "phone": "+966126604769"
+   }
+  },
+  {
+   "id": "way/628514686",
+   "lat": 21.523624,
+   "lon": 39.154148,
+   "kind": "leisure/park",
+   "name": "Middle Corniche Park",
+   "tags": {
+    "name": "Middle Corniche Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9035077752",
+   "lat": 21.538311,
+   "lon": 39.164344,
+   "kind": "shop/bakery",
+   "name": "Munch Bakery | منش بيكري",
+   "tags": {
+    "name": "Munch Bakery | منش بيكري",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+966 920015010",
+    "website": "www.MunchBakery.com"
+   }
+  },
+  {
+   "id": "node/4644381065",
+   "lat": 21.522715,
+   "lon": 39.163236,
+   "kind": "amenity/restaurant",
+   "name": "Nino",
+   "tags": {
+    "name": "Nino",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11041750573",
+   "lat": 21.526285,
+   "lon": 39.161547,
+   "kind": "shop/car_repair",
+   "name": "Petromin",
+   "tags": {
+    "name": "Petromin",
+    "shop": "car_repair",
+    "opening_hours": "Fr 16:00-22:00; Mo-Th,Sa-Su 08:00-23:30",
+    "contact:phone": "+966 800 442 0020",
+    "contact:website": "https://petromin.express/"
+   }
+  },
+  {
+   "id": "node/11041750581",
+   "lat": 21.520565,
+   "lon": 39.165943,
+   "kind": "shop/car_repair",
+   "name": "Petromin",
+   "tags": {
+    "name": "Petromin",
+    "shop": "car_repair",
+    "opening_hours": "Fr 16:00-22:00; Mo-Th,Sa-Su 08:00-23:30",
+    "contact:phone": "+966 800 442 0020",
+    "contact:website": "https://petromin.express/"
+   }
+  },
+  {
+   "id": "node/13264468806",
+   "lat": 21.526374,
+   "lon": 39.171015,
+   "kind": "shop/car_repair",
+   "name": "Petromin",
+   "tags": {
+    "name": "Petromin",
+    "shop": "car_repair",
+    "opening_hours": "Fr 16:00-22:00; Mo-Th,Sa-Su 08:00-23:30",
+    "contact:phone": "+966 800 442 0020",
+    "contact:website": "https://petromin.express"
+   }
+  },
+  {
+   "id": "way/1265806159",
+   "lat": 21.529622,
+   "lon": 39.159032,
+   "kind": "amenity/fountain",
+   "name": "Prince Abdulmajeed Roundabout",
+   "tags": {
+    "name": "Prince Abdulmajeed Roundabout",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/4344845389",
+   "lat": 21.537108,
+   "lon": 39.165635,
+   "kind": "shop/convenience",
+   "name": "Safa Minimarket",
+   "tags": {
+    "name": "Safa Minimarket",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/560598875",
+   "lat": 21.528594,
+   "lon": 39.157775,
+   "kind": "amenity/hospital",
+   "name": "Saudi American Polyclinic",
+   "tags": {
+    "name": "Saudi American Polyclinic",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "node/2891570003",
+   "lat": 21.522379,
+   "lon": 39.162968,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/8895508197",
+   "lat": 21.525087,
+   "lon": 39.167914,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 06:30-00:30",
+    "phone": "+966122617047",
+    "website": "https://locations.starbucks.sa"
+   }
+  },
+  {
+   "id": "node/5302963636",
+   "lat": 21.52244,
+   "lon": 39.161617,
+   "kind": "amenity/cafe",
+   "name": "Turkish Delight",
+   "tags": {
+    "name": "Turkish Delight",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2891575503",
+   "lat": 21.519386,
+   "lon": 39.164837,
+   "kind": "amenity/restaurant",
+   "name": "Uptown 966",
+   "tags": {
+    "name": "Uptown 966",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2666698416",
+   "lat": 21.520264,
+   "lon": 39.164118,
+   "kind": "tourism/hotel",
+   "name": "Wed Plaza Hotel Apartments",
+   "tags": {
+    "name": "Wed Plaza Hotel Apartments",
+    "tourism": "hotel",
+    "website": "https://wed-plaza-hotel-jeddah.hotelmix.co.uk/"
+   }
+  },
+  {
+   "id": "node/4247755890",
+   "lat": 21.518403,
+   "lon": 39.160518,
+   "kind": "amenity/school",
+   "name": "Zahrat Al Sahraa Intl. School",
+   "tags": {
+    "name": "Zahrat Al Sahraa Intl. School",
+    "amenity": "school",
+    "addr:street": "Al Mansurah",
+    "addr:postcode": "23212",
+    "opening_hours": "Su-Th 07:00-14:00",
+    "phone": "0126671199",
+    "website": "zsi.sch.sa"
+   }
+  },
+  {
+   "id": "node/4644381060",
+   "lat": 21.522045,
+   "lon": 39.163976,
+   "kind": "amenity/restaurant",
+   "name": "إل فيلاجيو",
+   "tags": {
+    "name": "إل فيلاجيو",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381058",
+   "lat": 21.5207,
+   "lon": 39.158289,
+   "kind": "amenity/car_rental",
+   "name": "الأسطول الحديث",
+   "tags": {
+    "name": "الأسطول الحديث",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/1497744317",
+   "lat": 21.523146,
+   "lon": 39.164718,
+   "kind": "amenity/bank",
+   "name": "البنك الأهلي السعودي",
+   "tags": {
+    "name": "البنك الأهلي السعودي",
+    "amenity": "bank",
+    "addr:street": "Falasteen Street"
+   }
+  },
+  {
+   "id": "way/113824405",
+   "lat": 21.521131,
+   "lon": 39.15745,
+   "kind": "amenity/parking",
+   "name": "الجمجوم",
+   "tags": {
+    "name": "الجمجوم",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/12360577698",
+   "lat": 21.526225,
+   "lon": 39.170969,
+   "kind": "amenity/fuel",
+   "name": "الدريس",
+   "tags": {
+    "name": "الدريس",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/4644381059",
+   "lat": 21.520659,
+   "lon": 39.158228,
+   "kind": "tourism/hotel",
+   "name": "الرحابة المميزة",
+   "tags": {
+    "name": "الرحابة المميزة",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4644381081",
+   "lat": 21.520766,
+   "lon": 39.158487,
+   "kind": "amenity/restaurant",
+   "name": "السرايا",
+   "tags": {
+    "name": "السرايا",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13809596918",
+   "lat": 21.525636,
+   "lon": 39.169565,
+   "kind": "amenity/pharmacy",
+   "name": "الصيدلية المتحدة",
+   "tags": {
+    "name": "الصيدلية المتحدة",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/158366044",
+   "lat": 21.525839,
+   "lon": 39.16447,
+   "kind": "office/diplomatic",
+   "name": "القنصلية الأمريكية",
+   "tags": {
+    "name": "القنصلية الأمريكية",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "way/1265759095",
+   "lat": 21.523405,
+   "lon": 39.165371,
+   "kind": "amenity/bank",
+   "name": "بنك الرياض",
+   "tags": {
+    "name": "بنك الرياض",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4644381075",
+   "lat": 21.521562,
+   "lon": 39.160359,
+   "kind": "amenity/restaurant",
+   "name": "بنينوس",
+   "tags": {
+    "name": "بنينوس",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381074",
+   "lat": 21.52171,
+   "lon": 39.160776,
+   "kind": "shop/sports",
+   "name": "بيت الرياضة الفالح",
+   "tags": {
+    "name": "بيت الرياضة الفالح",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/5721801136",
+   "lat": 21.520224,
+   "lon": 39.159248,
+   "kind": "tourism/hotel",
+   "name": "جدة بلو بلس",
+   "tags": {
+    "name": "جدة بلو بلس",
+    "tourism": "hotel",
+    "addr:city": "جدة"
+   }
+  },
+  {
+   "id": "node/4644381053",
+   "lat": 21.519904,
+   "lon": 39.156457,
+   "kind": "shop/sports",
+   "name": "جولدز جيم - قسم السيدات",
+   "tags": {
+    "name": "جولدز جيم - قسم السيدات",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "way/166318021",
+   "lat": 21.536432,
+   "lon": 39.158973,
+   "kind": "leisure/garden",
+   "name": "حديقة البيئة والتنمية المستدامة",
+   "tags": {
+    "name": "حديقة البيئة والتنمية المستدامة",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/4644381054",
+   "lat": 21.519945,
+   "lon": 39.156561,
+   "kind": "amenity/fast_food",
+   "name": "دانكن دونتس",
+   "tags": {
+    "name": "دانكن دونتس",
+    "amenity": "fast_food",
+    "opening_hours": "24/7",
+    "phone": "+9668001288999",
+    "website": "http://www.dunkindonuts.sa"
+   }
+  },
+  {
+   "id": "node/8849112197",
+   "lat": 21.525872,
+   "lon": 39.170134,
+   "kind": "amenity/fast_food",
+   "name": "دانكن دونتس",
+   "tags": {
+    "name": "دانكن دونتس",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 06:00-24:00",
+    "phone": "+9668001288999"
+   }
+  },
+  {
+   "id": "node/11698593931",
+   "lat": 21.538231,
+   "lon": 39.164483,
+   "kind": "amenity/cafe",
+   "name": "رونه للقهوة المختصة | الحمراء",
+   "tags": {
+    "name": "رونه للقهوة المختصة | الحمراء",
+    "amenity": "cafe",
+    "addr:postcode": "21412",
+    "opening_hours": "24/7",
+    "phone": "0534720755",
+    "website": "https://www.rawnahstore.com"
+   }
+  },
+  {
+   "id": "node/4644381066",
+   "lat": 21.52245,
+   "lon": 39.163204,
+   "kind": "amenity/restaurant",
+   "name": "زودياك كويزين",
+   "tags": {
+    "name": "زودياك كويزين",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381078",
+   "lat": 21.521273,
+   "lon": 39.1597,
+   "kind": "amenity/restaurant",
+   "name": "سي لافي",
+   "tags": {
+    "name": "سي لافي",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4346237590",
+   "lat": 21.523175,
+   "lon": 39.167376,
+   "kind": "shop/mobile_phone",
+   "name": "شركة الاتصالات السعودية",
+   "tags": {
+    "name": "شركة الاتصالات السعودية",
+    "shop": "mobile_phone",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/5302951547",
+   "lat": 21.522499,
+   "lon": 39.16183,
+   "kind": "shop/chocolate",
+   "name": "شوكولاين",
+   "tags": {
+    "name": "شوكولاين",
+    "shop": "chocolate",
+    "website": "https://chocoline.com/"
+   }
+  },
+  {
+   "id": "node/4644381083",
+   "lat": 21.520924,
+   "lon": 39.163803,
+   "kind": "amenity/restaurant",
+   "name": "صيد النورس",
+   "tags": {
+    "name": "صيد النورس",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381079",
+   "lat": 21.521378,
+   "lon": 39.15992,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية الأسرة",
+   "tags": {
+    "name": "صيدلية الأسرة",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/8957928313",
+   "lat": 21.537421,
+   "lon": 39.163559,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية النهدي",
+   "tags": {
+    "name": "صيدلية النهدي",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 07:00-03:00",
+    "phone": "+966920024673",
+    "website": "https://www.nahdionline.com/ar/"
+   }
+  },
+  {
+   "id": "node/8960887102",
+   "lat": 21.521805,
+   "lon": 39.168781,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية النهدي",
+   "tags": {
+    "name": "صيدلية النهدي",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 07:00-03:00"
+   }
+  },
+  {
+   "id": "node/8960947238",
+   "lat": 21.521064,
+   "lon": 39.164604,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية النهدي",
+   "tags": {
+    "name": "صيدلية النهدي",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 07:00-03:00",
+    "phone": "+966920024673",
+    "website": "https://www.nahdionline.com/ar/"
+   }
+  },
+  {
+   "id": "node/4644381057",
+   "lat": 21.520598,
+   "lon": 39.158065,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية عمار",
+   "tags": {
+    "name": "صيدلية عمار",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/11093035300",
+   "lat": 21.529802,
+   "lon": 39.172251,
+   "kind": "office/government",
+   "name": "فرع الموارد البشرية والتنمية الاجتماعية",
+   "tags": {
+    "name": "فرع الموارد البشرية والتنمية الاجتماعية",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/1265759123",
+   "lat": 21.520513,
+   "lon": 39.164557,
+   "kind": "tourism/hotel",
+   "name": "فندق اليت الاندلس",
+   "tags": {
+    "name": "فندق اليت الاندلس",
+    "tourism": "hotel",
+    "addr:street": "المنصورة",
+    "addr:city": "jedda",
+    "phone": "+966126076060",
+    "website": "https://elt.sa/"
+   }
+  },
+  {
+   "id": "node/4699121000",
+   "lat": 21.529207,
+   "lon": 39.169136,
+   "kind": "office/diplomatic",
+   "name": "قنصلية اليابان في جدة",
+   "tags": {
+    "name": "قنصلية اليابان في جدة",
+    "office": "diplomatic",
+    "opening_hours": "Su-Th 08:30-17:15",
+    "phone": "0126670676",
+    "website": "https://www.jeddah.ksa.emb-japan.go.jp/"
+   }
+  },
+  {
+   "id": "node/4644381069",
+   "lat": 21.522238,
+   "lon": 39.162308,
+   "kind": "amenity/restaurant",
+   "name": "كابوريا",
+   "tags": {
+    "name": "كابوريا",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5303343405",
+   "lat": 21.522397,
+   "lon": 39.161511,
+   "kind": "amenity/restaurant",
+   "name": "كبابجي الازهر فرحات",
+   "tags": {
+    "name": "كبابجي الازهر فرحات",
+    "amenity": "restaurant",
+    "addr:street": "شارع فلسطين",
+    "addr:city": "جده",
+    "opening_hours": "من 4 الى 2"
+   }
+  },
+  {
+   "id": "way/113818902",
+   "lat": 21.521441,
+   "lon": 39.156436,
+   "kind": "shop/mall",
+   "name": "مركز الجمجوم التجاري",
+   "tags": {
+    "name": "مركز الجمجوم التجاري",
+    "shop": "mall",
+    "addr:street": "Falasteen Street"
+   }
+  },
+  {
+   "id": "node/4644381067",
+   "lat": 21.522028,
+   "lon": 39.16297,
+   "kind": "amenity/marketplace",
+   "name": "مركز فلسطين التجاري",
+   "tags": {
+    "name": "مركز فلسطين التجاري",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/11870738029",
+   "lat": 21.538289,
+   "lon": 39.166838,
+   "kind": "amenity/hospital",
+   "name": "مستشفى الحمراء-طوارئ",
+   "tags": {
+    "name": "مستشفى الحمراء-طوارئ",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/4644381076",
+   "lat": 21.521527,
+   "lon": 39.16028,
+   "kind": "amenity/restaurant",
+   "name": "مطعم أرز لبنان",
+   "tags": {
+    "name": "مطعم أرز لبنان",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381070",
+   "lat": 21.521879,
+   "lon": 39.162431,
+   "kind": "amenity/restaurant",
+   "name": "مطعم تلة العرائس - تشاملجا",
+   "tags": {
+    "name": "مطعم تلة العرائس - تشاملجا",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381082",
+   "lat": 21.521506,
+   "lon": 39.163778,
+   "kind": "amenity/restaurant",
+   "name": "مطعم مرحبا الباكستاني - جدة",
+   "tags": {
+    "name": "مطعم مرحبا الباكستاني - جدة",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4644381071",
+   "lat": 21.521361,
+   "lon": 39.162484,
+   "kind": "amenity/driving_school",
+   "name": "معهد شركة دلة للتدريب",
+   "tags": {
+    "name": "معهد شركة دلة للتدريب",
+    "amenity": "driving_school"
+   }
+  },
+  {
+   "id": "node/4644381077",
+   "lat": 21.521555,
+   "lon": 39.16032,
+   "kind": "office/insurance",
+   "name": "مكان فرع شركة التامين المتحده",
+   "tags": {
+    "name": "مكان فرع شركة التامين المتحده",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/4346237197",
+   "lat": 21.522991,
+   "lon": 39.167525,
+   "kind": "shop/mobile_phone",
+   "name": "موبايلي",
+   "tags": {
+    "name": "موبايلي",
+    "shop": "mobile_phone",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/5165438539",
+   "lat": 21.526418,
+   "lon": 39.16191,
+   "kind": "amenity/fuel",
+   "name": "نفط",
+   "tags": {
+    "name": "نفط",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/11093035299",
+   "lat": 21.52658,
+   "lon": 39.16761,
+   "kind": "office/government",
+   "name": "وزارة الاتصالات وتقنية المعلومات | مكتب الوزير",
+   "tags": {
+    "name": "وزارة الاتصالات وتقنية المعلومات | مكتب الوزير",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11093035296",
+   "lat": 21.527624,
+   "lon": 39.166355,
+   "kind": "office/government",
+   "name": "وزارة التجارة | مكتب الوزير",
+   "tags": {
+    "name": "وزارة التجارة | مكتب الوزير",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11093035297",
+   "lat": 21.527003,
+   "lon": 39.16605,
+   "kind": "office/government",
+   "name": "وزارة الحج والعمرة - مكتب الوزير",
+   "tags": {
+    "name": "وزارة الحج والعمرة - مكتب الوزير",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11093035298",
+   "lat": 21.527683,
+   "lon": 39.166901,
+   "kind": "office/government",
+   "name": "وزارة الشؤون الإسلامية | مكتب الوزير",
+   "tags": {
+    "name": "وزارة الشؤون الإسلامية | مكتب الوزير",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4644381068",
+   "lat": 21.521705,
+   "lon": 39.162789,
+   "kind": "amenity/cafe",
+   "name": "وندرلست كافيه",
+   "tags": {
+    "name": "وندرلست كافيه",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4644381080",
+   "lat": 21.520892,
+   "lon": 39.158758,
+   "kind": "shop/clothes",
+   "name": "يحى البشري",
+   "tags": {
+    "name": "يحى البشري",
+    "shop": "clothes"
+   }
+  }
+ ]
+}

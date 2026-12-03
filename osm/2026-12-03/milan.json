@@ -1,0 +1,4370 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "milan",
+ "point": {
+  "lat": 45.46694,
+  "lon": 9.19
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:13:34.633Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:12:02Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/5798824015",
+   "lat": 45.457274,
+   "lon": 9.193623,
+   "kind": "amenity/restaurant",
+   "name": "‘O Macarò",
+   "tags": {
+    "name": "‘O Macarò",
+    "amenity": "restaurant",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "60",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1678582972",
+   "lat": 45.464883,
+   "lon": 9.193091,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "addr:street": "Corso Vittorio Emanuele Secondo",
+    "addr:housenumber": "1n02",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3308385082",
+   "lat": 45.475787,
+   "lon": 9.195147,
+   "kind": "shop/hairdresser",
+   "name": "10 Hair Stylist",
+   "tags": {
+    "name": "10 Hair Stylist",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11197729368",
+   "lat": 45.468544,
+   "lon": 9.197755,
+   "kind": "amenity/restaurant",
+   "name": "10_11",
+   "tags": {
+    "name": "10_11",
+    "amenity": "restaurant",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "11",
+    "addr:postcode": "20121",
+    "website": "https://www.lungarnocollection.com/it/10-11-ristorante/"
+   }
+  },
+  {
+   "id": "node/5789449171",
+   "lat": 45.468296,
+   "lon": 9.175682,
+   "kind": "amenity/cafe",
+   "name": "12oz",
+   "tags": {
+    "name": "12oz",
+    "amenity": "cafe",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "16",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Su 06:00-20:00",
+    "website": "https://www.12ozcj.com/store-locator/"
+   }
+  },
+  {
+   "id": "node/4170003690",
+   "lat": 45.463603,
+   "lon": 9.189122,
+   "kind": "amenity/cafe",
+   "name": "12oz Cofee Joint",
+   "tags": {
+    "name": "12oz Cofee Joint",
+    "amenity": "cafe",
+    "addr:street": "Via Dogana",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Th 07:30-22:30; Fr-Su,PH 07:30-23:00",
+    "contact:phone": "+39 02 49635212",
+    "contact:website": "https://www.12ozcj.com/"
+   }
+  },
+  {
+   "id": "node/2340989640",
+   "lat": 45.475449,
+   "lon": 9.189289,
+   "kind": "amenity/restaurant",
+   "name": "13 Giugno di Brera",
+   "tags": {
+    "name": "13 Giugno di Brera",
+    "amenity": "restaurant",
+    "addr:street": "Via San Fermo",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 29003300",
+    "website": "http://www.13giugnobrera.it/sito/"
+   }
+  },
+  {
+   "id": "node/1855676929",
+   "lat": 45.469262,
+   "lon": 9.194137,
+   "kind": "office/estate_agent",
+   "name": "18Montenapoleone",
+   "tags": {
+    "name": "18Montenapoleone",
+    "office": "estate_agent",
+    "addr:street": "Via Monte Napoleone",
+    "addr:housenumber": "18",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.18montenapoleone.it/"
+   }
+  },
+  {
+   "id": "node/1381690678",
+   "lat": 45.459695,
+   "lon": 9.182179,
+   "kind": "amenity/bar",
+   "name": "20 - Twenty",
+   "tags": {
+    "name": "20 - Twenty",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3023303438",
+   "lat": 45.468276,
+   "lon": 9.181569,
+   "kind": "leisure/fitness_centre",
+   "name": "20 Hours",
+   "tags": {
+    "name": "20 Hours",
+    "leisure": "fitness_centre",
+    "opening_hours": "Mo-Fr 07:00-22:00;Sa 10:00-20:00;Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/5033959328",
+   "lat": 45.462479,
+   "lon": 9.184307,
+   "kind": "leisure/fitness_centre",
+   "name": "20 Hours Club",
+   "tags": {
+    "name": "20 Hours Club",
+    "leisure": "fitness_centre",
+    "addr:street": "Via Zecca Vecchia",
+    "addr:housenumber": "6",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Th 07:00-22:00; Fr 07:00-21:00; Sa 10:00-20:00",
+    "phone": "+39 02 36735340"
+   }
+  },
+  {
+   "id": "node/13401648765",
+   "lat": 45.465148,
+   "lon": 9.175738,
+   "kind": "shop/art",
+   "name": "2010 L.E.",
+   "tags": {
+    "name": "2010 L.E.",
+    "shop": "art",
+    "addr:street": "Via Terraggio",
+    "addr:housenumber": "15",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "\"on appointment\""
+   }
+  },
+  {
+   "id": "node/8669591003",
+   "lat": 45.472244,
+   "lon": 9.192331,
+   "kind": "tourism/artwork",
+   "name": "4 sedili in pietra",
+   "tags": {
+    "name": "4 sedili in pietra",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10834352506",
+   "lat": 45.459703,
+   "lon": 9.179728,
+   "kind": "tourism/attraction",
+   "name": "5Vie Design districts",
+   "tags": {
+    "name": "5Vie Design districts",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/4305613403",
+   "lat": 45.47171,
+   "lon": 9.19428,
+   "kind": "shop/clothes",
+   "name": "7 For All Mankind",
+   "tags": {
+    "name": "7 For All Mankind",
+    "shop": "clothes",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "43",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Sa 10:30-19:00; Su 11:00-19:30",
+    "phone": "+39 02 49504361"
+   }
+  },
+  {
+   "id": "node/14246836667",
+   "lat": 45.464697,
+   "lon": 9.176522,
+   "kind": "amenity/fast_food",
+   "name": "95",
+   "tags": {
+    "name": "95",
+    "amenity": "fast_food",
+    "addr:street": "Via Sant'Agnese",
+    "addr:housenumber": "14",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Th 11:30-21:30; Fr 11:30-22:30; Sa 06:30-22:30; Su off",
+    "website": "https://ninetyfiveburgers.it/"
+   }
+  },
+  {
+   "id": "node/13236235674",
+   "lat": 45.465823,
+   "lon": 9.1956,
+   "kind": "amenity/restaurant",
+   "name": "A Santa Lucia",
+   "tags": {
+    "name": "A Santa Lucia",
+    "amenity": "restaurant",
+    "addr:street": "Via San Pietro all'Orto",
+    "addr:housenumber": "3",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.asantalucia.it/"
+   }
+  },
+  {
+   "id": "node/3025595219",
+   "lat": 45.460997,
+   "lon": 9.184818,
+   "kind": "shop/clothes",
+   "name": "A. Fugazzi",
+   "tags": {
+    "name": "A. Fugazzi",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13249620278",
+   "lat": 45.46984,
+   "lon": 9.184889,
+   "kind": "shop/clothes",
+   "name": "A.P.C.",
+   "tags": {
+    "name": "A.P.C.",
+    "shop": "clothes",
+    "addr:street": "Via Ponte Vetero",
+    "addr:housenumber": "13",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4170005991",
+   "lat": 45.462745,
+   "lon": 9.193169,
+   "kind": "amenity/restaurant",
+   "name": "a'Mare",
+   "tags": {
+    "name": "a'Mare",
+    "amenity": "restaurant",
+    "addr:street": "Via Santa Tecla",
+    "addr:housenumber": "3",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 36503024",
+    "website": "https://www.amarerestaurant.it/"
+   }
+  },
+  {
+   "id": "node/1855779345",
+   "lat": 45.465629,
+   "lon": 9.198356,
+   "kind": "amenity/restaurant",
+   "name": "A'Riccione Terrazza 12",
+   "tags": {
+    "name": "A'Riccione Terrazza 12",
+    "amenity": "restaurant",
+    "addr:street": "Via Durini",
+    "addr:housenumber": "28",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 323 9996512"
+   }
+  },
+  {
+   "id": "node/8867471423",
+   "lat": 45.461892,
+   "lon": 9.196841,
+   "kind": "office/company",
+   "name": "A2A",
+   "tags": {
+    "name": "A2A",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/14246836668",
+   "lat": 45.464817,
+   "lon": 9.176756,
+   "kind": "office/architect",
+   "name": "A2CStudio",
+   "tags": {
+    "name": "A2CStudio",
+    "office": "architect",
+    "addr:street": "Via Sant'Agnese",
+    "addr:housenumber": "12",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://a2cstudio.com/"
+   }
+  },
+  {
+   "id": "node/7214027733",
+   "lat": 45.466256,
+   "lon": 9.186327,
+   "kind": "amenity/restaurant",
+   "name": "About You",
+   "tags": {
+    "name": "About You",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2991348201",
+   "lat": 45.461598,
+   "lon": 9.18527,
+   "kind": "shop/anime",
+   "name": "ABYstyle",
+   "tags": {
+    "name": "ABYstyle",
+    "shop": "anime"
+   }
+  },
+  {
+   "id": "node/5789449158",
+   "lat": 45.468508,
+   "lon": 9.17557,
+   "kind": "amenity/cafe",
+   "name": "Acafè",
+   "tags": {
+    "name": "Acafè",
+    "amenity": "cafe",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "contact:phone": "+39028053860"
+   }
+  },
+  {
+   "id": "node/1726715807",
+   "lat": 45.469903,
+   "lon": 9.18787,
+   "kind": "shop/cosmetics",
+   "name": "Acca Kappa",
+   "tags": {
+    "name": "Acca Kappa",
+    "shop": "cosmetics",
+    "addr:street": "Via Brera",
+    "addr:housenumber": "5n05",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/9955761591",
+   "lat": 45.467712,
+   "lon": 9.175844,
+   "kind": "amenity/dentist",
+   "name": "Accademia dentale italiana",
+   "tags": {
+    "name": "Accademia dentale italiana",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "13",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+390247712988",
+    "website": "https://www.accadentita.org/"
+   }
+  },
+  {
+   "id": "node/2529966718",
+   "lat": 45.471942,
+   "lon": 9.18782,
+   "kind": "amenity/university",
+   "name": "Accademia di belle arti di Brera",
+   "tags": {
+    "name": "Accademia di belle arti di Brera",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/2569732544",
+   "lat": 45.461788,
+   "lon": 9.182393,
+   "kind": "amenity/school",
+   "name": "Accademia Teatro alla Scala",
+   "tags": {
+    "name": "Accademia Teatro alla Scala",
+    "amenity": "school",
+    "addr:street": "Via Santa Marta",
+    "addr:housenumber": "18",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "contact:website": "http://www.accademialascala.it"
+   }
+  },
+  {
+   "id": "node/3310014526",
+   "lat": 45.46557,
+   "lon": 9.197175,
+   "kind": "shop/fashion_accessories",
+   "name": "Accessorize",
+   "tags": {
+    "name": "Accessorize",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11755824792",
+   "lat": 45.461598,
+   "lon": 9.185031,
+   "kind": "shop/hairdresser",
+   "name": "Acconciature Maschili Schicchi",
+   "tags": {
+    "name": "Acconciature Maschili Schicchi",
+    "shop": "hairdresser",
+    "addr:street": "Via San Maurilio",
+    "addr:housenumber": "1n07",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1931890078",
+   "lat": 45.470363,
+   "lon": 9.185159,
+   "kind": "shop/clothes",
+   "name": "Acne Studios",
+   "tags": {
+    "name": "Acne Studios",
+    "shop": "clothes",
+    "addr:street": "Piazza del Carmine",
+    "addr:housenumber": "6",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3292516222",
+   "lat": 45.469141,
+   "lon": 9.19448,
+   "kind": "shop/chemist",
+   "name": "Acqua di Parma",
+   "tags": {
+    "name": "Acqua di Parma",
+    "shop": "chemist",
+    "addr:street": "Via Gesù",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.acquadiparma.com/it/stores/milano/"
+   }
+  },
+  {
+   "id": "node/13119101489",
+   "lat": 45.458451,
+   "lon": 9.185094,
+   "kind": "shop/laundry",
+   "name": "Acqua e Sapone",
+   "tags": {
+    "name": "Acqua e Sapone",
+    "shop": "laundry",
+    "addr:street": "Via Disciplini",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "way/14350306",
+   "lat": 45.473988,
+   "lon": 9.180735,
+   "kind": "tourism/aquarium",
+   "name": "Acquario Civico",
+   "tags": {
+    "name": "Acquario Civico",
+    "tourism": "aquarium",
+    "addr:street": "Viale Gerolamo Gadio",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Tu-Su 10:00-17:30; Mo off; Jan 01 off; May 01 off; Dec 25 off",
+    "phone": "+39 02 88465750",
+    "website": "https://www.acquariodimilano.it/"
+   }
+  },
+  {
+   "id": "node/10219401209",
+   "lat": 45.47604,
+   "lon": 9.184045,
+   "kind": "shop/beauty",
+   "name": "Acquarosa",
+   "tags": {
+    "name": "Acquarosa",
+    "shop": "beauty",
+    "opening_hours": "Tu-Fr 10:00-20:00; Sa,Su 10:00-19:30"
+   }
+  },
+  {
+   "id": "node/13204948948",
+   "lat": 45.468607,
+   "lon": 9.195998,
+   "kind": "shop/shoes",
+   "name": "Acquazzurra",
+   "tags": {
+    "name": "Acquazzurra",
+    "shop": "shoes",
+    "addr:street": "Via Sant'Andrea",
+    "addr:housenumber": "7",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/10896490513",
+   "lat": 45.457303,
+   "lon": 9.190675,
+   "kind": "shop/antiques",
+   "name": "Acquisto",
+   "tags": {
+    "name": "Acquisto",
+    "shop": "antiques",
+    "addr:street": "Via Santa Sofia",
+    "addr:housenumber": "18",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39335419129"
+   }
+  },
+  {
+   "id": "node/1901845038",
+   "lat": 45.46553,
+   "lon": 9.176115,
+   "kind": "amenity/cafe",
+   "name": "Actors' Studio Cafe",
+   "tags": {
+    "name": "Actors' Studio Cafe",
+    "amenity": "cafe",
+    "addr:street": "Via Terraggio",
+    "addr:housenumber": "11",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Th 09:00-00:00; Fr 09:00-01:00; Sa 21:00-02:00; Su off",
+    "phone": "+390236586357",
+    "website": "https://it-it.facebook.com/actorstudiocafe/"
+   }
+  },
+  {
+   "id": "node/7235042668",
+   "lat": 45.461466,
+   "lon": 9.189178,
+   "kind": "shop/hearing_aids",
+   "name": "Acustica",
+   "tags": {
+    "name": "Acustica",
+    "shop": "hearing_aids"
+   }
+  },
+  {
+   "id": "node/4170002489",
+   "lat": 45.462598,
+   "lon": 9.192711,
+   "kind": "shop/hearing_aids",
+   "name": "Acustica Bonanomi",
+   "tags": {
+    "name": "Acustica Bonanomi",
+    "shop": "hearing_aids",
+    "addr:street": "Largo Ildefonso Schuster",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11990932617",
+   "lat": 45.459207,
+   "lon": 9.19001,
+   "kind": "amenity/studio",
+   "name": "Ad Produzioni",
+   "tags": {
+    "name": "Ad Produzioni",
+    "amenity": "studio",
+    "addr:street": "Via Rugabella",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+39 02 40706791",
+    "contact:website": "https://www.adproduzioni.com/"
+   }
+  },
+  {
+   "id": "node/11189034729",
+   "lat": 45.459208,
+   "lon": 9.190022,
+   "kind": "office/advertising_agency",
+   "name": "Ad Web Agency",
+   "tags": {
+    "name": "Ad Web Agency",
+    "office": "advertising_agency",
+    "addr:street": "via Rugabella",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+39 02 21100085",
+    "contact:website": "https://www.adwebagency.it/"
+   }
+  },
+  {
+   "id": "node/10690748551",
+   "lat": 45.477098,
+   "lon": 9.192115,
+   "kind": "shop/optician",
+   "name": "Ad'ottica",
+   "tags": {
+    "name": "Ad'ottica",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/4170002689",
+   "lat": 45.463336,
+   "lon": 9.189025,
+   "kind": "shop/jewelry",
+   "name": "Adamas",
+   "tags": {
+    "name": "Adamas",
+    "shop": "jewelry",
+    "addr:street": "Via Dogana",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13096671111",
+   "lat": 45.463026,
+   "lon": 9.187743,
+   "kind": "shop/jewelry",
+   "name": "Adamas Gioielli",
+   "tags": {
+    "name": "Adamas Gioielli",
+    "shop": "jewelry",
+    "addr:street": "Via Speronari",
+    "addr:housenumber": "7n02",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://adamas-gioielli.myshopify.com/"
+   }
+  },
+  {
+   "id": "node/3910270281",
+   "lat": 45.465056,
+   "lon": 9.181729,
+   "kind": "shop/clothes",
+   "name": "Ader",
+   "tags": {
+    "name": "Ader",
+    "shop": "clothes",
+    "addr:street": "Via Santa Maria alla Porta",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 72011461"
+   }
+  },
+  {
+   "id": "node/2353588535",
+   "lat": 45.465449,
+   "lon": 9.1959,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Corso Vittorio Emanuele Secondo",
+    "addr:housenumber": "24",
+    "addr:postcode": "20122"
+   }
+  },
+  {
+   "id": "node/3001346146",
+   "lat": 45.465475,
+   "lon": 9.19783,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/7246308301",
+   "lat": 45.466822,
+   "lon": 9.176012,
+   "kind": "office/company",
+   "name": "adm",
+   "tags": {
+    "name": "adm",
+    "office": "company",
+    "addr:street": "Via Giosuè Carducci",
+    "addr:housenumber": "8",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+390293572115"
+   }
+  },
+  {
+   "id": "node/10559883589",
+   "lat": 45.474773,
+   "lon": 9.183575,
+   "kind": "shop/cosmetics",
+   "name": "Adore Cosmetics",
+   "tags": {
+    "name": "Adore Cosmetics",
+    "shop": "cosmetics",
+    "addr:street": "Corso Giuseppe Garibaldi",
+    "addr:housenumber": "42"
+   }
+  },
+  {
+   "id": "node/2838374425",
+   "lat": 45.470042,
+   "lon": 9.185074,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Piazza del Carmine",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3163126545",
+   "lat": 45.465744,
+   "lon": 9.180589,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "website": "https://www.aesop.com/it/"
+   }
+  },
+  {
+   "id": "node/4457568261",
+   "lat": 45.473362,
+   "lon": 9.183073,
+   "kind": "shop/pawnbroker",
+   "name": "Affide",
+   "tags": {
+    "name": "Affide",
+    "shop": "pawnbroker",
+    "addr:street": "Largo Paolo Grassi",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/6087470963",
+   "lat": 45.464106,
+   "lon": 9.198735,
+   "kind": "shop/jewelry",
+   "name": "Agapanthus",
+   "tags": {
+    "name": "Agapanthus",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2391329524",
+   "lat": 45.467609,
+   "lon": 9.194232,
+   "kind": "shop/clothes",
+   "name": "Agent Provocateur",
+   "tags": {
+    "name": "Agent Provocateur",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4741106545",
+   "lat": 45.467151,
+   "lon": 9.20247,
+   "kind": "office/government",
+   "name": "Agenzia del Demanio",
+   "tags": {
+    "name": "Agenzia del Demanio",
+    "office": "government",
+    "addr:street": "Corso Monforte",
+    "addr:housenumber": "32",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo, We, Fr 08:30-12:30",
+    "phone": "+39 02 7626181",
+    "website": "https://www.agenziademanio.it/opencms/it/agenzia/strutturaorganizzativa/direzioniterritoriali/lombardia/"
+   }
+  },
+  {
+   "id": "node/4184996214",
+   "lat": 45.475589,
+   "lon": 9.196826,
+   "kind": "office/government",
+   "name": "Agenzia delle Entrate - Direzione Regionale Lombardia",
+   "tags": {
+    "name": "Agenzia delle Entrate - Direzione Regionale Lombardia",
+    "office": "government",
+    "addr:street": "Via Daniele Manin",
+    "addr:housenumber": "25",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11783272297",
+   "lat": 45.463287,
+   "lon": 9.1843,
+   "kind": "office/government",
+   "name": "Agenzia delle Entrate Riscossione",
+   "tags": {
+    "name": "Agenzia delle Entrate Riscossione",
+    "office": "government",
+    "addr:street": "Via del Bollo",
+    "addr:housenumber": "4",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:15-13:45",
+    "website": "https://www.agenziaentrateriscossione.gov.it/"
+   }
+  },
+  {
+   "id": "node/1364451073",
+   "lat": 45.468091,
+   "lon": 9.177131,
+   "kind": "tourism/artwork",
+   "name": "Ago, filo e nodo",
+   "tags": {
+    "name": "Ago, filo e nodo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1364451091",
+   "lat": 45.46807,
+   "lon": 9.176603,
+   "kind": "tourism/artwork",
+   "name": "Ago, filo e nodo",
+   "tags": {
+    "name": "Ago, filo e nodo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4971708333",
+   "lat": 45.460437,
+   "lon": 9.184038,
+   "kind": "shop/beauty",
+   "name": "Agorà",
+   "tags": {
+    "name": "Agorà",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/9546779858",
+   "lat": 45.465229,
+   "lon": 9.193271,
+   "kind": "tourism/hotel",
+   "name": "AHD Rooms",
+   "tags": {
+    "name": "AHD Rooms",
+    "tourism": "hotel",
+    "addr:street": "Via Agnello",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 84258511",
+    "website": "https://www.aparthotelduomo.com/ahd-rooms/"
+   }
+  },
+  {
+   "id": "node/13740184601",
+   "lat": 45.462114,
+   "lon": 9.194406,
+   "kind": "amenity/cafe",
+   "name": "Ai confini del gusto",
+   "tags": {
+    "name": "Ai confini del gusto",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4537487029",
+   "lat": 45.465756,
+   "lon": 9.176459,
+   "kind": "amenity/pub",
+   "name": "Ai Tre Morsi",
+   "tags": {
+    "name": "Ai Tre Morsi",
+    "amenity": "pub",
+    "addr:street": "Via Terraggio",
+    "addr:housenumber": "1",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+3902804758"
+   }
+  },
+  {
+   "id": "node/4381967524",
+   "lat": 45.465549,
+   "lon": 9.188772,
+   "kind": "shop/leather",
+   "name": "Aigner",
+   "tags": {
+    "name": "Aigner",
+    "shop": "leather",
+    "addr:street": "Via Tommaso Grossi",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/9023597741",
+   "lat": 45.460496,
+   "lon": 9.182084,
+   "kind": "amenity/ice_cream",
+   "name": "Aivoglia",
+   "tags": {
+    "name": "Aivoglia",
+    "amenity": "ice_cream",
+    "website": "https://aivoglia.it/"
+   }
+  },
+  {
+   "id": "node/13198132409",
+   "lat": 45.470418,
+   "lon": 9.196466,
+   "kind": "shop/clothes",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "clothes",
+    "addr:street": "Via della Spiga",
+    "addr:housenumber": "21",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13197183918",
+   "lat": 45.462155,
+   "lon": 9.187273,
+   "kind": "amenity/restaurant",
+   "name": "Al Cantinone",
+   "tags": {
+    "name": "Al Cantinone",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13200123702",
+   "lat": 45.462155,
+   "lon": 9.187273,
+   "kind": "amenity/restaurant",
+   "name": "Al Cantinone",
+   "tags": {
+    "name": "Al Cantinone",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4279360799",
+   "lat": 45.466026,
+   "lon": 9.191657,
+   "kind": "amenity/restaurant",
+   "name": "Al Cantinone",
+   "tags": {
+    "name": "Al Cantinone",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14409896191",
+   "lat": 45.464332,
+   "lon": 9.194467,
+   "kind": "amenity/restaurant",
+   "name": "Al Conte Ugolino",
+   "tags": {
+    "name": "Al Conte Ugolino",
+    "amenity": "restaurant",
+    "addr:street": "Via Cesare Beccaria",
+    "addr:housenumber": "6",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "website": "https://conteugolino.it/"
+   }
+  },
+  {
+   "id": "node/4550648256",
+   "lat": 45.467304,
+   "lon": 9.185903,
+   "kind": "amenity/restaurant",
+   "name": "Al Dente",
+   "tags": {
+    "name": "Al Dente",
+    "amenity": "restaurant",
+    "addr:street": "Via dei Bossi",
+    "addr:housenumber": "7",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:00-20:30; Sa 11:00-20:30; Su closed; PH closed",
+    "website": "https://www.aldentesemprepronti.com/"
+   }
+  },
+  {
+   "id": "node/2581588698",
+   "lat": 45.475552,
+   "lon": 9.183208,
+   "kind": "amenity/restaurant",
+   "name": "al Matarel",
+   "tags": {
+    "name": "al Matarel",
+    "amenity": "restaurant",
+    "addr:street": "Via Laura Solera Mantegazza",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/6314961485",
+   "lat": 45.463758,
+   "lon": 9.186363,
+   "kind": "amenity/restaurant",
+   "name": "Al Mercante",
+   "tags": {
+    "name": "Al Mercante",
+    "amenity": "restaurant",
+    "addr:street": "Via Cesare Cantù",
+    "addr:housenumber": "7n07",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2016327997",
+   "lat": 45.457453,
+   "lon": 9.189293,
+   "kind": "amenity/restaurant",
+   "name": "Al Mercato",
+   "tags": {
+    "name": "Al Mercato",
+    "amenity": "restaurant",
+    "addr:street": "Via Sant'Eufemia",
+    "addr:housenumber": "16",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+390287237167",
+    "website": "https://www.al-mercato.it"
+   }
+  },
+  {
+   "id": "node/9603441926",
+   "lat": 45.469612,
+   "lon": 9.200184,
+   "kind": "amenity/restaurant",
+   "name": "Al Mercato Steaks Burgers Corso Venezia",
+   "tags": {
+    "name": "Al Mercato Steaks Burgers Corso Venezia",
+    "amenity": "restaurant",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "18",
+    "addr:postcode": "20122"
+   }
+  },
+  {
+   "id": "node/4971709245",
+   "lat": 45.459582,
+   "lon": 9.188512,
+   "kind": "leisure/fitness_centre",
+   "name": "Alaia Missori",
+   "tags": {
+    "name": "Alaia Missori",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/5033959580",
+   "lat": 45.462846,
+   "lon": 9.183007,
+   "kind": "shop/art",
+   "name": "Alberto Levi Gallery",
+   "tags": {
+    "name": "Alberto Levi Gallery",
+    "shop": "art",
+    "addr:street": "Via San Maurilio",
+    "addr:housenumber": "24",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 89011553",
+    "website": "https://www.albertolevi.com/"
+   }
+  },
+  {
+   "id": "node/13947281759",
+   "lat": 45.45971,
+   "lon": 9.188214,
+   "kind": "shop/pastry",
+   "name": "Alberto Magrì",
+   "tags": {
+    "name": "Alberto Magrì",
+    "shop": "pastry",
+    "addr:street": "Corso Italia",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/1499960367",
+   "lat": 45.461248,
+   "lon": 9.185279,
+   "kind": "shop/clothes",
+   "name": "Alcott",
+   "tags": {
+    "name": "Alcott",
+    "shop": "clothes",
+    "addr:street": "Via Torino",
+    "addr:housenumber": "47n02",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 841351",
+    "website": "https://www.alcott.eu/"
+   }
+  },
+  {
+   "id": "node/2401890308",
+   "lat": 45.464745,
+   "lon": 9.193383,
+   "kind": "shop/clothes",
+   "name": "Alcott",
+   "tags": {
+    "name": "Alcott",
+    "shop": "clothes",
+    "addr:street": "Galleria Pattari",
+    "addr:housenumber": "2",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "contact:phone": "+39 02 72095507"
+   }
+  },
+  {
+   "id": "node/3114899550",
+   "lat": 45.464002,
+   "lon": 9.195891,
+   "kind": "shop/hairdresser",
+   "name": "Aldo Coppola",
+   "tags": {
+    "name": "Aldo Coppola",
+    "shop": "hairdresser",
+    "addr:street": "Corso Europa",
+    "addr:housenumber": "7",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo 10:00-18:30; Tu-We 09:00-19:00; Th 09:00-19:30; Fr-Sa 09:00-19:00; Su 10:00-18:30",
+    "phone": "+390276280558"
+   }
+  },
+  {
+   "id": "node/13260945634",
+   "lat": 45.469285,
+   "lon": 9.192069,
+   "kind": "shop/houseware",
+   "name": "Alessi",
+   "tags": {
+    "name": "Alessi",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "node/3012733117",
+   "lat": 45.469505,
+   "lon": 9.197551,
+   "kind": "shop/clothes",
+   "name": "Alexander McQueen",
+   "tags": {
+    "name": "Alexander McQueen",
+    "shop": "clothes",
+    "addr:street": "Via Sant'Andrea",
+    "addr:housenumber": "21",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2391329525",
+   "lat": 45.467877,
+   "lon": 9.194942,
+   "kind": "shop/clothes",
+   "name": "Alexandre McQueen",
+   "tags": {
+    "name": "Alexandre McQueen",
+    "shop": "clothes",
+    "addr:street": "Via Pietro Verri",
+    "addr:housenumber": "8",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/6763575211",
+   "lat": 45.46217,
+   "lon": 9.188382,
+   "kind": "shop/hairdresser",
+   "name": "Alexin",
+   "tags": {
+    "name": "Alexin",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13119101498",
+   "lat": 45.457928,
+   "lon": 9.186354,
+   "kind": "shop/computer",
+   "name": "Alfa Sistemi",
+   "tags": {
+    "name": "Alfa Sistemi",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/2838407511",
+   "lat": 45.470391,
+   "lon": 9.184841,
+   "kind": "shop/shoes",
+   "name": "Alfonso Garlando",
+   "tags": {
+    "name": "Alfonso Garlando",
+    "shop": "shoes",
+    "addr:street": "Via Madonnina",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 874665",
+    "website": "https://www.alfonsogarlando.it/"
+   }
+  },
+  {
+   "id": "node/929808758",
+   "lat": 45.466583,
+   "lon": 9.189902,
+   "kind": "shop/gift",
+   "name": "Algani Souvenir",
+   "tags": {
+    "name": "Algani Souvenir",
+    "shop": "gift",
+    "addr:street": "Piazza della Scala",
+    "addr:housenumber": "1n01",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/10001534400",
+   "lat": 45.463928,
+   "lon": 9.187703,
+   "kind": "amenity/fast_food",
+   "name": "Alice",
+   "tags": {
+    "name": "Alice",
+    "amenity": "fast_food",
+    "addr:street": "Via Orefici",
+    "addr:housenumber": "1",
+    "addr:postcode": "20123",
+    "website": "https://www.alicepizza.it/store/alice-orefici/"
+   }
+  },
+  {
+   "id": "node/3023381376",
+   "lat": 45.460814,
+   "lon": 9.182993,
+   "kind": "amenity/fast_food",
+   "name": "Alice",
+   "tags": {
+    "name": "Alice",
+    "amenity": "fast_food",
+    "addr:street": "Via Torino",
+    "addr:housenumber": "62",
+    "addr:postcode": "20123",
+    "website": "https://www.alicepizza.it/store/alice-via-torino/"
+   }
+  },
+  {
+   "id": "node/3991744050",
+   "lat": 45.457597,
+   "lon": 9.193553,
+   "kind": "amenity/fast_food",
+   "name": "Alice",
+   "tags": {
+    "name": "Alice",
+    "amenity": "fast_food",
+    "addr:street": "Via Francesco Sforza",
+    "addr:housenumber": "49",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5271533768",
+   "lat": 45.470375,
+   "lon": 9.184607,
+   "kind": "shop/clothes",
+   "name": "Alice M. Cashmere",
+   "tags": {
+    "name": "Alice M. Cashmere",
+    "shop": "clothes",
+    "addr:street": "Via Ponte Vetero",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4824577210",
+   "lat": 45.475137,
+   "lon": 9.19069,
+   "kind": "shop/beauty",
+   "name": "Alice Nail Spa",
+   "tags": {
+    "name": "Alice Nail Spa",
+    "shop": "beauty",
+    "addr:street": "Via Montebello",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4250033632",
+   "lat": 45.471737,
+   "lon": 9.202066,
+   "kind": "shop/tiles",
+   "name": "Alimonti",
+   "tags": {
+    "name": "Alimonti",
+    "shop": "tiles",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "53",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+390276394431",
+    "website": "https://alimontimilano.eu/"
+   }
+  },
+  {
+   "id": "way/464871584",
+   "lat": 45.47586,
+   "lon": 9.186961,
+   "kind": "amenity/place_of_worship",
+   "name": "All Saints' Anglican Church",
+   "tags": {
+    "name": "All Saints' Anglican Church",
+    "amenity": "place_of_worship",
+    "website": "https://www.allsaints.it/"
+   }
+  },
+  {
+   "id": "node/11874497214",
+   "lat": 45.464186,
+   "lon": 9.187383,
+   "kind": "amenity/fast_food",
+   "name": "All'Antico Vinaio",
+   "tags": {
+    "name": "All'Antico Vinaio",
+    "amenity": "fast_food",
+    "addr:street": "Via Orefici",
+    "addr:housenumber": "5n03",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 42448984",
+    "website": "https://www.allanticovinaio.com/milano/"
+   }
+  },
+  {
+   "id": "node/8809593063",
+   "lat": 45.461342,
+   "lon": 9.186397,
+   "kind": "amenity/fast_food",
+   "name": "All'Antico Vinaio",
+   "tags": {
+    "name": "All'Antico Vinaio",
+    "amenity": "fast_food",
+    "addr:street": "Via Lupetta",
+    "addr:housenumber": "12",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 42448984",
+    "website": "https://www.allanticovinaio.com/milano/"
+   }
+  },
+  {
+   "id": "node/11415281939",
+   "lat": 45.45999,
+   "lon": 9.189101,
+   "kind": "shop/clothes",
+   "name": "All'Incendio",
+   "tags": {
+    "name": "All'Incendio",
+    "shop": "clothes",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "6",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 86451559",
+    "website": "https://www.incendiosrl.it/"
+   }
+  },
+  {
+   "id": "node/2447394512",
+   "lat": 45.460532,
+   "lon": 9.186407,
+   "kind": "amenity/restaurant",
+   "name": "Alla collina pistoiese",
+   "tags": {
+    "name": "Alla collina pistoiese",
+    "amenity": "restaurant",
+    "phone": "+39 02 86451085",
+    "website": "http://www.allacollinapistoiesi.it/"
+   }
+  },
+  {
+   "id": "node/3025539005",
+   "lat": 45.46008,
+   "lon": 9.180597,
+   "kind": "amenity/pharmacy",
+   "name": "Alleanza Farmaceutica",
+   "tags": {
+    "name": "Alleanza Farmaceutica",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Via Cesare Correnti",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3371089455",
+   "lat": 45.457031,
+   "lon": 9.187614,
+   "kind": "office/insurance",
+   "name": "Allianz",
+   "tags": {
+    "name": "Allianz",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/5491082115",
+   "lat": 45.458923,
+   "lon": 9.18943,
+   "kind": "amenity/bank",
+   "name": "Allianz Bank Finacial Advisor",
+   "tags": {
+    "name": "Allianz Bank Finacial Advisor",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4438658191",
+   "lat": 45.465566,
+   "lon": 9.197249,
+   "kind": "amenity/bank",
+   "name": "Allianz Bank PRIVATE",
+   "tags": {
+    "name": "Allianz Bank PRIVATE",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1627126632",
+   "lat": 45.463765,
+   "lon": 9.197308,
+   "kind": "amenity/bank",
+   "name": "Allianz Global Investors Europe GmbH",
+   "tags": {
+    "name": "Allianz Global Investors Europe GmbH",
+    "amenity": "bank",
+    "addr:street": "Via Durini",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13204867787",
+   "lat": 45.468166,
+   "lon": 9.196138,
+   "kind": "shop/shoes",
+   "name": "Almini Boutique",
+   "tags": {
+    "name": "Almini Boutique",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/12920213296",
+   "lat": 45.464235,
+   "lon": 9.178448,
+   "kind": "amenity/university",
+   "name": "Alta Scuola di Psicologia \"Agostino Gemelli\"",
+   "tags": {
+    "name": "Alta Scuola di Psicologia \"Agostino Gemelli\"",
+    "amenity": "university",
+    "addr:street": "Via Nirone",
+    "addr:housenumber": "15",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://asag.unicatt.it/"
+   }
+  },
+  {
+   "id": "node/11710590697",
+   "lat": 45.458406,
+   "lon": 9.180908,
+   "kind": "shop/clothes",
+   "name": "Altalana Milano",
+   "tags": {
+    "name": "Altalana Milano",
+    "shop": "clothes",
+    "addr:street": "Corso di Porta Ticinese",
+    "addr:housenumber": "24",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://www.altalanastore.com/"
+   }
+  },
+  {
+   "id": "node/11494848566",
+   "lat": 45.470195,
+   "lon": 9.194291,
+   "kind": "tourism/gallery",
+   "name": "Altomani & sons",
+   "tags": {
+    "name": "Altomani & sons",
+    "tourism": "gallery",
+    "addr:street": "Via Borgospesso",
+    "addr:housenumber": "14",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://altomani.com/"
+   }
+  },
+  {
+   "id": "node/2391329526",
+   "lat": 45.467182,
+   "lon": 9.193803,
+   "kind": "shop/bag",
+   "name": "Alviro Martini prima classe",
+   "tags": {
+    "name": "Alviro Martini prima classe",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/13204273503",
+   "lat": 45.469249,
+   "lon": 9.185446,
+   "kind": "shop/clothes",
+   "name": "Alysi",
+   "tags": {
+    "name": "Alysi",
+    "shop": "clothes",
+    "addr:street": "Via Ponte Vetero",
+    "addr:housenumber": "6",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://alysi.com/"
+   }
+  },
+  {
+   "id": "node/10678361106",
+   "lat": 45.462961,
+   "lon": 9.187124,
+   "kind": "shop/jewelry",
+   "name": "Amabile",
+   "tags": {
+    "name": "Amabile",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4315738354",
+   "lat": 45.468498,
+   "lon": 9.177547,
+   "kind": "amenity/pharmacy",
+   "name": "Amazon Parafarmacia & Beauty",
+   "tags": {
+    "name": "Amazon Parafarmacia & Beauty",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "4",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13009716701",
+   "lat": 45.46422,
+   "lon": 9.188413,
+   "kind": "amenity/restaurant",
+   "name": "Ambrosiana",
+   "tags": {
+    "name": "Ambrosiana",
+    "amenity": "restaurant",
+    "addr:street": "Piazza del Duomo"
+   }
+  },
+  {
+   "id": "node/9888148658",
+   "lat": 45.462894,
+   "lon": 9.192562,
+   "kind": "amenity/arts_centre",
+   "name": "Ambrosianeum",
+   "tags": {
+    "name": "Ambrosianeum",
+    "amenity": "arts_centre",
+    "addr:street": "Via delle Ore",
+    "addr:housenumber": "3",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+390286464053",
+    "website": "https://ambrosianeum.org/"
+   }
+  },
+  {
+   "id": "node/11783272296",
+   "lat": 45.463325,
+   "lon": 9.18407,
+   "kind": "shop/pawnbroker",
+   "name": "Ambrosiano",
+   "tags": {
+    "name": "Ambrosiano",
+    "shop": "pawnbroker",
+    "addr:street": "Via del Bollo",
+    "addr:housenumber": "7",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-17:00, Sa 09:00-13:00",
+    "phone": "+39 02 49519260",
+    "website": "https://www.ambrosianomilano.it/"
+   }
+  },
+  {
+   "id": "node/9297049315",
+   "lat": 45.463343,
+   "lon": 9.184065,
+   "kind": "shop/gold_buyer",
+   "name": "Ambrosiano",
+   "tags": {
+    "name": "Ambrosiano",
+    "shop": "gold_buyer",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00",
+    "phone": "+39 02 49519260",
+    "website": "https://www.ambrosianomilano.it/"
+   }
+  },
+  {
+   "id": "node/3253255134",
+   "lat": 45.46676,
+   "lon": 9.181468,
+   "kind": "office/financial",
+   "name": "AMCO",
+   "tags": {
+    "name": "AMCO",
+    "office": "financial",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "9",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1965042062",
+   "lat": 45.467637,
+   "lon": 9.18263,
+   "kind": "shop/books",
+   "name": "American Bookstore",
+   "tags": {
+    "name": "American Bookstore",
+    "shop": "books",
+    "addr:street": "Via Manfredo Camperio",
+    "addr:housenumber": "16",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo 13:30-19:00; Tu-Sa 10:30-19:00",
+    "phone": "+39 02 878920",
+    "website": "https://www.americanbookstore.it/"
+   }
+  },
+  {
+   "id": "node/5660607304",
+   "lat": 45.460501,
+   "lon": 9.184002,
+   "kind": "shop/confectionery",
+   "name": "American Crunch",
+   "tags": {
+    "name": "American Crunch",
+    "shop": "confectionery",
+    "addr:street": "Via Santa Maria Valle",
+    "addr:housenumber": "1",
+    "contact:phone": "+39 02 36508673",
+    "website": "https://www.americancrunch.it"
+   }
+  },
+  {
+   "id": "node/935350158",
+   "lat": 45.469609,
+   "lon": 9.185011,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Via Giuseppe Sacchi",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/11281137242",
+   "lat": 45.465425,
+   "lon": 9.189468,
+   "kind": "office/association",
+   "name": "Amici del Loggione del Teatro alla Scala",
+   "tags": {
+    "name": "Amici del Loggione del Teatro alla Scala",
+    "office": "association"
+   }
+  },
+  {
+   "id": "node/5658024102",
+   "lat": 45.474686,
+   "lon": 9.186947,
+   "kind": "shop/clothes",
+   "name": "Amina Rubinacci",
+   "tags": {
+    "name": "Amina Rubinacci",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5113655980",
+   "lat": 45.458345,
+   "lon": 9.191936,
+   "kind": "shop/pastry",
+   "name": "Ammu",
+   "tags": {
+    "name": "Ammu",
+    "shop": "pastry",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "44",
+    "addr:postcode": "20122",
+    "website": "https://www.ammu.eu/"
+   }
+  },
+  {
+   "id": "node/4934281552",
+   "lat": 45.466108,
+   "lon": 9.176445,
+   "kind": "shop/pastry",
+   "name": "Ammu Cannoli Espressi Siciliani",
+   "tags": {
+    "name": "Ammu Cannoli Espressi Siciliani",
+    "shop": "pastry",
+    "addr:street": "Corso Magenta",
+    "addr:housenumber": "32",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo off; Tu-Su 10:00-20:00",
+    "phone": "+39 329 1804639",
+    "website": "https://www.ammu.eu/"
+   }
+  },
+  {
+   "id": "node/13001316581",
+   "lat": 45.464872,
+   "lon": 9.190138,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "addr:street": "Galleria Vittorio Emanuele Secondo",
+    "addr:housenumber": "2n01",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.amorino.com/"
+   }
+  },
+  {
+   "id": "node/4446206190",
+   "lat": 45.471993,
+   "lon": 9.185852,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/5350658308",
+   "lat": 45.467462,
+   "lon": 9.186908,
+   "kind": "office/insurance",
+   "name": "AmTrust",
+   "tags": {
+    "name": "AmTrust",
+    "office": "insurance",
+    "addr:street": "Via Clerici",
+    "addr:housenumber": "14",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13308460555",
+   "lat": 45.474618,
+   "lon": 9.190128,
+   "kind": "office/financial",
+   "name": "Amundi Asset Management",
+   "tags": {
+    "name": "Amundi Asset Management",
+    "office": "financial",
+    "addr:street": "Via Cernaia",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.amundi.it/investitori_privati"
+   }
+  },
+  {
+   "id": "node/6763569141",
+   "lat": 45.46252,
+   "lon": 9.187612,
+   "kind": "shop/beauty",
+   "name": "Amvò",
+   "tags": {
+    "name": "Amvò",
+    "shop": "beauty",
+    "addr:street": "Via Falcone",
+    "addr:housenumber": "2n01",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3991746065",
+   "lat": 45.457434,
+   "lon": 9.193788,
+   "kind": "shop/clothes",
+   "name": "Anaclè Milano",
+   "tags": {
+    "name": "Anaclè Milano",
+    "shop": "clothes",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "45",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 49518963",
+    "website": "https://www.anacle.it/"
+   }
+  },
+  {
+   "id": "node/7438037818",
+   "lat": 45.461884,
+   "lon": 9.192378,
+   "kind": "office/government",
+   "name": "Anagrafe Comune di Milano",
+   "tags": {
+    "name": "Anagrafe Comune di Milano",
+    "office": "government",
+    "addr:street": "Via Larga",
+    "addr:housenumber": "12",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:30-15:30"
+   }
+  },
+  {
+   "id": "node/14301008137",
+   "lat": 45.465499,
+   "lon": 9.188141,
+   "kind": "office/estate_agent",
+   "name": "Andrea Onali e Associati",
+   "tags": {
+    "name": "Andrea Onali e Associati",
+    "office": "estate_agent",
+    "addr:street": "Via Santa Margherita",
+    "addr:housenumber": "6",
+    "addr:postcode": "09124",
+    "addr:city": "Cagliari",
+    "opening_hours": "Mo-Fr 09:00-13:00,15:00-19:00",
+    "contact:phone": "+39 070 252097",
+    "contact:website": "https://metodosoldhouse.it/"
+   }
+  },
+  {
+   "id": "node/4741096465",
+   "lat": 45.463013,
+   "lon": 9.199962,
+   "kind": "shop/florist",
+   "name": "Andreoni Fiori",
+   "tags": {
+    "name": "Andreoni Fiori",
+    "shop": "florist",
+    "addr:street": "Via Cesare Battisti",
+    "addr:housenumber": "11",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 55180969",
+    "website": "https://www.fioriandreoni.com/"
+   }
+  },
+  {
+   "id": "node/4819958726",
+   "lat": 45.467314,
+   "lon": 9.184475,
+   "kind": "amenity/restaurant",
+   "name": "Andry",
+   "tags": {
+    "name": "Andry",
+    "amenity": "restaurant",
+    "addr:street": "Via Rovello",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Su 12:00-15:00,19:00-24:00",
+    "phone": "+39 02 86462709",
+    "website": "https://www.ristoranteandry.com/"
+   }
+  },
+  {
+   "id": "node/3333704968",
+   "lat": 45.466433,
+   "lon": 9.181197,
+   "kind": "amenity/restaurant",
+   "name": "Andry Bistrot",
+   "tags": {
+    "name": "Andry Bistrot",
+    "amenity": "restaurant",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "13",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/6514738094",
+   "lat": 45.465157,
+   "lon": 9.18379,
+   "kind": "amenity/parcel_locker",
+   "name": "anna",
+   "tags": {
+    "name": "anna",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://amazon.it/lockeranna"
+   }
+  },
+  {
+   "id": "node/3017653764",
+   "lat": 45.465927,
+   "lon": 9.196164,
+   "kind": "amenity/cafe",
+   "name": "Antica cremeria San Paolo al corso",
+   "tags": {
+    "name": "Antica cremeria San Paolo al corso",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5499377948",
+   "lat": 45.47245,
+   "lon": 9.188196,
+   "kind": "amenity/pharmacy",
+   "name": "Antica Farmacia di Brera sas",
+   "tags": {
+    "name": "Antica Farmacia di Brera sas",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Via Fiori Oscuri",
+    "addr:housenumber": "3",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 86461949",
+    "website": "http://www.farmaciadibrera.com/"
+   }
+  },
+  {
+   "id": "node/9349350985",
+   "lat": 45.466289,
+   "lon": 9.193008,
+   "kind": "amenity/restaurant",
+   "name": "Antica Focacceria San Francesco",
+   "tags": {
+    "name": "Antica Focacceria San Francesco",
+    "amenity": "restaurant",
+    "addr:street": "Via San Paolo",
+    "addr:housenumber": "15",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+3902875411"
+   }
+  },
+  {
+   "id": "node/5486065954",
+   "lat": 45.471848,
+   "lon": 9.184136,
+   "kind": "amenity/ice_cream",
+   "name": "Antica Gelateria Matteo",
+   "tags": {
+    "name": "Antica Gelateria Matteo",
+    "amenity": "ice_cream",
+    "addr:street": "Via Pontaccio",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1252656926",
+   "lat": 45.467296,
+   "lon": 9.184722,
+   "kind": "tourism/hotel",
+   "name": "Antica Locanda dei Mercanti",
+   "tags": {
+    "name": "Antica Locanda dei Mercanti",
+    "tourism": "hotel",
+    "addr:street": "Via San Tomaso",
+    "addr:housenumber": "6",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 8054080",
+    "website": "https://www.locanda.it/"
+   }
+  },
+  {
+   "id": "node/4225490294",
+   "lat": 45.46599,
+   "lon": 9.191764,
+   "kind": "amenity/restaurant",
+   "name": "Antica Pizza Fritta da Zia Esterina",
+   "tags": {
+    "name": "Antica Pizza Fritta da Zia Esterina",
+    "amenity": "restaurant",
+    "addr:street": "Via Agnello",
+    "addr:housenumber": "19",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Su 11:30-21:00"
+   }
+  },
+  {
+   "id": "node/2312480771",
+   "lat": 45.465764,
+   "lon": 9.18035,
+   "kind": "amenity/cafe",
+   "name": "AnticCùccá",
+   "tags": {
+    "name": "AnticCùccá",
+    "amenity": "cafe",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "18",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 72011044"
+   }
+  },
+  {
+   "id": "node/5033959412",
+   "lat": 45.461762,
+   "lon": 9.183055,
+   "kind": "shop/antiques",
+   "name": "Antichita",
+   "tags": {
+    "name": "Antichita",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/5287291733",
+   "lat": 45.467178,
+   "lon": 9.181789,
+   "kind": "shop/antiques",
+   "name": "Antichità Cesati",
+   "tags": {
+    "name": "Antichità Cesati",
+    "shop": "antiques",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "3",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 86460928",
+    "website": "https://www.cesatiecesati.com/"
+   }
+  },
+  {
+   "id": "node/3991744034",
+   "lat": 45.458544,
+   "lon": 9.192021,
+   "kind": "shop/antiques",
+   "name": "Antichità Nanni",
+   "tags": {
+    "name": "Antichità Nanni",
+    "shop": "antiques",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "25",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo 16:00-19:00; Tu-Fr 10:00-13:00,16:00-19:00",
+    "phone": "+390258305652;+393482716176"
+   }
+  },
+  {
+   "id": "node/4824575253",
+   "lat": 45.476244,
+   "lon": 9.18861,
+   "kind": "shop/antiques",
+   "name": "Antichità San Marco",
+   "tags": {
+    "name": "Antichità San Marco",
+    "shop": "antiques",
+    "addr:street": "Via San Marco",
+    "addr:housenumber": "26",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4934281540",
+   "lat": 45.466373,
+   "lon": 9.180848,
+   "kind": "shop/antiques",
+   "name": "Antik",
+   "tags": {
+    "name": "Antik",
+    "shop": "antiques",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+39 02 86461448",
+    "website": "https://www.antik.it/"
+   }
+  },
+  {
+   "id": "node/4250108552",
+   "lat": 45.468655,
+   "lon": 9.184771,
+   "kind": "shop/clothes",
+   "name": "Antonia",
+   "tags": {
+    "name": "Antonia",
+    "shop": "clothes",
+    "addr:street": "Via Cusani",
+    "addr:housenumber": "5",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11932794899",
+   "lat": 45.465802,
+   "lon": 9.185058,
+   "kind": "shop/shoes",
+   "name": "Antonio",
+   "tags": {
+    "name": "Antonio",
+    "shop": "shoes",
+    "addr:street": "Via Santa Maria Segreta",
+    "addr:housenumber": "6n11",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://manusludis.com/"
+   }
+  },
+  {
+   "id": "node/3264009444",
+   "lat": 45.464611,
+   "lon": 9.194215,
+   "kind": "shop/shoes",
+   "name": "Any Shoes",
+   "tags": {
+    "name": "Any Shoes",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/4605695367",
+   "lat": 45.464318,
+   "lon": 9.187891,
+   "kind": "tourism/apartment",
+   "name": "Apart Hotel dei Mercanti",
+   "tags": {
+    "name": "Apart Hotel dei Mercanti",
+    "tourism": "apartment",
+    "addr:street": "Passaggio degli Osii",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.aparthoteldeimercanti.com/"
+   }
+  },
+  {
+   "id": "node/5486065952",
+   "lat": 45.46954,
+   "lon": 9.185049,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "addr:street": "Via Ponte Vetero",
+    "addr:housenumber": "9",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11046200967",
+   "lat": 45.462586,
+   "lon": 9.196048,
+   "kind": "amenity/nightclub",
+   "name": "Apophis Club",
+   "tags": {
+    "name": "Apophis Club",
+    "amenity": "nightclub",
+    "addr:street": "Via Carlo Giuseppe Merlo",
+    "addr:housenumber": "3",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "contact:phone": "+39 342 573 2668",
+    "contact:website": "https://www.apophisclub.com/"
+   }
+  },
+  {
+   "id": "way/491367824",
+   "lat": 45.465444,
+   "lon": 9.194085,
+   "kind": "shop/electronics",
+   "name": "Apple Piazza Liberty",
+   "tags": {
+    "name": "Apple Piazza Liberty",
+    "shop": "electronics",
+    "addr:street": "Piazza del Liberty",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "10:00-20:00",
+    "phone": "+390230302400",
+    "website": "https://www.apple.com/it/retail/piazzaliberty/"
+   }
+  },
+  {
+   "id": "node/12979606864",
+   "lat": 45.472407,
+   "lon": 9.18373,
+   "kind": "shop/outdoor",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "outdoor",
+    "addr:street": "Corso Giuseppe Garibaldi",
+    "addr:housenumber": "9",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/935336545",
+   "lat": 45.472823,
+   "lon": 9.192202,
+   "kind": "amenity/cafe",
+   "name": "Arcadia Caffe Self Service",
+   "tags": {
+    "name": "Arcadia Caffe Self Service",
+    "amenity": "cafe",
+    "addr:street": "Via Fatebenefratelli",
+    "addr:housenumber": "22",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/7070065393",
+   "lat": 45.470302,
+   "lon": 9.198868,
+   "kind": "office/government",
+   "name": "Archivio di Stato di Milano",
+   "tags": {
+    "name": "Archivio di Stato di Milano",
+    "office": "government",
+    "addr:street": "Via Senato",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "http://www.archiviodistatomilano.beniculturali.it"
+   }
+  },
+  {
+   "id": "node/9597550061",
+   "lat": 45.470208,
+   "lon": 9.178307,
+   "kind": "amenity/library",
+   "name": "Archivio Storico Civico e Biblioteca Trivulziana",
+   "tags": {
+    "name": "Archivio Storico Civico e Biblioteca Trivulziana",
+    "amenity": "library",
+    "addr:street": "Piazza Castello",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 10:00-15:00",
+    "phone": "+39 02 88463696",
+    "website": "https://trivulziana.milanocastello.it/"
+   }
+  },
+  {
+   "id": "node/5802450978",
+   "lat": 45.460092,
+   "lon": 9.195421,
+   "kind": "amenity/library",
+   "name": "Archivio Storico dell'Ospedale Maggiore Policlinico Ca' Granda",
+   "tags": {
+    "name": "Archivio Storico dell'Ospedale Maggiore Policlinico Ca' Granda",
+    "amenity": "library",
+    "opening_hours": "Tu-Fr 17:00-22:00; Sa-Su 15:00-22:00"
+   }
+  },
+  {
+   "id": "relation/20823008",
+   "lat": 45.463793,
+   "lon": 9.193152,
+   "kind": "amenity/bicycle_rental",
+   "name": "Arcivescovado",
+   "tags": {
+    "name": "Arcivescovado",
+    "amenity": "bicycle_rental",
+    "website": "https://www.bikemi.com"
+   }
+  },
+  {
+   "id": "node/14345274725",
+   "lat": 45.464107,
+   "lon": 9.197628,
+   "kind": "shop/kitchen",
+   "name": "Arclinea",
+   "tags": {
+    "name": "Arclinea",
+    "shop": "kitchen",
+    "addr:street": "Via Durini",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/6652643903",
+   "lat": 45.470363,
+   "lon": 9.200504,
+   "kind": "office/insurance",
+   "name": "Area Brokers Industria - Milano",
+   "tags": {
+    "name": "Area Brokers Industria - Milano",
+    "office": "insurance",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "37",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1977225057",
+   "lat": 45.459433,
+   "lon": 9.201031,
+   "kind": "amenity/cinema",
+   "name": "Arena Umanitaria",
+   "tags": {
+    "name": "Arena Umanitaria",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/8195175531",
+   "lat": 45.473042,
+   "lon": 9.195309,
+   "kind": "office/government",
+   "name": "ARERA",
+   "tags": {
+    "name": "ARERA",
+    "office": "government",
+    "phone": "+39 02 655 651",
+    "website": "https://www.arera.it"
+   }
+  },
+  {
+   "id": "node/11933058142",
+   "lat": 45.461209,
+   "lon": 9.181448,
+   "kind": "shop/bathroom_furnishing",
+   "name": "Arienti",
+   "tags": {
+    "name": "Arienti",
+    "shop": "bathroom_furnishing"
+   }
+  },
+  {
+   "id": "node/5271534049",
+   "lat": 45.467925,
+   "lon": 9.185734,
+   "kind": "office/company",
+   "name": "Ariston",
+   "tags": {
+    "name": "Ariston",
+    "office": "company",
+    "addr:street": "Via Broletto",
+    "addr:housenumber": "44",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2993628006",
+   "lat": 45.470635,
+   "lon": 9.192772,
+   "kind": "shop/clothes",
+   "name": "Armani",
+   "tags": {
+    "name": "Armani",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3012733094",
+   "lat": 45.468565,
+   "lon": 9.199224,
+   "kind": "shop/interior_decoration",
+   "name": "Armani Casa",
+   "tags": {
+    "name": "Armani Casa",
+    "shop": "interior_decoration",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "14",
+    "addr:postcode": "20121",
+    "contact:website": "http://www.depadova.it"
+   }
+  },
+  {
+   "id": "node/9566349094",
+   "lat": 45.465798,
+   "lon": 9.196903,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2993628005",
+   "lat": 45.470567,
+   "lon": 9.19301,
+   "kind": "tourism/hotel",
+   "name": "Armani Hotel Milano",
+   "tags": {
+    "name": "Armani Hotel Milano",
+    "tourism": "hotel",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "31",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 88838888",
+    "website": "https://www.armanihotelmilano.com/"
+   }
+  },
+  {
+   "id": "node/9501113366",
+   "lat": 45.470669,
+   "lon": 9.193155,
+   "kind": "shop/books",
+   "name": "Armani libri",
+   "tags": {
+    "name": "Armani libri",
+    "shop": "books",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "31",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 72318675",
+    "website": "https://locations.armani.com/it/armani-libri/italia/armani-libri-milano"
+   }
+  },
+  {
+   "id": "node/3877878582",
+   "lat": 45.470302,
+   "lon": 9.192656,
+   "kind": "shop/books",
+   "name": "Armani Libri",
+   "tags": {
+    "name": "Armani Libri",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/2993628023",
+   "lat": 45.470876,
+   "lon": 9.192994,
+   "kind": "amenity/nightclub",
+   "name": "Armani Privè",
+   "tags": {
+    "name": "Armani Privè",
+    "amenity": "nightclub",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "31",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "http://www.milan.armanihotels.com"
+   }
+  },
+  {
+   "id": "node/9501121314",
+   "lat": 45.470697,
+   "lon": 9.193104,
+   "kind": "shop/pastry",
+   "name": "Armani/Dolci",
+   "tags": {
+    "name": "Armani/Dolci",
+    "shop": "pastry",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "node/3991745992",
+   "lat": 45.456733,
+   "lon": 9.194534,
+   "kind": "shop/optician",
+   "name": "Arnaldo Chierichetti",
+   "tags": {
+    "name": "Arnaldo Chierichetti",
+    "shop": "optician",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "74",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo 15:00-19:00; Tu,Fr 09:00-13:00,15:00-19:00; We,Th 09:00-13:00,15:00-20:00",
+    "phone": "+39 02 58314024",
+    "website": "https://www.chierichetti.it/"
+   }
+  },
+  {
+   "id": "node/13037628103",
+   "lat": 45.469452,
+   "lon": 9.185374,
+   "kind": "shop/pastry",
+   "name": "Aroma Napoletano",
+   "tags": {
+    "name": "Aroma Napoletano",
+    "shop": "pastry",
+    "addr:street": "Via Ponte Vetero",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121"
+   }
+  },
+  {
+   "id": "node/5468803286",
+   "lat": 45.464059,
+   "lon": 9.186758,
+   "kind": "shop/jewelry",
+   "name": "Art Ambrosiana",
+   "tags": {
+    "name": "Art Ambrosiana",
+    "shop": "jewelry",
+    "addr:street": "Via Cesare Cantù",
+    "addr:housenumber": "3n06",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02864101",
+    "website": "https://artambrosiana.it/"
+   }
+  },
+  {
+   "id": "node/4086117558",
+   "lat": 45.477162,
+   "lon": 9.192105,
+   "kind": "shop/art",
+   "name": "Arte Santerasmo",
+   "tags": {
+    "name": "Arte Santerasmo",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/3016715771",
+   "lat": 45.466972,
+   "lon": 9.199927,
+   "kind": "shop/lighting",
+   "name": "Artemide",
+   "tags": {
+    "name": "Artemide",
+    "shop": "lighting",
+    "addr:street": "Corso Monforte",
+    "addr:housenumber": "19",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "website": "https://www.artemide.com/"
+   }
+  },
+  {
+   "id": "node/7660261292",
+   "lat": 45.463197,
+   "lon": 9.189564,
+   "kind": "amenity/ice_cream",
+   "name": "Artico",
+   "tags": {
+    "name": "Artico",
+    "amenity": "ice_cream",
+    "addr:street": "Via Dogana",
+    "addr:housenumber": "1",
+    "addr:postcode": "20123",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "phone": "+39 02 4967 0146",
+    "website": "https://gruppoartico.com/"
+   }
+  },
+  {
+   "id": "node/9091276652",
+   "lat": 45.472733,
+   "lon": 9.187362,
+   "kind": "amenity/ice_cream",
+   "name": "Artico",
+   "tags": {
+    "name": "Artico",
+    "amenity": "ice_cream",
+    "addr:street": "Via Brera",
+    "addr:housenumber": "29",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4838711722",
+   "lat": 45.465759,
+   "lon": 9.180271,
+   "kind": "amenity/fast_food",
+   "name": "Artisti del vegetariano",
+   "tags": {
+    "name": "Artisti del vegetariano",
+    "amenity": "fast_food",
+    "addr:street": "Corso Magenta",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://www.artistidelvegetariano.com/"
+   }
+  },
+  {
+   "id": "node/7850290990",
+   "lat": 45.460184,
+   "lon": 9.188327,
+   "kind": "office/consulting",
+   "name": "Arup Italia",
+   "tags": {
+    "name": "Arup Italia",
+    "office": "consulting",
+    "addr:street": "Corso Italia",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+39 02 8597 9301"
+   }
+  },
+  {
+   "id": "node/1931890081",
+   "lat": 45.470414,
+   "lon": 9.184988,
+   "kind": "shop/shoes",
+   "name": "Ash",
+   "tags": {
+    "name": "Ash",
+    "shop": "shoes",
+    "addr:street": "Via Madonnina",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "http://www.ashitalia.it"
+   }
+  },
+  {
+   "id": "node/13154196574",
+   "lat": 45.46955,
+   "lon": 9.175203,
+   "kind": "office/association",
+   "name": "Associazione distribuzione moderna",
+   "tags": {
+    "name": "Associazione distribuzione moderna",
+    "office": "association",
+    "addr:street": "Via Pietro Paleocapa",
+    "addr:housenumber": "7",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+3902777212367",
+    "website": "https://adm-distribuzione.it/"
+   }
+  },
+  {
+   "id": "node/13751895201",
+   "lat": 45.465085,
+   "lon": 9.179272,
+   "kind": "office/company",
+   "name": "Associazione ETS, ACLI Lombardia APS",
+   "tags": {
+    "name": "Associazione ETS, ACLI Lombardia APS",
+    "office": "company",
+    "addr:street": "Via Bernardino Luini",
+    "addr:housenumber": "5",
+    "addr:postcode": "20123",
+    "opening_hours": "Mo-Fr 09:00-13:00, 14:00-18:00",
+    "phone": "+39 02 8699 5618",
+    "website": "https://www.aclilombardia.it/0/"
+   }
+  },
+  {
+   "id": "node/4222453485",
+   "lat": 45.462169,
+   "lon": 9.189405,
+   "kind": "office/association",
+   "name": "Associazione Orchestra Filarmonica della Scala",
+   "tags": {
+    "name": "Associazione Orchestra Filarmonica della Scala",
+    "office": "association",
+    "addr:street": "Piazza Armando Diaz",
+    "addr:housenumber": "6",
+    "phone": "+39 02 7202 3671",
+    "website": "https://www.filarmonica.it/"
+   }
+  },
+  {
+   "id": "node/6769989901",
+   "lat": 45.468189,
+   "lon": 9.192003,
+   "kind": "office/it",
+   "name": "Associazione Rousseau",
+   "tags": {
+    "name": "Associazione Rousseau",
+    "office": "it",
+    "website": "https://rousseau.movimento5stelle.it"
+   }
+  },
+  {
+   "id": "node/2838418120",
+   "lat": 45.473678,
+   "lon": 9.183414,
+   "kind": "amenity/restaurant",
+   "name": "Associazione Salumi e Vini Naturali",
+   "tags": {
+    "name": "Associazione Salumi e Vini Naturali",
+    "amenity": "restaurant",
+    "addr:street": "Corso Giuseppe Garibaldi",
+    "addr:housenumber": "41",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2972989429",
+   "lat": 45.460699,
+   "lon": 9.18186,
+   "kind": "office/newspaper",
+   "name": "Assodigitale - Redazione di Milano",
+   "tags": {
+    "name": "Assodigitale - Redazione di Milano",
+    "office": "newspaper",
+    "addr:street": "Via Torino",
+    "addr:housenumber": "68",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 32 0628597",
+    "website": "https://www.assodigitale.it/"
+   }
+  },
+  {
+   "id": "node/13905563360",
+   "lat": 45.460169,
+   "lon": 9.191609,
+   "kind": "office/association",
+   "name": "Assolombarda",
+   "tags": {
+    "name": "Assolombarda",
+    "office": "association",
+    "phone": "+39 02 583701",
+    "website": "https://www.assolombarda.it/"
+   }
+  },
+  {
+   "id": "node/4170002690",
+   "lat": 45.462767,
+   "lon": 9.193852,
+   "kind": "shop/furniture",
+   "name": "Aster",
+   "tags": {
+    "name": "Aster",
+    "shop": "furniture",
+    "addr:street": "Via Larga",
+    "addr:housenumber": "4",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 84147579",
+    "website": "https://www.astercucine.it/"
+   }
+  },
+  {
+   "id": "node/5033959618",
+   "lat": 45.462941,
+   "lon": 9.181462,
+   "kind": "office/architect",
+   "name": "Asti Architetti",
+   "tags": {
+    "name": "Asti Architetti",
+    "office": "architect",
+    "addr:street": "Via Sant'Orsola",
+    "addr:housenumber": "8",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 36533091",
+    "website": "https://www.astiarchitetti.it/"
+   }
+  },
+  {
+   "id": "node/7235042677",
+   "lat": 45.460883,
+   "lon": 9.189076,
+   "kind": "amenity/cafe",
+   "name": "Atelier Cafe",
+   "tags": {
+    "name": "Atelier Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13198048360",
+   "lat": 45.470347,
+   "lon": 9.19672,
+   "kind": "shop/clothes",
+   "name": "Atelier Emé Milano",
+   "tags": {
+    "name": "Atelier Emé Milano",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5786899753",
+   "lat": 45.460571,
+   "lon": 9.193793,
+   "kind": "amenity/cafe",
+   "name": "Ateneo Café",
+   "tags": {
+    "name": "Ateneo Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11710753793",
+   "lat": 45.459183,
+   "lon": 9.181292,
+   "kind": "shop/clothes",
+   "name": "Atipici Shop",
+   "tags": {
+    "name": "Atipici Shop",
+    "shop": "clothes",
+    "website": "https://www.atipicishop.com/"
+   }
+  },
+  {
+   "id": "node/9738032367",
+   "lat": 45.460037,
+   "lon": 9.181011,
+   "kind": "amenity/cafe",
+   "name": "Atipico caffè",
+   "tags": {
+    "name": "Atipico caffè",
+    "amenity": "cafe",
+    "addr:street": "Via Cesare Correnti",
+    "addr:housenumber": "1",
+    "phone": "+39 02 39526536"
+   }
+  },
+  {
+   "id": "node/13197148702",
+   "lat": 45.47442,
+   "lon": 9.188294,
+   "kind": "shop/bathroom_furnishing",
+   "name": "Atlas Concorde",
+   "tags": {
+    "name": "Atlas Concorde",
+    "shop": "bathroom_furnishing"
+   }
+  },
+  {
+   "id": "node/13200123502",
+   "lat": 45.47442,
+   "lon": 9.188293,
+   "kind": "shop/bathroom_furnishing",
+   "name": "Atlas Concorde",
+   "tags": {
+    "name": "Atlas Concorde",
+    "shop": "bathroom_furnishing",
+    "addr:street": "Via San Marco",
+    "addr:housenumber": "12",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.atlasconcorde.com/"
+   }
+  },
+  {
+   "id": "node/7069177221",
+   "lat": 45.468081,
+   "lon": 9.182483,
+   "kind": "shop/general",
+   "name": "ATM Official Store",
+   "tags": {
+    "name": "ATM Official Store",
+    "shop": "general",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/2529826461",
+   "lat": 45.468034,
+   "lon": 9.176334,
+   "kind": "shop/ticket",
+   "name": "ATM Point",
+   "tags": {
+    "name": "ATM Point",
+    "shop": "ticket",
+    "tourism": "information",
+    "opening_hours": "Mo-Su 07:45-20:00"
+   }
+  },
+  {
+   "id": "node/5863880191",
+   "lat": 45.464257,
+   "lon": 9.190114,
+   "kind": "shop/ticket",
+   "name": "ATM Point",
+   "tags": {
+    "name": "ATM Point",
+    "shop": "ticket",
+    "tourism": "information",
+    "opening_hours": "Mo-Sa 07:45-20:00; Su 10:15-13:15,14:00-17:30"
+   }
+  },
+  {
+   "id": "node/9023597718",
+   "lat": 45.46777,
+   "lon": 9.179817,
+   "kind": "office/company",
+   "name": "ATM S.p.A.",
+   "tags": {
+    "name": "ATM S.p.A.",
+    "office": "company",
+    "website": "https://www.atm.it/"
+   }
+  },
+  {
+   "id": "node/5613206388",
+   "lat": 45.475301,
+   "lon": 9.18583,
+   "kind": "office/government",
+   "name": "ATS Milano",
+   "tags": {
+    "name": "ATS Milano",
+    "office": "government",
+    "addr:street": "Via Palermo",
+    "addr:housenumber": "6",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4838709944",
+   "lat": 45.465609,
+   "lon": 9.179809,
+   "kind": "shop/florist",
+   "name": "Au nom de la rose",
+   "tags": {
+    "name": "Au nom de la rose",
+    "shop": "florist",
+    "addr:street": "Corso Magenta",
+    "addr:housenumber": "7",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3122346086",
+   "lat": 45.471168,
+   "lon": 9.184387,
+   "kind": "shop/florist",
+   "name": "Au nom de la Rose",
+   "tags": {
+    "name": "Au nom de la Rose",
+    "shop": "florist",
+    "addr:street": "Via Mercato",
+    "addr:housenumber": "20",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 89093350"
+   }
+  },
+  {
+   "id": "node/442587179",
+   "lat": 45.466388,
+   "lon": 9.191911,
+   "kind": "amenity/theatre",
+   "name": "Auditorium San Fedele",
+   "tags": {
+    "name": "Auditorium San Fedele",
+    "amenity": "theatre",
+    "website": "https://www.sanfedele.net/"
+   }
+  },
+  {
+   "id": "node/11453004464",
+   "lat": 45.463023,
+   "lon": 9.197272,
+   "kind": "amenity/bicycle_rental",
+   "name": "Augusto",
+   "tags": {
+    "name": "Augusto",
+    "amenity": "bicycle_rental",
+    "website": "https://www.bikemi.com"
+   }
+  },
+  {
+   "id": "node/6727793859",
+   "lat": 45.463397,
+   "lon": 9.198331,
+   "kind": "amenity/bicycle_rental",
+   "name": "Augusto",
+   "tags": {
+    "name": "Augusto",
+    "amenity": "bicycle_rental",
+    "website": "https://www.bikemi.com"
+   }
+  },
+  {
+   "id": "way/1317124535",
+   "lat": 45.460678,
+   "lon": 9.194761,
+   "kind": "amenity/events_venue",
+   "name": "Aula Magna \"Luigi Mangiagalli\"",
+   "tags": {
+    "name": "Aula Magna \"Luigi Mangiagalli\"",
+    "amenity": "events_venue",
+    "addr:street": "Via Festa del Perdono",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/3054451361",
+   "lat": 45.467175,
+   "lon": 9.20064,
+   "kind": "shop/interior_decoration",
+   "name": "Auralis",
+   "tags": {
+    "name": "Auralis",
+    "shop": "interior_decoration",
+    "contact:website": "http://www.fragilemilano.com"
+   }
+  },
+  {
+   "id": "node/4858001984",
+   "lat": 45.467019,
+   "lon": 9.181673,
+   "kind": "shop/jewelry",
+   "name": "Aurea",
+   "tags": {
+    "name": "Aurea",
+    "shop": "jewelry",
+    "addr:street": "Via San Giovanni sul Muro",
+    "addr:housenumber": "5",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4184996290",
+   "lat": 45.474198,
+   "lon": 9.194652,
+   "kind": "shop/clothes",
+   "name": "Aurora Gentile",
+   "tags": {
+    "name": "Aurora Gentile",
+    "shop": "clothes",
+    "addr:street": "Via Filippo Turati",
+    "addr:housenumber": "7",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/3991744035",
+   "lat": 45.457318,
+   "lon": 9.190859,
+   "kind": "shop/car",
+   "name": "Auto Santa Sofia",
+   "tags": {
+    "name": "Auto Santa Sofia",
+    "shop": "car",
+    "addr:street": "Via Santa Sofia",
+    "addr:housenumber": "18",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-12:30,14:30-19:00; Sa 09:00-13:00",
+    "phone": "+390258312920",
+    "website": "http://www.autosantasofia.it/"
+   }
+  },
+  {
+   "id": "node/2131451010",
+   "lat": 45.470801,
+   "lon": 9.20098,
+   "kind": "office/government",
+   "name": "Automobile Club d'Italia",
+   "tags": {
+    "name": "Automobile Club d'Italia",
+    "office": "government",
+    "addr:street": "Corso Venezia",
+    "addr:housenumber": "43",
+    "addr:postcode": "20121"
+   }
+  },
+  {
+   "id": "node/6049420502",
+   "lat": 45.459507,
+   "lon": 9.18212,
+   "kind": "amenity/driving_school",
+   "name": "Autoscuola Andrava Milano",
+   "tags": {
+    "name": "Autoscuola Andrava Milano",
+    "amenity": "driving_school",
+    "addr:street": "Via Celestino Quarto",
+    "addr:housenumber": "9",
+    "addr:postcode": "20123",
+    "addr:city": "Milano MI",
+    "phone": "+39 02 837 5602"
+   }
+  },
+  {
+   "id": "node/4288323149",
+   "lat": 45.475854,
+   "lon": 9.183926,
+   "kind": "amenity/driving_school",
+   "name": "Autoscuola Brera",
+   "tags": {
+    "name": "Autoscuola Brera",
+    "amenity": "driving_school",
+    "addr:street": "Corso Giuseppe Garibaldi",
+    "addr:housenumber": "62",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3991745993",
+   "lat": 45.459493,
+   "lon": 9.190428,
+   "kind": "amenity/driving_school",
+   "name": "Autoscuola Missori",
+   "tags": {
+    "name": "Autoscuola Missori",
+    "amenity": "driving_school",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "9",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+390235942140;+393713213669",
+    "website": "https://www.autoscuolamissori.club/"
+   }
+  },
+  {
+   "id": "node/9888148679",
+   "lat": 45.46241,
+   "lon": 9.190002,
+   "kind": "amenity/parking",
+   "name": "Autosilo Diaz",
+   "tags": {
+    "name": "Autosilo Diaz",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/32780256",
+   "lat": 45.459385,
+   "lon": 9.19776,
+   "kind": "amenity/parking",
+   "name": "Autosilo San Barnaba",
+   "tags": {
+    "name": "Autosilo San Barnaba",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4824577441",
+   "lat": 45.474648,
+   "lon": 9.187931,
+   "kind": "amenity/parking",
+   "name": "Autosilo San Marco",
+   "tags": {
+    "name": "Autosilo San Marco",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2090339750",
+   "lat": 45.468587,
+   "lon": 9.181149,
+   "kind": "shop/ticket",
+   "name": "Autostradale",
+   "tags": {
+    "name": "Autostradale",
+    "shop": "ticket",
+    "addr:street": "Piazza Castello",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/5417251222",
+   "lat": 45.464233,
+   "lon": 9.188282,
+   "kind": "shop/travel_agency",
+   "name": "Autostradale",
+   "tags": {
+    "name": "Autostradale",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/5499377512",
+   "lat": 45.472227,
+   "lon": 9.186763,
+   "kind": "shop/cosmetics",
+   "name": "Aveda",
+   "tags": {
+    "name": "Aveda",
+    "shop": "cosmetics",
+    "addr:street": "Via Fiori Chiari",
+    "addr:housenumber": "12",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3003556976",
+   "lat": 45.464862,
+   "lon": 9.196779,
+   "kind": "shop/clothes",
+   "name": "Avirex",
+   "tags": {
+    "name": "Avirex",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3991745994",
+   "lat": 45.458477,
+   "lon": 9.192168,
+   "kind": "shop/clothes",
+   "name": "Avirex",
+   "tags": {
+    "name": "Avirex",
+    "shop": "clothes",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "25",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo 15:30-19:30; Tu-Fr 10:00-13:00,15:30-19:30; Sa 10:00-13:30,15:00-19:30",
+    "phone": "+390249476707",
+    "website": "https://avirex.eu/"
+   }
+  },
+  {
+   "id": "node/1901845015",
+   "lat": 45.462363,
+   "lon": 9.189553,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/2613682504",
+   "lat": 45.461274,
+   "lon": 9.200136,
+   "kind": "office/lawyer",
+   "name": "Avv. Francesco Trimboli",
+   "tags": {
+    "name": "Avv. Francesco Trimboli",
+    "office": "lawyer",
+    "addr:street": "Via Carlo Freguglia",
+    "addr:housenumber": "2",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 320621536",
+    "website": "http://studiotrimboli.net/"
+   }
+  },
+  {
+   "id": "node/7019029234",
+   "lat": 45.464047,
+   "lon": 9.187248,
+   "kind": "office/lawyer",
+   "name": "Avv. Patrizia Giannini",
+   "tags": {
+    "name": "Avv. Patrizia Giannini",
+    "office": "lawyer",
+    "addr:street": "Via Victor Hugo",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 347 1919924",
+    "website": "https://gianninistudiolegale.it"
+   }
+  },
+  {
+   "id": "node/4741169321",
+   "lat": 45.462589,
+   "lon": 9.18668,
+   "kind": "shop/clothes",
+   "name": "AW LAB",
+   "tags": {
+    "name": "AW LAB",
+    "shop": "clothes",
+    "addr:street": "Via Torino",
+    "addr:housenumber": "22",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "website": "https://www.aw-lab.com"
+   }
+  },
+  {
+   "id": "node/6190826696",
+   "lat": 45.468342,
+   "lon": 9.175017,
+   "kind": "shop/jewelry",
+   "name": "Axe oro gioielli",
+   "tags": {
+    "name": "Axe oro gioielli",
+    "shop": "jewelry",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "14",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4971706409",
+   "lat": 45.459784,
+   "lon": 9.185485,
+   "kind": "amenity/social_facility",
+   "name": "Azienda di Servizi alla Persona Golgi Redaelli",
+   "tags": {
+    "name": "Azienda di Servizi alla Persona Golgi Redaelli",
+    "amenity": "social_facility",
+    "addr:street": "Via Olmetto",
+    "addr:housenumber": "6",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 725181",
+    "website": "https://www.golgiredaelli.it/"
+   }
+  },
+  {
+   "id": "node/13787767210",
+   "lat": 45.468999,
+   "lon": 9.184875,
+   "kind": "office/company",
+   "name": "Azimut Holding",
+   "tags": {
+    "name": "Azimut Holding",
+    "office": "company",
+    "addr:street": "Via Cusani",
+    "addr:housenumber": "4",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 88 98 1",
+    "website": "https://www.azimut.it/"
+   }
+  },
+  {
+   "id": "node/4998313564",
+   "lat": 45.462615,
+   "lon": 9.183454,
+   "kind": "amenity/bar",
+   "name": "B Cafè",
+   "tags": {
+    "name": "B Cafè",
+    "amenity": "bar",
+    "addr:street": "Via San Maurilio",
+    "addr:housenumber": "20",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 89093317",
+    "website": "https://www.bfamilygroup.it/cafe-about/"
+   }
+  },
+  {
+   "id": "node/3017653792",
+   "lat": 45.464079,
+   "lon": 9.197919,
+   "kind": "shop/furniture",
+   "name": "B&b",
+   "tags": {
+    "name": "B&b",
+    "shop": "furniture",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/9532635295",
+   "lat": 45.467342,
+   "lon": 9.184939,
+   "kind": "tourism/hotel",
+   "name": "B&B Hotel Milano City Center Duomo",
+   "tags": {
+    "name": "B&B Hotel Milano City Center Duomo",
+    "tourism": "hotel",
+    "addr:street": "Via San Tomaso",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 89010685",
+    "website": "https://www.hotel-bb.com/it/hotel/milano-city-center-duomo"
+   }
+  },
+  {
+   "id": "node/4741086994",
+   "lat": 45.462748,
+   "lon": 9.200828,
+   "kind": "amenity/cafe",
+   "name": "B21",
+   "tags": {
+    "name": "B21",
+    "amenity": "cafe",
+    "addr:street": "Via Cesare Battisti",
+    "addr:housenumber": "23",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3308385080",
+   "lat": 45.475798,
+   "lon": 9.195089,
+   "kind": "amenity/restaurant",
+   "name": "Ba Hot Pot",
+   "tags": {
+    "name": "Ba Hot Pot",
+    "amenity": "restaurant",
+    "phone": "+39 02 97807365",
+    "website": "https://www.bahotpot.com/"
+   }
+  },
+  {
+   "id": "node/4741091717",
+   "lat": 45.463313,
+   "lon": 9.199632,
+   "kind": "amenity/restaurant",
+   "name": "Ba-Ba Reeba",
+   "tags": {
+    "name": "Ba-Ba Reeba",
+    "amenity": "restaurant",
+    "addr:street": "Via Filippo Corridoni",
+    "addr:housenumber": "1",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+39 02 76022684",
+    "website": "http://www.babareeba.it/"
+   }
+  },
+  {
+   "id": "node/13208249045",
+   "lat": 45.47508,
+   "lon": 9.186352,
+   "kind": "shop/clothes",
+   "name": "Babbi Butti",
+   "tags": {
+    "name": "Babbi Butti",
+    "shop": "clothes",
+    "addr:street": "Via Palermo",
+    "addr:housenumber": "1",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/9041317710",
+   "lat": 45.464129,
+   "lon": 9.203368,
+   "kind": "amenity/bar",
+   "name": "Babila Bistro",
+   "tags": {
+    "name": "Babila Bistro",
+    "amenity": "bar",
+    "addr:street": "Via Conservatorio",
+    "addr:housenumber": "2a",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "website": "https://www.babilahostel.it"
+   }
+  },
+  {
+   "id": "node/9041352398",
+   "lat": 45.464161,
+   "lon": 9.203321,
+   "kind": "tourism/hostel",
+   "name": "Babila Hostel",
+   "tags": {
+    "name": "Babila Hostel",
+    "tourism": "hostel",
+    "addr:street": "Via Conservatorio",
+    "addr:housenumber": "2a",
+    "phone": "+390236588490",
+    "website": "https://www.babilahostel.it"
+   }
+  },
+  {
+   "id": "node/5172834922",
+   "lat": 45.465317,
+   "lon": 9.184647,
+   "kind": "amenity/restaurant",
+   "name": "Baccanale",
+   "tags": {
+    "name": "Baccanale",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1726657261",
+   "lat": 45.472518,
+   "lon": 9.187425,
+   "kind": "amenity/restaurant",
+   "name": "Bacco di Brera",
+   "tags": {
+    "name": "Bacco di Brera",
+    "amenity": "restaurant",
+    "addr:street": "Via Brera",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11710618116",
+   "lat": 45.459475,
+   "lon": 9.181032,
+   "kind": "shop/clothes",
+   "name": "Back Stage Vintage",
+   "tags": {
+    "name": "Back Stage Vintage",
+    "shop": "clothes",
+    "addr:street": "Corso di Porta Ticinese",
+    "addr:housenumber": "10",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Su 10:00-13:00, 15:00-19:30"
+   }
+  },
+  {
+   "id": "node/13197427764",
+   "lat": 45.462549,
+   "lon": 9.190638,
+   "kind": "amenity/left_luggage",
+   "name": "Bago",
+   "tags": {
+    "name": "Bago",
+    "amenity": "left_luggage"
+   }
+  },
+  {
+   "id": "node/4499937291",
+   "lat": 45.457156,
+   "lon": 9.186043,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "Via Crocefisso",
+    "addr:housenumber": "10",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+3902582881",
+    "website": "https://www.bain.it/"
+   }
+  },
+  {
+   "id": "node/3877990566",
+   "lat": 45.469203,
+   "lon": 9.19394,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "addr:street": "Via Monte Napoleone",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/11750407701",
+   "lat": 45.459673,
+   "lon": 9.181347,
+   "kind": "amenity/fast_food",
+   "name": "Bali’s turkish kebap",
+   "tags": {
+    "name": "Bali’s turkish kebap",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3877992129",
+   "lat": 45.469923,
+   "lon": 9.192854,
+   "kind": "shop/shoes",
+   "name": "Bally",
+   "tags": {
+    "name": "Bally",
+    "shop": "shoes",
+    "addr:street": "Via Monte Napoleone",
+    "addr:housenumber": "29",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Sa 10:30-19:00; Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/11143595818",
+   "lat": 45.469775,
+   "lon": 9.19311,
+   "kind": "shop/clothes",
+   "name": "Balmain",
+   "tags": {
+    "name": "Balmain",
+    "shop": "clothes",
+    "addr:street": "Via Monte Napoleone",
+    "addr:housenumber": "27d",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/12183781543",
+   "lat": 45.464512,
+   "lon": 9.181235,
+   "kind": "amenity/cafe",
+   "name": "Baltic bar",
+   "tags": {
+    "name": "Baltic bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4540472790",
+   "lat": 45.470497,
+   "lon": 9.192946,
+   "kind": "amenity/bar",
+   "name": "Bamboobar",
+   "tags": {
+    "name": "Bamboobar",
+    "amenity": "bar",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "31",
+    "website": "https://www.armanihotelmilano.com/it/bar-e-ristorante/armani-bamboo-bar/"
+   }
+  },
+  {
+   "id": "node/3018903705",
+   "lat": 45.463327,
+   "lon": 9.199896,
+   "kind": "amenity/bank",
+   "name": "Banca Agricola Popolare di Sicilia",
+   "tags": {
+    "name": "Banca Agricola Popolare di Sicilia",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/11780701558",
+   "lat": 45.468934,
+   "lon": 9.184168,
+   "kind": "office/company",
+   "name": "Banca Aidexa",
+   "tags": {
+    "name": "Banca Aidexa",
+    "office": "company",
+    "addr:street": "Via Cusani",
+    "addr:housenumber": "10",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "website": "https://www.aidexa.it/en/"
+   }
+  },
+  {
+   "id": "node/3253255605",
+   "lat": 45.465004,
+   "lon": 9.182667,
+   "kind": "amenity/bank",
+   "name": "Banca Centropadana",
+   "tags": {
+    "name": "Banca Centropadana",
+    "amenity": "bank",
+    "addr:street": "Piazza degli Affari",
+    "addr:housenumber": "5",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:35-13:25,14:35-16:15",
+    "phone": "+39 02 72023057"
+   }
+  },
+  {
+   "id": "node/1836685251",
+   "lat": 45.464953,
+   "lon": 9.188654,
+   "kind": "amenity/bank",
+   "name": "Banca Cesare Ponti",
+   "tags": {
+    "name": "Banca Cesare Ponti",
+    "amenity": "bank",
+    "addr:street": "Piazza del Duomo",
+    "addr:housenumber": "19",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4250033630",
+   "lat": 45.467609,
+   "lon": 9.205177,
+   "kind": "amenity/bank",
+   "name": "Banca Consulia",
+   "tags": {
+    "name": "Banca Consulia",
+    "amenity": "bank",
+    "addr:street": "Corso Monforte",
+    "addr:housenumber": "52",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "website": "https://www.bancaconsulia.it/"
+   }
+  },
+  {
+   "id": "node/13423541350",
+   "lat": 45.464394,
+   "lon": 9.185382,
+   "kind": "amenity/bank",
+   "name": "Banca d'Italia",
+   "tags": {
+    "name": "Banca d'Italia",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4394860241",
+   "lat": 45.468951,
+   "lon": 9.183223,
+   "kind": "amenity/bank",
+   "name": "Banca del Piemonte",
+   "tags": {
+    "name": "Banca del Piemonte",
+    "amenity": "bank",
+    "addr:street": "Foro Buonaparte",
+    "addr:housenumber": "10n01",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 72011262"
+   }
+  },
+  {
+   "id": "node/2400614077",
+   "lat": 45.468466,
+   "lon": 9.191227,
+   "kind": "amenity/bank",
+   "name": "Banca di Asti",
+   "tags": {
+    "name": "Banca di Asti",
+    "amenity": "bank",
+    "addr:street": "Via Alessandro Manzoni",
+    "addr:housenumber": "12",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "phone": "+39 02 551 7788"
+   }
+  },
+  {
+   "id": "node/441161269",
+   "lat": 45.462481,
+   "lon": 9.198299,
+   "kind": "amenity/bank",
+   "name": "Banca di Piacenza",
+   "tags": {
+    "name": "Banca di Piacenza",
+    "amenity": "bank",
+    "addr:street": "Corso di Porta Vittoria",
+    "addr:housenumber": "7",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13148886053",
+   "lat": 45.464969,
+   "lon": 9.188142,
+   "kind": "amenity/bank",
+   "name": "Banca Mediolanum",
+   "tags": {
+    "name": "Banca Mediolanum",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:15-18:45"
+   }
+  },
+  {
+   "id": "node/13227393723",
+   "lat": 45.465527,
+   "lon": 9.187822,
+   "kind": "amenity/bank",
+   "name": "Banca Mediolanum",
+   "tags": {
+    "name": "Banca Mediolanum",
+    "amenity": "bank",
+    "addr:street": "Via Santa Margherita",
+    "addr:housenumber": "1a",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4741096489",
+   "lat": 45.465335,
+   "lon": 9.20044,
+   "kind": "amenity/bank",
+   "name": "Banca Mediolanum",
+   "tags": {
+    "name": "Banca Mediolanum",
+    "amenity": "bank",
+    "addr:street": "Via Uberto Visconti di Modrone",
+    "addr:housenumber": "18",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/13227393712",
+   "lat": 45.465396,
+   "lon": 9.188036,
+   "kind": "amenity/bank",
+   "name": "Banca Patrimoni Sella & C.",
+   "tags": {
+    "name": "Banca Patrimoni Sella & C.",
+    "amenity": "bank",
+    "addr:street": "Via Santa Margherita",
+    "addr:housenumber": "4",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/1901845016",
+   "lat": 45.461654,
+   "lon": 9.190424,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Bari",
+   "tags": {
+    "name": "Banca Popolare di Bari",
+    "amenity": "bank",
+    "addr:street": "Via Flavio Baracchini",
+    "addr:housenumber": "2",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2302963469",
+   "lat": 45.465841,
+   "lon": 9.18189,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Lodi",
+   "tags": {
+    "name": "Banca Popolare di Lodi",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/268598843",
+   "lat": 45.462102,
+   "lon": 9.202525,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Milano",
+   "tags": {
+    "name": "Banca Popolare di Milano",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7217833876",
+   "lat": 45.457221,
+   "lon": 9.19045,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Puglia e Basilicata",
+   "tags": {
+    "name": "Banca Popolare di Puglia e Basilicata",
+    "amenity": "bank",
+    "addr:street": "Via Santa Sofia",
+    "addr:housenumber": "18",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "phone": "+390286453958"
+   }
+  },
+  {
+   "id": "node/11135083990",
+   "lat": 45.462872,
+   "lon": 9.176772,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "bank",
+    "addr:street": "Largo Fra' Agostino Gemelli",
+    "addr:housenumber": "1",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:30-13:30,14:45-16:00"
+   }
+  },
+  {
+   "id": "node/12866699152",
+   "lat": 45.463017,
+   "lon": 9.199192,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "bank",
+    "addr:street": "Via Colonnetta",
+    "addr:housenumber": "5",
+    "addr:postcode": "20122"
+   }
+  },
+  {
+   "id": "node/4448816768",
+   "lat": 45.466604,
+   "lon": 9.199235,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "bank",
+    "addr:street": "Via Cino Del Duca",
+    "addr:housenumber": "12",
+    "addr:postcode": "20122",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:30-13:30,14:45-15:45",
+    "contact:phone": "+39 02 778 7851"
+   }
+  },
+  {
+   "id": "node/5033959470",
+   "lat": 45.463791,
+   "lon": 9.183441,
+   "kind": "amenity/atm",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5033959471",
+   "lat": 45.463571,
+   "lon": 9.183673,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "bank",
+    "addr:street": "Via Santa Maria Fulcorina",
+    "addr:housenumber": "1",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5798824017",
+   "lat": 45.457795,
+   "lon": 9.193263,
+   "kind": "amenity/bank",
+   "name": "Banca Popolare di Sondrio",
+   "tags": {
+    "name": "Banca Popolare di Sondrio",
+    "amenity": "bank",
+    "addr:street": "Corso di Porta Romana",
+    "addr:housenumber": "48",
+    "addr:postcode": "20122",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5183396937",
+   "lat": 45.466521,
+   "lon": 9.187789,
+   "kind": "amenity/bank",
+   "name": "Banca Prossima",
+   "tags": {
+    "name": "Banca Prossima",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-13:30,14:45-16:15;Sa 08:30-12:45;PH closed"
+   }
+  },
+  {
+   "id": "node/4170002989",
+   "lat": 45.462838,
+   "lon": 9.188844,
+   "kind": "amenity/bank",
+   "name": "Banca Reale",
+   "tags": {
+    "name": "Banca Reale",
+    "amenity": "bank",
+    "addr:street": "Via Gaetano Giardino",
+    "addr:housenumber": "4",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/7235042663",
+   "lat": 45.4617,
+   "lon": 9.189514,
+   "kind": "amenity/bank",
+   "name": "Banca Sella",
+   "tags": {
+    "name": "Banca Sella",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9960430414",
+   "lat": 45.467744,
+   "lon": 9.175734,
+   "kind": "amenity/bank",
+   "name": "Banca Valsabbina",
+   "tags": {
+    "name": "Banca Valsabbina",
+    "amenity": "bank",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "15n01",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:20-13:20,14:30-16:00",
+    "phone": "+390280506160",
+    "website": "https://www.bancavalsabbina.com"
+   }
+  },
+  {
+   "id": "node/2219768030",
+   "lat": 45.464435,
+   "lon": 9.187749,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Piazza dei Mercanti",
+    "addr:housenumber": "5",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3308385078",
+   "lat": 45.475884,
+   "lon": 9.194905,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Via Filippo Turati",
+    "addr:housenumber": "26",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:30-13:30,14:45-15:45",
+    "phone": "+39 02 29005362"
+   }
+  },
+  {
+   "id": "node/4381967519",
+   "lat": 45.466196,
+   "lon": 9.188465,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Via Santa Margherita",
+    "addr:housenumber": "5",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5271533929",
+   "lat": 45.471978,
+   "lon": 9.184145,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Via Pontaccio",
+    "addr:housenumber": "23",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5271534098",
+   "lat": 45.468072,
+   "lon": 9.183064,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Largo Cairoli",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/5789449162",
+   "lat": 45.468227,
+   "lon": 9.175721,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Piazzale Luigi Cadorna",
+    "addr:housenumber": "14/16",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 08:20-13:20, 14:30-16:30; Sa-Su off",
+    "phone": "+3902809626",
+    "website": "https://www.bancobpm.it/trova-filiali/tutte-le-filiali/lombardia/MI/MILANO-00370/"
+   }
+  },
+  {
+   "id": "node/5841697410",
+   "lat": 45.466717,
+   "lon": 9.19353,
+   "kind": "amenity/bank",
+   "name": "Banco BPM",
+   "tags": {
+    "name": "Banco BPM",
+    "amenity": "bank",
+    "addr:street": "Piazza Filippo Meda",
+    "addr:housenumber": "4",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/2219734551",
+   "lat": 45.464475,
+   "lon": 9.183345,
+   "kind": "amenity/bank",
+   "name": "Banco Desio",
+   "tags": {
+    "name": "Banco Desio",
+    "amenity": "bank",
+    "addr:street": "Via della Posta",
+    "addr:housenumber": "8;10",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "phone": "+39 02 8808111"
+   }
+  },
+  {
+   "id": "node/2668881632",
+   "lat": 45.466033,
+   "lon": 9.175332,
+   "kind": "amenity/bank",
+   "name": "Banco Desio",
+   "tags": {
+    "name": "Banco Desio",
+    "amenity": "bank",
+    "addr:street": "Largo Paolo D'Ancona",
+    "addr:housenumber": "1/8",
+    "addr:postcode": "20123",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Th 08:30-13:00, 14:30-16:45; Fr 08:30-13:00, 14:30-16:15; Sa-Su off",
+    "phone": "+390272170211"
+   }
+  },
+  {
+   "id": "node/3675020820",
+   "lat": 45.477054,
+   "lon": 9.188736,
+   "kind": "amenity/bank",
+   "name": "Banco Desio",
+   "tags": {
+    "name": "Banco Desio",
+    "amenity": "bank",
+    "addr:street": "Via della Moscova",
+    "addr:housenumber": "30/32",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/3686990526",
+   "lat": 45.466759,
+   "lon": 9.183398,
+   "kind": "amenity/bank",
+   "name": "Banco di Sardegna",
+   "tags": {
+    "name": "Banco di Sardegna",
+    "amenity": "bank",
+    "addr:street": "Via Giorgio Giulini",
+    "addr:housenumber": "4",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4457567621",
+   "lat": 45.472509,
+   "lon": 9.183946,
+   "kind": "shop/hifi",
+   "name": "Bang & Olufsen",
+   "tags": {
+    "name": "Bang & Olufsen",
+    "shop": "hifi",
+    "addr:street": "Corso Giuseppe Garibaldi",
+    "addr:housenumber": "2",
+    "addr:postcode": "20121",
+    "addr:city": "Milano",
+    "opening_hours": "Mo-Fr 09:00-13:30, 15:00-19:00; Sa 15:00-19:00"
+   }
+  },
+  {
+   "id": "node/7643377889",
+   "lat": 45.468818,
+   "lon": 9.196605,
+   "kind": "shop/clothes",
+   "name": "Banner",
+   "tags": {
+    "name": "Banner",
+    "shop": "clothes",
+    "addr:street": "Via Sant'Andrea",
+    "addr:housenumber": "8/a",
+    "addr:postcode": "20121",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/10554424052",
+   "lat": 45.461315,
+   "lon": 9.186062,
+   "kind": "amenity/fast_food",
+   "name": "Bao Buono",
+   "tags": {
+    "name": "Bao Buono",
+    "amenity": "fast_food",
+    "addr:street": "Via della Palla",
+    "addr:housenumber": "3n03",
+    "addr:postcode": "20123",
+    "addr:city": "Milano"
+   }
+  },
+  {
+   "id": "node/4741096569",
+   "lat": 45.462953,
+   "lon": 9.201165,
+   "kind": "amenity/cafe",
+   "name": "Bar al Chiossetto",
+   "tags": {
+    "name": "Bar al Chiossetto",
+    "amenity": "cafe"
+   }
+  }
+ ]
+}

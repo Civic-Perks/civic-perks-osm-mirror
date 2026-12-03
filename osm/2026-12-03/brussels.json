@@ -1,0 +1,3617 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "brussels",
+ "point": {
+  "lat": 50.84667,
+  "lon": 4.35167
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.744Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/6259353400",
+   "lat": 50.844154,
+   "lon": 4.355291,
+   "kind": "amenity/cafe",
+   "name": "... by Lefty",
+   "tags": {
+    "name": "... by Lefty",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11137308166",
+   "lat": 50.85611,
+   "lon": 4.354501,
+   "kind": "amenity/pub",
+   "name": "'t Genot",
+   "tags": {
+    "name": "'t Genot",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/4413734368",
+   "lat": 50.846258,
+   "lon": 4.35297,
+   "kind": "amenity/restaurant",
+   "name": "'T Kelderke",
+   "tags": {
+    "name": "'T Kelderke",
+    "amenity": "restaurant",
+    "opening_hours": "Su-Th 12:00-23:00; Fr,Sa 12:00-00:00",
+    "contact:phone": "+32 2 513 73 44",
+    "contact:website": "https://www.restaurant-het-kelderke.be"
+   }
+  },
+  {
+   "id": "node/838968810",
+   "lat": 50.84744,
+   "lon": 4.349661,
+   "kind": "amenity/bar",
+   "name": "'t Zuidpaleis",
+   "tags": {
+    "name": "'t Zuidpaleis",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11212073364",
+   "lat": 50.852632,
+   "lon": 4.349215,
+   "kind": "tourism/artwork",
+   "name": "\"À la Grisette\" kapsel uit 1830 - Coiffure à la Grisette de 1830",
+   "tags": {
+    "name": "\"À la Grisette\" kapsel uit 1830 - Coiffure à la Grisette de 1830",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4413908645",
+   "lat": 50.846499,
+   "lon": 4.350423,
+   "kind": "shop/jewelry",
+   "name": "\"O\" Contemporary",
+   "tags": {
+    "name": "\"O\" Contemporary",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/11861515229",
+   "lat": 50.850416,
+   "lon": 4.348163,
+   "kind": "tourism/artwork",
+   "name": "(Casse-toi alors) pauvre canard !",
+   "tags": {
+    "name": "(Casse-toi alors) pauvre canard !",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/343893243",
+   "lat": 50.8506,
+   "lon": 4.359958,
+   "kind": "amenity/community_centre",
+   "name": "[PIAS]",
+   "tags": {
+    "name": "[PIAS]",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/5248540705",
+   "lat": 50.837563,
+   "lon": 4.360475,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su,PH off",
+    "contact:phone": "+32 2 540 26 29",
+    "contact:website": "https://www.stories.com/be/Stores/Belgium"
+   }
+  },
+  {
+   "id": "node/9519554582",
+   "lat": 50.851326,
+   "lon": 4.350866,
+   "kind": "tourism/attraction",
+   "name": "#BXL♥",
+   "tags": {
+    "name": "#BXL♥",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/4413933728",
+   "lat": 50.847476,
+   "lon": 4.351567,
+   "kind": "shop/gift",
+   "name": "€uro Souvenirs",
+   "tags": {
+    "name": "€uro Souvenirs",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4418284370",
+   "lat": 50.845895,
+   "lon": 4.349663,
+   "kind": "shop/clothes",
+   "name": "0.9 Vintage Passion",
+   "tags": {
+    "name": "0.9 Vintage Passion",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/10020696471",
+   "lat": 50.843637,
+   "lon": 4.344005,
+   "kind": "shop/variety_store",
+   "name": "1 €uro Shop",
+   "tags": {
+    "name": "1 €uro Shop",
+    "shop": "variety_store",
+    "opening_hours": "09:00-20:00"
+   }
+  },
+  {
+   "id": "node/4031338670",
+   "lat": 50.838081,
+   "lon": 4.359911,
+   "kind": "amenity/parking_entrance",
+   "name": "2 Portes",
+   "tags": {
+    "name": "2 Portes",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4031338671",
+   "lat": 50.838347,
+   "lon": 4.36055,
+   "kind": "amenity/parking_entrance",
+   "name": "2 Portes",
+   "tags": {
+    "name": "2 Portes",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4031338672",
+   "lat": 50.838146,
+   "lon": 4.360357,
+   "kind": "amenity/parking",
+   "name": "2 Portes",
+   "tags": {
+    "name": "2 Portes",
+    "amenity": "parking",
+    "website": "https://www.interparking.be/find-parking/2%20Portes"
+   }
+  },
+  {
+   "id": "node/490685099",
+   "lat": 50.83695,
+   "lon": 4.358544,
+   "kind": "amenity/parking_entrance",
+   "name": "2 Portes",
+   "tags": {
+    "name": "2 Portes",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "way/14476247",
+   "lat": 50.837904,
+   "lon": 4.359717,
+   "kind": "amenity/parking",
+   "name": "2 Portes",
+   "tags": {
+    "name": "2 Portes",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/13664607798",
+   "lat": 50.846147,
+   "lon": 4.353872,
+   "kind": "office/consulting",
+   "name": "21 Solutions",
+   "tags": {
+    "name": "21 Solutions",
+    "office": "consulting",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+32 2 502 99 93",
+    "contact:website": "https://www.21solutions.eu/"
+   }
+  },
+  {
+   "id": "node/4418285662",
+   "lat": 50.845804,
+   "lon": 4.349916,
+   "kind": "shop/clothes",
+   "name": "2be",
+   "tags": {
+    "name": "2be",
+    "shop": "clothes",
+    "contact:website": "https://2bebrussels.be/"
+   }
+  },
+  {
+   "id": "node/4194998989",
+   "lat": 50.85451,
+   "lon": 4.354742,
+   "kind": "tourism/hostel",
+   "name": "2GO4 City Center",
+   "tags": {
+    "name": "2GO4 City Center",
+    "tourism": "hostel",
+    "contact:phone": "+32 2 219 30 19",
+    "contact:website": "https://www.2go4.be/"
+   }
+  },
+  {
+   "id": "node/10604650127",
+   "lat": 50.847005,
+   "lon": 4.353357,
+   "kind": "tourism/hostel",
+   "name": "2GO4 Grand Place",
+   "tags": {
+    "name": "2GO4 Grand Place",
+    "tourism": "hostel",
+    "contact:phone": "+32 2 219 30 19",
+    "contact:website": "https://www.2go4.be/"
+   }
+  },
+  {
+   "id": "node/4417795655",
+   "lat": 50.844392,
+   "lon": 4.358816,
+   "kind": "amenity/event_space",
+   "name": "4041",
+   "tags": {
+    "name": "4041",
+    "amenity": "event_space"
+   }
+  },
+  {
+   "id": "node/4553116326",
+   "lat": 50.845086,
+   "lon": 4.355105,
+   "kind": "tourism/gallery",
+   "name": "47 Art",
+   "tags": {
+    "name": "47 Art",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/11099359151",
+   "lat": 50.857304,
+   "lon": 4.349072,
+   "kind": "amenity/love_hotel",
+   "name": "5th Avenue",
+   "tags": {
+    "name": "5th Avenue",
+    "amenity": "love_hotel"
+   }
+  },
+  {
+   "id": "node/5547611019",
+   "lat": 50.844534,
+   "lon": 4.354241,
+   "kind": "leisure/escape_game",
+   "name": "60 minutes",
+   "tags": {
+    "name": "60 minutes",
+    "leisure": "escape_game",
+    "website": "https://60minutes.be/"
+   }
+  },
+  {
+   "id": "node/13249735318",
+   "lat": 50.845987,
+   "lon": 4.348343,
+   "kind": "shop/antiques",
+   "name": "69",
+   "tags": {
+    "name": "69",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/4880766995",
+   "lat": 50.845749,
+   "lon": 4.349496,
+   "kind": "shop/music",
+   "name": "72 Records",
+   "tags": {
+    "name": "72 Records",
+    "shop": "music"
+   }
+  },
+  {
+   "id": "node/4413385342",
+   "lat": 50.848538,
+   "lon": 4.352326,
+   "kind": "amenity/cafe",
+   "name": "8tea5",
+   "tags": {
+    "name": "8tea5",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 10:30-20:00; Su 12:00-18:00",
+    "contact:website": "http://www.8tea5.com/locations/brussels/"
+   }
+  },
+  {
+   "id": "node/2522237922",
+   "lat": 50.84877,
+   "lon": 4.347442,
+   "kind": "amenity/restaurant",
+   "name": "9 et voisins",
+   "tags": {
+    "name": "9 et voisins",
+    "amenity": "restaurant",
+    "contact:phone": "+32 2 512 90 49",
+    "contact:website": "https://9-et-voisins.be"
+   }
+  },
+  {
+   "id": "node/3382931997",
+   "lat": 50.846572,
+   "lon": 4.359242,
+   "kind": "tourism/hotel",
+   "name": "9hotel Central",
+   "tags": {
+    "name": "9hotel Central",
+    "tourism": "hotel",
+    "opening_hours": "24/7",
+    "contact:phone": "+32 2 504 99 10",
+    "contact:website": "https://www.9-hotel-collection.com/en/our-hotels/our-hotels-brussels/central-brussels"
+   }
+  },
+  {
+   "id": "node/4818472863",
+   "lat": 50.842269,
+   "lon": 4.355714,
+   "kind": "tourism/hotel",
+   "name": "9hotel Sablon",
+   "tags": {
+    "name": "9hotel Sablon",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 880 07 01",
+    "contact:website": "https://www.9-hotel-sablon-brussels.be/"
+   }
+  },
+  {
+   "id": "node/4461505043",
+   "lat": 50.849372,
+   "lon": 4.349799,
+   "kind": "amenity/restaurant",
+   "name": "A l'Angolo",
+   "tags": {
+    "name": "A l'Angolo",
+    "amenity": "restaurant",
+    "opening_hours": "12:00-23:00; Fr,Sa 12:00-00:00",
+    "contact:phone": "+32 2 732 37 27",
+    "contact:website": "https://alangolo.be/"
+   }
+  },
+  {
+   "id": "node/4120117089",
+   "lat": 50.848389,
+   "lon": 4.352265,
+   "kind": "amenity/pub",
+   "name": "À l'Imaige Nostre-Dame",
+   "tags": {
+    "name": "À l'Imaige Nostre-Dame",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2665166486",
+   "lat": 50.839159,
+   "lon": 4.360799,
+   "kind": "amenity/restaurant",
+   "name": "à l'Ombre de la Ville",
+   "tags": {
+    "name": "à l'Ombre de la Ville",
+    "amenity": "restaurant",
+    "website": "https://alombredelaville.com/"
+   }
+  },
+  {
+   "id": "node/1488409184",
+   "lat": 50.848295,
+   "lon": 4.351217,
+   "kind": "amenity/pub",
+   "name": "À La Bécasse",
+   "tags": {
+    "name": "À La Bécasse",
+    "amenity": "pub",
+    "opening_hours": "Mo-Su 11:00-24:00",
+    "contact:website": "https://www.alabecasse.com/"
+   }
+  },
+  {
+   "id": "node/11958341639",
+   "lat": 50.84092,
+   "lon": 4.355597,
+   "kind": "shop/jewelry",
+   "name": "À la bonne heure",
+   "tags": {
+    "name": "À la bonne heure",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/6761577317",
+   "lat": 50.848604,
+   "lon": 4.366967,
+   "kind": "healthcare/alternative",
+   "name": "À la Bonne Santé",
+   "tags": {
+    "name": "À la Bonne Santé",
+    "healthcare": "alternative",
+    "opening_hours": "PH,Mo-Su 12:00-21:00"
+   }
+  },
+  {
+   "id": "node/2624442123",
+   "lat": 50.842997,
+   "lon": 4.346311,
+   "kind": "tourism/hotel",
+   "name": "À la Grande Cloche",
+   "tags": {
+    "name": "À la Grande Cloche",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 512 61 40",
+    "contact:website": "https://www.hotelgrandecloche.com"
+   }
+  },
+  {
+   "id": "node/4480414658",
+   "lat": 50.848624,
+   "lon": 4.356268,
+   "kind": "amenity/pub",
+   "name": "À la Mort Subite",
+   "tags": {
+    "name": "À la Mort Subite",
+    "amenity": "pub",
+    "opening_hours": "Mo-Sa 11:00-01:00; Su 12:00-24:00",
+    "contact:phone": "+32 2 513 13 18",
+    "contact:website": "https://www.alamortsubite.com/en"
+   }
+  },
+  {
+   "id": "node/13723985858",
+   "lat": 50.844707,
+   "lon": 4.33787,
+   "kind": "shop/confectionery",
+   "name": "a&h Nuts",
+   "tags": {
+    "name": "a&h Nuts",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/12668682410",
+   "lat": 50.850358,
+   "lon": 4.359571,
+   "kind": "office/architect",
+   "name": "A2RC Architects",
+   "tags": {
+    "name": "A2RC Architects",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/10556593291",
+   "lat": 50.849744,
+   "lon": 4.365705,
+   "kind": "office/insurance",
+   "name": "AAA CapitalAssur",
+   "tags": {
+    "name": "AAA CapitalAssur",
+    "office": "insurance",
+    "opening_hours": "Mo 09:00-12:30,14:00-18:00; Tu-Fr 09:00-12:30",
+    "contact:phone": "+32 2 517 02 11",
+    "contact:website": "https://www.aaacapitalassur.be/bureau-courtiers-aaacapitalassur/"
+   }
+  },
+  {
+   "id": "node/6258281589",
+   "lat": 50.843915,
+   "lon": 4.354199,
+   "kind": "shop/tattoo",
+   "name": "Aargh Tatoo",
+   "tags": {
+    "name": "Aargh Tatoo",
+    "shop": "tattoo"
+   }
+  },
+  {
+   "id": "node/4418285510",
+   "lat": 50.854342,
+   "lon": 4.356853,
+   "kind": "shop/clothes",
+   "name": "AB",
+   "tags": {
+    "name": "AB",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6354175928",
+   "lat": 50.849796,
+   "lon": 4.350523,
+   "kind": "shop/travel_agency",
+   "name": "AB Tours",
+   "tags": {
+    "name": "AB Tours",
+    "shop": "travel_agency",
+    "contact:phone": "+32 2 218 80 90",
+    "contact:website": "https://abtours.be"
+   }
+  },
+  {
+   "id": "node/2521208371",
+   "lat": 50.850237,
+   "lon": 4.347348,
+   "kind": "amenity/fast_food",
+   "name": "ABC-MATEOS",
+   "tags": {
+    "name": "ABC-MATEOS",
+    "amenity": "fast_food",
+    "shop": "seafood"
+   }
+  },
+  {
+   "id": "node/5585070523",
+   "lat": 50.848616,
+   "lon": 4.365725,
+   "kind": "amenity/bank",
+   "name": "ABN-AMRO",
+   "tags": {
+    "name": "ABN-AMRO",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3285060190",
+   "lat": 50.845516,
+   "lon": 4.352429,
+   "kind": "amenity/restaurant",
+   "name": "ABrussel",
+   "tags": {
+    "name": "ABrussel",
+    "amenity": "restaurant",
+    "opening_hours": "Mo 18:00-22:00; Tu-Sa 12:00-14:00,18:00-22:00; Su,PH off",
+    "contact:phone": "+32 2 649 01 19",
+    "contact:website": "http://www.abrussel.be/"
+   }
+  },
+  {
+   "id": "node/10048833338",
+   "lat": 50.841381,
+   "lon": 4.354795,
+   "kind": "tourism/gallery",
+   "name": "Absolute",
+   "tags": {
+    "name": "Absolute",
+    "tourism": "gallery",
+    "contact:website": "https://www.absoluteartgallery.com"
+   }
+  },
+  {
+   "id": "node/10839652876",
+   "lat": 50.847093,
+   "lon": 4.347802,
+   "kind": "office/company",
+   "name": "ABW",
+   "tags": {
+    "name": "ABW",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10259845103",
+   "lat": 50.842551,
+   "lon": 4.352995,
+   "kind": "office/publisher",
+   "name": "Academic and Scientific Publishers",
+   "tags": {
+    "name": "Academic and Scientific Publishers",
+    "office": "publisher",
+    "contact:website": "https://www.aspeditions.be/"
+   }
+  },
+  {
+   "id": "node/1681605271",
+   "lat": 50.842368,
+   "lon": 4.365561,
+   "kind": "amenity/college",
+   "name": "Académie royale de Langue et Littératures de Belgique",
+   "tags": {
+    "name": "Académie royale de Langue et Littératures de Belgique",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/1681600986",
+   "lat": 50.841982,
+   "lon": 4.365392,
+   "kind": "amenity/college",
+   "name": "Académie royale de Médecine de Belgique - Koninklijke Academie voor Geneeskunde van België",
+   "tags": {
+    "name": "Académie royale de Médecine de Belgique - Koninklijke Academie voor Geneeskunde van België",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/2624442116",
+   "lat": 50.840722,
+   "lon": 4.342294,
+   "kind": "amenity/school",
+   "name": "Académie royale des Beaux-Arts",
+   "tags": {
+    "name": "Académie royale des Beaux-Arts",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/257572890",
+   "lat": 50.842722,
+   "lon": 4.349007,
+   "kind": "amenity/school",
+   "name": "Académie royale des Beaux-Arts",
+   "tags": {
+    "name": "Académie royale des Beaux-Arts",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/257712234",
+   "lat": 50.843904,
+   "lon": 4.347861,
+   "kind": "amenity/school",
+   "name": "Académie royale des Beaux-Arts (École supérieure)",
+   "tags": {
+    "name": "Académie royale des Beaux-Arts (École supérieure)",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/1681609749",
+   "lat": 50.842265,
+   "lon": 4.365664,
+   "kind": "amenity/college",
+   "name": "Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique",
+   "tags": {
+    "name": "Académie royale des Sciences, des Lettres et des Beaux-Arts de Belgique",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/2514211629",
+   "lat": 50.844155,
+   "lon": 4.357955,
+   "kind": "amenity/school",
+   "name": "Academy Make up for ever",
+   "tags": {
+    "name": "Academy Make up for ever",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/2620469499",
+   "lat": 50.855736,
+   "lon": 4.355471,
+   "kind": "office/employment_agency",
+   "name": "Accent",
+   "tags": {
+    "name": "Accent",
+    "office": "employment_agency",
+    "contact:website": "https://www.accentjobs.be"
+   }
+  },
+  {
+   "id": "node/12388099246",
+   "lat": 50.853536,
+   "lon": 4.351171,
+   "kind": "office/association",
+   "name": "Accolage",
+   "tags": {
+    "name": "Accolage",
+    "office": "association",
+    "contact:website": "https://www.accolage.be"
+   }
+  },
+  {
+   "id": "node/4692698038",
+   "lat": 50.849944,
+   "lon": 4.346738,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:30-19:00",
+    "contact:phone": "+32 2 808 76 82",
+    "contact:website": "https://www.aceandtate.com/be/stores/brussels-rue-antoine-dansaert"
+   }
+  },
+  {
+   "id": "node/4413876044",
+   "lat": 50.846758,
+   "lon": 4.350158,
+   "kind": "shop/pawnbroker",
+   "name": "Achat Or",
+   "tags": {
+    "name": "Achat Or",
+    "shop": "pawnbroker"
+   }
+  },
+  {
+   "id": "node/4413881991",
+   "lat": 50.846712,
+   "lon": 4.350402,
+   "kind": "shop/pawnbroker",
+   "name": "Achat Or",
+   "tags": {
+    "name": "Achat Or",
+    "shop": "pawnbroker"
+   }
+  },
+  {
+   "id": "node/7998165600",
+   "lat": 50.838275,
+   "lon": 4.359664,
+   "kind": "office/notary",
+   "name": "Actalys",
+   "tags": {
+    "name": "Actalys",
+    "office": "notary",
+    "opening_hours": "Mo,Tu,Th,Fr 08:30-18:30; We 13:30-18:30",
+    "contact:phone": "+32 2 513 89 55",
+    "contact:website": "https://www.actalys.be"
+   }
+  },
+  {
+   "id": "node/13910081514",
+   "lat": 50.854176,
+   "lon": 4.358196,
+   "kind": "shop/variety_store",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 09:30-19:30"
+   }
+  },
+  {
+   "id": "way/244955988",
+   "lat": 50.848242,
+   "lon": 4.34699,
+   "kind": "shop/variety_store",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Sa 09:00-18:30"
+   }
+  },
+  {
+   "id": "node/9650304174",
+   "lat": 50.856901,
+   "lon": 4.351565,
+   "kind": "office/employment_agency",
+   "name": "Actiris Bruxelles - Actiris Brussel",
+   "tags": {
+    "name": "Actiris Bruxelles - Actiris Brussel",
+    "office": "employment_agency",
+    "opening_hours": "Mo-Fr 08:30-12:30,13:30-16:30",
+    "contact:phone": "+32 800 35 123",
+    "contact:website": "https://www.actiris.brussels/fr/citoyens/detail-d-un-contact/4796-bruxelles"
+   }
+  },
+  {
+   "id": "node/11376082345",
+   "lat": 50.852674,
+   "lon": 4.36577,
+   "kind": "office/employment_agency",
+   "name": "Actiris Contrôle de disponibilité - Actiris Controle van beschikbaarheid",
+   "tags": {
+    "name": "Actiris Contrôle de disponibilité - Actiris Controle van beschikbaarheid",
+    "office": "employment_agency",
+    "opening_hours": "Mo-Th 09:00-12:00,13:00-16:00; Th-Su off; PH off",
+    "contact:website": "https://www.actiris.brussels/fr/citoyens/controle-de-disponibilite/"
+   }
+  },
+  {
+   "id": "node/4553116323",
+   "lat": 50.845212,
+   "lon": 4.355015,
+   "kind": "shop/shoes",
+   "name": "Actitude.pt",
+   "tags": {
+    "name": "Actitude.pt",
+    "shop": "shoes",
+    "opening_hours": "Mo-Sa 11:00-18:30",
+    "contact:website": "https://www.actitude-pt.com/"
+   }
+  },
+  {
+   "id": "node/11407336356",
+   "lat": 50.848864,
+   "lon": 4.363659,
+   "kind": "office/union",
+   "name": "ACV-CSC Bouwindustrie & Energie",
+   "tags": {
+    "name": "ACV-CSC Bouwindustrie & Energie",
+    "office": "union"
+   }
+  },
+  {
+   "id": "node/4329756776",
+   "lat": 50.850276,
+   "lon": 4.347298,
+   "kind": "shop/convenience",
+   "name": "Ad Shop",
+   "tags": {
+    "name": "Ad Shop",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/749411490",
+   "lat": 50.850061,
+   "lon": 4.351718,
+   "kind": "tourism/apartment",
+   "name": "Adagio",
+   "tags": {
+    "name": "Adagio",
+    "tourism": "apartment",
+    "website": "https://www.adagio-city.com/",
+    "contact:website": "https://www.adagio-city.com/hotel-7242-aparthotel-adagio-brussels-grand-place/"
+   }
+  },
+  {
+   "id": "node/10911058544",
+   "lat": 50.849026,
+   "lon": 4.345739,
+   "kind": "amenity/cafe",
+   "name": "Addis Stories",
+   "tags": {
+    "name": "Addis Stories",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4348631536",
+   "lat": 50.848162,
+   "lon": 4.351822,
+   "kind": "shop/jewelry",
+   "name": "Adora",
+   "tags": {
+    "name": "Adora",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Sa 10:30-18:00; Su off; PH off",
+    "contact:website": "https://www.bijoux-adora.be/"
+   }
+  },
+  {
+   "id": "node/6109191685",
+   "lat": 50.840344,
+   "lon": 4.359967,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Sa 10:30-19:00"
+   }
+  },
+  {
+   "id": "node/5482933579",
+   "lat": 50.84805,
+   "lon": 4.34655,
+   "kind": "shop/clothes",
+   "name": "aesthete-kidswear",
+   "tags": {
+    "name": "aesthete-kidswear",
+    "shop": "clothes",
+    "contact:website": "https://aesthete-kidswear.com/"
+   }
+  },
+  {
+   "id": "node/11436035420",
+   "lat": 50.847801,
+   "lon": 4.34879,
+   "kind": "amenity/cafe",
+   "name": "Affligem",
+   "tags": {
+    "name": "Affligem",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 11:00-24:00+; Su 12:00-24:00+"
+   }
+  },
+  {
+   "id": "node/11255749224",
+   "lat": 50.853465,
+   "lon": 4.350314,
+   "kind": "shop/outpost",
+   "name": "Afhaalpunt Diepenboomgaard",
+   "tags": {
+    "name": "Afhaalpunt Diepenboomgaard",
+    "shop": "outpost",
+    "contact:website": "https://www.diepenboomgaard.be/"
+   }
+  },
+  {
+   "id": "node/2420204400",
+   "lat": 50.852804,
+   "lon": 4.346965,
+   "kind": "amenity/restaurant",
+   "name": "Africa",
+   "tags": {
+    "name": "Africa",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2339843382",
+   "lat": 50.848226,
+   "lon": 4.36499,
+   "kind": "amenity/restaurant",
+   "name": "Afro Luna",
+   "tags": {
+    "name": "Afro Luna",
+    "amenity": "restaurant",
+    "opening_hours": "Tu 16:30-24:00; We-Fr 12:00-14:30,16:30-24:00; Sa 15:00-01:00; Su 14:00-01:00"
+   }
+  },
+  {
+   "id": "node/2620469602",
+   "lat": 50.853935,
+   "lon": 4.35444,
+   "kind": "office/insurance",
+   "name": "AG Insurance",
+   "tags": {
+    "name": "AG Insurance",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/779745789",
+   "lat": 50.854014,
+   "lon": 4.353268,
+   "kind": "amenity/fast_food",
+   "name": "ag park",
+   "tags": {
+    "name": "ag park",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3975291788",
+   "lat": 50.840624,
+   "lon": 4.341931,
+   "kind": "shop/bakery",
+   "name": "Agadir Bakery",
+   "tags": {
+    "name": "Agadir Bakery",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13463783134",
+   "lat": 50.856151,
+   "lon": 4.356799,
+   "kind": "office/insurance",
+   "name": "Ageas Group SA",
+   "tags": {
+    "name": "Ageas Group SA",
+    "office": "insurance",
+    "contact:website": "https://www.ageas.com/"
+   }
+  },
+  {
+   "id": "node/4413385312",
+   "lat": 50.848667,
+   "lon": 4.352465,
+   "kind": "office/estate_agent",
+   "name": "Agencimmo",
+   "tags": {
+    "name": "Agencimmo",
+    "office": "estate_agent",
+    "contact:website": "https://agencimmo.be/"
+   }
+  },
+  {
+   "id": "node/10582800310",
+   "lat": 50.855163,
+   "lon": 4.355139,
+   "kind": "office/employment_agency",
+   "name": "AGO Jobs & HR",
+   "tags": {
+    "name": "AGO Jobs & HR",
+    "office": "employment_agency",
+    "contact:website": "https://www.ago.jobs"
+   }
+  },
+  {
+   "id": "node/2333276762",
+   "lat": 50.844549,
+   "lon": 4.355236,
+   "kind": "office/political_party",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "office": "political_party",
+    "contact:phone": "+32 2 549 68 56",
+    "contact:website": "https://www.agora.brussels/"
+   }
+  },
+  {
+   "id": "node/2341205042",
+   "lat": 50.847971,
+   "lon": 4.364618,
+   "kind": "amenity/restaurant",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6162224187",
+   "lat": 50.846576,
+   "lon": 4.354539,
+   "kind": "amenity/marketplace",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "amenity": "marketplace",
+    "opening_hours": "Mo-Th off; Fr 11:00-19:00; Sa,Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/835344858",
+   "lat": 50.846347,
+   "lon": 4.354995,
+   "kind": "amenity/bicycle_rental",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "amenity": "bicycle_rental",
+    "website": "https://www.villo.be/"
+   }
+  },
+  {
+   "id": "way/1364979062",
+   "lat": 50.8462,
+   "lon": 4.353861,
+   "kind": "shop/mall",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "shop": "mall",
+    "opening_hours": "Mo-Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "way/224509624",
+   "lat": 50.84618,
+   "lon": 4.354369,
+   "kind": "tourism/hotel",
+   "name": "Agora",
+   "tags": {
+    "name": "Agora",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 502 36 41",
+    "contact:website": "https://www.hotelagora.be"
+   }
+  },
+  {
+   "id": "node/9776537810",
+   "lat": 50.842602,
+   "lon": 4.34329,
+   "kind": "shop/baby_goods",
+   "name": "Aissatex",
+   "tags": {
+    "name": "Aissatex",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/13661268738",
+   "lat": 50.849043,
+   "lon": 4.364702,
+   "kind": "office/association",
+   "name": "AJILE",
+   "tags": {
+    "name": "AJILE",
+    "office": "association",
+    "opening_hours": "Mo-Fr 09:30-17:00",
+    "contact:phone": "+32 2 512 16 11",
+    "contact:website": "https://ajile.org/"
+   }
+  },
+  {
+   "id": "node/2482641367",
+   "lat": 50.855875,
+   "lon": 4.357752,
+   "kind": "amenity/restaurant",
+   "name": "Akai",
+   "tags": {
+    "name": "Akai",
+    "amenity": "restaurant",
+    "contact:website": "https://akaibrussels.com/"
+   }
+  },
+  {
+   "id": "node/4811189657",
+   "lat": 50.850706,
+   "lon": 4.358103,
+   "kind": "amenity/restaurant",
+   "name": "Aki Ramen",
+   "tags": {
+    "name": "Aki Ramen",
+    "amenity": "restaurant",
+    "opening_hours": "We-Fr 12:00-14:00,18:30-21:30; Sa 12:00-14:30, 18:30-21:30; PH off"
+   }
+  },
+  {
+   "id": "node/3118693286",
+   "lat": 50.847911,
+   "lon": 4.355214,
+   "kind": "amenity/cafe",
+   "name": "Aksum",
+   "tags": {
+    "name": "Aksum",
+    "amenity": "cafe",
+    "opening_hours": "Su-Fr 09:00-21:00; Sa 09:00-22:00",
+    "contact:website": "https://aksumcoffeehouse.com/en/location/aksum-coffee-house-bruxelles-5941"
+   }
+  },
+  {
+   "id": "node/12387221654",
+   "lat": 50.851791,
+   "lon": 4.365186,
+   "kind": "leisure/fitness_centre",
+   "name": "AKVMOVE Royale",
+   "tags": {
+    "name": "AKVMOVE Royale",
+    "leisure": "fitness_centre",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "contact:website": "https://akvmove.com"
+   }
+  },
+  {
+   "id": "node/3632161905",
+   "lat": 50.845132,
+   "lon": 4.353126,
+   "kind": "amenity/restaurant",
+   "name": "Al Barmaki",
+   "tags": {
+    "name": "Al Barmaki",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 19:00-24:00",
+    "contact:phone": "+32 2 513 08 34",
+    "contact:website": "https://www.albarmaki.be/"
+   }
+  },
+  {
+   "id": "node/5415874973",
+   "lat": 50.839935,
+   "lon": 4.349495,
+   "kind": "amenity/restaurant",
+   "name": "Al Jannah",
+   "tags": {
+    "name": "Al Jannah",
+    "amenity": "restaurant",
+    "opening_hours": "Th-Tu 12:00-22:30",
+    "contact:phone": "+32 2 514 08 44",
+    "contact:website": "https://www.aljannah.be/"
+   }
+  },
+  {
+   "id": "node/4416856031",
+   "lat": 50.852389,
+   "lon": 4.342924,
+   "kind": "amenity/fast_food",
+   "name": "Al Shami",
+   "tags": {
+    "name": "Al Shami",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3863699466",
+   "lat": 50.849003,
+   "lon": 4.365528,
+   "kind": "amenity/restaurant",
+   "name": "Al Solito Posto",
+   "tags": {
+    "name": "Al Solito Posto",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 12:00-14:30,18:00-22:30; Sa 18:00-22:30; Su off",
+    "contact:phone": "+32 2 217 34 19",
+    "contact:website": "https://alsolitoposto.be/"
+   }
+  },
+  {
+   "id": "node/11149153697",
+   "lat": 50.853213,
+   "lon": 4.340196,
+   "kind": "shop/bakery",
+   "name": "Al-Májd",
+   "tags": {
+    "name": "Al-Májd",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4361625530",
+   "lat": 50.848462,
+   "lon": 4.350343,
+   "kind": "amenity/restaurant",
+   "name": "Al.Karam",
+   "tags": {
+    "name": "Al.Karam",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4318363236",
+   "lat": 50.848184,
+   "lon": 4.35221,
+   "kind": "shop/optician",
+   "name": "Alain Afflelou",
+   "tags": {
+    "name": "Alain Afflelou",
+    "shop": "optician",
+    "opening_hours": "Mo 14:00-19:00; Tu-Fr 10:30-19:00; Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/11125454955",
+   "lat": 50.849941,
+   "lon": 4.36683,
+   "kind": "shop/hairdresser",
+   "name": "Alain Coiffure Création",
+   "tags": {
+    "name": "Alain Coiffure Création",
+    "shop": "hairdresser",
+    "opening_hours": "We 09:00-18:00; Th 10:30-20:00; Fr 09:00-18:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/12840688038",
+   "lat": 50.848457,
+   "lon": 4.366187,
+   "kind": "amenity/fast_food",
+   "name": "ALBA",
+   "tags": {
+    "name": "ALBA",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11697377800",
+   "lat": 50.841148,
+   "lon": 4.355906,
+   "kind": "shop/antiques",
+   "name": "Alban Bronsin",
+   "tags": {
+    "name": "Alban Bronsin",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/8734952881",
+   "lat": 50.84331,
+   "lon": 4.35601,
+   "kind": "amenity/restaurant",
+   "name": "albert",
+   "tags": {
+    "name": "albert",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Su 09:00-17:00",
+    "contact:website": "https://www.albert.brussels/"
+   }
+  },
+  {
+   "id": "way/474714746",
+   "lat": 50.843602,
+   "lon": 4.354721,
+   "kind": "amenity/parking",
+   "name": "Albertina-Square",
+   "tags": {
+    "name": "Albertina-Square",
+    "amenity": "parking",
+    "opening_hours": "Mo-Su 00:00-01:00,07:00-24:00",
+    "contact:website": "https://www.interparking.be/en/find-parking/albertine-square"
+   }
+  },
+  {
+   "id": "node/506179677",
+   "lat": 50.843846,
+   "lon": 4.354896,
+   "kind": "amenity/bicycle_rental",
+   "name": "Albertine - Albertina",
+   "tags": {
+    "name": "Albertine - Albertina",
+    "amenity": "bicycle_rental",
+    "website": "https://www.villo.be/"
+   }
+  },
+  {
+   "id": "relation/6981908",
+   "lat": 50.844063,
+   "lon": 4.355864,
+   "kind": "amenity/parking",
+   "name": "Albertine-Square - Albertina-Square",
+   "tags": {
+    "name": "Albertine-Square - Albertina-Square",
+    "amenity": "parking",
+    "opening_hours": "24/7",
+    "contact:website": "https://www.interparking.be/fr-BE/find-parking/Albertine-Square/"
+   }
+  },
+  {
+   "id": "node/10011440449",
+   "lat": 50.838674,
+   "lon": 4.359163,
+   "kind": "tourism/artwork",
+   "name": "Albertus",
+   "tags": {
+    "name": "Albertus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4633409093",
+   "lat": 50.848174,
+   "lon": 4.363681,
+   "kind": "shop/second_hand",
+   "name": "Ale G. Society",
+   "tags": {
+    "name": "Ale G. Society",
+    "shop": "second_hand"
+   }
+  },
+  {
+   "id": "node/4418285514",
+   "lat": 50.854202,
+   "lon": 4.35668,
+   "kind": "shop/clothes",
+   "name": "Alfredo",
+   "tags": {
+    "name": "Alfredo",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/4418285716",
+   "lat": 50.854011,
+   "lon": 4.356439,
+   "kind": "shop/clothes",
+   "name": "Alfredo",
+   "tags": {
+    "name": "Alfredo",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2509495755",
+   "lat": 50.852518,
+   "lon": 4.352954,
+   "kind": "amenity/parking",
+   "name": "Alhambra",
+   "tags": {
+    "name": "Alhambra",
+    "amenity": "parking",
+    "opening_hours": "Mo-Sa 00:00-01:00,07:00-24:00; Su 00:00-01:00,10:00-24:00",
+    "contact:website": "https://www.interparking.be/en/find-parking/Alhambra/"
+   }
+  },
+  {
+   "id": "node/4560141947",
+   "lat": 50.849259,
+   "lon": 4.349145,
+   "kind": "amenity/fast_food",
+   "name": "Ali Baba",
+   "tags": {
+    "name": "Ali Baba",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5100181718",
+   "lat": 50.849351,
+   "lon": 4.348487,
+   "kind": "amenity/restaurant",
+   "name": "Ali Baba",
+   "tags": {
+    "name": "Ali Baba",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4870680280",
+   "lat": 50.852763,
+   "lon": 4.346155,
+   "kind": "tourism/gallery",
+   "name": "Alice Gallery",
+   "tags": {
+    "name": "Alice Gallery",
+    "tourism": "gallery",
+    "opening_hours": "We-Sa 14:00-18:00 || \"by appointment\"",
+    "contact:phone": "+32 2 513 33 07",
+    "contact:website": "https://alicebxl.com"
+   }
+  },
+  {
+   "id": "node/13723985846",
+   "lat": 50.844153,
+   "lon": 4.33696,
+   "kind": "shop/convenience",
+   "name": "Alimentation Général",
+   "tags": {
+    "name": "Alimentation Général",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4897446723",
+   "lat": 50.845548,
+   "lon": 4.341534,
+   "kind": "shop/convenience",
+   "name": "Alimentation Generale",
+   "tags": {
+    "name": "Alimentation Generale",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/7695580547",
+   "lat": 50.844922,
+   "lon": 4.348705,
+   "kind": "shop/convenience",
+   "name": "Alimentation Generale 1870",
+   "tags": {
+    "name": "Alimentation Generale 1870",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/8331385943",
+   "lat": 50.852805,
+   "lon": 4.358003,
+   "kind": "office/consulting",
+   "name": "All @ Internet",
+   "tags": {
+    "name": "All @ Internet",
+    "office": "consulting",
+    "opening_hours": "\"by appointment\"",
+    "contact:website": "https://www.aati.be"
+   }
+  },
+  {
+   "id": "node/5301940180",
+   "lat": 50.848843,
+   "lon": 4.354551,
+   "kind": "amenity/restaurant",
+   "name": "Alley Mian",
+   "tags": {
+    "name": "Alley Mian",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Su 12:00-14:30,17:30-21:30; Mo off"
+   }
+  },
+  {
+   "id": "node/4843914927",
+   "lat": 50.845246,
+   "lon": 4.353424,
+   "kind": "tourism/hotel",
+   "name": "Alma",
+   "tags": {
+    "name": "Alma",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 502 28 28",
+    "contact:website": "https://www.almahotel.be/"
+   }
+  },
+  {
+   "id": "node/2665166271",
+   "lat": 50.84178,
+   "lon": 4.353498,
+   "kind": "shop/massage",
+   "name": "Aloha",
+   "tags": {
+    "name": "Aloha",
+    "shop": "massage",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "contact:website": "https://www.aloha-brussels.be/"
+   }
+  },
+  {
+   "id": "node/4413690819",
+   "lat": 50.848199,
+   "lon": 4.355479,
+   "kind": "shop/jewelry",
+   "name": "Altenloh",
+   "tags": {
+    "name": "Altenloh",
+    "shop": "jewelry",
+    "contact:website": "https://www.altenloh.be/"
+   }
+  },
+  {
+   "id": "node/4418284378",
+   "lat": 50.848907,
+   "lon": 4.352766,
+   "kind": "amenity/restaurant",
+   "name": "Altra corte",
+   "tags": {
+    "name": "Altra corte",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3384141535",
+   "lat": 50.849889,
+   "lon": 4.347926,
+   "kind": "amenity/restaurant",
+   "name": "Amadeus",
+   "tags": {
+    "name": "Amadeus",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 18:30-23:00; Fr,Sa 18:00-24:00; Su 18:00-23:00",
+    "contact:website": "https://amadeus-resto.be/amadeus-brussel/"
+   }
+  },
+  {
+   "id": "node/4413908646",
+   "lat": 50.846875,
+   "lon": 4.35077,
+   "kind": "amenity/karaoke_box",
+   "name": "Amalgame",
+   "tags": {
+    "name": "Amalgame",
+    "amenity": "karaoke_box"
+   }
+  },
+  {
+   "id": "way/149916960",
+   "lat": 50.846767,
+   "lon": 4.367989,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de France - Ambassade van Frankrijk",
+   "tags": {
+    "name": "Ambassade de France - Ambassade van Frankrijk",
+    "office": "diplomatic",
+    "contact:website": "https://be.ambafrance.org"
+   }
+  },
+  {
+   "id": "node/12561263700",
+   "lat": 50.840262,
+   "lon": 4.359127,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de Grèce - Ambassade van Griekenland",
+   "tags": {
+    "name": "Ambassade de Grèce - Ambassade van Griekenland",
+    "office": "diplomatic",
+    "opening_hours": "Mo,Tu,Th,Fr 09:30-13:30; We 09:30-12:30,13:30-17:00",
+    "contact:phone": "+32 2 545 55 00",
+    "contact:website": "https://www.mfa.gr/brussels/"
+   }
+  },
+  {
+   "id": "way/601306905",
+   "lat": 50.84456,
+   "lon": 4.366924,
+   "kind": "office/diplomatic",
+   "name": "Ambassade des États-Unis d'Amérique - Ambassade van de Verenigde Staten van Amerika (VS)",
+   "tags": {
+    "name": "Ambassade des États-Unis d'Amérique - Ambassade van de Verenigde Staten van Amerika (VS)",
+    "office": "diplomatic",
+    "contact:website": "https://be.usembassy.gov/"
+   }
+  },
+  {
+   "id": "node/5723627821",
+   "lat": 50.849654,
+   "lon": 4.363372,
+   "kind": "office/diplomatic",
+   "name": "Ambassade du Liechtenstein - Ambassade van Liechtenstein",
+   "tags": {
+    "name": "Ambassade du Liechtenstein - Ambassade van Liechtenstein",
+    "office": "diplomatic",
+    "website": "https://www.regierung.li/ministerien/ministerium-fuer-aeusseres/diplomatische-vertretungen/deutsch/bruessel-b/aktuelles"
+   }
+  },
+  {
+   "id": "node/5415874959",
+   "lat": 50.839706,
+   "lon": 4.349554,
+   "kind": "shop/lighting",
+   "name": "Ambiance Lumière",
+   "tags": {
+    "name": "Ambiance Lumière",
+    "shop": "lighting",
+    "opening_hours": "Mo-Sa 09:15-18:00",
+    "contact:website": "https://www.ambiancelumiere.eu/"
+   }
+  },
+  {
+   "id": "node/5115211454",
+   "lat": 50.839474,
+   "lon": 4.361128,
+   "kind": "shop/shoes",
+   "name": "Ambiorix",
+   "tags": {
+    "name": "Ambiorix",
+    "shop": "shoes",
+    "opening_hours": "Mo-Sa 10:30-18:30",
+    "contact:phone": "+32 2 207 10 10",
+    "contact:website": "https://www.ambiorix.be"
+   }
+  },
+  {
+   "id": "node/12209335490",
+   "lat": 50.852143,
+   "lon": 4.343417,
+   "kind": "shop/mobile_phone",
+   "name": "Amd Pro",
+   "tags": {
+    "name": "Amd Pro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/4413933734",
+   "lat": 50.845801,
+   "lon": 4.350902,
+   "kind": "shop/art",
+   "name": "Amigo Gallery",
+   "tags": {
+    "name": "Amigo Gallery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/2522238537",
+   "lat": 50.846185,
+   "lon": 4.347123,
+   "kind": "shop/deli",
+   "name": "Amim Nuts",
+   "tags": {
+    "name": "Amim Nuts",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/4322466899",
+   "lat": 50.848065,
+   "lon": 4.351575,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "contact:website": "https://www.amorino.com"
+   }
+  },
+  {
+   "id": "node/11881400037",
+   "lat": 50.848325,
+   "lon": 4.348522,
+   "kind": "amenity/restaurant",
+   "name": "Ăn Ngon",
+   "tags": {
+    "name": "Ăn Ngon",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "contact:phone": "+32 2 513 91 81",
+    "contact:website": "https://an-ngon.eatbu.com"
+   }
+  },
+  {
+   "id": "node/11964913841",
+   "lat": 50.838115,
+   "lon": 4.345076,
+   "kind": "shop/bakery",
+   "name": "Anas",
+   "tags": {
+    "name": "Anas",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/698288168",
+   "lat": 50.848642,
+   "lon": 4.350241,
+   "kind": "amenity/restaurant",
+   "name": "Anata",
+   "tags": {
+    "name": "Anata",
+    "amenity": "restaurant",
+    "contact:phone": "+32 2 502 85 87",
+    "contact:website": "https://restaurant-anata.be/"
+   }
+  },
+  {
+   "id": "way/115117027",
+   "lat": 50.84705,
+   "lon": 4.349228,
+   "kind": "amenity/theatre",
+   "name": "Ancienne Belgique",
+   "tags": {
+    "name": "Ancienne Belgique",
+    "amenity": "theatre",
+    "contact:phone": "+32 2 548 24 84",
+    "contact:website": "https://www.abconcerts.be/"
+   }
+  },
+  {
+   "id": "node/10694529348",
+   "lat": 50.851051,
+   "lon": 4.359872,
+   "kind": "tourism/information",
+   "name": "Anciens magasins Waucquez - Het vroegere Waucquez-warenhuis - The former Waucquez store - Die Ehemaligen Waucquez-geschä",
+   "tags": {
+    "name": "Anciens magasins Waucquez - Het vroegere Waucquez-warenhuis - The former Waucquez store - Die Ehemaligen Waucquez-geschä",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11251317876",
+   "lat": 50.850327,
+   "lon": 4.348581,
+   "kind": "office/political_party",
+   "name": "Anders",
+   "tags": {
+    "name": "Anders",
+    "office": "political_party",
+    "contact:phone": "+32 2 549 00 20",
+    "contact:website": "https://www.anders.be/"
+   }
+  },
+  {
+   "id": "node/10106887627",
+   "lat": 50.839496,
+   "lon": 4.353149,
+   "kind": "craft/luthier",
+   "name": "André Theunis",
+   "tags": {
+    "name": "André Theunis",
+    "craft": "luthier",
+    "opening_hours": "Tu-Fr 09:00-13:00",
+    "contact:phone": "+32 2 512 55 61",
+    "contact:website": "https://www.wolf-tuner.com/contact?lang=en"
+   }
+  },
+  {
+   "id": "node/6998128285",
+   "lat": 50.848953,
+   "lon": 4.34736,
+   "kind": "craft/clockmaker",
+   "name": "Aneca",
+   "tags": {
+    "name": "Aneca",
+    "craft": "clockmaker"
+   }
+  },
+  {
+   "id": "node/9174377621",
+   "lat": 50.840721,
+   "lon": 4.348222,
+   "kind": "tourism/artwork",
+   "name": "Anges - Engelen",
+   "tags": {
+    "name": "Anges - Engelen",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4299290520",
+   "lat": 50.852499,
+   "lon": 4.35457,
+   "kind": "shop/hairdresser",
+   "name": "Anis Carter",
+   "tags": {
+    "name": "Anis Carter",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/2665166158",
+   "lat": 50.841881,
+   "lon": 4.353333,
+   "kind": "tourism/gallery",
+   "name": "Anna 4 Art Gallery",
+   "tags": {
+    "name": "Anna 4 Art Gallery",
+    "tourism": "gallery",
+    "opening_hours": "Th-Sa 14:00-18:00; Su 12:00-16:00",
+    "contact:website": "https://anna4art.com/"
+   }
+  },
+  {
+   "id": "node/11697377802",
+   "lat": 50.841247,
+   "lon": 4.355971,
+   "kind": "craft/dressmaker",
+   "name": "Anne-Catherine Girard",
+   "tags": {
+    "name": "Anne-Catherine Girard",
+    "craft": "dressmaker"
+   }
+  },
+  {
+   "id": "node/4296385576",
+   "lat": 50.843985,
+   "lon": 4.345241,
+   "kind": "amenity/bicycle_rental",
+   "name": "Anneessens",
+   "tags": {
+    "name": "Anneessens",
+    "amenity": "bicycle_rental",
+    "website": "https://www.villo.be/"
+   }
+  },
+  {
+   "id": "node/9594591188",
+   "lat": 50.84385,
+   "lon": 4.343831,
+   "kind": "amenity/bicycle_parking",
+   "name": "Anneessens",
+   "tags": {
+    "name": "Anneessens",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4418285549",
+   "lat": 50.845895,
+   "lon": 4.347391,
+   "kind": "shop/hairdresser",
+   "name": "Anspach",
+   "tags": {
+    "name": "Anspach",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/749411457",
+   "lat": 50.847114,
+   "lon": 4.348077,
+   "kind": "amenity/pharmacy",
+   "name": "Anspach",
+   "tags": {
+    "name": "Anspach",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "contact:website": "https://anspachapotheek.be/"
+   }
+  },
+  {
+   "id": "way/30109702",
+   "lat": 50.84971,
+   "lon": 4.352001,
+   "kind": "shop/mall",
+   "name": "Anspach Shopping",
+   "tags": {
+    "name": "Anspach Shopping",
+    "shop": "mall",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "contact:website": "https://www.anspach-brussels.be/"
+   }
+  },
+  {
+   "id": "node/2624442420",
+   "lat": 50.840809,
+   "lon": 4.342865,
+   "kind": "amenity/restaurant",
+   "name": "Antartique",
+   "tags": {
+    "name": "Antartique",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5111599044",
+   "lat": 50.839654,
+   "lon": 4.352709,
+   "kind": "office/company",
+   "name": "Antenor Auction",
+   "tags": {
+    "name": "Antenor Auction",
+    "office": "company",
+    "contact:phone": "+32 2 898 09 50",
+    "contact:website": "https://www.antenor-auction.com"
+   }
+  },
+  {
+   "id": "node/12209351352",
+   "lat": 50.852488,
+   "lon": 4.342671,
+   "kind": "shop/clothes",
+   "name": "Antoine",
+   "tags": {
+    "name": "Antoine",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3118693245",
+   "lat": 50.847442,
+   "lon": 4.354617,
+   "kind": "shop/jewelry",
+   "name": "Antwerp Diamonds",
+   "tags": {
+    "name": "Antwerp Diamonds",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4352415607",
+   "lat": 50.847788,
+   "lon": 4.351659,
+   "kind": "shop/jewelry",
+   "name": "Antwerp Jewels",
+   "tags": {
+    "name": "Antwerp Jewels",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4413802984",
+   "lat": 50.846968,
+   "lon": 4.353753,
+   "kind": "shop/jewelry",
+   "name": "Antwerp Jewels",
+   "tags": {
+    "name": "Antwerp Jewels",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/13374357180",
+   "lat": 50.852797,
+   "lon": 4.354404,
+   "kind": "amenity/fast_food",
+   "name": "Anx cent d'wiches",
+   "tags": {
+    "name": "Anx cent d'wiches",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4333132441",
+   "lat": 50.849472,
+   "lon": 4.351252,
+   "kind": "tourism/apartment",
+   "name": "Apart",
+   "tags": {
+    "name": "Apart",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/12768373242",
+   "lat": 50.83993,
+   "lon": 4.35458,
+   "kind": "shop/perfumery",
+   "name": "Apm Parfum",
+   "tags": {
+    "name": "Apm Parfum",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "node/5415874960",
+   "lat": 50.839875,
+   "lon": 4.349707,
+   "kind": "shop/antiques",
+   "name": "Apostrophe & Co",
+   "tags": {
+    "name": "Apostrophe & Co",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/4418285516",
+   "lat": 50.845367,
+   "lon": 4.348591,
+   "kind": "shop/interior_decoration",
+   "name": "Appart No. 17",
+   "tags": {
+    "name": "Appart No. 17",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/7160802132",
+   "lat": 50.854597,
+   "lon": 4.357153,
+   "kind": "tourism/apartment",
+   "name": "Appartbrussels",
+   "tags": {
+    "name": "Appartbrussels",
+    "tourism": "apartment",
+    "contact:phone": "+32 2 331 46 04",
+    "contact:website": "https://appartbrussels.be-belgium.com"
+   }
+  },
+  {
+   "id": "node/7117473285",
+   "lat": 50.844898,
+   "lon": 4.356683,
+   "kind": "shop/cosmetics",
+   "name": "April",
+   "tags": {
+    "name": "April",
+    "shop": "cosmetics",
+    "opening_hours": "off \"Closed for renovation\""
+   }
+  },
+  {
+   "id": "node/10981387499",
+   "lat": 50.84128,
+   "lon": 4.34278,
+   "kind": "shop/books",
+   "name": "Ar-Rissala",
+   "tags": {
+    "name": "Ar-Rissala",
+    "shop": "books",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "contact:phone": "+32 2 512 44 73"
+   }
+  },
+  {
+   "id": "node/2466496188",
+   "lat": 50.851908,
+   "lon": 4.354007,
+   "kind": "craft/sewing",
+   "name": "Arachné",
+   "tags": {
+    "name": "Arachné",
+    "craft": "sewing"
+   }
+  },
+  {
+   "id": "node/11071968550",
+   "lat": 50.843409,
+   "lon": 4.346397,
+   "kind": "office/association",
+   "name": "ARAU",
+   "tags": {
+    "name": "ARAU",
+    "office": "association",
+    "contact:phone": "+32 2 219 33 45",
+    "contact:website": "https://www.arau.org/"
+   }
+  },
+  {
+   "id": "node/9916900217",
+   "lat": 50.841195,
+   "lon": 4.353129,
+   "kind": "craft/tailor",
+   "name": "Aravinda Rodenburg",
+   "tags": {
+    "name": "Aravinda Rodenburg",
+    "craft": "tailor",
+    "opening_hours": "Tu, We \"by appointment\"; Th-Su 10:30-12:00,13:00-18:00",
+    "contact:website": "https://aravindarodenburg.com/"
+   }
+  },
+  {
+   "id": "node/11767958923",
+   "lat": 50.85617,
+   "lon": 4.355151,
+   "kind": "tourism/artwork",
+   "name": "Arch",
+   "tags": {
+    "name": "Arch",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2506176872",
+   "lat": 50.855241,
+   "lon": 4.349007,
+   "kind": "tourism/museum",
+   "name": "Archief en Museum voor het Vlaams Leven te Brussel",
+   "tags": {
+    "name": "Archief en Museum voor het Vlaams Leven te Brussel",
+    "tourism": "museum",
+    "office": "archive",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "contact:phone": "+32 2 209 06 01",
+    "contact:website": "https://www.amvb.be/"
+   }
+  },
+  {
+   "id": "node/4461505040",
+   "lat": 50.849263,
+   "lon": 4.35006,
+   "kind": "amenity/bar",
+   "name": "Archipel",
+   "tags": {
+    "name": "Archipel",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4790680780",
+   "lat": 50.840054,
+   "lon": 4.354413,
+   "kind": "office/architect",
+   "name": "Architect's House",
+   "tags": {
+    "name": "Architect's House",
+    "office": "architect",
+    "contact:website": "https://architectshouse.be"
+   }
+  },
+  {
+   "id": "way/260474620",
+   "lat": 50.839561,
+   "lon": 4.345732,
+   "kind": "office/government",
+   "name": "Archives de la Ville de Bruxelles - Archief van de Stad Brussel",
+   "tags": {
+    "name": "Archives de la Ville de Bruxelles - Archief van de Stad Brussel",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "contact:phone": "+32 2 279 53 20",
+    "contact:website": "https://archives.brussels.be/"
+   }
+  },
+  {
+   "id": "node/2345337152",
+   "lat": 50.841728,
+   "lon": 4.364503,
+   "kind": "office/government",
+   "name": "Archives du Palais royal - Archief van het Koninklijk Paleis",
+   "tags": {
+    "name": "Archives du Palais royal - Archief van het Koninklijk Paleis",
+    "office": "government",
+    "opening_hours": "Tu-Fr 09:00-12:15,13:30-16:30 \"by appointment\"; PH off",
+    "contact:phone": "+32 2 551 20 20",
+    "contact:website": "https://www.arch.be/"
+   }
+  },
+  {
+   "id": "node/2514192428",
+   "lat": 50.843658,
+   "lon": 4.355344,
+   "kind": "tourism/museum",
+   "name": "Archives et Musée de la Littérature - Archief en Museum van de Franstalige Literatuur",
+   "tags": {
+    "name": "Archives et Musée de la Littérature - Archief en Museum van de Franstalige Literatuur",
+    "tourism": "museum",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "contact:website": "http://www.aml-cfwb.be/"
+   }
+  },
+  {
+   "id": "node/2514192412",
+   "lat": 50.842405,
+   "lon": 4.356491,
+   "kind": "office/government",
+   "name": "Archives générales du Royaume - Algemeen Rijksarchief",
+   "tags": {
+    "name": "Archives générales du Royaume - Algemeen Rijksarchief",
+    "office": "government",
+    "opening_hours": "Sep-Jun Tu-Fr 08:30-16:30; Jul-Aug Tu-Fr 09:00-12:00,13:00-16:30",
+    "website": "https://arch.arch.be",
+    "contact:website": "https://arch.arch.be"
+   }
+  },
+  {
+   "id": "node/5505008740",
+   "lat": 50.837902,
+   "lon": 4.354873,
+   "kind": "office/auctioneer",
+   "name": "Arenberg Auctions",
+   "tags": {
+    "name": "Arenberg Auctions",
+    "office": "auctioneer",
+    "website": "https://www.arenbergauctions.be"
+   }
+  },
+  {
+   "id": "node/9490366543",
+   "lat": 50.844945,
+   "lon": 4.358013,
+   "kind": "amenity/restaurant",
+   "name": "Arepa's Factory",
+   "tags": {
+    "name": "Arepa's Factory",
+    "amenity": "restaurant",
+    "opening_hours": "Mo,Fr 10:00-15:30; Tu-Th 10:00-16:00",
+    "contact:website": "https://www.arepas-factory.be/"
+   }
+  },
+  {
+   "id": "node/12599692329",
+   "lat": 50.856641,
+   "lon": 4.349649,
+   "kind": "amenity/arts_centre",
+   "name": "Argos",
+   "tags": {
+    "name": "Argos",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/11623621430",
+   "lat": 50.845351,
+   "lon": 4.358483,
+   "kind": "office/company",
+   "name": "Aricoma Systems SRL",
+   "tags": {
+    "name": "Aricoma Systems SRL",
+    "office": "company",
+    "contact:phone": "+32 2 741 64 65",
+    "contact:website": "https://www.aricoma.com/"
+   }
+  },
+  {
+   "id": "node/2624442394",
+   "lat": 50.842567,
+   "lon": 4.34511,
+   "kind": "tourism/hotel",
+   "name": "Aristote",
+   "tags": {
+    "name": "Aristote",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 513 13 10",
+    "contact:website": "https://www.hotelaristote.be/"
+   }
+  },
+  {
+   "id": "node/12068107409",
+   "lat": 50.846762,
+   "lon": 4.347108,
+   "kind": "shop/piercing",
+   "name": "Arkel Piercing",
+   "tags": {
+    "name": "Arkel Piercing",
+    "shop": "piercing",
+    "opening_hours": "Tu-Sa 11:00-17:45",
+    "contact:phone": "+32 2 223 02 94",
+    "contact:website": "https://www.arkel.be/"
+   }
+  },
+  {
+   "id": "node/4413792242",
+   "lat": 50.844696,
+   "lon": 4.350096,
+   "kind": "shop/music",
+   "name": "Arlequin",
+   "tags": {
+    "name": "Arlequin",
+    "shop": "music",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 14:30-19:00"
+   }
+  },
+  {
+   "id": "way/253568785",
+   "lat": 50.85055,
+   "lon": 4.345135,
+   "kind": "amenity/place_of_worship",
+   "name": "Armée du Salut - Poste de Bruxelles Central",
+   "tags": {
+    "name": "Armée du Salut - Poste de Bruxelles Central",
+    "amenity": "place_of_worship",
+    "contact:phone": "+32 2 513 39 04",
+    "contact:website": "https://armeedusalut.be/bxl-central/"
+   }
+  },
+  {
+   "id": "node/9034687966",
+   "lat": 50.839847,
+   "lon": 4.356328,
+   "kind": "tourism/artwork",
+   "name": "Armuriers, Heaumiers et Fourbisseurs - Wapensmeden, Helmmakers en Zwaardvegers",
+   "tags": {
+    "name": "Armuriers, Heaumiers et Fourbisseurs - Wapensmeden, Helmmakers en Zwaardvegers",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4433248300",
+   "lat": 50.852133,
+   "lon": 4.355462,
+   "kind": "shop/cosmetics",
+   "name": "Aroma-Zone",
+   "tags": {
+    "name": "Aroma-Zone",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "contact:website": "https://www.aroma-zone.com/content/boutique-aroma-zone-bruxelles"
+   }
+  },
+  {
+   "id": "node/9034687973",
+   "lat": 50.839568,
+   "lon": 4.356171,
+   "kind": "tourism/artwork",
+   "name": "Arquebusiers - Haakbusdragers",
+   "tags": {
+    "name": "Arquebusiers - Haakbusdragers",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11501531235",
+   "lat": 50.837721,
+   "lon": 4.35867,
+   "kind": "office/consulting",
+   "name": "Ars Belga",
+   "tags": {
+    "name": "Ars Belga",
+    "office": "consulting",
+    "contact:website": "https://arsbelga.com/"
+   }
+  },
+  {
+   "id": "node/5415874967",
+   "lat": 50.840435,
+   "lon": 4.350014,
+   "kind": "shop/antiques",
+   "name": "Ars Islamica",
+   "tags": {
+    "name": "Ars Islamica",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/9376152129",
+   "lat": 50.839774,
+   "lon": 4.346674,
+   "kind": "shop/farm",
+   "name": "Arsène",
+   "tags": {
+    "name": "Arsène",
+    "shop": "farm",
+    "contact:website": "https://arsene-bel.be"
+   }
+  },
+  {
+   "id": "node/6204782685",
+   "lat": 50.852489,
+   "lon": 4.34215,
+   "kind": "amenity/restaurant",
+   "name": "Arsouille",
+   "tags": {
+    "name": "Arsouille",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4605702644",
+   "lat": 50.85092,
+   "lon": 4.359845,
+   "kind": "amenity/arts_centre",
+   "name": "Art Base",
+   "tags": {
+    "name": "Art Base",
+    "amenity": "arts_centre",
+    "contact:phone": "+32 2 217 29 20",
+    "contact:website": "http://www.art-base.be/"
+   }
+  },
+  {
+   "id": "node/12181228512",
+   "lat": 50.844896,
+   "lon": 4.34718,
+   "kind": "tourism/guest_house",
+   "name": "Art de Sejour",
+   "tags": {
+    "name": "Art de Sejour",
+    "tourism": "guest_house",
+    "contact:website": "https://artdesejour.be/"
+   }
+  },
+  {
+   "id": "node/2665166658",
+   "lat": 50.838937,
+   "lon": 4.361409,
+   "kind": "shop/interior_decoration",
+   "name": "Art Mode Experience",
+   "tags": {
+    "name": "Art Mode Experience",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/4933256940",
+   "lat": 50.83691,
+   "lon": 4.358879,
+   "kind": "shop/optician",
+   "name": "Art Optical",
+   "tags": {
+    "name": "Art Optical",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 10:00-18:30"
+   }
+  },
+  {
+   "id": "node/4553094204",
+   "lat": 50.844771,
+   "lon": 4.355329,
+   "kind": "tourism/gallery",
+   "name": "Art YI",
+   "tags": {
+    "name": "Art YI",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/10142382391",
+   "lat": 50.836726,
+   "lon": 4.346642,
+   "kind": "tourism/gallery",
+   "name": "Art22",
+   "tags": {
+    "name": "Art22",
+    "tourism": "gallery",
+    "opening_hours": "Fr-Su 10:30-16:30"
+   }
+  },
+  {
+   "id": "node/10207372758",
+   "lat": 50.850882,
+   "lon": 4.337301,
+   "kind": "office/ngo",
+   "name": "ART2WORK",
+   "tags": {
+    "name": "ART2WORK",
+    "office": "ngo",
+    "contact:phone": "+32 2 411 94 15",
+    "contact:website": "https://www.art2work.be/"
+   }
+  },
+  {
+   "id": "node/12288017585",
+   "lat": 50.851299,
+   "lon": 4.346726,
+   "kind": "amenity/community_centre",
+   "name": "Arthis",
+   "tags": {
+    "name": "Arthis",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/13708622885",
+   "lat": 50.842004,
+   "lon": 4.353923,
+   "kind": "shop/chocolate",
+   "name": "Arthur Amblard",
+   "tags": {
+    "name": "Arthur Amblard",
+    "shop": "chocolate",
+    "contact:phone": "+32 2 318 37 01",
+    "contact:website": "https://arthur-amblard.com/"
+   }
+  },
+  {
+   "id": "node/12311755064",
+   "lat": 50.848892,
+   "lon": 4.361394,
+   "kind": "tourism/artwork",
+   "name": "Artifices d’acier",
+   "tags": {
+    "name": "Artifices d’acier",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4413960399",
+   "lat": 50.845291,
+   "lon": 4.352183,
+   "kind": "shop/interior_decoration",
+   "name": "Artimundo",
+   "tags": {
+    "name": "Artimundo",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/4333115576",
+   "lat": 50.849257,
+   "lon": 4.352851,
+   "kind": "shop/chocolate",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/4413342795",
+   "lat": 50.847895,
+   "lon": 4.352563,
+   "kind": "shop/chocolate",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/4413802967",
+   "lat": 50.847217,
+   "lon": 4.35234,
+   "kind": "shop/chocolate",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/4418285544",
+   "lat": 50.845106,
+   "lon": 4.350137,
+   "kind": "shop/chocolate",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/4609511092",
+   "lat": 50.846989,
+   "lon": 4.354067,
+   "kind": "shop/chocolate",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/9141289798",
+   "lat": 50.844999,
+   "lon": 4.35792,
+   "kind": "shop/art",
+   "name": "Artisans sans carbone",
+   "tags": {
+    "name": "Artisans sans carbone",
+    "shop": "art",
+    "opening_hours": "Mo-Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/13475790959",
+   "lat": 50.842686,
+   "lon": 4.35418,
+   "kind": "shop/art",
+   "name": "Artistas del Barrio",
+   "tags": {
+    "name": "Artistas del Barrio",
+    "shop": "art",
+    "craft": "handicraft",
+    "opening_hours": "Th-Sa 11:00-18:30; Su 12:00-18:30"
+   }
+  },
+  {
+   "id": "node/13071651916",
+   "lat": 50.852168,
+   "lon": 4.34886,
+   "kind": "office/association",
+   "name": "Artistes peignant de la Bouche et du Pied - Mond-en Voetschilderende Kunstenaars",
+   "tags": {
+    "name": "Artistes peignant de la Bouche et du Pied - Mond-en Voetschilderende Kunstenaars",
+    "office": "association",
+    "contact:website": "https://www.apbp-vmvsk.be"
+   }
+  },
+  {
+   "id": "node/4418285518",
+   "lat": 50.844395,
+   "lon": 4.348269,
+   "kind": "shop/art",
+   "name": "Arts Talents Enchères",
+   "tags": {
+    "name": "Arts Talents Enchères",
+    "shop": "art",
+    "contact:website": "https://artstalentsencheres.com"
+   }
+  },
+  {
+   "id": "node/5812737440",
+   "lat": 50.844172,
+   "lon": 4.368282,
+   "kind": "amenity/car_sharing",
+   "name": "Arts-Loi - Kunst-Wet",
+   "tags": {
+    "name": "Arts-Loi - Kunst-Wet",
+    "amenity": "car_sharing"
+   }
+  },
+  {
+   "id": "node/11274841857",
+   "lat": 50.852607,
+   "lon": 4.353593,
+   "kind": "office/employment_agency",
+   "name": "asap",
+   "tags": {
+    "name": "asap",
+    "office": "employment_agency",
+    "website": "https://www.asap.be"
+   }
+  },
+  {
+   "id": "way/129463929",
+   "lat": 50.838001,
+   "lon": 4.351058,
+   "kind": "tourism/attraction",
+   "name": "Ascenseurs Poelaert - Poelaertliften",
+   "tags": {
+    "name": "Ascenseurs Poelaert - Poelaertliften",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5674766021",
+   "lat": 50.845349,
+   "lon": 4.347597,
+   "kind": "amenity/restaurant",
+   "name": "Asiagrill",
+   "tags": {
+    "name": "Asiagrill",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-14:30, 18:00-23:00, Su off",
+    "contact:phone": "+32 2 512 52 08"
+   }
+  },
+  {
+   "id": "node/10363088253",
+   "lat": 50.849933,
+   "lon": 4.356469,
+   "kind": "amenity/fast_food",
+   "name": "Asian Eaters",
+   "tags": {
+    "name": "Asian Eaters",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/260474946",
+   "lat": 50.839434,
+   "lon": 4.343378,
+   "kind": "amenity/social_facility",
+   "name": "Asile de nuit Pierre d’Angle - Nachtasiel Hoeksteen",
+   "tags": {
+    "name": "Asile de nuit Pierre d’Angle - Nachtasiel Hoeksteen",
+    "amenity": "social_facility",
+    "contact:phone": "+32 2 513 38 01",
+    "contact:website": "https://pierredangle.be/"
+   }
+  },
+  {
+   "id": "node/10006905889",
+   "lat": 50.844818,
+   "lon": 4.359826,
+   "kind": "shop/confectionery",
+   "name": "Ask Nestor",
+   "tags": {
+    "name": "Ask Nestor",
+    "shop": "confectionery",
+    "opening_hours": "Mo-Fr 07:00-17:00"
+   }
+  },
+  {
+   "id": "way/257712577",
+   "lat": 50.844635,
+   "lon": 4.351979,
+   "kind": "office/government",
+   "name": "Assemblée de la Commission communautaire française de la Région de Bruxelles-Capitale",
+   "tags": {
+    "name": "Assemblée de la Commission communautaire française de la Région de Bruxelles-Capitale",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9377046253",
+   "lat": 50.848099,
+   "lon": 4.340402,
+   "kind": "office/union",
+   "name": "Association des journalistes professionnels",
+   "tags": {
+    "name": "Association des journalistes professionnels",
+    "office": "union",
+    "contact:phone": "+32 2 777 08 60",
+    "contact:website": "https://www.ajp.be/"
+   }
+  },
+  {
+   "id": "node/9822289665",
+   "lat": 50.84795,
+   "lon": 4.355221,
+   "kind": "office/association",
+   "name": "Association Royale des Descendants des Lignages de Bruxelles - Koninklijke Vereniging der Afstammelingen van de Brussels",
+   "tags": {
+    "name": "Association Royale des Descendants des Lignages de Bruxelles - Koninklijke Vereniging der Afstammelingen van de Brussels",
+    "office": "association",
+    "contact:website": "https://www.lignagesdebruxelles.be/"
+   }
+  },
+  {
+   "id": "node/1650859254",
+   "lat": 50.846945,
+   "lon": 4.34182,
+   "kind": "tourism/artwork",
+   "name": "Astérix et Obélix - Asterix en Obelix",
+   "tags": {
+    "name": "Astérix et Obélix - Asterix en Obelix",
+    "tourism": "artwork",
+    "website": "https://www.parcoursbd.brussels/fresques/asterix-le-gaulois/"
+   }
+  },
+  {
+   "id": "node/13723985838",
+   "lat": 50.843937,
+   "lon": 4.335254,
+   "kind": "shop/convenience",
+   "name": "Aswak Damas",
+   "tags": {
+    "name": "Aswak Damas",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12300528509",
+   "lat": 50.852434,
+   "lon": 4.351029,
+   "kind": "shop/convenience",
+   "name": "At Trade",
+   "tags": {
+    "name": "At Trade",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12313124068",
+   "lat": 50.852178,
+   "lon": 4.352866,
+   "kind": "amenity/restaurant",
+   "name": "ATA Bao & Burger",
+   "tags": {
+    "name": "ATA Bao & Burger",
+    "amenity": "restaurant",
+    "contact:website": "https://atabaoburger.be/"
+   }
+  },
+  {
+   "id": "node/2514211740",
+   "lat": 50.844403,
+   "lon": 4.358686,
+   "kind": "office/architect",
+   "name": "Atelier Bouwmeester",
+   "tags": {
+    "name": "Atelier Bouwmeester",
+    "office": "architect",
+    "contact:website": "https://www.vlaamsbouwmeester.be/"
+   }
+  },
+  {
+   "id": "node/4427812978",
+   "lat": 50.840281,
+   "lon": 4.359743,
+   "kind": "shop/florist",
+   "name": "Atelier de la Rose",
+   "tags": {
+    "name": "Atelier de la Rose",
+    "shop": "florist",
+    "opening_hours": "Mo-Sa 10:30-18:30",
+    "contact:website": "https://atelierdelarose.com/index.php/latelier/"
+   }
+  },
+  {
+   "id": "node/7623058085",
+   "lat": 50.855842,
+   "lon": 4.34914,
+   "kind": "amenity/community_centre",
+   "name": "Atelier des tropiques",
+   "tags": {
+    "name": "Atelier des tropiques",
+    "amenity": "community_centre",
+    "contact:website": "https://atelierdestropiques.be/"
+   }
+  },
+  {
+   "id": "node/2414370940",
+   "lat": 50.851907,
+   "lon": 4.347583,
+   "kind": "shop/chocolate",
+   "name": "Atelier Sainte Catherine",
+   "tags": {
+    "name": "Atelier Sainte Catherine",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/12873573738",
+   "lat": 50.852267,
+   "lon": 4.344803,
+   "kind": "craft/atelier",
+   "name": "Atelier Senne Dehandschutter",
+   "tags": {
+    "name": "Atelier Senne Dehandschutter",
+    "craft": "atelier",
+    "contact:website": "https://www.sennedehandschutter.com"
+   }
+  },
+  {
+   "id": "way/1191728092",
+   "lat": 50.849458,
+   "lon": 4.355483,
+   "kind": "amenity/rehearsal_studio",
+   "name": "Ateliers de la Monnaie - Ateliers van de Munt",
+   "tags": {
+    "name": "Ateliers de la Monnaie - Ateliers van de Munt",
+    "amenity": "rehearsal_studio"
+   }
+  },
+  {
+   "id": "node/9925551901",
+   "lat": 50.853224,
+   "lon": 4.33985,
+   "kind": "amenity/money_transfer",
+   "name": "Atena",
+   "tags": {
+    "name": "Atena",
+    "amenity": "money_transfer"
+   }
+  },
+  {
+   "id": "way/256119360",
+   "lat": 50.846673,
+   "lon": 4.345492,
+   "kind": "amenity/school",
+   "name": "Athénée Léon Lepage",
+   "tags": {
+    "name": "Athénée Léon Lepage",
+    "amenity": "school",
+    "contact:phone": "+32 2 548 27 10",
+    "contact:website": "http://www.leonlepage.be"
+   }
+  },
+  {
+   "id": "way/30087902",
+   "lat": 50.838497,
+   "lon": 4.352269,
+   "kind": "amenity/school",
+   "name": "Athénée Robert Catteau",
+   "tags": {
+    "name": "Athénée Robert Catteau",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/343893258",
+   "lat": 50.852226,
+   "lon": 4.359029,
+   "kind": "amenity/school",
+   "name": "Athénée royal Gatti de Gamond – section maternelle",
+   "tags": {
+    "name": "Athénée royal Gatti de Gamond – section maternelle",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1184813512",
+   "lat": 50.852499,
+   "lon": 4.358904,
+   "kind": "amenity/school",
+   "name": "Athénée royal Gatti de Gamond – section primaire",
+   "tags": {
+    "name": "Athénée royal Gatti de Gamond – section primaire",
+    "amenity": "school",
+    "contact:website": "https://argattidegamond.be/fondamental/accueil"
+   }
+  },
+  {
+   "id": "relation/16017590",
+   "lat": 50.852369,
+   "lon": 4.359947,
+   "kind": "amenity/school",
+   "name": "Athénée royal Gatti de Gamond – section secondaire",
+   "tags": {
+    "name": "Athénée royal Gatti de Gamond – section secondaire",
+    "amenity": "school",
+    "contact:website": "https://argattidegamond.be/secondaire/accueil-1"
+   }
+  },
+  {
+   "id": "node/4411421990",
+   "lat": 50.845843,
+   "lon": 4.353117,
+   "kind": "amenity/fast_food",
+   "name": "Athenes",
+   "tags": {
+    "name": "Athenes",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10555065037",
+   "lat": 50.849361,
+   "lon": 4.361662,
+   "kind": "amenity/school",
+   "name": "Atheneum Brussel",
+   "tags": {
+    "name": "Atheneum Brussel",
+    "amenity": "school",
+    "contact:phone": "+32 2 511 07 42",
+    "contact:website": "https://www.atheneumbrussel.be/"
+   }
+  },
+  {
+   "id": "way/244955708",
+   "lat": 50.849461,
+   "lon": 4.346069,
+   "kind": "tourism/hotel",
+   "name": "Atlas",
+   "tags": {
+    "name": "Atlas",
+    "tourism": "hotel",
+    "contact:phone": "+32 2 502 60 06",
+    "contact:website": "https://www.atlas-hotel.be/"
+   }
+  },
+  {
+   "id": "node/7807528293",
+   "lat": 50.849539,
+   "lon": 4.356292,
+   "kind": "amenity/bar",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "amenity": "bar",
+    "opening_hours": "Mo-Fr 07:00-11:00,11:30-14:30,18:30-22:30; Sa,Su 07:00-11:00,18:30-22:30"
+   }
+  },
+  {
+   "id": "node/7807528294",
+   "lat": 50.849497,
+   "lon": 4.356123,
+   "kind": "amenity/restaurant",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/345743072",
+   "lat": 50.85332,
+   "lon": 4.338851,
+   "kind": "amenity/bank",
+   "name": "Attijariwafa",
+   "tags": {
+    "name": "Attijariwafa",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/708682812",
+   "lat": 50.842179,
+   "lon": 4.343604,
+   "kind": "amenity/bank",
+   "name": "Attijariwafa",
+   "tags": {
+    "name": "Attijariwafa",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2506176994",
+   "lat": 50.852938,
+   "lon": 4.346872,
+   "kind": "amenity/bar",
+   "name": "Au Bassin",
+   "tags": {
+    "name": "Au Bassin",
+    "amenity": "bar",
+    "opening_hours": "Mo 15:00-24:00; Tu-We 15:00-01:00; Th-Fr 15:00-02:30; Sa 14:00-02:30; Su 14:00-24:00",
+    "contact:website": "https://aubassin.be/"
+   }
+  },
+  {
+   "id": "node/4560141946",
+   "lat": 50.849223,
+   "lon": 4.349169,
+   "kind": "amenity/restaurant",
+   "name": "Au Bon Bol",
+   "tags": {
+    "name": "Au Bon Bol",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 18:00-23:00; Sa-Su 12:00-23:00",
+    "contact:phone": "+32 2 513 16 88",
+    "website": "https://bonbol.be/en"
+   }
+  },
+  {
+   "id": "node/9846740211",
+   "lat": 50.840939,
+   "lon": 4.350942,
+   "kind": "shop/furniture",
+   "name": "Au Bon Repos",
+   "tags": {
+    "name": "Au Bon Repos",
+    "shop": "furniture",
+    "opening_hours": "Mo-Fr 10:00-18:15; Sa 09:30-18:15",
+    "contact:website": "https://www.aubonrepos.be"
+   }
+  },
+  {
+   "id": "node/4120134090",
+   "lat": 50.848334,
+   "lon": 4.352382,
+   "kind": "amenity/pub",
+   "name": "Au Bon Vieux Temps",
+   "tags": {
+    "name": "Au Bon Vieux Temps",
+    "amenity": "pub",
+    "contact:phone": "+32 2 217 26 26"
+   }
+  },
+  {
+   "id": "node/2964591156",
+   "lat": 50.846018,
+   "lon": 4.352551,
+   "kind": "amenity/bar",
+   "name": "Au Brasseur",
+   "tags": {
+    "name": "Au Brasseur",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3118681514",
+   "lat": 50.847502,
+   "lon": 4.352957,
+   "kind": "amenity/restaurant",
+   "name": "Au coin gourmand",
+   "tags": {
+    "name": "Au coin gourmand",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "contact:phone": "+32 2 502 81 00"
+   }
+  },
+  {
+   "id": "node/7581502865",
+   "lat": 50.838765,
+   "lon": 4.348606,
+   "kind": "shop/fabric",
+   "name": "Au Coin Vert",
+   "tags": {
+    "name": "Au Coin Vert",
+    "shop": "fabric",
+    "opening_hours": "Th-Sa 10:00-18:00; Su 12:00-16:00",
+    "contact:website": "https://www.aucoinvert.com/"
+   }
+  },
+  {
+   "id": "node/9353953435",
+   "lat": 50.85137,
+   "lon": 4.346662,
+   "kind": "amenity/pub",
+   "name": "Au Derby",
+   "tags": {
+    "name": "Au Derby",
+    "amenity": "pub",
+    "contact:website": "https://auderby.brussels/"
+   }
+  },
+  {
+   "id": "node/4413902497",
+   "lat": 50.846555,
+   "lon": 4.348669,
+   "kind": "shop/tailor",
+   "name": "Au Fil Brillant",
+   "tags": {
+    "name": "Au Fil Brillant",
+    "shop": "tailor",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/5812695183",
+   "lat": 50.844349,
+   "lon": 4.35296,
+   "kind": "shop/houseware",
+   "name": "Au Grand Rasoir",
+   "tags": {
+    "name": "Au Grand Rasoir",
+    "shop": "houseware",
+    "opening_hours": "Mo-Sa 09:30-18:30",
+    "contact:phone": "+32 2 512 49 62"
+   }
+  },
+  {
+   "id": "node/10970352948",
+   "lat": 50.839489,
+   "lon": 4.340071,
+   "kind": "amenity/restaurant",
+   "name": "Au Laboureur",
+   "tags": {
+    "name": "Au Laboureur",
+    "amenity": "restaurant",
+    "opening_hours": "Fr 17:00-00:00; Sa-Su 15:00-00:00",
+    "contact:website": "https://www.aulaboureur.com/"
+   }
+  },
+  {
+   "id": "node/2518122610",
+   "lat": 50.852657,
+   "lon": 4.345635,
+   "kind": "amenity/cafe",
+   "name": "Au Laboureur",
+   "tags": {
+    "name": "Au Laboureur",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:30-22:00"
+   }
+  },
+  {
+   "id": "node/10240859876",
+   "lat": 50.847669,
+   "lon": 4.346972,
+   "kind": "tourism/information",
+   "name": "Au Lion d'Or - De Gulden Leeuw - \"Au Lion d'Or\" - \"Au Lion d'Or\"",
+   "tags": {
+    "name": "Au Lion d'Or - De Gulden Leeuw - \"Au Lion d'Or\" - \"Au Lion d'Or\"",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11285053268",
+   "lat": 50.848334,
+   "lon": 4.347951,
+   "kind": "amenity/restaurant",
+   "name": "Au Lotus Thaï",
+   "tags": {
+    "name": "Au Lotus Thaï",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:30-14:30,18:00-22:30; Sa,Su 11:30-23:00",
+    "contact:phone": "+32 2 502 07 29",
+    "contact:website": "https://aulotusthai.business.site"
+   }
+  },
+  {
+   "id": "node/12245012004",
+   "lat": 50.852051,
+   "lon": 4.34633,
+   "kind": "shop/clothes",
+   "name": "Au Louvre",
+   "tags": {
+    "name": "Au Louvre",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10821293903",
+   "lat": 50.848096,
+   "lon": 4.356826,
+   "kind": "amenity/fast_food",
+   "name": "Au Plat'O",
+   "tags": {
+    "name": "Au Plat'O",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10842111215",
+   "lat": 50.847604,
+   "lon": 4.34846,
+   "kind": "amenity/restaurant",
+   "name": "Au Pleysier",
+   "tags": {
+    "name": "Au Pleysier",
+    "amenity": "restaurant",
+    "contact:website": "https://aupleysier.be/"
+   }
+  },
+  {
+   "id": "node/1631382677",
+   "lat": 50.845574,
+   "lon": 4.348075,
+   "kind": "amenity/cafe",
+   "name": "Au Soleil",
+   "tags": {
+    "name": "Au Soleil",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 09:30-01:00, Fr,Sa 09:30-02:00, Su 09:30-24:00"
+   }
+  },
+  {
+   "id": "node/11349718184",
+   "lat": 50.840876,
+   "lon": 4.354481,
+   "kind": "amenity/restaurant",
+   "name": "Au Vieux Saint-Martin",
+   "tags": {
+    "name": "Au Vieux Saint-Martin",
+    "amenity": "restaurant",
+    "contact:phone": "+32 2 513 49 17",
+    "contact:website": "https://www.auvieuxsaintmartin.be"
+   }
+  },
+  {
+   "id": "node/10978920875",
+   "lat": 50.849937,
+   "lon": 4.357377,
+   "kind": "amenity/events_venue",
+   "name": "Auditorium",
+   "tags": {
+    "name": "Auditorium",
+    "amenity": "events_venue"
+   }
+  },
+  {
+   "id": "node/4333132440",
+   "lat": 50.84944,
+   "lon": 4.351318,
+   "kind": "amenity/restaurant",
+   "name": "Auntie Café",
+   "tags": {
+    "name": "Auntie Café",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-We,Fr-Su 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/4413751151",
+   "lat": 50.846742,
+   "lon": 4.353915,
+   "kind": "amenity/ice_cream",
+   "name": "Australian",
+   "tags": {
+    "name": "Australian",
+    "amenity": "ice_cream",
+    "shop": "confectionery",
+    "opening_hours": "Mo-Su, PH 09:00-20:00",
+    "contact:website": "https://australianice.be/fr/brx_grand_place.html"
+   }
+  },
+  {
+   "id": "node/5734189068",
+   "lat": 50.850809,
+   "lon": 4.353863,
+   "kind": "amenity/ice_cream",
+   "name": "Australian",
+   "tags": {
+    "name": "Australian",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/11381380733",
+   "lat": 50.840427,
+   "lon": 4.338446,
+   "kind": "amenity/bicycle_parking",
+   "name": "Autonomie",
+   "tags": {
+    "name": "Autonomie",
+    "amenity": "bicycle_parking",
+    "website": "https://cycloparking.brussels"
+   }
+  },
+  {
+   "id": "node/7581502860",
+   "lat": 50.838942,
+   "lon": 4.349315,
+   "kind": "shop/car",
+   "name": "Autoredo",
+   "tags": {
+    "name": "Autoredo",
+    "shop": "car",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/11186799180",
+   "lat": 50.848323,
+   "lon": 4.366665,
+   "kind": "office/government",
+   "name": "Autorité de protection des données - Gegevensbeschermingsautoriteit",
+   "tags": {
+    "name": "Autorité de protection des données - Gegevensbeschermingsautoriteit",
+    "office": "government",
+    "contact:phone": "+32 2 274 48 00;+32 2 274 48 35",
+    "contact:website": "https://www.gegevensbeschermingsautoriteit.be/"
+   }
+  },
+  {
+   "id": "node/10210772135",
+   "lat": 50.849878,
+   "lon": 4.365092,
+   "kind": "office/government",
+   "name": "Autoriteit voor Financiële Diensten en Markten - Autorité des services et marchés financiers - Finanzmarktaufsicht",
+   "tags": {
+    "name": "Autoriteit voor Financiële Diensten en Markten - Autorité des services et marchés financiers - Finanzmarktaufsicht",
+    "office": "government",
+    "opening_hours": "off \"Not open to the public\""
+   }
+  },
+  {
+   "id": "node/2478526101",
+   "lat": 50.848086,
+   "lon": 4.353896,
+   "kind": "amenity/restaurant",
+   "name": "Aux Armes de Bruxelles",
+   "tags": {
+    "name": "Aux Armes de Bruxelles",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 12:00-22:45; Sa 12:00-23:15; Su 12:00-22:30",
+    "contact:phone": "+32 2 511 55 98",
+    "contact:website": "https://auxarmesdebruxelles.com"
+   }
+  },
+  {
+   "id": "node/4318363233",
+   "lat": 50.848036,
+   "lon": 4.352158,
+   "kind": "shop/pastry",
+   "name": "Aux Merveilleux de Fred",
+   "tags": {
+    "name": "Aux Merveilleux de Fred",
+    "shop": "pastry",
+    "opening_hours": "Tu-Su 09:00-19:00",
+    "contact:phone": "+32 2 540 26 08"
+   }
+  },
+  {
+   "id": "way/524015667",
+   "lat": 50.849008,
+   "lon": 4.348408,
+   "kind": "shop/bakery",
+   "name": "Aux Merveilleux de Fred",
+   "tags": {
+    "name": "Aux Merveilleux de Fred",
+    "shop": "bakery",
+    "opening_hours": "Tu-Fr 08:00-18:30; Sa,Su 08:00-19:00",
+    "contact:phone": "+32 2 652 50 68"
+   }
+  },
+  {
+   "id": "node/13647309409",
+   "lat": 50.851633,
+   "lon": 4.349875,
+   "kind": "amenity/pub",
+   "name": "Aux Trois Rois",
+   "tags": {
+    "name": "Aux Trois Rois",
+    "amenity": "pub",
+    "opening_hours": "Mo-We 09:00-16:30; Th 09:00-20:00; Fr 09:00-16:30"
+   }
+  },
+  {
+   "id": "node/14351511990",
+   "lat": 50.849888,
+   "lon": 4.351797,
+   "kind": "shop/christmas",
+   "name": "Ava",
+   "tags": {
+    "name": "Ava",
+    "shop": "christmas"
+   }
+  },
+  {
+   "id": "node/10811150346",
+   "lat": 50.849313,
+   "lon": 4.351575,
+   "kind": "shop/hairdresser",
+   "name": "Avenida Brasil",
+   "tags": {
+    "name": "Avenida Brasil",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11381380732",
+   "lat": 50.840548,
+   "lon": 4.338801,
+   "kind": "amenity/bicycle_parking",
+   "name": "Aviation",
+   "tags": {
+    "name": "Aviation",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/8115391490",
+   "lat": 50.838921,
+   "lon": 4.349396,
+   "kind": "office/company",
+   "name": "Avocats.be",
+   "tags": {
+    "name": "Avocats.be",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/12890322469",
+   "lat": 50.83775,
+   "lon": 4.347138,
+   "kind": "shop/convenience",
+   "name": "Awais",
+   "tags": {
+    "name": "Awais",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/9950781668",
+   "lat": 50.840841,
+   "lon": 4.35167,
+   "kind": "shop/convenience",
+   "name": "Awais",
+   "tags": {
+    "name": "Awais",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12209353450",
+   "lat": 50.852447,
+   "lon": 4.342766,
+   "kind": "shop/convenience",
+   "name": "Aware",
+   "tags": {
+    "name": "Aware",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/5070074443",
+   "lat": 50.839512,
+   "lon": 4.362491,
+   "kind": "office/company",
+   "name": "AXA",
+   "tags": {
+    "name": "AXA",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4413952467",
+   "lat": 50.844952,
+   "lon": 4.352762,
+   "kind": "shop/musical_instrument",
+   "name": "Azzato",
+   "tags": {
+    "name": "Azzato",
+    "shop": "musical_instrument",
+    "contact:phone": "+32 2 512 37 52",
+    "contact:website": "https://www.azzato.eu"
+   }
+  },
+  {
+   "id": "node/422080728",
+   "lat": 50.84859,
+   "lon": 4.354878,
+   "kind": "tourism/apartment",
+   "name": "B-Aparthotels Grand Place",
+   "tags": {
+    "name": "B-Aparthotels Grand Place",
+    "tourism": "apartment",
+    "contact:phone": "+32 2 743 51 11",
+    "contact:website": "https://b-aparthotels.com/"
+   }
+  },
+  {
+   "id": "node/11753297859",
+   "lat": 50.848397,
+   "lon": 4.34317,
+   "kind": "office/architect",
+   "name": "B-architecten",
+   "tags": {
+    "name": "B-architecten",
+    "office": "architect",
+    "contact:website": "https://b-architecten.be/"
+   }
+  },
+  {
+   "id": "node/6763974595",
+   "lat": 50.848058,
+   "lon": 4.364115,
+   "kind": "shop/collector",
+   "name": "B. Franceschi et Fils",
+   "tags": {
+    "name": "B. Franceschi et Fils",
+    "shop": "collector",
+    "opening_hours": "Mo-Fr 09:00-12:00,14:00-18:00"
+   }
+  },
+  {
+   "id": "node/12023222837",
+   "lat": 50.85428,
+   "lon": 4.344631,
+   "kind": "tourism/guest_house",
+   "name": "B&B Leon°16",
+   "tags": {
+    "name": "B&B Leon°16",
+    "tourism": "guest_house",
+    "contact:website": "http://www.leon16.be"
+   }
+  },
+  {
+   "id": "node/2522239680",
+   "lat": 50.849815,
+   "lon": 4.346547,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-19:00; PH closed",
+    "contact:phone": "+32 2 251 38 30",
+    "contact:website": "https://ba-sh.com/on/demandware.store/Sites-bash-be-Site/fr_FR/Stores-Details?StoreID=BRUXELLES"
+   }
+  },
+  {
+   "id": "node/10028146005",
+   "lat": 50.843754,
+   "lon": 4.335482,
+   "kind": "amenity/restaurant",
+   "name": "Bab Al-Hara",
+   "tags": {
+    "name": "Bab Al-Hara",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12401813051",
+   "lat": 50.844367,
+   "lon": 4.345829,
+   "kind": "shop/clothes",
+   "name": "Bab Outlet",
+   "tags": {
+    "name": "Bab Outlet",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4413853514",
+   "lat": 50.847765,
+   "lon": 4.349341,
+   "kind": "amenity/pub",
+   "name": "Babbelzot",
+   "tags": {
+    "name": "Babbelzot",
+    "amenity": "pub"
+   }
+  }
+ ]
+}

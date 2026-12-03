@@ -1,0 +1,4072 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "las-vegas",
+ "point": {
+  "lat": 36.16722,
+  "lon": -115.14861
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.910Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/12309785003",
+   "lat": 36.17266,
+   "lon": -115.14424,
+   "kind": "amenity/bicycle_rental",
+   "name": "1st & Ogden",
+   "tags": {
+    "name": "1st & Ogden",
+    "amenity": "bicycle_rental",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/1305498805",
+   "lat": 36.171382,
+   "lon": -115.145086,
+   "kind": "leisure/bandstand",
+   "name": "1st Street Stage",
+   "tags": {
+    "name": "1st Street Stage",
+    "leisure": "bandstand"
+   }
+  },
+  {
+   "id": "node/13265676914",
+   "lat": 36.169964,
+   "lon": -115.142065,
+   "kind": "amenity/restaurant",
+   "name": "322 Pizza Bar",
+   "tags": {
+    "name": "322 Pizza Bar",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "322",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/13725047600",
+   "lat": 36.163389,
+   "lon": -115.158367,
+   "kind": "shop/gift",
+   "name": "3D Crystal 4u",
+   "tags": {
+    "name": "3D Crystal 4u",
+    "shop": "gift",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "875",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00",
+    "phone": "+1-303-981-6789",
+    "website": "https://3dcrystal4u.com"
+   }
+  },
+  {
+   "id": "node/4993157531",
+   "lat": 36.164331,
+   "lon": -115.146907,
+   "kind": "amenity/bicycle_rental",
+   "name": "3rd & Bonneville",
+   "tags": {
+    "name": "3rd & Bonneville",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Bonneville Avenue",
+    "addr:housenumber": "115",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "node/4992925892",
+   "lat": 36.161017,
+   "lon": -115.148853,
+   "kind": "amenity/bicycle_rental",
+   "name": "3rd & Hoover",
+   "tags": {
+    "name": "3rd & Hoover",
+    "amenity": "bicycle_rental",
+    "addr:street": "Hoover Avenue",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/1305498807",
+   "lat": 36.170044,
+   "lon": -115.143032,
+   "kind": "leisure/bandstand",
+   "name": "3rd Street Stage",
+   "tags": {
+    "name": "3rd Street Stage",
+    "leisure": "bandstand"
+   }
+  },
+  {
+   "id": "way/1020191183",
+   "lat": 36.159121,
+   "lon": -115.14896,
+   "kind": "amenity/bicycle_rental",
+   "name": "4th & Charleston Bike Share",
+   "tags": {
+    "name": "4th & Charleston Bike Share",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "333",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-844-641-7823",
+    "website": "https://rtcbikeshare.bcycle.com"
+   }
+  },
+  {
+   "id": "way/1460638385",
+   "lat": 36.163751,
+   "lon": -115.157002,
+   "kind": "shop/clothes",
+   "name": "7 For All Mankind",
+   "tags": {
+    "name": "7 For All Mankind",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/204714495",
+   "lat": 36.171173,
+   "lon": -115.139116,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "North Las Vegas Boulevard",
+    "addr:housenumber": "228",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702-998-9777",
+    "website": "https://www.7-eleven.com/locations/nv/las-vegas/228-las-vegas-blvd-39487",
+    "contact:website": "https://www.7-eleven.com/locations/nv/las-vegas/228-las-vegas-blvd-n-39487"
+   }
+  },
+  {
+   "id": "way/204714501",
+   "lat": 36.171045,
+   "lon": -115.138915,
+   "kind": "amenity/fuel",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/1380168252",
+   "lat": 36.167337,
+   "lon": -115.139245,
+   "kind": "amenity/restaurant",
+   "name": "7th & Carson",
+   "tags": {
+    "name": "7th & Carson",
+    "amenity": "restaurant",
+    "addr:street": "E. Carson Avenue",
+    "addr:housenumber": "616",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 09:00-17:00",
+    "phone": "+17028683355",
+    "website": "https://www.7thandcarson.com/"
+   }
+  },
+  {
+   "id": "way/204670737",
+   "lat": 36.159769,
+   "lon": -115.152416,
+   "kind": "amenity/events_venue",
+   "name": "A Chapel of Love",
+   "tags": {
+    "name": "A Chapel of Love",
+    "amenity": "events_venue",
+    "addr:street": "South 1st Street",
+    "addr:housenumber": "1025",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1380168253",
+   "lat": 36.167458,
+   "lon": -115.13951,
+   "kind": "shop/hairdresser",
+   "name": "A Cut Above The Rest",
+   "tags": {
+    "name": "A Cut Above The Rest",
+    "shop": "hairdresser",
+    "addr:street": "E. Carson Avenue",
+    "addr:housenumber": "616",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Tu-Fr 07:00-18:00; Sa 06:00-18:00",
+    "phone": "+1-702-477-7557"
+   }
+  },
+  {
+   "id": "node/13770197469",
+   "lat": 36.169528,
+   "lon": -115.153378,
+   "kind": "tourism/hotel",
+   "name": "AC Hotel by Marriott Las Vegas Symphony Park",
+   "tags": {
+    "name": "AC Hotel by Marriott Las Vegas Symphony Park",
+    "tourism": "hotel",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "330",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 530 5990",
+    "website": "https://www.marriott.com/en-us/hotels/laspa-ac-hotel-las-vegas-symphony-park/overview/"
+   }
+  },
+  {
+   "id": "node/11669549638",
+   "lat": 36.163036,
+   "lon": -115.159035,
+   "kind": "shop/sports",
+   "name": "Adidas Outlet",
+   "tags": {
+    "name": "Adidas Outlet",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "way/891737899",
+   "lat": 36.157465,
+   "lon": -115.147861,
+   "kind": "shop/erotic",
+   "name": "Adult Superstore",
+   "tags": {
+    "name": "Adult Superstore",
+    "shop": "erotic",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "1147",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1460638391",
+   "lat": 36.164339,
+   "lon": -115.156662,
+   "kind": "shop/clothes",
+   "name": "Aeropostale",
+   "tags": {
+    "name": "Aeropostale",
+    "shop": "clothes",
+    "website": "https://stores.aeropostale.com/nv/las-vegas/705-s-grand-central-pkwy"
+   }
+  },
+  {
+   "id": "way/364845154",
+   "lat": 36.163148,
+   "lon": -115.144331,
+   "kind": "amenity/restaurant",
+   "name": "After Hours Pizza",
+   "tags": {
+    "name": "After Hours Pizza",
+    "amenity": "restaurant",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "603",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "website": "https://afterhourpizza.com/"
+   }
+  },
+  {
+   "id": "node/11669936446",
+   "lat": 36.164398,
+   "lon": -115.157961,
+   "kind": "shop/clothes",
+   "name": "AFTER9",
+   "tags": {
+    "name": "AFTER9",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669549658",
+   "lat": 36.165571,
+   "lon": -115.155863,
+   "kind": "shop/clothes",
+   "name": "AG Adriano Goldschmied",
+   "tags": {
+    "name": "AG Adriano Goldschmied",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/226508898",
+   "lat": 36.162617,
+   "lon": -115.145341,
+   "kind": "office/bail_bond_agent",
+   "name": "Aladdin Bail Bonds",
+   "tags": {
+    "name": "Aladdin Bail Bonds",
+    "office": "bail_bond_agent",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "626",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/227012754",
+   "lat": 36.164187,
+   "lon": -115.141983,
+   "kind": "healthcare/rehabilitation",
+   "name": "Alcohol Rehab Las Vegas",
+   "tags": {
+    "name": "Alcohol Rehab Las Vegas",
+    "healthcare": "rehabilitation",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "415",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "contact:phone": "+1 775-251-3677",
+    "website": "http://alcoholrehablasvegas.com/"
+   }
+  },
+  {
+   "id": "node/11669549620",
+   "lat": 36.164738,
+   "lon": -115.158831,
+   "kind": "shop/shoes",
+   "name": "Aldo Outlet",
+   "tags": {
+    "name": "Aldo Outlet",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11669936462",
+   "lat": 36.166098,
+   "lon": -115.156375,
+   "kind": "shop/clothes",
+   "name": "AllSaints",
+   "tags": {
+    "name": "AllSaints",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/864026063",
+   "lat": 36.162335,
+   "lon": -115.150024,
+   "kind": "office/lawyer",
+   "name": "Amar Law Group, PLLC",
+   "tags": {
+    "name": "Amar Law Group, PLLC",
+    "office": "lawyer",
+    "addr:street": "South Casino Center Boulevard",
+    "addr:housenumber": "810",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-852-2929",
+    "website": "https://nevadalemonlaw.info/"
+   }
+  },
+  {
+   "id": "way/207212839",
+   "lat": 36.167742,
+   "lon": -115.143651,
+   "kind": "amenity/restaurant",
+   "name": "Ameribrunch Cafe",
+   "tags": {
+    "name": "Ameribrunch Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Bridger Avenue",
+    "addr:housenumber": "316",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-725-425-1459",
+    "website": "https://www.ameribrunch.com"
+   }
+  },
+  {
+   "id": "node/12091343587",
+   "lat": 36.169908,
+   "lon": -115.142456,
+   "kind": "amenity/restaurant",
+   "name": "American Coney Island",
+   "tags": {
+    "name": "American Coney Island",
+    "amenity": "restaurant",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1339774401",
+   "lat": 36.169406,
+   "lon": -115.143,
+   "kind": "amenity/restaurant",
+   "name": "American Coney Island",
+   "tags": {
+    "name": "American Coney Island",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 388 2120",
+    "website": "https://www.thed.com/dining/american-coney-island-2/"
+   }
+  },
+  {
+   "id": "way/586125856",
+   "lat": 36.164938,
+   "lon": -115.156313,
+   "kind": "shop/clothes",
+   "name": "American Eagle Outfitters",
+   "tags": {
+    "name": "American Eagle Outfitters",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2645244780",
+   "lat": 36.169522,
+   "lon": -115.142748,
+   "kind": "amenity/restaurant",
+   "name": "Andiamo Italian Steakhouse",
+   "tags": {
+    "name": "Andiamo Italian Steakhouse",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 388 2220",
+    "website": "https://www.thed.com/dining/andiamo-steakhouse/"
+   }
+  },
+  {
+   "id": "way/751365212",
+   "lat": 36.157685,
+   "lon": -115.154038,
+   "kind": "shop/antiques",
+   "name": "Antique Alley Mall",
+   "tags": {
+    "name": "Antique Alley Mall",
+    "shop": "antiques",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1126",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "10:00-18:00",
+    "phone": "+1-702-684-5177",
+    "website": "https://www.antiquealleymall.com/"
+   }
+  },
+  {
+   "id": "way/1020191184",
+   "lat": 36.159061,
+   "lon": -115.149262,
+   "kind": "amenity/fuel",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/11669936435",
+   "lat": 36.163189,
+   "lon": -115.158507,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "relation/18801072",
+   "lat": 36.159869,
+   "lon": -115.15215,
+   "kind": "tourism/gallery",
+   "name": "Art Square",
+   "tags": {
+    "name": "Art Square",
+    "tourism": "gallery",
+    "addr:street": "South 1st Street",
+    "addr:housenumber": "1025",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/204670738",
+   "lat": 36.159567,
+   "lon": -115.152396,
+   "kind": "amenity/bar",
+   "name": "Artifice",
+   "tags": {
+    "name": "Artifice",
+    "amenity": "bar",
+    "addr:street": "First Street",
+    "addr:housenumber": "1025",
+    "addr:postcode": "89101-6416",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-489-6339"
+   }
+  },
+  {
+   "id": "node/12309785004",
+   "lat": 36.1579,
+   "lon": -115.15226,
+   "kind": "amenity/bicycle_rental",
+   "name": "Arts District - Casino Center",
+   "tags": {
+    "name": "Arts District - Casino Center",
+    "amenity": "bicycle_rental",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "node/4993173144",
+   "lat": 36.159712,
+   "lon": -115.152992,
+   "kind": "amenity/bicycle_rental",
+   "name": "Arts District Bike Share",
+   "tags": {
+    "name": "Arts District Bike Share",
+    "amenity": "bicycle_rental",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1041",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "phone": "+1-844-641-7823",
+    "website": "https://rtcbikeshare.bcycle.com"
+   }
+  },
+  {
+   "id": "node/11669936418",
+   "lat": 36.163428,
+   "lon": -115.157696,
+   "kind": "shop/shoes",
+   "name": "ASICS",
+   "tags": {
+    "name": "ASICS",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/10289092742",
+   "lat": 36.16619,
+   "lon": -115.144379,
+   "kind": "amenity/social_facility",
+   "name": "At Peace Home Care",
+   "tags": {
+    "name": "At Peace Home Care",
+    "amenity": "social_facility",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "400",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1 725-215-5375",
+    "website": "https://atpeacehomehealth.org"
+   }
+  },
+  {
+   "id": "node/11669936451",
+   "lat": 36.164775,
+   "lon": -115.157648,
+   "kind": "amenity/fast_food",
+   "name": "Auntie Anne's",
+   "tags": {
+    "name": "Auntie Anne's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/364845179",
+   "lat": 36.159099,
+   "lon": -115.146902,
+   "kind": "shop/money_lender",
+   "name": "Auto Title Loans & Payday Loans",
+   "tags": {
+    "name": "Auto Title Loans & Payday Loans",
+    "shop": "money_lender"
+   }
+  },
+  {
+   "id": "node/5132308421",
+   "lat": 36.170231,
+   "lon": -115.140547,
+   "kind": "tourism/attraction",
+   "name": "Axehole Vegas",
+   "tags": {
+    "name": "Axehole Vegas",
+    "tourism": "attraction",
+    "leisure": "axe_throwing",
+    "opening_hours": "Mo-Su 10:00-24:00"
+   }
+  },
+  {
+   "id": "node/12840991478",
+   "lat": 36.166964,
+   "lon": -115.149629,
+   "kind": "amenity/restaurant",
+   "name": "Babystacks",
+   "tags": {
+    "name": "Babystacks",
+    "amenity": "restaurant",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 08:00-14:00; Sa, Su 07:00-15:00",
+    "contact:phone": "+1 702-380-8229",
+    "website": "https://www.babystackslv.com/"
+   }
+  },
+  {
+   "id": "way/204346646",
+   "lat": 36.168368,
+   "lon": -115.139398,
+   "kind": "amenity/bar",
+   "name": "Backstage & Billiards Lounge",
+   "tags": {
+    "name": "Backstage & Billiards Lounge",
+    "amenity": "bar",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "601",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "website": "https://www.backstagebarandbilliards.com/"
+   }
+  },
+  {
+   "id": "node/8402522519",
+   "lat": 36.167328,
+   "lon": -115.143901,
+   "kind": "amenity/cafe",
+   "name": "Bad Owl Coffee Roasters",
+   "tags": {
+    "name": "Bad Owl Coffee Roasters",
+    "amenity": "cafe",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101-6000",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-366-1380",
+    "website": "http://www.badowlcoffee.com"
+   }
+  },
+  {
+   "id": "node/11669936461",
+   "lat": 36.166114,
+   "lon": -115.156255,
+   "kind": "shop/shoes",
+   "name": "Bally",
+   "tags": {
+    "name": "Bally",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/6422142685",
+   "lat": 36.165147,
+   "lon": -115.157589,
+   "kind": "shop/clothes",
+   "name": "Banana Republic",
+   "tags": {
+    "name": "Banana Republic",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5827479985",
+   "lat": 36.169519,
+   "lon": -115.140945,
+   "kind": "amenity/bar",
+   "name": "Banger Brewing",
+   "tags": {
+    "name": "Banger Brewing",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5350010048",
+   "lat": 36.16747,
+   "lon": -115.144136,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4993098499",
+   "lat": 36.166844,
+   "lon": -115.143814,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bank of America - 4th & Bridger",
+   "tags": {
+    "name": "Bank of America - 4th & Bridger",
+    "amenity": "bicycle_rental",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/180483375",
+   "lat": 36.167199,
+   "lon": -115.143885,
+   "kind": "office/company",
+   "name": "Bank of America Plaza",
+   "tags": {
+    "name": "Bank of America Plaza",
+    "office": "company",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/1941783919",
+   "lat": 36.159095,
+   "lon": -115.152547,
+   "kind": "amenity/pub",
+   "name": "Bar + Bistro",
+   "tags": {
+    "name": "Bar + Bistro",
+    "amenity": "pub",
+    "addr:street": "E. Charleston Boulevard",
+    "addr:housenumber": "107",
+    "addr:postcode": "89104",
+    "phone": "+1 702 3833133"
+   }
+  },
+  {
+   "id": "way/397861241",
+   "lat": 36.167617,
+   "lon": -115.138615,
+   "kind": "amenity/restaurant",
+   "name": "BBQ",
+   "tags": {
+    "name": "BBQ",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2143510295",
+   "lat": 36.168818,
+   "lon": -115.140057,
+   "kind": "amenity/bar",
+   "name": "Beauty Bar",
+   "tags": {
+    "name": "Beauty Bar",
+    "amenity": "bar",
+    "addr:street": "Fremont Street",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/13014615702",
+   "lat": 36.176575,
+   "lon": -115.153522,
+   "kind": "craft/brewery",
+   "name": "Beer Zombies Brewing Co",
+   "tags": {
+    "name": "Beer Zombies Brewing Co",
+    "craft": "brewery",
+    "addr:street": "West Bonanza Road",
+    "addr:housenumber": "831",
+    "addr:postcode": "89106",
+    "website": "http://www.beerzombies.com/"
+   }
+  },
+  {
+   "id": "way/864028761",
+   "lat": 36.160336,
+   "lon": -115.139578,
+   "kind": "office/lawyer",
+   "name": "Benson & Bingham Car Accident & Personal Injury Lawyers",
+   "tags": {
+    "name": "Benson & Bingham Car Accident & Personal Injury Lawyers",
+    "office": "lawyer",
+    "addr:street": "S 10th St",
+    "addr:housenumber": "626",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7",
+    "phone": "+1 702-382-9797",
+    "website": "https://www.bensonbingham.com/"
+   }
+  },
+  {
+   "id": "way/1213435845",
+   "lat": 36.159085,
+   "lon": -115.151651,
+   "kind": "amenity/bar",
+   "name": "Berlin",
+   "tags": {
+    "name": "Berlin",
+    "amenity": "bar",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "201",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "website": "https://www.berlinlv.com/"
+   }
+  },
+  {
+   "id": "way/479815108",
+   "lat": 36.167468,
+   "lon": -115.138697,
+   "kind": "amenity/bar",
+   "name": "Bin 702",
+   "tags": {
+    "name": "Bin 702",
+    "amenity": "bar",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "707",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 11:30-22:00; Fr-Sa 11:00-01:00; Su 11:00-20:00",
+    "contact:phone": "+1 702-826-2702",
+    "website": "https://bin702.com"
+   }
+  },
+  {
+   "id": "node/14427002513",
+   "lat": 36.160898,
+   "lon": -115.141415,
+   "kind": "office/it",
+   "name": "Binary Forensic",
+   "tags": {
+    "name": "Binary Forensic",
+    "office": "it",
+    "addr:street": "South 8th Street",
+    "addr:housenumber": "625",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 08:30-18:00",
+    "phone": "+1-702-759-7900",
+    "website": "https://binaryforensic.com"
+   }
+  },
+  {
+   "id": "way/501328472",
+   "lat": 36.171538,
+   "lon": -115.144279,
+   "kind": "amenity/casino",
+   "name": "Binion's Gambling Hall and Hotel",
+   "tags": {
+    "name": "Binion's Gambling Hall and Hotel",
+    "amenity": "casino",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "128",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7",
+    "phone": "+1 702 382 1600",
+    "website": "https://www.binions.com/"
+   }
+  },
+  {
+   "id": "way/316174408",
+   "lat": 36.171726,
+   "lon": -115.143842,
+   "kind": "amenity/parking",
+   "name": "Binion's Gambling Hall and Hotel Self Parking",
+   "tags": {
+    "name": "Binion's Gambling Hall and Hotel Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/544016653",
+   "lat": 36.172582,
+   "lon": -115.143294,
+   "kind": "amenity/parking",
+   "name": "Binion's Gambling Hall and Hotel Self Parking",
+   "tags": {
+    "name": "Binion's Gambling Hall and Hotel Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/544016656",
+   "lat": 36.172438,
+   "lon": -115.143971,
+   "kind": "amenity/parking",
+   "name": "Binion's Gambling Hall and Hotel Self Parking",
+   "tags": {
+    "name": "Binion's Gambling Hall and Hotel Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/544016658",
+   "lat": 36.172917,
+   "lon": -115.143645,
+   "kind": "amenity/parking",
+   "name": "Binion's Gambling Hall and Hotel Self Parking",
+   "tags": {
+    "name": "Binion's Gambling Hall and Hotel Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1093005368",
+   "lat": 36.163239,
+   "lon": -115.137742,
+   "kind": "amenity/theatre",
+   "name": "Black Box Theater",
+   "tags": {
+    "name": "Black Box Theater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/1372464384",
+   "lat": 36.16003,
+   "lon": -115.146398,
+   "kind": "amenity/wedding_chapel",
+   "name": "Bliss Wedding Chapel",
+   "tags": {
+    "name": "Bliss Wedding Chapel",
+    "amenity": "wedding_chapel",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "827",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-665-5577",
+    "website": "https://www.blisschapel.com/"
+   }
+  },
+  {
+   "id": "way/1380168250",
+   "lat": 36.167649,
+   "lon": -115.138146,
+   "kind": "shop/bakery",
+   "name": "Blooming Buns",
+   "tags": {
+    "name": "Blooming Buns",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13265728407",
+   "lat": 36.170024,
+   "lon": -115.142213,
+   "kind": "shop/beauty",
+   "name": "Bon Bon",
+   "tags": {
+    "name": "Bon Bon",
+    "shop": "beauty",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "318",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/178745609",
+   "lat": 36.17662,
+   "lon": -115.155127,
+   "kind": "amenity/post_office",
+   "name": "Bonanza Station Post Office",
+   "tags": {
+    "name": "Bonanza Station Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "way/1381852200",
+   "lat": 36.165001,
+   "lon": -115.148818,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bonneville Transit Center",
+   "tags": {
+    "name": "Bonneville Transit Center",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Bonneville Avenue",
+    "addr:housenumber": "101",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/556585653",
+   "lat": 36.164534,
+   "lon": -115.148845,
+   "kind": "amenity/bus_station",
+   "name": "Bonneville Transit Center",
+   "tags": {
+    "name": "Bonneville Transit Center",
+    "amenity": "bus_station",
+    "addr:street": "South Casino Center Boulevard",
+    "addr:housenumber": "101",
+    "addr:postcode": "89101",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/364845180",
+   "lat": 36.15918,
+   "lon": -115.146104,
+   "kind": "shop/hairdresser",
+   "name": "Boulevard Barber Shop",
+   "tags": {
+    "name": "Boulevard Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "906",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Su 07:00-19:00",
+    "phone": "+1-702-384-1453"
+   }
+  },
+  {
+   "id": "way/1394064580",
+   "lat": 36.159234,
+   "lon": -115.146224,
+   "kind": "shop/tattoo",
+   "name": "Boulevard Tattoo Las Vegas",
+   "tags": {
+    "name": "Boulevard Tattoo Las Vegas",
+    "shop": "tattoo",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "906",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+1-702-465-3965",
+    "website": "https://www.blvdtattoo-lasvegas.com/"
+   }
+  },
+  {
+   "id": "way/1460638392",
+   "lat": 36.164517,
+   "lon": -115.156504,
+   "kind": "shop/gift",
+   "name": "BoxLunch",
+   "tags": {
+    "name": "BoxLunch",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "way/204736403",
+   "lat": 36.166098,
+   "lon": -115.140984,
+   "kind": "shop/coffee",
+   "name": "Brew It Coffee House",
+   "tags": {
+    "name": "Brew It Coffee House",
+    "shop": "coffee",
+    "addr:street": "Bridger Avenue",
+    "addr:housenumber": "601",
+    "addr:postcode": "89101",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa 08:00-16:00",
+    "phone": "+1-702-272-1289",
+    "website": "https://brewitcoffeelv.com/"
+   }
+  },
+  {
+   "id": "node/11669936421",
+   "lat": 36.163639,
+   "lon": -115.157948,
+   "kind": "shop/bag",
+   "name": "Bric's Milano",
+   "tags": {
+    "name": "Bric's Milano",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "way/207630732",
+   "lat": 36.169064,
+   "lon": -115.147641,
+   "kind": "tourism/hotel",
+   "name": "Bridger Inn Hotel Las Vegas",
+   "tags": {
+    "name": "Bridger Inn Hotel Las Vegas",
+    "tourism": "hotel",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/207630735",
+   "lat": 36.168648,
+   "lon": -115.147919,
+   "kind": "tourism/hotel",
+   "name": "Bridger Inn Hotel Las Vegas",
+   "tags": {
+    "name": "Bridger Inn Hotel Las Vegas",
+    "tourism": "hotel",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-385-5560"
+   }
+  },
+  {
+   "id": "node/11669570374",
+   "lat": 36.162905,
+   "lon": -115.15763,
+   "kind": "shop/shoes",
+   "name": "Bring it Back",
+   "tags": {
+    "name": "Bring it Back",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/13172551508",
+   "lat": 36.167834,
+   "lon": -115.141365,
+   "kind": "amenity/restaurant",
+   "name": "Broken Yolk Cafe",
+   "tags": {
+    "name": "Broken Yolk Cafe",
+    "amenity": "restaurant",
+    "addr:street": "201 S Las Vegas Blvd",
+    "phone": "+1 702-954-3430",
+    "website": "https://www.thebrokenyolkcafe.com/location/fremont-street-las-vegas-nv/"
+   }
+  },
+  {
+   "id": "way/204736402",
+   "lat": 36.1677,
+   "lon": -115.141258,
+   "kind": "amenity/restaurant",
+   "name": "Broken Yolk Café",
+   "tags": {
+    "name": "Broken Yolk Café",
+    "amenity": "restaurant",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "201",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 07:00-14:00; Sa-Su 07:00-15:00",
+    "phone": "+17029543430",
+    "website": "https://www.thebrokenyolkcafe.com/location/fremont-street-las-vegas-nv/"
+   }
+  },
+  {
+   "id": "node/11669549639",
+   "lat": 36.162724,
+   "lon": -115.159156,
+   "kind": "shop/clothes",
+   "name": "Brooks Brothers Factory Store",
+   "tags": {
+    "name": "Brooks Brothers Factory Store",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/397861239",
+   "lat": 36.167864,
+   "lon": -115.138432,
+   "kind": "amenity/fast_food",
+   "name": "Bucket List Las Vegas",
+   "tags": {
+    "name": "Bucket List Las Vegas",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1365845277",
+   "lat": 36.159073,
+   "lon": -115.151415,
+   "kind": "amenity/cafe",
+   "name": "Bungalow Coffee Co.",
+   "tags": {
+    "name": "Bungalow Coffee Co.",
+    "amenity": "cafe",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "201",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-16:00",
+    "phone": "+1 702-331-4207",
+    "website": "https://bungalowcoffeeco.com/"
+   }
+  },
+  {
+   "id": "node/11669549656",
+   "lat": 36.165733,
+   "lon": -115.155775,
+   "kind": "shop/clothes",
+   "name": "Burberry",
+   "tags": {
+    "name": "Burberry",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/864026044",
+   "lat": 36.160158,
+   "lon": -115.152868,
+   "kind": "tourism/museum",
+   "name": "Burlesque Hall of Fame",
+   "tags": {
+    "name": "Burlesque Hall of Fame",
+    "tourism": "museum",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1027",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo, Fr-Sa 11:00-17:00; Su 00:00-17:00",
+    "phone": "+1-888-661-6465",
+    "website": "https://www.burlesquehall.com/"
+   }
+  },
+  {
+   "id": "way/544016661",
+   "lat": 36.173178,
+   "lon": -115.144776,
+   "kind": "tourism/hotel",
+   "name": "California Hotel and Casino",
+   "tags": {
+    "name": "California Hotel and Casino",
+    "tourism": "hotel",
+    "addr:street": "East Ogden Avenue",
+    "addr:housenumber": "12",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/223565366",
+   "lat": 36.174175,
+   "lon": -115.143441,
+   "kind": "amenity/parking",
+   "name": "California Hotel and Casino Self Parking",
+   "tags": {
+    "name": "California Hotel and Casino Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/544016654",
+   "lat": 36.173323,
+   "lon": -115.144246,
+   "kind": "amenity/parking",
+   "name": "California Hotel and Casino Self Parking",
+   "tags": {
+    "name": "California Hotel and Casino Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11669570369",
+   "lat": 36.162572,
+   "lon": -115.157817,
+   "kind": "shop/clothes",
+   "name": "Calvin Klein",
+   "tags": {
+    "name": "Calvin Klein",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669936464",
+   "lat": 36.166072,
+   "lon": -115.156638,
+   "kind": "shop/clothes",
+   "name": "Canali",
+   "tags": {
+    "name": "Canali",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "relation/20068817",
+   "lat": 36.166289,
+   "lon": -115.148987,
+   "kind": "leisure/common",
+   "name": "Carolyn G. Goodman Plaza",
+   "tags": {
+    "name": "Carolyn G. Goodman Plaza",
+    "leisure": "common"
+   }
+  },
+  {
+   "id": "way/1380168243",
+   "lat": 36.167898,
+   "lon": -115.140607,
+   "kind": "amenity/restaurant",
+   "name": "Carson Kitchen",
+   "tags": {
+    "name": "Carson Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "124",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 11:00-21:00",
+    "phone": "+1 702-473-9523",
+    "website": "https://carsonkitchen.com/"
+   }
+  },
+  {
+   "id": "node/2162916504",
+   "lat": 36.169599,
+   "lon": -115.145567,
+   "kind": "amenity/cafe",
+   "name": "Carson Street Café",
+   "tags": {
+    "name": "Carson Street Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11133044251",
+   "lat": 36.169744,
+   "lon": -115.141092,
+   "kind": "amenity/bar",
+   "name": "Cat's Meow",
+   "tags": {
+    "name": "Cat's Meow",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/150403984",
+   "lat": 36.165056,
+   "lon": -115.138622,
+   "kind": "amenity/police",
+   "name": "CCSD Police",
+   "tags": {
+    "name": "CCSD Police",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/11669936411",
+   "lat": 36.162785,
+   "lon": -115.158127,
+   "kind": "shop/clothes",
+   "name": "Champion",
+   "tags": {
+    "name": "Champion",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/206151450",
+   "lat": 36.170453,
+   "lon": -115.146066,
+   "kind": "amenity/restaurant",
+   "name": "Chart House",
+   "tags": {
+    "name": "Chart House",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13290208245",
+   "lat": 36.170592,
+   "lon": -115.145382,
+   "kind": "amenity/fast_food",
+   "name": "Chick-fil-A",
+   "tags": {
+    "name": "Chick-fil-A",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 06:00-23:45",
+    "phone": "+1 702-252-4232",
+    "website": "https://www.chick-fil-a.com/locations/nv/sahara-at-i-15"
+   }
+  },
+  {
+   "id": "node/11669936432",
+   "lat": 36.162878,
+   "lon": -115.158702,
+   "kind": "shop/clothes",
+   "name": "Chico's Outlet",
+   "tags": {
+    "name": "Chico's Outlet",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669936428",
+   "lat": 36.163259,
+   "lon": -115.158776,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "875",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702-384-0107",
+    "website": "https://locations.chipotle.com/nv/las-vegas/875-s-grand-central-pkwy"
+   }
+  },
+  {
+   "id": "way/1380483073",
+   "lat": 36.161197,
+   "lon": -115.145448,
+   "kind": "shop/confectionery",
+   "name": "Chumlee's Candy on the Boulevard",
+   "tags": {
+    "name": "Chumlee's Candy on the Boulevard",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "way/397861245",
+   "lat": 36.167622,
+   "lon": -115.138164,
+   "kind": "shop/jewelry",
+   "name": "Cinloco",
+   "tags": {
+    "name": "Cinloco",
+    "shop": "jewelry",
+    "website": "https://cinloco.com"
+   }
+  },
+  {
+   "id": "way/316174410",
+   "lat": 36.172021,
+   "lon": -115.145391,
+   "kind": "tourism/hotel",
+   "name": "Circa Resort & Casino",
+   "tags": {
+    "name": "Circa Resort & Casino",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "8",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/4993086712",
+   "lat": 36.165569,
+   "lon": -115.13853,
+   "kind": "amenity/bicycle_rental",
+   "name": "City Center Apartments - 8th & Bridger",
+   "tags": {
+    "name": "City Center Apartments - 8th & Bridger",
+    "amenity": "bicycle_rental",
+    "addr:street": "South 8th Street",
+    "addr:housenumber": "201",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/227014225",
+   "lat": 36.16852,
+   "lon": -115.137687,
+   "kind": "tourism/motel",
+   "name": "City Center Motel",
+   "tags": {
+    "name": "City Center Motel",
+    "tourism": "motel"
+   }
+  },
+  {
+   "id": "node/4993103844",
+   "lat": 36.16685,
+   "lon": -115.147996,
+   "kind": "amenity/bicycle_rental",
+   "name": "City Hall",
+   "tags": {
+    "name": "City Hall",
+    "amenity": "bicycle_rental",
+    "addr:street": "South 1st Street",
+    "addr:housenumber": "428",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/397861263",
+   "lat": 36.175245,
+   "lon": -115.140536,
+   "kind": "amenity/fire_station",
+   "name": "City of Las Vegas Fire Station Number 1",
+   "tags": {
+    "name": "City of Las Vegas Fire Station Number 1",
+    "amenity": "fire_station",
+    "addr:street": "North Casino Center Boulevard",
+    "addr:housenumber": "500",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1213438636",
+   "lat": 36.165909,
+   "lon": -115.148361,
+   "kind": "amenity/courthouse",
+   "name": "City of Las Vegas Municipal Courthouse",
+   "tags": {
+    "name": "City of Las Vegas Municipal Courthouse",
+    "amenity": "courthouse",
+    "addr:street": "Clark Avenue",
+    "addr:housenumber": "100",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1204568208",
+   "lat": 36.167952,
+   "lon": -115.151225,
+   "kind": "amenity/parking",
+   "name": "City Parkway Garage",
+   "tags": {
+    "name": "City Parkway Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11669936420",
+   "lat": 36.163581,
+   "lon": -115.157782,
+   "kind": "shop/fashion_accessories",
+   "name": "claire's",
+   "tags": {
+    "name": "claire's",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11669936455",
+   "lat": 36.165623,
+   "lon": -115.157055,
+   "kind": "shop/beauty",
+   "name": "Clarins Beauté de France",
+   "tags": {
+    "name": "Clarins Beauté de France",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/132225801",
+   "lat": 36.167451,
+   "lon": -115.146945,
+   "kind": "amenity/prison",
+   "name": "Clark County Detention Center",
+   "tags": {
+    "name": "Clark County Detention Center",
+    "amenity": "prison"
+   }
+  },
+  {
+   "id": "way/226508896",
+   "lat": 36.168287,
+   "lon": -115.146382,
+   "kind": "amenity/parking",
+   "name": "Clark County Detention Center Employee Parking",
+   "tags": {
+    "name": "Clark County Detention Center Employee Parking",
+    "amenity": "parking",
+    "addr:street": "South Casino Center Boulevard",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/226508924",
+   "lat": 36.166572,
+   "lon": -115.147504,
+   "kind": "amenity/parking",
+   "name": "Clark County Detention Center Employee Parking",
+   "tags": {
+    "name": "Clark County Detention Center Employee Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "relation/19293385",
+   "lat": 36.165818,
+   "lon": -115.153895,
+   "kind": "office/government",
+   "name": "Clark County Government Center",
+   "tags": {
+    "name": "Clark County Government Center",
+    "office": "government",
+    "addr:street": "Grand Central Parkway",
+    "addr:housenumber": "500",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/238469714",
+   "lat": 36.164893,
+   "lon": -115.15376,
+   "kind": "amenity/parking",
+   "name": "Clark County Government Center Self Parking",
+   "tags": {
+    "name": "Clark County Government Center Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1379421121",
+   "lat": 36.165952,
+   "lon": -115.146127,
+   "kind": "office/government",
+   "name": "Clark County Marriage License Bureau",
+   "tags": {
+    "name": "Clark County Marriage License Bureau",
+    "office": "government",
+    "addr:street": "Clark Avenue",
+    "addr:housenumber": "201",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936422",
+   "lat": 36.163649,
+   "lon": -115.158221,
+   "kind": "shop/shoes",
+   "name": "Clarks",
+   "tags": {
+    "name": "Clarks",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11669549627",
+   "lat": 36.164966,
+   "lon": -115.158228,
+   "kind": "shop/bag",
+   "name": "Coach Outlet",
+   "tags": {
+    "name": "Coach Outlet",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/5250961028",
+   "lat": 36.168946,
+   "lon": -115.140206,
+   "kind": "tourism/artwork",
+   "name": "Cocktail Neon Sign",
+   "tags": {
+    "name": "Cocktail Neon Sign",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11669549647",
+   "lat": 36.164164,
+   "lon": -115.157763,
+   "kind": "shop/clothes",
+   "name": "Columbia",
+   "tags": {
+    "name": "Columbia",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/397861248",
+   "lat": 36.167226,
+   "lon": -115.13863,
+   "kind": "leisure/park",
+   "name": "Common Grounds at Downtown Container Park",
+   "tags": {
+    "name": "Common Grounds at Downtown Container Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/204346645",
+   "lat": 36.168649,
+   "lon": -115.139816,
+   "kind": "amenity/bar",
+   "name": "Commonwealth",
+   "tags": {
+    "name": "Commonwealth",
+    "amenity": "bar",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "525",
+    "addr:postcode": "89101",
+    "opening_hours": "Tu-Sa 19:00-02:00",
+    "phone": "+17027989000",
+    "website": "https://commonwealthlv.com/"
+   }
+  },
+  {
+   "id": "node/4993034736",
+   "lat": 36.167898,
+   "lon": -115.137672,
+   "kind": "amenity/bicycle_rental",
+   "name": "Container Park Bike Share",
+   "tags": {
+    "name": "Container Park Bike Share",
+    "amenity": "bicycle_rental",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "723",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-844-641-7823",
+    "website": "https://rtcbikeshare.bcycle.com"
+   }
+  },
+  {
+   "id": "node/11669936410",
+   "lat": 36.162715,
+   "lon": -115.158177,
+   "kind": "shop/shoes",
+   "name": "Converse",
+   "tags": {
+    "name": "Converse",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/227012741",
+   "lat": 36.164248,
+   "lon": -115.142127,
+   "kind": "office/lawyer",
+   "name": "Corey B. Beck Attorney at Law",
+   "tags": {
+    "name": "Corey B. Beck Attorney at Law",
+    "office": "lawyer",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "425",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/751365197",
+   "lat": 36.15849,
+   "lon": -115.152954,
+   "kind": "amenity/restaurant",
+   "name": "Cornish Pastry Co.",
+   "tags": {
+    "name": "Cornish Pastry Co.",
+    "amenity": "restaurant",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "10",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Su-Th 11:00-24:00; Fr-Sa 11:00-26:00",
+    "phone": "+1 702-862-4538",
+    "website": "https://www.cornishpastyco.com/"
+   }
+  },
+  {
+   "id": "way/207127683",
+   "lat": 36.169889,
+   "lon": -115.136982,
+   "kind": "amenity/parking",
+   "name": "Cortez Free Parking",
+   "tags": {
+    "name": "Cortez Free Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1389959074",
+   "lat": 36.170819,
+   "lon": -115.161211,
+   "kind": "amenity/fuel",
+   "name": "Costco Gasoline",
+   "tags": {
+    "name": "Costco Gasoline",
+    "amenity": "fuel",
+    "addr:street": "South Martin Luther King Junior Boulevard",
+    "addr:housenumber": "222",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "opening_hours": "unknown",
+    "website": "https://www.costco.com/warehouse-locations/las-vegas-bus-ctr-las-vegas-nv-563.html"
+   }
+  },
+  {
+   "id": "way/204346647",
+   "lat": 36.168727,
+   "lon": -115.140218,
+   "kind": "shop/clothes",
+   "name": "Coterie",
+   "tags": {
+    "name": "Coterie",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1388126648",
+   "lat": 36.157219,
+   "lon": -115.152856,
+   "kind": "amenity/pub",
+   "name": "CraftHaus",
+   "tags": {
+    "name": "CraftHaus",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/1388131641",
+   "lat": 36.163809,
+   "lon": -115.151035,
+   "kind": "shop/bicycle",
+   "name": "Crank and Grind",
+   "tags": {
+    "name": "Crank and Grind",
+    "shop": "bicycle",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "721",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1460638389",
+   "lat": 36.164149,
+   "lon": -115.156789,
+   "kind": "shop/shoes",
+   "name": "Crocs",
+   "tags": {
+    "name": "Crocs",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/1339774403",
+   "lat": 36.169772,
+   "lon": -115.142745,
+   "kind": "amenity/bar",
+   "name": "D Bar",
+   "tags": {
+    "name": "D Bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/751365186",
+   "lat": 36.158555,
+   "lon": -115.151225,
+   "kind": "amenity/restaurant",
+   "name": "D E Thai Kitchen",
+   "tags": {
+    "name": "D E Thai Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "South 3rd Street",
+    "addr:housenumber": "1108"
+   }
+  },
+  {
+   "id": "node/2669698757",
+   "lat": 36.169561,
+   "lon": -115.142522,
+   "kind": "amenity/restaurant",
+   "name": "D Grill",
+   "tags": {
+    "name": "D Grill",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 388 2400",
+    "website": "https://www.thed.com/dining/the-d-grill/"
+   }
+  },
+  {
+   "id": "node/12854832754",
+   "lat": 36.160572,
+   "lon": -115.143888,
+   "kind": "office/lawyer",
+   "name": "D.R. Patti & Associates",
+   "tags": {
+    "name": "D.R. Patti & Associates",
+    "office": "lawyer",
+    "addr:street": "South 7th Street",
+    "addr:housenumber": "720",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "contact:phone": "+1 702-500-7070",
+    "website": "https://vegaspifirm.com/"
+   }
+  },
+  {
+   "id": "way/228527754",
+   "lat": 36.161157,
+   "lon": -115.145715,
+   "kind": "office/bail_bond_agent",
+   "name": "Dad's Bail Bonds",
+   "tags": {
+    "name": "Dad's Bail Bonds",
+    "office": "bail_bond_agent"
+   }
+  },
+  {
+   "id": "node/5250961027",
+   "lat": 36.168524,
+   "lon": -115.13904,
+   "kind": "tourism/artwork",
+   "name": "Dancer Neon Sign",
+   "tags": {
+    "name": "Dancer Neon Sign",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11669549619",
+   "lat": 36.164848,
+   "lon": -115.158749,
+   "kind": "shop/jewelry",
+   "name": "David Yurman",
+   "tags": {
+    "name": "David Yurman",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2146969419",
+   "lat": 36.169961,
+   "lon": -115.141484,
+   "kind": "amenity/restaurant",
+   "name": "Denny's",
+   "tags": {
+    "name": "Denny's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11065926616",
+   "lat": 36.165326,
+   "lon": -115.158258,
+   "kind": "shop/clothes",
+   "name": "Diesel",
+   "tags": {
+    "name": "Diesel",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/204346653",
+   "lat": 36.169252,
+   "lon": -115.139922,
+   "kind": "amenity/nightclub",
+   "name": "Discopussy",
+   "tags": {
+    "name": "Discopussy",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "way/182464620",
+   "lat": 36.168716,
+   "lon": -115.152575,
+   "kind": "tourism/museum",
+   "name": "Discovery Children's Museum",
+   "tags": {
+    "name": "Discovery Children's Museum",
+    "tourism": "museum",
+    "addr:street": "Promenade Place",
+    "addr:housenumber": "360",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-382-3445",
+    "website": "https://www.discoverykidslv.org/"
+   }
+  },
+  {
+   "id": "way/1460638381",
+   "lat": 36.164612,
+   "lon": -115.156463,
+   "kind": "shop/gift",
+   "name": "Disney Store Outlet",
+   "tags": {
+    "name": "Disney Store Outlet",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/11669570373",
+   "lat": 36.162986,
+   "lon": -115.157574,
+   "kind": "shop/clothes",
+   "name": "DKNY",
+   "tags": {
+    "name": "DKNY",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669936465",
+   "lat": 36.166056,
+   "lon": -115.156742,
+   "kind": "shop/clothes",
+   "name": "Dolce & Gabbana",
+   "tags": {
+    "name": "Dolce & Gabbana",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2143510293",
+   "lat": 36.16879,
+   "lon": -115.139973,
+   "kind": "amenity/bar",
+   "name": "Don't Tell Mama",
+   "tags": {
+    "name": "Don't Tell Mama",
+    "amenity": "bar",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "517",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-207-0788",
+    "website": "https://www.donttellmama.com/"
+   }
+  },
+  {
+   "id": "way/364845182",
+   "lat": 36.159539,
+   "lon": -115.147435,
+   "kind": "amenity/restaurant",
+   "name": "Dona Maria tamales",
+   "tags": {
+    "name": "Dona Maria tamales",
+    "amenity": "restaurant",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "910",
+    "addr:postcode": "89101",
+    "opening_hours": "Su-Th 08:00-21:00; Fr-Sa 08:00-22:00",
+    "phone": "+1 702-382-6538",
+    "website": "http://www.doñamariatemales.com"
+   }
+  },
+  {
+   "id": "node/11669549631",
+   "lat": 36.164546,
+   "lon": -115.158505,
+   "kind": "shop/fashion_accessories",
+   "name": "Dooney & Bourke",
+   "tags": {
+    "name": "Dooney & Bourke",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/2143510294",
+   "lat": 36.168925,
+   "lon": -115.140665,
+   "kind": "amenity/bar",
+   "name": "Downtown Cocktail Room",
+   "tags": {
+    "name": "Downtown Cocktail Room",
+    "amenity": "bar",
+    "phone": "+17028803696",
+    "website": "https://thedowntownlv.com/"
+   }
+  },
+  {
+   "id": "way/255442249",
+   "lat": 36.167531,
+   "lon": -115.138475,
+   "kind": "shop/mall",
+   "name": "Downtown Container Park",
+   "tags": {
+    "name": "Downtown Container Park",
+    "shop": "mall",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "707",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 11:30-23:00; Fr-Sa 11:00-01:00; Su 11:00-20:00",
+    "website": "https://downtowncontainerpark.com"
+   }
+  },
+  {
+   "id": "way/397861246",
+   "lat": 36.167135,
+   "lon": -115.13865,
+   "kind": "leisure/park",
+   "name": "Downtown Container Park Event Stage",
+   "tags": {
+    "name": "Downtown Container Park Event Stage",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/479815109",
+   "lat": 36.167524,
+   "lon": -115.138456,
+   "kind": "leisure/playground",
+   "name": "Downtown Container Park Treehouse Playground",
+   "tags": {
+    "name": "Downtown Container Park Treehouse Playground",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/6341945070",
+   "lat": 36.163391,
+   "lon": -115.146137,
+   "kind": "shop/furniture",
+   "name": "Downtown Decor",
+   "tags": {
+    "name": "Downtown Decor",
+    "shop": "furniture",
+    "addr:street": "East Bonneville Avenue",
+    "addr:housenumber": "353",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Fr 12:00-19:00, Sa 11:00-17:00, Su-Th 08:00-18:00 \"on appointment\"",
+    "phone": "+1-702-789-0704",
+    "website": "https://www.DowntownDecor.com"
+   }
+  },
+  {
+   "id": "way/206128520",
+   "lat": 36.171719,
+   "lon": -115.141228,
+   "kind": "tourism/hotel",
+   "name": "Downtown Grand",
+   "tags": {
+    "name": "Downtown Grand",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4993021134",
+   "lat": 36.172305,
+   "lon": -115.141448,
+   "kind": "amenity/bicycle_rental",
+   "name": "Downtown Grand - 3rd & Stewart",
+   "tags": {
+    "name": "Downtown Grand - 3rd & Stewart",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Stewart Avenue",
+    "addr:housenumber": "206",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/130585558",
+   "lat": 36.168716,
+   "lon": -115.144641,
+   "kind": "amenity/festival_grounds",
+   "name": "Downtown Las Vegas Events Center",
+   "tags": {
+    "name": "Downtown Las Vegas Events Center",
+    "amenity": "festival_grounds",
+    "addr:street": "S 3rd Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "89101"
+   }
+  },
+  {
+   "id": "relation/3016974",
+   "lat": 36.16882,
+   "lon": -115.137012,
+   "kind": "tourism/motel",
+   "name": "Downtowner Motel",
+   "tags": {
+    "name": "Downtowner Motel",
+    "tourism": "motel"
+   }
+  },
+  {
+   "id": "way/965942797",
+   "lat": 36.168062,
+   "lon": -115.136047,
+   "kind": "tourism/motel",
+   "name": "Dragon Motel",
+   "tags": {
+    "name": "Dragon Motel",
+    "tourism": "motel",
+    "addr:street": "North 9th Street",
+    "addr:housenumber": "117",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/397861237",
+   "lat": 36.167814,
+   "lon": -115.138451,
+   "kind": "amenity/dancing_school",
+   "name": "Dream Dance NV Academy",
+   "tags": {
+    "name": "Dream Dance NV Academy",
+    "amenity": "dancing_school",
+    "contact:phone": "+1 702-490-9423"
+   }
+  },
+  {
+   "id": "node/11944226464",
+   "lat": 36.17128,
+   "lon": -115.142542,
+   "kind": "amenity/fast_food",
+   "name": "Dunkin'",
+   "tags": {
+    "name": "Dunkin'",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1380168246",
+   "lat": 36.170839,
+   "lon": -115.14333,
+   "kind": "amenity/fast_food",
+   "name": "Dunkin'",
+   "tags": {
+    "name": "Dunkin'",
+    "amenity": "fast_food",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "200",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7",
+    "phone": "+1 702-385-1541",
+    "website": "https://locations.dunkindonuts.com/en/nv/las-vegas/200-e-fremont-st/345877"
+   }
+  },
+  {
+   "id": "relation/2747787",
+   "lat": 36.166528,
+   "lon": -115.139094,
+   "kind": "amenity/restaurant",
+   "name": "eat.",
+   "tags": {
+    "name": "eat.",
+    "amenity": "restaurant",
+    "addr:street": "East Carson Avenue",
+    "addr:housenumber": "707",
+    "addr:postcode": "89101-5528",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-534-1515",
+    "website": "eatdowntownlv.com"
+   }
+  },
+  {
+   "id": "node/11669570372",
+   "lat": 36.163088,
+   "lon": -115.157521,
+   "kind": "shop/shoes",
+   "name": "Ecco",
+   "tags": {
+    "name": "Ecco",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/738040542",
+   "lat": 36.161819,
+   "lon": -115.148894,
+   "kind": "amenity/cinema",
+   "name": "Eclipse Theaters",
+   "tags": {
+    "name": "Eclipse Theaters",
+    "amenity": "cinema",
+    "addr:street": "South 3rd Street",
+    "addr:housenumber": "814",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "website": "https://eclipsetheaters.com/"
+   }
+  },
+  {
+   "id": "node/14019077729",
+   "lat": 36.166165,
+   "lon": -115.144537,
+   "kind": "office/lawyer",
+   "name": "Edward M. Bernstein & Associates Accident and Injury Lawyers-Las Vegas",
+   "tags": {
+    "name": "Edward M. Bernstein & Associates Accident and Injury Lawyers-Las Vegas",
+    "office": "lawyer",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "400",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7",
+    "phone": "+1-702-830-5233",
+    "website": "https://www.edbernstein.com/"
+   }
+  },
+  {
+   "id": "node/12309785005",
+   "lat": 36.1684,
+   "lon": -115.1386,
+   "kind": "amenity/bicycle_rental",
+   "name": "El Cortez - 7th & Fremont",
+   "tags": {
+    "name": "El Cortez - 7th & Fremont",
+    "amenity": "bicycle_rental",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 844-641-7823",
+    "website": "https://bikeshare.rtcsnv.com"
+   }
+  },
+  {
+   "id": "way/207127678",
+   "lat": 36.16974,
+   "lon": -115.1379,
+   "kind": "tourism/hotel",
+   "name": "El Cortez Cabana Suites",
+   "tags": {
+    "name": "El Cortez Cabana Suites",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/204346639",
+   "lat": 36.169193,
+   "lon": -115.138836,
+   "kind": "amenity/casino",
+   "name": "El Cortez Hotel & Casino",
+   "tags": {
+    "name": "El Cortez Hotel & Casino",
+    "amenity": "casino",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "600",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-385-5200",
+    "website": "http://elcortezhotellasvegas.com/"
+   }
+  },
+  {
+   "id": "way/207127674",
+   "lat": 36.171154,
+   "lon": -115.137616,
+   "kind": "tourism/hotel",
+   "name": "El Cortez Hotel and Casino",
+   "tags": {
+    "name": "El Cortez Hotel and Casino",
+    "tourism": "hotel",
+    "addr:street": "North 6th Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/207127690",
+   "lat": 36.170379,
+   "lon": -115.13809,
+   "kind": "amenity/parking",
+   "name": "El Cortez Valet Lot",
+   "tags": {
+    "name": "El Cortez Valet Lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/207212840",
+   "lat": 36.168038,
+   "lon": -115.143943,
+   "kind": "amenity/restaurant",
+   "name": "El Gaucho Luca Cafe",
+   "tags": {
+    "name": "El Gaucho Luca Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "relation/20155511",
+   "lat": 36.16954,
+   "lon": -115.153278,
+   "kind": "tourism/hotel",
+   "name": "Element by Marriott Las Vegas Symphony Park",
+   "tags": {
+    "name": "Element by Marriott Las Vegas Symphony Park",
+    "tourism": "hotel",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "330",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 530 5990",
+    "website": "https://www.marriott.com/en-us/hotels/laspe-element-las-vegas-symphony-park/overview/"
+   }
+  },
+  {
+   "id": "way/204346640",
+   "lat": 36.16911,
+   "lon": -115.139596,
+   "kind": "tourism/gallery",
+   "name": "Emergency Arts",
+   "tags": {
+    "name": "Emergency Arts",
+    "tourism": "gallery",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "520",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669549617",
+   "lat": 36.164992,
+   "lon": -115.158661,
+   "kind": "shop/clothes",
+   "name": "ETRO",
+   "tags": {
+    "name": "ETRO",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6228618585",
+   "lat": 36.168962,
+   "lon": -115.139663,
+   "kind": "amenity/bar",
+   "name": "Eureka",
+   "tags": {
+    "name": "Eureka",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/204346651",
+   "lat": 36.169242,
+   "lon": -115.140074,
+   "kind": "amenity/restaurant",
+   "name": "Evel Pie",
+   "tags": {
+    "name": "Evel Pie",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "508",
+    "addr:postcode": "89101",
+    "opening_hours": "Su-Th 11:00-02:00; Fr-Sa 11:00-04:15",
+    "website": "https://www.evelpie.com/"
+   }
+  },
+  {
+   "id": "way/864026069",
+   "lat": 36.161786,
+   "lon": -115.150323,
+   "kind": "shop/money_lender",
+   "name": "Express Bail Bonds",
+   "tags": {
+    "name": "Express Bail Bonds",
+    "shop": "money_lender",
+    "addr:street": "South Casino Center Boulevard",
+    "addr:housenumber": "820",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-633-2245",
+    "website": "http://expressbailagency.com"
+   }
+  },
+  {
+   "id": "node/11669549624",
+   "lat": 36.165346,
+   "lon": -115.158072,
+   "kind": "shop/clothes",
+   "name": "Express Factory Outlet",
+   "tags": {
+    "name": "Express Factory Outlet",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/206147652",
+   "lat": 36.167636,
+   "lon": -115.141991,
+   "kind": "shop/pawnbroker",
+   "name": "EZPAWN",
+   "tags": {
+    "name": "EZPAWN",
+    "shop": "pawnbroker",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "212",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/180250477",
+   "lat": 36.170383,
+   "lon": -115.14255,
+   "kind": "shop/gift",
+   "name": "Fabulous Las Vegas Jewelery & Gifts",
+   "tags": {
+    "name": "Fabulous Las Vegas Jewelery & Gifts",
+    "shop": "gift",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "300",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936414",
+   "lat": 36.163103,
+   "lon": -115.157913,
+   "kind": "shop/shoes",
+   "name": "Famous Footwear",
+   "tags": {
+    "name": "Famous Footwear",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/206147645",
+   "lat": 36.166526,
+   "lon": -115.143019,
+   "kind": "amenity/courthouse",
+   "name": "Federal Courthouse",
+   "tags": {
+    "name": "Federal Courthouse",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/206147648",
+   "lat": 36.165059,
+   "lon": -115.142545,
+   "kind": "amenity/courthouse",
+   "name": "Federal Courthouse",
+   "tags": {
+    "name": "Federal Courthouse",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/612123443",
+   "lat": 36.16416,
+   "lon": -115.143494,
+   "kind": "amenity/courthouse",
+   "name": "Federal Courthouse",
+   "tags": {
+    "name": "Federal Courthouse",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/206147661",
+   "lat": 36.166155,
+   "lon": -115.141854,
+   "kind": "amenity/parking",
+   "name": "Federal Courthouse Employee Parking",
+   "tags": {
+    "name": "Federal Courthouse Employee Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/206147664",
+   "lat": 36.166699,
+   "lon": -115.143441,
+   "kind": "amenity/parking",
+   "name": "Federal Courthouse Employee Parking",
+   "tags": {
+    "name": "Federal Courthouse Employee Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/612123995",
+   "lat": 36.163957,
+   "lon": -115.143066,
+   "kind": "amenity/parking",
+   "name": "Federal Courthouse Employee Parking",
+   "tags": {
+    "name": "Federal Courthouse Employee Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/357564326",
+   "lat": 36.166359,
+   "lon": -115.143611,
+   "kind": "amenity/post_office",
+   "name": "Federal Station Post Office",
+   "tags": {
+    "name": "Federal Station Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "way/1379421122",
+   "lat": 36.167653,
+   "lon": -115.143441,
+   "kind": "amenity/post_office",
+   "name": "FedEx Office",
+   "tags": {
+    "name": "FedEx Office",
+    "amenity": "post_office",
+    "shop": "copyshop",
+    "addr:street": "Bridger Avenue",
+    "addr:housenumber": "316",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/4728579498",
+   "lat": 36.16796,
+   "lon": -115.138184,
+   "kind": "tourism/artwork",
+   "name": "Fire Breathing Praying Mantis Statue",
+   "tags": {
+    "name": "Fire Breathing Praying Mantis Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/227014229",
+   "lat": 36.16587,
+   "lon": -115.140395,
+   "kind": "amenity/place_of_worship",
+   "name": "First Church of Christ Scientist",
+   "tags": {
+    "name": "First Church of Christ Scientist",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/1380483075",
+   "lat": 36.16305,
+   "lon": -115.136929,
+   "kind": "amenity/school",
+   "name": "First Good Shepard Lutheran School",
+   "tags": {
+    "name": "First Good Shepard Lutheran School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1235855387",
+   "lat": 36.159834,
+   "lon": -115.145017,
+   "kind": "office/research",
+   "name": "Fluencr Inc",
+   "tags": {
+    "name": "Fluencr Inc",
+    "office": "research",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "819",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669549659",
+   "lat": 36.166167,
+   "lon": -115.155935,
+   "kind": "shop/clothes",
+   "name": "Forever 21",
+   "tags": {
+    "name": "Forever 21",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/206291994",
+   "lat": 36.170061,
+   "lon": -115.143758,
+   "kind": "tourism/hotel",
+   "name": "Four Queens",
+   "tags": {
+    "name": "Four Queens",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/206291995",
+   "lat": 36.169585,
+   "lon": -115.144054,
+   "kind": "amenity/parking",
+   "name": "Four Queens Self Parking",
+   "tags": {
+    "name": "Four Queens Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11669936448",
+   "lat": 36.164582,
+   "lon": -115.157849,
+   "kind": "shop/perfumery",
+   "name": "Fragrance Outlet",
+   "tags": {
+    "name": "Fragrance Outlet",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "way/1426918441",
+   "lat": 36.169162,
+   "lon": -115.140495,
+   "kind": "tourism/attraction",
+   "name": "Fremont East Gateway",
+   "tags": {
+    "name": "Fremont East Gateway",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/699874292",
+   "lat": 36.171048,
+   "lon": -115.143131,
+   "kind": "amenity/casino",
+   "name": "Fremont Hotel & Casino Las Vegas",
+   "tags": {
+    "name": "Fremont Hotel & Casino Las Vegas",
+    "amenity": "casino",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "200",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702-385-3232"
+   }
+  },
+  {
+   "id": "relation/19289018",
+   "lat": 36.170498,
+   "lon": -115.143582,
+   "kind": "tourism/attraction",
+   "name": "Fremont Street Experience",
+   "tags": {
+    "name": "Fremont Street Experience",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/132225807",
+   "lat": 36.168908,
+   "lon": -115.141626,
+   "kind": "amenity/parking",
+   "name": "Fremont Street Experience Parking",
+   "tags": {
+    "name": "Fremont Street Experience Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/864026062",
+   "lat": 36.161724,
+   "lon": -115.151909,
+   "kind": "amenity/place_of_worship",
+   "name": "Full Gospel Deliverance Church",
+   "tags": {
+    "name": "Full Gospel Deliverance Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11669936438",
+   "lat": 36.163352,
+   "lon": -115.158391,
+   "kind": "shop/clothes",
+   "name": "G-Star Raw",
+   "tags": {
+    "name": "G-Star Raw",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/751365196",
+   "lat": 36.15858,
+   "lon": -115.153158,
+   "kind": "shop/florist",
+   "name": "GAIA Flowers",
+   "tags": {
+    "name": "GAIA Flowers",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "way/227012746",
+   "lat": 36.163418,
+   "lon": -115.150929,
+   "kind": "amenity/gambling",
+   "name": "Gamblers Gerneral Store",
+   "tags": {
+    "name": "Gamblers Gerneral Store",
+    "amenity": "gambling",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "727",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "website": "https://www.gamblersgeneralstore.com/"
+   }
+  },
+  {
+   "id": "node/11669549623",
+   "lat": 36.164456,
+   "lon": -115.159016,
+   "kind": "shop/clothes",
+   "name": "Gap Outlet Kids & Baby",
+   "tags": {
+    "name": "Gap Outlet Kids & Baby",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/902340300",
+   "lat": 36.172756,
+   "lon": -115.146604,
+   "kind": "amenity/parking",
+   "name": "Garage Mahal at Circa Resort & Casino",
+   "tags": {
+    "name": "Garage Mahal at Circa Resort & Casino",
+    "amenity": "parking",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "8",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/364845184",
+   "lat": 36.159172,
+   "lon": -115.147701,
+   "kind": "tourism/motel",
+   "name": "Gateway Motel",
+   "tags": {
+    "name": "Gateway Motel",
+    "tourism": "motel",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "928",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936456",
+   "lat": 36.16546,
+   "lon": -115.156863,
+   "kind": "shop/clothes",
+   "name": "Giorgio Armani",
+   "tags": {
+    "name": "Giorgio Armani",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/228527745",
+   "lat": 36.161687,
+   "lon": -115.145302,
+   "kind": "shop/pawnbroker",
+   "name": "Gold & Silver Pawn Shop",
+   "tags": {
+    "name": "Gold & Silver Pawn Shop",
+    "shop": "pawnbroker",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "713",
+    "addr:city": "Las Vegas",
+    "website": "https://gspawn.com/"
+   }
+  },
+  {
+   "id": "way/1394064579",
+   "lat": 36.159039,
+   "lon": -115.146726,
+   "kind": "shop/tobacco",
+   "name": "Gold Rush 24 Hr Smoke Shop",
+   "tags": {
+    "name": "Gold Rush 24 Hr Smoke Shop",
+    "shop": "tobacco",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "511",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "24/7",
+    "phone": "+1-702-545-0004"
+   }
+  },
+  {
+   "id": "way/204714499",
+   "lat": 36.170971,
+   "lon": -115.140565,
+   "kind": "amenity/casino",
+   "name": "Gold Spike",
+   "tags": {
+    "name": "Gold Spike",
+    "amenity": "casino",
+    "addr:street": "North Las Vegas Boulevard",
+    "addr:housenumber": "217",
+    "addr:postcode": "89101",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/204346657",
+   "lat": 36.170632,
+   "lon": -115.139344,
+   "kind": "amenity/parking",
+   "name": "Gold Spike Lot",
+   "tags": {
+    "name": "Gold Spike Lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/257865725",
+   "lat": 36.171219,
+   "lon": -115.14622,
+   "kind": "tourism/hotel",
+   "name": "Golden Gate Hotel and Casino",
+   "tags": {
+    "name": "Golden Gate Hotel and Casino",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "1",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "contact:phone": "+1 702-385-1906",
+    "website": "https://goldengatecasino.com/"
+   }
+  },
+  {
+   "id": "way/206151446",
+   "lat": 36.169811,
+   "lon": -115.14536,
+   "kind": "tourism/hotel",
+   "name": "Golden Nugget Las Vegas",
+   "tags": {
+    "name": "Golden Nugget Las Vegas",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "129",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702 385 7111",
+    "website": "https://www.goldennugget.com/LasVegas/"
+   }
+  },
+  {
+   "id": "way/206151451",
+   "lat": 36.169581,
+   "lon": -115.146679,
+   "kind": "amenity/parking",
+   "name": "Golden Nugget Las Vegas Self Parking",
+   "tags": {
+    "name": "Golden Nugget Las Vegas Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/206151453",
+   "lat": 36.169249,
+   "lon": -115.145437,
+   "kind": "amenity/parking",
+   "name": "Golden Nugget Las Vegas Self Parking",
+   "tags": {
+    "name": "Golden Nugget Las Vegas Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/206151465",
+   "lat": 36.170761,
+   "lon": -115.146548,
+   "kind": "amenity/parking",
+   "name": "Golden Nugget Las Vegas Self Parking",
+   "tags": {
+    "name": "Golden Nugget Las Vegas Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/206292003",
+   "lat": 36.170009,
+   "lon": -115.147027,
+   "kind": "amenity/parking",
+   "name": "Golden Nugget Las Vegas Self Parking",
+   "tags": {
+    "name": "Golden Nugget Las Vegas Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/226572667",
+   "lat": 36.16445,
+   "lon": -115.145688,
+   "kind": "office/lawyer",
+   "name": "Goodman Law Group",
+   "tags": {
+    "name": "Goodman Law Group",
+    "office": "lawyer",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "520",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "contact:phone": "+1 702-825-7854",
+    "website": "https://www.goodmanlawgroup.com/"
+   }
+  },
+  {
+   "id": "way/810514599",
+   "lat": 36.162664,
+   "lon": -115.144679,
+   "kind": "amenity/place_of_worship",
+   "name": "Graceland Wedding Chapel",
+   "tags": {
+    "name": "Graceland Wedding Chapel",
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "addr:street": "South Las Vegas Boulevard",
+    "addr:housenumber": "619",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+1 702-382-0091",
+    "website": "https://www.gracelandchapel.com/"
+   }
+  },
+  {
+   "id": "node/11669549643",
+   "lat": 36.163738,
+   "lon": -115.157623,
+   "kind": "amenity/fast_food",
+   "name": "Green Leaf's",
+   "tags": {
+    "name": "Green Leaf's",
+    "amenity": "fast_food",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "875",
+    "addr:postcode": "89106-4539",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-366-9387",
+    "website": "https://locations.greenleafsbananas.com/us/nv/las-vegas/875-s-grand-central-pkwy.html"
+   }
+  },
+  {
+   "id": "way/864026314",
+   "lat": 36.161,
+   "lon": -115.14864,
+   "kind": "shop/cannabis",
+   "name": "Greenlight Marijuana Dispensary Las Vegas",
+   "tags": {
+    "name": "Greenlight Marijuana Dispensary Las Vegas",
+    "shop": "cannabis",
+    "addr:street": "South 3rd Street",
+    "addr:housenumber": "823",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-We 10:00-21:00; Th-Sa 10:00-23:00; Su 10:00-21:00",
+    "phone": "+1 702-936-4060",
+    "website": "https://www.greenlightdispensary.com/"
+   }
+  },
+  {
+   "id": "node/12508484396",
+   "lat": 36.163853,
+   "lon": -115.145876,
+   "kind": "amenity/restaurant",
+   "name": "Greens and Proteins",
+   "tags": {
+    "name": "Greens and Proteins",
+    "amenity": "restaurant",
+    "addr:street": "East Bonneville Avenue",
+    "addr:housenumber": "353",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-853-6890",
+    "website": "https://greensandproteins.com/"
+   }
+  },
+  {
+   "id": "node/4472854794",
+   "lat": 36.170365,
+   "lon": -115.147575,
+   "kind": "amenity/bus_station",
+   "name": "Greyhound",
+   "tags": {
+    "name": "Greyhound",
+    "amenity": "bus_station",
+    "addr:street": "Main Street",
+    "addr:housenumber": "200"
+   }
+  },
+  {
+   "id": "node/11669549662",
+   "lat": 36.162325,
+   "lon": -115.158647,
+   "kind": "shop/clothes",
+   "name": "Guess Factory",
+   "tags": {
+    "name": "Guess Factory",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5250961022",
+   "lat": 36.169121,
+   "lon": -115.140748,
+   "kind": "tourism/artwork",
+   "name": "Hacienda Horse Neon Sign",
+   "tags": {
+    "name": "Hacienda Horse Neon Sign",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11669936444",
+   "lat": 36.164196,
+   "lon": -115.158062,
+   "kind": "shop/clothes",
+   "name": "Hanesbrands",
+   "tags": {
+    "name": "Hanesbrands",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13265676915",
+   "lat": 36.169933,
+   "lon": -115.141999,
+   "kind": "shop/motorcycle",
+   "name": "Harley-Davidson",
+   "tags": {
+    "name": "Harley-Davidson",
+    "shop": "motorcycle",
+    "addr:street": "Fremont Street Experience",
+    "addr:housenumber": "324",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/397861262",
+   "lat": 36.174984,
+   "lon": -115.140641,
+   "kind": "office/government",
+   "name": "Headquarters Las Vegas Fire & Rescue",
+   "tags": {
+    "name": "Headquarters Las Vegas Fire & Rescue",
+    "office": "government",
+    "addr:street": "North Casino Center Boulevard",
+    "addr:housenumber": "500",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1380168245",
+   "lat": 36.169517,
+   "lon": -115.140793,
+   "kind": "amenity/restaurant",
+   "name": "Heart Attack Grill",
+   "tags": {
+    "name": "Heart Attack Grill",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "450",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "website": "https://www.heartattackgrill.com/"
+   }
+  },
+  {
+   "id": "node/3284569202",
+   "lat": 36.159053,
+   "lon": -115.152777,
+   "kind": "amenity/arts_centre",
+   "name": "HellPop! in the Arts Factory",
+   "tags": {
+    "name": "HellPop! in the Arts Factory",
+    "amenity": "arts_centre",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "107",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-518-0767",
+    "website": "https://dtlvarts.com/"
+   }
+  },
+  {
+   "id": "node/2142152005",
+   "lat": 36.169191,
+   "lon": -115.141039,
+   "kind": "amenity/pub",
+   "name": "Hennessey's Tavern",
+   "tags": {
+    "name": "Hennessey's Tavern",
+    "amenity": "pub",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "425",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Su-Th 11:00-24:00; Fr 11:00-02:00; Sa 09:00-02:00",
+    "phone": "+1 702-382-4421"
+   }
+  },
+  {
+   "id": "node/2889675524",
+   "lat": 36.169191,
+   "lon": -115.143028,
+   "kind": "amenity/atm",
+   "name": "Hilt Bitcoin ATM",
+   "tags": {
+    "name": "Hilt Bitcoin ATM",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "website": "https://www.hiltventures.com/the-d-casino-hotel-1st-and-2nd-floor-locations-las-vegas-nv-fremont-st"
+   }
+  },
+  {
+   "id": "node/3284575718",
+   "lat": 36.159087,
+   "lon": -115.152697,
+   "kind": "shop/jewelry",
+   "name": "HIPTAZMIC STUDIO",
+   "tags": {
+    "name": "HIPTAZMIC STUDIO",
+    "shop": "jewelry",
+    "addr:street": "East Charleston Boulevard",
+    "addr:housenumber": "107",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-516-9563",
+    "website": "http://facebook.com/Hiptazmic"
+   }
+  },
+  {
+   "id": "way/207212837",
+   "lat": 36.167824,
+   "lon": -115.143486,
+   "kind": "office/lawyer",
+   "name": "Hofland & Tomsheck",
+   "tags": {
+    "name": "Hofland & Tomsheck",
+    "office": "lawyer",
+    "addr:street": "South 4th Street",
+    "addr:housenumber": "228",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936417",
+   "lat": 36.163368,
+   "lon": -115.15775,
+   "kind": "shop/sports",
+   "name": "Hoka",
+   "tags": {
+    "name": "Hoka",
+    "shop": "sports",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "way/751365211",
+   "lat": 36.157892,
+   "lon": -115.154022,
+   "kind": "amenity/pub",
+   "name": "Hop Nuts Brewing",
+   "tags": {
+    "name": "Hop Nuts Brewing",
+    "amenity": "pub",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1120",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 12:00-23:00; Fr-Sa 11:00-01:00; Su 11:00-23:00",
+    "phone": "+1-702-816-5371",
+    "website": "https://www.hopnutsbrewing.com/"
+   }
+  },
+  {
+   "id": "way/316174411",
+   "lat": 36.171958,
+   "lon": -115.144286,
+   "kind": "tourism/hotel",
+   "name": "Hotel Apache - Adults Only",
+   "tags": {
+    "name": "Hotel Apache - Adults Only",
+    "tourism": "hotel",
+    "addr:street": "Fremont Street Experience",
+    "addr:postcode": "89101"
+   }
+  },
+  {
+   "id": "node/11669936443",
+   "lat": 36.164103,
+   "lon": -115.158126,
+   "kind": "shop/watches",
+   "name": "Hour Passion",
+   "tags": {
+    "name": "Hour Passion",
+    "shop": "watches"
+   }
+  },
+  {
+   "id": "node/11944226456",
+   "lat": 36.171344,
+   "lon": -115.142623,
+   "kind": "amenity/fast_food",
+   "name": "Huey Magoos Chicken Tenders",
+   "tags": {
+    "name": "Huey Magoos Chicken Tenders",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11669936415",
+   "lat": 36.163213,
+   "lon": -115.157849,
+   "kind": "shop/clothes",
+   "name": "Hurley",
+   "tags": {
+    "name": "Hurley",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13430893674",
+   "lat": 36.165742,
+   "lon": -115.138072,
+   "kind": "shop/hairdresser",
+   "name": "Immaculate Blendz",
+   "tags": {
+    "name": "Immaculate Blendz",
+    "shop": "hairdresser",
+    "addr:street": "Bridger Avenue",
+    "addr:housenumber": "811",
+    "addr:postcode": "89101-5500",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+1-702-886-1601",
+    "website": "https://immaculateblendz.square.site/"
+   }
+  },
+  {
+   "id": "way/751365195",
+   "lat": 36.158059,
+   "lon": -115.153258,
+   "kind": "shop/furniture",
+   "name": "Inside Style",
+   "tags": {
+    "name": "Inside Style",
+    "shop": "furniture",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1119",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669549625",
+   "lat": 36.165085,
+   "lon": -115.158152,
+   "kind": "shop/jewelry",
+   "name": "Inspire Me",
+   "tags": {
+    "name": "Inspire Me",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2611278212",
+   "lat": 36.169033,
+   "lon": -115.140591,
+   "kind": "amenity/theatre",
+   "name": "Inspire Theater",
+   "tags": {
+    "name": "Inspire Theater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/180250489",
+   "lat": 36.170273,
+   "lon": -115.142301,
+   "kind": "leisure/amusement_arcade",
+   "name": "InTheGame",
+   "tags": {
+    "name": "InTheGame",
+    "leisure": "amusement_arcade"
+   }
+  },
+  {
+   "id": "way/1363944096",
+   "lat": 36.171451,
+   "lon": -115.146845,
+   "kind": "amenity/restaurant",
+   "name": "Island Sushi & Hawaiian Grill",
+   "tags": {
+    "name": "Island Sushi & Hawaiian Grill",
+    "amenity": "restaurant",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/7137779385",
+   "lat": 36.165376,
+   "lon": -115.157895,
+   "kind": "shop/clothes",
+   "name": "J Crew Factory",
+   "tags": {
+    "name": "J Crew Factory",
+    "shop": "clothes",
+    "addr:street": "South Grand Central Parkway",
+    "addr:housenumber": "685",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "way/751365194",
+   "lat": 36.157864,
+   "lon": -115.15322,
+   "kind": "amenity/bar",
+   "name": "Jammyland",
+   "tags": {
+    "name": "Jammyland",
+    "amenity": "bar",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1121",
+    "addr:postcode": "89104",
+    "addr:city": "Las Vegas",
+    "opening_hours": "We,Th,Su 17:00-24:00; Fr,Sa 17:00-02:00; Mo,Tu off",
+    "phone": "+1-702-800-9098",
+    "website": "https://www.jammy.land/"
+   }
+  },
+  {
+   "id": "node/11669936463",
+   "lat": 36.16609,
+   "lon": -115.156512,
+   "kind": "shop/shoes",
+   "name": "Jimmy Choo",
+   "tags": {
+    "name": "Jimmy Choo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11669936433",
+   "lat": 36.16298,
+   "lon": -115.15864,
+   "kind": "shop/clothes",
+   "name": "Joe's Jeans",
+   "tags": {
+    "name": "Joe's Jeans",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/204714496",
+   "lat": 36.167939,
+   "lon": -115.140457,
+   "kind": "tourism/hotel",
+   "name": "John E. Carson Hotel",
+   "tags": {
+    "name": "John E. Carson Hotel",
+    "tourism": "hotel",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "124",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936440",
+   "lat": 36.163581,
+   "lon": -115.158263,
+   "kind": "shop/shoes",
+   "name": "Johnston & Murphy",
+   "tags": {
+    "name": "Johnston & Murphy",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/1365845276",
+   "lat": 36.159649,
+   "lon": -115.152269,
+   "kind": "shop/hairdresser",
+   "name": "Josephine Skaught Hairdressing",
+   "tags": {
+    "name": "Josephine Skaught Hairdressing",
+    "shop": "hairdresser",
+    "addr:street": "South 1st Street",
+    "addr:housenumber": "1025",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669936445",
+   "lat": 36.164302,
+   "lon": -115.15801,
+   "kind": "shop/shoes",
+   "name": "Journeys",
+   "tags": {
+    "name": "Journeys",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/1380168241",
+   "lat": 36.167816,
+   "lon": -115.140368,
+   "kind": "shop/beverages",
+   "name": "Juice Stars",
+   "tags": {
+    "name": "Juice Stars",
+    "shop": "beverages",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "124",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "08:00-15:00",
+    "phone": "+1 702-331-6888"
+   }
+  },
+  {
+   "id": "node/2149942888",
+   "lat": 36.168944,
+   "lon": -115.140359,
+   "kind": "amenity/restaurant",
+   "name": "Kabob Korner",
+   "tags": {
+    "name": "Kabob Korner",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "507"
+   }
+  },
+  {
+   "id": "way/397861250",
+   "lat": 36.167251,
+   "lon": -115.138819,
+   "kind": "shop/toys",
+   "name": "Kappa Toys",
+   "tags": {
+    "name": "Kappa Toys",
+    "shop": "toys",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "707",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "node/11669549632",
+   "lat": 36.164473,
+   "lon": -115.158553,
+   "kind": "shop/clothes",
+   "name": "Karl Lagerfeld",
+   "tags": {
+    "name": "Karl Lagerfeld",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669936442",
+   "lat": 36.164063,
+   "lon": -115.158253,
+   "kind": "shop/clothes",
+   "name": "Kate Spade New York",
+   "tags": {
+    "name": "Kate Spade New York",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11669936407",
+   "lat": 36.162467,
+   "lon": -115.158376,
+   "kind": "shop/jewelry",
+   "name": "Kay Jewelers",
+   "tags": {
+    "name": "Kay Jewelers",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "way/484153262",
+   "lat": 36.167285,
+   "lon": -115.154635,
+   "kind": "amenity/events_venue",
+   "name": "Keep Memory Alive Event Center",
+   "tags": {
+    "name": "Keep Memory Alive Event Center",
+    "amenity": "events_venue",
+    "addr:street": "West Bonneville Avenue",
+    "addr:housenumber": "888",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 07:00-19:00; Fr 07:00-17:00; Sa 10:00-18:00",
+    "phone": "+1 702-483-6000"
+   }
+  },
+  {
+   "id": "node/11669936431",
+   "lat": 36.162781,
+   "lon": -115.158768,
+   "kind": "shop/bag",
+   "name": "Kiplings",
+   "tags": {
+    "name": "Kiplings",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "way/397861244",
+   "lat": 36.167592,
+   "lon": -115.138187,
+   "kind": "shop/gift",
+   "name": "KRP Boutique",
+   "tags": {
+    "name": "KRP Boutique",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/11669549640",
+   "lat": 36.163838,
+   "lon": -115.15787,
+   "kind": "amenity/fast_food",
+   "name": "Kung Pao Wok",
+   "tags": {
+    "name": "Kung Pao Wok",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/204346652",
+   "lat": 36.168498,
+   "lon": -115.13998,
+   "kind": "amenity/restaurant",
+   "name": "La Comida",
+   "tags": {
+    "name": "La Comida",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11669936457",
+   "lat": 36.165324,
+   "lon": -115.156486,
+   "kind": "shop/clothes",
+   "name": "Lacoste",
+   "tags": {
+    "name": "Lacoste",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/150403985",
+   "lat": 36.164024,
+   "lon": -115.13933,
+   "kind": "amenity/school",
+   "name": "Las Vegas Academy of the Arts",
+   "tags": {
+    "name": "Las Vegas Academy of the Arts",
+    "amenity": "school",
+    "addr:street": "South 7th Street",
+    "addr:housenumber": "315",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/864027140",
+   "lat": 36.16209,
+   "lon": -115.13902,
+   "kind": "amenity/library",
+   "name": "Las Vegas Branch Genealogical Library",
+   "tags": {
+    "name": "Las Vegas Branch Genealogical Library",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/616651647",
+   "lat": 36.167385,
+   "lon": -115.148497,
+   "kind": "amenity/townhall",
+   "name": "Las Vegas City Hall",
+   "tags": {
+    "name": "Las Vegas City Hall",
+    "amenity": "townhall",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "495",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1 702-229-6011",
+    "website": "https://www.lasvegasnevada.gov/"
+   }
+  },
+  {
+   "id": "way/226508868",
+   "lat": 36.167168,
+   "lon": -115.150143,
+   "kind": "amenity/parking",
+   "name": "Las Vegas City Hall Self Parking",
+   "tags": {
+    "name": "Las Vegas City Hall Self Parking",
+    "amenity": "parking",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/1213435847",
+   "lat": 36.159666,
+   "lon": -115.150772,
+   "kind": "leisure/garden",
+   "name": "Las Vegas Community Healing Garden",
+   "tags": {
+    "name": "Las Vegas Community Healing Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/5250961029",
+   "lat": 36.168893,
+   "lon": -115.140102,
+   "kind": "tourism/artwork",
+   "name": "Las Vegas Neon Sign",
+   "tags": {
+    "name": "Las Vegas Neon Sign",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/130590856",
+   "lat": 36.163506,
+   "lon": -115.15768,
+   "kind": "shop/mall",
+   "name": "Las Vegas North Premium Outlets",
+   "tags": {
+    "name": "Las Vegas North Premium Outlets",
+    "shop": "mall",
+    "addr:street": "Grand Central Parkway",
+    "addr:housenumber": "875",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-20:00",
+    "phone": "+1 702-474-7500"
+   }
+  },
+  {
+   "id": "way/358585634",
+   "lat": 36.165808,
+   "lon": -115.15842,
+   "kind": "amenity/parking",
+   "name": "Las Vegas North Premium Outlets Self Parking",
+   "tags": {
+    "name": "Las Vegas North Premium Outlets Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/554365290",
+   "lat": 36.161408,
+   "lon": -115.159011,
+   "kind": "amenity/parking",
+   "name": "Las Vegas North Premium Outlets Self Parking",
+   "tags": {
+    "name": "Las Vegas North Premium Outlets Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/591343645",
+   "lat": 36.164976,
+   "lon": -115.159329,
+   "kind": "amenity/parking",
+   "name": "Las Vegas North Premium Outlets Self Parking",
+   "tags": {
+    "name": "Las Vegas North Premium Outlets Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/591345844",
+   "lat": 36.163523,
+   "lon": -115.159499,
+   "kind": "amenity/parking",
+   "name": "Las Vegas North Premium Outlets Self Parking",
+   "tags": {
+    "name": "Las Vegas North Premium Outlets Self Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/768292312",
+   "lat": 36.1621,
+   "lon": -115.142084,
+   "kind": "office/lawyer",
+   "name": "Law Office of Joel M. Mann",
+   "tags": {
+    "name": "Law Office of Joel M. Mann",
+    "office": "lawyer",
+    "addr:street": "South 7th Street",
+    "addr:housenumber": "601",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-702-712-4079",
+    "website": "https://www.legalmann.com/"
+   }
+  },
+  {
+   "id": "way/227012756",
+   "lat": 36.164738,
+   "lon": -115.141789,
+   "kind": "office/lawyer",
+   "name": "Law Offices Gabriel L. Grasso, Esq., Christopher L. Grasso, Esq.",
+   "tags": {
+    "name": "Law Offices Gabriel L. Grasso, Esq., Christopher L. Grasso, Esq.",
+    "office": "lawyer",
+    "addr:street": "South 6th Street",
+    "addr:housenumber": "411",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/864027150",
+   "lat": 36.161744,
+   "lon": -115.14013,
+   "kind": "office/lawyer",
+   "name": "Law Offices of Arsen V. Baziyants",
+   "tags": {
+    "name": "Law Offices of Arsen V. Baziyants",
+    "office": "lawyer",
+    "addr:street": "South 9th Street",
+    "addr:housenumber": "530",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas"
+   }
+  },
+  {
+   "id": "way/204346642",
+   "lat": 36.168695,
+   "lon": -115.139924,
+   "kind": "amenity/restaurant",
+   "name": "Le Thai",
+   "tags": {
+    "name": "Le Thai",
+    "amenity": "restaurant",
+    "addr:street": "Fremont Street",
+    "addr:housenumber": "523"
+   }
+  },
+  {
+   "id": "way/864026057",
+   "lat": 36.162612,
+   "lon": -115.151282,
+   "kind": "amenity/restaurant",
+   "name": "Letty's de Leticia's Cocina",
+   "tags": {
+    "name": "Letty's de Leticia's Cocina",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "807",
+    "addr:postcode": "89101",
+    "addr:city": "Las Vegas",
+    "phone": "+1-702-382-9234",
+    "website": "https://lettysdeleticias.com/"
+   }
+  },
+  {
+   "id": "node/12088054769",
+   "lat": 36.164826,
+   "lon": -115.157305,
+   "kind": "shop/clothes",
+   "name": "Levi's",
+   "tags": {
+    "name": "Levi's",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+    "phone": "+1 702 3863011",
+    "website": "http://locations.levi.com"
+   }
+  },
+  {
+   "id": "node/11669549666",
+   "lat": 36.162581,
+   "lon": -115.158641,
+   "kind": "shop/clothes",
+   "name": "Lids",
+   "tags": {
+    "name": "Lids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1460638387",
+   "lat": 36.163959,
+   "lon": -115.156915,
+   "kind": "shop/clothes",
+   "name": "Lids",
+   "tags": {
+    "name": "Lids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2162916506",
+   "lat": 36.169365,
+   "lon": -115.145702,
+   "kind": "amenity/restaurant",
+   "name": "Lillie's Asian Cuisine",
+   "tags": {
+    "name": "Lillie's Asian Cuisine",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11669936460",
+   "lat": 36.16613,
+   "lon": -115.156151,
+   "kind": "shop/leather",
+   "name": "Longchamp",
+   "tags": {
+    "name": "Longchamp",
+    "shop": "leather"
+   }
+  },
+  {
+   "id": "way/130585544",
+   "lat": 36.167638,
+   "lon": -115.154394,
+   "kind": "amenity/clinic",
+   "name": "Lou Ruvo Center for Brain Health",
+   "tags": {
+    "name": "Lou Ruvo Center for Brain Health",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "West Bonneville Avenue",
+    "addr:housenumber": "888",
+    "addr:postcode": "89106",
+    "addr:city": "Las Vegas",
+    "opening_hours": "Mo-Th 07:00-19:00; Fr 07:00-17:00; Sa 10:00-18:00",
+    "phone": "+1 702-483-6000",
+    "website": "https://my.clevelandclinic.org/departments/neurological/depts/brain-health"
+   }
+  },
+  {
+   "id": "node/11669936409",
+   "lat": 36.162636,
+   "lon": -115.158241,
+   "kind": "shop/jewelry",
+   "name": "Lovisa",
+   "tags": {
+    "name": "Lovisa",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "way/132156995",
+   "lat": 36.163222,
+   "lon": -115.13914,
+   "kind": "amenity/theatre",
+   "name": "Lowden Theater",
+   "tags": {
+    "name": "Lowden Theater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/5250961035",
+   "lat": 36.170887,
+   "lon": -115.139596,
+   "kind": "tourism/artwork",
+   "name": "Lucky Cuss Motel Neon Sign",
+   "tags": {
+    "name": "Lucky Cuss Motel Neon Sign",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6659868685",
+   "lat": 36.163415,
+   "lon": -115.158349,
+   "kind": "shop/clothes",
+   "name": "Lululemon",
+   "tags": {
+    "name": "Lululemon",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/864026059",
+   "lat": 36.162224,
+   "lon": -115.151633,
+   "kind": "shop/motorcycle",
+   "name": "Main Street Moto",
+   "tags": {
+    "name": "Main Street Moto",
+    "shop": "motorcycle",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "831",
+    "addr:postcode": "89101",
+    "website": "https://www.mainstreetmoto.com/"
+   }
+  },
+  {
+   "id": "way/1305498806",
+   "lat": 36.171575,
+   "lon": -115.146081,
+   "kind": "leisure/bandstand",
+   "name": "Main Street Stage",
+   "tags": {
+    "name": "Main Street Stage",
+    "leisure": "bandstand"
+   }
+  }
+ ]
+}

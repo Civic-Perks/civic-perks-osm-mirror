@@ -1,0 +1,4156 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "christchurch",
+ "point": {
+  "lat": -43.53111,
+  "lon": 172.63611
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:57:48.711Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:56:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/101559802",
+   "lat": -43.521179,
+   "lon": 172.636085,
+   "kind": "tourism/motel",
+   "name": "136 On Bealey - Avenue Motel",
+   "tags": {
+    "name": "136 On Bealey - Avenue Motel",
+    "tourism": "motel",
+    "addr:street": "Bealey Avenue",
+    "addr:housenumber": "136",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "website": "https://www.136onbealey.co.nz/"
+   }
+  },
+  {
+   "id": "node/4852747857",
+   "lat": -43.521619,
+   "lon": 172.641532,
+   "kind": "amenity/hospital",
+   "name": "24 Hour Surgery",
+   "tags": {
+    "name": "24 Hour Surgery",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Madras Street",
+    "addr:housenumber": "401",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "24/7",
+    "contact:phone": "+64 3 365 7777",
+    "website": "https://www.24hoursurgery.co.nz/"
+   }
+  },
+  {
+   "id": "node/4852774123",
+   "lat": -43.521701,
+   "lon": 172.641533,
+   "kind": "amenity/clinic",
+   "name": "24 Hour Surgery",
+   "tags": {
+    "name": "24 Hour Surgery",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Madras Street",
+    "addr:housenumber": "401",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "24/7",
+    "contact:phone": "+64 3 379 1739"
+   }
+  },
+  {
+   "id": "node/9289973221",
+   "lat": -43.540826,
+   "lon": 172.639331,
+   "kind": "amenity/restaurant",
+   "name": "29 Sweets",
+   "tags": {
+    "name": "29 Sweets",
+    "amenity": "restaurant",
+    "addr:street": "Pilgrim Place",
+    "addr:housenumber": "5A",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+64 3 420 1130",
+    "website": "https://29sweets.co.nz/"
+   }
+  },
+  {
+   "id": "node/14262710706",
+   "lat": -43.532936,
+   "lon": 172.635465,
+   "kind": "shop/mobile_phone",
+   "name": "2degrees Store Cashel Mall, BNZ Centre",
+   "tags": {
+    "name": "2degrees Store Cashel Mall, BNZ Centre",
+    "shop": "mobile_phone",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "101/110",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "phone": "+64 3 377 1222",
+    "website": "https://www.2degrees.nz/store-locator/2degrees-cashel-street"
+   }
+  },
+  {
+   "id": "node/13281474166",
+   "lat": -43.533264,
+   "lon": 172.634705,
+   "kind": "shop/clothes",
+   "name": "3 Wise Men",
+   "tags": {
+    "name": "3 Wise Men",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13792744924",
+   "lat": -43.534702,
+   "lon": 172.641737,
+   "kind": "craft/distillery",
+   "name": "4 Bars Distillery",
+   "tags": {
+    "name": "4 Bars Distillery",
+    "craft": "distillery",
+    "addr:street": "Ash Street",
+    "addr:housenumber": "3",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.4bars.co.nz/"
+   }
+  },
+  {
+   "id": "node/5727382461",
+   "lat": -43.525953,
+   "lon": 172.628528,
+   "kind": "amenity/restaurant",
+   "name": "50 Bistro",
+   "tags": {
+    "name": "50 Bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13571523722",
+   "lat": -43.536943,
+   "lon": 172.63625,
+   "kind": "amenity/bar",
+   "name": "A Rolling Stone",
+   "tags": {
+    "name": "A Rolling Stone",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/14144250973",
+   "lat": -43.534313,
+   "lon": 172.641946,
+   "kind": "amenity/restaurant",
+   "name": "A'mano authentic pasta & cucina",
+   "tags": {
+    "name": "A'mano authentic pasta & cucina",
+    "amenity": "restaurant",
+    "website": "https://amanocucina.co.nz/"
+   }
+  },
+  {
+   "id": "way/1051767263",
+   "lat": -43.533708,
+   "lon": 172.637062,
+   "kind": "shop/furniture",
+   "name": "A&C Homestore",
+   "tags": {
+    "name": "A&C Homestore",
+    "shop": "furniture",
+    "opening_hours": "Mo-Fr 09:00-18:30; Sa-Su 10:00-17:00",
+    "phone": "+64 3 391 0092",
+    "website": "https://www.achomestore.co.nz/"
+   }
+  },
+  {
+   "id": "node/5264983104",
+   "lat": -43.536556,
+   "lon": 172.646858,
+   "kind": "shop/car_repair",
+   "name": "A1 Automotive Cooling",
+   "tags": {
+    "name": "A1 Automotive Cooling",
+    "shop": "car_repair",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "318",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.a1automotivecooling.co.nz/"
+   }
+  },
+  {
+   "id": "node/12445658135",
+   "lat": -43.526766,
+   "lon": 172.637504,
+   "kind": "office/insurance",
+   "name": "Abbot",
+   "tags": {
+    "name": "Abbot",
+    "office": "insurance",
+    "addr:street": "Kilmore Street",
+    "addr:housenumber": "128",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 366 7536",
+    "website": "https://abbott.co.nz"
+   }
+  },
+  {
+   "id": "node/7186906134",
+   "lat": -43.533434,
+   "lon": 172.63405,
+   "kind": "shop/houseware",
+   "name": "Abode",
+   "tags": {
+    "name": "Abode",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "node/4474433327",
+   "lat": -43.533934,
+   "lon": 172.638899,
+   "kind": "office/employment_agency",
+   "name": "Absolute IT",
+   "tags": {
+    "name": "Absolute IT",
+    "office": "employment_agency",
+    "addr:street": "High Street",
+    "addr:housenumber": "225",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.absoluteit.co.nz/"
+   }
+  },
+  {
+   "id": "way/101530193",
+   "lat": -43.537613,
+   "lon": 172.631142,
+   "kind": "shop/bicycle",
+   "name": "Action Bicycle Club",
+   "tags": {
+    "name": "Action Bicycle Club",
+    "shop": "bicycle",
+    "addr:street": "Walker Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-17:00; Sa 10:00-14:00",
+    "phone": "+64 3 261 9197",
+    "website": "https://www.actionbicycleclub.com/"
+   }
+  },
+  {
+   "id": "node/13643888669",
+   "lat": -43.53796,
+   "lon": 172.627217,
+   "kind": "healthcare/physiotherapist",
+   "name": "Active Health Parakiore Clinic",
+   "tags": {
+    "name": "Active Health Parakiore Clinic",
+    "healthcare": "physiotherapist",
+    "addr:street": "Antigua Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 568 8220",
+    "website": "https://activehealth.co.nz/christchurch/parakiore-location/"
+   }
+  },
+  {
+   "id": "way/101729594",
+   "lat": -43.52147,
+   "lon": 172.638291,
+   "kind": "tourism/motel",
+   "name": "Admiral Motel",
+   "tags": {
+    "name": "Admiral Motel",
+    "tourism": "motel",
+    "addr:street": "Bealey Avenue",
+    "addr:housenumber": "168",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/101462602",
+   "lat": -43.526958,
+   "lon": 172.646368,
+   "kind": "amenity/dentist",
+   "name": "Advanced Ceramics",
+   "tags": {
+    "name": "Advanced Ceramics",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Kilmore Street",
+    "addr:housenumber": "234",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 5208",
+    "website": "https://www.advanced-ceramics.co.nz"
+   }
+  },
+  {
+   "id": "node/12298194905",
+   "lat": -43.535565,
+   "lon": 172.64836,
+   "kind": "shop/tyres",
+   "name": "Advantage",
+   "tags": {
+    "name": "Advantage",
+    "shop": "tyres",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "340",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:30-17:00; Sa 09:00-12:00",
+    "phone": "+64 3 366 5919"
+   }
+  },
+  {
+   "id": "node/11782032969",
+   "lat": -43.521086,
+   "lon": 172.636433,
+   "kind": "amenity/cafe",
+   "name": "Affogato Cafe",
+   "tags": {
+    "name": "Affogato Cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:00-15:30; Su 09:00-15:30"
+   }
+  },
+  {
+   "id": "node/7186906121",
+   "lat": -43.533793,
+   "lon": 172.634094,
+   "kind": "shop/bakery",
+   "name": "Aha Wildlife Bakery",
+   "tags": {
+    "name": "Aha Wildlife Bakery",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/12583283962",
+   "lat": -43.527522,
+   "lon": 172.638251,
+   "kind": "amenity/boat_rental",
+   "name": "Airborn Paddling",
+   "tags": {
+    "name": "Airborn Paddling",
+    "amenity": "boat_rental",
+    "addr:street": "Cambridge Terrace",
+    "addr:housenumber": "227",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/13283824517",
+   "lat": -43.533616,
+   "lon": 172.638578,
+   "kind": "amenity/cafe",
+   "name": "Akin",
+   "tags": {
+    "name": "Akin",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa,Su 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/13438884768",
+   "lat": -43.531751,
+   "lon": 172.622317,
+   "kind": "tourism/information",
+   "name": "Albert Edward Oak",
+   "tags": {
+    "name": "Albert Edward Oak",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/7186906128",
+   "lat": -43.533272,
+   "lon": 172.634043,
+   "kind": "shop/clothes",
+   "name": "Alchemy Equipment",
+   "tags": {
+    "name": "Alchemy Equipment",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/790669089",
+   "lat": -43.52795,
+   "lon": 172.63324,
+   "kind": "amenity/place_of_worship",
+   "name": "Aldersgate / Puari Huinga",
+   "tags": {
+    "name": "Aldersgate / Puari Huinga",
+    "amenity": "place_of_worship",
+    "contact:website": "https://aldersgate.org.nz"
+   }
+  },
+  {
+   "id": "way/526452087",
+   "lat": -43.52375,
+   "lon": 172.633944,
+   "kind": "leisure/park",
+   "name": "Aldred Reserve",
+   "tags": {
+    "name": "Aldred Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/297852002",
+   "lat": -43.535145,
+   "lon": 172.640212,
+   "kind": "amenity/cinema",
+   "name": "Alice Cinematheque",
+   "tags": {
+    "name": "Alice Cinematheque",
+    "amenity": "cinema",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "209",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 0615",
+    "website": "https://alice.co.nz"
+   }
+  },
+  {
+   "id": "way/297852004",
+   "lat": -43.53512,
+   "lon": 172.640272,
+   "kind": "shop/video",
+   "name": "Alice in Videoland",
+   "tags": {
+    "name": "Alice in Videoland",
+    "shop": "video",
+    "opening_hours": "Mo-Su 10:00-22:00; Dec 25 off",
+    "website": "https://www.aliceinvideoland.co.nz/"
+   }
+  },
+  {
+   "id": "node/11489422635",
+   "lat": -43.537544,
+   "lon": 172.630923,
+   "kind": "amenity/cafe",
+   "name": "Ally & Sid",
+   "tags": {
+    "name": "Ally & Sid",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-15:00; Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "way/101454047",
+   "lat": -43.538169,
+   "lon": 172.643757,
+   "kind": "office/educational_institution",
+   "name": "ALX - Rakaia Centre",
+   "tags": {
+    "name": "ALX - Rakaia Centre",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/6077838385",
+   "lat": -43.5327,
+   "lon": 172.634027,
+   "kind": "amenity/restaurant",
+   "name": "Amazonita",
+   "tags": {
+    "name": "Amazonita",
+    "amenity": "restaurant",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "126",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 11:00-22:00+; Sa-Su 10:00-22:00+",
+    "phone": "+64 3 377 4144",
+    "website": "https://www.amazonita.co.nz/"
+   }
+  },
+  {
+   "id": "way/1016732793",
+   "lat": -43.533541,
+   "lon": 172.623282,
+   "kind": "amenity/parking",
+   "name": "Ambulance Parking Bay",
+   "tags": {
+    "name": "Ambulance Parking Bay",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/13283769581",
+   "lat": -43.533528,
+   "lon": 172.637489,
+   "kind": "shop/shoes",
+   "name": "Andrea Biani",
+   "tags": {
+    "name": "Andrea Biani",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/12965213249",
+   "lat": -43.531235,
+   "lon": 172.63191,
+   "kind": "office/lawyer",
+   "name": "Anthony Harper",
+   "tags": {
+    "name": "Anthony Harper",
+    "office": "lawyer",
+    "phone": "+64 3 379 0920",
+    "website": "https://www.ah.co.nz"
+   }
+  },
+  {
+   "id": "way/54035481",
+   "lat": -43.533894,
+   "lon": 172.627978,
+   "kind": "shop/canoe_hire",
+   "name": "Antigua Boat Sheds",
+   "tags": {
+    "name": "Antigua Boat Sheds",
+    "shop": "canoe_hire",
+    "tourism": "attraction",
+    "addr:street": "Cambridge Terrace",
+    "addr:housenumber": "2",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 366 6768",
+    "website": "https://boatsheds.co.nz/"
+   }
+  },
+  {
+   "id": "node/13563171225",
+   "lat": -43.538257,
+   "lon": 172.627979,
+   "kind": "amenity/cafe",
+   "name": "Antigua Street",
+   "tags": {
+    "name": "Antigua Street",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:30-14:00"
+   }
+  },
+  {
+   "id": "node/9651666284",
+   "lat": -43.532247,
+   "lon": 172.649746,
+   "kind": "leisure/fitness_centre",
+   "name": "Anytime Fitness",
+   "tags": {
+    "name": "Anytime Fitness",
+    "leisure": "fitness_centre",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4664760089",
+   "lat": -43.533092,
+   "lon": 172.636909,
+   "kind": "amenity/atm",
+   "name": "ANZ",
+   "tags": {
+    "name": "ANZ",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4727574691",
+   "lat": -43.532946,
+   "lon": 172.636887,
+   "kind": "amenity/bank",
+   "name": "ANZ",
+   "tags": {
+    "name": "ANZ",
+    "amenity": "bank",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "127",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Sa 09:00-16:30"
+   }
+  },
+  {
+   "id": "way/172873701",
+   "lat": -43.532779,
+   "lon": 172.637171,
+   "kind": "office/yes",
+   "name": "ANZ Centre",
+   "tags": {
+    "name": "ANZ Centre",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/700816971",
+   "lat": -43.536084,
+   "lon": 172.635984,
+   "kind": "amenity/school",
+   "name": "Ao Tawhiti Unlimited Discovery School",
+   "tags": {
+    "name": "Ao Tawhiti Unlimited Discovery School",
+    "amenity": "school",
+    "addr:street": "Mollett Street",
+    "addr:housenumber": "5",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-15:00; We 09:00-14:00; PH off; SH off",
+    "website": "https://aotawhiti.school.nz/"
+   }
+  },
+  {
+   "id": "node/13282400595",
+   "lat": -43.533007,
+   "lon": 172.635079,
+   "kind": "shop/gift",
+   "name": "Aotea Gifts",
+   "tags": {
+    "name": "Aotea Gifts",
+    "shop": "gift",
+    "opening_hours": "Mo-Su 09:30-19:00"
+   }
+  },
+  {
+   "id": "node/6866121864",
+   "lat": -43.526823,
+   "lon": 172.639481,
+   "kind": "amenity/car_rental",
+   "name": "Apex",
+   "tags": {
+    "name": "Apex",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/7022370185",
+   "lat": -43.524513,
+   "lon": 172.631464,
+   "kind": "leisure/fitness_centre",
+   "name": "Apollo Power Yoga",
+   "tags": {
+    "name": "Apollo Power Yoga",
+    "leisure": "fitness_centre",
+    "addr:street": "Salisbury Street",
+    "addr:housenumber": "46",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo, We 05:45-20:30; Tu, Th 05:45-20:00; Fr 05:45-19:00; Sa 07:00-18:00; Su 08:00-18:00",
+    "website": "https://apollopoweryoga.com/"
+   }
+  },
+  {
+   "id": "node/8806092388",
+   "lat": -43.538805,
+   "lon": 172.645082,
+   "kind": "amenity/clinic",
+   "name": "ARA Health Centre",
+   "tags": {
+    "name": "ARA Health Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "relation/19794079",
+   "lat": -43.537576,
+   "lon": 172.643562,
+   "kind": "amenity/university",
+   "name": "Ara Institute of Canterbury (Madras St campus)",
+   "tags": {
+    "name": "Ara Institute of Canterbury (Madras St campus)",
+    "amenity": "university",
+    "addr:street": "Madras Street",
+    "addr:housenumber": "130",
+    "addr:postcode": "8011",
+    "website": "https://www.ara.ac.nz/"
+   }
+  },
+  {
+   "id": "node/8806092387",
+   "lat": -43.537968,
+   "lon": 172.643601,
+   "kind": "amenity/library",
+   "name": "ARA Library",
+   "tags": {
+    "name": "ARA Library",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/101519443",
+   "lat": -43.535022,
+   "lon": 172.645956,
+   "kind": "leisure/amusement_arcade",
+   "name": "Arcadia Retro Arcade & Pinball Emporia",
+   "tags": {
+    "name": "Arcadia Retro Arcade & Pinball Emporia",
+    "leisure": "amusement_arcade",
+    "website": "https://www.arcadia.net.nz/"
+   }
+  },
+  {
+   "id": "way/101336944",
+   "lat": -43.535653,
+   "lon": 172.628392,
+   "kind": "shop/car",
+   "name": "Archibalds Audi",
+   "tags": {
+    "name": "Archibalds Audi",
+    "shop": "car",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 377 5200"
+   }
+  },
+  {
+   "id": "way/507734206",
+   "lat": -43.535679,
+   "lon": 172.628855,
+   "kind": "shop/car",
+   "name": "Archibalds Jaguar & Land Rover",
+   "tags": {
+    "name": "Archibalds Jaguar & Land Rover",
+    "shop": "car",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "38",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 377 5200"
+   }
+  },
+  {
+   "id": "node/11871418935",
+   "lat": -43.535136,
+   "lon": 172.636476,
+   "kind": "leisure/amusement_arcade",
+   "name": "Archie Brothers Cirque Electriq",
+   "tags": {
+    "name": "Archie Brothers Cirque Electriq",
+    "leisure": "amusement_arcade",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "617",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Th 12:00-22:00; Fr 12:00-24:00; Sa 10:00-24:00; Su 10:00-22:00",
+    "phone": "+64 9 801 3381",
+    "website": "https://www.archiebrothers.co.nz/locations/christchurch"
+   }
+  },
+  {
+   "id": "node/4149987103",
+   "lat": -43.528954,
+   "lon": 172.645449,
+   "kind": "shop/car_repair",
+   "name": "Armagh Automotive",
+   "tags": {
+    "name": "Armagh Automotive",
+    "shop": "car_repair",
+    "addr:street": "Armagh",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/734086273",
+   "lat": -43.528421,
+   "lon": 172.627912,
+   "kind": "leisure/park",
+   "name": "Armagh Reserve",
+   "tags": {
+    "name": "Armagh Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "relation/12552479",
+   "lat": -43.531861,
+   "lon": 172.626471,
+   "kind": "leisure/garden",
+   "name": "Armstrong Lawn",
+   "tags": {
+    "name": "Armstrong Lawn",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "way/101336843",
+   "lat": -43.536059,
+   "lon": 172.634339,
+   "kind": "shop/car",
+   "name": "Armstrong Motor Group",
+   "tags": {
+    "name": "Armstrong Motor Group",
+    "shop": "car",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "161",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/4149984991",
+   "lat": -43.535676,
+   "lon": 172.633257,
+   "kind": "shop/car",
+   "name": "Armstrong's Opel",
+   "tags": {
+    "name": "Armstrong's Opel",
+    "shop": "car",
+    "addr:street": "Tuam Street",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/11285382951",
+   "lat": -43.536526,
+   "lon": 172.636834,
+   "kind": "shop/military_surplus",
+   "name": "Army and Outdoors",
+   "tags": {
+    "name": "Army and Outdoors",
+    "shop": "military_surplus"
+   }
+  },
+  {
+   "id": "way/101460764",
+   "lat": -43.529276,
+   "lon": 172.646017,
+   "kind": "tourism/hostel",
+   "name": "Around The World Backpackers",
+   "tags": {
+    "name": "Around The World Backpackers",
+    "tourism": "hostel",
+    "addr:street": "Barbadoes Street",
+    "addr:housenumber": "314",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://aroundtheworld.co.nz/"
+   }
+  },
+  {
+   "id": "node/5265115491",
+   "lat": -43.526091,
+   "lon": 172.63267,
+   "kind": "amenity/restaurant",
+   "name": "Aroy Thai",
+   "tags": {
+    "name": "Aroy Thai",
+    "amenity": "restaurant",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "61",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 2400",
+    "website": "https://www.aroythai.co.nz/"
+   }
+  },
+  {
+   "id": "node/11076118555",
+   "lat": -43.53409,
+   "lon": 172.639208,
+   "kind": "shop/clothes",
+   "name": "AS Colour",
+   "tags": {
+    "name": "AS Colour",
+    "shop": "clothes",
+    "opening_hours": "Su 10:00-17:00; Mo-Sa 09:30-18:00"
+   }
+  },
+  {
+   "id": "node/13283831324",
+   "lat": -43.533797,
+   "lon": 172.638844,
+   "kind": "shop/clothes",
+   "name": "AS Colour",
+   "tags": {
+    "name": "AS Colour",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:30-18:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/9137076517",
+   "lat": -43.533248,
+   "lon": 172.637164,
+   "kind": "amenity/bank",
+   "name": "ASB Bank",
+   "tags": {
+    "name": "ASB Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30"
+   }
+  },
+  {
+   "id": "node/2740547531",
+   "lat": -43.531394,
+   "lon": 172.630795,
+   "kind": "healthcare/centre",
+   "name": "Ashley and Martin",
+   "tags": {
+    "name": "Ashley and Martin",
+    "healthcare": "centre"
+   }
+  },
+  {
+   "id": "node/13283708876",
+   "lat": -43.533265,
+   "lon": 172.634336,
+   "kind": "shop/shoes",
+   "name": "ASICS",
+   "tags": {
+    "name": "ASICS",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/9892468134",
+   "lat": -43.540377,
+   "lon": 172.631863,
+   "kind": "shop/furniture",
+   "name": "Asko Design",
+   "tags": {
+    "name": "Asko Design",
+    "shop": "furniture",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "210",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:30-17:30; Sa-Su 10:00-17:00",
+    "phone": "+64 3 366 5678",
+    "website": "https://askodesign.co.nz/"
+   }
+  },
+  {
+   "id": "node/3683209549",
+   "lat": -43.526266,
+   "lon": 172.632792,
+   "kind": "office/it",
+   "name": "Assurity Consulting Ltd",
+   "tags": {
+    "name": "Assurity Consulting Ltd",
+    "office": "it",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "53",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/11918916479",
+   "lat": -43.532709,
+   "lon": 172.627808,
+   "kind": "amenity/cafe",
+   "name": "Atawhai Cafe",
+   "tags": {
+    "name": "Atawhai Cafe",
+    "amenity": "cafe",
+    "addr:street": "Rolleston Avenue",
+    "addr:housenumber": "4",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/1025987086",
+   "lat": -43.52921,
+   "lon": 172.63589,
+   "kind": "amenity/events_venue",
+   "name": "Auditorium 1-2",
+   "tags": {
+    "name": "Auditorium 1-2",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/1025987087",
+   "lat": -43.529369,
+   "lon": 172.635862,
+   "kind": "amenity/events_venue",
+   "name": "Auditorium 3-4",
+   "tags": {
+    "name": "Auditorium 3-4",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "node/13283782875",
+   "lat": -43.533731,
+   "lon": 172.639283,
+   "kind": "shop/clothes",
+   "name": "Augustine",
+   "tags": {
+    "name": "Augustine",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6390210492",
+   "lat": -43.532917,
+   "lon": 172.632592,
+   "kind": "office/company",
+   "name": "Aurecon",
+   "tags": {
+    "name": "Aurecon",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/8955696546",
+   "lat": -43.532634,
+   "lon": 172.638153,
+   "kind": "amenity/bar",
+   "name": "Austin Club",
+   "tags": {
+    "name": "Austin Club",
+    "amenity": "bar",
+    "addr:street": "High Street",
+    "addr:housenumber": "236",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Tu-Sa 16:00-03:00",
+    "website": "https://www.austinclub.co.nz/"
+   }
+  },
+  {
+   "id": "node/4149987105",
+   "lat": -43.534031,
+   "lon": 172.646051,
+   "kind": "shop/tyres",
+   "name": "Auto City",
+   "tags": {
+    "name": "Auto City",
+    "shop": "tyres"
+   }
+  },
+  {
+   "id": "node/3106619602",
+   "lat": -43.541472,
+   "lon": 172.635038,
+   "kind": "shop/car_repair",
+   "name": "Auto Inspection Services",
+   "tags": {
+    "name": "Auto Inspection Services",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/3954325858",
+   "lat": -43.531033,
+   "lon": 172.65027,
+   "kind": "shop/convenience",
+   "name": "Avenue Dairy",
+   "tags": {
+    "name": "Avenue Dairy",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/101644327",
+   "lat": -43.521273,
+   "lon": 172.640642,
+   "kind": "healthcare/clinic",
+   "name": "Avenue Health",
+   "tags": {
+    "name": "Avenue Health",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/6866121865",
+   "lat": -43.526716,
+   "lon": 172.639484,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/2738806872",
+   "lat": -43.525185,
+   "lon": 172.648178,
+   "kind": "amenity/community_centre",
+   "name": "Avon Loop Community Centre",
+   "tags": {
+    "name": "Avon Loop Community Centre",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "way/497968508",
+   "lat": -43.530752,
+   "lon": 172.635,
+   "kind": "leisure/park",
+   "name": "Avon River Precinct",
+   "tags": {
+    "name": "Avon River Precinct",
+    "leisure": "park",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9461803190",
+   "lat": -43.527314,
+   "lon": 172.635694,
+   "kind": "amenity/events_venue",
+   "name": "Avon Room",
+   "tags": {
+    "name": "Avon Room",
+    "amenity": "events_venue",
+    "website": "https://venuesotautahi.co.nz"
+   }
+  },
+  {
+   "id": "node/13283709890",
+   "lat": -43.531898,
+   "lon": 172.635445,
+   "kind": "shop/gift",
+   "name": "Avon Souvenirs",
+   "tags": {
+    "name": "Avon Souvenirs",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4474433326",
+   "lat": -43.533301,
+   "lon": 172.64861,
+   "kind": "office/employment_agency",
+   "name": "AWF",
+   "tags": {
+    "name": "AWF",
+    "office": "employment_agency",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "324",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 06:30-16:30"
+   }
+  },
+  {
+   "id": "node/4474433325",
+   "lat": -43.533303,
+   "lon": 172.648506,
+   "kind": "office/employment_agency",
+   "name": "AWF Trades",
+   "tags": {
+    "name": "AWF Trades",
+    "office": "employment_agency",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "320",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/9892468138",
+   "lat": -43.54045,
+   "lon": 172.630996,
+   "kind": "shop/bed",
+   "name": "Back To Bed",
+   "tags": {
+    "name": "Back To Bed",
+    "shop": "bed",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "200",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su 10:00-17:00",
+    "phone": "+64 3 365 0132"
+   }
+  },
+  {
+   "id": "node/4999156622",
+   "lat": -43.535733,
+   "lon": 172.640865,
+   "kind": "amenity/fast_food",
+   "name": "Bacon Brothers",
+   "tags": {
+    "name": "Bacon Brothers",
+    "amenity": "fast_food",
+    "addr:street": "High Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 11:00-18:00+"
+   }
+  },
+  {
+   "id": "node/12533666731",
+   "lat": -43.533023,
+   "lon": 172.634266,
+   "kind": "healthcare/optometrist",
+   "name": "Bailey Nelson",
+   "tags": {
+    "name": "Bailey Nelson",
+    "healthcare": "optometrist"
+   }
+  },
+  {
+   "id": "way/152583133",
+   "lat": -43.533583,
+   "lon": 172.636123,
+   "kind": "shop/department_store",
+   "name": "Ballantynes",
+   "tags": {
+    "name": "Ballantynes",
+    "shop": "department_store",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "130",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-17:30, Sa 09:00-17:00, Su 10:00-17:00",
+    "phone": "+64 3 379 7400",
+    "website": "https://www.ballantynes.co.nz/"
+   }
+  },
+  {
+   "id": "way/787851150",
+   "lat": -43.532644,
+   "lon": 172.621921,
+   "kind": "amenity/shelter",
+   "name": "Bandsmen’s Memorial Rotunda",
+   "tags": {
+    "name": "Bandsmen’s Memorial Rotunda",
+    "amenity": "shelter"
+   }
+  },
+  {
+   "id": "node/12487570480",
+   "lat": -43.534311,
+   "lon": 172.641802,
+   "kind": "amenity/fast_food",
+   "name": "Bánh Mì EM",
+   "tags": {
+    "name": "Bánh Mì EM",
+    "amenity": "fast_food",
+    "addr:street": "Lichfield Street",
+    "addr:housenumber": "150",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-15:30",
+    "phone": "+64 21 229 4668"
+   }
+  },
+  {
+   "id": "node/13276812406",
+   "lat": -43.532611,
+   "lon": 172.639441,
+   "kind": "amenity/restaurant",
+   "name": "Banh Mi Kitchen",
+   "tags": {
+    "name": "Banh Mi Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4759211829",
+   "lat": -43.533014,
+   "lon": 172.636023,
+   "kind": "amenity/bank",
+   "name": "Bank of New Zealand",
+   "tags": {
+    "name": "Bank of New Zealand",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30"
+   }
+  },
+  {
+   "id": "node/4733400822",
+   "lat": -43.532767,
+   "lon": 172.639426,
+   "kind": "amenity/bar",
+   "name": "Bar 185",
+   "tags": {
+    "name": "Bar 185",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13291484821",
+   "lat": -43.533484,
+   "lon": 172.637716,
+   "kind": "amenity/bar",
+   "name": "Bar Franco",
+   "tags": {
+    "name": "Bar Franco",
+    "amenity": "bar",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "166",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 16:00-22:00",
+    "phone": "+64 3 925 9208",
+    "website": "https://www.barfranco.nz/"
+   }
+  },
+  {
+   "id": "node/9419981768",
+   "lat": -43.537269,
+   "lon": 172.638105,
+   "kind": "amenity/restaurant",
+   "name": "Bar Yoku",
+   "tags": {
+    "name": "Bar Yoku",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Sa 11:30+",
+    "phone": "+64 3 365 1055",
+    "website": "https://www.baryoku.co.nz/"
+   }
+  },
+  {
+   "id": "node/13283712297",
+   "lat": -43.53231,
+   "lon": 172.635785,
+   "kind": "shop/hairdresser",
+   "name": "Barber & Co",
+   "tags": {
+    "name": "Barber & Co",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/7159515387",
+   "lat": -43.537177,
+   "lon": 172.637721,
+   "kind": "amenity/cafe",
+   "name": "Barefoot Eatery",
+   "tags": {
+    "name": "Barefoot Eatery",
+    "amenity": "cafe",
+    "opening_hours": "Su-Mo 08:00-15:00; Tu-Sa 08:00-16:00",
+    "website": "https://www.thewelder.nz/portfolio/barefoot-eatery"
+   }
+  },
+  {
+   "id": "way/101522706",
+   "lat": -43.536666,
+   "lon": 172.63603,
+   "kind": "amenity/restaurant",
+   "name": "Baretta Bar & Restaurant",
+   "tags": {
+    "name": "Baretta Bar & Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "174",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/13283749434",
+   "lat": -43.533535,
+   "lon": 172.636839,
+   "kind": "shop/clothes",
+   "name": "Barkers'",
+   "tags": {
+    "name": "Barkers'",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5406777321",
+   "lat": -43.535809,
+   "lon": 172.640761,
+   "kind": "amenity/restaurant",
+   "name": "BASE Woodfired Pizza",
+   "tags": {
+    "name": "BASE Woodfired Pizza",
+    "amenity": "restaurant",
+    "addr:street": "High Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 11:00-18:00+"
+   }
+  },
+  {
+   "id": "node/4733395922",
+   "lat": -43.532688,
+   "lon": 172.639431,
+   "kind": "amenity/restaurant",
+   "name": "Basmati's",
+   "tags": {
+    "name": "Basmati's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4761063023",
+   "lat": -43.531088,
+   "lon": 172.63013,
+   "kind": "tourism/artwork",
+   "name": "Bathing Figure",
+   "tags": {
+    "name": "Bathing Figure",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13283739278",
+   "lat": -43.532643,
+   "lon": 172.635589,
+   "kind": "amenity/restaurant",
+   "name": "BB Vietnamese Street Food",
+   "tags": {
+    "name": "BB Vietnamese Street Food",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13575485102",
+   "lat": -43.537971,
+   "lon": 172.639411,
+   "kind": "shop/bbq",
+   "name": "BBQ & More",
+   "tags": {
+    "name": "BBQ & More",
+    "shop": "bbq"
+   }
+  },
+  {
+   "id": "node/4759012530",
+   "lat": -43.537331,
+   "lon": 172.633413,
+   "kind": "amenity/restaurant",
+   "name": "BBQ Brazil",
+   "tags": {
+    "name": "BBQ Brazil",
+    "amenity": "restaurant",
+    "addr:street": "Durham Street South",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/1025987099",
+   "lat": -43.528922,
+   "lon": 172.63552,
+   "kind": "amenity/events_venue",
+   "name": "Bealey 1",
+   "tags": {
+    "name": "Bealey 1",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/1025987098",
+   "lat": -43.528921,
+   "lon": 172.63562,
+   "kind": "amenity/events_venue",
+   "name": "Bealey 2",
+   "tags": {
+    "name": "Bealey 2",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/1025987097",
+   "lat": -43.528921,
+   "lon": 172.635707,
+   "kind": "amenity/events_venue",
+   "name": "Bealey 3",
+   "tags": {
+    "name": "Bealey 3",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/1025987096",
+   "lat": -43.528921,
+   "lon": 172.635848,
+   "kind": "amenity/events_venue",
+   "name": "Bealey 4-5",
+   "tags": {
+    "name": "Bealey 4-5",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "node/9459301495",
+   "lat": -43.529029,
+   "lon": 172.635652,
+   "kind": "amenity/events_venue",
+   "name": "Bealey Foyer",
+   "tags": {
+    "name": "Bealey Foyer",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "node/613346203",
+   "lat": -43.520594,
+   "lon": 172.636752,
+   "kind": "amenity/pharmacy",
+   "name": "Bealey Pharmacy",
+   "tags": {
+    "name": "Bealey Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/12793819612",
+   "lat": -43.528618,
+   "lon": 172.645833,
+   "kind": "amenity/cafe",
+   "name": "Beat Street",
+   "tags": {
+    "name": "Beat Street",
+    "amenity": "cafe",
+    "addr:street": "Barbadoes Street",
+    "addr:housenumber": "324",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa-Su 08:00-17:00",
+    "phone": "+64 3 366 6324"
+   }
+  },
+  {
+   "id": "node/13906077577",
+   "lat": -43.524511,
+   "lon": 172.631105,
+   "kind": "amenity/bank",
+   "name": "Become Wealth",
+   "tags": {
+    "name": "Become Wealth",
+    "amenity": "bank",
+    "addr:street": "Salisbury Street",
+    "addr:housenumber": "47",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "0508 232 663",
+    "website": "https://www.become.nz/"
+   }
+  },
+  {
+   "id": "node/9281863197",
+   "lat": -43.540406,
+   "lon": 172.629966,
+   "kind": "shop/bed",
+   "name": "Beds R us",
+   "tags": {
+    "name": "Beds R us",
+    "shop": "bed",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "166",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa, Su 10:00-17:00",
+    "phone": "+64 3 379 5110",
+    "website": "https://bedrus.co.nz"
+   }
+  },
+  {
+   "id": "node/7186906133",
+   "lat": -43.533511,
+   "lon": 172.634049,
+   "kind": "shop/gift",
+   "name": "Beehive Collective",
+   "tags": {
+    "name": "Beehive Collective",
+    "shop": "gift",
+    "opening_hours": "Su-Fr 10:00-16:00; Sa 10:00-17:00",
+    "website": "https://beehivecollectivechch.com"
+   }
+  },
+  {
+   "id": "way/1239241111",
+   "lat": -43.533839,
+   "lon": 172.634083,
+   "kind": "shop/bakery",
+   "name": "Bellbird Bakery",
+   "tags": {
+    "name": "Bellbird Bakery",
+    "shop": "bakery",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "96",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:30-17:30; Su 08:30-16:00",
+    "phone": "+64 3 261 9434",
+    "website": "https://www.bellbirdbakedgoods.co.nz/"
+   }
+  },
+  {
+   "id": "node/10563612525",
+   "lat": -43.528873,
+   "lon": 172.6386,
+   "kind": "amenity/cafe",
+   "name": "Belle",
+   "tags": {
+    "name": "Belle",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa,Su 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/1051767260",
+   "lat": -43.533715,
+   "lon": 172.637299,
+   "kind": "shop/clothes",
+   "name": "Belleza",
+   "tags": {
+    "name": "Belleza",
+    "shop": "clothes",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "15/166",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:30-17:30; Sa-Su 10:00-17:00",
+    "website": "https://bellezaboutique.co.nz/"
+   }
+  },
+  {
+   "id": "way/101735562",
+   "lat": -43.521422,
+   "lon": 172.638627,
+   "kind": "tourism/motel",
+   "name": "Belmont Motor Inn",
+   "tags": {
+    "name": "Belmont Motor Inn",
+    "tourism": "motel",
+    "addr:street": "Bealey Avenue",
+    "addr:housenumber": "172",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 379 4037",
+    "website": "https://www.belmontmotorinn.co.nz/"
+   }
+  },
+  {
+   "id": "node/6332501985",
+   "lat": -43.533631,
+   "lon": 172.63381,
+   "kind": "amenity/ice_cream",
+   "name": "Ben & Jerry's",
+   "tags": {
+    "name": "Ben & Jerry's",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Th 12:00-21:00; Fr 12:00-22:30; Sa 11:00-22:30; Su 11:00-21:00",
+    "phone": "+64 3 365 2865",
+    "website": "https://www.benjerry.co.nz/christchurch"
+   }
+  },
+  {
+   "id": "node/13278567665",
+   "lat": -43.53839,
+   "lon": 172.635711,
+   "kind": "amenity/restaurant",
+   "name": "Bento Bowl",
+   "tags": {
+    "name": "Bento Bowl",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4761251621",
+   "lat": -43.536517,
+   "lon": 172.636188,
+   "kind": "amenity/restaurant",
+   "name": "Besse",
+   "tags": {
+    "name": "Besse",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12523108603",
+   "lat": -43.53216,
+   "lon": 172.637404,
+   "kind": "amenity/restaurant",
+   "name": "Best Turkish Food Co",
+   "tags": {
+    "name": "Best Turkish Food Co",
+    "amenity": "restaurant",
+    "addr:street": "Hereford Street",
+    "addr:housenumber": "138",
+    "opening_hours": "Mo-Fr 12:00-14:00, Su-We 17:00-01:40, Th 17:00-02:40, Fr,Sa 17:00-04:30",
+    "phone": "+64 3 366 0196"
+   }
+  },
+  {
+   "id": "way/1075228716",
+   "lat": -43.524722,
+   "lon": 172.63817,
+   "kind": "amenity/kindergarten",
+   "name": "BestStart Salisbury Street",
+   "tags": {
+    "name": "BestStart Salisbury Street",
+    "amenity": "kindergarten",
+    "addr:street": "Salisbury Street",
+    "addr:housenumber": "150",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 06:30-18:00",
+    "phone": "+64 3 379 3570",
+    "website": "https://best-start.org/"
+   }
+  },
+  {
+   "id": "node/12520247146",
+   "lat": -43.53215,
+   "lon": 172.634501,
+   "kind": "amenity/fast_food",
+   "name": "Better Burger",
+   "tags": {
+    "name": "Better Burger",
+    "amenity": "fast_food",
+    "website": "https://www.betterburger.co.nz/"
+   }
+  },
+  {
+   "id": "node/4139951439",
+   "lat": -43.53215,
+   "lon": 172.635552,
+   "kind": "amenity/fast_food",
+   "name": "Big Fat Souvlaki",
+   "tags": {
+    "name": "Big Fat Souvlaki",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4757259528",
+   "lat": -43.532798,
+   "lon": 172.63749,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa 09:30-17:30; Su 10:00-17:00",
+    "phone": "+64 3 349 2792",
+    "website": "https://www.birkenstock.co.nz/pages/birkenstock-christchurch"
+   }
+  },
+  {
+   "id": "node/5265113017",
+   "lat": -43.525377,
+   "lon": 172.631445,
+   "kind": "amenity/cafe",
+   "name": "Black & White Coffee Cartel",
+   "tags": {
+    "name": "Black & White Coffee Cartel",
+    "amenity": "cafe",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "83",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 08:00-17:00",
+    "website": "https://www.blackandwhitecoffee.co.nz/"
+   }
+  },
+  {
+   "id": "node/8231856101",
+   "lat": -43.535629,
+   "lon": 172.641373,
+   "kind": "amenity/cafe",
+   "name": "Black & White Coffee Cartel",
+   "tags": {
+    "name": "Black & White Coffee Cartel",
+    "amenity": "cafe",
+    "addr:street": "High Street",
+    "addr:housenumber": "177",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:30-15:30"
+   }
+  },
+  {
+   "id": "node/10149041617",
+   "lat": -43.534859,
+   "lon": 172.629398,
+   "kind": "amenity/cafe",
+   "name": "Black and White coffee Cartel",
+   "tags": {
+    "name": "Black and White coffee Cartel",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/7186971373",
+   "lat": -43.533586,
+   "lon": 172.634956,
+   "kind": "amenity/cafe",
+   "name": "Black and White Coffee Cartel",
+   "tags": {
+    "name": "Black and White Coffee Cartel",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:30-16:00; Sa,Su 08:30-16:00"
+   }
+  },
+  {
+   "id": "way/1051223210",
+   "lat": -43.534107,
+   "lon": 172.637174,
+   "kind": "amenity/cafe",
+   "name": "Black and White Coffee Cartel",
+   "tags": {
+    "name": "Black and White Coffee Cartel",
+    "amenity": "cafe",
+    "addr:street": "Lichfield Street",
+    "addr:housenumber": "1/71",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-15:00; Sa 09:00-15:00",
+    "website": "https://www.blackandwhitecoffee.co.nz/"
+   }
+  },
+  {
+   "id": "way/101514362",
+   "lat": -43.537647,
+   "lon": 172.6424,
+   "kind": "amenity/cafe",
+   "name": "Black Betty",
+   "tags": {
+    "name": "Black Betty",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-14:30; Sa,Su 08:00-15:00",
+    "contact:website": "http://blackbetty.co.nz"
+   }
+  },
+  {
+   "id": "way/1239218140",
+   "lat": -43.534019,
+   "lon": 172.63397,
+   "kind": "amenity/fast_food",
+   "name": "Black Burger",
+   "tags": {
+    "name": "Black Burger",
+    "amenity": "fast_food",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "96",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-We 11:00-18:00; Th-Fr 11:00-21:00; Su 11:00-17:00",
+    "website": "https://www.blackburger.co.nz/"
+   }
+  },
+  {
+   "id": "node/5265096058",
+   "lat": -43.523372,
+   "lon": 172.630077,
+   "kind": "amenity/cafe",
+   "name": "Blax Espresso Bar",
+   "tags": {
+    "name": "Blax Espresso Bar",
+    "amenity": "cafe",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa,Su 08:00-16:00",
+    "phone": "+64 3 366 8982",
+    "website": "https://www.blaxespressobar.com"
+   }
+  },
+  {
+   "id": "way/101539526",
+   "lat": -43.5404,
+   "lon": 172.638354,
+   "kind": "shop/car",
+   "name": "Bling Bling Cars",
+   "tags": {
+    "name": "Bling Bling Cars",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/298027661",
+   "lat": -43.53065,
+   "lon": 172.643627,
+   "kind": "amenity/bar",
+   "name": "Bloody Mary's",
+   "tags": {
+    "name": "Bloody Mary's",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4759198250",
+   "lat": -43.530441,
+   "lon": 172.638991,
+   "kind": "shop/clothes",
+   "name": "Blue Penguin Boutique",
+   "tags": {
+    "name": "Blue Penguin Boutique",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/681288192",
+   "lat": -43.533811,
+   "lon": 172.62793,
+   "kind": "amenity/cafe",
+   "name": "Boat Shed Cafe",
+   "tags": {
+    "name": "Boat Shed Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11180618671",
+   "lat": -43.532148,
+   "lon": 172.636136,
+   "kind": "amenity/cafe",
+   "name": "boba",
+   "tags": {
+    "name": "boba",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 11:00-18:30; Fr,Sa 11:00-19:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/9769426844",
+   "lat": -43.536717,
+   "lon": 172.642424,
+   "kind": "amenity/cafe",
+   "name": "BobaLab",
+   "tags": {
+    "name": "BobaLab",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7125076229",
+   "lat": -43.536187,
+   "lon": 172.641794,
+   "kind": "amenity/cafe",
+   "name": "Bohemian Bakery",
+   "tags": {
+    "name": "Bohemian Bakery",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "255",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:30-15:00; Sa 09:00-15:00",
+    "phone": "+64 3 365 0456",
+    "website": "https://www.bohemianbakery.co.nz"
+   }
+  },
+  {
+   "id": "node/8019843259",
+   "lat": -43.525856,
+   "lon": 172.636452,
+   "kind": "amenity/restaurant",
+   "name": "Bolina Indian Sweets and Restaurant",
+   "tags": {
+    "name": "Bolina Indian Sweets and Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "811",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+64 3 930 1034",
+    "website": "https://www.bolinasweets.com"
+   }
+  },
+  {
+   "id": "node/12298188371",
+   "lat": -43.53562,
+   "lon": 172.647308,
+   "kind": "shop/supermarket",
+   "name": "Bombay Bazaar",
+   "tags": {
+    "name": "Bombay Bazaar",
+    "shop": "supermarket",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "328",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "phone": "+64 3 421 3600",
+    "website": "https://www.bombaybazaar.co.nz/"
+   }
+  },
+  {
+   "id": "node/4613680089",
+   "lat": -43.523451,
+   "lon": 172.630119,
+   "kind": "amenity/restaurant",
+   "name": "Boo Radley's",
+   "tags": {
+    "name": "Boo Radley's",
+    "amenity": "restaurant",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "98",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 16:00-03:00",
+    "website": "https://booradleys.co.nz/"
+   }
+  },
+  {
+   "id": "node/9769426842",
+   "lat": -43.53649,
+   "lon": 172.642366,
+   "kind": "shop/second_hand",
+   "name": "BooTeek",
+   "tags": {
+    "name": "BooTeek",
+    "shop": "second_hand",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "268",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Tu-Sa 10:30-16:00"
+   }
+  },
+  {
+   "id": "node/8195509639",
+   "lat": -43.532767,
+   "lon": 172.634025,
+   "kind": "amenity/restaurant",
+   "name": "Botanic",
+   "tags": {
+    "name": "Botanic",
+    "amenity": "restaurant",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "126",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 11:00-22:00+",
+    "phone": "+64 3 374 5200",
+    "website": "https://www.botanic.nz/"
+   }
+  },
+  {
+   "id": "node/4758946350",
+   "lat": -43.529668,
+   "lon": 172.622505,
+   "kind": "shop/gift",
+   "name": "Botanic Gardens Visitor Centre",
+   "tags": {
+    "name": "Botanic Gardens Visitor Centre",
+    "shop": "gift",
+    "opening_hours": "Sep-May 09:00-17:00; Jun-Aug 09:00-16:00; Dec 25 off"
+   }
+  },
+  {
+   "id": "node/4149987336",
+   "lat": -43.526461,
+   "lon": 172.646172,
+   "kind": "amenity/cafe",
+   "name": "Boteco",
+   "tags": {
+    "name": "Boteco",
+    "amenity": "cafe",
+    "addr:street": "Kilmore Street",
+    "addr:housenumber": "237",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 16:30-23:00; Sa-Su 17:30-23:00",
+    "phone": "+64 3 377 3833",
+    "website": "https://boteco.nz/"
+   }
+  },
+  {
+   "id": "way/93249050",
+   "lat": -43.52801,
+   "lon": 172.636192,
+   "kind": "amenity/fountain",
+   "name": "Bowker Fountain",
+   "tags": {
+    "name": "Bowker Fountain",
+    "amenity": "fountain",
+    "website": "https://www.ccc.govt.nz/cityleisure/artsculture/artinthecity/fountains/fountain2.aspx"
+   }
+  },
+  {
+   "id": "node/9803793208",
+   "lat": -43.536501,
+   "lon": 172.642282,
+   "kind": "amenity/fast_food",
+   "name": "Brazilian Kitchen",
+   "tags": {
+    "name": "Brazilian Kitchen",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13283742904",
+   "lat": -43.53263,
+   "lon": 172.635408,
+   "kind": "shop/beauty",
+   "name": "Brazilian Secrets Beauty",
+   "tags": {
+    "name": "Brazilian Secrets Beauty",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/101331075",
+   "lat": -43.532718,
+   "lon": 172.639179,
+   "kind": "tourism/hotel",
+   "name": "BreakFree",
+   "tags": {
+    "name": "BreakFree",
+    "tourism": "hotel",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "165",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.breakfree.com.au/on-cashel/"
+   }
+  },
+  {
+   "id": "node/11868480069",
+   "lat": -43.532749,
+   "lon": 172.634801,
+   "kind": "amenity/restaurant",
+   "name": "Brewda",
+   "tags": {
+    "name": "Brewda",
+    "amenity": "restaurant",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "93",
+    "phone": "+64 3 423 9555",
+    "website": "https://www.brewda.co.nz/"
+   }
+  },
+  {
+   "id": "way/101644321",
+   "lat": -43.523739,
+   "lon": 172.641174,
+   "kind": "shop/houseware",
+   "name": "Briscoes",
+   "tags": {
+    "name": "Briscoes",
+    "shop": "houseware",
+    "addr:street": "Salisbury Street",
+    "addr:housenumber": "195",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/6866121866",
+   "lat": -43.526711,
+   "lon": 172.639285,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/4759031750",
+   "lat": -43.53084,
+   "lon": 172.638686,
+   "kind": "amenity/fast_food",
+   "name": "Burger Bonanza",
+   "tags": {
+    "name": "Burger Bonanza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/736447778",
+   "lat": -43.539127,
+   "lon": 172.641385,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Moorhouse Avenue",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/305108921",
+   "lat": -43.534759,
+   "lon": 172.637485,
+   "kind": "amenity/bus_station",
+   "name": "Bus Interchange",
+   "tags": {
+    "name": "Bus Interchange",
+    "amenity": "bus_station",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "656",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/5264981956",
+   "lat": -43.532979,
+   "lon": 172.649458,
+   "kind": "tourism/motel",
+   "name": "C Motel",
+   "tags": {
+    "name": "C Motel",
+    "tourism": "motel",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "323",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/297852006",
+   "lat": -43.535133,
+   "lon": 172.640483,
+   "kind": "amenity/cafe",
+   "name": "C1 Espresso",
+   "tags": {
+    "name": "C1 Espresso",
+    "amenity": "cafe",
+    "addr:street": "High Street",
+    "addr:housenumber": "185",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 07:00-17:00",
+    "website": "https://www.c1espresso.co.nz/"
+   }
+  },
+  {
+   "id": "way/101368204",
+   "lat": -43.533755,
+   "lon": 172.650053,
+   "kind": "shop/coffee",
+   "name": "C4 Coffee Co",
+   "tags": {
+    "name": "C4 Coffee Co",
+    "shop": "coffee",
+    "addr:street": "Fitzgerald Avenue",
+    "addr:housenumber": "113",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-15:00",
+    "phone": "+64 3 366 7370",
+    "website": "https://c4coffee.co.nz"
+   }
+  },
+  {
+   "id": "node/12076559490",
+   "lat": -43.534318,
+   "lon": 172.649224,
+   "kind": "shop/clothes",
+   "name": "Cactus Outdoor",
+   "tags": {
+    "name": "Cactus Outdoor",
+    "shop": "clothes",
+    "addr:street": "Lichfield Street",
+    "addr:housenumber": "258",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa-Su 10:00-16:00",
+    "website": "https://cactusoutdoor.co.nz"
+   }
+  },
+  {
+   "id": "node/9892468130",
+   "lat": -43.540346,
+   "lon": 172.63282,
+   "kind": "amenity/cafe",
+   "name": "Cafe 218",
+   "tags": {
+    "name": "Cafe 218",
+    "amenity": "cafe",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "218",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 09:00-16:00",
+    "phone": "+64 3 421 8921"
+   }
+  },
+  {
+   "id": "node/11782036369",
+   "lat": -43.520417,
+   "lon": 172.636765,
+   "kind": "amenity/cafe",
+   "name": "Cafe des Artistes",
+   "tags": {
+    "name": "Cafe des Artistes",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/1223546163",
+   "lat": -43.529149,
+   "lon": 172.638579,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Stir",
+   "tags": {
+    "name": "Cafe Stir",
+    "amenity": "restaurant",
+    "addr:street": "New Regent Street",
+    "addr:housenumber": "27-29",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/101522715",
+   "lat": -43.536614,
+   "lon": 172.635601,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Valentino",
+   "tags": {
+    "name": "Cafe Valentino",
+    "amenity": "restaurant",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "168",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 11:45-24:00+"
+   }
+  },
+  {
+   "id": "node/9139145620",
+   "lat": -43.526036,
+   "lon": 172.632441,
+   "kind": "amenity/stripclub",
+   "name": "Calendar Girls",
+   "tags": {
+    "name": "Calendar Girls",
+    "amenity": "stripclub"
+   }
+  },
+  {
+   "id": "way/101691251",
+   "lat": -43.525759,
+   "lon": 172.644168,
+   "kind": "leisure/park",
+   "name": "Cambridge Reserve",
+   "tags": {
+    "name": "Cambridge Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/85354654",
+   "lat": -43.527334,
+   "lon": 172.640305,
+   "kind": "leisure/park",
+   "name": "Cambridge Reserve",
+   "tags": {
+    "name": "Cambridge Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/1239241116",
+   "lat": -43.533971,
+   "lon": 172.634024,
+   "kind": "amenity/pub",
+   "name": "Canterbury Brewers Collective",
+   "tags": {
+    "name": "Canterbury Brewers Collective",
+    "amenity": "pub",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "96",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://canterburybrewerscollective.nz/"
+   }
+  },
+  {
+   "id": "node/9265602525",
+   "lat": -43.535055,
+   "lon": 172.629566,
+   "kind": "office/government",
+   "name": "Canterbury District Health Board",
+   "tags": {
+    "name": "Canterbury District Health Board",
+    "office": "government",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "32",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 364 4106",
+    "website": "https://www.cdhb.health.nz"
+   }
+  },
+  {
+   "id": "way/101335582",
+   "lat": -43.535644,
+   "lon": 172.625988,
+   "kind": "healthcare/laboratory",
+   "name": "Canterbury Health Laboratories",
+   "tags": {
+    "name": "Canterbury Health Laboratories",
+    "healthcare": "laboratory",
+    "phone": "+64 3 364 0300",
+    "website": "https://www.chl.co.nz/"
+   }
+  },
+  {
+   "id": "node/12445536526",
+   "lat": -43.521623,
+   "lon": 172.633955,
+   "kind": "amenity/place_of_worship",
+   "name": "Canterbury Hebrew Congregation",
+   "tags": {
+    "name": "Canterbury Hebrew Congregation",
+    "amenity": "place_of_worship",
+    "addr:street": "Durham Street North",
+    "addr:housenumber": "406",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/4759011739",
+   "lat": -43.537051,
+   "lon": 172.633249,
+   "kind": "office/lawyer",
+   "name": "Canterbury Legal",
+   "tags": {
+    "name": "Canterbury Legal",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/13291532388",
+   "lat": -43.530098,
+   "lon": 172.631972,
+   "kind": "tourism/museum",
+   "name": "Canterbury Museum Pop-Up",
+   "tags": {
+    "name": "Canterbury Museum Pop-Up",
+    "tourism": "museum",
+    "website": "http://CanterburyMuseum.com"
+   }
+  },
+  {
+   "id": "way/93183621",
+   "lat": -43.529321,
+   "lon": 172.6342,
+   "kind": "leisure/park",
+   "name": "Canterbury Provincial Council Reserve",
+   "tags": {
+    "name": "Canterbury Provincial Council Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/306827363",
+   "lat": -43.540789,
+   "lon": 172.641853,
+   "kind": "leisure/park",
+   "name": "Canterbury Workers Memorial Reserve",
+   "tags": {
+    "name": "Canterbury Workers Memorial Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13127402117",
+   "lat": -43.534986,
+   "lon": 172.649718,
+   "kind": "shop/car_repair",
+   "name": "Car Aid",
+   "tags": {
+    "name": "Car Aid",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/5727542631",
+   "lat": -43.535807,
+   "lon": 172.641081,
+   "kind": "amenity/restaurant",
+   "name": "Caribe Latin Kitchen",
+   "tags": {
+    "name": "Caribe Latin Kitchen",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-18:00+"
+   }
+  },
+  {
+   "id": "way/306828484",
+   "lat": -43.541279,
+   "lon": 172.637035,
+   "kind": "leisure/park",
+   "name": "Carlyle Reserve",
+   "tags": {
+    "name": "Carlyle Reserve",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13894488408",
+   "lat": -43.540378,
+   "lon": 172.632988,
+   "kind": "shop/carpet",
+   "name": "Carpet Court",
+   "tags": {
+    "name": "Carpet Court",
+    "shop": "carpet",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "218",
+    "addr:postcode": "8011",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa-Su 10:00-17:00",
+    "phone": "+64 3 379 2500",
+    "website": "https://CarpetCourt.nz"
+   }
+  },
+  {
+   "id": "way/101644331",
+   "lat": -43.522481,
+   "lon": 172.641856,
+   "kind": "shop/hardware",
+   "name": "Carters",
+   "tags": {
+    "name": "Carters",
+    "shop": "hardware",
+    "addr:street": "Madras Street",
+    "addr:housenumber": "379",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa 08:00-12:30",
+    "phone": "+64 3 379 0520"
+   }
+  },
+  {
+   "id": "way/101123028",
+   "lat": -43.52894,
+   "lon": 172.638878,
+   "kind": "amenity/restaurant",
+   "name": "Casa Publica",
+   "tags": {
+    "name": "Casa Publica",
+    "amenity": "restaurant",
+    "addr:street": "Armagh Street",
+    "addr:housenumber": "180",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 11:00-03:00",
+    "phone": "+64 3 366 1389",
+    "website": "https://casapublica.co.nz"
+   }
+  },
+  {
+   "id": "node/10673339812",
+   "lat": -43.534034,
+   "lon": 172.639038,
+   "kind": "amenity/bar",
+   "name": "Cascade",
+   "tags": {
+    "name": "Cascade",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5554016421",
+   "lat": -43.533175,
+   "lon": 172.642326,
+   "kind": "shop/variety_store",
+   "name": "Cashel shop",
+   "tags": {
+    "name": "Cashel shop",
+    "shop": "variety_store"
+   }
+  },
+  {
+   "id": "node/13461756233",
+   "lat": -43.526793,
+   "lon": 172.64963,
+   "kind": "office/it",
+   "name": "Catalyst",
+   "tags": {
+    "name": "Catalyst",
+    "office": "it",
+    "addr:street": "Kilmore Street",
+    "addr:housenumber": "284",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 963 3733"
+   }
+  },
+  {
+   "id": "node/4759203343",
+   "lat": -43.530654,
+   "lon": 172.638682,
+   "kind": "shop/hairdresser",
+   "name": "Cathedral Junction Barbers",
+   "tags": {
+    "name": "Cathedral Junction Barbers",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4674100593",
+   "lat": -43.537035,
+   "lon": 172.639967,
+   "kind": "amenity/bar",
+   "name": "Celine's",
+   "tags": {
+    "name": "Celine's",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12533678676",
+   "lat": -43.531666,
+   "lon": 172.627985,
+   "kind": "amenity/bar",
+   "name": "Cellar Door",
+   "tags": {
+    "name": "Cellar Door",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/1051223214",
+   "lat": -43.533955,
+   "lon": 172.637478,
+   "kind": "shop/mobile_phone",
+   "name": "Cellopod",
+   "tags": {
+    "name": "Cellopod",
+    "shop": "mobile_phone",
+    "addr:street": "Cashel St",
+    "addr:housenumber": "11a/166",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa-Su 10:00-17:00",
+    "phone": "+64 3 420 0446"
+   }
+  },
+  {
+   "id": "node/11882942736",
+   "lat": -43.534125,
+   "lon": 172.634694,
+   "kind": "amenity/charging_station",
+   "name": "Central Park - Lichfield",
+   "tags": {
+    "name": "Central Park - Lichfield",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/11882942738",
+   "lat": -43.53628,
+   "lon": 172.641044,
+   "kind": "amenity/charging_station",
+   "name": "Central Park - Little High",
+   "tags": {
+    "name": "Central Park - Little High",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/11882942737",
+   "lat": -43.535416,
+   "lon": 172.640312,
+   "kind": "amenity/charging_station",
+   "name": "Central Park - Tuam",
+   "tags": {
+    "name": "Central Park - Tuam",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "way/1394543545",
+   "lat": -43.523683,
+   "lon": 172.636216,
+   "kind": "tourism/motel",
+   "name": "Centre Point on Colombo Motel",
+   "tags": {
+    "name": "Centre Point on Colombo Motel",
+    "tourism": "motel",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "859",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 377 0859",
+    "website": "https://centrepointmotel.co.nz/"
+   }
+  },
+  {
+   "id": "node/6668913074",
+   "lat": -43.536209,
+   "lon": 172.635556,
+   "kind": "amenity/fast_food",
+   "name": "Ceylon Kitchen",
+   "tags": {
+    "name": "Ceylon Kitchen",
+    "amenity": "fast_food",
+    "addr:street": "St Asaph Street",
+    "opening_hours": "Tu 11:00-14:00; We-Fr 11:00-14:00, 16:30-20:00; Sa 16:30-20:00",
+    "phone": "+64 3 925 9003",
+    "website": "https://ceylonkitchen.co.nz/"
+   }
+  },
+  {
+   "id": "node/4429631759",
+   "lat": -43.540505,
+   "lon": 172.632285,
+   "kind": "shop/bicycle",
+   "name": "Chain Reaction Cycles",
+   "tags": {
+    "name": "Chain Reaction Cycles",
+    "shop": "bicycle",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "4/218",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 943 4925"
+   }
+  },
+  {
+   "id": "way/92830250",
+   "lat": -43.531354,
+   "lon": 172.63645,
+   "kind": "tourism/artwork",
+   "name": "Chalice",
+   "tags": {
+    "name": "Chalice",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8070594932",
+   "lat": -43.53017,
+   "lon": 172.630863,
+   "kind": "tourism/artwork",
+   "name": "Chapman's Homer",
+   "tags": {
+    "name": "Chapman's Homer",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/1239218145",
+   "lat": -43.533855,
+   "lon": 172.634029,
+   "kind": "shop/cheese",
+   "name": "Charing Cross Cheesery",
+   "tags": {
+    "name": "Charing Cross Cheesery",
+    "shop": "cheese",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "96",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 10:00-17:00",
+    "website": "https://www.charingcrosscheesery.co.nz/"
+   }
+  },
+  {
+   "id": "node/13741620770",
+   "lat": -43.532412,
+   "lon": 172.637657,
+   "kind": "amenity/pharmacy",
+   "name": "Chemist Warehouse",
+   "tags": {
+    "name": "Chemist Warehouse",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "High Street",
+    "addr:housenumber": "254",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 669 5418"
+   }
+  },
+  {
+   "id": "way/1243578684",
+   "lat": -43.53852,
+   "lon": 172.634467,
+   "kind": "amenity/pharmacy",
+   "name": "Chemist Warehouse",
+   "tags": {
+    "name": "Chemist Warehouse",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 08:00-21:00"
+   }
+  },
+  {
+   "id": "way/101753032",
+   "lat": -43.527913,
+   "lon": 172.646847,
+   "kind": "tourism/hostel",
+   "name": "Chester Street Backpackers",
+   "tags": {
+    "name": "Chester Street Backpackers",
+    "tourism": "hostel",
+    "addr:street": "Chester Street East",
+    "addr:housenumber": "148",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.chesterst.co.nz/"
+   }
+  },
+  {
+   "id": "way/463915829",
+   "lat": -43.527987,
+   "lon": 172.64748,
+   "kind": "leisure/park",
+   "name": "Chesterfields",
+   "tags": {
+    "name": "Chesterfields",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4674101189",
+   "lat": -43.536802,
+   "lon": 172.639962,
+   "kind": "amenity/restaurant",
+   "name": "Chic",
+   "tags": {
+    "name": "Chic",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5816684957",
+   "lat": -43.536665,
+   "lon": 172.6421,
+   "kind": "amenity/fast_food",
+   "name": "Chichi Kitchen",
+   "tags": {
+    "name": "Chichi Kitchen",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/788089644",
+   "lat": -43.521313,
+   "lon": 172.631069,
+   "kind": "amenity/hospital",
+   "name": "Child Development Service",
+   "tags": {
+    "name": "Child Development Service",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Montreal Street",
+    "addr:housenumber": "440",
+    "addr:city": "Christchurch",
+    "website": "https://cdhb.health.nz/childdevelopmentservice"
+   }
+  },
+  {
+   "id": "node/11957964322",
+   "lat": -43.529177,
+   "lon": 172.639482,
+   "kind": "amenity/cafe",
+   "name": "Child Sister",
+   "tags": {
+    "name": "Child Sister",
+    "amenity": "cafe",
+    "addr:street": "Manchester Street",
+    "addr:housenumber": "277",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "phone": "+64 3 222 2117"
+   }
+  },
+  {
+   "id": "node/10864350374",
+   "lat": -43.529295,
+   "lon": 172.633421,
+   "kind": "shop/bicycle",
+   "name": "Chill",
+   "tags": {
+    "name": "Chill",
+    "shop": "bicycle",
+    "addr:street": "Durham Street North",
+    "addr:housenumber": "287",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 6530",
+    "website": "https://www.chillout.co.nz/"
+   }
+  },
+  {
+   "id": "node/9380964738",
+   "lat": -43.532441,
+   "lon": 172.634015,
+   "kind": "amenity/restaurant",
+   "name": "Chiwahwah",
+   "tags": {
+    "name": "Chiwahwah",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4759036134",
+   "lat": -43.530742,
+   "lon": 172.6387,
+   "kind": "amenity/restaurant",
+   "name": "Chong's",
+   "tags": {
+    "name": "Chong's",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Su 11:00-14:00, Mo-Su 17:00-21:00"
+   }
+  },
+  {
+   "id": "way/1012939213",
+   "lat": -43.538619,
+   "lon": 172.635248,
+   "kind": "amenity/restaurant",
+   "name": "Chop N Wok",
+   "tags": {
+    "name": "Chop N Wok",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/30635602",
+   "lat": -43.529828,
+   "lon": 172.625176,
+   "kind": "amenity/school",
+   "name": "Christ's College",
+   "tags": {
+    "name": "Christ's College",
+    "amenity": "school",
+    "addr:street": "Rolleston Avenue",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "website": "https://www.christscollege.com/"
+   }
+  },
+  {
+   "id": "node/5264983412",
+   "lat": -43.536548,
+   "lon": 172.647183,
+   "kind": "office/estate_agent",
+   "name": "Christchurch Apartments",
+   "tags": {
+    "name": "Christchurch Apartments",
+    "office": "estate_agent",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "322",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.christchurchapartments.co.nz/"
+   }
+  },
+  {
+   "id": "node/1080053676",
+   "lat": -43.530002,
+   "lon": 172.631601,
+   "kind": "amenity/parking",
+   "name": "Christchurch Art Gallery Car Park",
+   "tags": {
+    "name": "Christchurch Art Gallery Car Park",
+    "amenity": "parking",
+    "opening_hours": "Mo-Su 07:00-23:59",
+    "website": "https://christchurchartgallery.org.nz/visit/"
+   }
+  },
+  {
+   "id": "way/85362908",
+   "lat": -43.530417,
+   "lon": 172.631331,
+   "kind": "tourism/gallery",
+   "name": "Christchurch Art Gallery Te Puna o Waiwhetū",
+   "tags": {
+    "name": "Christchurch Art Gallery Te Puna o Waiwhetū",
+    "tourism": "gallery",
+    "addr:street": "Worcester Boulevard",
+    "addr:housenumber": "49",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Th-Tu 10:00-17:00, We 10:00-21:00",
+    "website": "https://christchurchartgallery.org.nz/"
+   }
+  },
+  {
+   "id": "way/32031139",
+   "lat": -43.530275,
+   "lon": 172.622657,
+   "kind": "leisure/garden",
+   "name": "Christchurch Botanic Gardens",
+   "tags": {
+    "name": "Christchurch Botanic Gardens",
+    "leisure": "garden",
+    "opening_hours": "Mo-Su 07:00-18:30, 21:00-21:00"
+   }
+  },
+  {
+   "id": "way/1424112835",
+   "lat": -43.530613,
+   "lon": 172.646787,
+   "kind": "leisure/sports_centre",
+   "name": "Christchurch Bowling Club",
+   "tags": {
+    "name": "Christchurch Bowling Club",
+    "leisure": "sports_centre",
+    "website": "https://www.christchurchbowlingclub.co.nz/"
+   }
+  },
+  {
+   "id": "node/4982243121",
+   "lat": -43.532869,
+   "lon": 172.630994,
+   "kind": "amenity/post_office",
+   "name": "Christchurch Box Lobby",
+   "tags": {
+    "name": "Christchurch Box Lobby",
+    "amenity": "post_office",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "67",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-17:30; Sa 07:00-12:00"
+   }
+  },
+  {
+   "id": "way/101164631",
+   "lat": -43.525878,
+   "lon": 172.633092,
+   "kind": "amenity/casino",
+   "name": "Christchurch Casino",
+   "tags": {
+    "name": "Christchurch Casino",
+    "amenity": "casino",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "way/516596178",
+   "lat": -43.524953,
+   "lon": 172.632725,
+   "kind": "amenity/parking",
+   "name": "Christchurch Casino Carpark",
+   "tags": {
+    "name": "Christchurch Casino Carpark",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/92830194",
+   "lat": -43.531237,
+   "lon": 172.637088,
+   "kind": "amenity/grave_yard",
+   "name": "ChristChurch Cathedral Columbarium",
+   "tags": {
+    "name": "ChristChurch Cathedral Columbarium",
+    "amenity": "grave_yard"
+   }
+  },
+  {
+   "id": "node/10139071555",
+   "lat": -43.530031,
+   "lon": 172.641566,
+   "kind": "tourism/apartment",
+   "name": "Christchurch Central City Apartment",
+   "tags": {
+    "name": "Christchurch Central City Apartment",
+    "tourism": "apartment",
+    "addr:street": "Gloucester Street",
+    "addr:housenumber": "7/200",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/5793596539",
+   "lat": -43.534435,
+   "lon": 172.634865,
+   "kind": "amenity/police",
+   "name": "Christchurch Central Police Station",
+   "tags": {
+    "name": "Christchurch Central Police Station",
+    "amenity": "police",
+    "addr:street": "Lichfield Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "phone": "+64 3 363 7400"
+   }
+  },
+  {
+   "id": "way/101171316",
+   "lat": -43.531672,
+   "lon": 172.631736,
+   "kind": "amenity/townhall",
+   "name": "Christchurch City Council",
+   "tags": {
+    "name": "Christchurch City Council",
+    "amenity": "townhall",
+    "office": "government",
+    "addr:street": "Hereford Street",
+    "addr:housenumber": "53",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/1071141047",
+   "lat": -43.526833,
+   "lon": 172.644191,
+   "kind": "amenity/fire_station",
+   "name": "Christchurch City Fire Station",
+   "tags": {
+    "name": "Christchurch City Fire Station",
+    "amenity": "fire_station",
+    "addr:street": "Kilmore St",
+    "addr:housenumber": "200",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch Central",
+    "phone": "+64 3 377 6451",
+    "website": "https://www.fireandemergency.nz/stations/show/christchurch-city-station"
+   }
+  },
+  {
+   "id": "way/831162846",
+   "lat": -43.532426,
+   "lon": 172.636353,
+   "kind": "tourism/hotel",
+   "name": "Christchurch City Hotel",
+   "tags": {
+    "name": "Christchurch City Hotel",
+    "tourism": "hotel",
+    "addr:street": "Colombo Street"
+   }
+  },
+  {
+   "id": "relation/21646704",
+   "lat": -43.531908,
+   "lon": 172.646628,
+   "kind": "amenity/social_facility",
+   "name": "Christchurch City Mission",
+   "tags": {
+    "name": "Christchurch City Mission",
+    "amenity": "social_facility",
+    "website": "https://www.citymission.org.nz/"
+   }
+  },
+  {
+   "id": "way/464048425",
+   "lat": -43.532344,
+   "lon": 172.646831,
+   "kind": "office/ngo",
+   "name": "Christchurch City Mission Office",
+   "tags": {
+    "name": "Christchurch City Mission Office",
+    "office": "ngo",
+    "website": "https://www.citymission.org.nz/"
+   }
+  },
+  {
+   "id": "node/5923353619",
+   "lat": -43.535199,
+   "lon": 172.628514,
+   "kind": "healthcare/laboratory",
+   "name": "Christchurch Clinical Studies Trust",
+   "tags": {
+    "name": "Christchurch Clinical Studies Trust",
+    "healthcare": "laboratory",
+    "phone": "+64 3 372 9477",
+    "website": "https://www.ccst.co.nz/"
+   }
+  },
+  {
+   "id": "node/7793403622",
+   "lat": -43.535736,
+   "lon": 172.627945,
+   "kind": "office/research",
+   "name": "Christchurch Clinical Studies Trust",
+   "tags": {
+    "name": "Christchurch Clinical Studies Trust",
+    "office": "research",
+    "addr:street": "Antigua Street",
+    "addr:housenumber": "264",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.ccst.co.nz"
+   }
+  },
+  {
+   "id": "node/7672948125",
+   "lat": -43.534992,
+   "lon": 172.647403,
+   "kind": "amenity/social_facility",
+   "name": "Christchurch Community House",
+   "tags": {
+    "name": "Christchurch Community House",
+    "amenity": "social_facility",
+    "addr:street": "Tuam Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 3139",
+    "website": "https://www.cch.org.nz/"
+   }
+  },
+  {
+   "id": "node/6004408066",
+   "lat": -43.535032,
+   "lon": 172.63396,
+   "kind": "amenity/courthouse",
+   "name": "Christchurch District and High Court",
+   "tags": {
+    "name": "Christchurch District and High Court",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/101460284",
+   "lat": -43.529465,
+   "lon": 172.647288,
+   "kind": "amenity/school",
+   "name": "Christchurch East School",
+   "tags": {
+    "name": "Christchurch East School",
+    "amenity": "school",
+    "addr:street": "Gloucester Street",
+    "addr:housenumber": "311",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.chcheast.school.nz/"
+   }
+  },
+  {
+   "id": "way/494633277",
+   "lat": -43.533748,
+   "lon": 172.625238,
+   "kind": "amenity/hospital",
+   "name": "Christchurch Hospital",
+   "tags": {
+    "name": "Christchurch Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Riccarton Avenue",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "24/7",
+    "phone": "+64 3 364 0600",
+    "website": "https://www.cdhb.health.nz/Hospitals-Services/hospitals/Christchurch-Hospital/Pages/default.aspx"
+   }
+  },
+  {
+   "id": "way/1006963114",
+   "lat": -43.540341,
+   "lon": 172.64037,
+   "kind": "shop/car",
+   "name": "Christchurch Mitsubishi",
+   "tags": {
+    "name": "Christchurch Mitsubishi",
+    "shop": "car",
+    "addr:street": "Moorhouse Avenue",
+    "addr:housenumber": "386",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://christchurchmitsubishi.co.nz/"
+   }
+  },
+  {
+   "id": "way/53839858",
+   "lat": -43.534227,
+   "lon": 172.624266,
+   "kind": "amenity/place_of_worship",
+   "name": "Christchurch Nurses Memorial Chapel",
+   "tags": {
+    "name": "Christchurch Nurses Memorial Chapel",
+    "amenity": "place_of_worship",
+    "contact:website": "http://cnmc.org.nz/"
+   }
+  },
+  {
+   "id": "way/459668365",
+   "lat": -43.534884,
+   "lon": 172.627155,
+   "kind": "healthcare/hospital",
+   "name": "Christchurch Outpatients",
+   "tags": {
+    "name": "Christchurch Outpatients",
+    "healthcare": "hospital",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "2",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 07:15-17:00",
+    "phone": "+64 3 364 0490"
+   }
+  },
+  {
+   "id": "way/788092805",
+   "lat": -43.534882,
+   "lon": 172.627013,
+   "kind": "amenity/hospital",
+   "name": "Christchurch Outpatients",
+   "tags": {
+    "name": "Christchurch Outpatients",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/7700945429",
+   "lat": -43.534333,
+   "lon": 172.625489,
+   "kind": "amenity/hospital",
+   "name": "Christchurch Public Hospital",
+   "tags": {
+    "name": "Christchurch Public Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Riccarton Avenue",
+    "addr:housenumber": "2",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 364 0640",
+    "website": "https://www.cdhb.health.nz/hospitals-health-facilities/christchurch-hospital/"
+   }
+  },
+  {
+   "id": "way/4830820",
+   "lat": -43.533755,
+   "lon": 172.625831,
+   "kind": "amenity/hospital",
+   "name": "Christchurch Public Hospital",
+   "tags": {
+    "name": "Christchurch Public Hospital",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/1009042016",
+   "lat": -43.537472,
+   "lon": 172.646519,
+   "kind": "amenity/music_school",
+   "name": "Christchurch School of Music",
+   "tags": {
+    "name": "Christchurch School of Music",
+    "amenity": "music_school"
+   }
+  },
+  {
+   "id": "way/4830813",
+   "lat": -43.527111,
+   "lon": 172.635606,
+   "kind": "amenity/theatre",
+   "name": "Christchurch Town Hall",
+   "tags": {
+    "name": "Christchurch Town Hall",
+    "amenity": "theatre",
+    "addr:street": "Kilmore Street",
+    "addr:housenumber": "86",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "website": "https://venuesotautahi.co.nz/hire/christchurch-town-hall"
+   }
+  },
+  {
+   "id": "node/9760900547",
+   "lat": -43.530884,
+   "lon": 172.635682,
+   "kind": "shop/ticket",
+   "name": "Christchurch Tram",
+   "tags": {
+    "name": "Christchurch Tram",
+    "shop": "ticket",
+    "website": "https://www.christchurchattractions.nz/christchurch-tram/"
+   }
+  },
+  {
+   "id": "node/12625116890",
+   "lat": -43.538228,
+   "lon": 172.64254,
+   "kind": "amenity/restaurant",
+   "name": "City Cafe",
+   "tags": {
+    "name": "City Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1567999357",
+   "lat": -43.53234,
+   "lon": 172.646056,
+   "kind": "tourism/motel",
+   "name": "City Central Motel Apartments",
+   "tags": {
+    "name": "City Central Motel Apartments",
+    "tourism": "motel",
+    "addr:street": "Barbadoes Street",
+    "addr:housenumber": "252",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "website": "https://www.citycentral.co.nz/"
+   }
+  },
+  {
+   "id": "way/101735541",
+   "lat": -43.522653,
+   "lon": 172.636946,
+   "kind": "tourism/motel",
+   "name": "City Centre Motel",
+   "tags": {
+    "name": "City Centre Motel",
+    "tourism": "motel",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "876"
+   }
+  },
+  {
+   "id": "way/101644312",
+   "lat": -43.522022,
+   "lon": 172.640949,
+   "kind": "amenity/place_of_worship",
+   "name": "City Church Christchurch",
+   "tags": {
+    "name": "City Church Christchurch",
+    "amenity": "place_of_worship",
+    "addr:street": "Manchester Street",
+    "addr:housenumber": "346",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 379 7979",
+    "website": "https://city.org.nz/"
+   }
+  },
+  {
+   "id": "node/11258821776",
+   "lat": -43.532701,
+   "lon": 172.646175,
+   "kind": "shop/yes",
+   "name": "City Mission Op Shop",
+   "tags": {
+    "name": "City Mission Op Shop",
+    "shop": "yes",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "265A",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/13282495355",
+   "lat": -43.532214,
+   "lon": 172.638024,
+   "kind": "leisure/fitness_centre",
+   "name": "CityFitness",
+   "tags": {
+    "name": "CityFitness",
+    "leisure": "fitness_centre",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa,Su 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/3096935338",
+   "lat": -43.540212,
+   "lon": 172.635853,
+   "kind": "leisure/fitness_centre",
+   "name": "CityFitness",
+   "tags": {
+    "name": "CityFitness",
+    "leisure": "fitness_centre",
+    "website": "https://www.cityfitness.co.nz/locations/south/christchurch/18"
+   }
+  },
+  {
+   "id": "node/4733125322",
+   "lat": -43.531608,
+   "lon": 172.631694,
+   "kind": "amenity/cafe",
+   "name": "Civil Servant Cafe",
+   "tags": {
+    "name": "Civil Servant Cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-15:00"
+   }
+  },
+  {
+   "id": "node/3095317092",
+   "lat": -43.537322,
+   "lon": 172.636486,
+   "kind": "shop/musical_instrument",
+   "name": "CJ's Music Works",
+   "tags": {
+    "name": "CJ's Music Works",
+    "shop": "musical_instrument",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "569",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 366 3267"
+   }
+  },
+  {
+   "id": "node/13278564135",
+   "lat": -43.538402,
+   "lon": 172.634877,
+   "kind": "leisure/amusement_arcade",
+   "name": "Claw Cage",
+   "tags": {
+    "name": "Claw Cage",
+    "leisure": "amusement_arcade"
+   }
+  },
+  {
+   "id": "node/13278580219",
+   "lat": -43.538308,
+   "lon": 172.635621,
+   "kind": "leisure/amusement_arcade",
+   "name": "Claw Cage",
+   "tags": {
+    "name": "Claw Cage",
+    "leisure": "amusement_arcade"
+   }
+  },
+  {
+   "id": "node/12366941205",
+   "lat": -43.53142,
+   "lon": 172.628611,
+   "kind": "amenity/arts_centre",
+   "name": "Cloisters Studio",
+   "tags": {
+    "name": "Cloisters Studio",
+    "amenity": "arts_centre",
+    "website": "https://www.artscentre.org.nz/venue-hire/cloisters-studio/"
+   }
+  },
+  {
+   "id": "node/11902138559",
+   "lat": -43.525655,
+   "lon": 172.63205,
+   "kind": "amenity/bar",
+   "name": "Club Arcadia",
+   "tags": {
+    "name": "Club Arcadia",
+    "amenity": "bar",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "77",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/10673339809",
+   "lat": -43.533727,
+   "lon": 172.634151,
+   "kind": "amenity/fast_food",
+   "name": "Cluck Cluck",
+   "tags": {
+    "name": "Cluck Cluck",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1239218128",
+   "lat": -43.533888,
+   "lon": 172.633794,
+   "kind": "amenity/fast_food",
+   "name": "Cluck Cluck Slurp",
+   "tags": {
+    "name": "Cluck Cluck Slurp",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8089854326",
+   "lat": -43.536889,
+   "lon": 172.630779,
+   "kind": "shop/motorcycle",
+   "name": "CMG Motorcycles",
+   "tags": {
+    "name": "CMG Motorcycles",
+    "shop": "motorcycle",
+    "addr:street": "Montreal Street",
+    "addr:housenumber": "206",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 09:00-15:00",
+    "phone": "+64 3 353 6383",
+    "website": "https://www.cmgmotorcycles.co.nz/"
+   }
+  },
+  {
+   "id": "node/12287568542",
+   "lat": -43.536644,
+   "lon": 172.631345,
+   "kind": "shop/car",
+   "name": "CMG Motors",
+   "tags": {
+    "name": "CMG Motors",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/13295486453",
+   "lat": -43.530235,
+   "lon": 172.631965,
+   "kind": "tourism/gallery",
+   "name": "CoCA",
+   "tags": {
+    "name": "CoCA",
+    "tourism": "gallery",
+    "addr:street": "Gloucester Street",
+    "addr:housenumber": "66",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Tu-Su 10:00-17:00",
+    "phone": "+64 3 366 7261",
+    "website": "https://coca.org.nz/"
+   }
+  },
+  {
+   "id": "node/13278479290",
+   "lat": -43.538604,
+   "lon": 172.634834,
+   "kind": "shop/car",
+   "name": "Cockram MG",
+   "tags": {
+    "name": "Cockram MG",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/524600854",
+   "lat": -43.5335,
+   "lon": 172.637706,
+   "kind": "amenity/cafe",
+   "name": "Coffee Culture",
+   "tags": {
+    "name": "Coffee Culture",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa,Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/5264990078",
+   "lat": -43.534064,
+   "lon": 172.65015,
+   "kind": "amenity/cafe",
+   "name": "Coffee Embassy",
+   "tags": {
+    "name": "Coffee Embassy",
+    "amenity": "cafe",
+    "addr:street": "Fitzgerald Avenue",
+    "addr:housenumber": "107",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 07:00-14:30",
+    "website": "https://www.coffeeembassy.co.nz/"
+   }
+  },
+  {
+   "id": "way/101162371",
+   "lat": -43.529248,
+   "lon": 172.63858,
+   "kind": "amenity/cafe",
+   "name": "Coffee Lovers",
+   "tags": {
+    "name": "Coffee Lovers",
+    "amenity": "cafe",
+    "addr:street": "New Regent Street",
+    "addr:housenumber": "25",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Su 07:30-16:00",
+    "contact:phone": "+64 3 366 5598",
+    "contact:website": "https://www.coffeeloverscafe.co.nz/"
+   }
+  },
+  {
+   "id": "node/9419969300",
+   "lat": -43.537065,
+   "lon": 172.637358,
+   "kind": "amenity/cafe",
+   "name": "Coffee Supreme",
+   "tags": {
+    "name": "Coffee Supreme",
+    "amenity": "cafe",
+    "website": "https://coffeesupreme.com"
+   }
+  },
+  {
+   "id": "node/13279498749",
+   "lat": -43.524878,
+   "lon": 172.637059,
+   "kind": "office/company",
+   "name": "Cohesive Construction",
+   "tags": {
+    "name": "Cohesive Construction",
+    "office": "company",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "836",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://www.cohesive-group.co.nz/"
+   }
+  },
+  {
+   "id": "node/13127404591",
+   "lat": -43.534407,
+   "lon": 172.649896,
+   "kind": "shop/car_repair",
+   "name": "Collision Repair and Paint",
+   "tags": {
+    "name": "Collision Repair and Paint",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/9391030128",
+   "lat": -43.527292,
+   "lon": 172.636043,
+   "kind": "amenity/loading_dock",
+   "name": "Colombo Dock",
+   "tags": {
+    "name": "Colombo Dock",
+    "amenity": "loading_dock"
+   }
+  },
+  {
+   "id": "way/1394543546",
+   "lat": -43.523499,
+   "lon": 172.636213,
+   "kind": "tourism/motel",
+   "name": "Colombo In The City Motel",
+   "tags": {
+    "name": "Colombo In The City Motel",
+    "tourism": "motel",
+    "addr:street": "Colombo Street",
+    "addr:housenumber": "863",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "website": "https://colombointhecity.co.nz/"
+   }
+  },
+  {
+   "id": "way/1051767255",
+   "lat": -43.533724,
+   "lon": 172.637804,
+   "kind": "shop/gift",
+   "name": "Colony",
+   "tags": {
+    "name": "Colony",
+    "shop": "gift",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "4/166",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-17:30; Su 10:00-17:00",
+    "website": "https://colonystores.com/"
+   }
+  },
+  {
+   "id": "node/5264993062",
+   "lat": -43.537253,
+   "lon": 172.631009,
+   "kind": "office/lawyer",
+   "name": "Community Law Canterbury",
+   "tags": {
+    "name": "Community Law Canterbury",
+    "office": "lawyer",
+    "addr:street": "Montreal Street",
+    "addr:housenumber": "198",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo,Tu,Th 09:00-19:00; We,Fr 09:00-17:00; Sa 09:00-12:30; Su,PH off",
+    "phone": "+64 3 366 6870",
+    "website": "https://www.canlaw.org.nz"
+   }
+  },
+  {
+   "id": "node/8142033851",
+   "lat": -43.533375,
+   "lon": 172.635073,
+   "kind": "healthcare/alternative",
+   "name": "Connect Chiropractic - Central City",
+   "tags": {
+    "name": "Connect Chiropractic - Central City",
+    "healthcare": "alternative",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "112",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo 10:00-19:00; Tu-Th 07:00-19:00; Fr 07:00-13:00",
+    "website": "https://connectchiro.co.nz/"
+   }
+  },
+  {
+   "id": "way/280412713",
+   "lat": -43.525792,
+   "lon": 172.62908,
+   "kind": "office/diplomatic",
+   "name": "Consular Office of Japan",
+   "tags": {
+    "name": "Consular Office of Japan",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/13792108727",
+   "lat": -43.532214,
+   "lon": 172.639168,
+   "kind": "office/diplomatic",
+   "name": "Consular Office of Japan in New Zealand",
+   "tags": {
+    "name": "Consular Office of Japan in New Zealand",
+    "office": "diplomatic",
+    "addr:street": "Hereford Street",
+    "addr:housenumber": "172",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 366 5680",
+    "website": "https://www.nz.emb-japan.go.jp/itpr_en/consular_office.html"
+   }
+  },
+  {
+   "id": "node/9459301497",
+   "lat": -43.528943,
+   "lon": 172.635715,
+   "kind": "amenity/events_venue",
+   "name": "Conway Foyer",
+   "tags": {
+    "name": "Conway Foyer",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/1025987095",
+   "lat": -43.529048,
+   "lon": 172.635692,
+   "kind": "amenity/events_venue",
+   "name": "Conway Rooms",
+   "tags": {
+    "name": "Conway Rooms",
+    "amenity": "events_venue",
+    "website": "https://tepae.co.nz"
+   }
+  },
+  {
+   "id": "way/101079301",
+   "lat": -43.530695,
+   "lon": 172.629188,
+   "kind": "amenity/restaurant",
+   "name": "Cook 'N' With Gas",
+   "tags": {
+    "name": "Cook 'N' With Gas",
+    "amenity": "restaurant",
+    "addr:street": "Worcester Boulevard",
+    "addr:housenumber": "23",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch"
+   }
+  },
+  {
+   "id": "node/10053093571",
+   "lat": -43.533656,
+   "lon": 172.637332,
+   "kind": "amenity/restaurant",
+   "name": "Cookai",
+   "tags": {
+    "name": "Cookai",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:30-15:00, Mo-Th 17:00-20:00, Fr 17:00-20:30, Sa 11:30-20:30, Su 11:30-20:00",
+    "website": "https://www.cookai.co.nz"
+   }
+  },
+  {
+   "id": "node/3351724145",
+   "lat": -43.535171,
+   "lon": 172.64128,
+   "kind": "tourism/artwork",
+   "name": "Corgis on High",
+   "tags": {
+    "name": "Corgis on High",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/326681823",
+   "lat": -43.536583,
+   "lon": 172.639108,
+   "kind": "amenity/restaurant",
+   "name": "Corianders",
+   "tags": {
+    "name": "Corianders",
+    "amenity": "restaurant",
+    "addr:street": "St Asaph Street",
+    "addr:housenumber": "222",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 5557",
+    "website": "https://www.corianders.co.nz/indian-restaurants-christchurch/st-asaph"
+   }
+  },
+  {
+   "id": "node/5914771552",
+   "lat": -43.525194,
+   "lon": 172.636757,
+   "kind": "shop/hairdresser",
+   "name": "Corkin and Friends",
+   "tags": {
+    "name": "Corkin and Friends",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/9419981767",
+   "lat": -43.537108,
+   "lon": 172.638105,
+   "kind": "shop/hairdresser",
+   "name": "Corkin and Friends",
+   "tags": {
+    "name": "Corkin and Friends",
+    "shop": "hairdresser",
+    "opening_hours": "Mo 09:00-16:00; Tu,Th 09:00-20:00; We,Sa 09:00-17:00; Fr 09:00-18:00",
+    "phone": "+64 3 371 9297",
+    "website": "https://www.corkinandfriends.co.nz"
+   }
+  },
+  {
+   "id": "node/7186906125",
+   "lat": -43.533569,
+   "lon": 172.633809,
+   "kind": "shop/gift",
+   "name": "Cosmic",
+   "tags": {
+    "name": "Cosmic",
+    "shop": "gift",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr-Sa 09:00-20:00; Su 10:00-18:00",
+    "website": "https://www.cosmicnz.co.nz/store-location/central-city-christchurch"
+   }
+  },
+  {
+   "id": "node/13278497654",
+   "lat": -43.538243,
+   "lon": 172.634825,
+   "kind": "shop/clothes",
+   "name": "Cotton On",
+   "tags": {
+    "name": "Cotton On",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5175526121",
+   "lat": -43.533247,
+   "lon": 172.637311,
+   "kind": "shop/clothes",
+   "name": "Country Road",
+   "tags": {
+    "name": "Country Road",
+    "shop": "clothes",
+    "addr:street": "Cashel Street",
+    "addr:housenumber": "154",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su 10:00-17:00",
+    "phone": "+64 3 943 9017",
+    "website": "https://www.countryroad.co.nz/"
+   }
+  },
+  {
+   "id": "node/5265078062",
+   "lat": -43.522868,
+   "lon": 172.629336,
+   "kind": "shop/florist",
+   "name": "Court",
+   "tags": {
+    "name": "Court",
+    "shop": "florist",
+    "addr:street": "Victoria Street",
+    "addr:housenumber": "143",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 10:00-16:00",
+    "phone": "+64 3 379 8255",
+    "website": "https://www.courtflorist.co.nz"
+   }
+  },
+  {
+   "id": "way/1289469778",
+   "lat": -43.529563,
+   "lon": 172.637049,
+   "kind": "amenity/theatre",
+   "name": "Court Theatre",
+   "tags": {
+    "name": "Court Theatre",
+    "amenity": "theatre",
+    "addr:street": "Gloucester Street",
+    "addr:housenumber": "129",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 963 0870",
+    "website": "https://courttheatre.org.nz"
+   }
+  },
+  {
+   "id": "node/5686458362",
+   "lat": -43.530325,
+   "lon": 172.634188,
+   "kind": "shop/clothes",
+   "name": "Crane Brothers",
+   "tags": {
+    "name": "Crane Brothers",
+    "shop": "clothes",
+    "addr:street": "Oxford Terrace",
+    "addr:housenumber": "176",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00",
+    "phone": "+64 3 972 5176",
+    "website": "https://crane-brothers.com/stores/christchurch"
+   }
+  },
+  {
+   "id": "way/327713518",
+   "lat": -43.527683,
+   "lon": 172.630616,
+   "kind": "leisure/park",
+   "name": "Cranmer Square",
+   "tags": {
+    "name": "Cranmer Square",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13291467812",
+   "lat": -43.533542,
+   "lon": 172.637169,
+   "kind": "amenity/fast_food",
+   "name": "Crêpes De La Monde",
+   "tags": {
+    "name": "Crêpes De La Monde",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11957964323",
+   "lat": -43.529737,
+   "lon": 172.639492,
+   "kind": "office/employment_agency",
+   "name": "Crew Technology Recruitment",
+   "tags": {
+    "name": "Crew Technology Recruitment",
+    "office": "employment_agency",
+    "addr:street": "Manchester Street",
+    "addr:housenumber": "265",
+    "addr:postcode": "8011",
+    "addr:city": "Christchurch",
+    "phone": "+64 3 365 1601",
+    "website": "https://www.crewconsulting.co.nz"
+   }
+  },
+  {
+   "id": "node/4763179230",
+   "lat": -43.536527,
+   "lon": 172.638501,
+   "kind": "shop/sports",
+   "name": "Cricket Express",
+   "tags": {
+    "name": "Cricket Express",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/13278347233",
+   "lat": -43.532461,
+   "lon": 172.637486,
+   "kind": "shop/shoes",
+   "name": "Crocs",
+   "tags": {
+    "name": "Crocs",
+    "shop": "shoes",
+    "opening_hours": "Mo-Sa 09:30-17:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "way/329754716",
+   "lat": -43.529008,
+   "lon": 172.637002,
+   "kind": "tourism/hotel",
+   "name": "Crowne Plaza Christchurch",
+   "tags": {
+    "name": "Crowne Plaza Christchurch",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9651666283",
+   "lat": -43.532382,
+   "lon": 172.649742,
+   "kind": "shop/laundry",
+   "name": "Crystal Laundromat",
+   "tags": {
+    "name": "Crystal Laundromat",
+    "shop": "laundry",
+    "opening_hours": "Mo-Su 06:00-21:00",
+    "website": "https://crystal.nz/"
+   }
+  },
+  {
+   "id": "way/888750235",
+   "lat": -43.532795,
+   "lon": 172.642347,
+   "kind": "leisure/park",
+   "name": "CTV Site",
+   "tags": {
+    "name": "CTV Site",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/746253931",
+   "lat": -43.52581,
+   "lon": 172.639134,
+   "kind": "leisure/garden",
+   "name": "Cultivate Christchurch",
+   "tags": {
+    "name": "Cultivate Christchurch",
+    "leisure": "garden",
+    "addr:street": "Peterborough Street",
+    "addr:housenumber": "156",
+    "addr:postcode": "8013",
+    "addr:city": "Christchurch",
+    "website": "https://www.cultivate.org.nz/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2798 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "paris",
+ "point": {
+  "lat": 48.85667,
+  "lon": 2.35222
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T21:43:37.825Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T21:42:36Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/247696096",
+   "lat": 48.864464,
+   "lon": 2.354305,
+   "kind": "amenity/restaurant",
+   "name": "404",
+   "tags": {
+    "name": "404",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Gravilliers",
+    "addr:housenumber": "69",
+    "addr:postcode": "75003",
+    "opening_hours": "Mo-Fr 12:00-14:30,19:30-22:30; Sa-Su 12:00-16:00,19:30-22:30",
+    "phone": "+33 1 42 74 57 81",
+    "website": "https://www.404-resto.com"
+   }
+  },
+  {
+   "id": "node/320801492",
+   "lat": 48.851154,
+   "lon": 2.346122,
+   "kind": "shop/books",
+   "name": "Aapoum Bapoum",
+   "tags": {
+    "name": "Aapoum Bapoum",
+    "shop": "books",
+    "opening_hours": "Mo-Sa 10:30-19:30"
+   }
+  },
+  {
+   "id": "node/677151959",
+   "lat": 48.855925,
+   "lon": 2.346633,
+   "kind": "amenity/social_facility",
+   "name": "Accueil de jour Cité",
+   "tags": {
+    "name": "Accueil de jour Cité",
+    "amenity": "social_facility",
+    "addr:street": "Boulevard du Palais",
+    "addr:housenumber": "1",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "website": "https://www.france-horizon.fr/etablissement/accueil_de_jour_migrants"
+   }
+  },
+  {
+   "id": "node/251474112",
+   "lat": 48.852612,
+   "lon": 2.346711,
+   "kind": "amenity/restaurant",
+   "name": "All'Antico Vinaio",
+   "tags": {
+    "name": "All'Antico Vinaio",
+    "amenity": "restaurant",
+    "website": "https://www.allanticovinaio.com/parigi/"
+   }
+  },
+  {
+   "id": "node/677967779",
+   "lat": 48.860362,
+   "lon": 2.347583,
+   "kind": "amenity/cafe",
+   "name": "Au Cœur Couronné",
+   "tags": {
+    "name": "Au Cœur Couronné",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 11:00-24:00; Fr 00:00-02:00, 11:00-24:00; Sa-Su 00:00-02:00, 10:00-24:00",
+    "contact:phone": "+33 9 74 64 02 37",
+    "contact:website": "https://aucoeurcouronne.com/"
+   }
+  },
+  {
+   "id": "node/677967483",
+   "lat": 48.859928,
+   "lon": 2.347515,
+   "kind": "amenity/bar",
+   "name": "Au Diable Des Lombards",
+   "tags": {
+    "name": "Au Diable Des Lombards",
+    "amenity": "bar",
+    "addr:street": "Rue des Lombards",
+    "addr:housenumber": "64",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 08:00-02:00"
+   }
+  },
+  {
+   "id": "node/415760221",
+   "lat": 48.862198,
+   "lon": 2.348549,
+   "kind": "amenity/restaurant",
+   "name": "Au Père Tranquille",
+   "tags": {
+    "name": "Au Père Tranquille",
+    "amenity": "restaurant",
+    "addr:street": "Rue Pierre Lescot",
+    "addr:housenumber": "16",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "phone": "+33 1 45 08 00 34"
+   }
+  },
+  {
+   "id": "node/251126260",
+   "lat": 48.857435,
+   "lon": 2.357611,
+   "kind": "amenity/restaurant",
+   "name": "Au Petit Fer à Cheval",
+   "tags": {
+    "name": "Au Petit Fer à Cheval",
+    "amenity": "restaurant",
+    "addr:street": "Rue Vieille du Temple",
+    "addr:housenumber": "30",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 09:00-02:00"
+   }
+  },
+  {
+   "id": "node/287611762",
+   "lat": 48.862698,
+   "lon": 2.350834,
+   "kind": "shop/bicycle",
+   "name": "Au Réparateur de Bicyclettes",
+   "tags": {
+    "name": "Au Réparateur de Bicyclettes",
+    "shop": "bicycle",
+    "addr:street": "Boulevard de Sébastopol",
+    "addr:housenumber": "52",
+    "opening_hours": "Mo-Sa 10:00-19:15",
+    "contact:phone": "+33 1 48 04 51 19",
+    "website": "https://www.aureparateurdebicyclettes.fr/"
+   }
+  },
+  {
+   "id": "node/677610918",
+   "lat": 48.854224,
+   "lon": 2.350271,
+   "kind": "amenity/restaurant",
+   "name": "Au Vieux Paris d'Arcole",
+   "tags": {
+    "name": "Au Vieux Paris d'Arcole",
+    "amenity": "restaurant",
+    "opening_hours": "12:00-14:00,18:30-21:30",
+    "phone": "+33 7 68 05 11 37",
+    "website": "https://auvieuxparis.fr/le-restaurant.html"
+   }
+  },
+  {
+   "id": "node/530273791",
+   "lat": 48.855172,
+   "lon": 2.360101,
+   "kind": "shop/bakery",
+   "name": "Aux Désirs de Manon",
+   "tags": {
+    "name": "Aux Désirs de Manon",
+    "shop": "bakery",
+    "addr:street": "Rue Saint-Antoine",
+    "addr:housenumber": "129",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 06:00-20:00",
+    "phone": "+33 142723291"
+   }
+  },
+  {
+   "id": "node/677597945",
+   "lat": 48.853629,
+   "lon": 2.349419,
+   "kind": "amenity/cafe",
+   "name": "Aux Tours de Notre-Dame",
+   "tags": {
+    "name": "Aux Tours de Notre-Dame",
+    "amenity": "cafe",
+    "addr:street": "Rue d'Arcole",
+    "addr:housenumber": "23",
+    "addr:postcode": "75004",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/315769035",
+   "lat": 48.853954,
+   "lon": 2.337061,
+   "kind": "amenity/cafe",
+   "name": "Bar du Marché",
+   "tags": {
+    "name": "Bar du Marché",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-02:00"
+   }
+  },
+  {
+   "id": "node/254005128",
+   "lat": 48.861504,
+   "lon": 2.357562,
+   "kind": "amenity/pub",
+   "name": "Bar nouveau",
+   "tags": {
+    "name": "Bar nouveau",
+    "amenity": "pub",
+    "addr:street": "Rue des Haudriettes",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "node/428059039",
+   "lat": 48.853374,
+   "lon": 2.358943,
+   "kind": "amenity/library",
+   "name": "Bibliothèque Forney",
+   "tags": {
+    "name": "Bibliothèque Forney",
+    "amenity": "library",
+    "opening_hours": "Tu-Fr 11:00-19:00; Sa 12:00-19:00",
+    "phone": "+33 1 42 78 14 60",
+    "website": "http://equipement.paris.fr/bibliotheque-forney-18"
+   }
+  },
+  {
+   "id": "node/599513255",
+   "lat": 48.858462,
+   "lon": 2.355033,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes",
+    "opening_hours": "Mo-Sa 10:30-19:30"
+   }
+  },
+  {
+   "id": "node/433073754",
+   "lat": 48.861706,
+   "lon": 2.344131,
+   "kind": "amenity/restaurant",
+   "name": "Bistrot Du Jardin",
+   "tags": {
+    "name": "Bistrot Du Jardin",
+    "amenity": "restaurant",
+    "shop": "beverages",
+    "addr:street": "Rue Berger",
+    "addr:housenumber": "33",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo 09:00-23:59; Tu-Sa 00:00-01:45, 09:00-23:59; Su 00:00-01:45, 10:00-21:00",
+    "phone": "+33 9 85 12 30 66",
+    "website": "https://bistrot-du-jardin.fr/"
+   }
+  },
+  {
+   "id": "node/327426199",
+   "lat": 48.853022,
+   "lon": 2.343404,
+   "kind": "amenity/bank",
+   "name": "BNP Paribas",
+   "tags": {
+    "name": "BNP Paribas",
+    "amenity": "bank",
+    "addr:postcode": "75006",
+    "addr:city": "Paris",
+    "opening_hours": "Tu-Fr 09:00-13:00,14:00-18:00; Sa 09:00-13:00",
+    "phone": "+33142349384",
+    "website": "https://agences.bnpparibas/?ag=01841"
+   }
+  },
+  {
+   "id": "node/274250572",
+   "lat": 48.857046,
+   "lon": 2.355997,
+   "kind": "amenity/restaurant",
+   "name": "Bocamexa",
+   "tags": {
+    "name": "Bocamexa",
+    "amenity": "restaurant",
+    "opening_hours": "Su-Th 11:30-22:00; Fr-Sa 11:30-23:00",
+    "phone": "+33 1 71 32 83 57",
+    "website": "https://www.bocamexa.com/"
+   }
+  },
+  {
+   "id": "node/667339448",
+   "lat": 48.861873,
+   "lon": 2.351641,
+   "kind": "shop/bakery",
+   "name": "Boulangerie Beaubourg",
+   "tags": {
+    "name": "Boulangerie Beaubourg",
+    "shop": "bakery",
+    "addr:street": "Rue Saint-Martin",
+    "addr:housenumber": "149",
+    "opening_hours": "We-Mo 05:00-24:00"
+   }
+  },
+  {
+   "id": "node/599513345",
+   "lat": 48.858274,
+   "lon": 2.355203,
+   "kind": "amenity/bar",
+   "name": "Cactus",
+   "tags": {
+    "name": "Cactus",
+    "amenity": "bar",
+    "addr:street": "Rue des Archives",
+    "addr:housenumber": "28",
+    "addr:postcode": "75004",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/622303215",
+   "lat": 48.851347,
+   "lon": 2.345946,
+   "kind": "amenity/clock",
+   "name": "Cadran Solaire de Dali",
+   "tags": {
+    "name": "Cadran Solaire de Dali",
+    "amenity": "clock"
+   }
+  },
+  {
+   "id": "node/374235775",
+   "lat": 48.863016,
+   "lon": 2.362578,
+   "kind": "amenity/restaurant",
+   "name": "Café Charlot",
+   "tags": {
+    "name": "Café Charlot",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 09:00-01:00; Su 09:00-24:00",
+    "phone": "+33 1 44 54 03 30",
+    "website": "https://cafecharlotparis.com/"
+   }
+  },
+  {
+   "id": "node/599513533",
+   "lat": 48.858247,
+   "lon": 2.354828,
+   "kind": "amenity/bar",
+   "name": "Café Cox",
+   "tags": {
+    "name": "Café Cox",
+    "amenity": "bar",
+    "addr:street": "Rue des Archives",
+    "addr:housenumber": "15",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 17:00-02:00",
+    "website": "https://cox.fr/"
+   }
+  },
+  {
+   "id": "node/247696090",
+   "lat": 48.858071,
+   "lon": 2.364331,
+   "kind": "amenity/restaurant",
+   "name": "Café des Musées",
+   "tags": {
+    "name": "Café des Musées",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Turenne",
+    "addr:housenumber": "49",
+    "opening_hours": "Mo-Su 12:00-15:00,19:00-23:30",
+    "phone": "+33 1 42 72 96 17"
+   }
+  },
+  {
+   "id": "node/315769033",
+   "lat": 48.853606,
+   "lon": 2.338277,
+   "kind": "amenity/cafe",
+   "name": "Café Lola",
+   "tags": {
+    "name": "Café Lola",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/321932192",
+   "lat": 48.852201,
+   "lon": 2.348372,
+   "kind": "amenity/cafe",
+   "name": "Café Panis",
+   "tags": {
+    "name": "Café Panis",
+    "amenity": "cafe",
+    "addr:street": "Quai de Montebello",
+    "addr:housenumber": "21",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Fr 07:00-01:00; Sa-Su 08:00-01:00",
+    "phone": "+33 1 43 54 19 71",
+    "website": "https://www.cafepanis.com/"
+   }
+  },
+  {
+   "id": "node/677805387",
+   "lat": 48.859733,
+   "lon": 2.346963,
+   "kind": "amenity/cafe",
+   "name": "Café Vigouroux",
+   "tags": {
+    "name": "Café Vigouroux",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-01:00; Sa 08:00-01:00; Su 10:00-22:00",
+    "contact:phone": "+33 1 40 28 42 37"
+   }
+  },
+  {
+   "id": "node/322681096",
+   "lat": 48.854438,
+   "lon": 2.355837,
+   "kind": "amenity/cafe",
+   "name": "Caféothèque de Paris",
+   "tags": {
+    "name": "Caféothèque de Paris",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "addr:street": "Rue de l'Hôtel de Ville",
+    "addr:housenumber": "52",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 09:30-19:00",
+    "phone": "+33 1 53 01 83 84",
+    "website": "https://www.lacafeotheque.com/"
+   }
+  },
+  {
+   "id": "node/599513428",
+   "lat": 48.857609,
+   "lon": 2.354653,
+   "kind": "amenity/restaurant",
+   "name": "Caffé Vito",
+   "tags": {
+    "name": "Caffé Vito",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Archives",
+    "addr:housenumber": "12",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "08:00-02:00",
+    "contact:phone": "+33 1 42 74 08 84",
+    "contact:website": "https://www.caffe-vito.fr/"
+   }
+  },
+  {
+   "id": "node/622502617",
+   "lat": 48.84958,
+   "lon": 2.349092,
+   "kind": "amenity/bank",
+   "name": "Caisse d'Épargne",
+   "tags": {
+    "name": "Caisse d'Épargne",
+    "amenity": "bank",
+    "addr:city": "Paris",
+    "opening_hours": "Tu,We,Fr 09:30-13:15,14:00-17:30; Th 09:30-13:15,15:00-18:30; Sa 09:00-13:00,13:45-16:15",
+    "website": "https://www.agences.caisse-epargne.fr/banque-assurance/paris-maubert-id17515000004"
+   }
+  },
+  {
+   "id": "node/247696092",
+   "lat": 48.857777,
+   "lon": 2.360727,
+   "kind": "amenity/restaurant",
+   "name": "Camille",
+   "tags": {
+    "name": "Camille",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Francs Bourgeois",
+    "addr:housenumber": "24"
+   }
+  },
+  {
+   "id": "node/667338330",
+   "lat": 48.864935,
+   "lon": 2.354363,
+   "kind": "shop/convenience",
+   "name": "Carrefour City",
+   "tags": {
+    "name": "Carrefour City",
+    "shop": "convenience",
+    "addr:street": "Rue de Turbigo",
+    "addr:housenumber": "42",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 09:00-13:00",
+    "website": "https://www.carrefour.fr/magasin/city-paris-turbigo-42"
+   }
+  },
+  {
+   "id": "node/650008284",
+   "lat": 48.853479,
+   "lon": 2.337093,
+   "kind": "shop/supermarket",
+   "name": "Carrefour Market",
+   "tags": {
+    "name": "Carrefour Market",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 08:30-23:00; Su 09:00-13:00,13:15-21:00",
+    "phone": "+33 1 43 25 65 03",
+    "website": "https://www.carrefour.fr/magasin/market-paris-seine"
+   }
+  },
+  {
+   "id": "node/251474117",
+   "lat": 48.847455,
+   "lon": 2.347164,
+   "kind": "amenity/bar",
+   "name": "Ces années là",
+   "tags": {
+    "name": "Ces années là",
+    "amenity": "bar",
+    "addr:street": "Rue Laplace",
+    "addr:housenumber": "18",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "We,Th 20:00-02:00, Fr,Sa 18:00-05:00"
+   }
+  },
+  {
+   "id": "node/529511440",
+   "lat": 48.850397,
+   "lon": 2.342951,
+   "kind": "amenity/bureau_de_change",
+   "name": "Change Master",
+   "tags": {
+    "name": "Change Master",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/251127869",
+   "lat": 48.853487,
+   "lon": 2.361835,
+   "kind": "tourism/hotel",
+   "name": "Charles V",
+   "tags": {
+    "name": "Charles V",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/418089241",
+   "lat": 48.846078,
+   "lon": 2.354289,
+   "kind": "amenity/fast_food",
+   "name": "Chauds les sandwichs",
+   "tags": {
+    "name": "Chauds les sandwichs",
+    "amenity": "fast_food",
+    "addr:street": "Rue des Boulangers",
+    "addr:housenumber": "4",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/247455923",
+   "lat": 48.861524,
+   "lon": 2.344089,
+   "kind": "amenity/restaurant",
+   "name": "Chez Denise",
+   "tags": {
+    "name": "Chez Denise",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-24:00; Mo-Su 00:00-02:00",
+    "contact:phone": "+33 1 42 36 21 82"
+   }
+  },
+  {
+   "id": "node/251047644",
+   "lat": 48.857731,
+   "lon": 2.358636,
+   "kind": "amenity/restaurant",
+   "name": "Chez Marianne",
+   "tags": {
+    "name": "Chez Marianne",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Hospitalières-Saint-Gervais",
+    "addr:housenumber": "2",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "phone": "+33 1 42 72 18 86",
+    "website": "https://www.chezmarianne.fr"
+   }
+  },
+  {
+   "id": "node/251047682",
+   "lat": 48.85559,
+   "lon": 2.362825,
+   "kind": "amenity/restaurant",
+   "name": "Chouette",
+   "tags": {
+    "name": "Chouette",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/676860161",
+   "lat": 48.859059,
+   "lon": 2.347539,
+   "kind": "amenity/atm",
+   "name": "CIC",
+   "tags": {
+    "name": "CIC",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/676860177",
+   "lat": 48.85912,
+   "lon": 2.347521,
+   "kind": "amenity/bank",
+   "name": "CIC",
+   "tags": {
+    "name": "CIC",
+    "amenity": "bank",
+    "addr:city": "Paris",
+    "opening_hours": "Mo,We-Fr 09:00-17:30, Tu 09:30-17:30, Sa 09:00-13:00",
+    "phone": "+33 1 53 35 44 16",
+    "website": "https://www.cic.fr:443/fr/agences/30066/10771/00/000"
+   }
+  },
+  {
+   "id": "node/677580732",
+   "lat": 48.852944,
+   "lon": 2.343625,
+   "kind": "amenity/bank",
+   "name": "CIC",
+   "tags": {
+    "name": "CIC",
+    "amenity": "bank",
+    "addr:street": "Boulevard Saint-Michel",
+    "addr:housenumber": "6",
+    "addr:postcode": "75006",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+33153354421",
+    "website": "https://www.cic.fr/fr/agences/particuliers/30066/10121/00/000"
+   }
+  },
+  {
+   "id": "node/447033506",
+   "lat": 48.850098,
+   "lon": 2.343567,
+   "kind": "shop/books",
+   "name": "Compagnie",
+   "tags": {
+    "name": "Compagnie",
+    "shop": "books",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "phone": "+33 1 43 26 45 36",
+    "website": "https://www.librairie-compagnie.fr/"
+   }
+  },
+  {
+   "id": "node/406676109",
+   "lat": 48.852505,
+   "lon": 2.33754,
+   "kind": "shop/bicycle",
+   "name": "Cycle Centre",
+   "tags": {
+    "name": "Cycle Centre",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Sa 10:00-19:30",
+    "contact:phone": "+33 1 43 29 09 04"
+   }
+  },
+  {
+   "id": "node/408498997",
+   "lat": 48.862077,
+   "lon": 2.339979,
+   "kind": "shop/bicycle",
+   "name": "Cycles Saint-Honoré",
+   "tags": {
+    "name": "Cycles Saint-Honoré",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Fr 10:00-13:00, 14:00-19:00; Sa 14:00-19:00",
+    "contact:phone": "+33 1 42 60 06 19",
+    "contact:website": "http://cyclesainthonore.fr/"
+   }
+  },
+  {
+   "id": "node/677730871",
+   "lat": 48.86014,
+   "lon": 2.345164,
+   "kind": "amenity/restaurant",
+   "name": "Delhicious",
+   "tags": {
+    "name": "Delhicious",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Bourdonnais",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 11:00-22:00",
+    "phone": "+33 6 60 77 85 75"
+   }
+  },
+  {
+   "id": "node/251652822",
+   "lat": 48.855669,
+   "lon": 2.339989,
+   "kind": "amenity/restaurant",
+   "name": "Desi Road",
+   "tags": {
+    "name": "Desi Road",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/251126327",
+   "lat": 48.857721,
+   "lon": 2.357634,
+   "kind": "shop/jewelry",
+   "name": "Dinh Van",
+   "tags": {
+    "name": "Dinh Van",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/622303216",
+   "lat": 48.851303,
+   "lon": 2.345987,
+   "kind": "amenity/restaurant",
+   "name": "El Sol y la Luna",
+   "tags": {
+    "name": "El Sol y la Luna",
+    "amenity": "restaurant",
+    "opening_hours": "We-Mo 11:30-23:00; Tu 17:00-23:00",
+    "phone": "+33 1 43 54 41 56",
+    "website": "https://citineo.fr/elsolylaluna"
+   }
+  },
+  {
+   "id": "node/418464718",
+   "lat": 48.859887,
+   "lon": 2.347631,
+   "kind": "amenity/restaurant",
+   "name": "Flam's",
+   "tags": {
+    "name": "Flam's",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Lombards",
+    "addr:housenumber": "62",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Th 12:00-23:00; Fr-Sa 12:00-23:30; Su 12:00-22:30",
+    "phone": "+33 1 42 21 10 30",
+    "website": "https://flams.fr/index.php/nos-restaurants/flams-chatelet/"
+   }
+  },
+  {
+   "id": "node/482519855",
+   "lat": 48.853569,
+   "lon": 2.34345,
+   "kind": "amenity/restaurant",
+   "name": "Folie Crabe",
+   "tags": {
+    "name": "Folie Crabe",
+    "amenity": "restaurant",
+    "opening_hours": "12:00-23:00",
+    "website": "https://www.foliecrabe.com"
+   }
+  },
+  {
+   "id": "node/270808172",
+   "lat": 48.864224,
+   "lon": 2.346501,
+   "kind": "shop/convenience",
+   "name": "Franprix",
+   "tags": {
+    "name": "Franprix",
+    "shop": "convenience",
+    "addr:street": "Rue Montorgueil",
+    "addr:housenumber": "25",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-20:00",
+    "website": "https://www.franprix.fr/magasins/6324"
+   }
+  },
+  {
+   "id": "node/326370129",
+   "lat": 48.850578,
+   "lon": 2.342502,
+   "kind": "shop/books",
+   "name": "Gibert Joseph",
+   "tags": {
+    "name": "Gibert Joseph",
+    "shop": "books",
+    "opening_hours": "Mo-Sa 10:00-19:30"
+   }
+  },
+  {
+   "id": "node/326370133",
+   "lat": 48.850222,
+   "lon": 2.342325,
+   "kind": "shop/books",
+   "name": "Gibert Joseph",
+   "tags": {
+    "name": "Gibert Joseph",
+    "shop": "books",
+    "opening_hours": "Mo-Sa 10:00-19:30"
+   }
+  },
+  {
+   "id": "node/254009082",
+   "lat": 48.866283,
+   "lon": 2.357369,
+   "kind": "tourism/hotel",
+   "name": "Grand Hôtel des Arts et Métiers",
+   "tags": {
+    "name": "Grand Hôtel des Arts et Métiers",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/254055842",
+   "lat": 48.859609,
+   "lon": 2.353492,
+   "kind": "amenity/restaurant",
+   "name": "GrandCœur",
+   "tags": {
+    "name": "GrandCœur",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/428143587",
+   "lat": 48.86452,
+   "lon": 2.355082,
+   "kind": "amenity/restaurant",
+   "name": "Happy Nouilles",
+   "tags": {
+    "name": "Happy Nouilles",
+    "amenity": "restaurant",
+    "addr:street": "Rue Beaubourg",
+    "addr:housenumber": "95",
+    "opening_hours": "We-Mo 11:30-22:00",
+    "phone": "+33 1 44 59 31 22"
+   }
+  },
+  {
+   "id": "node/667338323",
+   "lat": 48.8646,
+   "lon": 2.35696,
+   "kind": "amenity/restaurant",
+   "name": "Horiz",
+   "tags": {
+    "name": "Horiz",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/676872530",
+   "lat": 48.858291,
+   "lon": 2.346413,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Britannique",
+   "tags": {
+    "name": "Hôtel Britannique",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/251130907",
+   "lat": 48.854426,
+   "lon": 2.365242,
+   "kind": "tourism/hotel",
+   "name": "Hôtel de la Place des Vosges",
+   "tags": {
+    "name": "Hôtel de la Place des Vosges",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/320952626",
+   "lat": 48.849796,
+   "lon": 2.342652,
+   "kind": "tourism/hotel",
+   "name": "Hôtel de Suez",
+   "tags": {
+    "name": "Hôtel de Suez",
+    "tourism": "hotel",
+    "phone": "+33 1 53 10 34 00",
+    "website": "http://www.hoteldesuez.fr"
+   }
+  },
+  {
+   "id": "node/251127867",
+   "lat": 48.85692,
+   "lon": 2.355293,
+   "kind": "tourism/hotel",
+   "name": "Hôtel du Loiret",
+   "tags": {
+    "name": "Hôtel du Loiret",
+    "tourism": "hotel",
+    "phone": "+33 1 48 87 77 00",
+    "website": "https://www.hotelduloiret.fr"
+   }
+  },
+  {
+   "id": "node/247435032",
+   "lat": 48.861182,
+   "lon": 2.343612,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Saint-Honoré",
+   "tags": {
+    "name": "Hôtel Saint-Honoré",
+    "tourism": "hotel",
+    "contact:phone": "+33 1 42 36 20 38",
+    "contact:website": "https://www.hotelsthonore.com"
+   }
+  },
+  {
+   "id": "node/253993053",
+   "lat": 48.864911,
+   "lon": 2.346966,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Victoires Opéra",
+   "tags": {
+    "name": "Hôtel Victoires Opéra",
+    "tourism": "hotel",
+    "addr:street": "Rue Montorgueil",
+    "addr:housenumber": "56",
+    "addr:postcode": "75002",
+    "addr:city": "Paris",
+    "contact:phone": "+33 1 42 36 41 08",
+    "contact:website": "https://hotelvictoiresopera.com/"
+   }
+  },
+  {
+   "id": "node/676860093",
+   "lat": 48.857835,
+   "lon": 2.346712,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Victoria Châtelet",
+   "tags": {
+    "name": "Hôtel Victoria Châtelet",
+    "tourism": "hotel",
+    "addr:street": "Avenue Victoria",
+    "addr:housenumber": "17",
+    "phone": "+33 1 40 26 90 17",
+    "website": "http://www.hotel-victoria-chatelet.com/"
+   }
+  },
+  {
+   "id": "node/678029793",
+   "lat": 48.861084,
+   "lon": 2.344346,
+   "kind": "shop/hairdresser",
+   "name": "Jean Claude Aubry Academy",
+   "tags": {
+    "name": "Jean Claude Aubry Academy",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/599514968",
+   "lat": 48.860247,
+   "lon": 2.353417,
+   "kind": "amenity/swingerclub",
+   "name": "Krash",
+   "tags": {
+    "name": "Krash",
+    "amenity": "swingerclub",
+    "opening_hours": "Mo-Th 15:00-05:00; Fr 15:00-07:00; Sa 14:00-07:00; Su 14:00-05:00; Dec 24-25 off",
+    "website": "http://www.krashbar.com/"
+   }
+  },
+  {
+   "id": "node/582931079",
+   "lat": 48.848783,
+   "lon": 2.348405,
+   "kind": "amenity/restaurant",
+   "name": "L'Annexe",
+   "tags": {
+    "name": "L'Annexe",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Écoles",
+    "addr:housenumber": "22",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-23:00",
+    "phone": "+33 1 43 54 44 57"
+   }
+  },
+  {
+   "id": "node/676116666",
+   "lat": 48.84725,
+   "lon": 2.348092,
+   "kind": "amenity/bar",
+   "name": "L'Écurie",
+   "tags": {
+    "name": "L'Écurie",
+    "amenity": "bar",
+    "addr:street": "Rue de la Montagne Sainte-Geneviève",
+    "addr:housenumber": "58",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "contact:phone": "+33 1 70 22 62 29"
+   }
+  },
+  {
+   "id": "node/374247476",
+   "lat": 48.862879,
+   "lon": 2.361721,
+   "kind": "amenity/restaurant",
+   "name": "L’Estaminet des Enfants Rouges",
+   "tags": {
+    "name": "L’Estaminet des Enfants Rouges",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Bretagne",
+    "addr:housenumber": "39",
+    "addr:postcode": "75003",
+    "addr:city": "Paris",
+    "opening_hours": "Tu-Sa 09:00-20:00; Su 09:00-16:00",
+    "phone": "+33 1 42 72 28 12",
+    "website": "https://lestaminetdesenfantsrouges.com/"
+   }
+  },
+  {
+   "id": "node/251043139",
+   "lat": 48.853388,
+   "lon": 2.362008,
+   "kind": "amenity/restaurant",
+   "name": "L'Excuse",
+   "tags": {
+    "name": "L'Excuse",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/676860237",
+   "lat": 48.859549,
+   "lon": 2.347369,
+   "kind": "amenity/cafe",
+   "name": "L'Excuse",
+   "tags": {
+    "name": "L'Excuse",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 14:00-02:00",
+    "contact:phone": "+33 1 42 61 25 66"
+   }
+  },
+  {
+   "id": "node/677770394",
+   "lat": 48.859551,
+   "lon": 2.346748,
+   "kind": "amenity/atm",
+   "name": "La Banque Postale",
+   "tags": {
+    "name": "La Banque Postale",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/282468472",
+   "lat": 48.865223,
+   "lon": 2.350594,
+   "kind": "amenity/bar",
+   "name": "La Cordonnerie",
+   "tags": {
+    "name": "La Cordonnerie",
+    "amenity": "bar",
+    "addr:street": "Rue Greneta",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Su 08:00-02:00"
+   }
+  },
+  {
+   "id": "node/677610911",
+   "lat": 48.854251,
+   "lon": 2.349869,
+   "kind": "amenity/cafe",
+   "name": "La Dame de Paris",
+   "tags": {
+    "name": "La Dame de Paris",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/457090434",
+   "lat": 48.849497,
+   "lon": 2.342867,
+   "kind": "amenity/cinema",
+   "name": "La Filmothèque du Quartier latin",
+   "tags": {
+    "name": "La Filmothèque du Quartier latin",
+    "amenity": "cinema",
+    "website": "https://www.lafilmotheque.fr/"
+   }
+  },
+  {
+   "id": "node/283347802",
+   "lat": 48.864721,
+   "lon": 2.346913,
+   "kind": "amenity/restaurant",
+   "name": "La Grille Montorgueil",
+   "tags": {
+    "name": "La Grille Montorgueil",
+    "amenity": "restaurant",
+    "addr:street": "Rue Montorgueil",
+    "addr:housenumber": "50",
+    "addr:postcode": "75002",
+    "addr:city": "Paris",
+    "phone": "+33 1 42 33 21 21"
+   }
+  },
+  {
+   "id": "node/251043137",
+   "lat": 48.855759,
+   "lon": 2.35614,
+   "kind": "amenity/restaurant",
+   "name": "La Perla",
+   "tags": {
+    "name": "La Perla",
+    "amenity": "restaurant",
+    "opening_hours": "Su-We 12:00-00:00; Th-Sa 12:00-02:00",
+    "contact:phone": "+33 1 42 77 59 40",
+    "contact:website": "https://www.cafepacifico-laperla.com/"
+   }
+  },
+  {
+   "id": "node/582931082",
+   "lat": 48.84881,
+   "lon": 2.347271,
+   "kind": "amenity/restaurant",
+   "name": "La Petite Périgourdine",
+   "tags": {
+    "name": "La Petite Périgourdine",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Écoles",
+    "addr:housenumber": "39",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+33 1 43 26 33 35",
+    "contact:phone": "+33 1 43 26 33 35"
+   }
+  },
+  {
+   "id": "node/676748293",
+   "lat": 48.85671,
+   "lon": 2.341816,
+   "kind": "tourism/apartment",
+   "name": "La Place Dauphine",
+   "tags": {
+    "name": "La Place Dauphine",
+    "tourism": "apartment",
+    "website": "http://www.laplacedauphine.com"
+   }
+  },
+  {
+   "id": "node/247455924",
+   "lat": 48.858644,
+   "lon": 2.34585,
+   "kind": "amenity/restaurant",
+   "name": "La Robe et le Palais",
+   "tags": {
+    "name": "La Robe et le Palais",
+    "amenity": "restaurant",
+    "phone": "+33 1 45 08 07 41",
+    "website": "https://www.robe-et-palais.com/"
+   }
+  },
+  {
+   "id": "node/676748299",
+   "lat": 48.856872,
+   "lon": 2.342133,
+   "kind": "amenity/restaurant",
+   "name": "La Rose de France",
+   "tags": {
+    "name": "La Rose de France",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/677731059",
+   "lat": 48.860467,
+   "lon": 2.345423,
+   "kind": "amenity/restaurant",
+   "name": "La Tavola Calda",
+   "tags": {
+    "name": "La Tavola Calda",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-14:30,19:00-22:30",
+    "phone": "+33 1 45 08 94 66"
+   }
+  },
+  {
+   "id": "node/251474108",
+   "lat": 48.84983,
+   "lon": 2.354915,
+   "kind": "amenity/restaurant",
+   "name": "La Tour d'Argent",
+   "tags": {
+    "name": "La Tour d'Argent",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Sa 12:00-13:15, 19:00-21:15",
+    "phone": "+33 1 43 54 23 31",
+    "website": "http://www.latourdargent.com"
+   }
+  },
+  {
+   "id": "node/251699774",
+   "lat": 48.851077,
+   "lon": 2.338569,
+   "kind": "amenity/bar",
+   "name": "Le 10",
+   "tags": {
+    "name": "Le 10",
+    "amenity": "bar",
+    "opening_hours": "17:00-01:00, Fr-Sa 17:00-02:00",
+    "contact:phone": "+33 9 82 43 55 77",
+    "website": "https://le10bar.com"
+   }
+  },
+  {
+   "id": "node/677967538",
+   "lat": 48.859845,
+   "lon": 2.347805,
+   "kind": "amenity/nightclub",
+   "name": "Le Baiser Salé",
+   "tags": {
+    "name": "Le Baiser Salé",
+    "amenity": "nightclub",
+    "addr:street": "Rue des Lombards",
+    "addr:housenumber": "58",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/415760035",
+   "lat": 48.861989,
+   "lon": 2.348435,
+   "kind": "amenity/restaurant",
+   "name": "Le Bon Pêcheur",
+   "tags": {
+    "name": "Le Bon Pêcheur",
+    "amenity": "restaurant",
+    "addr:street": "Rue Pierre Lescot",
+    "addr:housenumber": "14",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "phone": "+33 1 42 36 42 05"
+   }
+  },
+  {
+   "id": "node/315769034",
+   "lat": 48.853839,
+   "lon": 2.338474,
+   "kind": "amenity/cafe",
+   "name": "Le Buci",
+   "tags": {
+    "name": "Le Buci",
+    "amenity": "cafe",
+    "addr:postcode": "75006",
+    "addr:city": "Paris",
+    "phone": "+33 1 43 26 67 52",
+    "website": "http://www.le-buci.com/"
+   }
+  },
+  {
+   "id": "node/638345852",
+   "lat": 48.853869,
+   "lon": 2.337636,
+   "kind": "amenity/restaurant",
+   "name": "Le Café de Paris",
+   "tags": {
+    "name": "Le Café de Paris",
+    "amenity": "restaurant",
+    "opening_hours": "08:00-21:00",
+    "phone": "+33 1 46 34 84 11"
+   }
+  },
+  {
+   "id": "node/599513406",
+   "lat": 48.857515,
+   "lon": 2.35446,
+   "kind": "amenity/cafe",
+   "name": "Le Carrefour",
+   "tags": {
+    "name": "Le Carrefour",
+    "amenity": "cafe",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/676748255",
+   "lat": 48.856527,
+   "lon": 2.342035,
+   "kind": "amenity/restaurant",
+   "name": "Le Caveau du Palais",
+   "tags": {
+    "name": "Le Caveau du Palais",
+    "amenity": "restaurant",
+    "addr:street": "Place Dauphine",
+    "addr:housenumber": "19",
+    "addr:postcode": "75001"
+   }
+  },
+  {
+   "id": "node/320952619",
+   "lat": 48.849967,
+   "lon": 2.343146,
+   "kind": "amenity/cinema",
+   "name": "Le Champo",
+   "tags": {
+    "name": "Le Champo",
+    "amenity": "cinema",
+    "contact:phone": "+33 1 43 29 79 04",
+    "contact:website": "http://www.cinema-lechampo.com/"
+   }
+  },
+  {
+   "id": "node/315769031",
+   "lat": 48.851963,
+   "lon": 2.338832,
+   "kind": "amenity/pub",
+   "name": "Le Comptoir du Relais",
+   "tags": {
+    "name": "Le Comptoir du Relais",
+    "amenity": "pub",
+    "opening_hours": "Mo-Su 12:00-23:00"
+   }
+  },
+  {
+   "id": "node/599513446",
+   "lat": 48.857705,
+   "lon": 2.354773,
+   "kind": "amenity/restaurant",
+   "name": "Le Ju",
+   "tags": {
+    "name": "Le Ju",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Archives",
+    "addr:housenumber": "16",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 07:00-02:00",
+    "phone": "+33 1 42 78 11 47",
+    "website": "https://leju.business.site/"
+   }
+  },
+  {
+   "id": "node/251126259",
+   "lat": 48.85738,
+   "lon": 2.356296,
+   "kind": "amenity/bar",
+   "name": "Le Lizard",
+   "tags": {
+    "name": "Le Lizard",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 17:09-02:00",
+    "contact:phone": "+33 9 74 64 18 00"
+   }
+  },
+  {
+   "id": "node/251043135",
+   "lat": 48.856234,
+   "lon": 2.361046,
+   "kind": "amenity/cafe",
+   "name": "Le Loir dans la Théière",
+   "tags": {
+    "name": "Le Loir dans la Théière",
+    "amenity": "cafe",
+    "addr:street": "Rue des Rosiers",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Su 09:00-19:30",
+    "phone": "+33 1 42 72 90 61",
+    "website": "http://leloirdanslatheiere.com/",
+    "contact:website": "http://leloirdanslatheiere.com/"
+   }
+  },
+  {
+   "id": "node/251125928",
+   "lat": 48.853299,
+   "lon": 2.354095,
+   "kind": "amenity/restaurant",
+   "name": "Le Lutétia Île Saint-Louis",
+   "tags": {
+    "name": "Le Lutétia Île Saint-Louis",
+    "amenity": "restaurant",
+    "addr:street": "Quai de Bourbon",
+    "addr:housenumber": "33",
+    "addr:postcode": "75004",
+    "opening_hours": "Mo-Su 07:30-23:00",
+    "contact:phone": "+33 1 40 51 80 30"
+   }
+  },
+  {
+   "id": "node/667338331",
+   "lat": 48.865109,
+   "lon": 2.353985,
+   "kind": "amenity/restaurant",
+   "name": "Le Marais Restaurant Paris",
+   "tags": {
+    "name": "Le Marais Restaurant Paris",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Turbigo",
+    "addr:housenumber": "47",
+    "opening_hours": "Mo-Sa 09:00-23:59; Su 00:00-01:00, 09:00-23:59",
+    "contact:phone": "+33 9 87 36 09 13",
+    "website": "https://www.privateaser.com/lieu/44897-le-marais-restaurant"
+   }
+  },
+  {
+   "id": "node/676116669",
+   "lat": 48.847081,
+   "lon": 2.348656,
+   "kind": "amenity/pub",
+   "name": "Le Melocoton",
+   "tags": {
+    "name": "Le Melocoton",
+    "amenity": "pub",
+    "addr:street": "Rue Descartes",
+    "addr:housenumber": "10",
+    "addr:postcode": "75005",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/262934233",
+   "lat": 48.849205,
+   "lon": 2.355665,
+   "kind": "amenity/cafe",
+   "name": "Le Nouvel Institut",
+   "tags": {
+    "name": "Le Nouvel Institut",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-02:00",
+    "contact:phone": "+33 9 67 51 77 09",
+    "contact:website": "http://lenouvelinstitut.fr/"
+   }
+  },
+  {
+   "id": "node/599513479",
+   "lat": 48.857854,
+   "lon": 2.354905,
+   "kind": "amenity/cafe",
+   "name": "Le Pain Quotidien",
+   "tags": {
+    "name": "Le Pain Quotidien",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/662753459",
+   "lat": 48.859061,
+   "lon": 2.34982,
+   "kind": "amenity/restaurant",
+   "name": "Le Pavé",
+   "tags": {
+    "name": "Le Pavé",
+    "amenity": "restaurant",
+    "phone": "+33 1 44 54 07 20",
+    "website": "https://www.lepave.fr"
+   }
+  },
+  {
+   "id": "node/247696089",
+   "lat": 48.857289,
+   "lon": 2.36605,
+   "kind": "amenity/restaurant",
+   "name": "Le Petit Marché",
+   "tags": {
+    "name": "Le Petit Marché",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Béarn",
+    "addr:housenumber": "9",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/676116667",
+   "lat": 48.847304,
+   "lon": 2.347706,
+   "kind": "amenity/bar",
+   "name": "Le Piano Vache",
+   "tags": {
+    "name": "Le Piano Vache",
+    "amenity": "bar",
+    "addr:street": "Rue Laplace",
+    "addr:housenumber": "8",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 17:00-02:00",
+    "phone": "+33 1 46 33 75 03",
+    "website": "https://lepianovache.com/"
+   }
+  },
+  {
+   "id": "node/321009710",
+   "lat": 48.856691,
+   "lon": 2.357016,
+   "kind": "amenity/cafe",
+   "name": "Le Pick Clops",
+   "tags": {
+    "name": "Le Pick Clops",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-02:00"
+   }
+  },
+  {
+   "id": "node/667338304",
+   "lat": 48.864803,
+   "lon": 2.355226,
+   "kind": "amenity/cafe",
+   "name": "Le Puy des Arts",
+   "tags": {
+    "name": "Le Puy des Arts",
+    "amenity": "cafe",
+    "addr:street": "Rue Beaubourg",
+    "addr:housenumber": "103"
+   }
+  },
+  {
+   "id": "node/599514799",
+   "lat": 48.858864,
+   "lon": 2.353473,
+   "kind": "amenity/bar",
+   "name": "Le Raidd",
+   "tags": {
+    "name": "Le Raidd",
+    "amenity": "bar",
+    "addr:street": "Rue du Temple",
+    "addr:housenumber": "23",
+    "addr:postcode": "75004",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/320952623",
+   "lat": 48.849745,
+   "lon": 2.342803,
+   "kind": "amenity/bar",
+   "name": "Le Reflet",
+   "tags": {
+    "name": "Le Reflet",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/676860092",
+   "lat": 48.857797,
+   "lon": 2.346866,
+   "kind": "amenity/cafe",
+   "name": "Le Zimmer",
+   "tags": {
+    "name": "Le Zimmer",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/327419531",
+   "lat": 48.861692,
+   "lon": 2.352097,
+   "kind": "shop/doityourself",
+   "name": "Leroy Merlin",
+   "tags": {
+    "name": "Leroy Merlin",
+    "shop": "doityourself",
+    "opening_hours": "Mo-Sa 07:00-20:00; Su 10:30-19:30",
+    "phone": "+33 1 44 54 66 66",
+    "website": "https://www.leroymerlin.fr/magasins/paris-beaubourg.html"
+   }
+  },
+  {
+   "id": "node/247696091",
+   "lat": 48.865451,
+   "lon": 2.355324,
+   "kind": "amenity/cafe",
+   "name": "Les Arts et Métiers",
+   "tags": {
+    "name": "Les Arts et Métiers",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-02:00",
+    "contact:phone": "+33 1 48 87 83 25"
+   }
+  },
+  {
+   "id": "node/432147330",
+   "lat": 48.864494,
+   "lon": 2.350901,
+   "kind": "amenity/bar",
+   "name": "Les Cariatides",
+   "tags": {
+    "name": "Les Cariatides",
+    "amenity": "bar",
+    "addr:street": "Rue de Palestro",
+    "addr:housenumber": "3",
+    "addr:postcode": "75002",
+    "addr:city": "Paris",
+    "opening_hours": "Mo,Su off; Tu-We 18:00-05:00; Th-Sa 18:00-06:00",
+    "contact:phone": "+33 1 42 36 19 72",
+    "website": "https://les-cariatides.fr"
+   }
+  },
+  {
+   "id": "node/677090325",
+   "lat": 48.855163,
+   "lon": 2.346035,
+   "kind": "amenity/cafe",
+   "name": "Les Deux Palais",
+   "tags": {
+    "name": "Les Deux Palais",
+    "amenity": "cafe",
+    "addr:street": "Boulevard du Palais",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/247696094",
+   "lat": 48.86303,
+   "lon": 2.361253,
+   "kind": "amenity/restaurant",
+   "name": "Les Enfants Rouges",
+   "tags": {
+    "name": "Les Enfants Rouges",
+    "amenity": "restaurant",
+    "phone": "+33 1 48 87 80 61"
+   }
+  },
+  {
+   "id": "node/599513369",
+   "lat": 48.857781,
+   "lon": 2.354861,
+   "kind": "amenity/cafe",
+   "name": "Les Marronniers",
+   "tags": {
+    "name": "Les Marronniers",
+    "amenity": "cafe",
+    "addr:street": "Rue des Archives",
+    "addr:housenumber": "18",
+    "opening_hours": "Mo-Su 09:00-02:00",
+    "phone": "+33 1 40 27 87 72",
+    "contact:website": "https://cartes.opossum.pro/marronniers/"
+   }
+  },
+  {
+   "id": "node/390266577",
+   "lat": 48.847459,
+   "lon": 2.348342,
+   "kind": "amenity/restaurant",
+   "name": "Les Pipos",
+   "tags": {
+    "name": "Les Pipos",
+    "amenity": "restaurant",
+    "addr:street": "Rue de l'École Polytechnique",
+    "addr:housenumber": "2",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 09:00-01:00"
+   }
+  },
+  {
+   "id": "node/218119662",
+   "lat": 48.8563,
+   "lon": 2.353525,
+   "kind": "amenity/parking_entrance",
+   "name": "Lobau Rivoli",
+   "tags": {
+    "name": "Lobau Rivoli",
+    "amenity": "parking_entrance",
+    "website": "https://fr.parkindigo.com/parking/lobau-rivoli-75040600"
+   }
+  },
+  {
+   "id": "node/557420805",
+   "lat": 48.856608,
+   "lon": 2.353335,
+   "kind": "amenity/parking_entrance",
+   "name": "Lobau Rivoli",
+   "tags": {
+    "name": "Lobau Rivoli",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/599514506",
+   "lat": 48.858656,
+   "lon": 2.353607,
+   "kind": "amenity/cinema",
+   "name": "Luminor Hôtel de ville",
+   "tags": {
+    "name": "Luminor Hôtel de ville",
+    "amenity": "cinema",
+    "addr:street": "Rue du Temple",
+    "addr:housenumber": "20",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "website": "https://www.luminor-hoteldeville.com"
+   }
+  },
+  {
+   "id": "node/243461578",
+   "lat": 48.855333,
+   "lon": 2.346437,
+   "kind": "amenity/parking_entrance",
+   "name": "Lutèce",
+   "tags": {
+    "name": "Lutèce",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/676748378",
+   "lat": 48.856915,
+   "lon": 2.341819,
+   "kind": "amenity/restaurant",
+   "name": "Ma Salle à Manger",
+   "tags": {
+    "name": "Ma Salle à Manger",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+33 1 43 29 52 34",
+    "website": "https://masalleamanger.fr"
+   }
+  },
+  {
+   "id": "node/677967928",
+   "lat": 48.860847,
+   "lon": 2.348803,
+   "kind": "amenity/restaurant",
+   "name": "Madame Claude",
+   "tags": {
+    "name": "Madame Claude",
+    "amenity": "restaurant",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/622303213",
+   "lat": 48.850505,
+   "lon": 2.344829,
+   "kind": "amenity/restaurant",
+   "name": "Maison Cluny",
+   "tags": {
+    "name": "Maison Cluny",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Cluny",
+    "addr:housenumber": "3",
+    "opening_hours": "Tu-Sa 12:00-14:00,19:00-22:00",
+    "phone": "+33 1 56 81 82 53",
+    "website": "https://www.maison-cluny.fr"
+   }
+  },
+  {
+   "id": "node/678029791",
+   "lat": 48.861067,
+   "lon": 2.344458,
+   "kind": "shop/newsagent",
+   "name": "Maison de la Presse",
+   "tags": {
+    "name": "Maison de la Presse",
+    "shop": "newsagent",
+    "opening_hours": "Mo-Sa 08:00-19:00"
+   }
+  },
+  {
+   "id": "node/254033221",
+   "lat": 48.854799,
+   "lon": 2.366136,
+   "kind": "tourism/museum",
+   "name": "Maison de Victor Hugo",
+   "tags": {
+    "name": "Maison de Victor Hugo",
+    "tourism": "museum",
+    "addr:street": "Place des Vosges",
+    "addr:housenumber": "6",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "phone": "+33 1 42 72 10 16",
+    "website": "https://www.maisonsvictorhugo.paris.fr/paris"
+   }
+  },
+  {
+   "id": "node/323911913",
+   "lat": 48.85512,
+   "lon": 2.358956,
+   "kind": "amenity/arts_centre",
+   "name": "Maison européenne de la Photographie",
+   "tags": {
+    "name": "Maison européenne de la Photographie",
+    "amenity": "arts_centre",
+    "tourism": "museum",
+    "addr:street": "Rue de Fourcy",
+    "addr:housenumber": "5-7",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "opening_hours": "We-Su 11:00-20:00",
+    "phone": "+33 1 44 78 75 00",
+    "website": "https://www.mep-fr.org/"
+   }
+  },
+  {
+   "id": "node/315762677",
+   "lat": 48.853648,
+   "lon": 2.338058,
+   "kind": "amenity/cafe",
+   "name": "Maison Sauvage",
+   "tags": {
+    "name": "Maison Sauvage",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-02:00"
+   }
+  },
+  {
+   "id": "node/286696657",
+   "lat": 48.865788,
+   "lon": 2.3453,
+   "kind": "amenity/restaurant",
+   "name": "Mama Nissa",
+   "tags": {
+    "name": "Mama Nissa",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-22:30; Mo-We 16:00-18:00 closed",
+    "contact:phone": "+33 1 42 36 52 15",
+    "contact:website": "https://www.mamanissa.fr/"
+   }
+  },
+  {
+   "id": "node/251043133",
+   "lat": 48.860997,
+   "lon": 2.354435,
+   "kind": "amenity/restaurant",
+   "name": "Manteigaria - Fábrica de Pastéis de Nata Rambuteau",
+   "tags": {
+    "name": "Manteigaria - Fábrica de Pastéis de Nata Rambuteau",
+    "amenity": "restaurant",
+    "shop": "pastry",
+    "addr:street": "Rue Rambuteau",
+    "addr:housenumber": "24",
+    "addr:postcode": "75003",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+33183897631",
+    "website": "https://manteigaria.com/fr/"
+   }
+  },
+  {
+   "id": "node/251056295",
+   "lat": 48.85772,
+   "lon": 2.356568,
+   "kind": "amenity/cafe",
+   "name": "Mariage Frères",
+   "tags": {
+    "name": "Mariage Frères",
+    "amenity": "cafe",
+    "shop": "tea",
+    "addr:postcode": "75004"
+   }
+  },
+  {
+   "id": "node/241872747",
+   "lat": 48.849461,
+   "lon": 2.35132,
+   "kind": "amenity/parking_entrance",
+   "name": "Maubert Collège des Bernardins",
+   "tags": {
+    "name": "Maubert Collège des Bernardins",
+    "amenity": "parking_entrance",
+    "contact:phone": "+33 1 43 26 97 01",
+    "contact:website": "https://www.saemes.fr/fr"
+   }
+  },
+  {
+   "id": "node/320800037",
+   "lat": 48.857933,
+   "lon": 2.351487,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Rue du Renard",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Tu 09:00-01:00; We 09:00-02:00; Th-Sa 09:00-06:00; Su 09:00-01:00",
+    "phone": "+33 1 40 27 04 21",
+    "website": "https://www.mcdonalds.fr/restaurants/mcdonalds-paris-hotel-de-ville/103"
+   }
+  },
+  {
+   "id": "node/677731329",
+   "lat": 48.859345,
+   "lon": 2.346111,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Tu 08:00-01:00; We-Sa 08:00-02:00; Su 08:00-01:00; PH 07:30-01:00",
+    "website": "https://www.mcdonalds.fr/restaurants/mcdonalds-paris-rivoli/32"
+   }
+  },
+  {
+   "id": "node/677967806",
+   "lat": 48.861012,
+   "lon": 2.348219,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Tu 09:00-01:00; We 09:00-02:00; Th 09:00-03:00; Fr-Sa 09:00-04:00; Su 09:00-02:00",
+    "website": "https://www.mcdonalds.fr/restaurants/mcdonalds-paris-berger/40"
+   }
+  },
+  {
+   "id": "node/320799890",
+   "lat": 48.85748,
+   "lon": 2.352342,
+   "kind": "shop/collector",
+   "name": "Miniso",
+   "tags": {
+    "name": "Miniso",
+    "shop": "collector",
+    "addr:street": "Rue de Rivoli",
+    "addr:housenumber": "66",
+    "addr:postcode": "75004",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/428065606",
+   "lat": 48.861574,
+   "lon": 2.352414,
+   "kind": "amenity/cinema",
+   "name": "MK2 Beaubourg",
+   "tags": {
+    "name": "MK2 Beaubourg",
+    "amenity": "cinema",
+    "addr:street": "Rue Rambuteau",
+    "addr:housenumber": "50",
+    "addr:postcode": "75003",
+    "addr:city": "Paris",
+    "website": "https://www.mk2.com/salle/mk2-beaubourg"
+   }
+  },
+  {
+   "id": "node/322020025",
+   "lat": 48.852416,
+   "lon": 2.338265,
+   "kind": "amenity/cinema",
+   "name": "MK2 Odéon (côté Saint-Germain)",
+   "tags": {
+    "name": "MK2 Odéon (côté Saint-Germain)",
+    "amenity": "cinema",
+    "website": "https://www.mk2.com/salles/mk2-odeon-0"
+   }
+  },
+  {
+   "id": "node/647811682",
+   "lat": 48.857878,
+   "lon": 2.353451,
+   "kind": "shop/bicycle",
+   "name": "Mobicity",
+   "tags": {
+    "name": "Mobicity",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/283347984",
+   "lat": 48.8656,
+   "lon": 2.351936,
+   "kind": "shop/supermarket",
+   "name": "Monoprix",
+   "tags": {
+    "name": "Monoprix",
+    "shop": "supermarket",
+    "addr:street": "Boulevard de Sébastopol",
+    "addr:housenumber": "95",
+    "addr:postcode": "75002",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 08:00-21:45; Su 09:00-19:45",
+    "contact:phone": "+33 1 42 33 36 15",
+    "contact:website": "https://www.monoprix.fr/763.html"
+   }
+  },
+  {
+   "id": "node/247618453",
+   "lat": 48.866098,
+   "lon": 2.355414,
+   "kind": "tourism/museum",
+   "name": "Musée des Arts et Métiers",
+   "tags": {
+    "name": "Musée des Arts et Métiers",
+    "tourism": "museum",
+    "addr:street": "Rue Réaumur",
+    "addr:housenumber": "60",
+    "addr:postcode": "75003",
+    "opening_hours": "Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa-Su 10:00-18:00",
+    "phone": "+33 1 53 01 82 20",
+    "website": "https://www.arts-et-metiers.net"
+   }
+  },
+  {
+   "id": "node/428144809",
+   "lat": 48.864625,
+   "lon": 2.355528,
+   "kind": "shop/supermarket",
+   "name": "Naturalia",
+   "tags": {
+    "name": "Naturalia",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 09:00-20:45; Su 09:00-19:30",
+    "phone": "+33 1 42 74 40 03",
+    "website": "https://magasins.naturalia.fr/naturalia/fr/store/france/ile-de-france/paris/paris/beaubourg/3802"
+   }
+  },
+  {
+   "id": "node/21662099",
+   "lat": 48.851834,
+   "lon": 2.350056,
+   "kind": "amenity/ferry_terminal",
+   "name": "Notre-Dame",
+   "tags": {
+    "name": "Notre-Dame",
+    "amenity": "ferry_terminal",
+    "website": "https://www.batobus.com/fr/station/notre-dame"
+   }
+  },
+  {
+   "id": "node/250861679",
+   "lat": 48.864878,
+   "lon": 2.347521,
+   "kind": "amenity/restaurant",
+   "name": "O' Scià",
+   "tags": {
+    "name": "O' Scià",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-14:30, 19:15-23:15; Su 19:30-22:30",
+    "phone": "+331 75 77 23 18",
+    "website": "https://www.pizzeriaoscia.fr/"
+   }
+  },
+  {
+   "id": "node/315784631",
+   "lat": 48.852629,
+   "lon": 2.338534,
+   "kind": "amenity/taxi",
+   "name": "Odéon",
+   "tags": {
+    "name": "Odéon",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/307372951",
+   "lat": 48.861105,
+   "lon": 2.341366,
+   "kind": "amenity/fuel",
+   "name": "Oil France",
+   "tags": {
+    "name": "Oil France",
+    "amenity": "fuel",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/678029693",
+   "lat": 48.861116,
+   "lon": 2.344134,
+   "kind": "shop/bakery",
+   "name": "Pain-o-Rama",
+   "tags": {
+    "name": "Pain-o-Rama",
+    "shop": "bakery",
+    "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/260017954",
+   "lat": 48.86166,
+   "lon": 2.353466,
+   "kind": "amenity/parking",
+   "name": "Parc Beaubourg",
+   "tags": {
+    "name": "Parc Beaubourg",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/677770389",
+   "lat": 48.859481,
+   "lon": 2.346711,
+   "kind": "amenity/post_office",
+   "name": "Paris Châtelet",
+   "tags": {
+    "name": "Paris Châtelet",
+    "amenity": "post_office",
+    "addr:postcode": "75001",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-12:30; PH off",
+    "phone": "3631",
+    "website": "https://localiser.laposte.fr/paris/paris/1er-arrondissement/paris-chatelet-757170"
+   }
+  },
+  {
+   "id": "node/248170531",
+   "lat": 48.852312,
+   "lon": 2.340698,
+   "kind": "amenity/post_office",
+   "name": "Paris Odéon / Beaux-Arts",
+   "tags": {
+    "name": "Paris Odéon / Beaux-Arts",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00; PH off",
+    "website": "https://localiser.laposte.fr/paris/paris/6eme-arrondissement/paris-odeon-756250"
+   }
+  },
+  {
+   "id": "node/218117881",
+   "lat": 48.856948,
+   "lon": 2.349714,
+   "kind": "amenity/parking",
+   "name": "Parking Hôtel de Ville",
+   "tags": {
+    "name": "Parking Hôtel de Ville",
+    "amenity": "parking",
+    "addr:street": "Quai de Gesvres",
+    "addr:housenumber": "6",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "phone": "+33 1 42 71 51 96",
+    "website": "https://www.saemes.fr/fr"
+   }
+  },
+  {
+   "id": "node/627095054",
+   "lat": 48.858531,
+   "lon": 2.34972,
+   "kind": "amenity/parking_entrance",
+   "name": "Parking Rivoli-Sébastopol",
+   "tags": {
+    "name": "Parking Rivoli-Sébastopol",
+    "amenity": "parking_entrance",
+    "addr:street": "Rue Pernelle",
+    "addr:housenumber": "5",
+    "addr:postcode": "75004",
+    "addr:city": "Paris",
+    "phone": "+33 1 42 72 29 93",
+    "website": "https://www.saemes.fr/fr"
+   }
+  },
+  {
+   "id": "node/602634501",
+   "lat": 48.863184,
+   "lon": 2.339906,
+   "kind": "amenity/parking_entrance",
+   "name": "Petits Champs",
+   "tags": {
+    "name": "Petits Champs",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/603506439",
+   "lat": 48.857648,
+   "lon": 2.354185,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie de la Mairie",
+   "tags": {
+    "name": "Pharmacie de la Mairie",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/291935940",
+   "lat": 48.862195,
+   "lon": 2.341661,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du Louvre",
+   "tags": {
+    "name": "Pharmacie du Louvre",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/291935494",
+   "lat": 48.862235,
+   "lon": 2.339591,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du Palais Royal",
+   "tags": {
+    "name": "Pharmacie du Palais Royal",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/603506496",
+   "lat": 48.859106,
+   "lon": 2.353896,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du Village",
+   "tags": {
+    "name": "Pharmacie du Village",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 08:30-20:30; Su,PH 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/283352094",
+   "lat": 48.862684,
+   "lon": 2.344014,
+   "kind": "leisure/sports_centre",
+   "name": "Piscine Suzanne Berlioux",
+   "tags": {
+    "name": "Piscine Suzanne Berlioux",
+    "leisure": "sports_centre",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "contact:phone": "+33 1 42 36 98 44",
+    "website": "https://www.paris.fr/lieux/piscine-suzanne-berlioux-les-halles-2916"
+   }
+  },
+  {
+   "id": "node/251043140",
+   "lat": 48.857608,
+   "lon": 2.356259,
+   "kind": "amenity/restaurant",
+   "name": "Pizzou",
+   "tags": {
+    "name": "Pizzou",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 12:00-14:15, 19:00-22:30; Fr 12:00-14:15, 19:00-23:00; Sa 12:00-23:00; Su 12:00-22:30; PH closed",
+    "phone": "+33 9 83 56 47 93",
+    "contact:website": "https://pizzou.fr/pizzerias/marais/"
+   }
+  },
+  {
+   "id": "node/191031796",
+   "lat": 48.853401,
+   "lon": 2.348788,
+   "kind": "tourism/attraction",
+   "name": "Point zéro des Routes de France",
+   "tags": {
+    "name": "Point zéro des Routes de France",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/676727512",
+   "lat": 48.855373,
+   "lon": 2.343513,
+   "kind": "amenity/police",
+   "name": "Police judiciaire - Brigade criminelle - Brigade des stupéfiants",
+   "tags": {
+    "name": "Police judiciaire - Brigade criminelle - Brigade des stupéfiants",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/251671404",
+   "lat": 48.849818,
+   "lon": 2.340134,
+   "kind": "amenity/restaurant",
+   "name": "Polidor",
+   "tags": {
+    "name": "Polidor",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-22:30",
+    "phone": "+33 1 43 26 95 34",
+    "website": "https://www.polidor.com/"
+   }
+  },
+  {
+   "id": "node/428145874",
+   "lat": 48.861333,
+   "lon": 2.353819,
+   "kind": "amenity/restaurant",
+   "name": "Poupée",
+   "tags": {
+    "name": "Poupée",
+    "amenity": "restaurant",
+    "contact:phone": "+33 9 74 73 57 68"
+   }
+  },
+  {
+   "id": "node/677981959",
+   "lat": 48.860202,
+   "lon": 2.348866,
+   "kind": "amenity/fast_food",
+   "name": "Quick",
+   "tags": {
+    "name": "Quick",
+    "amenity": "fast_food",
+    "opening_hours": "10:00-02:00",
+    "website": "https://www.quick.fr/restaurants/paris-sebastopol"
+   }
+  },
+  {
+   "id": "node/320952621",
+   "lat": 48.849751,
+   "lon": 2.343025,
+   "kind": "amenity/cinema",
+   "name": "Reflet Médicis",
+   "tags": {
+    "name": "Reflet Médicis",
+    "amenity": "cinema",
+    "addr:street": "Rue Champollion",
+    "addr:housenumber": "3",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "contact:phone": "+33 1 47 23 00 15",
+    "website": "https://dulaccinemas.com/cinema/reflet-medicis/2950"
+   }
+  },
+  {
+   "id": "node/326372977",
+   "lat": 48.852191,
+   "lon": 2.347287,
+   "kind": "tourism/attraction",
+   "name": "Robinier du square René Viviani",
+   "tags": {
+    "name": "Robinier du square René Viviani",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/667338307",
+   "lat": 48.864934,
+   "lon": 2.355293,
+   "kind": "amenity/bar",
+   "name": "Royal Beaubourg",
+   "tags": {
+    "name": "Royal Beaubourg",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 00:00-23:59",
+    "contact:phone": "+33 1 57 40 88 49"
+   }
+  },
+  {
+   "id": "node/676821344",
+   "lat": 48.859363,
+   "lon": 2.345157,
+   "kind": "tourism/hotel",
+   "name": "Rue Bertin Poirée",
+   "tags": {
+    "name": "Rue Bertin Poirée",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/436617783",
+   "lat": 48.858088,
+   "lon": 2.350283,
+   "kind": "amenity/bicycle_rental",
+   "name": "Saint-Bon - Rivoli",
+   "tags": {
+    "name": "Saint-Bon - Rivoli",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/243573513",
+   "lat": 48.852865,
+   "lon": 2.343545,
+   "kind": "amenity/parking",
+   "name": "Saint-Michel",
+   "tags": {
+    "name": "Saint-Michel",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/677967628",
+   "lat": 48.8599,
+   "lon": 2.348219,
+   "kind": "amenity/fast_food",
+   "name": "Sama Beyrouth",
+   "tags": {
+    "name": "Sama Beyrouth",
+    "amenity": "fast_food",
+    "addr:street": "Rue Saint-Denis",
+    "addr:housenumber": "26",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 11:00-02:00",
+    "phone": "+33951874901"
+   }
+  },
+  {
+   "id": "node/482519852",
+   "lat": 48.853383,
+   "lon": 2.34459,
+   "kind": "shop/cosmetics",
+   "name": "Sephora",
+   "tags": {
+    "name": "Sephora",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/677018191",
+   "lat": 48.8599,
+   "lon": 2.343571,
+   "kind": "shop/cosmetics",
+   "name": "Sephora",
+   "tags": {
+    "name": "Sephora",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-19:00",
+    "phone": "+331 40 13 16 50",
+    "website": "https://www.sephora.fr/information-magasin/?storeID=S5231"
+   }
+  },
+  {
+   "id": "node/658959185",
+   "lat": 48.857506,
+   "lon": 2.352642,
+   "kind": "amenity/atm",
+   "name": "SG",
+   "tags": {
+    "name": "SG",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/251373380",
+   "lat": 48.852575,
+   "lon": 2.347112,
+   "kind": "shop/books",
+   "name": "Shakespeare and Company",
+   "tags": {
+    "name": "Shakespeare and Company",
+    "shop": "books",
+    "addr:street": "Rue de la Bûcherie",
+    "addr:housenumber": "37",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 12:00-19:00",
+    "phone": "+33 1 43 25 40 93",
+    "website": "https://www.shakespeareandcompany.com/"
+   }
+  },
+  {
+   "id": "node/482519854",
+   "lat": 48.853178,
+   "lon": 2.344435,
+   "kind": "amenity/restaurant",
+   "name": "Signorvino",
+   "tags": {
+    "name": "Signorvino",
+    "amenity": "restaurant",
+    "addr:street": "Boulevard Saint-Michel"
+   }
+  },
+  {
+   "id": "node/320952617",
+   "lat": 48.85009,
+   "lon": 2.342849,
+   "kind": "amenity/bank",
+   "name": "Société Générale",
+   "tags": {
+    "name": "Société Générale",
+    "amenity": "bank",
+    "opening_hours": "Th 10:00-12:30,14:00-17:45; Mo-We,Fr 09:00-10:30,14:00-17:45",
+    "phone": "+33 1 40 51 96 50",
+    "website": "https://agences.sg.fr/banque-assurance/particulier/agence-paris-sorbonne-id3000303080"
+   }
+  },
+  {
+   "id": "node/251126442",
+   "lat": 48.856392,
+   "lon": 2.357352,
+   "kind": "amenity/pub",
+   "name": "Stolly's",
+   "tags": {
+    "name": "Stolly's",
+    "amenity": "pub",
+    "addr:street": "Rue Cloche Perce",
+    "addr:housenumber": "16",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Fr 16:30-01:30; Sa-Su 14:30-01:30"
+   }
+  },
+  {
+   "id": "node/554267918",
+   "lat": 48.851634,
+   "lon": 2.347107,
+   "kind": "amenity/cinema",
+   "name": "Studio Galande",
+   "tags": {
+    "name": "Studio Galande",
+    "amenity": "cinema",
+    "addr:street": "Rue Galande",
+    "addr:housenumber": "42",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "contact:phone": "+33 1 43 54 72 71",
+    "website": "http://www.studiogalande.fr/"
+   }
+  },
+  {
+   "id": "node/667338336",
+   "lat": 48.864559,
+   "lon": 2.357152,
+   "kind": "shop/convenience",
+   "name": "Supermarché Volta",
+   "tags": {
+    "name": "Supermarché Volta",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/254008894",
+   "lat": 48.861583,
+   "lon": 2.365081,
+   "kind": "amenity/cafe",
+   "name": "Suzie Blue",
+   "tags": {
+    "name": "Suzie Blue",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/304964735",
+   "lat": 48.847738,
+   "lon": 2.348439,
+   "kind": "amenity/restaurant",
+   "name": "Sweet KT",
+   "tags": {
+    "name": "Sweet KT",
+    "amenity": "restaurant",
+    "addr:street": "Rue de la Montagne Sainte-Geneviève",
+    "addr:housenumber": "42",
+    "addr:postcode": "75005",
+    "addr:city": "Paris",
+    "opening_hours": "18:00-22:45, Mo-Sa 11:00-15:30"
+   }
+  },
+  {
+   "id": "node/218147750",
+   "lat": 48.857094,
+   "lon": 2.35923,
+   "kind": "amenity/place_of_worship",
+   "name": "Synagogue",
+   "tags": {
+    "name": "Synagogue",
+    "amenity": "place_of_worship",
+    "addr:postcode": "75004",
+    "addr:city": "Paris"
+   }
+  },
+  {
+   "id": "node/218145208",
+   "lat": 48.856972,
+   "lon": 2.358868,
+   "kind": "amenity/place_of_worship",
+   "name": "Synagogue Beit Yossef",
+   "tags": {
+    "name": "Synagogue Beit Yossef",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/667338326",
+   "lat": 48.865053,
+   "lon": 2.356924,
+   "kind": "amenity/restaurant",
+   "name": "Temple Céleste",
+   "tags": {
+    "name": "Temple Céleste",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "phone": "+33 1 42 72 09 75"
+   }
+  },
+  {
+   "id": "node/322683091",
+   "lat": 48.85235,
+   "lon": 2.344431,
+   "kind": "amenity/restaurant",
+   "name": "Thaiger",
+   "tags": {
+    "name": "Thaiger",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/624613486",
+   "lat": 48.857378,
+   "lon": 2.349656,
+   "kind": "amenity/pub",
+   "name": "The Green Linnet",
+   "tags": {
+    "name": "The Green Linnet",
+    "amenity": "pub",
+    "opening_hours": "Mo-Su 16:00-02:00"
+   }
+  },
+  {
+   "id": "node/418497769",
+   "lat": 48.851824,
+   "lon": 2.337708,
+   "kind": "amenity/bar",
+   "name": "The Moose Bar",
+   "tags": {
+    "name": "The Moose Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 12:00-02:00",
+    "phone": "+33 1 46 33 77 00",
+    "website": "https://www.mooseparis.com/"
+   }
+  },
+  {
+   "id": "node/599514189",
+   "lat": 48.857652,
+   "lon": 2.35756,
+   "kind": "shop/jewelry",
+   "name": "Thomas Sabo",
+   "tags": {
+    "name": "Thomas Sabo",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/676860175",
+   "lat": 48.859248,
+   "lon": 2.347622,
+   "kind": "amenity/pub",
+   "name": "Tiki playa",
+   "tags": {
+    "name": "Tiki playa",
+    "amenity": "pub",
+    "addr:street": "Rue Saint-Denis",
+    "addr:housenumber": "9",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Fr 15:00-02:00",
+    "phone": "+33 7 56 83 52 72",
+    "website": "https://www.tiki-playa.com/"
+   }
+  },
+  {
+   "id": "node/253986765",
+   "lat": 48.864495,
+   "lon": 2.349583,
+   "kind": "tourism/hotel",
+   "name": "Tiquetonne Hôtel",
+   "tags": {
+    "name": "Tiquetonne Hôtel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/250657151",
+   "lat": 48.864302,
+   "lon": 2.348052,
+   "kind": "tourism/yes",
+   "name": "Tour de Jean-sans-Peur",
+   "tags": {
+    "name": "Tour de Jean-sans-Peur",
+    "tourism": "yes",
+    "opening_hours": "We-Su 13:30-18:00",
+    "website": "http://www.tourjeansanspeur.com"
+   }
+  },
+  {
+   "id": "node/428151169",
+   "lat": 48.862462,
+   "lon": 2.364494,
+   "kind": "tourism/artwork",
+   "name": "Turenne enfant",
+   "tags": {
+    "name": "Turenne enfant",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/270807219",
+   "lat": 48.866114,
+   "lon": 2.346979,
+   "kind": "shop/convenience",
+   "name": "U Express",
+   "tags": {
+    "name": "U Express",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 08:00-21:00",
+    "phone": "+33 1 42 36 52 59",
+    "website": "https://www.magasins-u.com/magasin/uexpress-parismontorgueil.m24235"
+   }
+  },
+  {
+   "id": "node/270807425",
+   "lat": 48.866901,
+   "lon": 2.347096,
+   "kind": "shop/convenience",
+   "name": "U Express",
+   "tags": {
+    "name": "U Express",
+    "shop": "convenience",
+    "addr:street": "Rue des Petits Carreaux",
+    "addr:housenumber": "15",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+33 1 42 36 51 00",
+    "website": "https://www.magasins-u.com/magasin/uexpress-parispetitscarreaux"
+   }
+  },
+  {
+   "id": "node/247439841",
+   "lat": 48.861849,
+   "lon": 2.3435,
+   "kind": "amenity/restaurant",
+   "name": "Uno",
+   "tags": {
+    "name": "Uno",
+    "amenity": "restaurant",
+    "addr:street": "Rue Berger",
+    "addr:housenumber": "37",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Su 12:00-00:00",
+    "contact:phone": "+33 1 42 36 20 47",
+    "website": "https://unoparis.com/"
+   }
+  },
+  {
+   "id": "node/677967482",
+   "lat": 48.859968,
+   "lon": 2.347423,
+   "kind": "amenity/cafe",
+   "name": "Upper Café",
+   "tags": {
+    "name": "Upper Café",
+    "amenity": "cafe",
+    "addr:street": "Rue des Lombards",
+    "addr:housenumber": "66",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "contact:phone": "+33 9 74 64 06 13",
+    "contact:website": "https://uppercafe-leshalles.fr/fr"
+   }
+  },
+  {
+   "id": "node/658959582",
+   "lat": 48.860571,
+   "lon": 2.345498,
+   "kind": "amenity/restaurant",
+   "name": "Végét'Halles",
+   "tags": {
+    "name": "Végét'Halles",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Bourdonnais",
+    "addr:housenumber": "41",
+    "addr:postcode": "75001",
+    "addr:city": "Paris",
+    "opening_hours": "Mo-Sa 12:00-15:00, 19:00-23:00; Su 11:00-17:00",
+    "phone": "+33 1 40 41 93 95",
+    "website": "https://vegethalles.fr/"
+   }
+  },
+  {
+   "id": "node/428145559",
+   "lat": 48.862849,
+   "lon": 2.352202,
+   "kind": "amenity/fast_food",
+   "name": "Winner's Chicken",
+   "tags": {
+    "name": "Winner's Chicken",
+    "amenity": "fast_food",
+    "addr:street": "Rue Saint-Martin",
+    "addr:housenumber": "183",
+    "opening_hours": "12:00-22:30"
+   }
+  }
+ ]
+}

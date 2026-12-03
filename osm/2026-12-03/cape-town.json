@@ -1,0 +1,3968 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "cape-town",
+ "point": {
+  "lat": -33.92528,
+  "lon": 18.42389
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:44:30.801Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:43:36Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/14002025115",
+   "lat": -33.934608,
+   "lon": 18.41786,
+   "kind": "shop/houseware",
+   "name": "@home",
+   "tags": {
+    "name": "@home",
+    "shop": "houseware",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "way/426365976",
+   "lat": -33.918966,
+   "lon": 18.423439,
+   "kind": "amenity/parking",
+   "name": "1 Thibault Square Parking",
+   "tags": {
+    "name": "1 Thibault Square Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "relation/6651744",
+   "lat": -33.926831,
+   "lon": 18.420244,
+   "kind": "office/government",
+   "name": "100 Plein Street",
+   "tags": {
+    "name": "100 Plein Street",
+    "office": "government",
+    "addr:street": "Plein Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "relation/6651745",
+   "lat": -33.926866,
+   "lon": 18.419859,
+   "kind": "office/government",
+   "name": "120 Plein Street",
+   "tags": {
+    "name": "120 Plein Street",
+    "office": "government",
+    "addr:street": "Plein Street",
+    "addr:housenumber": "120",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/2298591265",
+   "lat": -33.925504,
+   "lon": 18.415929,
+   "kind": "amenity/restaurant",
+   "name": "169 Sushi, Pizza and Bar",
+   "tags": {
+    "name": "169 Sushi, Pizza and Bar",
+    "amenity": "restaurant",
+    "addr:street": "Long Street",
+    "addr:housenumber": "169",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/13417633035",
+   "lat": -33.923257,
+   "lon": 18.419233,
+   "kind": "shop/art",
+   "name": "1895 Gellery",
+   "tags": {
+    "name": "1895 Gellery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/4251883639",
+   "lat": -33.918067,
+   "lon": 18.421278,
+   "kind": "amenity/parking_entrance",
+   "name": "22 Bree Street Parking",
+   "tags": {
+    "name": "22 Bree Street Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4244236665",
+   "lat": -33.919807,
+   "lon": 18.421508,
+   "kind": "amenity/parking_entrance",
+   "name": "22 Long Street Parking",
+   "tags": {
+    "name": "22 Long Street Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/8367858917",
+   "lat": -33.919503,
+   "lon": 18.417031,
+   "kind": "tourism/apartment",
+   "name": "35 On Rose",
+   "tags": {
+    "name": "35 On Rose",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/4243759949",
+   "lat": -33.919392,
+   "lon": 18.420322,
+   "kind": "amenity/parking_entrance",
+   "name": "80 Strand",
+   "tags": {
+    "name": "80 Strand",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2416665478",
+   "lat": -33.926049,
+   "lon": 18.421477,
+   "kind": "amenity/pharmacy",
+   "name": "A. White Chemist",
+   "tags": {
+    "name": "A. White Chemist",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1955260314",
+   "lat": -33.934238,
+   "lon": 18.418069,
+   "kind": "amenity/bank",
+   "name": "ABSA",
+   "tags": {
+    "name": "ABSA",
+    "amenity": "bank",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/300281973",
+   "lat": -33.921827,
+   "lon": 18.421996,
+   "kind": "amenity/bank",
+   "name": "ABSA",
+   "tags": {
+    "name": "ABSA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4255597732",
+   "lat": -33.920612,
+   "lon": 18.424257,
+   "kind": "amenity/bank",
+   "name": "ABSA",
+   "tags": {
+    "name": "ABSA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4255597730",
+   "lat": -33.92038,
+   "lon": 18.424192,
+   "kind": "office/company",
+   "name": "ABSA Bank",
+   "tags": {
+    "name": "ABSA Bank",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4255597731",
+   "lat": -33.920597,
+   "lon": 18.424282,
+   "kind": "amenity/bureau_de_change",
+   "name": "ABSA Bank",
+   "tags": {
+    "name": "ABSA Bank",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/4608590819",
+   "lat": -33.921203,
+   "lon": 18.419918,
+   "kind": "amenity/bar",
+   "name": "Aces 'n Spades",
+   "tags": {
+    "name": "Aces 'n Spades",
+    "amenity": "bar",
+    "addr:street": "Hout Street"
+   }
+  },
+  {
+   "id": "node/1813819180",
+   "lat": -33.922701,
+   "lon": 18.423679,
+   "kind": "shop/clothes",
+   "name": "Ackermans",
+   "tags": {
+    "name": "Ackermans",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4729957523",
+   "lat": -33.917346,
+   "lon": 18.417301,
+   "kind": "amenity/restaurant",
+   "name": "Active Sushi",
+   "tags": {
+    "name": "Active Sushi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9686014453",
+   "lat": -33.930419,
+   "lon": 18.420914,
+   "kind": "amenity/restaurant",
+   "name": "Active Sushi",
+   "tags": {
+    "name": "Active Sushi",
+    "amenity": "restaurant",
+    "website": "https://www.activesushi.com/"
+   }
+  },
+  {
+   "id": "way/1032049844",
+   "lat": -33.928773,
+   "lon": 18.426806,
+   "kind": "office/ngo",
+   "name": "ACVV",
+   "tags": {
+    "name": "ACVV",
+    "office": "ngo",
+    "addr:street": "Caledon Street",
+    "addr:housenumber": "61",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 461 1109",
+    "website": "https://www.acvv.org.za/"
+   }
+  },
+  {
+   "id": "node/3290254061",
+   "lat": -33.924086,
+   "lon": 18.4208,
+   "kind": "tourism/hotel",
+   "name": "Adderley Hotel",
+   "tags": {
+    "name": "Adderley Hotel",
+    "tourism": "hotel",
+    "addr:street": "Adderley Street",
+    "addr:housenumber": "31",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/5451378121",
+   "lat": -33.924825,
+   "lon": 18.415233,
+   "kind": "amenity/restaurant",
+   "name": "Addis in Cape",
+   "tags": {
+    "name": "Addis in Cape",
+    "amenity": "restaurant",
+    "addr:street": "Loop Street",
+    "addr:housenumber": "168",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27 76 846 0929",
+    "website": "https://addisincape.co.za"
+   }
+  },
+  {
+   "id": "node/4253006268",
+   "lat": -33.918658,
+   "lon": 18.421528,
+   "kind": "shop/erotic",
+   "name": "Adult World",
+   "tags": {
+    "name": "Adult World",
+    "shop": "erotic",
+    "addr:street": "Riebeek Street",
+    "addr:housenumber": "36",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "way/448068768",
+   "lat": -33.92692,
+   "lon": 18.419428,
+   "kind": "office/government",
+   "name": "Africa House",
+   "tags": {
+    "name": "Africa House",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6954853021",
+   "lat": -33.920409,
+   "lon": 18.423486,
+   "kind": "amenity/bank",
+   "name": "African Bank",
+   "tags": {
+    "name": "African Bank",
+    "amenity": "bank",
+    "addr:street": "Riebeek Street"
+   }
+  },
+  {
+   "id": "node/6173289385",
+   "lat": -33.923437,
+   "lon": 18.41949,
+   "kind": "shop/gift",
+   "name": "African Image",
+   "tags": {
+    "name": "African Image",
+    "shop": "gift",
+    "addr:street": "Burg Street",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:30"
+   }
+  },
+  {
+   "id": "node/4689679290",
+   "lat": -33.916445,
+   "lon": 18.417434,
+   "kind": "shop/jewelry",
+   "name": "African Nova",
+   "tags": {
+    "name": "African Nova",
+    "shop": "jewelry",
+    "addr:street": "Waterkant Street",
+    "addr:housenumber": "72",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "node/13417536340",
+   "lat": -33.922179,
+   "lon": 18.419653,
+   "kind": "shop/gift",
+   "name": "African Women Craft Market",
+   "tags": {
+    "name": "African Women Craft Market",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/13346653701",
+   "lat": -33.922856,
+   "lon": 18.418401,
+   "kind": "amenity/restaurant",
+   "name": "AfroDeli Eatery",
+   "tags": {
+    "name": "AfroDeli Eatery",
+    "amenity": "restaurant",
+    "addr:housenumber": "41",
+    "phone": "+27 61 405 2558"
+   }
+  },
+  {
+   "id": "way/1006559017",
+   "lat": -33.930212,
+   "lon": 18.432759,
+   "kind": "amenity/place_of_worship",
+   "name": "Al-Azilar Mosque",
+   "tags": {
+    "name": "Al-Azilar Mosque",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/2689358140",
+   "lat": -33.919899,
+   "lon": 18.420553,
+   "kind": "amenity/bar",
+   "name": "Alexander Bar",
+   "tags": {
+    "name": "Alexander Bar",
+    "amenity": "bar",
+    "addr:street": "Strand Street",
+    "addr:housenumber": "76",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Sa 11:00-01:00; Su 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/13416408556",
+   "lat": -33.921478,
+   "lon": 18.419208,
+   "kind": "shop/tobacco",
+   "name": "Ali's Hookah Pipe & Tobacco Shop",
+   "tags": {
+    "name": "Ali's Hookah Pipe & Tobacco Shop",
+    "shop": "tobacco"
+   }
+  },
+  {
+   "id": "way/1006207611",
+   "lat": -33.924433,
+   "lon": 18.416264,
+   "kind": "amenity/language_school",
+   "name": "Alliance Française du Cap",
+   "tags": {
+    "name": "Alliance Française du Cap",
+    "amenity": "language_school",
+    "addr:street": "Loop Street",
+    "addr:housenumber": "155",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 09:15-17:00"
+   }
+  },
+  {
+   "id": "node/11349962621",
+   "lat": -33.918257,
+   "lon": 18.425466,
+   "kind": "office/consulting",
+   "name": "AllWorldIT ZA (Linux Based Systems Design SA Pty Ltd)",
+   "tags": {
+    "name": "AllWorldIT ZA (Linux Based Systems Design SA Pty Ltd)",
+    "office": "consulting",
+    "addr:street": "Ryk Tulbagh Plein",
+    "addr:housenumber": "25",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "24/7",
+    "phone": "+27 86 152 7301",
+    "website": "https://allworld.it"
+   }
+  },
+  {
+   "id": "node/12568159901",
+   "lat": -33.924929,
+   "lon": 18.41366,
+   "kind": "shop/sports",
+   "name": "Alpha Skateboards",
+   "tags": {
+    "name": "Alpha Skateboards",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/12944984736",
+   "lat": -33.932297,
+   "lon": 18.422879,
+   "kind": "office/company",
+   "name": "Amazon Commercial Services",
+   "tags": {
+    "name": "Amazon Commercial Services",
+    "office": "company",
+    "addr:street": "Solan Street",
+    "addr:housenumber": "134",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://www.amazon.co.za/contact-us"
+   }
+  },
+  {
+   "id": "node/7062692487",
+   "lat": -33.934446,
+   "lon": 18.418105,
+   "kind": "amenity/bank",
+   "name": "American express",
+   "tags": {
+    "name": "American express",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5194779123",
+   "lat": -33.925027,
+   "lon": 18.419869,
+   "kind": "tourism/artwork",
+   "name": "An Arch for Arch",
+   "tags": {
+    "name": "An Arch for Arch",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/423033572",
+   "lat": -33.916515,
+   "lon": 18.417617,
+   "kind": "amenity/restaurant",
+   "name": "Andiamo",
+   "tags": {
+    "name": "Andiamo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/300279839",
+   "lat": -33.918959,
+   "lon": 18.425621,
+   "kind": "amenity/fast_food",
+   "name": "Aneesa's Fast Foods",
+   "tags": {
+    "name": "Aneesa's Fast Foods",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13417567945",
+   "lat": -33.922077,
+   "lon": 18.419392,
+   "kind": "shop/jewelry",
+   "name": "Anna Rosholt",
+   "tags": {
+    "name": "Anna Rosholt",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3430662793",
+   "lat": -33.921043,
+   "lon": 18.421594,
+   "kind": "amenity/restaurant",
+   "name": "Apache Spur",
+   "tags": {
+    "name": "Apache Spur",
+    "amenity": "restaurant",
+    "addr:street": "Strand Street",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-21:00",
+    "phone": "+27 21 423 4537",
+    "website": "https://www.spursteakranches.com/za/restaurant/western-cape/cape-town/cape-town-city-centre/apache-spur",
+    "contact:website": "http://www.spur.co.za"
+   }
+  },
+  {
+   "id": "node/13417588167",
+   "lat": -33.922132,
+   "lon": 18.419329,
+   "kind": "shop/interior_decoration",
+   "name": "Ardmore",
+   "tags": {
+    "name": "Ardmore",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/258858938",
+   "lat": -33.929406,
+   "lon": 18.413399,
+   "kind": "amenity/theatre",
+   "name": "Arena Theatre",
+   "tags": {
+    "name": "Arena Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/6267422788",
+   "lat": -33.92942,
+   "lon": 18.421998,
+   "kind": "amenity/restaurant",
+   "name": "Art Admin",
+   "tags": {
+    "name": "Art Admin",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9694930599",
+   "lat": -33.929456,
+   "lon": 18.422059,
+   "kind": "tourism/gallery",
+   "name": "Artists Admin",
+   "tags": {
+    "name": "Artists Admin",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "way/423976455",
+   "lat": -33.919687,
+   "lon": 18.430397,
+   "kind": "amenity/theatre",
+   "name": "Artscape Theatre Centre",
+   "tags": {
+    "name": "Artscape Theatre Centre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/13912416388",
+   "lat": -33.928031,
+   "lon": 18.435032,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 21 465 2876"
+   }
+  },
+  {
+   "id": "node/13912416391",
+   "lat": -33.927596,
+   "lon": 18.433121,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:street": "Sir Lowry Road",
+    "addr:housenumber": "92",
+    "addr:postcode": "8001",
+    "addr:city": "Zonnebloem",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 21 465 2967"
+   }
+  },
+  {
+   "id": "node/13912423560",
+   "lat": -33.925445,
+   "lon": 18.41246,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:street": "Buitengracht Street",
+    "addr:housenumber": "161",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 21 424 4968"
+   }
+  },
+  {
+   "id": "way/742028237",
+   "lat": -33.916546,
+   "lon": 18.418564,
+   "kind": "amenity/fuel",
+   "name": "Astron Energy",
+   "tags": {
+    "name": "Astron Energy",
+    "amenity": "fuel",
+    "addr:street": "Somerset Road",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+27 21 425 3910"
+   }
+  },
+  {
+   "id": "node/5171787821",
+   "lat": -33.921018,
+   "lon": 18.414962,
+   "kind": "shop/convenience",
+   "name": "Atlas Trading Co.",
+   "tags": {
+    "name": "Atlas Trading Co.",
+    "shop": "convenience",
+    "addr:street": "Wale Street",
+    "addr:housenumber": "104",
+    "addr:postcode": "8001",
+    "phone": "+27 21 423 4361",
+    "website": "https://www.atlastradingcompany.co.za/"
+   }
+  },
+  {
+   "id": "node/6062582185",
+   "lat": -33.932145,
+   "lon": 18.416131,
+   "kind": "amenity/restaurant",
+   "name": "Aubergine",
+   "tags": {
+    "name": "Aubergine",
+    "amenity": "restaurant",
+    "addr:street": "Barnet Street",
+    "addr:housenumber": "39",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "We-Fr 12:00-14:00, Mo-Sa 18:00-22:00"
+   }
+  },
+  {
+   "id": "way/885400249",
+   "lat": -33.922331,
+   "lon": 18.414954,
+   "kind": "amenity/place_of_worship",
+   "name": "Auwal Masjid",
+   "tags": {
+    "name": "Auwal Masjid",
+    "amenity": "place_of_worship",
+    "addr:street": "Dorp Street",
+    "addr:housenumber": "39",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://www.auwalmasjid.co.za/"
+   }
+  },
+  {
+   "id": "node/10845572502",
+   "lat": -33.926974,
+   "lon": 18.424655,
+   "kind": "amenity/theatre",
+   "name": "Avalon Auditorium",
+   "tags": {
+    "name": "Avalon Auditorium",
+    "amenity": "theatre",
+    "website": "https://www.homecomingcentre.co.za/avalonauditorium"
+   }
+  },
+  {
+   "id": "node/1171077771",
+   "lat": -33.917913,
+   "lon": 18.417479,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "Strand Street",
+    "addr:housenumber": "123",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/4244701591",
+   "lat": -33.920779,
+   "lon": 18.421733,
+   "kind": "amenity/car_rental",
+   "name": "Avis Budget",
+   "tags": {
+    "name": "Avis Budget",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/2298596363",
+   "lat": -33.925269,
+   "lon": 18.415867,
+   "kind": "amenity/restaurant",
+   "name": "Baghdad Cafe",
+   "tags": {
+    "name": "Baghdad Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/300283861",
+   "lat": -33.923321,
+   "lon": 18.423264,
+   "kind": "amenity/fast_food",
+   "name": "Bakers City",
+   "tags": {
+    "name": "Bakers City",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5448591922",
+   "lat": -33.925988,
+   "lon": 18.414009,
+   "kind": "amenity/restaurant",
+   "name": "Bamboo",
+   "tags": {
+    "name": "Bamboo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5518826928",
+   "lat": -33.925498,
+   "lon": 18.414687,
+   "kind": "amenity/fast_food",
+   "name": "Banks Burger",
+   "tags": {
+    "name": "Banks Burger",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11385305869",
+   "lat": -33.918684,
+   "lon": 18.418202,
+   "kind": "shop/alcohol",
+   "name": "Bar Keeper",
+   "tags": {
+    "name": "Bar Keeper",
+    "shop": "alcohol",
+    "addr:street": "Rose Lane"
+   }
+  },
+  {
+   "id": "node/4689665797",
+   "lat": -33.916139,
+   "lon": 18.417408,
+   "kind": "shop/gift",
+   "name": "Baraka",
+   "tags": {
+    "name": "Baraka",
+    "shop": "gift",
+    "addr:street": "Dixon Street",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-15:00; Su 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/6427763910",
+   "lat": -33.922371,
+   "lon": 18.420254,
+   "kind": "amenity/restaurant",
+   "name": "Baran's",
+   "tags": {
+    "name": "Baran's",
+    "amenity": "restaurant",
+    "addr:street": "Burg Street",
+    "addr:housenumber": "36 C",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/13624623601",
+   "lat": -33.919803,
+   "lon": 18.421863,
+   "kind": "amenity/pharmacy",
+   "name": "Barr’s Pharmacy",
+   "tags": {
+    "name": "Barr’s Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Long Street",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-13:00"
+   }
+  },
+  {
+   "id": "node/12712841304",
+   "lat": -33.922178,
+   "lon": 18.418076,
+   "kind": "amenity/restaurant",
+   "name": "Base of African Restaurant",
+   "tags": {
+    "name": "Base of African Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Loop Street",
+    "addr:housenumber": "98",
+    "addr:postcode": "8000"
+   }
+  },
+  {
+   "id": "node/6690671879",
+   "lat": -33.927205,
+   "lon": 18.413371,
+   "kind": "shop/sports",
+   "name": "Baseline",
+   "tags": {
+    "name": "Baseline",
+    "shop": "sports",
+    "addr:street": "Kloof Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-15:00",
+    "phone": "+27 21 422 0465",
+    "website": "https://baselineskateshop.com"
+   }
+  },
+  {
+   "id": "node/3816837760",
+   "lat": -33.922723,
+   "lon": 18.417272,
+   "kind": "amenity/cafe",
+   "name": "Bean There",
+   "tags": {
+    "name": "Bean There",
+    "amenity": "cafe",
+    "addr:street": "Wale Street",
+    "addr:housenumber": "58",
+    "website": "https://www.beanthere.co.za"
+   }
+  },
+  {
+   "id": "node/423033569",
+   "lat": -33.916427,
+   "lon": 18.41803,
+   "kind": "amenity/restaurant",
+   "name": "Bella Mangia Pizzeria",
+   "tags": {
+    "name": "Bella Mangia Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Waterkant Street",
+    "addr:housenumber": "72",
+    "addr:city": "Cape Town",
+    "phone": "+27 81 851 0999",
+    "website": "http://www.bellamangia.co.za/"
+   }
+  },
+  {
+   "id": "node/2651415775",
+   "lat": -33.922567,
+   "lon": 18.420502,
+   "kind": "amenity/restaurant",
+   "name": "Bellini",
+   "tags": {
+    "name": "Bellini",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12988437101",
+   "lat": -33.929411,
+   "lon": 18.422625,
+   "kind": "amenity/restaurant",
+   "name": "Belly of the Beast",
+   "tags": {
+    "name": "Belly of the Beast",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13417588168",
+   "lat": -33.922214,
+   "lon": 18.419217,
+   "kind": "amenity/restaurant",
+   "name": "Ben Weí",
+   "tags": {
+    "name": "Ben Weí",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3176533262",
+   "lat": -33.9243,
+   "lon": 18.419474,
+   "kind": "tourism/attraction",
+   "name": "Berlin Wall segment",
+   "tags": {
+    "name": "Berlin Wall segment",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/10846746134",
+   "lat": -33.927275,
+   "lon": 18.42476,
+   "kind": "office/yes",
+   "name": "Berry & Donaldson",
+   "tags": {
+    "name": "Berry & Donaldson",
+    "office": "yes",
+    "addr:street": "Caledon Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "7925",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 464 8000",
+    "website": "https://www.berrydon.co.za/"
+   }
+  },
+  {
+   "id": "node/5436683881",
+   "lat": -33.929011,
+   "lon": 18.421841,
+   "kind": "craft/floorer",
+   "name": "BestWood Flooring",
+   "tags": {
+    "name": "BestWood Flooring",
+    "craft": "floorer",
+    "addr:street": "Buitenkant Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 465 1035",
+    "website": "https://www.bestwood.co.za/"
+   }
+  },
+  {
+   "id": "node/11180823237",
+   "lat": -33.924891,
+   "lon": 18.413811,
+   "kind": "amenity/restaurant",
+   "name": "Between Us",
+   "tags": {
+    "name": "Between Us",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "176",
+    "phone": "+27 21 823 8695",
+    "website": "https://betweenus.capetown/"
+   }
+  },
+  {
+   "id": "node/13417791796",
+   "lat": -33.92521,
+   "lon": 18.416275,
+   "kind": "amenity/restaurant",
+   "name": "Beyond Bistro",
+   "tags": {
+    "name": "Beyond Bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12844881979",
+   "lat": -33.921659,
+   "lon": 18.420479,
+   "kind": "amenity/bar",
+   "name": "Biblio",
+   "tags": {
+    "name": "Biblio",
+    "amenity": "bar",
+    "addr:street": "Hout Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 17:00-04:00",
+    "phone": "+27 680 7444 11"
+   }
+  },
+  {
+   "id": "node/4248163413",
+   "lat": -33.918626,
+   "lon": 18.421093,
+   "kind": "amenity/car_rental",
+   "name": "Bidvest Car Rental",
+   "tags": {
+    "name": "Bidvest Car Rental",
+    "amenity": "car_rental",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "33",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/4762600554",
+   "lat": -33.920145,
+   "lon": 18.414046,
+   "kind": "amenity/restaurant",
+   "name": "Biesmiellah",
+   "tags": {
+    "name": "Biesmiellah",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4253006269",
+   "lat": -33.918584,
+   "lon": 18.421453,
+   "kind": "amenity/cafe",
+   "name": "Big Save Cafe",
+   "tags": {
+    "name": "Big Save Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4680491292",
+   "lat": -33.920748,
+   "lon": 18.417993,
+   "kind": "amenity/restaurant",
+   "name": "Bizerca Bistro",
+   "tags": {
+    "name": "Bizerca Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Shortmarket Street",
+    "addr:housenumber": "98",
+    "addr:postcode": "8000",
+    "opening_hours": "Mo-Fr 12:00-22:30",
+    "phone": "+27214238888"
+   }
+  },
+  {
+   "id": "node/48951653",
+   "lat": -33.926845,
+   "lon": 18.411078,
+   "kind": "amenity/pub",
+   "name": "Blakes",
+   "tags": {
+    "name": "Blakes",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13417793101",
+   "lat": -33.925004,
+   "lon": 18.416029,
+   "kind": "shop/message",
+   "name": "Blue Diamond",
+   "tags": {
+    "name": "Blue Diamond",
+    "shop": "message"
+   }
+  },
+  {
+   "id": "node/2298594988",
+   "lat": -33.925635,
+   "lon": 18.415568,
+   "kind": "tourism/hostel",
+   "name": "Blue Mountain Backpackers",
+   "tags": {
+    "name": "Blue Mountain Backpackers",
+    "tourism": "hostel",
+    "addr:street": "Long Street",
+    "addr:housenumber": "208",
+    "opening_hours": "24/7",
+    "phone": "+27 21 424 9272",
+    "website": "www.bluemountainbackpackers.co.za"
+   }
+  },
+  {
+   "id": "node/4233601873",
+   "lat": -33.918244,
+   "lon": 18.428169,
+   "kind": "shop/car",
+   "name": "BMW - Auto Atlantic",
+   "tags": {
+    "name": "BMW - Auto Atlantic",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/13357606703",
+   "lat": -33.920877,
+   "lon": 18.416659,
+   "kind": "shop/motorcycle",
+   "name": "BMW Motorrad Cape Town",
+   "tags": {
+    "name": "BMW Motorrad Cape Town",
+    "shop": "motorcycle",
+    "addr:street": "Buitengracht Street",
+    "addr:housenumber": "112",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/5222913326",
+   "lat": -33.918227,
+   "lon": 18.414202,
+   "kind": "tourism/viewpoint",
+   "name": "Bo-Kaap",
+   "tags": {
+    "name": "Bo-Kaap",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "way/428530536",
+   "lat": -33.921416,
+   "lon": 18.414881,
+   "kind": "tourism/museum",
+   "name": "Bo-Kaap Museum",
+   "tags": {
+    "name": "Bo-Kaap Museum",
+    "tourism": "museum",
+    "addr:street": "Wale Street",
+    "addr:housenumber": "71",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "website": "https://www.iziko.org.za/museums/bo-kaap-museum/"
+   }
+  },
+  {
+   "id": "node/5194779124",
+   "lat": -33.920256,
+   "lon": 18.414956,
+   "kind": "tourism/viewpoint",
+   "name": "Bo-Kaap view",
+   "tags": {
+    "name": "Bo-Kaap view",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/5518826736",
+   "lat": -33.922539,
+   "lon": 18.416367,
+   "kind": "amenity/bar",
+   "name": "Bocca",
+   "tags": {
+    "name": "Bocca",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/9570413017",
+   "lat": -33.922577,
+   "lon": 18.417094,
+   "kind": "amenity/restaurant",
+   "name": "Bodega Ramen",
+   "tags": {
+    "name": "Bodega Ramen",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Sa 18:00-22:00",
+    "phone": "+27 782413285"
+   }
+  },
+  {
+   "id": "node/1954472739",
+   "lat": -33.916309,
+   "lon": 18.42336,
+   "kind": "leisure/fitness_centre",
+   "name": "Bodytec",
+   "tags": {
+    "name": "Bodytec",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/14235914501",
+   "lat": -33.921055,
+   "lon": 18.415004,
+   "kind": "amenity/cafe",
+   "name": "Bokaap Grill",
+   "tags": {
+    "name": "Bokaap Grill",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2689384840",
+   "lat": -33.919889,
+   "lon": 18.422585,
+   "kind": "amenity/bank",
+   "name": "Boland Bank",
+   "tags": {
+    "name": "Boland Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/11731387669",
+   "lat": -33.921457,
+   "lon": 18.41807,
+   "kind": "amenity/restaurant",
+   "name": "Bomer",
+   "tags": {
+    "name": "Bomer",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "107",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "Tu-Sa 13:00-22:00; Su 13:00-22:00"
+   }
+  },
+  {
+   "id": "node/4218899569",
+   "lat": -33.92914,
+   "lon": 18.421638,
+   "kind": "shop/books",
+   "name": "Book Lounge",
+   "tags": {
+    "name": "Book Lounge",
+    "shop": "books",
+    "addr:street": "Roeland Street",
+    "website": "https://booklounge.co.za/"
+   }
+  },
+  {
+   "id": "node/13031079720",
+   "lat": -33.934298,
+   "lon": 18.417897,
+   "kind": "amenity/cafe",
+   "name": "Bootlegger Coffee Company",
+   "tags": {
+    "name": "Bootlegger Coffee Company",
+    "amenity": "cafe",
+    "addr:street": "Mill Street",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-17:00; Su 08:00-15:00",
+    "phone": "+27 2120 11228",
+    "website": "https://www.bootlegger.coffee/"
+   }
+  },
+  {
+   "id": "node/13031568622",
+   "lat": -33.921191,
+   "lon": 18.432964,
+   "kind": "amenity/cafe",
+   "name": "Bootlegger Coffee Company",
+   "tags": {
+    "name": "Bootlegger Coffee Company",
+    "amenity": "cafe",
+    "website": "https://www.bootlegger.coffee/"
+   }
+  },
+  {
+   "id": "node/4227753872",
+   "lat": -33.915788,
+   "lon": 18.417756,
+   "kind": "amenity/cafe",
+   "name": "Bootlegger Coffee Company",
+   "tags": {
+    "name": "Bootlegger Coffee Company",
+    "amenity": "cafe",
+    "addr:street": "Somerset Road",
+    "addr:city": "Cape Town",
+    "website": "https://www.bootlegger.coffee/"
+   }
+  },
+  {
+   "id": "node/60238578",
+   "lat": -33.924611,
+   "lon": 18.414582,
+   "kind": "amenity/cafe",
+   "name": "Bootlegger Coffee Company",
+   "tags": {
+    "name": "Bootlegger Coffee Company",
+    "amenity": "cafe",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "185",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 07:00-15:30; Sa 08:00-14:00",
+    "website": "https://www.bootlegger.coffee/"
+   }
+  },
+  {
+   "id": "node/9308683692",
+   "lat": -33.92829,
+   "lon": 18.423855,
+   "kind": "amenity/cafe",
+   "name": "Bootlegger Coffee Company",
+   "tags": {
+    "name": "Bootlegger Coffee Company",
+    "amenity": "cafe",
+    "addr:street": "Harrington Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8002",
+    "addr:city": "Cape Town",
+    "phone": "+2721 201 6708",
+    "website": "https://www.bootlegger.coffee/"
+   }
+  },
+  {
+   "id": "node/6137758321",
+   "lat": -33.920344,
+   "lon": 18.418417,
+   "kind": "amenity/restaurant",
+   "name": "Bouchon bistro",
+   "tags": {
+    "name": "Bouchon bistro",
+    "amenity": "restaurant",
+    "addr:street": "Hout Street",
+    "addr:housenumber": "95",
+    "phone": "+27214220695",
+    "website": "https://www.bouchon.co.za/"
+   }
+  },
+  {
+   "id": "node/11652789069",
+   "lat": -33.926998,
+   "lon": 18.434538,
+   "kind": "shop/car_repair",
+   "name": "Brakes Super Service",
+   "tags": {
+    "name": "Brakes Super Service",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/2416665479",
+   "lat": -33.92563,
+   "lon": 18.42129,
+   "kind": "shop/convenience",
+   "name": "Bread Milk & Honey",
+   "tags": {
+    "name": "Bread Milk & Honey",
+    "shop": "convenience",
+    "addr:street": "Spin Street",
+    "addr:housenumber": "10",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/5621386983",
+   "lat": -33.918696,
+   "lon": 18.42029,
+   "kind": "amenity/cafe",
+   "name": "Breakaway Café",
+   "tags": {
+    "name": "Breakaway Café",
+    "amenity": "cafe",
+    "addr:street": "Waterkant Street",
+    "addr:housenumber": "50"
+   }
+  },
+  {
+   "id": "node/12194356583",
+   "lat": -33.919957,
+   "lon": 18.423619,
+   "kind": "office/diplomatic",
+   "name": "British Consulate",
+   "tags": {
+    "name": "British Consulate",
+    "office": "diplomatic",
+    "addr:street": "Riebeek Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "open \"By appointment only\";PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-consulate-general-cape-town"
+   }
+  },
+  {
+   "id": "node/13708927701",
+   "lat": -33.922275,
+   "lon": 18.416037,
+   "kind": "amenity/bar",
+   "name": "Broke Klubhouse",
+   "tags": {
+    "name": "Broke Klubhouse",
+    "amenity": "bar",
+    "addr:street": "Wale Street",
+    "addr:housenumber": "53",
+    "phone": "+27611635389"
+   }
+  },
+  {
+   "id": "node/8093455192",
+   "lat": -33.928444,
+   "lon": 18.422815,
+   "kind": "amenity/parking_entrance",
+   "name": "Buitenpark",
+   "tags": {
+    "name": "Buitenpark",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4679022191",
+   "lat": -33.921372,
+   "lon": 18.418183,
+   "kind": "amenity/restaurant",
+   "name": "Burger & Lobster",
+   "tags": {
+    "name": "Burger & Lobster",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "105",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "phone": "+27 214424297",
+    "website": "https://burgerandlobster.co.za/"
+   }
+  },
+  {
+   "id": "node/13413148570",
+   "lat": -33.921524,
+   "lon": 18.42344,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13421639900",
+   "lat": -33.920909,
+   "lon": 18.420668,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2299139914",
+   "lat": -33.918083,
+   "lon": 18.426605,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Heerengracht Boulevard",
+    "addr:housenumber": "33",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://www.burgerking.co.za/"
+   }
+  },
+  {
+   "id": "way/804141466",
+   "lat": -33.928189,
+   "lon": 18.414675,
+   "kind": "amenity/arts_centre",
+   "name": "Bushmen Art Gallery",
+   "tags": {
+    "name": "Bushmen Art Gallery",
+    "amenity": "arts_centre"
+   }
+  },
+  {
+   "id": "node/7880497427",
+   "lat": -33.933746,
+   "lon": 18.418555,
+   "kind": "amenity/restaurant",
+   "name": "Butlers",
+   "tags": {
+    "name": "Butlers",
+    "amenity": "restaurant",
+    "phone": "+27214623344",
+    "website": "https://www.butlers.co.za/"
+   }
+  },
+  {
+   "id": "node/300281099",
+   "lat": -33.91831,
+   "lon": 18.422337,
+   "kind": "tourism/guest_house",
+   "name": "Cabana Lodge",
+   "tags": {
+    "name": "Cabana Lodge",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/6257805785",
+   "lat": -33.922164,
+   "lon": 18.416792,
+   "kind": "amenity/restaurant",
+   "name": "Cabron",
+   "tags": {
+    "name": "Cabron",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "120",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "node/60807139",
+   "lat": -33.924401,
+   "lon": 18.414346,
+   "kind": "amenity/cafe",
+   "name": "Café Frank",
+   "tags": {
+    "name": "Café Frank",
+    "amenity": "cafe",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "160",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:30-14:00",
+    "phone": "+27 21 423 0360",
+    "website": "https://www.cafefrank.com/"
+   }
+  },
+  {
+   "id": "node/4802447522",
+   "lat": -33.91624,
+   "lon": 18.417165,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Manhattan",
+   "tags": {
+    "name": "Cafe Manhattan",
+    "amenity": "restaurant",
+    "addr:street": "Waterkant Street",
+    "addr:housenumber": "74",
+    "addr:postcode": "8051",
+    "opening_hours": "Mo-Su 10:00-00:00",
+    "phone": "+27 214216666"
+   }
+  },
+  {
+   "id": "node/9517053600",
+   "lat": -33.928323,
+   "lon": 18.424436,
+   "kind": "amenity/restaurant",
+   "name": "Café NUDE & Wild Eatery",
+   "tags": {
+    "name": "Café NUDE & Wild Eatery",
+    "amenity": "restaurant",
+    "addr:street": "Constitution Street",
+    "addr:housenumber": "5",
+    "addr:city": "Cape Town",
+    "website": "https://nudefoods.co/"
+   }
+  },
+  {
+   "id": "node/13285089318",
+   "lat": -33.922875,
+   "lon": 18.420624,
+   "kind": "amenity/cafe",
+   "name": "Cafe Sante",
+   "tags": {
+    "name": "Cafe Sante",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10846730942",
+   "lat": -33.927172,
+   "lon": 18.424655,
+   "kind": "amenity/cafe",
+   "name": "Café Societi",
+   "tags": {
+    "name": "Café Societi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2688449789",
+   "lat": -33.919063,
+   "lon": 18.420851,
+   "kind": "amenity/cafe",
+   "name": "Caffe Hausbrandt",
+   "tags": {
+    "name": "Caffe Hausbrandt",
+    "amenity": "cafe",
+    "addr:street": "Waterkant Street",
+    "addr:housenumber": "32",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/3554759650",
+   "lat": -33.924553,
+   "lon": 18.421897,
+   "kind": "tourism/hotel",
+   "name": "Cape Diamond Hotel",
+   "tags": {
+    "name": "Cape Diamond Hotel",
+    "tourism": "hotel",
+    "addr:street": "Longmarket Street",
+    "addr:housenumber": "117",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 461 2519",
+    "website": "https://www.africanskyhotels.com/hotels/the-cape-diamond-boutique/"
+   }
+  },
+  {
+   "id": "node/11483309004",
+   "lat": -33.926822,
+   "lon": 18.413095,
+   "kind": "shop/tattoo",
+   "name": "Cape Electric Tattoo",
+   "tags": {
+    "name": "Cape Electric Tattoo",
+    "shop": "tattoo",
+    "opening_hours": "Tu-Sa 11:00-19:00; Su,Mo off",
+    "phone": "+27214237646",
+    "website": "https://capeelectrictattoo.com/"
+   }
+  },
+  {
+   "id": "node/12567509501",
+   "lat": -33.925962,
+   "lon": 18.413443,
+   "kind": "shop/photo",
+   "name": "Cape Film Supplies",
+   "tags": {
+    "name": "Cape Film Supplies",
+    "shop": "photo"
+   }
+  },
+  {
+   "id": "node/14370185901",
+   "lat": -33.929293,
+   "lon": 18.423132,
+   "kind": "shop/camera",
+   "name": "Cape Film Supply",
+   "tags": {
+    "name": "Cape Film Supply",
+    "shop": "camera",
+    "addr:street": "Harrington Street",
+    "addr:housenumber": "101",
+    "phone": "+27 87 470 0421",
+    "website": "http://capefilmsupply.co.za/"
+   }
+  },
+  {
+   "id": "node/300281631",
+   "lat": -33.920707,
+   "lon": 18.420086,
+   "kind": "tourism/guest_house",
+   "name": "Cape Ocean Lodge",
+   "tags": {
+    "name": "Cape Ocean Lodge",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/9874346408",
+   "lat": -33.918543,
+   "lon": 18.427922,
+   "kind": "amenity/university",
+   "name": "Cape Peninsula University of Technology (Architectural Technology)",
+   "tags": {
+    "name": "Cape Peninsula University of Technology (Architectural Technology)",
+    "amenity": "university",
+    "website": "https://www.cput.ac.za/academic/faculties/informaticsdesign/departments/architectural-technology"
+   }
+  },
+  {
+   "id": "way/1383731002",
+   "lat": -33.932181,
+   "lon": 18.427308,
+   "kind": "amenity/university",
+   "name": "Cape Peninsula University of Technology (Cape Suites CPUT Residence)",
+   "tags": {
+    "name": "Cape Peninsula University of Technology (Cape Suites CPUT Residence)",
+    "amenity": "university",
+    "website": "https://www.cput.ac.za/"
+   }
+  },
+  {
+   "id": "way/32441912",
+   "lat": -33.931352,
+   "lon": 18.431128,
+   "kind": "amenity/university",
+   "name": "Cape Peninsula University of Technology (District Six Campus)",
+   "tags": {
+    "name": "Cape Peninsula University of Technology (District Six Campus)",
+    "amenity": "university",
+    "addr:street": "Hanover Street",
+    "addr:postcode": "7925",
+    "addr:city": "Zonnebloem, Cape Town",
+    "phone": "+27 21 460 3911",
+    "website": "https://www.cput.ac.za/"
+   }
+  },
+  {
+   "id": "way/1027408052",
+   "lat": -33.932059,
+   "lon": 18.4266,
+   "kind": "amenity/university",
+   "name": "Cape Peninsula University of Technology (Ophthalmic Sciences)",
+   "tags": {
+    "name": "Cape Peninsula University of Technology (Ophthalmic Sciences)",
+    "amenity": "university",
+    "addr:street": "De Villiers Street",
+    "addr:housenumber": "20",
+    "addr:city": "Cape Town",
+    "website": "https://www.cput.ac.za/"
+   }
+  },
+  {
+   "id": "node/4271454098",
+   "lat": -33.919702,
+   "lon": 18.41738,
+   "kind": "amenity/dojo",
+   "name": "Cape Town Aikido",
+   "tags": {
+    "name": "Cape Town Aikido",
+    "amenity": "dojo",
+    "addr:street": "Buitengracht Street",
+    "addr:housenumber": "86",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo,We,Fr 07:00-08:00; Mo,We 17:30-18:30",
+    "website": "https://www.aiki.co.za"
+   }
+  },
+  {
+   "id": "node/11218465843",
+   "lat": -33.923481,
+   "lon": 18.418243,
+   "kind": "office/financial",
+   "name": "Cape Town Bitcoin",
+   "tags": {
+    "name": "Cape Town Bitcoin",
+    "office": "financial",
+    "addr:street": "Wale Street",
+    "addr:housenumber": "38",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+27 83 5301188",
+    "website": "https://capetownbitcoin.co.za/"
+   }
+  },
+  {
+   "id": "node/266643089",
+   "lat": -33.933499,
+   "lon": 18.424795,
+   "kind": "amenity/fire_station",
+   "name": "Cape Town Central Fire Station",
+   "tags": {
+    "name": "Cape Town Central Fire Station",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "way/336893603",
+   "lat": -33.925953,
+   "lon": 18.424619,
+   "kind": "amenity/library",
+   "name": "Cape Town Central Library",
+   "tags": {
+    "name": "Cape Town Central Library",
+    "amenity": "library",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-17:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "relation/9790298",
+   "lat": -33.92751,
+   "lon": 18.422988,
+   "kind": "amenity/police",
+   "name": "Cape Town Central Police Station",
+   "tags": {
+    "name": "Cape Town Central Police Station",
+    "amenity": "police",
+    "addr:street": "Buitenkant Street",
+    "addr:housenumber": "28",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 467 8078",
+    "contact:website": "https://www.saps.gov.za/contacts/stationdetails.php?sid=224"
+   }
+  },
+  {
+   "id": "way/1524822758",
+   "lat": -33.92538,
+   "lon": 18.423753,
+   "kind": "amenity/townhall",
+   "name": "Cape Town City Hall",
+   "tags": {
+    "name": "Cape Town City Hall",
+    "amenity": "townhall",
+    "website": "https://www.capetown.gov.za/Explore%20and%20enjoy/See-all-city-facilities/our-signature-venues/cape-town-city-hall"
+   }
+  },
+  {
+   "id": "way/423905003",
+   "lat": -33.921168,
+   "lon": 18.428661,
+   "kind": "amenity/townhall",
+   "name": "Cape Town Civic Centre Podium Block",
+   "tags": {
+    "name": "Cape Town Civic Centre Podium Block",
+    "amenity": "townhall"
+   }
+  },
+  {
+   "id": "way/424058537",
+   "lat": -33.92119,
+   "lon": 18.429658,
+   "kind": "amenity/townhall",
+   "name": "Cape Town Civic Centre Tower Block",
+   "tags": {
+    "name": "Cape Town Civic Centre Tower Block",
+    "amenity": "townhall"
+   }
+  },
+  {
+   "id": "node/3814479446",
+   "lat": -33.924163,
+   "lon": 18.419535,
+   "kind": "shop/gift",
+   "name": "Cape Town Framed Gift",
+   "tags": {
+    "name": "Cape Town Framed Gift",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "way/24513065",
+   "lat": -33.93119,
+   "lon": 18.414843,
+   "kind": "amenity/school",
+   "name": "Cape Town High School",
+   "tags": {
+    "name": "Cape Town High School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/203346850",
+   "lat": -33.930283,
+   "lon": 18.416624,
+   "kind": "tourism/museum",
+   "name": "Cape Town Holocaust Centre",
+   "tags": {
+    "name": "Cape Town Holocaust Centre",
+    "tourism": "museum",
+    "opening_hours": "Su-Th 10:00-17:00; Fr 10:00-14:00",
+    "phone": "+27 21 462 5553",
+    "website": "https://www.ctholocaust.co.za/"
+   }
+  },
+  {
+   "id": "way/423510430",
+   "lat": -33.915989,
+   "lon": 18.427048,
+   "kind": "amenity/conference_centre",
+   "name": "Cape Town International Convention Centre (CTICC)",
+   "tags": {
+    "name": "Cape Town International Convention Centre (CTICC)",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "node/2358839095",
+   "lat": -33.922405,
+   "lon": 18.415717,
+   "kind": "tourism/hotel",
+   "name": "Cape Town Lodge",
+   "tags": {
+    "name": "Cape Town Lodge",
+    "tourism": "hotel",
+    "addr:street": "Buitengracht Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+2721 422 0030",
+    "website": "https://capetownlodge.co.za/"
+   }
+  },
+  {
+   "id": "relation/9790297",
+   "lat": -33.926994,
+   "lon": 18.423534,
+   "kind": "amenity/courthouse",
+   "name": "Cape Town Magistrate's Court",
+   "tags": {
+    "name": "Cape Town Magistrate's Court",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "node/13495027801",
+   "lat": -33.921275,
+   "lon": 18.419075,
+   "kind": "amenity/doctors",
+   "name": "Cape Town Med: Dr Laylah Fayker CT",
+   "tags": {
+    "name": "Cape Town Med: Dr Laylah Fayker CT",
+    "amenity": "doctors"
+   }
+  },
+  {
+   "id": "way/424123170",
+   "lat": -33.922665,
+   "lon": 18.427895,
+   "kind": "amenity/parking",
+   "name": "Cape Town Taxi Rank",
+   "tags": {
+    "name": "Cape Town Taxi Rank",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1058542635",
+   "lat": -33.933361,
+   "lon": 18.420389,
+   "kind": "amenity/school",
+   "name": "Cape Town Torah High School",
+   "tags": {
+    "name": "Cape Town Torah High School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/12423157375",
+   "lat": -33.934433,
+   "lon": 18.418044,
+   "kind": "shop/outdoor",
+   "name": "Cape Union Mart",
+   "tags": {
+    "name": "Cape Union Mart",
+    "shop": "outdoor",
+    "addr:street": "Myrtle Street",
+    "addr:housenumber": "6",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/4163133589",
+   "lat": -33.927165,
+   "lon": 18.421682,
+   "kind": "shop/department_store",
+   "name": "Cape Union Mart Head Office",
+   "tags": {
+    "name": "Cape Union Mart Head Office",
+    "shop": "department_store",
+    "addr:street": "Barrack Street",
+    "addr:housenumber": "34"
+   }
+  },
+  {
+   "id": "node/13422237631",
+   "lat": -33.920761,
+   "lon": 18.420015,
+   "kind": "shop/convenience",
+   "name": "Capepod Mini Market",
+   "tags": {
+    "name": "Capepod Mini Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/298991182",
+   "lat": -33.922863,
+   "lon": 18.427155,
+   "kind": "amenity/taxi",
+   "name": "Capetown Upper Deck Taxi Terminal",
+   "tags": {
+    "name": "Capetown Upper Deck Taxi Terminal",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/13413148576",
+   "lat": -33.92102,
+   "lon": 18.423279,
+   "kind": "amenity/bank",
+   "name": "Capitec Bank",
+   "tags": {
+    "name": "Capitec Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2298595417",
+   "lat": -33.925456,
+   "lon": 18.41567,
+   "kind": "amenity/restaurant",
+   "name": "Cappello",
+   "tags": {
+    "name": "Cappello",
+    "amenity": "restaurant",
+    "addr:street": "Bloem Street",
+    "addr:housenumber": "11A",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 426 6006",
+    "website": "https://cappello.co.za/"
+   }
+  },
+  {
+   "id": "node/4248163414",
+   "lat": -33.91881,
+   "lon": 18.421408,
+   "kind": "amenity/parking_space",
+   "name": "Car Returns",
+   "tags": {
+    "name": "Car Returns",
+    "amenity": "parking_space"
+   }
+  },
+  {
+   "id": "node/6505463386",
+   "lat": -33.920567,
+   "lon": 18.420271,
+   "kind": "shop/car_repair",
+   "name": "Car Service City",
+   "tags": {
+    "name": "Car Service City",
+    "shop": "car_repair",
+    "addr:street": "Loop Street",
+    "addr:housenumber": "49"
+   }
+  },
+  {
+   "id": "node/1387341913",
+   "lat": -33.926374,
+   "lon": 18.41576,
+   "kind": "amenity/restaurant",
+   "name": "Carne SA",
+   "tags": {
+    "name": "Carne SA",
+    "amenity": "restaurant",
+    "addr:street": "Keerom Street",
+    "addr:housenumber": "70",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://carne-sa.com/"
+   }
+  },
+  {
+   "id": "node/9283590425",
+   "lat": -33.926191,
+   "lon": 18.415251,
+   "kind": "tourism/hostel",
+   "name": "Carnival Court Backpackers",
+   "tags": {
+    "name": "Carnival Court Backpackers",
+    "tourism": "hostel",
+    "addr:street": "Long Street",
+    "addr:housenumber": "255",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 423 9003",
+    "website": "http://carnivalcourt.co.za/index.php"
+   }
+  },
+  {
+   "id": "node/1852788684",
+   "lat": -33.92063,
+   "lon": 18.421528,
+   "kind": "shop/alcohol",
+   "name": "Caroline's Fine Wine Cellar",
+   "tags": {
+    "name": "Caroline's Fine Wine Cellar",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/1955260317",
+   "lat": -33.934459,
+   "lon": 18.417915,
+   "kind": "amenity/cafe",
+   "name": "Cassis Salon de Thé",
+   "tags": {
+    "name": "Cassis Salon de Thé",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2164464363",
+   "lat": -33.928541,
+   "lon": 18.42459,
+   "kind": "amenity/restaurant",
+   "name": "Castle Hotel Bar",
+   "tags": {
+    "name": "Castle Hotel Bar",
+    "amenity": "restaurant",
+    "addr:street": "Constitution Street",
+    "addr:housenumber": "21",
+    "addr:city": "Cape Town",
+    "phone": "+27 60 658 4641",
+    "website": "https://thecastlehotelbar.co.za/"
+   }
+  },
+  {
+   "id": "node/300287343",
+   "lat": -33.926812,
+   "lon": 18.426035,
+   "kind": "tourism/guest_house",
+   "name": "Castle Inn",
+   "tags": {
+    "name": "Castle Inn",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/4242652393",
+   "lat": -33.925354,
+   "lon": 18.427965,
+   "kind": "tourism/museum",
+   "name": "Castle Military Museum",
+   "tags": {
+    "name": "Castle Military Museum",
+    "tourism": "museum",
+    "opening_hours": "Mo-Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/2229502966",
+   "lat": -33.92701,
+   "lon": 18.414303,
+   "kind": "tourism/hostel",
+   "name": "Cat & Moose",
+   "tags": {
+    "name": "Cat & Moose",
+    "tourism": "hostel",
+    "website": "http://www.catandmoose.co.za/"
+   }
+  },
+  {
+   "id": "node/2416665480",
+   "lat": -33.925876,
+   "lon": 18.421387,
+   "kind": "shop/mobile_phone",
+   "name": "Cell Zone",
+   "tags": {
+    "name": "Cell Zone",
+    "shop": "mobile_phone",
+    "phone": "+27 21 465 5884"
+   }
+  },
+  {
+   "id": "way/609225402",
+   "lat": -33.922881,
+   "lon": 18.419536,
+   "kind": "amenity/place_of_worship",
+   "name": "Central Methodist Church",
+   "tags": {
+    "name": "Central Methodist Church",
+    "amenity": "place_of_worship",
+    "website": "https://cmm.org.za/"
+   }
+  },
+  {
+   "id": "way/303876705",
+   "lat": -33.927054,
+   "lon": 18.415798,
+   "kind": "amenity/library",
+   "name": "Centre for the Book",
+   "tags": {
+    "name": "Centre for the Book",
+    "amenity": "library",
+    "addr:street": "Queen Victoria Street",
+    "addr:housenumber": "62"
+   }
+  },
+  {
+   "id": "node/5389761225",
+   "lat": -33.919783,
+   "lon": 18.416934,
+   "kind": "office/company",
+   "name": "Channel Mobile",
+   "tags": {
+    "name": "Channel Mobile",
+    "office": "company",
+    "addr:street": "Rose Street",
+    "addr:housenumber": "35",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "phone": "+27 79 577 6696",
+    "website": "https://www.channelmobile.co.za"
+   }
+  },
+  {
+   "id": "node/13421688205",
+   "lat": -33.921422,
+   "lon": 18.418933,
+   "kind": "amenity/bar",
+   "name": "Charles Hope",
+   "tags": {
+    "name": "Charles Hope",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/1033883086",
+   "lat": -33.92837,
+   "lon": 18.424744,
+   "kind": "shop/pastry",
+   "name": "Charly's Bakery",
+   "tags": {
+    "name": "Charly's Bakery",
+    "shop": "pastry",
+    "addr:street": "Canterbury Street",
+    "addr:housenumber": "38",
+    "addr:city": "Cape Town",
+    "opening_hours": "Tu-Fr 08:00-17:00; Sa 08:00-14:00",
+    "phone": "+27 21 461 5181",
+    "website": "https://charlysbakery.co.za/"
+   }
+  },
+  {
+   "id": "node/13338644801",
+   "lat": -33.921218,
+   "lon": 18.423067,
+   "kind": "shop/supermarket",
+   "name": "Checkers",
+   "tags": {
+    "name": "Checkers",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5536227334",
+   "lat": -33.919104,
+   "lon": 18.419991,
+   "kind": "amenity/restaurant",
+   "name": "Chefs Warehouse",
+   "tags": {
+    "name": "Chefs Warehouse",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "92"
+   }
+  },
+  {
+   "id": "node/5994248690",
+   "lat": -33.92085,
+   "lon": 18.418207,
+   "kind": "amenity/restaurant",
+   "name": "Chefs Warehouse",
+   "tags": {
+    "name": "Chefs Warehouse",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "92"
+   }
+  },
+  {
+   "id": "node/300283832",
+   "lat": -33.922479,
+   "lon": 18.42248,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Licken",
+   "tags": {
+    "name": "Chicken Licken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/300289460",
+   "lat": -33.924616,
+   "lon": 18.423563,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Licken",
+   "tags": {
+    "name": "Chicken Licken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/246268899",
+   "lat": -33.933459,
+   "lon": 18.419553,
+   "kind": "amenity/pharmacy",
+   "name": "Chinn's Corner Pharmacy",
+   "tags": {
+    "name": "Chinn's Corner Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Buitenkant Street",
+    "addr:housenumber": "169",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://www.alphapharmacies.co.za/department/chinns-corner-pharmacy/"
+   }
+  },
+  {
+   "id": "way/246187417",
+   "lat": -33.932641,
+   "lon": 18.421407,
+   "kind": "office/coworking",
+   "name": "CHIPS",
+   "tags": {
+    "name": "CHIPS",
+    "office": "coworking",
+    "addr:street": "Roodehek Street",
+    "addr:housenumber": "21",
+    "addr:city": "Cape Town",
+    "website": "https://chips.capetown/"
+   }
+  },
+  {
+   "id": "node/2416665482",
+   "lat": -33.925407,
+   "lon": 18.421517,
+   "kind": "amenity/doctors",
+   "name": "Church Square Medical Practice",
+   "tags": {
+    "name": "Church Square Medical Practice",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "way/423634817",
+   "lat": -33.917977,
+   "lon": 18.425296,
+   "kind": "tourism/hotel",
+   "name": "Circa Luxury Apartment Hotel On The Square",
+   "tags": {
+    "name": "Circa Luxury Apartment Hotel On The Square",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9685832495",
+   "lat": -33.927902,
+   "lon": 18.423589,
+   "kind": "shop/convenience",
+   "name": "Circle K",
+   "tags": {
+    "name": "Circle K",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/1068324187",
+   "lat": -33.934615,
+   "lon": 18.422954,
+   "kind": "amenity/veterinary",
+   "name": "CitiVet Gardens",
+   "tags": {
+    "name": "CitiVet Gardens",
+    "amenity": "veterinary",
+    "addr:street": "Aandbloem Street",
+    "addr:housenumber": "7",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa 09:00-13:00",
+    "phone": "+27 21 465 4244",
+    "website": "https://citivetgardens.co.za/"
+   }
+  },
+  {
+   "id": "way/44559788",
+   "lat": -33.929443,
+   "lon": 18.426403,
+   "kind": "amenity/university",
+   "name": "City Edge Residence",
+   "tags": {
+    "name": "City Edge Residence",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "way/1031712889",
+   "lat": -33.929177,
+   "lon": 18.425583,
+   "kind": "amenity/college",
+   "name": "City Residence",
+   "tags": {
+    "name": "City Residence",
+    "amenity": "college",
+    "website": "https://www.cct.edu.za/index.php/en/"
+   }
+  },
+  {
+   "id": "way/23106884",
+   "lat": -33.921988,
+   "lon": 18.429892,
+   "kind": "amenity/parking",
+   "name": "Civic Centre Outside Parking",
+   "tags": {
+    "name": "Civic Centre Outside Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4235520491",
+   "lat": -33.921699,
+   "lon": 18.428711,
+   "kind": "amenity/parking_entrance",
+   "name": "Civic Centre Parking",
+   "tags": {
+    "name": "Civic Centre Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4235520492",
+   "lat": -33.921741,
+   "lon": 18.428769,
+   "kind": "amenity/parking_entrance",
+   "name": "Civic Centre Parking",
+   "tags": {
+    "name": "Civic Centre Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4235520493",
+   "lat": -33.921782,
+   "lon": 18.428827,
+   "kind": "amenity/parking_entrance",
+   "name": "Civic Centre Parking",
+   "tags": {
+    "name": "Civic Centre Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/11730989469",
+   "lat": -33.925008,
+   "lon": 18.416487,
+   "kind": "shop/books",
+   "name": "Clarke's",
+   "tags": {
+    "name": "Clarke's",
+    "shop": "books",
+    "addr:street": "Long Street",
+    "addr:housenumber": "199",
+    "addr:postcode": "8001",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 10:30-14:00",
+    "phone": "+27 21 423 5739",
+    "website": "https://clarkesbooks.co.za/"
+   }
+  },
+  {
+   "id": "node/4657707590",
+   "lat": -33.922339,
+   "lon": 18.417097,
+   "kind": "amenity/restaurant",
+   "name": "Clarke's",
+   "tags": {
+    "name": "Clarke's",
+    "amenity": "restaurant",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "133",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "node/13413148584",
+   "lat": -33.91837,
+   "lon": 18.42322,
+   "kind": "amenity/pharmacy",
+   "name": "Clicks",
+   "tags": {
+    "name": "Clicks",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Tu 07:30-17:30; We 08:00-17:30; Th-Fr 07:30-17:30; Sa 08:00-13:00; Su closed",
+    "phone": "+27 21 418 1004; +27 21 418 3049",
+    "website": "https://clicks.co.za/store/Long-Street/1631"
+   }
+  },
+  {
+   "id": "node/13417633036",
+   "lat": -33.923398,
+   "lon": 18.419125,
+   "kind": "shop/chemist",
+   "name": "Clicks",
+   "tags": {
+    "name": "Clicks",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/1829588424",
+   "lat": -33.934193,
+   "lon": 18.417329,
+   "kind": "amenity/pharmacy",
+   "name": "Clicks",
+   "tags": {
+    "name": "Clicks",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo 08:00-19:30; Tu-We 09:00-19:30; Th-Fr 08:00-19:30; Sa 08:00-17:00; Su 09:00-17:00",
+    "phone": "+27 21 461 1077; +27 21 461 7845",
+    "website": "https://clicks.co.za/store/Gardens-Centre/112"
+   }
+  },
+  {
+   "id": "node/4251881588",
+   "lat": -33.917603,
+   "lon": 18.420821,
+   "kind": "office/lawyer",
+   "name": "Cliffe Dekker Hofmeyr",
+   "tags": {
+    "name": "Cliffe Dekker Hofmeyr",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/4251881587",
+   "lat": -33.917605,
+   "lon": 18.421065,
+   "kind": "amenity/parking_entrance",
+   "name": "Cliffe Dekker Hofmeyr Parking",
+   "tags": {
+    "name": "Cliffe Dekker Hofmeyr Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/13672652217",
+   "lat": -33.920957,
+   "lon": 18.422151,
+   "kind": "shop/chemist",
+   "name": "Cllicks Pharmacy",
+   "tags": {
+    "name": "Cllicks Pharmacy",
+    "shop": "chemist",
+    "addr:street": "Strand Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27214180568"
+   }
+  },
+  {
+   "id": "node/6202881386",
+   "lat": -33.919855,
+   "lon": 18.419889,
+   "kind": "shop/car",
+   "name": "Club 9",
+   "tags": {
+    "name": "Club 9",
+    "shop": "car",
+    "addr:street": "Strand Street",
+    "addr:postcode": "8001",
+    "website": "https://club9.co.za"
+   }
+  },
+  {
+   "id": "node/13167466401",
+   "lat": -33.932559,
+   "lon": 18.421543,
+   "kind": "amenity/car_rental",
+   "name": "Cobra Experience",
+   "tags": {
+    "name": "Cobra Experience",
+    "amenity": "car_rental",
+    "addr:street": "Solan Street",
+    "addr:housenumber": "19",
+    "addr:postcode": "8001",
+    "opening_hours": "Mo-Su 08:30-17:15",
+    "phone": "+27 72 812 2029",
+    "website": "https://cobraexperience.co.za/"
+   }
+  },
+  {
+   "id": "node/1595260330",
+   "lat": -33.916494,
+   "lon": 18.423495,
+   "kind": "amenity/restaurant",
+   "name": "Col’Cacchio",
+   "tags": {
+    "name": "Col’Cacchio",
+    "amenity": "restaurant",
+    "addr:street": "Hans Strijdom Avenue",
+    "addr:housenumber": "42",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "relation/11850872",
+   "lat": -33.926469,
+   "lon": 18.424069,
+   "kind": "amenity/college",
+   "name": "College of Cape Town (City Campus)",
+   "tags": {
+    "name": "College of Cape Town (City Campus)",
+    "amenity": "college",
+    "website": "https://cct.edu.za/index.php/en/campuses/city-main"
+   }
+  },
+  {
+   "id": "way/702211064",
+   "lat": -33.92714,
+   "lon": 18.42607,
+   "kind": "office/union",
+   "name": "Commission for Conciliation, Mediation and Arbitration (CCMA)",
+   "tags": {
+    "name": "Commission for Conciliation, Mediation and Arbitration (CCMA)",
+    "office": "union",
+    "addr:street": "Darling Street",
+    "addr:housenumber": "78",
+    "addr:city": "Cape Town",
+    "website": "https://www.ccma.org.za/"
+   }
+  },
+  {
+   "id": "way/8035472",
+   "lat": -33.927306,
+   "lon": 18.417115,
+   "kind": "leisure/garden",
+   "name": "Company's Garden",
+   "tags": {
+    "name": "Company's Garden",
+    "leisure": "garden",
+    "website": "https://www.capetown.gov.za/Family%20and%20home/see-all-city-facilities/our-recreational-facilities/District%20parks/The%20Company%27s%20Garden"
+   }
+  },
+  {
+   "id": "way/681868460",
+   "lat": -33.92673,
+   "lon": 18.416767,
+   "kind": "amenity/restaurant",
+   "name": "Company’s Garden Resturant",
+   "tags": {
+    "name": "Company’s Garden Resturant",
+    "amenity": "restaurant",
+    "addr:street": "Queen Victoria Street",
+    "addr:housenumber": "15",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Su 08:30-17:00",
+    "phone": "+27 21 423 2919",
+    "website": "https://thecompanysgarden.com/"
+   }
+  },
+  {
+   "id": "node/10690933007",
+   "lat": -33.919813,
+   "lon": 18.427639,
+   "kind": "office/diplomatic",
+   "name": "Consulado de Portugal",
+   "tags": {
+    "name": "Consulado de Portugal",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "way/414278012",
+   "lat": -33.921597,
+   "lon": 18.432045,
+   "kind": "office/diplomatic",
+   "name": "Consulate General of Angola",
+   "tags": {
+    "name": "Consulate General of Angola",
+    "office": "diplomatic",
+    "addr:street": "Hertzog Boulevard",
+    "addr:housenumber": "109",
+    "addr:city": "Cape Town",
+    "website": "https://angolanembassy-sa.ao/consular-services-page#"
+   }
+  },
+  {
+   "id": "node/7473369754",
+   "lat": -33.919038,
+   "lon": 18.423464,
+   "kind": "office/diplomatic",
+   "name": "Consulate of Belgium",
+   "tags": {
+    "name": "Consulate of Belgium",
+    "office": "diplomatic",
+    "addr:street": "Long Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "contact:website": "https://southafrica.diplomatie.belgium.be/en/embassy-and-consulates/consulate-cape-town"
+   }
+  },
+  {
+   "id": "node/5169804460",
+   "lat": -33.920254,
+   "lon": 18.422913,
+   "kind": "office/diplomatic",
+   "name": "Consulate of the Republic of Namibia",
+   "tags": {
+    "name": "Consulate of the Republic of Namibia",
+    "office": "diplomatic",
+    "addr:street": "Riebeek Street",
+    "addr:housenumber": "9",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 419 2810",
+    "website": "http://namibiaconsulate.co.za"
+   }
+  },
+  {
+   "id": "node/13826853262",
+   "lat": -33.917432,
+   "lon": 18.421813,
+   "kind": "amenity/cafe",
+   "name": "Cookie Co.",
+   "tags": {
+    "name": "Cookie Co.",
+    "amenity": "cafe",
+    "addr:street": "Bree Street",
+    "addr:housenumber": "16",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa 09:00-16:00; Su 09:00-13:00; PH unknown",
+    "phone": "+27 66 185 5013",
+    "website": "https://cookieco.co.za/"
+   }
+  },
+  {
+   "id": "node/2358839098",
+   "lat": -33.922262,
+   "lon": 18.415857,
+   "kind": "amenity/fast_food",
+   "name": "Cookies & Cream",
+   "tags": {
+    "name": "Cookies & Cream",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "relation/13479365",
+   "lat": -33.926268,
+   "lon": 18.413552,
+   "kind": "amenity/place_of_worship",
+   "name": "Coowatool Islam Mosque",
+   "tags": {
+    "name": "Coowatool Islam Mosque",
+    "amenity": "place_of_worship",
+    "addr:street": "Loop Street",
+    "addr:housenumber": "214",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/13417793104",
+   "lat": -33.924931,
+   "lon": 18.415907,
+   "kind": "amenity/restaurant",
+   "name": "Copa",
+   "tags": {
+    "name": "Copa",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4818133022",
+   "lat": -33.925561,
+   "lon": 18.415491,
+   "kind": "amenity/cafe",
+   "name": "Copacabana Cafe",
+   "tags": {
+    "name": "Copacabana Cafe",
+    "amenity": "cafe",
+    "addr:street": "Bloem Street"
+   }
+  },
+  {
+   "id": "node/5518826968",
+   "lat": -33.923813,
+   "lon": 18.415481,
+   "kind": "amenity/bar",
+   "name": "Crazy Horse",
+   "tags": {
+    "name": "Crazy Horse",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4242581617",
+   "lat": -33.92346,
+   "lon": 18.420692,
+   "kind": "tourism/artwork",
+   "name": "Creative Nestling",
+   "tags": {
+    "name": "Creative Nestling",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/965357322",
+   "lat": -33.9173,
+   "lon": 18.429452,
+   "kind": "amenity/conference_centre",
+   "name": "CTICC 2",
+   "tags": {
+    "name": "CTICC 2",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "node/4224609896",
+   "lat": -33.916052,
+   "lon": 18.428491,
+   "kind": "amenity/parking_entrance",
+   "name": "CTICC Parking P3",
+   "tags": {
+    "name": "CTICC Parking P3",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4224609897",
+   "lat": -33.916088,
+   "lon": 18.428541,
+   "kind": "amenity/parking_entrance",
+   "name": "CTICC Parking P3",
+   "tags": {
+    "name": "CTICC Parking P3",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/300279837",
+   "lat": -33.919188,
+   "lon": 18.425359,
+   "kind": "amenity/pharmacy",
+   "name": "Culemborg Pharmacy",
+   "tags": {
+    "name": "Culemborg Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/8682397888",
+   "lat": -33.921324,
+   "lon": 18.418256,
+   "kind": "amenity/bar",
+   "name": "Culture Wine Bar",
+   "tags": {
+    "name": "Culture Wine Bar",
+    "amenity": "bar",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "103",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "Tu-Fr 16:00-00:00; Sa 12:00-00:00",
+    "phone": "+27 87 153 5246",
+    "website": "https://www.culturewinebar.com"
+   }
+  },
+  {
+   "id": "node/9896815690",
+   "lat": -33.927478,
+   "lon": 18.430831,
+   "kind": "amenity/school",
+   "name": "Curro Foreshore",
+   "tags": {
+    "name": "Curro Foreshore",
+    "amenity": "school",
+    "website": "https://www.curro.co.za/"
+   }
+  },
+  {
+   "id": "way/1032959265",
+   "lat": -33.929251,
+   "lon": 18.423478,
+   "kind": "office/company",
+   "name": "Cybersmart",
+   "tags": {
+    "name": "Cybersmart",
+    "office": "company",
+    "website": "https://www.cybersmart.co.za/"
+   }
+  },
+  {
+   "id": "way/324286025",
+   "lat": -33.915381,
+   "lon": 18.418809,
+   "kind": "amenity/pub",
+   "name": "Da Gama's",
+   "tags": {
+    "name": "Da Gama's",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/300287198",
+   "lat": -33.925358,
+   "lon": 18.427402,
+   "kind": "amenity/cafe",
+   "name": "De Goewerneur",
+   "tags": {
+    "name": "De Goewerneur",
+    "amenity": "cafe",
+    "phone": "+27 21 787 1202"
+   }
+  },
+  {
+   "id": "node/1955254989",
+   "lat": -33.932885,
+   "lon": 18.415119,
+   "kind": "amenity/fast_food",
+   "name": "Debonairs Express",
+   "tags": {
+    "name": "Debonairs Express",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13421688202",
+   "lat": -33.921004,
+   "lon": 18.421513,
+   "kind": "amenity/fast_food",
+   "name": "Debonairs Pizza",
+   "tags": {
+    "name": "Debonairs Pizza",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 11:00-22:00",
+    "phone": "+27 21 422 0499",
+    "website": "https://locations.debonairspizza.co.za/restaurants-33StrandStreet-DebonairsPizzaCapeTownCBD"
+   }
+  },
+  {
+   "id": "node/9553954109",
+   "lat": -33.925988,
+   "lon": 18.420921,
+   "kind": "office/government",
+   "name": "Deeds Office: Cape Town",
+   "tags": {
+    "name": "Deeds Office: Cape Town",
+    "office": "government",
+    "website": "https://www.deeds.gov.za/index.php"
+   }
+  },
+  {
+   "id": "node/6164246686",
+   "lat": -33.93354,
+   "lon": 18.419462,
+   "kind": "amenity/cafe",
+   "name": "Deluxe",
+   "tags": {
+    "name": "Deluxe",
+    "amenity": "cafe",
+    "addr:street": "Buitenkant Street",
+    "addr:housenumber": "171A"
+   }
+  },
+  {
+   "id": "node/13421688203",
+   "lat": -33.921538,
+   "lon": 18.420354,
+   "kind": "amenity/dentist",
+   "name": "Dental Studio",
+   "tags": {
+    "name": "Dental Studio",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "way/703504035",
+   "lat": -33.928241,
+   "lon": 18.426255,
+   "kind": "office/government",
+   "name": "Department of Cultural Affairs & Sport",
+   "tags": {
+    "name": "Department of Cultural Affairs & Sport",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/390223806",
+   "lat": -33.927657,
+   "lon": 18.422118,
+   "kind": "office/government",
+   "name": "Department of Home Affairs",
+   "tags": {
+    "name": "Department of Home Affairs",
+    "office": "government",
+    "addr:street": "Barrack Street",
+    "addr:housenumber": "56",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "http://www.dha.gov.za/index.php"
+   }
+  },
+  {
+   "id": "node/2696483638",
+   "lat": -33.92394,
+   "lon": 18.416842,
+   "kind": "office/government",
+   "name": "Department of Transport and Public Works",
+   "tags": {
+    "name": "Department of Transport and Public Works",
+    "office": "government",
+    "addr:street": "Dorp Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 07:00-16:00"
+   }
+  },
+  {
+   "id": "node/9174562472",
+   "lat": -33.917927,
+   "lon": 18.423531,
+   "kind": "shop/furniture",
+   "name": "Designer Chair Warehouse",
+   "tags": {
+    "name": "Designer Chair Warehouse",
+    "shop": "furniture",
+    "addr:street": "Hans Strijdom Avenue",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+27 21 286 0057",
+    "website": "https://designerchairwarehouse.com/"
+   }
+  },
+  {
+   "id": "node/13422237624",
+   "lat": -33.921244,
+   "lon": 18.418713,
+   "kind": "amenity/nightclub",
+   "name": "Destiny",
+   "tags": {
+    "name": "Destiny",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/6569993485",
+   "lat": -33.927108,
+   "lon": 18.414115,
+   "kind": "shop/travel_agency",
+   "name": "Detour Africa Tours and Safari",
+   "tags": {
+    "name": "Detour Africa Tours and Safari",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/2099723865",
+   "lat": -33.927533,
+   "lon": 18.425085,
+   "kind": "amenity/restaurant",
+   "name": "Dias Tavern",
+   "tags": {
+    "name": "Dias Tavern",
+    "amenity": "restaurant",
+    "addr:street": "Caledon Street",
+    "addr:housenumber": "15",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 465 7547",
+    "website": "http://www.diastavern.co.za/"
+   }
+  },
+  {
+   "id": "node/4408425290",
+   "lat": -33.923769,
+   "lon": 18.417475,
+   "kind": "shop/shoes",
+   "name": "Diomande",
+   "tags": {
+    "name": "Diomande",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/894929092",
+   "lat": -33.92872,
+   "lon": 18.426075,
+   "kind": "amenity/clinic",
+   "name": "District Six Community Day Centre",
+   "tags": {
+    "name": "District Six Community Day Centre",
+    "amenity": "clinic",
+    "healthcare": "yes",
+    "addr:street": "Caledon Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "way/250299433",
+   "lat": -33.927811,
+   "lon": 18.423746,
+   "kind": "tourism/museum",
+   "name": "District Six Museum",
+   "tags": {
+    "name": "District Six Museum",
+    "tourism": "museum",
+    "addr:street": "Buitenkant Street",
+    "addr:housenumber": "25A",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Sa 09:00-16:00",
+    "phone": "+27 21 466 7200",
+    "website": "https://www.districtsix.co.za/"
+   }
+  },
+  {
+   "id": "node/5173384121",
+   "lat": -33.916687,
+   "lon": 18.418739,
+   "kind": "amenity/car_rental",
+   "name": "Dollar/Thrifty Car Rental",
+   "tags": {
+    "name": "Dollar/Thrifty Car Rental",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/5994204412",
+   "lat": -33.921252,
+   "lon": 18.418284,
+   "kind": "amenity/cafe",
+   "name": "Dough",
+   "tags": {
+    "name": "Dough",
+    "amenity": "cafe",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/6259221086",
+   "lat": -33.928396,
+   "lon": 18.412625,
+   "kind": "shop/clothes",
+   "name": "Dreamland Vintage",
+   "tags": {
+    "name": "Dreamland Vintage",
+    "shop": "clothes",
+    "addr:street": "Beckham Street",
+    "addr:housenumber": "7",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "way/425009065",
+   "lat": -33.918857,
+   "lon": 18.419335,
+   "kind": "office/diplomatic",
+   "name": "Dutch Consulate General",
+   "tags": {
+    "name": "Dutch Consulate General",
+    "office": "diplomatic",
+    "addr:street": "Strand Street",
+    "addr:housenumber": "100",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/13417536339",
+   "lat": -33.921843,
+   "lon": 18.420024,
+   "kind": "shop/lighting",
+   "name": "Eagle Lighting",
+   "tags": {
+    "name": "Eagle Lighting",
+    "shop": "lighting"
+   }
+  },
+  {
+   "id": "node/5896350561",
+   "lat": -33.928392,
+   "lon": 18.423746,
+   "kind": "shop/bicycle",
+   "name": "East City Cycles",
+   "tags": {
+    "name": "East City Cycles",
+    "shop": "bicycle",
+    "phone": "+27214266000"
+   }
+  },
+  {
+   "id": "node/3341100360",
+   "lat": -33.924628,
+   "lon": 18.422326,
+   "kind": "amenity/restaurant",
+   "name": "Eastern Food Bazaar",
+   "tags": {
+    "name": "Eastern Food Bazaar",
+    "amenity": "restaurant",
+    "addr:street": "Longmarket Street",
+    "addr:housenumber": "96",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr,Sa 11:00-22:30",
+    "phone": "+27 21 461 2458",
+    "website": "https://www.easternfoodbazaar.co.za/"
+   }
+  },
+  {
+   "id": "node/9517044013",
+   "lat": -33.928526,
+   "lon": 18.42417,
+   "kind": "office/company",
+   "name": "Educo",
+   "tags": {
+    "name": "Educo",
+    "office": "company",
+    "addr:street": "Harrington Street",
+    "addr:housenumber": "61",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 462 2233",
+    "website": "https://educo.co.za/"
+   }
+  },
+  {
+   "id": "node/9276275817",
+   "lat": -33.928575,
+   "lon": 18.41203,
+   "kind": "amenity/restaurant",
+   "name": "Egghead",
+   "tags": {
+    "name": "Egghead",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6476651259",
+   "lat": -33.920488,
+   "lon": 18.424382,
+   "kind": "office/lawyer",
+   "name": "Eisenberg & Associates",
+   "tags": {
+    "name": "Eisenberg & Associates",
+    "office": "lawyer",
+    "addr:street": "Adderley Street",
+    "addr:housenumber": "4",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+27 21 421 7003",
+    "website": "https://www.eisenberg.co.za/"
+   }
+  },
+  {
+   "id": "node/11162085605",
+   "lat": -33.926964,
+   "lon": 18.434894,
+   "kind": "office/company",
+   "name": "Electrum",
+   "tags": {
+    "name": "Electrum",
+    "office": "company",
+    "addr:street": "Newmarket Street",
+    "addr:housenumber": "16A",
+    "addr:postcode": "8001",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "http://www.electrum.io"
+   }
+  },
+  {
+   "id": "relation/9775847",
+   "lat": -33.928402,
+   "lon": 18.426774,
+   "kind": "amenity/social_facility",
+   "name": "Elizabeth Roos Home",
+   "tags": {
+    "name": "Elizabeth Roos Home",
+    "amenity": "social_facility",
+    "addr:street": "Caledon Street",
+    "addr:housenumber": "61",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 462 1638"
+   }
+  },
+  {
+   "id": "node/12289683248",
+   "lat": -33.932109,
+   "lon": 18.424965,
+   "kind": "amenity/fuel",
+   "name": "Engen",
+   "tags": {
+    "name": "Engen",
+    "amenity": "fuel",
+    "addr:street": "Roeland Street",
+    "addr:housenumber": "107",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 465 0296"
+   }
+  },
+  {
+   "id": "node/12289683471",
+   "lat": -33.932978,
+   "lon": 18.414956,
+   "kind": "amenity/fuel",
+   "name": "Engen",
+   "tags": {
+    "name": "Engen",
+    "amenity": "fuel",
+    "addr:street": "Annandale Street",
+    "addr:housenumber": "27",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 461 4320"
+   }
+  },
+  {
+   "id": "node/9517053599",
+   "lat": -33.928501,
+   "lon": 18.424673,
+   "kind": "amenity/bar",
+   "name": "Escobar",
+   "tags": {
+    "name": "Escobar",
+    "amenity": "bar",
+    "addr:street": "Canterbury Street",
+    "addr:housenumber": "40-42",
+    "addr:city": "Cape Town",
+    "website": "https://escobarcapetown.co.za/"
+   }
+  },
+  {
+   "id": "node/6164246491",
+   "lat": -33.921447,
+   "lon": 18.417586,
+   "kind": "shop/shoes",
+   "name": "Espadril",
+   "tags": {
+    "name": "Espadril",
+    "shop": "shoes",
+    "addr:street": "Breë Street",
+    "addr:housenumber": "100"
+   }
+  },
+  {
+   "id": "way/246180746",
+   "lat": -33.932358,
+   "lon": 18.426166,
+   "kind": "amenity/studio",
+   "name": "eTV",
+   "tags": {
+    "name": "eTV",
+    "amenity": "studio",
+    "addr:street": "Stirling Street",
+    "addr:housenumber": "4",
+    "addr:city": "Cape Town",
+    "website": "https://www.etv.co.za/"
+   }
+  },
+  {
+   "id": "node/2561845520",
+   "lat": -33.916895,
+   "lon": 18.420475,
+   "kind": "amenity/car_rental",
+   "name": "Europcar",
+   "tags": {
+    "name": "Europcar",
+    "amenity": "car_rental",
+    "addr:street": "Prestwich Street",
+    "addr:housenumber": "5",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "way/425076331",
+   "lat": -33.918969,
+   "lon": 18.419568,
+   "kind": "amenity/place_of_worship",
+   "name": "Evangelical Lutheran Church Strand Street",
+   "tags": {
+    "name": "Evangelical Lutheran Church Strand Street",
+    "amenity": "place_of_worship",
+    "addr:street": "Strand Street",
+    "addr:housenumber": "98",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/14123626801",
+   "lat": -33.929994,
+   "lon": 18.419124,
+   "kind": "amenity/nightclub",
+   "name": "Evol",
+   "tags": {
+    "name": "Evol",
+    "amenity": "nightclub",
+    "addr:street": "Hope Street",
+    "addr:housenumber": "69",
+    "addr:postcode": "8001"
+   }
+  },
+  {
+   "id": "way/23106938",
+   "lat": -33.919339,
+   "lon": 18.417963,
+   "kind": "amenity/parking",
+   "name": "Fashion TV Parking",
+   "tags": {
+    "name": "Fashion TV Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/423033566",
+   "lat": -33.916306,
+   "lon": 18.417462,
+   "kind": "amenity/restaurant",
+   "name": "Fiesta",
+   "tags": {
+    "name": "Fiesta",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/255550951",
+   "lat": -33.916659,
+   "lon": 18.420906,
+   "kind": "amenity/pub",
+   "name": "Fireman's Arms",
+   "tags": {
+    "name": "Fireman's Arms",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/44559792",
+   "lat": -33.93243,
+   "lon": 18.424425,
+   "kind": "office/company",
+   "name": "Firstsource",
+   "tags": {
+    "name": "Firstsource",
+    "office": "company",
+    "addr:street": "Roeland Street",
+    "addr:housenumber": "78",
+    "addr:city": "Cape Town",
+    "website": "https://www.firstsource.com"
+   }
+  },
+  {
+   "id": "node/12176627244",
+   "lat": -33.929137,
+   "lon": 18.423251,
+   "kind": "shop/clothes",
+   "name": "Fjällräven",
+   "tags": {
+    "name": "Fjällräven",
+    "shop": "clothes",
+    "addr:street": "Harrington Street",
+    "addr:housenumber": "99",
+    "addr:city": "Cape Town",
+    "website": "https://justlikepapa.com/pages/fjallraven"
+   }
+  },
+  {
+   "id": "node/2696471507",
+   "lat": -33.925741,
+   "lon": 18.414735,
+   "kind": "tourism/hotel",
+   "name": "Flatrock Suites",
+   "tags": {
+    "name": "Flatrock Suites",
+    "tourism": "hotel",
+    "addr:street": "Buiten Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/14002025108",
+   "lat": -33.934864,
+   "lon": 18.417996,
+   "kind": "shop/travel_agency",
+   "name": "Flight Centre",
+   "tags": {
+    "name": "Flight Centre",
+    "shop": "travel_agency",
+    "addr:street": "Mill Street",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/13422237629",
+   "lat": -33.920176,
+   "lon": 18.420291,
+   "kind": "amenity/bank",
+   "name": "FNB",
+   "tags": {
+    "name": "FNB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5648851321",
+   "lat": -33.917613,
+   "lon": 18.422283,
+   "kind": "amenity/cafe",
+   "name": "Folk Cafe",
+   "tags": {
+    "name": "Folk Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4733553004",
+   "lat": -33.924546,
+   "lon": 18.416719,
+   "kind": "amenity/fast_food",
+   "name": "Food Inn India",
+   "tags": {
+    "name": "Food Inn India",
+    "amenity": "fast_food",
+    "addr:street": "Leeuwen Street",
+    "addr:postcode": "8000",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/1856871659",
+   "lat": -33.917752,
+   "lon": 18.423434,
+   "kind": "amenity/restaurant",
+   "name": "Food Lover's Eatery",
+   "tags": {
+    "name": "Food Lover's Eatery",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3814479447",
+   "lat": -33.92318,
+   "lon": 18.420066,
+   "kind": "amenity/food_court",
+   "name": "Food Lover's Market",
+   "tags": {
+    "name": "Food Lover's Market",
+    "amenity": "food_court"
+   }
+  },
+  {
+   "id": "way/44559783",
+   "lat": -33.930123,
+   "lon": 18.424076,
+   "kind": "shop/supermarket",
+   "name": "Food Lover's Market",
+   "tags": {
+    "name": "Food Lover's Market",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/828433139",
+   "lat": -33.917472,
+   "lon": 18.423654,
+   "kind": "shop/convenience",
+   "name": "Food Lovers Market",
+   "tags": {
+    "name": "Food Lovers Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/5222912937",
+   "lat": -33.922265,
+   "lon": 18.419175,
+   "kind": "amenity/restaurant",
+   "name": "Fork Tapas & Pinchos Bar",
+   "tags": {
+    "name": "Fork Tapas & Pinchos Bar",
+    "amenity": "restaurant",
+    "addr:street": "Long Street",
+    "addr:housenumber": "84",
+    "addr:postcode": "8000"
+   }
+  },
+  {
+   "id": "node/1813819167",
+   "lat": -33.922554,
+   "lon": 18.423371,
+   "kind": "shop/clothes",
+   "name": "Foschini",
+   "tags": {
+    "name": "Foschini",
+    "shop": "clothes",
+    "website": "https://bash.com/store/foschini-golden-acre-8001/000025"
+   }
+  },
+  {
+   "id": "node/300229389",
+   "lat": -33.919727,
+   "lon": 18.424713,
+   "kind": "tourism/hotel",
+   "name": "Fountains Hotel",
+   "tags": {
+    "name": "Fountains Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4256069747",
+   "lat": -33.91976,
+   "lon": 18.424446,
+   "kind": "amenity/parking_entrance",
+   "name": "Fountains Hotel Parking",
+   "tags": {
+    "name": "Fountains Hotel Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/300415512",
+   "lat": -33.927849,
+   "lon": 18.415161,
+   "kind": "office/diplomatic",
+   "name": "French Consulate",
+   "tags": {
+    "name": "French Consulate",
+    "office": "diplomatic",
+    "addr:street": "Queen Victoria Street",
+    "addr:housenumber": "78",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27 21 423 1575",
+    "website": "https://lecap.consulfrance.org/"
+   }
+  },
+  {
+   "id": "node/1180538419",
+   "lat": -33.93297,
+   "lon": 18.421697,
+   "kind": "shop/laundry",
+   "name": "Fresh",
+   "tags": {
+    "name": "Fresh",
+    "shop": "laundry",
+    "phone": "+27 21 461 6992"
+   }
+  },
+  {
+   "id": "node/2333267319",
+   "lat": -33.925418,
+   "lon": 18.412619,
+   "kind": "shop/convenience",
+   "name": "FreshStop",
+   "tags": {
+    "name": "FreshStop",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/1008212183",
+   "lat": -33.927646,
+   "lon": 18.433328,
+   "kind": "shop/convenience",
+   "name": "FreshStop",
+   "tags": {
+    "name": "FreshStop",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/1157948922",
+   "lat": -33.924485,
+   "lon": 18.41353,
+   "kind": "amenity/fuel",
+   "name": "Fuel1",
+   "tags": {
+    "name": "Fuel1",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/6398607985",
+   "lat": -33.92465,
+   "lon": 18.421747,
+   "kind": "amenity/restaurant",
+   "name": "Fyn Restaurant",
+   "tags": {
+    "name": "Fyn Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Parliament Street",
+    "addr:housenumber": "37",
+    "addr:postcode": "8000",
+    "website": "https://fynrestaurant.com/"
+   }
+  },
+  {
+   "id": "way/532634917",
+   "lat": -33.934093,
+   "lon": 18.419526,
+   "kind": "amenity/bus_station",
+   "name": "Gardens",
+   "tags": {
+    "name": "Gardens",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "way/44559820",
+   "lat": -33.934469,
+   "lon": 18.417983,
+   "kind": "shop/mall",
+   "name": "Gardens Centre",
+   "tags": {
+    "name": "Gardens Centre",
+    "shop": "mall",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00; Su 09:00-14:00",
+    "website": "https://www.gardensshoppingcentre.co.za/"
+   }
+  },
+  {
+   "id": "way/448258757",
+   "lat": -33.930281,
+   "lon": 18.416075,
+   "kind": "amenity/school",
+   "name": "Gardens Commercial High School",
+   "tags": {
+    "name": "Gardens Commercial High School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1087508515",
+   "lat": -33.93349,
+   "lon": 18.419655,
+   "kind": "shop/garden_centre",
+   "name": "Gardens Nursery",
+   "tags": {
+    "name": "Gardens Nursery",
+    "shop": "garden_centre",
+    "addr:street": "Scott Street",
+    "addr:housenumber": "18A",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "way/203346851",
+   "lat": -33.92977,
+   "lon": 18.416549,
+   "kind": "amenity/place_of_worship",
+   "name": "Gardens Shul",
+   "tags": {
+    "name": "Gardens Shul",
+    "amenity": "place_of_worship",
+    "website": "https://www.gardensshul.org/"
+   }
+  },
+  {
+   "id": "node/11483309002",
+   "lat": -33.928427,
+   "lon": 18.412002,
+   "kind": "office/educational_institution",
+   "name": "Get Onboard Superyacht Academy",
+   "tags": {
+    "name": "Get Onboard Superyacht Academy",
+    "office": "educational_institution",
+    "addr:street": "Kloof Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "phone": "+27631799392",
+    "website": "https://www.get-onboard.com/"
+   }
+  },
+  {
+   "id": "node/6596023286",
+   "lat": -33.91618,
+   "lon": 18.42318,
+   "kind": "shop/bicycle",
+   "name": "Giant",
+   "tags": {
+    "name": "Giant",
+    "shop": "bicycle",
+    "addr:street": "Hans Strijdom Avenue",
+    "addr:housenumber": "42",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 08:00-17:30, Sa 09:00-13:00",
+    "phone": "+27 21 286 1089",
+    "website": "http://www.giantcapetown.co.za/"
+   }
+  },
+  {
+   "id": "node/5709043851",
+   "lat": -33.918944,
+   "lon": 18.421493,
+   "kind": "amenity/cafe",
+   "name": "Giulio's",
+   "tags": {
+    "name": "Giulio's",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa, Su 08:00-12:30"
+   }
+  },
+  {
+   "id": "node/2688449781",
+   "lat": -33.919508,
+   "lon": 18.420129,
+   "kind": "shop/car_repair",
+   "name": "GlasFit",
+   "tags": {
+    "name": "GlasFit",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/448256885",
+   "lat": -33.928185,
+   "lon": 18.418087,
+   "kind": "office/government",
+   "name": "Good Hope Building",
+   "tags": {
+    "name": "Good Hope Building",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/23346037",
+   "lat": -33.926656,
+   "lon": 18.431436,
+   "kind": "amenity/events_venue",
+   "name": "Good Hope Centre",
+   "tags": {
+    "name": "Good Hope Centre",
+    "amenity": "events_venue"
+   }
+  },
+  {
+   "id": "way/24522082",
+   "lat": -33.932944,
+   "lon": 18.416975,
+   "kind": "amenity/school",
+   "name": "Good Hope Seminary High School",
+   "tags": {
+    "name": "Good Hope Seminary High School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4723921343",
+   "lat": -33.920769,
+   "lon": 18.423544,
+   "kind": "amenity/language_school",
+   "name": "Good Hope Studies",
+   "tags": {
+    "name": "Good Hope Studies",
+    "amenity": "language_school",
+    "addr:street": "Saint George's Mall",
+    "addr:housenumber": "5",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town"
+   }
+  },
+  {
+   "id": "node/300281632",
+   "lat": -33.920854,
+   "lon": 18.420701,
+   "kind": "amenity/restaurant",
+   "name": "Gourmet Burger",
+   "tags": {
+    "name": "Gourmet Burger",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2696477141",
+   "lat": -33.924187,
+   "lon": 18.417026,
+   "kind": "office/government",
+   "name": "Government Walk-In Centre",
+   "tags": {
+    "name": "Government Walk-In Centre",
+    "office": "government",
+    "addr:street": "Long Street",
+    "addr:housenumber": "142",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/9711754176",
+   "lat": -33.916407,
+   "lon": 18.423424,
+   "kind": "office/association",
+   "name": "GreenCape",
+   "tags": {
+    "name": "GreenCape",
+    "office": "association",
+    "addr:street": "Hans Strijdom Avenue",
+    "addr:housenumber": "42",
+    "addr:postcode": "8001",
+    "addr:city": "Cape Town",
+    "website": "https://www.greencape.co.za/"
+   }
+  },
+  {
+   "id": "way/23893904",
+   "lat": -33.922707,
+   "lon": 18.420084,
+   "kind": "amenity/marketplace",
+   "name": "Greenmarket Square",
+   "tags": {
+    "name": "Greenmarket Square",
+    "amenity": "marketplace",
+    "tourism": "attraction",
+    "opening_hours": "Mo-Sa 09:00-16:00"
+   }
+  }
+ ]
+}

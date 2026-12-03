@@ -1,0 +1,2763 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "lisbon",
+ "point": {
+  "lat": 38.70804,
+  "lon": -9.13902
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T21:40:30.654Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T21:39:35Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/1194934441",
+   "lat": 38.714659,
+   "lon": -9.144858,
+   "kind": "amenity/restaurant",
+   "name": "100 Maneiras",
+   "tags": {
+    "name": "100 Maneiras",
+    "amenity": "restaurant",
+    "website": "https://www.restaurante100maneiras.com"
+   }
+  },
+  {
+   "id": "node/1194938018",
+   "lat": 38.710978,
+   "lon": -9.144892,
+   "kind": "amenity/restaurant",
+   "name": "1º de Maio",
+   "tags": {
+    "name": "1º de Maio",
+    "amenity": "restaurant",
+    "addr:street": "Rua de Atalaia",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/489736332",
+   "lat": 38.710682,
+   "lon": -9.142012,
+   "kind": "amenity/cafe",
+   "name": "A Brasileira",
+   "tags": {
+    "name": "A Brasileira",
+    "amenity": "cafe",
+    "addr:street": "Rua Garrett",
+    "addr:housenumber": "120/122",
+    "addr:postcode": "1200-273",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su 08:00-02:00",
+    "phone": "+351 21 346 9541"
+   }
+  },
+  {
+   "id": "node/1952693681",
+   "lat": 38.715963,
+   "lon": -9.147495,
+   "kind": "amenity/restaurant",
+   "name": "A Cevicheria",
+   "tags": {
+    "name": "A Cevicheria",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:30-24:00"
+   }
+  },
+  {
+   "id": "node/2474724210",
+   "lat": 38.711595,
+   "lon": -9.127277,
+   "kind": "amenity/restaurant",
+   "name": "A Muralha Tasca Tipica",
+   "tags": {
+    "name": "A Muralha Tasca Tipica",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Jardim do Tabaco",
+    "addr:housenumber": "112",
+    "addr:postcode": "1100-288",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 12:00-23:00",
+    "phone": "+351 218 867 089"
+   }
+  },
+  {
+   "id": "node/1131783095",
+   "lat": 38.715696,
+   "lon": -9.141013,
+   "kind": "amenity/cafe",
+   "name": "A Padaria Portuguesa",
+   "tags": {
+    "name": "A Padaria Portuguesa",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Praça dos Restauradores",
+    "addr:housenumber": "66;68",
+    "addr:postcode": "1250-188",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/1802158801",
+   "lat": 38.711631,
+   "lon": -9.144132,
+   "kind": "amenity/pub",
+   "name": "A Tasca do Chico",
+   "tags": {
+    "name": "A Tasca do Chico",
+    "amenity": "pub",
+    "addr:street": "Rua do Diário de Notícias",
+    "addr:housenumber": "39",
+    "addr:postcode": "1200-108",
+    "opening_hours": "Su-Th 19:00-02:00; Fr-Sa 19:00-04:00",
+    "phone": "+351 961 339696",
+    "website": "https://www.tascadochico.com"
+   }
+  },
+  {
+   "id": "node/490185689",
+   "lat": 38.712975,
+   "lon": -9.141632,
+   "kind": "amenity/restaurant",
+   "name": "Adega da Condessa",
+   "tags": {
+    "name": "Adega da Condessa",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Condessa",
+    "addr:housenumber": "52",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/1194935014",
+   "lat": 38.714782,
+   "lon": -9.144925,
+   "kind": "amenity/restaurant",
+   "name": "Adega do Teixeira",
+   "tags": {
+    "name": "Adega do Teixeira",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2381320350",
+   "lat": 38.7118,
+   "lon": -9.128384,
+   "kind": "amenity/restaurant",
+   "name": "Alfama Grill (Casa de Fado)",
+   "tags": {
+    "name": "Alfama Grill (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1916919644",
+   "lat": 38.710814,
+   "lon": -9.151335,
+   "kind": "amenity/cafe",
+   "name": "Alva",
+   "tags": {
+    "name": "Alva",
+    "amenity": "cafe",
+    "addr:street": "Rua dos Poiais de São Bento",
+    "addr:housenumber": "84",
+    "addr:postcode": "1200"
+   }
+  },
+  {
+   "id": "node/2381325217",
+   "lat": 38.709674,
+   "lon": -9.130797,
+   "kind": "amenity/restaurant",
+   "name": "Amigo António (Casa de Fado)",
+   "tags": {
+    "name": "Amigo António (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2329873202",
+   "lat": 38.710587,
+   "lon": -9.14012,
+   "kind": "amenity/bar",
+   "name": "Apprazível",
+   "tags": {
+    "name": "Apprazível",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/489793044",
+   "lat": 38.711945,
+   "lon": -9.1417,
+   "kind": "amenity/restaurant",
+   "name": "Aqui há Peixe",
+   "tags": {
+    "name": "Aqui há Peixe",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Trindade",
+    "addr:housenumber": "18A",
+    "addr:postcode": "1200-468",
+    "addr:city": "Lisboa",
+    "opening_hours": "Tu-Sa 12:00-22:30",
+    "phone": "+351 910 161 444",
+    "website": "https://aquihapeixe.pt/"
+   }
+  },
+  {
+   "id": "node/1846906942",
+   "lat": 38.707725,
+   "lon": -9.137777,
+   "kind": "tourism/information",
+   "name": "ask me Lisboa",
+   "tags": {
+    "name": "ask me Lisboa",
+    "tourism": "information",
+    "opening_hours": "10:00-19:00"
+   }
+  },
+  {
+   "id": "node/1720704106",
+   "lat": 38.709407,
+   "lon": -9.143491,
+   "kind": "shop/tiles",
+   "name": "Azujelas St'Anna",
+   "tags": {
+    "name": "Azujelas St'Anna",
+    "shop": "tiles",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 09:30-19:00"
+   }
+  },
+  {
+   "id": "node/2504936274",
+   "lat": 38.705483,
+   "lon": -9.147348,
+   "kind": "amenity/nightclub",
+   "name": "B'leza",
+   "tags": {
+    "name": "B'leza",
+    "amenity": "nightclub",
+    "addr:street": "Cais do Gás",
+    "addr:housenumber": "1",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/491133064",
+   "lat": 38.712822,
+   "lon": -9.143711,
+   "kind": "amenity/pub",
+   "name": "Bar Arché Cohiba",
+   "tags": {
+    "name": "Bar Arché Cohiba",
+    "amenity": "pub",
+    "website": "https://www.achecohiba.com"
+   }
+  },
+  {
+   "id": "node/2381325008",
+   "lat": 38.711122,
+   "lon": -9.12852,
+   "kind": "amenity/restaurant",
+   "name": "Barracão de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Barracão de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/759797939",
+   "lat": 38.71,
+   "lon": -9.145181,
+   "kind": "amenity/bar",
+   "name": "Bicaense",
+   "tags": {
+    "name": "Bicaense",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2583721312",
+   "lat": 38.706907,
+   "lon": -9.142119,
+   "kind": "shop/bicycle",
+   "name": "Bikeiberia Tours & Rentals",
+   "tags": {
+    "name": "Bikeiberia Tours & Rentals",
+    "shop": "bicycle",
+    "addr:street": "Largo do Corpo Santo",
+    "addr:housenumber": "5",
+    "addr:postcode": "1200-129",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 470347"
+   }
+  },
+  {
+   "id": "node/2505094744",
+   "lat": 38.705596,
+   "lon": -9.147466,
+   "kind": "amenity/restaurant",
+   "name": "Boteco da DRI",
+   "tags": {
+    "name": "Boteco da DRI",
+    "amenity": "restaurant",
+    "addr:street": "Cais do Gás",
+    "addr:housenumber": "19",
+    "addr:city": "Lisboa",
+    "opening_hours": "Su, We 16:00-00:00; Th 18:00-01:00; Fr 18:00-02:00; Sa 16:00-02:00"
+   }
+  },
+  {
+   "id": "node/2537090840",
+   "lat": 38.715987,
+   "lon": -9.130498,
+   "kind": "amenity/bar",
+   "name": "Botequim",
+   "tags": {
+    "name": "Botequim",
+    "amenity": "bar",
+    "addr:street": "Largo da Graça",
+    "addr:housenumber": "79,80",
+    "opening_hours": "PH,Th-Tu 11:00-02:00",
+    "website": "https://botequim.net/"
+   }
+  },
+  {
+   "id": "node/474976351",
+   "lat": 38.710904,
+   "lon": -9.138332,
+   "kind": "amenity/cafe",
+   "name": "Brown's Bistro",
+   "tags": {
+    "name": "Brown's Bistro",
+    "amenity": "cafe",
+    "addr:street": "Rua da Vitória",
+    "addr:housenumber": "88",
+    "addr:postcode": "1100-571",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/489753393",
+   "lat": 38.711598,
+   "lon": -9.141599,
+   "kind": "shop/books",
+   "name": "Buchholz",
+   "tags": {
+    "name": "Buchholz",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/1801637596",
+   "lat": 38.713098,
+   "lon": -9.133875,
+   "kind": "amenity/cafe",
+   "name": "Café do Castelo",
+   "tags": {
+    "name": "Café do Castelo",
+    "amenity": "cafe",
+    "website": "https://www.castelodesaojorge.pt/index.php?t=visitar&id=5"
+   }
+  },
+  {
+   "id": "node/489668425",
+   "lat": 38.709819,
+   "lon": -9.141839,
+   "kind": "amenity/cafe",
+   "name": "Café Lisboa",
+   "tags": {
+    "name": "Café Lisboa",
+    "amenity": "cafe",
+    "addr:street": "Largo de São Carlos",
+    "addr:housenumber": "23"
+   }
+  },
+  {
+   "id": "node/491133062",
+   "lat": 38.713085,
+   "lon": -9.143776,
+   "kind": "amenity/cafe",
+   "name": "Café Luso",
+   "tags": {
+    "name": "Café Luso",
+    "amenity": "cafe",
+    "website": "https://www.cafeluso.pt/"
+   }
+  },
+  {
+   "id": "node/2261569819",
+   "lat": 38.709645,
+   "lon": -9.142141,
+   "kind": "amenity/restaurant",
+   "name": "Café no Chiado",
+   "tags": {
+    "name": "Café no Chiado",
+    "amenity": "restaurant",
+    "addr:street": "Largo do Picadeiro",
+    "addr:housenumber": "10a",
+    "addr:postcode": "1200-623",
+    "addr:city": "Lisboa / Encarnação",
+    "phone": "+351 213 460501",
+    "website": "https://www.cafenochiado.com/"
+   }
+  },
+  {
+   "id": "node/2520234538",
+   "lat": 38.71486,
+   "lon": -9.132075,
+   "kind": "amenity/cafe",
+   "name": "Café Taborda",
+   "tags": {
+    "name": "Café Taborda",
+    "amenity": "cafe",
+    "website": "http://cafe-taborda.planetaclix.pt/"
+   }
+  },
+  {
+   "id": "node/1801821470",
+   "lat": 38.711529,
+   "lon": -9.130448,
+   "kind": "amenity/cafe",
+   "name": "Café Tofa",
+   "tags": {
+    "name": "Café Tofa",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/414979642",
+   "lat": 38.704374,
+   "lon": -9.145843,
+   "kind": "amenity/ferry_terminal",
+   "name": "Cais do Sodré",
+   "tags": {
+    "name": "Cais do Sodré",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/489341876",
+   "lat": 38.704494,
+   "lon": -9.145172,
+   "kind": "amenity/ferry_terminal",
+   "name": "Cais do Sodré",
+   "tags": {
+    "name": "Cais do Sodré",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/2493312081",
+   "lat": 38.714782,
+   "lon": -9.140576,
+   "kind": "amenity/bank",
+   "name": "Caixa Geral de Depósitos",
+   "tags": {
+    "name": "Caixa Geral de Depósitos",
+    "amenity": "bank",
+    "addr:postcode": "1200-147",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Fr 08:30-15:00; Sa,Su,PH off",
+    "contact:phone": "+351 217 900 790",
+    "website": "https://www.cgd.pt/Corporativo/Rede-CGD/Pages/RESTAURADORES.aspx"
+   }
+  },
+  {
+   "id": "node/1312317217",
+   "lat": 38.711179,
+   "lon": -9.143793,
+   "kind": "amenity/restaurant",
+   "name": "Calcuta",
+   "tags": {
+    "name": "Calcuta",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Norte",
+    "addr:housenumber": "17-19",
+    "addr:postcode": "1200-283",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 428295",
+    "website": "http://www.restaurantcalcuta.com/"
+   }
+  },
+  {
+   "id": "node/1127052696",
+   "lat": 38.710717,
+   "lon": -9.143568,
+   "kind": "amenity/parking_entrance",
+   "name": "Camões",
+   "tags": {
+    "name": "Camões",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2507209072",
+   "lat": 38.710292,
+   "lon": -9.143519,
+   "kind": "amenity/parking_entrance",
+   "name": "Camões - Saída",
+   "tags": {
+    "name": "Camões - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2503417884",
+   "lat": 38.707653,
+   "lon": -9.135254,
+   "kind": "amenity/restaurant",
+   "name": "Can the Can Lisboa",
+   "tags": {
+    "name": "Can the Can Lisboa",
+    "amenity": "restaurant",
+    "opening_hours": "PH,Mo-Su 09:00-02:00",
+    "website": "https://www.canthecan.net/"
+   }
+  },
+  {
+   "id": "node/490185698",
+   "lat": 38.711866,
+   "lon": -9.142076,
+   "kind": "amenity/pub",
+   "name": "Carioca da Trindade",
+   "tags": {
+    "name": "Carioca da Trindade",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1802199762",
+   "lat": 38.713434,
+   "lon": -9.135265,
+   "kind": "amenity/community_centre",
+   "name": "Casa da Achada",
+   "tags": {
+    "name": "Casa da Achada",
+    "amenity": "community_centre",
+    "tourism": "museum",
+    "addr:street": "Rua da Achada",
+    "addr:housenumber": "11",
+    "addr:postcode": "1100-004",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo,Fr 15:00-20:00; Sa-Su 11:00-18:00",
+    "phone": "+351 218 877090",
+    "website": "http://www.centromariodionisio.org"
+   }
+  },
+  {
+   "id": "node/2381325209",
+   "lat": 38.709501,
+   "lon": -9.13083,
+   "kind": "amenity/restaurant",
+   "name": "Casa de Linhares (Casa de Fado)",
+   "tags": {
+    "name": "Casa de Linhares (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2372779129",
+   "lat": 38.712,
+   "lon": -9.139758,
+   "kind": "amenity/restaurant",
+   "name": "Casa Portuguesa do Pastel de Bacalhau",
+   "tags": {
+    "name": "Casa Portuguesa do Pastel de Bacalhau",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2573434387",
+   "lat": 38.712376,
+   "lon": -9.145237,
+   "kind": "amenity/restaurant",
+   "name": "Casanostra",
+   "tags": {
+    "name": "Casanostra",
+    "amenity": "restaurant",
+    "addr:street": "Travessa do Poço da Cidade",
+    "addr:housenumber": "60",
+    "addr:postcode": "1200",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 425931"
+   }
+  },
+  {
+   "id": "node/2381257571",
+   "lat": 38.709647,
+   "lon": -9.135092,
+   "kind": "tourism/apartment",
+   "name": "Casas da Baixa",
+   "tags": {
+    "name": "Casas da Baixa",
+    "tourism": "apartment",
+    "addr:street": "Rua de São Julião",
+    "addr:housenumber": "23",
+    "addr:postcode": "1100-524",
+    "addr:city": "Lisboa",
+    "phone": "+351 935 856 660",
+    "website": "https://www.casasdabaixa.com"
+   }
+  },
+  {
+   "id": "node/2507421219",
+   "lat": 38.716897,
+   "lon": -9.141017,
+   "kind": "amenity/pub",
+   "name": "Cervejaria Solmar (Fechada)",
+   "tags": {
+    "name": "Cervejaria Solmar (Fechada)",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1948748272",
+   "lat": 38.715781,
+   "lon": -9.147696,
+   "kind": "amenity/drinking_water",
+   "name": "Chafariz Alto do Longo",
+   "tags": {
+    "name": "Chafariz Alto do Longo",
+    "amenity": "drinking_water"
+   }
+  },
+  {
+   "id": "node/1353611423",
+   "lat": 38.712187,
+   "lon": -9.134953,
+   "kind": "amenity/restaurant",
+   "name": "Chão do Loureiro",
+   "tags": {
+    "name": "Chão do Loureiro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1929176002",
+   "lat": 38.71148,
+   "lon": -9.133874,
+   "kind": "amenity/restaurant",
+   "name": "Chapitô à Mesa",
+   "tags": {
+    "name": "Chapitô à Mesa",
+    "amenity": "restaurant",
+    "addr:street": "Costa do Castelo",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Fr 12:00-00:00; Sa-Su 19:30-00:00",
+    "phone": "+351218875077",
+    "website": "http://www.facebook.com/chapitoamesa"
+   }
+  },
+  {
+   "id": "node/759797942",
+   "lat": 38.712832,
+   "lon": -9.144989,
+   "kind": "amenity/bar",
+   "name": "Cheers Irish Pub",
+   "tags": {
+    "name": "Cheers Irish Pub",
+    "amenity": "bar",
+    "addr:street": "Rua da Atalaia",
+    "addr:housenumber": "126",
+    "addr:city": "Lisboa",
+    "phone": "+351 213470982",
+    "website": "https://www.cheerslisbon.com/"
+   }
+  },
+  {
+   "id": "node/1417508608",
+   "lat": 38.710382,
+   "lon": -9.131858,
+   "kind": "shop/interior_decoration",
+   "name": "Chirocacao",
+   "tags": {
+    "name": "Chirocacao",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/1599340087",
+   "lat": 38.709639,
+   "lon": -9.131199,
+   "kind": "amenity/restaurant",
+   "name": "Clube de Fado",
+   "tags": {
+    "name": "Clube de Fado",
+    "amenity": "restaurant",
+    "addr:housenumber": "94",
+    "opening_hours": "Mo-Su 20:00-02:00",
+    "contact:phone": "+351 218 852704",
+    "website": "https://clube-de-fado.com/"
+   }
+  },
+  {
+   "id": "node/2459918897",
+   "lat": 38.710023,
+   "lon": -9.142542,
+   "kind": "office/diplomatic",
+   "name": "Consulado do Brasil",
+   "tags": {
+    "name": "Consulado do Brasil",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/1801876321",
+   "lat": 38.714006,
+   "lon": -9.140936,
+   "kind": "amenity/restaurant",
+   "name": "cozinha da Estaçāo",
+   "tags": {
+    "name": "cozinha da Estaçāo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2459942011",
+   "lat": 38.713108,
+   "lon": -9.142581,
+   "kind": "shop/music",
+   "name": "Discolecção",
+   "tags": {
+    "name": "Discolecção",
+    "shop": "music",
+    "addr:street": "Calçada do Duque",
+    "addr:housenumber": "53-A",
+    "addr:postcode": "1200-156",
+    "addr:city": "Lisboa",
+    "opening_hours": "Tu-Fr 14:00-20:00",
+    "phone": "+351 213 471 486"
+   }
+  },
+  {
+   "id": "node/491204143",
+   "lat": 38.713851,
+   "lon": -9.144534,
+   "kind": "amenity/pub",
+   "name": "Dos Capotes Brancos",
+   "tags": {
+    "name": "Dos Capotes Brancos",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/759797945",
+   "lat": 38.711139,
+   "lon": -9.144183,
+   "kind": "amenity/bar",
+   "name": "Eclipse",
+   "tags": {
+    "name": "Eclipse",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1978062437",
+   "lat": 38.709726,
+   "lon": -9.147406,
+   "kind": "amenity/recycling",
+   "name": "Ecoilha Subterrânea",
+   "tags": {
+    "name": "Ecoilha Subterrânea",
+    "amenity": "recycling"
+   }
+  },
+  {
+   "id": "node/2295966865",
+   "lat": 38.709939,
+   "lon": -9.141471,
+   "kind": "amenity/restaurant",
+   "name": "Encanto",
+   "tags": {
+    "name": "Encanto",
+    "amenity": "restaurant",
+    "addr:street": "Largo de São Carlos",
+    "addr:housenumber": "10",
+    "addr:postcode": "1200-410",
+    "opening_hours": "Tu-Sa 19:00-22:30",
+    "phone": "+351 21 162 6310",
+    "website": "https://www.encantojoseavillez.pt/"
+   }
+  },
+  {
+   "id": "node/2496150527",
+   "lat": 38.714223,
+   "lon": -9.144554,
+   "kind": "amenity/bar",
+   "name": "Erasmus Corner",
+   "tags": {
+    "name": "Erasmus Corner",
+    "amenity": "bar",
+    "addr:street": "Travessa da Cara",
+    "addr:housenumber": "2",
+    "addr:city": "Lisboa",
+    "website": "https://www.erasmuslifelisboa.com/"
+   }
+  },
+  {
+   "id": "node/2381325007",
+   "lat": 38.711231,
+   "lon": -9.128457,
+   "kind": "amenity/restaurant",
+   "name": "Esquina de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Esquina de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2504503347",
+   "lat": 38.713969,
+   "lon": -9.144563,
+   "kind": "amenity/restaurant",
+   "name": "Estalagem dos Capotes Brancos",
+   "tags": {
+    "name": "Estalagem dos Capotes Brancos",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Diário de Notícias",
+    "addr:housenumber": "153",
+    "website": "http://capotesbrancos.com/index.html"
+   }
+  },
+  {
+   "id": "node/2559906632",
+   "lat": 38.71252,
+   "lon": -9.140994,
+   "kind": "amenity/restaurant",
+   "name": "Faca & Garfo",
+   "tags": {
+    "name": "Faca & Garfo",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Condessa",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/2381327044",
+   "lat": 38.712235,
+   "lon": -9.128876,
+   "kind": "amenity/restaurant",
+   "name": "Fado na Morgadinha (Casa de Fado)",
+   "tags": {
+    "name": "Fado na Morgadinha (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1212628299",
+   "lat": 38.708794,
+   "lon": -9.150842,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Açoreana",
+   "tags": {
+    "name": "Farmácia Açoreana",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Largo do Conde Barão",
+    "addr:housenumber": "2",
+    "addr:postcode": "1200-118 São Paulo",
+    "contact:phone": "+351 213 961 330"
+   }
+  },
+  {
+   "id": "node/1212694260",
+   "lat": 38.710291,
+   "lon": -9.143158,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Andrade",
+   "tags": {
+    "name": "Farmácia Andrade",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 08:00-19:00",
+    "contact:phone": "+351 213 241 670",
+    "contact:website": "http://www.farmaciaandrade.pt"
+   }
+  },
+  {
+   "id": "node/1180443566",
+   "lat": 38.713357,
+   "lon": -9.139795,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Azevedos",
+   "tags": {
+    "name": "Farmácia Azevedos",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça Dom Pedro IV",
+    "addr:housenumber": "31",
+    "addr:postcode": "1100-200 Santa Justa",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su,PH 10:00-19:00",
+    "website": "https://farmacia-azevedo.pt/"
+   }
+  },
+  {
+   "id": "node/1180862356",
+   "lat": 38.711994,
+   "lon": -9.13829,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Barral",
+   "tags": {
+    "name": "Farmácia Barral",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Augusta",
+    "addr:housenumber": "225",
+    "addr:postcode": "1100-051 São Nicolau",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa,Su 09:00-21:00",
+    "contact:phone": "+351 213 476 141",
+    "contact:website": "https://farmaciabarral.com/"
+   }
+  },
+  {
+   "id": "node/1212710155",
+   "lat": 38.710721,
+   "lon": -9.144439,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Barreto",
+   "tags": {
+    "name": "Farmácia Barreto",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:postcode": "1200-242 Encarnação",
+    "opening_hours": "Mo-Sa 09:00-19:30",
+    "contact:phone": "+351 213 427 284"
+   }
+  },
+  {
+   "id": "node/1212710170",
+   "lat": 38.715877,
+   "lon": -9.13275,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Bastos de Andrade",
+   "tags": {
+    "name": "Farmácia Bastos de Andrade",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Calçada Santo André",
+    "addr:housenumber": "109",
+    "addr:postcode": "1100-496 Socorro"
+   }
+  },
+  {
+   "id": "node/1213082179",
+   "lat": 38.710493,
+   "lon": -9.14392,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Camões",
+   "tags": {
+    "name": "Farmácia Camões",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça Luís de Camões",
+    "addr:housenumber": "22;24",
+    "addr:postcode": "1200-243 Encarnação",
+    "contact:phone": "+351 213 473 589"
+   }
+  },
+  {
+   "id": "node/1213123633",
+   "lat": 38.708244,
+   "lon": -9.145621,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Central",
+   "tags": {
+    "name": "Farmácia Central",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua de São Paulo",
+    "addr:housenumber": "168",
+    "addr:postcode": "1200-429",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Fr 08:45-19:00; Sa 09:00-13:00",
+    "contact:phone": "+351 21 342 0389"
+   }
+  },
+  {
+   "id": "node/1213370078",
+   "lat": 38.711115,
+   "lon": -9.148042,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia do Combro",
+   "tags": {
+    "name": "Farmácia do Combro",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Calçada do Combro",
+    "addr:housenumber": "78-80-82",
+    "addr:postcode": "1200-115 Santa Catarina"
+   }
+  },
+  {
+   "id": "node/1180443567",
+   "lat": 38.715145,
+   "lon": -9.141778,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Estácio",
+   "tags": {
+    "name": "Farmácia Estácio",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça Dom Pedro IV",
+    "addr:housenumber": "60-63",
+    "addr:postcode": "1100-200",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Fr 08:30-20:00;Sa-Su 10:00-19:00",
+    "phone": "+351 213 211 390;+351 913 619 683",
+    "contact:website": "https://www.facebook.com/Farmacia-Estacio-721167104564074"
+   }
+  },
+  {
+   "id": "node/1180446284",
+   "lat": 38.716094,
+   "lon": -9.140281,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Frazão",
+   "tags": {
+    "name": "Farmácia Frazão",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua das Portas de Santo Antão",
+    "addr:housenumber": "70;72",
+    "addr:postcode": "1150-268",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+351 213 428 180",
+    "contact:website": "https://www.farmaciafrazao.pt"
+   }
+  },
+  {
+   "id": "node/1180869728",
+   "lat": 38.712797,
+   "lon": -9.136992,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Homeopática de Santa Justa",
+   "tags": {
+    "name": "Farmácia Homeopática de Santa Justa",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua de Santa Justa",
+    "addr:housenumber": "8",
+    "addr:postcode": "1100-485 São Nicolau",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "contact:phone": "+351 218 855 333",
+    "contact:website": "https://www.farmaciasantajusta.com"
+   }
+  },
+  {
+   "id": "node/1180862331",
+   "lat": 38.71186,
+   "lon": -9.13891,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Internacional",
+   "tags": {
+    "name": "Farmácia Internacional",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Áurea",
+    "addr:housenumber": "228-230",
+    "contact:phone": "+351 213 241 360",
+    "contact:website": "https://www.farmaciainternacional.pt"
+   }
+  },
+  {
+   "id": "node/1239143796",
+   "lat": 38.717079,
+   "lon": -9.135687,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Martim Moniz",
+   "tags": {
+    "name": "Farmácia Martim Moniz",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua da Palma",
+    "addr:housenumber": "194",
+    "addr:postcode": "1100-394 Santa Justa",
+    "contact:phone": "+351 218 863 350",
+    "contact:website": "https://www.facebook.com/Farmácia-Martim-Moniz-174054509655210"
+   }
+  },
+  {
+   "id": "node/1213529474",
+   "lat": 38.715485,
+   "lon": -9.135556,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Mouraria",
+   "tags": {
+    "name": "Farmácia Mouraria",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua da Mouraria",
+    "addr:housenumber": "12",
+    "addr:postcode": "1100-364 Socorro",
+    "opening_hours": "Mo-Fr 08:30-19:30; Sa 09:00-19:00",
+    "contact:phone": "+351 218 860 464",
+    "contact:website": "https://www.facebook.com/Farmácia-Mouraria-ex-Ferrão-469532483244254"
+   }
+  },
+  {
+   "id": "node/1239241437",
+   "lat": 38.70981,
+   "lon": -9.151604,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Moz Teixeira",
+   "tags": {
+    "name": "Farmácia Moz Teixeira",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Poço dos Negros",
+    "addr:housenumber": "115;117",
+    "addr:postcode": "1200-337 São Paulo",
+    "contact:phone": "+351 213 900 670",
+    "contact:website": "https://www.facebook.com/mozteixeira"
+   }
+  },
+  {
+   "id": "node/1240465096",
+   "lat": 38.712261,
+   "lon": -9.137337,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Normal",
+   "tags": {
+    "name": "Farmácia Normal",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua da Prata",
+    "addr:housenumber": "220",
+    "addr:postcode": "1100-422",
+    "opening_hours": "Mo-Sa 09:00-19:00, Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/1240465065",
+   "lat": 38.715965,
+   "lon": -9.147415,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Oliveira",
+   "tags": {
+    "name": "Farmácia Oliveira",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Dom Pedro V",
+    "addr:housenumber": "123",
+    "addr:postcode": "1250-093 Santa Catarina",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 10:00-19:00; Su 12:00-20:00",
+    "contact:phone": "+351 21 324 0419",
+    "contact:website": "http://www.grupoprogressosaude.net/farmcia-oliveira"
+   }
+  },
+  {
+   "id": "node/1240465139",
+   "lat": 38.708465,
+   "lon": -9.136622,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Privativa Ass. Soc. M. Empregados do Estado",
+   "tags": {
+    "name": "Farmácia Privativa Ass. Soc. M. Empregados do Estado",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Praça do Comércio",
+    "addr:postcode": "1100-148",
+    "addr:city": "São Nicolau"
+   }
+  },
+  {
+   "id": "node/1213461413",
+   "lat": 38.71077,
+   "lon": -9.141476,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Sacoor do Chiado",
+   "tags": {
+    "name": "Farmácia Sacoor do Chiado",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:postcode": "1200-204 Sacramento",
+    "opening_hours": "Mo-Sa 09:00-21:30; Su 11:00-20:00",
+    "contact:phone": "+351 213 424 166"
+   }
+  },
+  {
+   "id": "node/1180862354",
+   "lat": 38.710716,
+   "lon": -9.138447,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Teixeira Lopes",
+   "tags": {
+    "name": "Farmácia Teixeira Lopes",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Áurea",
+    "addr:housenumber": "154;156",
+    "addr:city": "Lisboa",
+    "contact:phone": "+351 213 424 816"
+   }
+  },
+  {
+   "id": "node/1240465130",
+   "lat": 38.708371,
+   "lon": -9.146996,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Ultramarina",
+   "tags": {
+    "name": "Farmácia Ultramarina",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua de São Paulo",
+    "addr:housenumber": "99-101",
+    "addr:postcode": "1200-427 São Paulo"
+   }
+  },
+  {
+   "id": "node/2235322951",
+   "lat": 38.710281,
+   "lon": -9.150635,
+   "kind": "shop/kiosk",
+   "name": "Fotografia Triunfo",
+   "tags": {
+    "name": "Fotografia Triunfo",
+    "shop": "kiosk",
+    "opening_hours": "Mo-Fr 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/2381325011",
+   "lat": 38.711353,
+   "lon": -9.127874,
+   "kind": "amenity/restaurant",
+   "name": "Fresh Island Poke",
+   "tags": {
+    "name": "Fresh Island Poke",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1918951159",
+   "lat": 38.715302,
+   "lon": -9.139776,
+   "kind": "amenity/restaurant",
+   "name": "Gambrinus",
+   "tags": {
+    "name": "Gambrinus",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2503425772",
+   "lat": 38.708487,
+   "lon": -9.135743,
+   "kind": "amenity/cafe",
+   "name": "Ginginha do Carmo",
+   "tags": {
+    "name": "Ginginha do Carmo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2393750301",
+   "lat": 38.712001,
+   "lon": -9.138995,
+   "kind": "tourism/hostel",
+   "name": "Golden Tram 242 LISBONne Hostel",
+   "tags": {
+    "name": "Golden Tram 242 LISBONne Hostel",
+    "tourism": "hostel",
+    "addr:street": "Rua Áurea",
+    "addr:housenumber": "242",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 229100",
+    "website": "http://www.goldentram242lisbonnehostel.com"
+   }
+  },
+  {
+   "id": "node/726796583",
+   "lat": 38.710721,
+   "lon": -9.133982,
+   "kind": "amenity/theatre",
+   "name": "Gotta",
+   "tags": {
+    "name": "Gotta",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/2357964137",
+   "lat": 38.711538,
+   "lon": -9.13929,
+   "kind": "shop/clothes",
+   "name": "H&M",
+   "tags": {
+    "name": "H&M",
+    "shop": "clothes",
+    "addr:street": "Rua do Carmo",
+    "addr:housenumber": "42",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/376811896",
+   "lat": 38.716613,
+   "lon": -9.141757,
+   "kind": "amenity/restaurant",
+   "name": "Hard Rock Cafe",
+   "tags": {
+    "name": "Hard Rock Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Praça dos Restauradores",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su 11:30-02:00"
+   }
+  },
+  {
+   "id": "node/2112375328",
+   "lat": 38.710814,
+   "lon": -9.135357,
+   "kind": "tourism/hostel",
+   "name": "Hostel 4U",
+   "tags": {
+    "name": "Hostel 4U",
+    "tourism": "hostel",
+    "addr:street": "Rua da Madalena",
+    "addr:housenumber": "96",
+    "addr:city": "Lisbon",
+    "phone": "+351 218 874204",
+    "website": "http://www.hostel4ulisbon.com"
+   }
+  },
+  {
+   "id": "node/2357964143",
+   "lat": 38.710707,
+   "lon": -9.14187,
+   "kind": "tourism/hotel",
+   "name": "Hotel Borges Chiado",
+   "tags": {
+    "name": "Hotel Borges Chiado",
+    "tourism": "hotel",
+    "addr:street": "Baixa-Chiado",
+    "addr:housenumber": "110",
+    "addr:postcode": "1200-205",
+    "addr:city": "Lisboa",
+    "contact:phone": "+351 210 456 400",
+    "website": "https://www.hotelborges.com/",
+    "contact:website": "https://www.hotelborges.com"
+   }
+  },
+  {
+   "id": "node/676940348",
+   "lat": 38.710767,
+   "lon": -9.150902,
+   "kind": "amenity/bar",
+   "name": "Incógnito",
+   "tags": {
+    "name": "Incógnito",
+    "amenity": "bar",
+    "addr:street": "Rua dos Poiais de São Bento",
+    "addr:housenumber": "37A"
+   }
+  },
+  {
+   "id": "node/419313423",
+   "lat": 38.714165,
+   "lon": -9.144122,
+   "kind": "amenity/pub",
+   "name": "Instituto do Vinho do Porto",
+   "tags": {
+    "name": "Instituto do Vinho do Porto",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1952693693",
+   "lat": 38.715412,
+   "lon": -9.148635,
+   "kind": "amenity/kindergarten",
+   "name": "Jardim de Infância das Mercês",
+   "tags": {
+    "name": "Jardim de Infância das Mercês",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/2504815433",
+   "lat": 38.709807,
+   "lon": -9.141048,
+   "kind": "amenity/restaurant",
+   "name": "Kaffeehaus",
+   "tags": {
+    "name": "Kaffeehaus",
+    "amenity": "restaurant",
+    "addr:street": "Rua Anchieta",
+    "addr:housenumber": "3",
+    "addr:postcode": "1200-023",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo 12:00-16:00; Tu-Fr 12:00-24:00; Sa 11:00-24:00; Su,PH 11:00-20:00",
+    "phone": "+351 21 095 6828",
+    "website": "https://www.kaffeehaus-lisboa.com/"
+   }
+  },
+  {
+   "id": "node/1599340097",
+   "lat": 38.715691,
+   "lon": -9.145459,
+   "kind": "amenity/restaurant",
+   "name": "La Paparrucha",
+   "tags": {
+    "name": "La Paparrucha",
+    "amenity": "restaurant",
+    "addr:street": "Rua Dom Pedro V",
+    "addr:housenumber": "18-20",
+    "addr:postcode": "1250-094",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 425 333",
+    "website": "https://www.lapaparrucha.com"
+   }
+  },
+  {
+   "id": "node/734057838",
+   "lat": 38.712307,
+   "lon": -9.150231,
+   "kind": "amenity/parking_entrance",
+   "name": "Largo de Jesus",
+   "tags": {
+    "name": "Largo de Jesus",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2381325010",
+   "lat": 38.711217,
+   "lon": -9.128379,
+   "kind": "amenity/restaurant",
+   "name": "Lautasco (Casa de Fado)",
+   "tags": {
+    "name": "Lautasco (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2218255392",
+   "lat": 38.714136,
+   "lon": -9.140514,
+   "kind": "amenity/restaurant",
+   "name": "Leão d'Ouro",
+   "tags": {
+    "name": "Leão d'Ouro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/301267561",
+   "lat": 38.711676,
+   "lon": -9.140579,
+   "kind": "amenity/cafe",
+   "name": "Leitaria Académica",
+   "tags": {
+    "name": "Leitaria Académica",
+    "amenity": "cafe",
+    "addr:street": "Largo do Carmo",
+    "addr:housenumber": "2",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/1491303660",
+   "lat": 38.708544,
+   "lon": -9.144346,
+   "kind": "tourism/hostel",
+   "name": "Lisb'on Hostel",
+   "tags": {
+    "name": "Lisb'on Hostel",
+    "tourism": "hostel",
+    "addr:street": "Rua do Ataíde",
+    "addr:housenumber": "7A",
+    "opening_hours": "24/7",
+    "phone": "+351 21 3467413",
+    "website": "https://www.lisb-onhostel.com"
+   }
+  },
+  {
+   "id": "node/491102939",
+   "lat": 38.712165,
+   "lon": -9.143457,
+   "kind": "amenity/restaurant",
+   "name": "Lisboà Noite",
+   "tags": {
+    "name": "Lisboà Noite",
+    "amenity": "restaurant",
+    "addr:street": "Rua das Gáveas",
+    "addr:housenumber": "69",
+    "addr:city": "Lisboa",
+    "website": "https://www.lisboanoite.com/en/homepage/"
+   }
+  },
+  {
+   "id": "node/2503411074",
+   "lat": 38.707733,
+   "lon": -9.135286,
+   "kind": "tourism/museum",
+   "name": "Lisboa Story Center",
+   "tags": {
+    "name": "Lisboa Story Center",
+    "tourism": "museum",
+    "addr:street": "Praça do Comércio",
+    "addr:housenumber": "78 - 81",
+    "addr:postcode": "1100-148",
+    "addr:city": "Lisboa",
+    "phone": "+351 21 194 1027",
+    "website": "https://lisboastorycentre.pt/en/content/reduced-mobility"
+   }
+  },
+  {
+   "id": "node/2357964150",
+   "lat": 38.710739,
+   "lon": -9.141755,
+   "kind": "shop/books",
+   "name": "Livraria Sá da Costa",
+   "tags": {
+    "name": "Livraria Sá da Costa",
+    "shop": "books",
+    "addr:street": "Rua Garrett",
+    "addr:housenumber": "100-102",
+    "opening_hours": "09:30-24:00",
+    "phone": "+351 211 357623",
+    "website": "https://www.sadacosta.com"
+   }
+  },
+  {
+   "id": "node/2459942013",
+   "lat": 38.710514,
+   "lon": -9.139239,
+   "kind": "shop/music",
+   "name": "Louie Louie",
+   "tags": {
+    "name": "Louie Louie",
+    "shop": "music",
+    "addr:street": "Escadinhas do Santo Espírito da Pedreira",
+    "addr:housenumber": "3",
+    "addr:postcode": "1100-225",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 11:00-19:30; Su,PH 15:00-19:30",
+    "phone": "+351 213 472 232",
+    "website": "https://www.louielouie.biz/"
+   }
+  },
+  {
+   "id": "node/1801653100",
+   "lat": 38.713499,
+   "lon": -9.134017,
+   "kind": "amenity/restaurant",
+   "name": "Lovely Castello",
+   "tags": {
+    "name": "Lovely Castello",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2357964140",
+   "lat": 38.711334,
+   "lon": -9.144923,
+   "kind": "amenity/bar",
+   "name": "Majone",
+   "tags": {
+    "name": "Majone",
+    "amenity": "bar",
+    "addr:street": "Rua da Atalaia",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/2504505218",
+   "lat": 38.713521,
+   "lon": -9.144005,
+   "kind": "amenity/restaurant",
+   "name": "Mamma Rosa",
+   "tags": {
+    "name": "Mamma Rosa",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Grémio Lusitano",
+    "addr:housenumber": "14",
+    "website": "https://www.facebook.com/MammaRosaUser"
+   }
+  },
+  {
+   "id": "node/2261569818",
+   "lat": 38.710676,
+   "lon": -9.145404,
+   "kind": "shop/pastry",
+   "name": "Manolo Bakes",
+   "tags": {
+    "name": "Manolo Bakes",
+    "shop": "pastry",
+    "addr:street": "Largo do Calhariz",
+    "addr:housenumber": "2;3",
+    "phone": "+351 21 346 2730",
+    "website": "https://www.manolobakes.com/"
+   }
+  },
+  {
+   "id": "node/2381325005",
+   "lat": 38.711149,
+   "lon": -9.128511,
+   "kind": "amenity/restaurant",
+   "name": "Maria da Fonte (Casa de Fado)",
+   "tags": {
+    "name": "Maria da Fonte (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2381325214",
+   "lat": 38.709287,
+   "lon": -9.131318,
+   "kind": "amenity/restaurant",
+   "name": "Marquês da Sé (Casa de Fado)",
+   "tags": {
+    "name": "Marquês da Sé (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/894032121",
+   "lat": 38.71523,
+   "lon": -9.1363,
+   "kind": "amenity/parking_entrance",
+   "name": "Martim Moniz - Saída",
+   "tags": {
+    "name": "Martim Moniz - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2305795082",
+   "lat": 38.708689,
+   "lon": -9.135848,
+   "kind": "amenity/cafe",
+   "name": "Martinho da Arcada",
+   "tags": {
+    "name": "Martinho da Arcada",
+    "amenity": "cafe",
+    "addr:street": "Praça do Comércio",
+    "addr:housenumber": "3",
+    "addr:postcode": "1100-148",
+    "opening_hours": "Mo-Sa 07:00-23:00",
+    "phone": "+351 21 887 9259"
+   }
+  },
+  {
+   "id": "node/2472200247",
+   "lat": 38.714346,
+   "lon": -9.138954,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Praça Dom Pedro IV",
+    "addr:housenumber": "81-83",
+    "addr:postcode": "1100-202",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su,PH 08:30-03:45",
+    "contact:phone": "+351 213 211 277",
+    "website": "https://www.mcdonalds.pt/restaurantes/rossio/"
+   }
+  },
+  {
+   "id": "node/1802199766",
+   "lat": 38.713277,
+   "lon": -9.133105,
+   "kind": "amenity/cafe",
+   "name": "Merceraria Castello",
+   "tags": {
+    "name": "Merceraria Castello",
+    "amenity": "cafe",
+    "addr:street": "Rua das Flores de Santa Cruz",
+    "addr:housenumber": "2/2a",
+    "addr:postcode": "1100-245",
+    "addr:city": "Lisboa",
+    "phone": "+351 218 776111",
+    "website": "http://www.mercariacastello.com"
+   }
+  },
+  {
+   "id": "node/2329873203",
+   "lat": 38.710484,
+   "lon": -9.140093,
+   "kind": "amenity/restaurant",
+   "name": "Mezzogiorno",
+   "tags": {
+    "name": "Mezzogiorno",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2003731541",
+   "lat": 38.70812,
+   "lon": -9.135494,
+   "kind": "amenity/restaurant",
+   "name": "Ministerium Cantina",
+   "tags": {
+    "name": "Ministerium Cantina",
+    "amenity": "restaurant",
+    "website": "http://www.ministerium.pt/"
+   }
+  },
+  {
+   "id": "node/419313189",
+   "lat": 38.715458,
+   "lon": -9.144037,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro de São Pedro de Alcântara",
+   "tags": {
+    "name": "Miradouro de São Pedro de Alcântara",
+    "tourism": "viewpoint",
+    "addr:street": "Rua de São Pedro de Alcântara",
+    "phone": "+351 213 912 600"
+   }
+  },
+  {
+   "id": "node/1801653047",
+   "lat": 38.712116,
+   "lon": -9.133735,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro do Castelo de São Jorge",
+   "tags": {
+    "name": "Miradouro do Castelo de São Jorge",
+    "tourism": "viewpoint",
+    "website": "https://www.playocean.net/portugal/lisboa/miradouros/miradouro-do-castelo-de-sao-jorge"
+   }
+  },
+  {
+   "id": "node/2505381525",
+   "lat": 38.712097,
+   "lon": -9.135243,
+   "kind": "tourism/viewpoint",
+   "name": "Miradouro do Mercado do Chão do Loureiro",
+   "tags": {
+    "name": "Miradouro do Mercado do Chão do Loureiro",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/491133061",
+   "lat": 38.71304,
+   "lon": -9.143586,
+   "kind": "amenity/restaurant",
+   "name": "Mojito company - Tosca Cubana",
+   "tags": {
+    "name": "Mojito company - Tosca Cubana",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2381327038",
+   "lat": 38.71192,
+   "lon": -9.128423,
+   "kind": "amenity/restaurant",
+   "name": "Morgadinha de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Morgadinha de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2357964135",
+   "lat": 38.71195,
+   "lon": -9.139724,
+   "kind": "shop/department_store",
+   "name": "Muji",
+   "tags": {
+    "name": "Muji",
+    "shop": "department_store",
+    "addr:street": "Rua do Carmo",
+    "addr:housenumber": "63-75",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-20:00",
+    "website": "https://www.muji.com/pt/stores/chiado.html"
+   }
+  },
+  {
+   "id": "node/2503325885",
+   "lat": 38.708382,
+   "lon": -9.135614,
+   "kind": "amenity/restaurant",
+   "name": "Museu da Cerveja",
+   "tags": {
+    "name": "Museu da Cerveja",
+    "amenity": "restaurant",
+    "addr:housenumber": "62–65",
+    "addr:postcode": "1100-148",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su 10:00-00:00",
+    "phone": "+351 210 987 656",
+    "website": "https://www.museudacerveja.pt/"
+   }
+  },
+  {
+   "id": "node/1623055925",
+   "lat": 38.713107,
+   "lon": -9.149755,
+   "kind": "tourism/museum",
+   "name": "Museu Geológico",
+   "tags": {
+    "name": "Museu Geológico",
+    "tourism": "museum",
+    "addr:street": "Rua da Academia das Ciências",
+    "addr:housenumber": "19",
+    "addr:postcode": "1249-280",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 10:00-18:00; PH off",
+    "contact:phone": "+351 213 463 915",
+    "contact:website": "http://www.lneg.pt/museugeologico/"
+   }
+  },
+  {
+   "id": "node/2003731545",
+   "lat": 38.707963,
+   "lon": -9.135423,
+   "kind": "amenity/restaurant",
+   "name": "Nosolo Italia",
+   "tags": {
+    "name": "Nosolo Italia",
+    "amenity": "restaurant",
+    "addr:street": "Praça do Comércio",
+    "addr:postcode": "1100-148",
+    "website": "https://nosoloitalia.com"
+   }
+  },
+  {
+   "id": "node/2452739430",
+   "lat": 38.711059,
+   "lon": -9.139069,
+   "kind": "amenity/restaurant",
+   "name": "O Chiado",
+   "tags": {
+    "name": "O Chiado",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Crucifixo",
+    "addr:housenumber": "104",
+    "addr:postcode": "1100-044",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 18:30-22:30",
+    "phone": "+351 213 422086"
+   }
+  },
+  {
+   "id": "node/1720612783",
+   "lat": 38.711022,
+   "lon": -9.146056,
+   "kind": "amenity/restaurant",
+   "name": "O Insolente",
+   "tags": {
+    "name": "O Insolente",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2381332076",
+   "lat": 38.71093,
+   "lon": -9.12939,
+   "kind": "amenity/restaurant",
+   "name": "O Malmequer Bemmequer (Casa de Fado)",
+   "tags": {
+    "name": "O Malmequer Bemmequer (Casa de Fado)",
+    "amenity": "restaurant",
+    "phone": "+351 937 508 821"
+   }
+  },
+  {
+   "id": "node/2493312080",
+   "lat": 38.715314,
+   "lon": -9.140311,
+   "kind": "amenity/restaurant",
+   "name": "O Marques",
+   "tags": {
+    "name": "O Marques",
+    "amenity": "restaurant",
+    "addr:street": "Travessa do Forno",
+    "addr:housenumber": "11",
+    "addr:postcode": "1170-128",
+    "phone": "+351 21 346 8070"
+   }
+  },
+  {
+   "id": "node/759797940",
+   "lat": 38.709841,
+   "lon": -9.146983,
+   "kind": "amenity/bar",
+   "name": "O pai tirano",
+   "tags": {
+    "name": "O pai tirano",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1683095127",
+   "lat": 38.711627,
+   "lon": -9.140393,
+   "kind": "amenity/restaurant",
+   "name": "O Sacramento",
+   "tags": {
+    "name": "O Sacramento",
+    "amenity": "restaurant",
+    "addr:street": "Calçada do Sacramento",
+    "addr:housenumber": "46-44",
+    "addr:postcode": "1200-394",
+    "addr:city": "Lisboa",
+    "website": "https://www.sacramentodochiado.com/"
+   }
+  },
+  {
+   "id": "node/759797941",
+   "lat": 38.712093,
+   "lon": -9.144644,
+   "kind": "amenity/bar",
+   "name": "Oito Nove",
+   "tags": {
+    "name": "Oito Nove",
+    "amenity": "bar",
+    "addr:street": "Rua da Barroca",
+    "addr:housenumber": "89",
+    "opening_hours": "20:00-02:00; Fr,Sa 20:00-03:00"
+   }
+  },
+  {
+   "id": "node/2493296502",
+   "lat": 38.714887,
+   "lon": -9.140234,
+   "kind": "shop/optician",
+   "name": "Opticalia",
+   "tags": {
+    "name": "Opticalia",
+    "shop": "optician",
+    "addr:street": "Praça Dom João da Câmara",
+    "addr:housenumber": "20-23",
+    "addr:postcode": "1200-147",
+    "addr:city": "Lisboa",
+    "opening_hours": "09:00-21:00",
+    "phone": "+351 213 407520",
+    "website": "http://www.opticalia.com.pt"
+   }
+  },
+  {
+   "id": "node/1860361233",
+   "lat": 38.711358,
+   "lon": -9.140724,
+   "kind": "amenity/parking_entrance",
+   "name": "Parque Chiado",
+   "tags": {
+    "name": "Parque Chiado",
+    "amenity": "parking_entrance",
+    "addr:street": "Rua do Almirante Pessanha",
+    "addr:housenumber": "5",
+    "addr:city": "Lisboa",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1801847594",
+   "lat": 38.712396,
+   "lon": -9.13014,
+   "kind": "amenity/parking_entrance",
+   "name": "Parque de Estacionamento das Portas do Sol",
+   "tags": {
+    "name": "Parque de Estacionamento das Portas do Sol",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2381325006",
+   "lat": 38.711478,
+   "lon": -9.128022,
+   "kind": "amenity/restaurant",
+   "name": "Parreirinha de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Parreirinha de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1723025623",
+   "lat": 38.712063,
+   "lon": -9.128781,
+   "kind": "shop/bakery",
+   "name": "Pastelaria Alfama Doce",
+   "tags": {
+    "name": "Pastelaria Alfama Doce",
+    "shop": "bakery",
+    "addr:street": "Rua da Regueria",
+    "addr:housenumber": "39-39A",
+    "addr:postcode": "1170",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/489736331",
+   "lat": 38.710719,
+   "lon": -9.141809,
+   "kind": "amenity/cafe",
+   "name": "Pastelaria Bénard",
+   "tags": {
+    "name": "Pastelaria Bénard",
+    "amenity": "cafe",
+    "addr:street": "Rua Garrett",
+    "addr:housenumber": "104",
+    "opening_hours": "Mo-Sa 08:00-23:00",
+    "phone": "+351 21 347 3133",
+    "website": "https://www.benard.pt/"
+   }
+  },
+  {
+   "id": "node/2381320348",
+   "lat": 38.711877,
+   "lon": -9.127548,
+   "kind": "amenity/restaurant",
+   "name": "Pateo 13 (Casa de Fado)",
+   "tags": {
+    "name": "Pateo 13 (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2381325197",
+   "lat": 38.710227,
+   "lon": -9.129801,
+   "kind": "amenity/restaurant",
+   "name": "Pátio de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Pátio de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1120633222",
+   "lat": 38.708036,
+   "lon": -9.139196,
+   "kind": "tourism/attraction",
+   "name": "Pelourinho de Lisboa",
+   "tags": {
+    "name": "Pelourinho de Lisboa",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/2053451175",
+   "lat": 38.713085,
+   "lon": -9.13739,
+   "kind": "tourism/guest_house",
+   "name": "Pensão Residencial Norte",
+   "tags": {
+    "name": "Pensão Residencial Norte",
+    "tourism": "guest_house",
+    "addr:street": "Rua dos Douradores",
+    "addr:housenumber": "159-161",
+    "addr:city": "Lisboa",
+    "website": "http://pensao-residencial-norte.lisbon-hotel.org/"
+   }
+  },
+  {
+   "id": "node/1728849102",
+   "lat": 38.71736,
+   "lon": -9.141591,
+   "kind": "tourism/hotel",
+   "name": "Pensão Residencial Portuense",
+   "tags": {
+    "name": "Pensão Residencial Portuense",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1929175968",
+   "lat": 38.712146,
+   "lon": -9.135112,
+   "kind": "shop/supermarket",
+   "name": "Pingo Doce",
+   "tags": {
+    "name": "Pingo Doce",
+    "shop": "supermarket",
+    "addr:street": "Largo do Chão do Loureiro",
+    "addr:postcode": "1100-145",
+    "opening_hours": "Mo-Su 08:00-21:00; easter 08:00-14:00",
+    "contact:phone": "+351 938 040 058",
+    "website": "https://www.pingodoce.pt/lojas/chao-do-loureiro/"
+   }
+  },
+  {
+   "id": "node/1240465105",
+   "lat": 38.710545,
+   "lon": -9.136863,
+   "kind": "shop/chemist",
+   "name": "Planalto Wellness",
+   "tags": {
+    "name": "Planalto Wellness",
+    "shop": "chemist",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua da Prata",
+    "addr:housenumber": "115",
+    "addr:postcode": "1100-414 São Nicolau"
+   }
+  },
+  {
+   "id": "node/2381325218",
+   "lat": 38.710139,
+   "lon": -9.129912,
+   "kind": "amenity/restaurant",
+   "name": "Porta d'Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Porta d'Alfama (Casa de Fado)",
+    "amenity": "restaurant",
+    "addr:street": "Rua de São João da Praça",
+    "addr:housenumber": "17A"
+   }
+  },
+  {
+   "id": "node/1135629362",
+   "lat": 38.713651,
+   "lon": -9.138262,
+   "kind": "amenity/parking_entrance",
+   "name": "Praça da Figueira",
+   "tags": {
+    "name": "Praça da Figueira",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1135629328",
+   "lat": 38.71389,
+   "lon": -9.13726,
+   "kind": "amenity/parking_entrance",
+   "name": "Praça da Figueira - Saída",
+   "tags": {
+    "name": "Praça da Figueira - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1137274397",
+   "lat": 38.707866,
+   "lon": -9.139528,
+   "kind": "amenity/parking_entrance",
+   "name": "Praça do Município",
+   "tags": {
+    "name": "Praça do Município",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1124092431",
+   "lat": 38.708416,
+   "lon": -9.139034,
+   "kind": "amenity/parking_entrance",
+   "name": "Praça do Município - Saída",
+   "tags": {
+    "name": "Praça do Município - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/759797944",
+   "lat": 38.710981,
+   "lon": -9.144427,
+   "kind": "amenity/bar",
+   "name": "Purex",
+   "tags": {
+    "name": "Purex",
+    "amenity": "bar",
+    "addr:street": "Rua das Salgadeiras",
+    "addr:housenumber": "28",
+    "addr:postcode": "1200-241",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/1801869568",
+   "lat": 38.715548,
+   "lon": -9.144618,
+   "kind": "amenity/cafe",
+   "name": "Quiosque Miradouro",
+   "tags": {
+    "name": "Quiosque Miradouro",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1801847561",
+   "lat": 38.712178,
+   "lon": -9.130207,
+   "kind": "amenity/cafe",
+   "name": "Quiosque Portas do Sol",
+   "tags": {
+    "name": "Quiosque Portas do Sol",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 09:00-24:00"
+   }
+  },
+  {
+   "id": "node/2503411073",
+   "lat": 38.707575,
+   "lon": -9.135223,
+   "kind": "amenity/toilets",
+   "name": "Renova",
+   "tags": {
+    "name": "Renova",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/1122689228",
+   "lat": 38.716785,
+   "lon": -9.143097,
+   "kind": "amenity/parking_entrance",
+   "name": "Restauradores",
+   "tags": {
+    "name": "Restauradores",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1918951175",
+   "lat": 38.716746,
+   "lon": -9.142166,
+   "kind": "amenity/parking_entrance",
+   "name": "Restauradores",
+   "tags": {
+    "name": "Restauradores",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1135633739",
+   "lat": 38.715597,
+   "lon": -9.141086,
+   "kind": "amenity/parking_entrance",
+   "name": "Restauradores - Saída",
+   "tags": {
+    "name": "Restauradores - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/491102945",
+   "lat": 38.712267,
+   "lon": -9.14335,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante 560",
+   "tags": {
+    "name": "Restaurante 560",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1952693734",
+   "lat": 38.715494,
+   "lon": -9.147784,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Alto do Século",
+   "tags": {
+    "name": "Restaurante Alto do Século",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/569495728",
+   "lat": 38.717477,
+   "lon": -9.144425,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante As Velhas",
+   "tags": {
+    "name": "Restaurante As Velhas",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Conceição da Glória",
+    "addr:housenumber": "21",
+    "addr:postcode": "1250-079",
+    "phone": "+351 21 342 2490",
+    "website": "https://www.asvelhaslisboa.com/"
+   }
+  },
+  {
+   "id": "node/491204130",
+   "lat": 38.713757,
+   "lon": -9.14448,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Indiano",
+   "tags": {
+    "name": "Restaurante Indiano",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/491133053",
+   "lat": 38.712364,
+   "lon": -9.143355,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Osignal",
+   "tags": {
+    "name": "Restaurante Osignal",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1801847566",
+   "lat": 38.712229,
+   "lon": -9.130221,
+   "kind": "tourism/artwork",
+   "name": "S. Vicente",
+   "tags": {
+    "name": "S. Vicente",
+    "tourism": "artwork",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/s-vicente"
+   }
+  },
+  {
+   "id": "node/1781447441",
+   "lat": 38.712205,
+   "lon": -9.14115,
+   "kind": "shop/musical_instrument",
+   "name": "Salão Musical de Lisboa",
+   "tags": {
+    "name": "Salão Musical de Lisboa",
+    "shop": "musical_instrument",
+    "addr:street": "Rua da Oliveira ao Carmo",
+    "addr:housenumber": "2",
+    "addr:postcode": "1200-309",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Fr 09:30-13:00,15:00-19:00;Sa 10:00-13:00,15:00-19:00",
+    "phone": "+351 213 193 740;+351 213 463 509;+351 911 060 000",
+    "website": "https://www.salaomusical.com/"
+   }
+  },
+  {
+   "id": "node/1802158713",
+   "lat": 38.710205,
+   "lon": -9.145369,
+   "kind": "amenity/restaurant",
+   "name": "Sanskar Nepal",
+   "tags": {
+    "name": "Sanskar Nepal",
+    "amenity": "restaurant",
+    "addr:street": "Rua das Chagas",
+    "addr:housenumber": "23",
+    "addr:postcode": "1200-106",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 11:45-15:00, 18:30-23:00"
+   }
+  },
+  {
+   "id": "node/2311186675",
+   "lat": 38.712411,
+   "lon": -9.139552,
+   "kind": "amenity/ice_cream",
+   "name": "Santini",
+   "tags": {
+    "name": "Santini",
+    "amenity": "ice_cream",
+    "addr:street": "Rua do Carmo",
+    "addr:housenumber": "88",
+    "addr:city": "Lisboa",
+    "website": "https://www.santini.pt/"
+   }
+  },
+  {
+   "id": "node/2381332075",
+   "lat": 38.710853,
+   "lon": -9.129499,
+   "kind": "amenity/restaurant",
+   "name": "Santo António de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Santo António de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1929175965",
+   "lat": 38.712031,
+   "lon": -9.134586,
+   "kind": "amenity/restaurant",
+   "name": "São Jorge",
+   "tags": {
+    "name": "São Jorge",
+    "amenity": "restaurant",
+    "addr:street": "Calçada do Marquês de Tancos",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+351 965 515 200",
+    "website": "https://grupochamp.pt/sao-jorge/"
+   }
+  },
+  {
+   "id": "node/2381325202",
+   "lat": 38.710775,
+   "lon": -9.129236,
+   "kind": "amenity/restaurant",
+   "name": "São Miguel de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "São Miguel de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2374392454",
+   "lat": 38.71157,
+   "lon": -9.145926,
+   "kind": "shop/hairdresser",
+   "name": "Scalp and Friends",
+   "tags": {
+    "name": "Scalp and Friends",
+    "shop": "hairdresser",
+    "addr:street": "Rua Luz Soriano",
+    "addr:housenumber": "29",
+    "addr:postcode": "1200-106",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 462221",
+    "website": "http://scalpandfriends.com"
+   }
+  },
+  {
+   "id": "node/2503339361",
+   "lat": 38.710607,
+   "lon": -9.144243,
+   "kind": "amenity/restaurant",
+   "name": "SeaMe Peixaria Moderna",
+   "tags": {
+    "name": "SeaMe Peixaria Moderna",
+    "amenity": "restaurant",
+    "addr:street": "Rua do Loreto",
+    "addr:housenumber": "21",
+    "addr:postcode": "1200-241",
+    "addr:city": "Lisboa",
+    "phone": "+351 21 346 1564; +351 21 346 1565",
+    "website": "https://www.peixariamoderna.com/"
+   }
+  },
+  {
+   "id": "node/1952693713",
+   "lat": 38.715165,
+   "lon": -9.147572,
+   "kind": "amenity/bar",
+   "name": "Snob Bar",
+   "tags": {
+    "name": "Snob Bar",
+    "amenity": "bar",
+    "website": "https://www.snobarestaurante.com/"
+   }
+  },
+  {
+   "id": "node/2568792034",
+   "lat": 38.706764,
+   "lon": -9.142065,
+   "kind": "amenity/restaurant",
+   "name": "Solar do Kadete",
+   "tags": {
+    "name": "Solar do Kadete",
+    "amenity": "restaurant",
+    "addr:street": "Cais do Sodré",
+    "addr:housenumber": "2",
+    "addr:postcode": "1200-130",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Sa 07:00-00:00",
+    "phone": "+351 213 427 255"
+   }
+  },
+  {
+   "id": "node/1918975684",
+   "lat": 38.717744,
+   "lon": -9.141728,
+   "kind": "amenity/restaurant",
+   "name": "Solar dos Presuntos",
+   "tags": {
+    "name": "Solar dos Presuntos",
+    "amenity": "restaurant",
+    "addr:street": "Rua das Portas de Santo Antão",
+    "addr:housenumber": "150",
+    "opening_hours": "Mo-Su 12:00-15:30, 19:00-23:00",
+    "website": "https://www.solardospresuntos.com/"
+   }
+  },
+  {
+   "id": "node/2003731539",
+   "lat": 38.707536,
+   "lon": -9.137709,
+   "kind": "amenity/restaurant",
+   "name": "Squisito",
+   "tags": {
+    "name": "Squisito",
+    "amenity": "restaurant",
+    "addr:street": "Praça do Comércio",
+    "addr:housenumber": "20",
+    "addr:city": "Lisboa"
+   }
+  },
+  {
+   "id": "node/1846900654",
+   "lat": 38.714561,
+   "lon": -9.140885,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:postcode": "1200-147",
+    "addr:city": "Lisboa",
+    "opening_hours": "Mo-Su 07:00-00:00",
+    "contact:phone": "+351 210 079 093",
+    "website": "https://www.starbucks.pt/"
+   }
+  },
+  {
+   "id": "node/2357964138",
+   "lat": 38.711069,
+   "lon": -9.143405,
+   "kind": "amenity/restaurant",
+   "name": "Stasha",
+   "tags": {
+    "name": "Stasha",
+    "amenity": "restaurant",
+    "addr:street": "Rua das Gaveas",
+    "addr:housenumber": "29-33",
+    "opening_hours": "Mo-Th 12:00-15:00,18:00-23:00; Fr 12:00-15:00,18:00-23:30; Sa 18:00-23:30; Su off",
+    "website": "http://www.restaurantebarstasha.com"
+   }
+  },
+  {
+   "id": "node/1978080267",
+   "lat": 38.711413,
+   "lon": -9.127636,
+   "kind": "shop/butcher",
+   "name": "Talho Chafariz",
+   "tags": {
+    "name": "Talho Chafariz",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/2374392458",
+   "lat": 38.71248,
+   "lon": -9.12656,
+   "kind": "amenity/restaurant",
+   "name": "Tasca do Chico",
+   "tags": {
+    "name": "Tasca do Chico",
+    "amenity": "restaurant",
+    "opening_hours": "Th-Su 18:00-04:00"
+   }
+  },
+  {
+   "id": "node/2381325216",
+   "lat": 38.71089,
+   "lon": -9.12932,
+   "kind": "amenity/restaurant",
+   "name": "Tasca do Jaime de Alfama (Casa de Fado)",
+   "tags": {
+    "name": "Tasca do Jaime de Alfama (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1948762109",
+   "lat": 38.715985,
+   "lon": -9.147719,
+   "kind": "amenity/restaurant",
+   "name": "Tascardoso",
+   "tags": {
+    "name": "Tascardoso",
+    "amenity": "restaurant",
+    "addr:street": "Rua de O Século",
+    "addr:housenumber": "242",
+    "opening_hours": "Mo-Sa 12:00-15:00, 19:00-23:00",
+    "phone": "+351 21 342 7578"
+   }
+  },
+  {
+   "id": "node/2381325004",
+   "lat": 38.711203,
+   "lon": -9.128297,
+   "kind": "amenity/restaurant",
+   "name": "Taverna d'El Rey (Casa de Fado)",
+   "tags": {
+    "name": "Taverna d'El Rey (Casa de Fado)",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1802158802",
+   "lat": 38.710789,
+   "lon": -9.144953,
+   "kind": "amenity/pub",
+   "name": "Tendinha da Atalaia",
+   "tags": {
+    "name": "Tendinha da Atalaia",
+    "amenity": "pub",
+    "addr:street": "Rua da Atalaia",
+    "addr:housenumber": "4",
+    "addr:postcode": "1200-041",
+    "addr:city": "Lisboa",
+    "website": "https://www.facebook.com/pages/Tendinha-da-Atalaia/257484574617"
+   }
+  },
+  {
+   "id": "node/2003731538",
+   "lat": 38.707536,
+   "lon": -9.135207,
+   "kind": "amenity/restaurant",
+   "name": "Terra Nova by Populi",
+   "tags": {
+    "name": "Terra Nova by Populi",
+    "amenity": "restaurant",
+    "opening_hours": "09:30-02:00",
+    "phone": "+351 218 877 395",
+    "website": "https://populi.pt/"
+   }
+  },
+  {
+   "id": "node/2518995669",
+   "lat": 38.712644,
+   "lon": -9.133017,
+   "kind": "amenity/cafe",
+   "name": "Tertúlia Maravilha",
+   "tags": {
+    "name": "Tertúlia Maravilha",
+    "amenity": "cafe",
+    "addr:street": "Rua de Santa Cruz do Castelo",
+    "addr:housenumber": "5a"
+   }
+  },
+  {
+   "id": "node/970768059",
+   "lat": 38.714596,
+   "lon": -9.134261,
+   "kind": "tourism/viewpoint",
+   "name": "Torre de São Lourenço",
+   "tags": {
+    "name": "Torre de São Lourenço",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2357964161",
+   "lat": 38.710052,
+   "lon": -9.137578,
+   "kind": "tourism/hostel",
+   "name": "Travellers House",
+   "tags": {
+    "name": "Travellers House",
+    "tourism": "hostel",
+    "addr:street": "Rua Augusta",
+    "addr:housenumber": "89",
+    "phone": "+351 210 115922",
+    "website": "http://www.travellershouse.com"
+   }
+  },
+  {
+   "id": "node/2472105828",
+   "lat": 38.716006,
+   "lon": -9.143164,
+   "kind": "tourism/hotel",
+   "name": "Turim Restauradores Hotel",
+   "tags": {
+    "name": "Turim Restauradores Hotel",
+    "tourism": "hotel",
+    "addr:street": "Rua da Glória",
+    "addr:housenumber": "3",
+    "addr:postcode": "1250-114",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 400 270",
+    "website": "https://www.turim-hotels.com/hoteis/-110"
+   }
+  },
+  {
+   "id": "node/2357964141",
+   "lat": 38.710554,
+   "lon": -9.141923,
+   "kind": "shop/clothes",
+   "name": "United Colors of Benetton",
+   "tags": {
+    "name": "United Colors of Benetton",
+    "shop": "clothes",
+    "addr:street": "Rua Garrett"
+   }
+  },
+  {
+   "id": "node/1802199778",
+   "lat": 38.7124,
+   "lon": -9.131853,
+   "kind": "amenity/toilets",
+   "name": "Urinol Público Masculino do Chão da Feira",
+   "tags": {
+    "name": "Urinol Público Masculino do Chão da Feira",
+    "amenity": "toilets",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1802158803",
+   "lat": 38.710672,
+   "lon": -9.14107,
+   "kind": "amenity/restaurant",
+   "name": "Vitaminas Garrett",
+   "tags": {
+    "name": "Vitaminas Garrett",
+    "amenity": "restaurant",
+    "addr:street": "Rua Garret",
+    "addr:housenumber": "69",
+    "addr:postcode": "1200-203",
+    "website": "https://www.vitaminas.com.pt/"
+   }
+  },
+  {
+   "id": "node/1123890616",
+   "lat": 38.707265,
+   "lon": -9.152551,
+   "kind": "amenity/parking_entrance",
+   "name": "Vitorino Damásio",
+   "tags": {
+    "name": "Vitorino Damásio",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1123890568",
+   "lat": 38.707238,
+   "lon": -9.152787,
+   "kind": "amenity/parking_entrance",
+   "name": "Vitorino Damásio - Saída",
+   "tags": {
+    "name": "Vitorino Damásio - Saída",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2505381524",
+   "lat": 38.712255,
+   "lon": -9.135018,
+   "kind": "amenity/restaurant",
+   "name": "Zambeze",
+   "tags": {
+    "name": "Zambeze",
+    "amenity": "restaurant",
+    "addr:street": "Calçada Marquês de Tancos",
+    "addr:postcode": "1100-340",
+    "contact:website": "https://zambezerestaurante.pt"
+   }
+  },
+  {
+   "id": "node/2142719511",
+   "lat": 38.711765,
+   "lon": -9.144561,
+   "kind": "amenity/theatre",
+   "name": "Zé dos Bois",
+   "tags": {
+    "name": "Zé dos Bois",
+    "amenity": "theatre",
+    "addr:street": "Rua da Barroca",
+    "addr:housenumber": "59",
+    "addr:postcode": "1200-049",
+    "addr:city": "Lisboa",
+    "phone": "+351 213 430 205",
+    "website": "https://www.zedosbois.org/"
+   }
+  }
+ ]
+}

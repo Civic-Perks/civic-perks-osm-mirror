@@ -1,0 +1,575 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "port-moresby",
+ "point": {
+  "lat": -9.47889,
+  "lon": 147.14944
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:58:51.043Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:56:39Z",
+ "count": 46,
+ "places": [
+  {
+   "id": "node/13392913135",
+   "lat": -9.481492,
+   "lon": 147.152335,
+   "kind": "tourism/hotel",
+   "name": "67",
+   "tags": {
+    "name": "67",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/1497987183",
+   "lat": -9.476714,
+   "lon": 147.149021,
+   "kind": "amenity/restaurant",
+   "name": "Akura",
+   "tags": {
+    "name": "Akura",
+    "amenity": "restaurant",
+    "phone": "+67573207777"
+   }
+  },
+  {
+   "id": "node/9024116013",
+   "lat": -9.476954,
+   "lon": 147.14793,
+   "kind": "amenity/restaurant",
+   "name": "Alibi Bar and Grill",
+   "tags": {
+    "name": "Alibi Bar and Grill",
+    "amenity": "restaurant",
+    "addr:street": "Stanley Esplanade",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/12820284399",
+   "lat": -9.477111,
+   "lon": 147.148155,
+   "kind": "amenity/restaurant",
+   "name": "Asia Aromas",
+   "tags": {
+    "name": "Asia Aromas",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/274258673",
+   "lat": -9.478191,
+   "lon": 147.148718,
+   "kind": "amenity/bank",
+   "name": "Asian Development Bank",
+   "tags": {
+    "name": "Asian Development Bank",
+    "amenity": "bank",
+    "addr:street": "Musgrave Street",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://www.adb.org/countries/papua-new-guinea/contacts"
+   }
+  },
+  {
+   "id": "node/274258512",
+   "lat": -9.479042,
+   "lon": 147.148437,
+   "kind": "amenity/bank",
+   "name": "Bank of South Pacific",
+   "tags": {
+    "name": "Bank of South Pacific",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12820284400",
+   "lat": -9.477068,
+   "lon": 147.15107,
+   "kind": "office/security",
+   "name": "Black Swan International",
+   "tags": {
+    "name": "Black Swan International",
+    "office": "security"
+   }
+  },
+  {
+   "id": "node/13946185562",
+   "lat": -9.480555,
+   "lon": 147.149523,
+   "kind": "amenity/fuel",
+   "name": "bsp",
+   "tags": {
+    "name": "bsp",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/13718980972",
+   "lat": -9.479818,
+   "lon": 147.148644,
+   "kind": "amenity/cafe",
+   "name": "Cafe Espresso Bar",
+   "tags": {
+    "name": "Cafe Espresso Bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/960961757",
+   "lat": -9.478448,
+   "lon": 147.149398,
+   "kind": "shop/clothes",
+   "name": "Clothing Shop",
+   "tags": {
+    "name": "Clothing Shop",
+    "shop": "clothes",
+    "addr:street": "Musgrave Street",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "way/25159049",
+   "lat": -9.480528,
+   "lon": 147.149431,
+   "kind": "leisure/park",
+   "name": "Coronation Park",
+   "tags": {
+    "name": "Coronation Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13718980961",
+   "lat": -9.478967,
+   "lon": 147.147503,
+   "kind": "amenity/bank",
+   "name": "Credit Bank PNG",
+   "tags": {
+    "name": "Credit Bank PNG",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13718980960",
+   "lat": -9.478851,
+   "lon": 147.147458,
+   "kind": "office/financial",
+   "name": "Credit Corporation",
+   "tags": {
+    "name": "Credit Corporation",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/962139202",
+   "lat": -9.476961,
+   "lon": 147.152437,
+   "kind": "tourism/apartment",
+   "name": "Crown Plaza Residences",
+   "tags": {
+    "name": "Crown Plaza Residences",
+    "tourism": "apartment",
+    "addr:street": "McGregor Street",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "way/25158829",
+   "lat": -9.478662,
+   "lon": 147.151271,
+   "kind": "tourism/hotel",
+   "name": "Crowne Plaza Hotel",
+   "tags": {
+    "name": "Crowne Plaza Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/960652477",
+   "lat": -9.47891,
+   "lon": 147.147383,
+   "kind": "office/government",
+   "name": "Cuthberson Haus",
+   "tags": {
+    "name": "Cuthberson Haus",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/8889325814",
+   "lat": -9.47873,
+   "lon": 147.149465,
+   "kind": "amenity/restaurant",
+   "name": "Diner's Place",
+   "tags": {
+    "name": "Diner's Place",
+    "amenity": "restaurant",
+    "addr:street": "Douglas Street",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "way/940935596",
+   "lat": -9.480026,
+   "lon": 147.149417,
+   "kind": "amenity/police",
+   "name": "Downtown Police Station",
+   "tags": {
+    "name": "Downtown Police Station",
+    "amenity": "police",
+    "addr:street": "Winter Street",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "node/9701797121",
+   "lat": -9.477067,
+   "lon": 147.148656,
+   "kind": "amenity/cafe",
+   "name": "Duffys",
+   "tags": {
+    "name": "Duffys",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3630270318",
+   "lat": -9.479381,
+   "lon": 147.154681,
+   "kind": "tourism/hotel",
+   "name": "Ela Beach Hotel",
+   "tags": {
+    "name": "Ela Beach Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/274259337",
+   "lat": -9.479559,
+   "lon": 147.151158,
+   "kind": "amenity/school",
+   "name": "Ela Beach Primary School",
+   "tags": {
+    "name": "Ela Beach Primary School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/3630270319",
+   "lat": -9.47756,
+   "lon": 147.150633,
+   "kind": "office/diplomatic",
+   "name": "Embassy of France",
+   "tags": {
+    "name": "Embassy of France",
+    "office": "diplomatic",
+    "phone": "+675 321 5550",
+    "website": "https://pg.ambafrance.org"
+   }
+  },
+  {
+   "id": "node/2791834213",
+   "lat": -9.478443,
+   "lon": 147.147238,
+   "kind": "office/diplomatic",
+   "name": "Embassy of Japan in Papua New Guinea",
+   "tags": {
+    "name": "Embassy of Japan in Papua New Guinea",
+    "office": "diplomatic",
+    "addr:street": "Cuthbertson Street",
+    "addr:housenumber": "Cuthbertson House",
+    "phone": "675-321-1800",
+    "website": "https://www.png.emb-japan.go.jp/"
+   }
+  },
+  {
+   "id": "node/3630270320",
+   "lat": -9.478866,
+   "lon": 147.150526,
+   "kind": "tourism/hotel",
+   "name": "Grand Papua Hotel",
+   "tags": {
+    "name": "Grand Papua Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/962139209",
+   "lat": -9.475015,
+   "lon": 147.15203,
+   "kind": "tourism/apartment",
+   "name": "Harborview Apartments",
+   "tags": {
+    "name": "Harborview Apartments",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/12900678491",
+   "lat": -9.477281,
+   "lon": 147.148513,
+   "kind": "amenity/Pick-up / Drop-Off Point",
+   "name": "Harbourside East/West Pick-up/Drop-off Point",
+   "tags": {
+    "name": "Harbourside East/West Pick-up/Drop-off Point",
+    "amenity": "Pick-up / Drop-Off Point"
+   }
+  },
+  {
+   "id": "node/13718980974",
+   "lat": -9.479655,
+   "lon": 147.148602,
+   "kind": "office/ngo",
+   "name": "ICRC Office",
+   "tags": {
+    "name": "ICRC Office",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/13718980969",
+   "lat": -9.479721,
+   "lon": 147.148735,
+   "kind": "amenity/bank",
+   "name": "Kina Bank",
+   "tags": {
+    "name": "Kina Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13718980959",
+   "lat": -9.477722,
+   "lon": 147.147994,
+   "kind": "amenity/restaurant",
+   "name": "Kuro Haus",
+   "tags": {
+    "name": "Kuro Haus",
+    "amenity": "restaurant",
+    "phone": "+67572823687"
+   }
+  },
+  {
+   "id": "node/13392913131",
+   "lat": -9.483234,
+   "lon": 147.15059,
+   "kind": "tourism/hotel",
+   "name": "Manchester",
+   "tags": {
+    "name": "Manchester",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13946185561",
+   "lat": -9.477746,
+   "lon": 147.148368,
+   "kind": "tourism/hotel",
+   "name": "Marriott Executive Apartments Port Moresby",
+   "tags": {
+    "name": "Marriott Executive Apartments Port Moresby",
+    "tourism": "hotel",
+    "addr:street": "Stanley Esplanade",
+    "addr:housenumber": "Harbourside South,",
+    "addr:postcode": "121",
+    "addr:city": "Port Moresby",
+    "phone": "+675 709-08888",
+    "website": "https://www.marriott.com/en-us/hotels/pomea-marriott-executive-apartments-port-moresby/overview/"
+   }
+  },
+  {
+   "id": "way/187739918",
+   "lat": -9.478391,
+   "lon": 147.148398,
+   "kind": "office/insurance",
+   "name": "Nasfund",
+   "tags": {
+    "name": "Nasfund",
+    "office": "insurance",
+    "addr:street": "Champion Parade",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "way/187739916",
+   "lat": -9.478458,
+   "lon": 147.148224,
+   "kind": "amenity/restaurant",
+   "name": "Oktagon Entertainment",
+   "tags": {
+    "name": "Oktagon Entertainment",
+    "amenity": "restaurant",
+    "addr:street": "Champion Parade",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "way/941118262",
+   "lat": -9.472875,
+   "lon": 147.152611,
+   "kind": "office/company",
+   "name": "Old Yacht Club",
+   "tags": {
+    "name": "Old Yacht Club",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5919529287",
+   "lat": -9.47289,
+   "lon": 147.152669,
+   "kind": "office/company",
+   "name": "PNG Australia Law and Justice Partnership",
+   "tags": {
+    "name": "PNG Australia Law and Justice Partnership",
+    "office": "company",
+    "addr:street": "Champion Parade"
+   }
+  },
+  {
+   "id": "way/940935605",
+   "lat": -9.480246,
+   "lon": 147.148497,
+   "kind": "amenity/courthouse",
+   "name": "Port Moresby District Court",
+   "tags": {
+    "name": "Port Moresby District Court",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "way/962529106",
+   "lat": -9.476127,
+   "lon": 147.151321,
+   "kind": "amenity/fire_station",
+   "name": "Port Moresby Fire Station",
+   "tags": {
+    "name": "Port Moresby Fire Station",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "way/1384709501",
+   "lat": -9.476804,
+   "lon": 147.152053,
+   "kind": "amenity/restaurant",
+   "name": "Port Terrace Restaurant",
+   "tags": {
+    "name": "Port Terrace Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9024116014",
+   "lat": -9.478548,
+   "lon": 147.147728,
+   "kind": "amenity/post_office",
+   "name": "Post Office-Port Moresby",
+   "tags": {
+    "name": "Post Office-Port Moresby",
+    "amenity": "post_office",
+    "addr:street": "Champion Parade",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/960038606",
+   "lat": -9.477597,
+   "lon": 147.148866,
+   "kind": "office/government",
+   "name": "Revenue Haus",
+   "tags": {
+    "name": "Revenue Haus",
+    "office": "government",
+    "addr:street": "Stanley Esplanade",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+675 322 6600",
+    "website": "https://irc.gov.pg/"
+   }
+  },
+  {
+   "id": "node/9099269967",
+   "lat": -9.480766,
+   "lon": 147.14968,
+   "kind": "tourism/artwork",
+   "name": "Saint Mary",
+   "tags": {
+    "name": "Saint Mary",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/895502854",
+   "lat": -9.480857,
+   "lon": 147.149496,
+   "kind": "amenity/place_of_worship",
+   "name": "St. Mary’s Cathedral",
+   "tags": {
+    "name": "St. Mary’s Cathedral",
+    "amenity": "place_of_worship",
+    "addr:street": "Musgrave Street",
+    "addr:city": "Port Moresby"
+   }
+  },
+  {
+   "id": "way/984096523",
+   "lat": -9.482149,
+   "lon": 147.149348,
+   "kind": "amenity/restaurant",
+   "name": "Tamate",
+   "tags": {
+    "name": "Tamate",
+    "amenity": "restaurant",
+    "addr:street": "Paga Hill Ring Road",
+    "addr:city": "Port Moresby",
+    "opening_hours": "Mo-Su 07:00-23:00"
+   }
+  },
+  {
+   "id": "node/13392913142",
+   "lat": -9.480768,
+   "lon": 147.153833,
+   "kind": "leisure/beach_resort",
+   "name": "tung tung tung sahur",
+   "tags": {
+    "name": "tung tung tung sahur",
+    "leisure": "beach_resort",
+    "addr:housenumber": "68"
+   }
+  },
+  {
+   "id": "node/13718980973",
+   "lat": -9.479621,
+   "lon": 147.148821,
+   "kind": "office/ngo",
+   "name": "UNICEF",
+   "tags": {
+    "name": "UNICEF",
+    "office": "ngo",
+    "phone": "+6753213000"
+   }
+  },
+  {
+   "id": "way/1497987184",
+   "lat": -9.478236,
+   "lon": 147.148664,
+   "kind": "amenity/bank",
+   "name": "Westpac Bank Musgrave Street",
+   "tags": {
+    "name": "Westpac Bank Musgrave Street",
+    "amenity": "bank"
+   }
+  }
+ ]
+}

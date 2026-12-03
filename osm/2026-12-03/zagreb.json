@@ -1,0 +1,4137 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "zagreb",
+ "point": {
+  "lat": 45.81306,
+  "lon": 15.97722
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:17:41.148Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:16:06Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/12883942796",
+   "lat": 45.814312,
+   "lon": 15.976068,
+   "kind": "shop/beverages",
+   "name": "!cy",
+   "tags": {
+    "name": "!cy",
+    "shop": "beverages",
+    "opening_hours": "12:00-20:00"
+   }
+  },
+  {
+   "id": "node/11432315083",
+   "lat": 45.811194,
+   "lon": 15.974666,
+   "kind": "shop/cosmetics",
+   "name": "'ard",
+   "tags": {
+    "name": "'ard",
+    "shop": "cosmetics",
+    "addr:street": "Ulica Nikole Tesle",
+    "addr:housenumber": "15",
+    "opening_hours": "Mo-Fr 14:00-19:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/11511827537",
+   "lat": 45.813806,
+   "lon": 15.982685,
+   "kind": "shop/hairdresser",
+   "name": "'arte",
+   "tags": {
+    "name": "'arte",
+    "shop": "hairdresser",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "40",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/11388283452",
+   "lat": 45.812906,
+   "lon": 15.985137,
+   "kind": "tourism/gallery",
+   "name": "@telier",
+   "tags": {
+    "name": "@telier",
+    "tourism": "gallery",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 12:00-15:00,15:30-18:00; Sa-Su off",
+    "phone": "+385 91 123 0110"
+   }
+  },
+  {
+   "id": "node/5302962845",
+   "lat": 45.80743,
+   "lon": 15.984195,
+   "kind": "amenity/bar",
+   "name": "& More by Sheraton bar",
+   "tags": {
+    "name": "& More by Sheraton bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "relation/8415112",
+   "lat": 45.804982,
+   "lon": 15.981558,
+   "kind": "amenity/post_office",
+   "name": "10000 Zagreb",
+   "tags": {
+    "name": "10000 Zagreb",
+    "amenity": "post_office",
+    "addr:street": "Ulica kneza Branimira",
+    "addr:housenumber": "4",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 07:00-24:00",
+    "phone": "+385 72 303 304",
+    "website": "https://www.posta.hr/pretrazivanje-postanskih-ureda/263?uredi=1"
+   }
+  },
+  {
+   "id": "way/588351458",
+   "lat": 45.817552,
+   "lon": 15.973986,
+   "kind": "amenity/post_office",
+   "name": "10103 Zagreb",
+   "tags": {
+    "name": "10103 Zagreb",
+    "amenity": "post_office",
+    "addr:street": "Ulica Đure Basaričeka",
+    "addr:housenumber": "11",
+    "addr:postcode": "10103",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "phone": "+385 72 303 304",
+    "website": "https://www.posta.hr/pretrazivanje-postanskih-ureda/263?uredi=8"
+   }
+  },
+  {
+   "id": "way/583975623",
+   "lat": 45.805749,
+   "lon": 15.966886,
+   "kind": "amenity/post_office",
+   "name": "10115 Zagreb",
+   "tags": {
+    "name": "10115 Zagreb",
+    "amenity": "post_office",
+    "addr:street": "Savska cesta",
+    "addr:housenumber": "17",
+    "addr:postcode": "10115",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00",
+    "phone": "+385 1 6626 490",
+    "website": "https://www.posta.hr/pretrazivanje-postanskih-ureda/263?uredi=9"
+   }
+  },
+  {
+   "id": "node/6903787485",
+   "lat": 45.821275,
+   "lon": 15.978363,
+   "kind": "tourism/apartment",
+   "name": "2BDR terrace view",
+   "tags": {
+    "name": "2BDR terrace view",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/9971780167",
+   "lat": 45.813423,
+   "lon": 15.980285,
+   "kind": "amenity/restaurant",
+   "name": "50 restaurant & bar",
+   "tags": {
+    "name": "50 restaurant & bar",
+    "amenity": "restaurant",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "17",
+    "opening_hours": "Mo off; Tu-Su 12:00-21:30",
+    "phone": "+385 16298846",
+    "website": "https://www.weare50.co/"
+   }
+  },
+  {
+   "id": "node/4973653207",
+   "lat": 45.812361,
+   "lon": 15.98661,
+   "kind": "shop/shoe_repair",
+   "name": "A shoo",
+   "tags": {
+    "name": "A shoo",
+    "shop": "shoe_repair",
+    "craft": "shoemaker",
+    "addr:street": "Martićeva ulica",
+    "addr:housenumber": "19",
+    "addr:postcode": "10000",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00",
+    "website": "http://www.ashoo.net/"
+   }
+  },
+  {
+   "id": "node/9554592467",
+   "lat": 45.816966,
+   "lon": 15.975825,
+   "kind": "amenity/cafe",
+   "name": "A'e",
+   "tags": {
+    "name": "A'e",
+    "amenity": "cafe",
+    "opening_hours": "Su 10:00-23:30; Fr-Sa 10:00-00:00; Mo-Th 10:00-00:00",
+    "website": "https://craft-bar-ae.com/hr/ae-centar"
+   }
+  },
+  {
+   "id": "node/6513713213",
+   "lat": 45.812524,
+   "lon": 15.976223,
+   "kind": "shop/telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "telecommunication",
+    "office": "telecommunication",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/8081976831",
+   "lat": 45.813058,
+   "lon": 15.985114,
+   "kind": "shop/telecommunication",
+   "name": "A1",
+   "tags": {
+    "name": "A1",
+    "shop": "telecommunication"
+   }
+  },
+  {
+   "id": "node/11339293944",
+   "lat": 45.81359,
+   "lon": 15.985708,
+   "kind": "shop/clothes",
+   "name": "ABG outlet",
+   "tags": {
+    "name": "ABG outlet",
+    "shop": "clothes",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "58"
+   }
+  },
+  {
+   "id": "node/6492198012",
+   "lat": 45.809264,
+   "lon": 15.964974,
+   "kind": "amenity/atm",
+   "name": "Addiko",
+   "tags": {
+    "name": "Addiko",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/13037813386",
+   "lat": 45.813515,
+   "lon": 15.976543,
+   "kind": "amenity/bank",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "bank",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo,We 12:00-19:00; Tu,Th-Fr 08:00-15:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/2126560554",
+   "lat": 45.813523,
+   "lon": 15.976607,
+   "kind": "amenity/atm",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/9753014632",
+   "lat": 45.813049,
+   "lon": 15.972449,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Ilica",
+    "addr:housenumber": "21",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 1 4823 520"
+   }
+  },
+  {
+   "id": "way/435116996",
+   "lat": 45.812038,
+   "lon": 15.975896,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Bogovićeva ulica",
+    "addr:housenumber": "1a",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/4987042522",
+   "lat": 45.805427,
+   "lon": 15.980148,
+   "kind": "amenity/casino",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "amenity": "casino",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "00:00-06:30,08:00-24:00"
+   }
+  },
+  {
+   "id": "node/12001095665",
+   "lat": 45.812754,
+   "lon": 15.976777,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "Admiral automat club",
+   "tags": {
+    "name": "Admiral automat club",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/11831462064",
+   "lat": 45.812312,
+   "lon": 15.970524,
+   "kind": "tourism/artwork",
+   "name": "Adolf Mošinsky",
+   "tags": {
+    "name": "Adolf Mošinsky",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/224690847",
+   "lat": 45.804628,
+   "lon": 15.974672,
+   "kind": "leisure/fitness_station",
+   "name": "Adrenalinski park",
+   "tags": {
+    "name": "Adrenalinski park",
+    "leisure": "fitness_station"
+   }
+  },
+  {
+   "id": "node/12529841906",
+   "lat": 45.808029,
+   "lon": 15.980077,
+   "kind": "office/estate_agent",
+   "name": "Adriakey",
+   "tags": {
+    "name": "Adriakey",
+    "office": "estate_agent",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/12409975697",
+   "lat": 45.813163,
+   "lon": 15.984927,
+   "kind": "shop/beauty",
+   "name": "Afrodita cosmetics",
+   "tags": {
+    "name": "Afrodita cosmetics",
+    "shop": "beauty",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/5440841372",
+   "lat": 45.812198,
+   "lon": 15.969596,
+   "kind": "shop/cosmetics",
+   "name": "Afrodita cosmetics",
+   "tags": {
+    "name": "Afrodita cosmetics",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/8081976820",
+   "lat": 45.813271,
+   "lon": 15.984925,
+   "kind": "shop/cosmetics",
+   "name": "Afrodita Cosmetics",
+   "tags": {
+    "name": "Afrodita Cosmetics",
+    "shop": "cosmetics",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/11389688058",
+   "lat": 45.813939,
+   "lon": 15.982402,
+   "kind": "shop/cosmetics",
+   "name": "Afrodita shop",
+   "tags": {
+    "name": "Afrodita shop",
+    "shop": "cosmetics",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "41",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/10121185838",
+   "lat": 45.810493,
+   "lon": 15.969,
+   "kind": "office/government",
+   "name": "Agencija za mobilnost i programe Europske Unije",
+   "tags": {
+    "name": "Agencija za mobilnost i programe Europske Unije",
+    "office": "government",
+    "addr:street": "Frankopanska ulica",
+    "addr:housenumber": "26",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 1 555 6498",
+    "website": "https://www.mobilnost.hr/hr/"
+   }
+  },
+  {
+   "id": "node/2271776408",
+   "lat": 45.804246,
+   "lon": 15.977489,
+   "kind": "shop/greengrocer",
+   "name": "Agrovir",
+   "tags": {
+    "name": "Agrovir",
+    "shop": "greengrocer"
+   }
+  },
+  {
+   "id": "node/6316722156",
+   "lat": 45.810938,
+   "lon": 15.96676,
+   "kind": "amenity/bar",
+   "name": "AHA! slow wine bar",
+   "tags": {
+    "name": "AHA! slow wine bar",
+    "amenity": "bar",
+    "addr:street": "Medulićeva ulica",
+    "addr:housenumber": "20",
+    "opening_hours": "Tu-Sa 18:00-00:00"
+   }
+  },
+  {
+   "id": "node/13522241567",
+   "lat": 45.803754,
+   "lon": 15.977648,
+   "kind": "shop/bakery",
+   "name": "Air Glow",
+   "tags": {
+    "name": "Air Glow",
+    "shop": "bakery",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2995622281",
+   "lat": 45.808605,
+   "lon": 15.970295,
+   "kind": "amenity/university",
+   "name": "Akademija dramskih umjetnosti",
+   "tags": {
+    "name": "Akademija dramskih umjetnosti",
+    "amenity": "university",
+    "website": "https://www.adu.unizg.hr/"
+   }
+  },
+  {
+   "id": "way/329197390",
+   "lat": 45.818278,
+   "lon": 15.9686,
+   "kind": "amenity/university",
+   "name": "Akademija likovnih umjetnosti (odsjek za konzerviranje i restauriranje umjetnina)",
+   "tags": {
+    "name": "Akademija likovnih umjetnosti (odsjek za konzerviranje i restauriranje umjetnina)",
+    "amenity": "university",
+    "addr:street": "Zamenhofova ulica",
+    "addr:housenumber": "14",
+    "website": "http://www.alu.unizg.hr"
+   }
+  },
+  {
+   "id": "way/329195777",
+   "lat": 45.821667,
+   "lon": 15.971745,
+   "kind": "amenity/university",
+   "name": "Akademija likovnih umjetnosti u Zagrebu, nastavnički odsjek",
+   "tags": {
+    "name": "Akademija likovnih umjetnosti u Zagrebu, nastavnički odsjek",
+    "amenity": "university",
+    "addr:street": "Jabukovac",
+    "addr:housenumber": "10",
+    "website": "http://www.alu.unizg.hr"
+   }
+  },
+  {
+   "id": "way/329193862",
+   "lat": 45.811628,
+   "lon": 15.962749,
+   "kind": "amenity/university",
+   "name": "Akademija likovnih umjetnosti u Zagrebu, odsjeci za slikarstvo, grafiku i kiparstvo",
+   "tags": {
+    "name": "Akademija likovnih umjetnosti u Zagrebu, odsjeci za slikarstvo, grafiku i kiparstvo",
+    "amenity": "university",
+    "addr:street": "Ilica",
+    "addr:housenumber": "85",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 1 3777 300",
+    "website": "http://www.alu.unizg.hr"
+   }
+  },
+  {
+   "id": "node/9195893772",
+   "lat": 45.809547,
+   "lon": 15.971463,
+   "kind": "amenity/driving_school",
+   "name": "Akademski auto moto klub Sveučilište",
+   "tags": {
+    "name": "Akademski auto moto klub Sveučilište",
+    "amenity": "driving_school",
+    "addr:street": "Trg Republike Hrvatske",
+    "addr:housenumber": "3/1",
+    "website": "https://www.autoskola-sveuciliste.hr/autoskola"
+   }
+  },
+  {
+   "id": "node/4973653202",
+   "lat": 45.81242,
+   "lon": 15.988321,
+   "kind": "shop/fabric",
+   "name": "Aktiv",
+   "tags": {
+    "name": "Aktiv",
+    "shop": "fabric",
+    "addr:street": "Martićeva ulica",
+    "addr:housenumber": "31",
+    "addr:postcode": "10000",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-13:00",
+    "phone": "+385 1 4613 898",
+    "website": "https://www.aktiv-zg.hr/"
+   }
+  },
+  {
+   "id": "node/4973653205",
+   "lat": 45.812322,
+   "lon": 15.985967,
+   "kind": "shop/dry_cleaning",
+   "name": "Akvamarin",
+   "tags": {
+    "name": "Akvamarin",
+    "shop": "dry_cleaning",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00; Su off",
+    "website": "https://www.akvamarin.hr"
+   }
+  },
+  {
+   "id": "node/11618297255",
+   "lat": 45.812087,
+   "lon": 15.97521,
+   "kind": "amenity/restaurant",
+   "name": "Al Dente",
+   "tags": {
+    "name": "Al Dente",
+    "amenity": "restaurant",
+    "addr:street": "Bogovićeva ulica",
+    "addr:housenumber": "5",
+    "opening_hours": "11:00-23:00",
+    "phone": "+385 99 222 2155",
+    "website": "https://www.aldentezagreb.hr/"
+   }
+  },
+  {
+   "id": "node/1963215027",
+   "lat": 45.810624,
+   "lon": 15.974199,
+   "kind": "amenity/cafe",
+   "name": "Alcatraz",
+   "tags": {
+    "name": "Alcatraz",
+    "amenity": "cafe",
+    "addr:street": "Preradovićeva ulica",
+    "addr:housenumber": "12",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 07:00-02:00",
+    "phone": "+385 91 521 3703",
+    "website": "http://alcatraz.pondi.hr/index.html"
+   }
+  },
+  {
+   "id": "node/13512806100",
+   "lat": 45.813155,
+   "lon": 15.974679,
+   "kind": "shop/gift",
+   "name": "Ale-Hop",
+   "tags": {
+    "name": "Ale-Hop",
+    "shop": "gift",
+    "website": "https://www.ale-hop.org/"
+   }
+  },
+  {
+   "id": "node/2379309306",
+   "lat": 45.80931,
+   "lon": 15.975082,
+   "kind": "tourism/hostel",
+   "name": "Alfa Micro",
+   "tags": {
+    "name": "Alfa Micro",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/10103285770",
+   "lat": 45.810239,
+   "lon": 15.971338,
+   "kind": "shop/optician",
+   "name": "Alfa Vision optika",
+   "tags": {
+    "name": "Alfa Vision optika",
+    "shop": "optician",
+    "addr:street": "Masarykova ulica",
+    "addr:housenumber": "23",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-16:00",
+    "website": "https://alfavision-optika.hr"
+   }
+  },
+  {
+   "id": "node/6055956943",
+   "lat": 45.812266,
+   "lon": 15.984172,
+   "kind": "amenity/cafe",
+   "name": "Alfresco",
+   "tags": {
+    "name": "Alfresco",
+    "amenity": "cafe",
+    "addr:street": "Trg hrvatskih velikana",
+    "addr:housenumber": "1",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-We 07:00-23:00; Th-Sa 08:00-24:00; Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/3730744136",
+   "lat": 45.811608,
+   "lon": 15.974943,
+   "kind": "shop/travel_agency",
+   "name": "Alga travel",
+   "tags": {
+    "name": "Alga travel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/6713054254",
+   "lat": 45.814274,
+   "lon": 15.982346,
+   "kind": "amenity/fast_food",
+   "name": "Ali Kebaba",
+   "tags": {
+    "name": "Ali Kebaba",
+    "amenity": "fast_food",
+    "addr:street": "Langov trg"
+   }
+  },
+  {
+   "id": "node/11403676423",
+   "lat": 45.81231,
+   "lon": 15.982887,
+   "kind": "shop/shoes",
+   "name": "Alizée",
+   "tags": {
+    "name": "Alizée",
+    "shop": "shoes",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "23",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su off"
+   }
+  },
+  {
+   "id": "node/13787976931",
+   "lat": 45.81449,
+   "lon": 15.976024,
+   "kind": "amenity/restaurant",
+   "name": "All Saints",
+   "tags": {
+    "name": "All Saints",
+    "amenity": "restaurant",
+    "addr:street": "Tkalčićeva ulica",
+    "addr:housenumber": "15",
+    "opening_hours": "Mo off; Tu-Sa 13:00-21:00; Su,PH 12:00-21:00",
+    "website": "https://www.confusion.hr/o-allsaints-restoranu/"
+   }
+  },
+  {
+   "id": "node/14424320524",
+   "lat": 45.80661,
+   "lon": 15.988123,
+   "kind": "tourism/apartment",
+   "name": "Allegria",
+   "tags": {
+    "name": "Allegria",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/8926648142",
+   "lat": 45.820026,
+   "lon": 15.97972,
+   "kind": "amenity/dentist",
+   "name": "Alma Bohte dr.med.dent.",
+   "tags": {
+    "name": "Alma Bohte dr.med.dent.",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "phone": "+3854615475"
+   }
+  },
+  {
+   "id": "node/8753838166",
+   "lat": 45.813277,
+   "lon": 15.972572,
+   "kind": "shop/shoes",
+   "name": "Alpina",
+   "tags": {
+    "name": "Alpina",
+    "shop": "shoes",
+    "addr:street": "Ilica",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00; Su off; PH off",
+    "website": "https://www.alpinashop.hr/"
+   }
+  },
+  {
+   "id": "node/12588130659",
+   "lat": 45.813108,
+   "lon": 15.979239,
+   "kind": "shop/cosmetics",
+   "name": "Alqvimia",
+   "tags": {
+    "name": "Alqvimia",
+    "shop": "cosmetics",
+    "addr:street": "Ulica Augusta Cesarca",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/9654037930",
+   "lat": 45.810477,
+   "lon": 15.972321,
+   "kind": "shop/clothes",
+   "name": "Amarie",
+   "tags": {
+    "name": "Amarie",
+    "shop": "clothes",
+    "addr:street": "Gundulićeva ulica",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/2188577431",
+   "lat": 45.810004,
+   "lon": 15.972343,
+   "kind": "shop/clothes",
+   "name": "Amawelle",
+   "tags": {
+    "name": "Amawelle",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12324164613",
+   "lat": 45.8137,
+   "lon": 15.988864,
+   "kind": "shop/clothes",
+   "name": "Ambasadortex",
+   "tags": {
+    "name": "Ambasadortex",
+    "shop": "clothes",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "72B",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/11236498732",
+   "lat": 45.813612,
+   "lon": 15.985857,
+   "kind": "shop/clothes",
+   "name": "Amber",
+   "tags": {
+    "name": "Amber",
+    "shop": "clothes",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "60",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/11764853535",
+   "lat": 45.817701,
+   "lon": 15.965995,
+   "kind": "amenity/clinic",
+   "name": "Ambulanta za djecu sa smetnjama u razvoju - Nazorova",
+   "tags": {
+    "name": "Ambulanta za djecu sa smetnjama u razvoju - Nazorova",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Ulica Vladimira Nazora",
+    "addr:housenumber": "49",
+    "website": "https://www.kbc-zagreb.hr/ambulanta-za-djecu-sa-smetnjama-u-razvoju-nazorova.aspx"
+   }
+  },
+  {
+   "id": "node/11403670668",
+   "lat": 45.812083,
+   "lon": 15.982842,
+   "kind": "shop/houseware",
+   "name": "Amelie",
+   "tags": {
+    "name": "Amelie",
+    "shop": "houseware",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/2280711790",
+   "lat": 45.813778,
+   "lon": 15.97896,
+   "kind": "amenity/cafe",
+   "name": "Amelie",
+   "tags": {
+    "name": "Amelie",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11786623827",
+   "lat": 45.813303,
+   "lon": 15.968042,
+   "kind": "shop/clothes",
+   "name": "Amelie home & fashion",
+   "tags": {
+    "name": "Amelie home & fashion",
+    "shop": "clothes",
+    "addr:street": "Ilica",
+    "addr:housenumber": "54",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "website": "https://ameliehomeandfashion.com/"
+   }
+  },
+  {
+   "id": "node/6513713207",
+   "lat": 45.812724,
+   "lon": 15.976605,
+   "kind": "amenity/restaurant",
+   "name": "American steak&grill house",
+   "tags": {
+    "name": "American steak&grill house",
+    "amenity": "restaurant",
+    "addr:street": "Gajeva ulica",
+    "addr:housenumber": "1",
+    "website": "https://www.hotel-dubrovnik.hr/hr/dining/american-steak-house-zagreb/"
+   }
+  },
+  {
+   "id": "node/11831315430",
+   "lat": 45.813328,
+   "lon": 15.979557,
+   "kind": "amenity/language_school",
+   "name": "Američki institut",
+   "tags": {
+    "name": "Američki institut",
+    "amenity": "language_school",
+    "addr:street": "Ulica Augusta Cesarca",
+    "addr:housenumber": "5",
+    "website": "https://americkiinstitut.hr"
+   }
+  },
+  {
+   "id": "node/11922811941",
+   "lat": 45.807587,
+   "lon": 15.989374,
+   "kind": "shop/beauty",
+   "name": "Amplissime",
+   "tags": {
+    "name": "Amplissime",
+    "shop": "beauty",
+    "addr:street": "Ulica Hrvoja Vukčića",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/10759782023",
+   "lat": 45.811252,
+   "lon": 15.989122,
+   "kind": "shop/hairdresser",
+   "name": "Ana",
+   "tags": {
+    "name": "Ana",
+    "shop": "hairdresser",
+    "addr:street": "Ulica Radoslava Lopašića",
+    "addr:housenumber": "13",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 07:30-15:00; Su off",
+    "phone": "+385 1 4614 006"
+   }
+  },
+  {
+   "id": "node/11831460680",
+   "lat": 45.813148,
+   "lon": 15.970709,
+   "kind": "shop/clothes",
+   "name": "And Camicie",
+   "tags": {
+    "name": "And Camicie",
+    "shop": "clothes",
+    "addr:street": "Ilica",
+    "addr:housenumber": "33"
+   }
+  },
+  {
+   "id": "node/9330595498",
+   "lat": 45.820554,
+   "lon": 15.977248,
+   "kind": "shop/baby_goods",
+   "name": "Andrews Baby Company",
+   "tags": {
+    "name": "Andrews Baby Company",
+    "shop": "baby_goods",
+    "addr:street": "Nova Ves",
+    "addr:housenumber": "17",
+    "phone": "+385 1 6646401",
+    "website": "https://www.ababyco.com.hr/"
+   }
+  },
+  {
+   "id": "way/779171589",
+   "lat": 45.813377,
+   "lon": 15.97041,
+   "kind": "tourism/artwork",
+   "name": "Andrija Kačić-Miošić 1704-1760",
+   "tags": {
+    "name": "Andrija Kačić-Miošić 1704-1760",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/580203886",
+   "lat": 45.807422,
+   "lon": 15.97862,
+   "kind": "tourism/artwork",
+   "name": "Andrija Medulić",
+   "tags": {
+    "name": "Andrija Medulić",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1509283472",
+   "lat": 45.809651,
+   "lon": 15.978295,
+   "kind": "tourism/artwork",
+   "name": "Andrija Medulić 1510-1563",
+   "tags": {
+    "name": "Andrija Medulić 1510-1563",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9895638020",
+   "lat": 45.814683,
+   "lon": 15.971819,
+   "kind": "tourism/artwork",
+   "name": "Andrija Mohorovičić",
+   "tags": {
+    "name": "Andrija Mohorovičić",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2016371470",
+   "lat": 45.810278,
+   "lon": 15.966745,
+   "kind": "amenity/bar",
+   "name": "Angel",
+   "tags": {
+    "name": "Angel",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13037862424",
+   "lat": 45.8133,
+   "lon": 15.976145,
+   "kind": "office/company",
+   "name": "Anić holding",
+   "tags": {
+    "name": "Anić holding",
+    "office": "company",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "1",
+    "website": "https://anic-holding.com"
+   }
+  },
+  {
+   "id": "node/11554641207",
+   "lat": 45.812202,
+   "lon": 15.981247,
+   "kind": "shop/clothes",
+   "name": "Anita",
+   "tags": {
+    "name": "Anita",
+    "shop": "clothes",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "16A",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/4986883322",
+   "lat": 45.809356,
+   "lon": 15.983954,
+   "kind": "shop/hairdresser",
+   "name": "Anita",
+   "tags": {
+    "name": "Anita",
+    "shop": "hairdresser",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "23",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00",
+    "website": "https://www.frizer-anita-zg.hr"
+   }
+  },
+  {
+   "id": "node/6236109235",
+   "lat": 45.81303,
+   "lon": 15.992525,
+   "kind": "tourism/artwork",
+   "name": "Anka Butorac",
+   "tags": {
+    "name": "Anka Butorac",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8626401285",
+   "lat": 45.806469,
+   "lon": 15.988503,
+   "kind": "shop/baby_goods",
+   "name": "Annika",
+   "tags": {
+    "name": "Annika",
+    "shop": "baby_goods",
+    "addr:street": "Ulica Petra i Tome Erdödyja",
+    "addr:housenumber": "11",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "\"Po Dogovoru\"",
+    "phone": "+385 98 922 7249",
+    "website": "https://shop.annikababy.com/"
+   }
+  },
+  {
+   "id": "node/2779649996",
+   "lat": 45.805795,
+   "lon": 15.977696,
+   "kind": "tourism/artwork",
+   "name": "Ante Starčević 1823-1896",
+   "tags": {
+    "name": "Ante Starčević 1823-1896",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12005950977",
+   "lat": 45.81059,
+   "lon": 15.981661,
+   "kind": "shop/antiques",
+   "name": "Antikvarijat Biblos",
+   "tags": {
+    "name": "Antikvarijat Biblos",
+    "shop": "antiques",
+    "addr:street": "Ulica Junija Palmotića",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00; Su off",
+    "website": "https://www.antikvarijat-biblos.hr/"
+   }
+  },
+  {
+   "id": "node/13363260195",
+   "lat": 45.807422,
+   "lon": 15.968299,
+   "kind": "shop/antiques",
+   "name": "Antikvarijat Jesenski i Turk",
+   "tags": {
+    "name": "Antikvarijat Jesenski i Turk",
+    "shop": "antiques",
+    "addr:street": "Ulica Ljudevita Farkaša Vukotinovića",
+    "addr:housenumber": "4",
+    "opening_hours": "Mo-Fr 09:00-16:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/10235774753",
+   "lat": 45.811293,
+   "lon": 15.972379,
+   "kind": "shop/antiques",
+   "name": "Antikvarijat studio",
+   "tags": {
+    "name": "Antikvarijat studio",
+    "shop": "antiques",
+    "addr:street": "Masarykova ulica",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 09:00-14:00",
+    "phone": "+385 1 4872 598; +385 1 4876 417",
+    "website": "https://antikvarijat-studio.hr/"
+   }
+  },
+  {
+   "id": "node/10113477274",
+   "lat": 45.811252,
+   "lon": 15.989063,
+   "kind": "shop/books",
+   "name": "Antikvarijat Vremeplov",
+   "tags": {
+    "name": "Antikvarijat Vremeplov",
+    "shop": "books",
+    "addr:street": "Ulica Radoslava Lopašića",
+    "addr:housenumber": "11",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 10:00-19:00, Sa 10:00-13:00",
+    "phone": "+385917627441",
+    "website": "https://www.antikvarijat-vremeplov.hr/"
+   }
+  },
+  {
+   "id": "node/11176966757",
+   "lat": 45.811425,
+   "lon": 15.989464,
+   "kind": "tourism/gallery",
+   "name": "Antonija.M",
+   "tags": {
+    "name": "Antonija.M",
+    "tourism": "gallery",
+    "addr:street": "Ulica Antuna Bauera",
+    "addr:housenumber": "16",
+    "website": "http://antonijam.com/"
+   }
+  },
+  {
+   "id": "node/2779083163",
+   "lat": 45.814278,
+   "lon": 15.97412,
+   "kind": "amenity/bench",
+   "name": "Antun Gustav Matoš",
+   "tags": {
+    "name": "Antun Gustav Matoš",
+    "amenity": "bench",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6754086085",
+   "lat": 45.816155,
+   "lon": 15.971532,
+   "kind": "tourism/apartment",
+   "name": "Apartman Bok!",
+   "tags": {
+    "name": "Apartman Bok!",
+    "tourism": "apartment",
+    "addr:street": "Mesnička ulica",
+    "addr:housenumber": "35",
+    "addr:postcode": "10000",
+    "phone": "+385 958289134",
+    "website": "https://www.apartman-bok.com/hr/"
+   }
+  },
+  {
+   "id": "node/4737939848",
+   "lat": 45.81388,
+   "lon": 15.962685,
+   "kind": "tourism/apartment",
+   "name": "Apartman Elena",
+   "tags": {
+    "name": "Apartman Elena",
+    "tourism": "apartment",
+    "addr:street": "Ulica Paškala Buconjića",
+    "addr:housenumber": "2",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/3374505653",
+   "lat": 45.813738,
+   "lon": 15.973243,
+   "kind": "tourism/apartment",
+   "name": "Apartman studio Maleni",
+   "tags": {
+    "name": "Apartman studio Maleni",
+    "tourism": "apartment",
+    "addr:street": "Ulica Josipa Eugena Tomića",
+    "addr:housenumber": "4",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 95 904 29 53",
+    "website": "http://www.apartmentmaleni.com"
+   }
+  },
+  {
+   "id": "node/4533958291",
+   "lat": 45.813811,
+   "lon": 15.975758,
+   "kind": "tourism/apartment",
+   "name": "Apartmani Centar Zagreb",
+   "tags": {
+    "name": "Apartmani Centar Zagreb",
+    "tourism": "apartment",
+    "addr:street": "Ulica Pavla Radića",
+    "addr:housenumber": "3a",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "website": "http://apartmani-centar.com/"
+   }
+  },
+  {
+   "id": "node/2834415785",
+   "lat": 45.814254,
+   "lon": 15.975823,
+   "kind": "tourism/guest_house",
+   "name": "Apartment Art",
+   "tags": {
+    "name": "Apartment Art",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/9044701494",
+   "lat": 45.809537,
+   "lon": 15.973704,
+   "kind": "tourism/apartment",
+   "name": "Apartment Ferk",
+   "tags": {
+    "name": "Apartment Ferk",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/2126533266",
+   "lat": 45.813791,
+   "lon": 15.975513,
+   "kind": "tourism/guest_house",
+   "name": "Apartment Lessi",
+   "tags": {
+    "name": "Apartment Lessi",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "way/137114427",
+   "lat": 45.815227,
+   "lon": 15.965044,
+   "kind": "tourism/apartment",
+   "name": "Apartment Smokva",
+   "tags": {
+    "name": "Apartment Smokva",
+    "tourism": "apartment",
+    "addr:street": "Jorgovanićeve stube",
+    "addr:housenumber": "4",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 98 166 6233"
+   }
+  },
+  {
+   "id": "node/2524597845",
+   "lat": 45.810974,
+   "lon": 15.987808,
+   "kind": "tourism/guest_house",
+   "name": "Apartments Bakić",
+   "tags": {
+    "name": "Apartments Bakić",
+    "tourism": "guest_house",
+    "addr:street": "Ulica Radoslava Lopašića",
+    "addr:housenumber": "4",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 99 3702700",
+    "website": "https://www.direct-croatia.com/apartments/zagreb/apartments-bakic/9052"
+   }
+  },
+  {
+   "id": "node/11432347355",
+   "lat": 45.811605,
+   "lon": 15.972189,
+   "kind": "shop/cosmetics",
+   "name": "Apivita",
+   "tags": {
+    "name": "Apivita",
+    "shop": "cosmetics",
+    "addr:street": "Gundulićeva ulica",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/12188286602",
+   "lat": 45.807277,
+   "lon": 15.972459,
+   "kind": "amenity/bar",
+   "name": "Apres 8 bar",
+   "tags": {
+    "name": "Apres 8 bar",
+    "amenity": "bar",
+    "addr:street": "Ulica Jurja Žerjavića",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Th 07:00-23:00; Fr-Sa 07:00-02:00; Su off"
+   }
+  },
+  {
+   "id": "node/12188589509",
+   "lat": 45.807277,
+   "lon": 15.972459,
+   "kind": "amenity/bar",
+   "name": "Apres 8 bar",
+   "tags": {
+    "name": "Apres 8 bar",
+    "amenity": "bar",
+    "addr:street": "Ulica Jurja Žerjavića",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Th 07:00-23:00; Fr-Sa 07:00-02:00; Su off"
+   }
+  },
+  {
+   "id": "node/1917291209",
+   "lat": 45.811774,
+   "lon": 15.972196,
+   "kind": "shop/music",
+   "name": "Aquarius music shop",
+   "tags": {
+    "name": "Aquarius music shop",
+    "shop": "music",
+    "addr:street": "Varšavska ulica",
+    "addr:housenumber": "13",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su off"
+   }
+  },
+  {
+   "id": "node/11197400928",
+   "lat": 45.813124,
+   "lon": 15.966879,
+   "kind": "shop/shoes",
+   "name": "Ara",
+   "tags": {
+    "name": "Ara",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11210655780",
+   "lat": 45.813621,
+   "lon": 15.987324,
+   "kind": "shop/shoes",
+   "name": "Ara",
+   "tags": {
+    "name": "Ara",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/11403693993",
+   "lat": 45.812113,
+   "lon": 15.982261,
+   "kind": "shop/shoes",
+   "name": "Ara",
+   "tags": {
+    "name": "Ara",
+    "shop": "shoes",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/13759316601",
+   "lat": 45.810946,
+   "lon": 15.974431,
+   "kind": "amenity/restaurant",
+   "name": "Arepera Maracay",
+   "tags": {
+    "name": "Arepera Maracay",
+    "amenity": "restaurant",
+    "addr:street": "Preradovićeva ulica",
+    "addr:housenumber": "9",
+    "addr:postcode": "10000",
+    "phone": "+385 1 2345 229",
+    "website": "https://areperamaracay.com/"
+   }
+  },
+  {
+   "id": "node/2280738090",
+   "lat": 45.814067,
+   "lon": 15.976154,
+   "kind": "amenity/cafe",
+   "name": "Argentina",
+   "tags": {
+    "name": "Argentina",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12883899582",
+   "lat": 45.813757,
+   "lon": 15.976511,
+   "kind": "shop/jewelry",
+   "name": "Argentum",
+   "tags": {
+    "name": "Argentum",
+    "shop": "jewelry",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/419207577",
+   "lat": 45.810981,
+   "lon": 15.977289,
+   "kind": "tourism/museum",
+   "name": "Arheološki muzej",
+   "tags": {
+    "name": "Arheološki muzej",
+    "tourism": "museum",
+    "addr:street": "Trg Nikole Zrinskog",
+    "addr:housenumber": "19",
+    "addr:postcode": "10000",
+    "opening_hours": "Tu-We,Fr-Sa 10:00-18:00; Th 10:00-20:00; Su 10:00-13:00",
+    "phone": "+38514873101",
+    "website": "https://www.amz.hr/"
+   }
+  },
+  {
+   "id": "node/719384243",
+   "lat": 45.808909,
+   "lon": 15.963421,
+   "kind": "amenity/university",
+   "name": "Arhitektonski fakultet",
+   "tags": {
+    "name": "Arhitektonski fakultet",
+    "amenity": "university",
+    "addr:street": "Kačićeva ulica",
+    "addr:housenumber": "26",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "website": "https://www.arhitekt.unizg.hr/"
+   }
+  },
+  {
+   "id": "node/11948234115",
+   "lat": 45.812267,
+   "lon": 15.975706,
+   "kind": "amenity/ice_cream",
+   "name": "aRoma gelato experience",
+   "tags": {
+    "name": "aRoma gelato experience",
+    "amenity": "ice_cream",
+    "addr:street": "Ulica Frane Petrića",
+    "addr:housenumber": "7",
+    "website": "https://www.aroma-gelatoexperience.com/"
+   }
+  },
+  {
+   "id": "node/10539884215",
+   "lat": 45.80748,
+   "lon": 15.979764,
+   "kind": "healthcare/alternative",
+   "name": "Aromatea",
+   "tags": {
+    "name": "Aromatea",
+    "healthcare": "alternative",
+    "addr:street": "Ulica Pavla Hatza",
+    "addr:housenumber": "4",
+    "opening_hours": "Mo-Fr 12:00-20:00",
+    "phone": "+385 1 4841 093"
+   }
+  },
+  {
+   "id": "node/12588128396",
+   "lat": 45.813408,
+   "lon": 15.980182,
+   "kind": "amenity/pharmacy",
+   "name": "Aromatica",
+   "tags": {
+    "name": "Aromatica",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "15",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 08:00-15:00; Su off",
+    "website": "https://www.aromatica.hr"
+   }
+  },
+  {
+   "id": "node/11403675546",
+   "lat": 45.812107,
+   "lon": 15.982455,
+   "kind": "shop/clothes",
+   "name": "Art Boutique galerija Boja",
+   "tags": {
+    "name": "Art Boutique galerija Boja",
+    "shop": "clothes",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa-Su off",
+    "phone": "+385 99 548 5148"
+   }
+  },
+  {
+   "id": "node/3046455948",
+   "lat": 45.813716,
+   "lon": 15.983836,
+   "kind": "tourism/hotel",
+   "name": "Art Hotel Like",
+   "tags": {
+    "name": "Art Hotel Like",
+    "tourism": "hotel",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "44",
+    "addr:city": "Zagreb",
+    "website": "https://www.arthotellike.hr/"
+   }
+  },
+  {
+   "id": "way/445251213",
+   "lat": 45.814096,
+   "lon": 15.971924,
+   "kind": "leisure/park",
+   "name": "Art park",
+   "tags": {
+    "name": "Art park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9654021702",
+   "lat": 45.810361,
+   "lon": 15.972336,
+   "kind": "shop/art",
+   "name": "Art point centar",
+   "tags": {
+    "name": "Art point centar",
+    "shop": "art",
+    "addr:street": "Gundulićeva ulica",
+    "addr:housenumber": "21",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00",
+    "website": "https://www.agm.hr/hr/prodajna-mjesta/art-point-centar/"
+   }
+  },
+  {
+   "id": "node/12588139647",
+   "lat": 45.81279,
+   "lon": 15.978529,
+   "kind": "tourism/gallery",
+   "name": "Art square gallery",
+   "tags": {
+    "name": "Art square gallery",
+    "tourism": "gallery",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Fr 10:00-14:00,16:00-20:00; Sa 10:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/12182512859",
+   "lat": 45.814031,
+   "lon": 15.992272,
+   "kind": "shop/art",
+   "name": "Art studio Hrvoje Majer",
+   "tags": {
+    "name": "Art studio Hrvoje Majer",
+    "shop": "art",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "99"
+   }
+  },
+  {
+   "id": "node/11455460452",
+   "lat": 45.81147,
+   "lon": 15.979826,
+   "kind": "tourism/hotel",
+   "name": "art'otel",
+   "tags": {
+    "name": "art'otel",
+    "tourism": "hotel",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "7",
+    "website": "https://artotelzagreb.com/"
+   }
+  },
+  {
+   "id": "node/11194079593",
+   "lat": 45.813731,
+   "lon": 15.990314,
+   "kind": "shop/lighting",
+   "name": "Artemide",
+   "tags": {
+    "name": "Artemide",
+    "shop": "lighting",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "78",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/3789423979",
+   "lat": 45.806462,
+   "lon": 15.979492,
+   "kind": "amenity/restaurant",
+   "name": "Asia",
+   "tags": {
+    "name": "Asia",
+    "amenity": "restaurant",
+    "addr:street": "Ulica Augusta Šenoe",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+385 1 4841 218",
+    "website": "https://www.asia.hr/senoina/"
+   }
+  },
+  {
+   "id": "node/6317918098",
+   "lat": 45.813308,
+   "lon": 15.968159,
+   "kind": "shop/convenience",
+   "name": "Asia store",
+   "tags": {
+    "name": "Asia store",
+    "shop": "convenience",
+    "addr:street": "Ilica",
+    "addr:housenumber": "52",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "website": "https://asiastore.com.hr/"
+   }
+  },
+  {
+   "id": "node/12864098562",
+   "lat": 45.815067,
+   "lon": 15.977414,
+   "kind": "amenity/restaurant",
+   "name": "Asuka",
+   "tags": {
+    "name": "Asuka",
+    "amenity": "restaurant",
+    "addr:street": "Opatovina",
+    "addr:housenumber": "16",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "12:00-23:00",
+    "phone": "+385916062343",
+    "website": "https://asuka.tobeout.com"
+   }
+  },
+  {
+   "id": "node/10539852765",
+   "lat": 45.808957,
+   "lon": 15.980002,
+   "kind": "shop/hairdresser",
+   "name": "Atelier",
+   "tags": {
+    "name": "Atelier",
+    "shop": "hairdresser",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "28a",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/11554646139",
+   "lat": 45.812279,
+   "lon": 15.980151,
+   "kind": "shop/toys",
+   "name": "Atelier Bébés",
+   "tags": {
+    "name": "Atelier Bébés",
+    "shop": "toys",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "8",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/12409908326",
+   "lat": 45.813004,
+   "lon": 15.985064,
+   "kind": "tourism/gallery",
+   "name": "Atelier Katarina",
+   "tags": {
+    "name": "Atelier Katarina",
+    "tourism": "gallery",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "\"Po dogovoru\""
+   }
+  },
+  {
+   "id": "node/11786631028",
+   "lat": 45.813114,
+   "lon": 15.96785,
+   "kind": "shop/frame",
+   "name": "Atelier Marković",
+   "tags": {
+    "name": "Atelier Marković",
+    "shop": "frame",
+    "addr:street": "Ilica",
+    "addr:housenumber": "51",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/12688264523",
+   "lat": 45.807845,
+   "lon": 15.983585,
+   "kind": "shop/hairdresser",
+   "name": "Atelier men's hair salon",
+   "tags": {
+    "name": "Atelier men's hair salon",
+    "shop": "hairdresser",
+    "addr:street": "Ulica Pavla Hatza",
+    "addr:housenumber": "29",
+    "opening_hours": "Mo,We-Fr 09:00-20:00; Tu 12:00-20:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/13113098891",
+   "lat": 45.811222,
+   "lon": 15.988096,
+   "kind": "tourism/gallery",
+   "name": "Atelier Ostrman",
+   "tags": {
+    "name": "Atelier Ostrman",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/11160396516",
+   "lat": 45.809637,
+   "lon": 15.979265,
+   "kind": "amenity/training",
+   "name": "Atelier Sellier",
+   "tags": {
+    "name": "Atelier Sellier",
+    "amenity": "training",
+    "addr:street": "Trg Nikole Zrinskog",
+    "addr:housenumber": "10",
+    "phone": "+385 91 44 11 277",
+    "website": "https://skola-crtanja-slikanja.com"
+   }
+  },
+  {
+   "id": "way/272805462",
+   "lat": 45.817278,
+   "lon": 15.973464,
+   "kind": "tourism/museum",
+   "name": "Atelijer Meštrović",
+   "tags": {
+    "name": "Atelijer Meštrović",
+    "tourism": "museum",
+    "addr:street": "Mletačka ulica",
+    "addr:housenumber": "8",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-14:00",
+    "website": "https://www.mdc.hr/mestrovic/atelijer/index-en.htm"
+   }
+  },
+  {
+   "id": "node/8926770988",
+   "lat": 45.814012,
+   "lon": 15.970565,
+   "kind": "shop/hifi",
+   "name": "Audio & Cinema Art",
+   "tags": {
+    "name": "Audio & Cinema Art",
+    "shop": "hifi"
+   }
+  },
+  {
+   "id": "node/2313297103",
+   "lat": 45.823456,
+   "lon": 15.978826,
+   "kind": "shop/hifi",
+   "name": "Audio dream",
+   "tags": {
+    "name": "Audio dream",
+    "shop": "hifi"
+   }
+  },
+  {
+   "id": "node/3560901294",
+   "lat": 45.815915,
+   "lon": 15.97637,
+   "kind": "tourism/artwork",
+   "name": "August Cesarec",
+   "tags": {
+    "name": "August Cesarec",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10228388768",
+   "lat": 45.818696,
+   "lon": 15.974695,
+   "kind": "tourism/artwork",
+   "name": "August Šenoa",
+   "tags": {
+    "name": "August Šenoa",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3457758794",
+   "lat": 45.808558,
+   "lon": 15.979085,
+   "kind": "tourism/artwork",
+   "name": "August Šenoa",
+   "tags": {
+    "name": "August Šenoa",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/753634242",
+   "lat": 45.813778,
+   "lon": 15.981676,
+   "kind": "tourism/artwork",
+   "name": "August Šenoa",
+   "tags": {
+    "name": "August Šenoa",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11025897579",
+   "lat": 45.812667,
+   "lon": 15.978597,
+   "kind": "shop/clothes",
+   "name": "Aurelius suits",
+   "tags": {
+    "name": "Aurelius suits",
+    "shop": "clothes",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/10235812176",
+   "lat": 45.811542,
+   "lon": 15.973529,
+   "kind": "shop/jewelry",
+   "name": "Aurora rukotvorine",
+   "tags": {
+    "name": "Aurora rukotvorine",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-15:00",
+    "phone": "+385 91 286 8686"
+   }
+  },
+  {
+   "id": "node/9827842455",
+   "lat": 45.805218,
+   "lon": 15.973154,
+   "kind": "tourism/information",
+   "name": "Australski stribor",
+   "tags": {
+    "name": "Australski stribor",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/13108985201",
+   "lat": 45.809239,
+   "lon": 15.974677,
+   "kind": "amenity/cafe",
+   "name": "Author's cafe Book & More",
+   "tags": {
+    "name": "Author's cafe Book & More",
+    "amenity": "cafe",
+    "addr:street": "Preradovićeva ulica",
+    "addr:housenumber": "27",
+    "opening_hours": "Mo-Su 10:30-18:30"
+   }
+  },
+  {
+   "id": "node/2211335696",
+   "lat": 45.803806,
+   "lon": 15.972886,
+   "kind": "shop/car",
+   "name": "Auto Jurinčić",
+   "tags": {
+    "name": "Auto Jurinčić",
+    "shop": "car",
+    "addr:street": "Koturaška cesta",
+    "addr:housenumber": "31",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+385 1 6170 401",
+    "website": "http://www.jurincic.hr/"
+   }
+  },
+  {
+   "id": "node/2443280420",
+   "lat": 45.803059,
+   "lon": 15.974533,
+   "kind": "shop/car_repair",
+   "name": "Auto rad d.o.o.",
+   "tags": {
+    "name": "Auto rad d.o.o.",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/10759782114",
+   "lat": 45.810419,
+   "lon": 15.988912,
+   "kind": "shop/car_repair",
+   "name": "Autocentar Agram",
+   "tags": {
+    "name": "Autocentar Agram",
+    "shop": "car_repair",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa 07:00-13:00; Su off",
+    "phone": "08003111",
+    "website": "https://www.acagram.hr/"
+   }
+  },
+  {
+   "id": "node/8177393434",
+   "lat": 45.813115,
+   "lon": 15.970944,
+   "kind": "office/political_party",
+   "name": "Autohtona - Hrvatska stranka prava",
+   "tags": {
+    "name": "Autohtona - Hrvatska stranka prava",
+    "office": "political_party",
+    "addr:street": "Ilica",
+    "addr:housenumber": "31",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/2188577433",
+   "lat": 45.803046,
+   "lon": 15.973683,
+   "kind": "shop/car",
+   "name": "autorad prodaja i najam vozila",
+   "tags": {
+    "name": "autorad prodaja i najam vozila",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/8926770985",
+   "lat": 45.813535,
+   "lon": 15.96947,
+   "kind": "amenity/driving_school",
+   "name": "Autoškola Gold",
+   "tags": {
+    "name": "Autoškola Gold",
+    "amenity": "driving_school"
+   }
+  },
+  {
+   "id": "node/4406925892",
+   "lat": 45.810206,
+   "lon": 15.971239,
+   "kind": "amenity/cafe",
+   "name": "b 041",
+   "tags": {
+    "name": "b 041",
+    "amenity": "cafe",
+    "addr:street": "Masarykova ulica",
+    "addr:housenumber": "25",
+    "opening_hours": "Mo-Fr 08:00-24:00; Sa-Su 09:00-24:00"
+   }
+  },
+  {
+   "id": "node/14122399001",
+   "lat": 45.814253,
+   "lon": 15.98353,
+   "kind": "tourism/guest_house",
+   "name": "B&B Schlosser",
+   "tags": {
+    "name": "B&B Schlosser",
+    "tourism": "guest_house",
+    "addr:street": "Trg svibanjskih žrtava 1995.",
+    "addr:housenumber": "2",
+    "addr:postcode": "10000"
+   }
+  },
+  {
+   "id": "node/990306021",
+   "lat": 45.806423,
+   "lon": 15.977694,
+   "kind": "amenity/bar",
+   "name": "Bacchus jazz bar",
+   "tags": {
+    "name": "Bacchus jazz bar",
+    "amenity": "bar",
+    "addr:street": "Trg kralja Tomislava",
+    "addr:housenumber": "16",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/7646061254",
+   "lat": 45.812722,
+   "lon": 15.971718,
+   "kind": "shop/model",
+   "name": "Backo Mini Express",
+   "tags": {
+    "name": "Backo Mini Express",
+    "shop": "model",
+    "addr:street": "Gundulićeva ulica",
+    "addr:housenumber": "4",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "website": "https://www.backo.hr/ducan/"
+   }
+  },
+  {
+   "id": "node/10121206772",
+   "lat": 45.811551,
+   "lon": 15.968159,
+   "kind": "amenity/bar",
+   "name": "Backstage",
+   "tags": {
+    "name": "Backstage",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10039910742",
+   "lat": 45.81021,
+   "lon": 15.989399,
+   "kind": "shop/bag",
+   "name": "Bags and accessories",
+   "tags": {
+    "name": "Bags and accessories",
+    "shop": "bag",
+    "addr:street": "Ulica kralja Zvonimira",
+    "addr:housenumber": "9",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/13367125744",
+   "lat": 45.813781,
+   "lon": 15.983486,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Draškovićeva ulica",
+   "tags": {
+    "name": "Bajs Draškovićeva ulica",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13367163880",
+   "lat": 45.807998,
+   "lon": 15.984126,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Draškovićeva ulica - Ulica kneza Mislava",
+   "tags": {
+    "name": "Bajs Draškovićeva ulica - Ulica kneza Mislava",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13388558111",
+   "lat": 45.811839,
+   "lon": 15.969486,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Frankopanska ulica",
+   "tags": {
+    "name": "Bajs Frankopanska ulica",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13388557850",
+   "lat": 45.811268,
+   "lon": 15.976354,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Gajeva ulica - Ulica Nikole Tesle",
+   "tags": {
+    "name": "Bajs Gajeva ulica - Ulica Nikole Tesle",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/14255295496",
+   "lat": 45.804776,
+   "lon": 15.977288,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Glavni kolodvor",
+   "tags": {
+    "name": "Bajs Glavni kolodvor",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13367140856",
+   "lat": 45.812396,
+   "lon": 15.988781,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Martićeva ulica - Ulica Frane Bulića",
+   "tags": {
+    "name": "Bajs Martićeva ulica - Ulica Frane Bulića",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13339713615",
+   "lat": 45.807815,
+   "lon": 15.968351,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Perkovčeva",
+   "tags": {
+    "name": "Bajs Perkovčeva",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/2305716992",
+   "lat": 45.811693,
+   "lon": 15.979418,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Petrinjska",
+   "tags": {
+    "name": "Bajs Petrinjska",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13247428556",
+   "lat": 45.811071,
+   "lon": 15.974232,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Preradovićeva ulica",
+   "tags": {
+    "name": "Bajs Preradovićeva ulica",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13367186222",
+   "lat": 45.81438,
+   "lon": 15.963883,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Radnički dol",
+   "tags": {
+    "name": "Bajs Radnički dol",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13281250851",
+   "lat": 45.818486,
+   "lon": 15.976389,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Tkalčićeva ulica",
+   "tags": {
+    "name": "Bajs Tkalčićeva ulica",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13247438174",
+   "lat": 45.811672,
+   "lon": 15.983646,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg hrvatskih velikana",
+   "tags": {
+    "name": "Bajs Trg hrvatskih velikana",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/2305716991",
+   "lat": 45.805073,
+   "lon": 15.977934,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg kralja Tomislava",
+   "tags": {
+    "name": "Bajs Trg kralja Tomislava",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13339713612",
+   "lat": 45.807108,
+   "lon": 15.969424,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg Marka Marulića",
+   "tags": {
+    "name": "Bajs Trg Marka Marulića",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13306736535",
+   "lat": 45.809494,
+   "lon": 15.978969,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg Nikole Zrinskog",
+   "tags": {
+    "name": "Bajs Trg Nikole Zrinskog",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13388558112",
+   "lat": 45.808842,
+   "lon": 15.970653,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg Republike Hrvatske",
+   "tags": {
+    "name": "Bajs Trg Republike Hrvatske",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13112328507",
+   "lat": 45.809551,
+   "lon": 15.988157,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Trg žrtava fašizma",
+   "tags": {
+    "name": "Bajs Trg žrtava fašizma",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13367161331",
+   "lat": 45.812305,
+   "lon": 15.990989,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Ulica Konstantina Vojnovića",
+   "tags": {
+    "name": "Bajs Ulica Konstantina Vojnovića",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/13247453174",
+   "lat": 45.813834,
+   "lon": 15.979097,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bajs Vlaška ulica",
+   "tags": {
+    "name": "Bajs Vlaška ulica",
+    "amenity": "bicycle_rental",
+    "phone": "+385 1 5494477",
+    "website": "https://bajs.zagreb.hr"
+   }
+  },
+  {
+   "id": "node/12001078993",
+   "lat": 45.813054,
+   "lon": 15.967434,
+   "kind": "amenity/fast_food",
+   "name": "BakeBells",
+   "tags": {
+    "name": "BakeBells",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10761387266",
+   "lat": 45.809857,
+   "lon": 15.966409,
+   "kind": "amenity/dancing_school",
+   "name": "Baletni studio Edite Cebalo",
+   "tags": {
+    "name": "Baletni studio Edite Cebalo",
+    "amenity": "dancing_school",
+    "phone": "+385 1 4826551"
+   }
+  },
+  {
+   "id": "node/1874496596",
+   "lat": 45.819136,
+   "lon": 15.978155,
+   "kind": "amenity/restaurant",
+   "name": "Baltazar",
+   "tags": {
+    "name": "Baltazar",
+    "amenity": "restaurant",
+    "website": "http://www.restoran-baltazar.hr/"
+   }
+  },
+  {
+   "id": "node/13113080922",
+   "lat": 45.812978,
+   "lon": 15.969517,
+   "kind": "shop/clothes",
+   "name": "Bandolera",
+   "tags": {
+    "name": "Bandolera",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/1274616337",
+   "lat": 45.815855,
+   "lon": 15.97572,
+   "kind": "amenity/place_of_worship",
+   "name": "Baptistička crkva Zagreb",
+   "tags": {
+    "name": "Baptistička crkva Zagreb",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11025832263",
+   "lat": 45.80798,
+   "lon": 15.977798,
+   "kind": "amenity/cafe",
+   "name": "Bar 45",
+   "tags": {
+    "name": "Bar 45",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1489476562",
+   "lat": 45.81613,
+   "lon": 15.977248,
+   "kind": "amenity/pub",
+   "name": "Barbeerian",
+   "tags": {
+    "name": "Barbeerian",
+    "amenity": "pub",
+    "addr:street": "Opatovina",
+    "addr:housenumber": "35",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 10:00-02:00",
+    "website": "https://www.barbeerian.com/"
+   }
+  },
+  {
+   "id": "node/1514371294",
+   "lat": 45.814014,
+   "lon": 15.990251,
+   "kind": "shop/hairdresser",
+   "name": "Barber shop frizer za muškarce",
+   "tags": {
+    "name": "Barber shop frizer za muškarce",
+    "shop": "hairdresser",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "89",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/13970018828",
+   "lat": 45.820033,
+   "lon": 15.976592,
+   "kind": "amenity/restaurant",
+   "name": "Barbieri's",
+   "tags": {
+    "name": "Barbieri's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2016366402",
+   "lat": 45.809757,
+   "lon": 15.963915,
+   "kind": "amenity/cafe",
+   "name": "Barcelona",
+   "tags": {
+    "name": "Barcelona",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/11904792211",
+   "lat": 45.814024,
+   "lon": 15.976419,
+   "kind": "shop/clothes",
+   "name": "Bariba",
+   "tags": {
+    "name": "Bariba",
+    "shop": "clothes",
+    "addr:street": "Ulica Ivana Tkalčića",
+    "addr:housenumber": "4",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "node/2283240502",
+   "lat": 45.813888,
+   "lon": 15.97304,
+   "kind": "amenity/cafe",
+   "name": "Basement",
+   "tags": {
+    "name": "Basement",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11831448582",
+   "lat": 45.813183,
+   "lon": 15.970248,
+   "kind": "shop/jewelry",
+   "name": "Bashota",
+   "tags": {
+    "name": "Bashota",
+    "shop": "jewelry",
+    "addr:street": "Ilica",
+    "addr:housenumber": "37",
+    "opening_hours": "Mo-Fr 08:30-13:00,16:00-19:30; Sa 09:00-13:00; Su off"
+   }
+  },
+  {
+   "id": "node/7106557291",
+   "lat": 45.81158,
+   "lon": 15.973154,
+   "kind": "amenity/restaurant",
+   "name": "Basta Gourmet Bar",
+   "tags": {
+    "name": "Basta Gourmet Bar",
+    "amenity": "restaurant",
+    "addr:street": "Varšavska ulica",
+    "addr:housenumber": "5",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Th 10:00-00:00; Fr-Sa 10:00-02:00; Su 10:00-23:00",
+    "phone": "+385 95 707 0003",
+    "website": "https://www.basta.bar/zagreb/"
+   }
+  },
+  {
+   "id": "node/10103285775",
+   "lat": 45.810375,
+   "lon": 15.971823,
+   "kind": "amenity/bar",
+   "name": "Bastion no.19",
+   "tags": {
+    "name": "Bastion no.19",
+    "amenity": "bar",
+    "opening_hours": "16:00-24:00"
+   }
+  },
+  {
+   "id": "node/6235449086",
+   "lat": 45.812182,
+   "lon": 15.973282,
+   "kind": "amenity/restaurant",
+   "name": "Batak Centar Cvjetni",
+   "tags": {
+    "name": "Batak Centar Cvjetni",
+    "amenity": "restaurant",
+    "addr:street": "Trg Petra Preradovića",
+    "addr:housenumber": "6",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+385 1 48 333 70",
+    "website": "https://batak-grill.hr/batak-centar-cvjetni/"
+   }
+  },
+  {
+   "id": "node/12144036725",
+   "lat": 45.81755,
+   "lon": 15.976386,
+   "kind": "amenity/restaurant",
+   "name": "Batak Tkalčićeva",
+   "tags": {
+    "name": "Batak Tkalčićeva",
+    "amenity": "restaurant",
+    "addr:street": "Tkalčićeva ulica",
+    "addr:housenumber": "70",
+    "opening_hours": "Mo-Sa 11:00-23:00; Su 11:00-22:00",
+    "phone": "+385 1 4841 283",
+    "website": "https://batak.hr/batak-tkalciceva/"
+   }
+  },
+  {
+   "id": "node/4253163290",
+   "lat": 45.807322,
+   "lon": 15.973016,
+   "kind": "shop/electrical",
+   "name": "Baterije Zagreb",
+   "tags": {
+    "name": "Baterije Zagreb",
+    "shop": "electrical",
+    "addr:street": "Ulica Jurja Žerjavića",
+    "addr:housenumber": "7",
+    "addr:postcode": "10000",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00",
+    "phone": "+385 1 4875 323",
+    "website": "https://www.baterije-zagreb.hr/"
+   }
+  },
+  {
+   "id": "node/5277870752",
+   "lat": 45.810538,
+   "lon": 15.9804,
+   "kind": "shop/electronics",
+   "name": "Baterijski centar",
+   "tags": {
+    "name": "Baterijski centar",
+    "shop": "electronics",
+    "craft": "electronics_repair",
+    "addr:street": "Ulica Ignjata Đorđića",
+    "addr:housenumber": "6",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 09:00-15:00,17:00-19:00; Sa 09:00-13:00; Su off",
+    "phone": "+38514873509",
+    "website": "https://baterije.hr/"
+   }
+  },
+  {
+   "id": "node/11764462493",
+   "lat": 45.808326,
+   "lon": 15.983662,
+   "kind": "shop/medical_supply",
+   "name": "Bauerfeind",
+   "tags": {
+    "name": "Bauerfeind",
+    "shop": "medical_supply",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "56",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-12:00; Su off",
+    "website": "https://bauerfeind.hr/"
+   }
+  },
+  {
+   "id": "node/2197766830",
+   "lat": 45.812509,
+   "lon": 15.962492,
+   "kind": "shop/clothes",
+   "name": "Bazar",
+   "tags": {
+    "name": "Bazar",
+    "shop": "clothes",
+    "addr:street": "Ilica",
+    "addr:housenumber": "106"
+   }
+  },
+  {
+   "id": "way/1247603419",
+   "lat": 45.816414,
+   "lon": 15.985342,
+   "kind": "leisure/sports_centre",
+   "name": "Bazeni Šalata",
+   "tags": {
+    "name": "Bazeni Šalata",
+    "leisure": "sports_centre",
+    "website": "https://www.sportskiobjekti.hr/default.aspx?id=8790"
+   }
+  },
+  {
+   "id": "way/289508936",
+   "lat": 45.808896,
+   "lon": 15.982413,
+   "kind": "amenity/place_of_worship",
+   "name": "bazilika Presvetog Srca Isusova",
+   "tags": {
+    "name": "bazilika Presvetog Srca Isusova",
+    "amenity": "place_of_worship",
+    "addr:street": "Palmotićeva ulica",
+    "addr:housenumber": "33",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "phone": "+385 1 4803000",
+    "website": "http://www.zupa-presvetog-srca-isusova.hr/"
+   }
+  },
+  {
+   "id": "node/12182945174",
+   "lat": 45.813751,
+   "lon": 15.991833,
+   "kind": "shop/hairdresser",
+   "name": "BBK",
+   "tags": {
+    "name": "BBK",
+    "shop": "hairdresser",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "88",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/11597932919",
+   "lat": 45.815266,
+   "lon": 15.985482,
+   "kind": "leisure/fitness_centre",
+   "name": "BBK Gladiator",
+   "tags": {
+    "name": "BBK Gladiator",
+    "leisure": "fitness_centre",
+    "phone": "+385 1 4558008",
+    "website": "https://www.gladiator.hr/fitness-centri/"
+   }
+  },
+  {
+   "id": "node/11822642428",
+   "lat": 45.810205,
+   "lon": 15.980158,
+   "kind": "shop/beauty",
+   "name": "Beauté",
+   "tags": {
+    "name": "Beauté",
+    "shop": "beauty",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "31",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/13197968763",
+   "lat": 45.811636,
+   "lon": 15.973808,
+   "kind": "shop/hairdresser",
+   "name": "Beauty Nina",
+   "tags": {
+    "name": "Beauty Nina",
+    "shop": "hairdresser",
+    "addr:street": "Preradovićeva ulica",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/10103250313",
+   "lat": 45.810427,
+   "lon": 15.972001,
+   "kind": "shop/chemist",
+   "name": "Beauty pharmacy",
+   "tags": {
+    "name": "Beauty pharmacy",
+    "shop": "chemist",
+    "addr:street": "Masarykova ulica",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00",
+    "website": "https://www.beautypharmacy.hr/"
+   }
+  },
+  {
+   "id": "node/4786426758",
+   "lat": 45.818113,
+   "lon": 15.976368,
+   "kind": "amenity/pub",
+   "name": "Beerdello",
+   "tags": {
+    "name": "Beerdello",
+    "amenity": "pub",
+    "opening_hours": "Mo 16:00-20:00; Tu-Sa 15:00-23:00; Su off"
+   }
+  },
+  {
+   "id": "node/2475748912",
+   "lat": 45.807468,
+   "lon": 15.9815,
+   "kind": "amenity/nightclub",
+   "name": "Beertija",
+   "tags": {
+    "name": "Beertija",
+    "amenity": "nightclub",
+    "addr:street": "Ulica Pavla Hatza",
+    "addr:housenumber": "14",
+    "opening_hours": "Mo-Su,PH 09:00-05:00"
+   }
+  },
+  {
+   "id": "node/10232707747",
+   "lat": 45.81904,
+   "lon": 15.96658,
+   "kind": "office/collective",
+   "name": "BEK kolektiv",
+   "tags": {
+    "name": "BEK kolektiv",
+    "office": "collective",
+    "addr:street": "Ulica Vladimira Nazora",
+    "addr:housenumber": "53",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/11294384170",
+   "lat": 45.812376,
+   "lon": 15.96447,
+   "kind": "amenity/restaurant",
+   "name": "BEKIND",
+   "tags": {
+    "name": "BEKIND",
+    "amenity": "restaurant",
+    "addr:postcode": "10000",
+    "opening_hours": "Tu-Sa 09:00-22:00; Su 09:00-16:00",
+    "phone": "+385 1 5534 763",
+    "website": "https://bekind.hr/"
+   }
+  },
+  {
+   "id": "node/10030053598",
+   "lat": 45.810611,
+   "lon": 15.987326,
+   "kind": "shop/houseware",
+   "name": "Belaforma",
+   "tags": {
+    "name": "Belaforma",
+    "shop": "houseware",
+    "addr:street": "Trg žrtava fašizma",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00",
+    "website": "https://www.bellaforma.hr/"
+   }
+  },
+  {
+   "id": "node/11391543970",
+   "lat": 45.812983,
+   "lon": 15.974292,
+   "kind": "shop/perfumery",
+   "name": "Belodora",
+   "tags": {
+    "name": "Belodora",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "node/2782463569",
+   "lat": 45.807862,
+   "lon": 15.984366,
+   "kind": "tourism/artwork",
+   "name": "Benedikt Kotruljević",
+   "tags": {
+    "name": "Benedikt Kotruljević",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9827841183",
+   "lat": 45.804781,
+   "lon": 15.972456,
+   "kind": "tourism/information",
+   "name": "Bergenije",
+   "tags": {
+    "name": "Bergenije",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/2283207604",
+   "lat": 45.810481,
+   "lon": 15.975139,
+   "kind": "amenity/cafe",
+   "name": "Berka",
+   "tags": {
+    "name": "Berka",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7298869778",
+   "lat": 45.816431,
+   "lon": 15.977851,
+   "kind": "tourism/artwork",
+   "name": "Bezgrešna Djevica Marija",
+   "tags": {
+    "name": "Bezgrešna Djevica Marija",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11194041178",
+   "lat": 45.812533,
+   "lon": 15.989681,
+   "kind": "tourism/gallery",
+   "name": "Bibliofil",
+   "tags": {
+    "name": "Bibliofil",
+    "tourism": "gallery",
+    "addr:street": "Ulica Antuna Bauera",
+    "addr:housenumber": "9",
+    "opening_hours": "Mo-Sa 10:00-13:00, Mo-Fr 17:00-19:00",
+    "website": "https://www.bibliofil.hr"
+   }
+  },
+  {
+   "id": "node/1839277104",
+   "lat": 45.812933,
+   "lon": 15.970057,
+   "kind": "amenity/workshop",
+   "name": "Biciklopopravljaona",
+   "tags": {
+    "name": "Biciklopopravljaona",
+    "amenity": "workshop",
+    "shop": "bicycle",
+    "addr:street": "Frankopanska ulica",
+    "addr:housenumber": "1",
+    "opening_hours": "Th 17:00-20:00",
+    "website": "https://biciklopopravljaona.zelena-akcija.hr/"
+   }
+  },
+  {
+   "id": "node/11948360544",
+   "lat": 45.812633,
+   "lon": 15.975568,
+   "kind": "shop/clothes",
+   "name": "Big bag",
+   "tags": {
+    "name": "Big bag",
+    "shop": "clothes",
+    "addr:street": "Ulica Frane Petrića",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/4786426759",
+   "lat": 45.81624,
+   "lon": 15.97658,
+   "kind": "shop/shoes",
+   "name": "Bilbao",
+   "tags": {
+    "name": "Bilbao",
+    "shop": "shoes",
+    "addr:street": "Tkalčićeva ulica",
+    "addr:housenumber": "46"
+   }
+  },
+  {
+   "id": "node/12194938413",
+   "lat": 45.813826,
+   "lon": 15.985458,
+   "kind": "office/estate_agent",
+   "name": "Biliškov nekretnine",
+   "tags": {
+    "name": "Biliškov nekretnine",
+    "office": "estate_agent",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "67",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/2342132248",
+   "lat": 45.805826,
+   "lon": 15.96687,
+   "kind": "amenity/pharmacy",
+   "name": "biljna apoteka",
+   "tags": {
+    "name": "biljna apoteka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/6513713210",
+   "lat": 45.812362,
+   "lon": 15.97707,
+   "kind": "shop/chemist",
+   "name": "Biljna drogerija",
+   "tags": {
+    "name": "Biljna drogerija",
+    "shop": "chemist",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/11236691265",
+   "lat": 45.813886,
+   "lon": 15.98737,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "Billionaire",
+   "tags": {
+    "name": "Billionaire",
+    "leisure": "adult_gaming_centre",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "75A",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "09:00-03:00",
+    "website": "https://www.casinobillionaire.hr/"
+   }
+  },
+  {
+   "id": "node/1722972432",
+   "lat": 45.806717,
+   "lon": 15.984215,
+   "kind": "shop/bicycle",
+   "name": "BIM",
+   "tags": {
+    "name": "BIM",
+    "shop": "bicycle",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "47",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-14:00; Su off",
+    "phone": "+385 1 4613 504",
+    "website": "https://www.bim-bike.hr/"
+   }
+  },
+  {
+   "id": "node/8081976829",
+   "lat": 45.812803,
+   "lon": 15.985048,
+   "kind": "shop/chemist",
+   "name": "Bio-oaza zdravlja",
+   "tags": {
+    "name": "Bio-oaza zdravlja",
+    "shop": "chemist",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su off",
+    "website": "https://www.biooazazdravlja.hr/"
+   }
+  },
+  {
+   "id": "node/10929416126",
+   "lat": 45.81239,
+   "lon": 15.987627,
+   "kind": "shop/health_food",
+   "name": "bio&bio",
+   "tags": {
+    "name": "bio&bio",
+    "shop": "health_food",
+    "addr:street": "Martićeva ulica",
+    "addr:housenumber": "27",
+    "addr:postcode": "10000",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-20:00",
+    "website": "https://www.biobio.hr/nase-trgovine/#m38"
+   }
+  },
+  {
+   "id": "node/13057734449",
+   "lat": 45.8125,
+   "lon": 15.972833,
+   "kind": "shop/health_food",
+   "name": "bio&bio",
+   "tags": {
+    "name": "bio&bio",
+    "shop": "health_food",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "website": "https://www.biobio.hr/nase-trgovine/#m34"
+   }
+  },
+  {
+   "id": "node/2058136061",
+   "lat": 45.813071,
+   "lon": 15.966613,
+   "kind": "shop/health_food",
+   "name": "bio&bio",
+   "tags": {
+    "name": "bio&bio",
+    "shop": "health_food",
+    "addr:street": "Ilica",
+    "addr:housenumber": "70",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "website": "https://www.biobio.hr/nase-trgovine/#m3"
+   }
+  },
+  {
+   "id": "node/9330595486",
+   "lat": 45.82032,
+   "lon": 15.97679,
+   "kind": "shop/health_food",
+   "name": "bio&bio",
+   "tags": {
+    "name": "bio&bio",
+    "shop": "health_food",
+    "addr:street": "Nova Ves",
+    "addr:housenumber": "17",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-15:00",
+    "website": "https://www.biobio.hr/nase-trgovine/#m47"
+   }
+  },
+  {
+   "id": "node/13039028345",
+   "lat": 45.818052,
+   "lon": 15.976185,
+   "kind": "amenity/restaurant",
+   "name": "BioMania",
+   "tags": {
+    "name": "BioMania",
+    "amenity": "restaurant",
+    "addr:street": "Tkalčićeva ulica",
+    "addr:housenumber": "65",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Tu-Su 11:00-23:00; Mo off",
+    "phone": "+385 91 574 3914",
+    "website": "https://biomania.hr/locations/biomania-zagreb/"
+   }
+  },
+  {
+   "id": "way/435633757",
+   "lat": 45.812078,
+   "lon": 15.974214,
+   "kind": "shop/florist",
+   "name": "Biorine",
+   "tags": {
+    "name": "Biorine",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/13460940291",
+   "lat": 45.813643,
+   "lon": 15.97946,
+   "kind": "amenity/pharmacy",
+   "name": "Bioterra",
+   "tags": {
+    "name": "Bioterra",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off",
+    "phone": "+385 1 4840 645",
+    "website": "https://bioterra.hr"
+   }
+  },
+  {
+   "id": "node/11786599911",
+   "lat": 45.813158,
+   "lon": 15.967036,
+   "kind": "shop/health_food",
+   "name": "Biotrgovina",
+   "tags": {
+    "name": "Biotrgovina",
+    "shop": "health_food",
+    "addr:street": "Ilica",
+    "addr:housenumber": "64",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/7160661185",
+   "lat": 45.813409,
+   "lon": 15.980967,
+   "kind": "shop/health_food",
+   "name": "Biotrgovina",
+   "tags": {
+    "name": "Biotrgovina",
+    "shop": "health_food",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "24",
+    "addr:postcode": "10000",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/11831419390",
+   "lat": 45.813379,
+   "lon": 15.969644,
+   "kind": "shop/chemist",
+   "name": "Bipa",
+   "tags": {
+    "name": "Bipa",
+    "shop": "chemist",
+    "addr:street": "Ilica",
+    "addr:housenumber": "42",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/4505134131",
+   "lat": 45.805031,
+   "lon": 15.977444,
+   "kind": "shop/chemist",
+   "name": "Bipa",
+   "tags": {
+    "name": "Bipa",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/4605713141",
+   "lat": 45.81294,
+   "lon": 15.983299,
+   "kind": "shop/chemist",
+   "name": "Bipa",
+   "tags": {
+    "name": "Bipa",
+    "shop": "chemist",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "10",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su off"
+   }
+  },
+  {
+   "id": "node/7426091962",
+   "lat": 45.80961,
+   "lon": 15.988291,
+   "kind": "shop/chemist",
+   "name": "Bipa",
+   "tags": {
+    "name": "Bipa",
+    "shop": "chemist",
+    "addr:street": "Trg žrtava fašizma",
+    "addr:housenumber": "9",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su off",
+    "website": "https://www.bipa.hr/"
+   }
+  },
+  {
+   "id": "way/694348872",
+   "lat": 45.813549,
+   "lon": 15.969602,
+   "kind": "shop/chemist",
+   "name": "Bipa",
+   "tags": {
+    "name": "Bipa",
+    "shop": "chemist",
+    "addr:street": "Ilica",
+    "addr:housenumber": "42",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Sa 08:00-21:00, Su Closed"
+   }
+  },
+  {
+   "id": "node/11339269277",
+   "lat": 45.812981,
+   "lon": 15.985535,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su off"
+   }
+  },
+  {
+   "id": "node/12001140229",
+   "lat": 45.812721,
+   "lon": 15.976985,
+   "kind": "shop/books",
+   "name": "Biro galerija",
+   "tags": {
+    "name": "Biro galerija",
+    "shop": "books",
+    "addr:street": "Trg bana Josipa Jelačića",
+    "addr:housenumber": "15",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/6903458386",
+   "lat": 45.809622,
+   "lon": 15.970245,
+   "kind": "amenity/bar",
+   "name": "Bistač @ HNK",
+   "tags": {
+    "name": "Bistač @ HNK",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/6906139585",
+   "lat": 45.814451,
+   "lon": 15.976902,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Amfora",
+   "tags": {
+    "name": "Bistro Amfora",
+    "amenity": "restaurant",
+    "addr:street": "Dolac",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Sa 06:00-16:00; Su 06:00-15:00"
+   }
+  },
+  {
+   "id": "node/12421521706",
+   "lat": 45.81047,
+   "lon": 15.973018,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Beštija",
+   "tags": {
+    "name": "Bistro Beštija",
+    "amenity": "restaurant",
+    "addr:street": "Masarykova ulica",
+    "addr:housenumber": "11/1",
+    "opening_hours": "Tu-Su 12:00-23:00",
+    "phone": "+385 91 922 88 61",
+    "website": "https://bistro-bestija.com/"
+   }
+  },
+  {
+   "id": "node/5674536688",
+   "lat": 45.815315,
+   "lon": 15.985166,
+   "kind": "amenity/cafe",
+   "name": "Bistro Crta",
+   "tags": {
+    "name": "Bistro Crta",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4993597843",
+   "lat": 45.813962,
+   "lon": 15.97679,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Dolac",
+   "tags": {
+    "name": "Bistro Dolac",
+    "amenity": "restaurant",
+    "addr:street": "Dolac",
+    "addr:housenumber": "1",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2283221545",
+   "lat": 45.812921,
+   "lon": 15.974322,
+   "kind": "amenity/cafe",
+   "name": "Bistro Oranž",
+   "tags": {
+    "name": "Bistro Oranž",
+    "amenity": "cafe",
+    "addr:street": "Ilica",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Th 07:00-23:00; Fr,Sa 07:00-23:30"
+   }
+  },
+  {
+   "id": "node/12883943720",
+   "lat": 45.814853,
+   "lon": 15.977319,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Salo",
+   "tags": {
+    "name": "Bistro Salo",
+    "amenity": "restaurant",
+    "addr:street": "Opatovina",
+    "addr:housenumber": "13",
+    "opening_hours": "Mo-Tu off; We-Sa 08:00-16:00; Su 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/14410444902",
+   "lat": 45.814921,
+   "lon": 15.976213,
+   "kind": "amenity/cafe",
+   "name": "Bistroteka Zagreb",
+   "tags": {
+    "name": "Bistroteka Zagreb",
+    "amenity": "cafe",
+    "addr:street": "Ivana Tkalčića",
+    "addr:housenumber": "21",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 09:00-00:00",
+    "phone": "+385991608322",
+    "website": "https://bistroteka-zagreb.tobeout.com/"
+   }
+  },
+  {
+   "id": "node/13504888223",
+   "lat": 45.811968,
+   "lon": 15.977255,
+   "kind": "amenity/fast_food",
+   "name": "Bite",
+   "tags": {
+    "name": "Bite",
+    "amenity": "fast_food",
+    "addr:street": "Praška ulica",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Sa 10:00-24:00; Su 14:00-22:00"
+   }
+  },
+  {
+   "id": "node/10563185560",
+   "lat": 45.813711,
+   "lon": 15.989222,
+   "kind": "shop/hardware",
+   "name": "BKR dom",
+   "tags": {
+    "name": "BKR dom",
+    "shop": "hardware",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "72C",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Fr 08:00-19:30; Sa 08:00-14:00; Su off",
+    "phone": "+385 1 789 0620",
+    "website": "https://bkr.hr/"
+   }
+  },
+  {
+   "id": "node/12883954543",
+   "lat": 45.81491,
+   "lon": 15.976503,
+   "kind": "shop/tattoo",
+   "name": "Black coil",
+   "tags": {
+    "name": "Black coil",
+    "shop": "tattoo",
+    "addr:street": "Skalinska ulica",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/12413455780",
+   "lat": 45.812469,
+   "lon": 15.981893,
+   "kind": "amenity/bureau_de_change",
+   "name": "Blagajna Hrvatske narodne banke",
+   "tags": {
+    "name": "Blagajna Hrvatske narodne banke",
+    "amenity": "bureau_de_change",
+    "shop": "collector",
+    "addr:street": "Jurišićeva ulica",
+    "addr:housenumber": "17",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/8324411725",
+   "lat": 45.812749,
+   "lon": 15.971151,
+   "kind": "shop/ticket",
+   "name": "Blagajna Kerempuha",
+   "tags": {
+    "name": "Blagajna Kerempuha",
+    "shop": "ticket",
+    "addr:street": "Prolaz Fadila Hadžića",
+    "addr:housenumber": "3",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Tu-Sa 10:00-20:00; Su 17:00-20:00",
+    "phone": "+385 1 483 3347"
+   }
+  },
+  {
+   "id": "node/3354134093",
+   "lat": 45.813978,
+   "lon": 15.964191,
+   "kind": "tourism/artwork",
+   "name": "Blagoje Bersa",
+   "tags": {
+    "name": "Blagoje Bersa",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1326688207",
+   "lat": 45.809959,
+   "lon": 15.983521,
+   "kind": "amenity/cafe",
+   "name": "Blato",
+   "tags": {
+    "name": "Blato",
+    "amenity": "cafe",
+    "addr:street": "Boškovićeva ulica",
+    "addr:housenumber": "23",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "06:00-23:00"
+   }
+  },
+  {
+   "id": "node/8177393440",
+   "lat": 45.809136,
+   "lon": 15.976854,
+   "kind": "office/political_party",
+   "name": "Blok umirovljenici zajedno",
+   "tags": {
+    "name": "Blok umirovljenici zajedno",
+    "office": "political_party",
+    "addr:street": "Ulica Andrije Hebranga",
+    "addr:housenumber": "5",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/8179720569",
+   "lat": 45.811065,
+   "lon": 15.969103,
+   "kind": "office/political_party",
+   "name": "Blok za Hrvatsku",
+   "tags": {
+    "name": "Blok za Hrvatsku",
+    "office": "political_party",
+    "addr:street": "Frankopanska ulica",
+    "addr:housenumber": "22",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/12588127013",
+   "lat": 45.813507,
+   "lon": 15.980414,
+   "kind": "shop/hairdresser",
+   "name": "Blondi",
+   "tags": {
+    "name": "Blondi",
+    "shop": "hairdresser",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "17"
+   }
+  },
+  {
+   "id": "node/6513713208",
+   "lat": 45.812378,
+   "lon": 15.976862,
+   "kind": "amenity/bicycle_rental",
+   "name": "Blue bike",
+   "tags": {
+    "name": "Blue bike",
+    "amenity": "bicycle_rental",
+    "website": "https://www.zagrebbybike.com/"
+   }
+  },
+  {
+   "id": "node/11236736009",
+   "lat": 45.81348,
+   "lon": 15.986481,
+   "kind": "shop/hairdresser",
+   "name": "Blues",
+   "tags": {
+    "name": "Blues",
+    "shop": "hairdresser",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "64",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/11786604492",
+   "lat": 45.813397,
+   "lon": 15.966974,
+   "kind": "craft/key_cutter",
+   "name": "BMB ključ",
+   "tags": {
+    "name": "BMB ključ",
+    "craft": "key_cutter",
+    "addr:street": "Ilica",
+    "addr:housenumber": "64",
+    "opening_hours": "Mo-Fr 08:30-19:00; Sa 08:30-12:00; Su off",
+    "website": "https://bmb-kljuc.hr/"
+   }
+  },
+  {
+   "id": "node/11786596040",
+   "lat": 45.813044,
+   "lon": 15.967704,
+   "kind": "craft/shoemaker",
+   "name": "Bočak",
+   "tags": {
+    "name": "Bočak",
+    "craft": "shoemaker",
+    "addr:street": "Ilica",
+    "addr:housenumber": "53",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 08:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/13352866723",
+   "lat": 45.815803,
+   "lon": 15.984436,
+   "kind": "amenity/bar",
+   "name": "Boing Bar",
+   "tags": {
+    "name": "Boing Bar",
+    "amenity": "bar",
+    "addr:street": "Šalata",
+    "addr:housenumber": "2",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/1369980641",
+   "lat": 45.811436,
+   "lon": 15.975671,
+   "kind": "amenity/cafe",
+   "name": "Boja",
+   "tags": {
+    "name": "Boja",
+    "amenity": "cafe",
+    "addr:street": "Ulica Nikole Tesle",
+    "addr:housenumber": "10",
+    "website": "https://vinodol-zg.hr/"
+   }
+  },
+  {
+   "id": "way/1150805694",
+   "lat": 45.814674,
+   "lon": 15.978645,
+   "kind": "amenity/fountain",
+   "name": "Bolléova česma",
+   "tags": {
+    "name": "Bolléova česma",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/2291958963",
+   "lat": 45.817781,
+   "lon": 15.976291,
+   "kind": "amenity/restaurant",
+   "name": "Bombay-Grill",
+   "tags": {
+    "name": "Bombay-Grill",
+    "amenity": "restaurant",
+    "addr:street": "Tkalčićeva ulica",
+    "website": "https://bombaygrills.com/"
+   }
+  },
+  {
+   "id": "node/12923793202",
+   "lat": 45.814079,
+   "lon": 15.976363,
+   "kind": "shop/clothes",
+   "name": "Bomitz Second Hand Vintage",
+   "tags": {
+    "name": "Bomitz Second Hand Vintage",
+    "shop": "clothes",
+    "addr:street": "Tkalčićeva ulica",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/4993597838",
+   "lat": 45.812367,
+   "lon": 15.974467,
+   "kind": "amenity/cafe",
+   "name": "Bonita",
+   "tags": {
+    "name": "Bonita",
+    "amenity": "cafe",
+    "addr:street": "Ilica",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Th 08:00-24:00; Fr-Sa 08:00-02:00; Su 09:00-24:00",
+    "website": "https://www.bonita.hr/"
+   }
+  },
+  {
+   "id": "node/13173904848",
+   "lat": 45.820404,
+   "lon": 15.977404,
+   "kind": "shop/deli",
+   "name": "Bonkulović",
+   "tags": {
+    "name": "Bonkulović",
+    "shop": "deli",
+    "website": "https://bonkulovic.hr/"
+   }
+  },
+  {
+   "id": "node/10539927527",
+   "lat": 45.805985,
+   "lon": 15.980407,
+   "kind": "shop/antiques",
+   "name": "Bono",
+   "tags": {
+    "name": "Bono",
+    "shop": "antiques",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "83",
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/10543441708",
+   "lat": 45.809737,
+   "lon": 15.979921,
+   "kind": "office/estate_agent",
+   "name": "Bonus nekretnine",
+   "tags": {
+    "name": "Bonus nekretnine",
+    "office": "estate_agent",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "22",
+    "opening_hours": "Mo 10:00-19:00; Tu-Fr 09:00-19:00; Sa 09:00-13:00; Su off"
+   }
+  },
+  {
+   "id": "node/10753248344",
+   "lat": 45.807503,
+   "lon": 15.987573,
+   "kind": "amenity/restaurant",
+   "name": "Boogie Lab",
+   "tags": {
+    "name": "Boogie Lab",
+    "amenity": "restaurant",
+    "opening_hours": "07:00-24:00",
+    "website": "https://www.boogiebakery.com/"
+   }
+  },
+  {
+   "id": "node/2271776423",
+   "lat": 45.804078,
+   "lon": 15.977569,
+   "kind": "shop/shoes",
+   "name": "Borovo",
+   "tags": {
+    "name": "Borovo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/9269922128",
+   "lat": 45.8103,
+   "lon": 15.974242,
+   "kind": "shop/shoes",
+   "name": "Borovo",
+   "tags": {
+    "name": "Borovo",
+    "shop": "shoes",
+    "addr:street": "Preradovićeva ulica",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/5374957571",
+   "lat": 45.806274,
+   "lon": 15.971132,
+   "kind": "amenity/cafe",
+   "name": "Botaničar",
+   "tags": {
+    "name": "Botaničar",
+    "amenity": "cafe",
+    "addr:street": "Trg Marka Marulića",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa 09:00-23:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "way/35866855",
+   "lat": 45.804844,
+   "lon": 15.971727,
+   "kind": "leisure/garden",
+   "name": "Botanički vrt",
+   "tags": {
+    "name": "Botanički vrt",
+    "leisure": "garden",
+    "opening_hours": "Mo-Tu 09:00-14:30; We-Su 09:00-19:00; Nov-Mar off",
+    "website": "https://botanickivrt.biol.pmf.hr/"
+   }
+  },
+  {
+   "id": "node/10539929543",
+   "lat": 45.805897,
+   "lon": 15.980417,
+   "kind": "amenity/restaurant",
+   "name": "Boteko",
+   "tags": {
+    "name": "Boteko",
+    "amenity": "restaurant",
+    "addr:street": "Petrinjska ulica",
+    "addr:housenumber": "85",
+    "opening_hours": "Mo-Fr 13:00-20:00; Sa 13:00-18:00; Su off",
+    "website": "https://boteko-street-food.eatbu.com"
+   }
+  },
+  {
+   "id": "node/13453153476",
+   "lat": 45.811534,
+   "lon": 15.977307,
+   "kind": "shop/clothes",
+   "name": "Boutique Gabrielle",
+   "tags": {
+    "name": "Boutique Gabrielle",
+    "shop": "clothes",
+    "addr:street": "Praška ulica",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/12892487701",
+   "lat": 45.81981,
+   "lon": 15.975329,
+   "kind": "tourism/hotel",
+   "name": "Boutique HOH",
+   "tags": {
+    "name": "Boutique HOH",
+    "tourism": "hotel",
+    "addr:street": "Jurjevska ulica",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "way/1242229611",
+   "lat": 45.819176,
+   "lon": 15.983707,
+   "kind": "amenity/cafe",
+   "name": "Braća Radić",
+   "tags": {
+    "name": "Braća Radić",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11831448583",
+   "lat": 45.813178,
+   "lon": 15.970311,
+   "kind": "shop/clothes",
+   "name": "Branimir",
+   "tags": {
+    "name": "Branimir",
+    "shop": "clothes",
+    "addr:street": "Ilica",
+    "addr:housenumber": "37"
+   }
+  },
+  {
+   "id": "way/907287943",
+   "lat": 45.806119,
+   "lon": 15.984654,
+   "kind": "shop/mall",
+   "name": "Branimir Mingle Mall",
+   "tags": {
+    "name": "Branimir Mingle Mall",
+    "shop": "mall",
+    "addr:street": "Ulica kneza Branimira",
+    "addr:housenumber": "29",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Su 00:00-24:00",
+    "phone": "+385 1 5579 632",
+    "website": "https://www.branimir.hr"
+   }
+  },
+  {
+   "id": "node/1298630203",
+   "lat": 45.809647,
+   "lon": 15.977479,
+   "kind": "shop/travel_agency",
+   "name": "Bravo",
+   "tags": {
+    "name": "Bravo",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-13:00",
+    "website": "https://bravo.hr/"
+   }
+  },
+  {
+   "id": "node/10039928377",
+   "lat": 45.810806,
+   "lon": 15.988239,
+   "kind": "shop/pastry",
+   "name": "Bread & Deli",
+   "tags": {
+    "name": "Bread & Deli",
+    "shop": "pastry",
+    "addr:street": "Ulica popa Dukljanina",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/12188676066",
+   "lat": 45.813713,
+   "lon": 15.990055,
+   "kind": "shop/bakery",
+   "name": "Bread & Deli Noel",
+   "tags": {
+    "name": "Bread & Deli Noel",
+    "shop": "bakery",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "76",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "id": "node/8941674617",
+   "lat": 45.813747,
+   "lon": 15.981342,
+   "kind": "shop/bakery",
+   "name": "Bread Club",
+   "tags": {
+    "name": "Bread Club",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/13113081687",
+   "lat": 45.813181,
+   "lon": 15.969525,
+   "kind": "shop/bakery",
+   "name": "Bread Club 8",
+   "tags": {
+    "name": "Bread Club 8",
+    "shop": "bakery",
+    "addr:street": "Frankopanska ulica",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 09:00-15:00; Su off",
+    "phone": "+385 1 5100 656",
+    "website": "https://www.breadclub.eu/frankopanska"
+   }
+  },
+  {
+   "id": "node/4993594276",
+   "lat": 45.810851,
+   "lon": 15.9764,
+   "kind": "amenity/bar",
+   "name": "Brewbites",
+   "tags": {
+    "name": "Brewbites",
+    "amenity": "bar",
+    "website": "http://brewbites.hr"
+   }
+  },
+  {
+   "id": "node/719418194",
+   "lat": 45.809291,
+   "lon": 15.963832,
+   "kind": "amenity/bar",
+   "name": "Brick",
+   "tags": {
+    "name": "Brick",
+    "amenity": "bar",
+    "opening_hours": "Mo-Fr 07:30-15:30; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/2779214758",
+   "lat": 45.81625,
+   "lon": 15.979998,
+   "kind": "tourism/artwork",
+   "name": "Brijunski akt",
+   "tags": {
+    "name": "Brijunski akt",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9707107011",
+   "lat": 45.811835,
+   "lon": 15.9627,
+   "kind": "tourism/artwork",
+   "name": "Brijunski akt",
+   "tags": {
+    "name": "Brijunski akt",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6180789460",
+   "lat": 45.813517,
+   "lon": 15.990337,
+   "kind": "shop/hairdresser",
+   "name": "Brinet SM",
+   "tags": {
+    "name": "Brinet SM",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/6713054205",
+   "lat": 45.812761,
+   "lon": 15.969488,
+   "kind": "shop/bakery",
+   "name": "Britanac 2",
+   "tags": {
+    "name": "Britanac 2",
+    "shop": "bakery",
+    "opening_hours": "Mo-Th 07:00-23:00; Fr,Sa 07:00-24:00; Su 07:00-14:00"
+   }
+  },
+  {
+   "id": "way/1068323391",
+   "lat": 45.814013,
+   "lon": 15.964174,
+   "kind": "amenity/bus_station",
+   "name": "Britanski trg",
+   "tags": {
+    "name": "Britanski trg",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/6641613485",
+   "lat": 45.814919,
+   "lon": 15.973849,
+   "kind": "amenity/restaurant",
+   "name": "Brokenships Bistro",
+   "tags": {
+    "name": "Brokenships Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Trg Katarine Zrinske",
+    "addr:housenumber": "3",
+    "addr:postcode": "10000",
+    "opening_hours": "Tu-Sa 12:00-23:00",
+    "website": "https://www.brokenshipsbistro.com/"
+   }
+  },
+  {
+   "id": "node/13173885236",
+   "lat": 45.813299,
+   "lon": 15.979494,
+   "kind": "amenity/fast_food",
+   "name": "Brooklyn bagel",
+   "tags": {
+    "name": "Brooklyn bagel",
+    "amenity": "fast_food",
+    "addr:street": "Ulica Augusta Cesarca",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "node/9065856286",
+   "lat": 45.813977,
+   "lon": 15.977623,
+   "kind": "amenity/cafe",
+   "name": "Broom44",
+   "tags": {
+    "name": "Broom44",
+    "amenity": "cafe",
+    "addr:street": "Dolac",
+    "addr:housenumber": "8",
+    "opening_hours": "Mo-Sa 06:30-15:00; Su 08:00-14:00",
+    "phone": "+385 95 907 4047"
+   }
+  },
+  {
+   "id": "node/13585362958",
+   "lat": 45.820497,
+   "lon": 15.977582,
+   "kind": "office/graphic_design",
+   "name": "Bruketa & Žinić & Grey",
+   "tags": {
+    "name": "Bruketa & Žinić & Grey",
+    "office": "graphic_design",
+    "addr:street": "Nova Ves",
+    "addr:housenumber": "17",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/10235803501",
+   "lat": 45.811583,
+   "lon": 15.973538,
+   "kind": "amenity/restaurant",
+   "name": "Brunch bar Kata",
+   "tags": {
+    "name": "Brunch bar Kata",
+    "amenity": "restaurant",
+    "addr:street": "Prolaz sestara Baković",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 08:00-16:00",
+    "phone": "+385 91 614 3412"
+   }
+  },
+  {
+   "id": "node/419207573",
+   "lat": 45.812271,
+   "lon": 15.975307,
+   "kind": "amenity/pub",
+   "name": "Bulldog",
+   "tags": {
+    "name": "Bulldog",
+    "amenity": "pub",
+    "addr:street": "Bogovićeva ulica",
+    "addr:housenumber": "6",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb"
+   }
+  },
+  {
+   "id": "node/4993598021",
+   "lat": 45.813896,
+   "lon": 15.977389,
+   "kind": "shop/bakery",
+   "name": "Burek",
+   "tags": {
+    "name": "Burek",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa 08:00-15:00; Su 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/3730744137",
+   "lat": 45.811608,
+   "lon": 15.97488,
+   "kind": "shop/travel_agency",
+   "name": "Burg",
+   "tags": {
+    "name": "Burg",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/8932742541",
+   "lat": 45.805925,
+   "lon": 15.984199,
+   "kind": "amenity/fast_food",
+   "name": "Burger Station",
+   "tags": {
+    "name": "Burger Station",
+    "amenity": "fast_food",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "57",
+    "opening_hours": "Mo-Sa 09:00-23:00; Su 14:00-23:00"
+   }
+  },
+  {
+   "id": "node/11511812384",
+   "lat": 45.813875,
+   "lon": 15.981945,
+   "kind": "amenity/fast_food",
+   "name": "Burgeraj",
+   "tags": {
+    "name": "Burgeraj",
+    "amenity": "fast_food",
+    "addr:street": "Vlaška ulica",
+    "addr:housenumber": "35",
+    "opening_hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su,PH off"
+   }
+  },
+  {
+   "id": "node/8081976830",
+   "lat": 45.812969,
+   "lon": 15.985126,
+   "kind": "shop/clothes",
+   "name": "Burlington",
+   "tags": {
+    "name": "Burlington",
+    "shop": "clothes",
+    "addr:street": "Trg Drage Iblera",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 09:00-14:00; Su off"
+   }
+  },
+  {
+   "id": "node/9905752911",
+   "lat": 45.806333,
+   "lon": 15.983795,
+   "kind": "shop/bakery",
+   "name": "Burom pek",
+   "tags": {
+    "name": "Burom pek",
+    "shop": "bakery",
+    "addr:street": "Draškovićeva ulica",
+    "addr:housenumber": "80",
+    "addr:postcode": "10000",
+    "addr:city": "Zagreb",
+    "opening_hours": "Mo-Sa 06:30-21:30; Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "node/11432327862",
+   "lat": 45.811246,
+   "lon": 15.975367,
+   "kind": "shop/clothes",
+   "name": "Burtuqaali",
+   "tags": {
+    "name": "Burtuqaali",
+    "shop": "clothes",
+    "addr:street": "Ulica Nikole Tesle",
+    "addr:housenumber": "9"
+   }
+  }
+ ]
+}

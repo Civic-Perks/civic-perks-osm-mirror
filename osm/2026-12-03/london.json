@@ -1,0 +1,4260 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "london",
+ "point": {
+  "lat": 51.50722,
+  "lon": -0.1275
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:18:27.360Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:17:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/10251739583",
+   "lat": 51.515499,
+   "lon": -0.130515,
+   "kind": "amenity/theatre",
+   "name": "@sohoplace",
+   "tags": {
+    "name": "@sohoplace",
+    "amenity": "theatre",
+    "addr:street": "Soho Place",
+    "addr:housenumber": "4",
+    "addr:postcode": "W1D 3BG",
+    "addr:city": "London",
+    "website": "https://sohoplace.org/"
+   }
+  },
+  {
+   "id": "way/476776072",
+   "lat": 51.514602,
+   "lon": -0.136802,
+   "kind": "shop/clothes",
+   "name": "&Sons Trading Co",
+   "tags": {
+    "name": "&Sons Trading Co",
+    "shop": "clothes",
+    "addr:street": "Poland Street",
+    "addr:housenumber": "12",
+    "addr:postcode": "W1F 8QB",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+    "website": "https://andsons.co.uk/pages/sons-stores"
+   }
+  },
+  {
+   "id": "node/13667021401",
+   "lat": 51.511704,
+   "lon": -0.124025,
+   "kind": "amenity/cafe",
+   "name": "% ARABICA",
+   "tags": {
+    "name": "% ARABICA",
+    "amenity": "cafe",
+    "addr:street": "King Street",
+    "addr:housenumber": "5",
+    "addr:postcode": "WC2E 8HN",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-20:00",
+    "website": "http://arabica.coffee"
+   }
+  },
+  {
+   "id": "way/38425099",
+   "lat": 51.50769,
+   "lon": -0.142334,
+   "kind": "tourism/hotel",
+   "name": "1 Hotel Mayfair",
+   "tags": {
+    "name": "1 Hotel Mayfair",
+    "tourism": "hotel",
+    "addr:street": "Berkeley Street",
+    "addr:housenumber": "3",
+    "addr:postcode": "W1J 8DJ",
+    "addr:city": "London",
+    "phone": "+44 20 3988 0055",
+    "website": "https://www.1hotels.com/mayfair"
+   }
+  },
+  {
+   "id": "relation/1879842",
+   "lat": 51.503499,
+   "lon": -0.127554,
+   "kind": "tourism/attraction",
+   "name": "10 Downing Street",
+   "tags": {
+    "name": "10 Downing Street",
+    "tourism": "attraction",
+    "office": "government",
+    "addr:street": "Downing Street",
+    "addr:housenumber": "10",
+    "addr:postcode": "SW1A 2AA",
+    "addr:city": "London",
+    "phone": "+44 20 7930 4433",
+    "website": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street"
+   }
+  },
+  {
+   "id": "way/279322538",
+   "lat": 51.514462,
+   "lon": -0.130963,
+   "kind": "amenity/restaurant",
+   "name": "10 Greek Street",
+   "tags": {
+    "name": "10 Greek Street",
+    "amenity": "restaurant",
+    "addr:street": "Greek Street",
+    "addr:housenumber": "10",
+    "addr:city": "London",
+    "website": "https://www.10greekstreet.com/"
+   }
+  },
+  {
+   "id": "node/313349354",
+   "lat": 51.516108,
+   "lon": -0.135357,
+   "kind": "amenity/nightclub",
+   "name": "100 Club",
+   "tags": {
+    "name": "100 Club",
+    "amenity": "nightclub",
+    "addr:street": "Oxford Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "W1D 1LL",
+    "addr:city": "London",
+    "website": "https://www.the100club.co.uk/"
+   }
+  },
+  {
+   "id": "node/14178896048",
+   "lat": 51.513579,
+   "lon": -0.133875,
+   "kind": "amenity/restaurant",
+   "name": "100 Wardour Street",
+   "tags": {
+    "name": "100 Wardour Street",
+    "amenity": "restaurant",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "W1F 0TN",
+    "addr:city": "London",
+    "phone": "+44 20 7314 4000",
+    "website": "https://www.100wardourst.com/about/"
+   }
+  },
+  {
+   "id": "way/105957600",
+   "lat": 51.5034,
+   "lon": -0.12785,
+   "kind": "office/government",
+   "name": "11 Downing Street",
+   "tags": {
+    "name": "11 Downing Street",
+    "office": "government",
+    "addr:street": "Downing Street",
+    "addr:housenumber": "11",
+    "addr:postcode": "SW1A 2AB",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/37743391",
+   "lat": 51.503385,
+   "lon": -0.128087,
+   "kind": "office/government",
+   "name": "12 Downing Street",
+   "tags": {
+    "name": "12 Downing Street",
+    "office": "government",
+    "addr:street": "Downing Street",
+    "addr:housenumber": "12",
+    "addr:postcode": "SW1A 2AD",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/14178896033",
+   "lat": 51.513926,
+   "lon": -0.132202,
+   "kind": "tourism/gallery",
+   "name": "15 Bateman Street",
+   "tags": {
+    "name": "15 Bateman Street",
+    "tourism": "gallery",
+    "addr:street": "Bateman Street",
+    "addr:housenumber": "15",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5318058121",
+   "lat": 51.512193,
+   "lon": -0.135909,
+   "kind": "office/company",
+   "name": "18 feet and rising",
+   "tags": {
+    "name": "18 feet and rising",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/13319613901",
+   "lat": 51.511451,
+   "lon": -0.114921,
+   "kind": "amenity/arts_centre",
+   "name": "180 Studios",
+   "tags": {
+    "name": "180 Studios",
+    "amenity": "arts_centre",
+    "addr:street": "Surrey Street",
+    "addr:housenumber": "2",
+    "addr:city": "London",
+    "website": "https://www.180studios.com/"
+   }
+  },
+  {
+   "id": "way/275571251",
+   "lat": 51.508486,
+   "lon": -0.137808,
+   "kind": "amenity/restaurant",
+   "name": "189 Piccadilly",
+   "tags": {
+    "name": "189 Piccadilly",
+    "amenity": "restaurant",
+    "addr:street": "Piccadilly",
+    "addr:housenumber": "189",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/4888988642",
+   "lat": 51.509046,
+   "lon": -0.133789,
+   "kind": "shop/shoes",
+   "name": "18montrose",
+   "tags": {
+    "name": "18montrose",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/7169230957",
+   "lat": 51.497478,
+   "lon": -0.133785,
+   "kind": "shop/mobile_phone",
+   "name": "1mobile",
+   "tags": {
+    "name": "1mobile",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/14007950026",
+   "lat": 51.515016,
+   "lon": -0.125116,
+   "kind": "shop/hairdresser",
+   "name": "2 Chairs",
+   "tags": {
+    "name": "2 Chairs",
+    "shop": "hairdresser",
+    "addr:street": "Endell Street",
+    "addr:housenumber": "29B",
+    "addr:postcode": "WC2H 9AG",
+    "addr:city": "London",
+    "website": "https://www.2chairsgroomingroom.com/"
+   }
+  },
+  {
+   "id": "node/12723565027",
+   "lat": 51.515661,
+   "lon": -0.131112,
+   "kind": "amenity/bar",
+   "name": "21Soho",
+   "tags": {
+    "name": "21Soho",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/175155079",
+   "lat": 51.514373,
+   "lon": -0.126305,
+   "kind": "amenity/cafe",
+   "name": "26 Grains",
+   "tags": {
+    "name": "26 Grains",
+    "amenity": "cafe",
+    "addr:street": "Neal's Yard",
+    "addr:housenumber": "1",
+    "addr:postcode": "WC2H 9DP",
+    "addr:city": "London",
+    "opening_hours": "Mo,Tu 08:00-17:00; We-Fr 08:00-21:30; Sa 09:00-21:30; Su 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/639113854",
+   "lat": 51.513043,
+   "lon": -0.131374,
+   "kind": "amenity/restaurant",
+   "name": "27 Old Compton Street",
+   "tags": {
+    "name": "27 Old Compton Street",
+    "amenity": "restaurant",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "27",
+    "addr:postcode": "W1D 5JP",
+    "addr:city": "London",
+    "contact:phone": "+44 20 7183 5467"
+   }
+  },
+  {
+   "id": "node/4971073722",
+   "lat": 51.513173,
+   "lon": -0.141796,
+   "kind": "amenity/restaurant",
+   "name": "28°-50° Wine Workshop & Kitchen",
+   "tags": {
+    "name": "28°-50° Wine Workshop & Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Maddox Street",
+    "addr:housenumber": "17-19",
+    "addr:postcode": "W1S 2QH",
+    "addr:city": "London",
+    "phone": "+44 20 7495 1505",
+    "website": "https://www.2850.co.uk/maddox"
+   }
+  },
+  {
+   "id": "node/9178070093",
+   "lat": 51.511927,
+   "lon": -0.131128,
+   "kind": "shop/beauty",
+   "name": "3D Nails Lash & Brows Studio",
+   "tags": {
+    "name": "3D Nails Lash & Brows Studio",
+    "shop": "beauty",
+    "addr:street": "Macclesfield Street",
+    "addr:housenumber": "13a",
+    "addr:city": "London",
+    "website": "https://www.lashbrowandnails.com/"
+   }
+  },
+  {
+   "id": "node/13546608815",
+   "lat": 51.511269,
+   "lon": -0.122974,
+   "kind": "amenity/restaurant",
+   "name": "3HenriettaSt.",
+   "tags": {
+    "name": "3HenriettaSt.",
+    "amenity": "restaurant",
+    "addr:street": "Henrietta Street",
+    "addr:housenumber": "3",
+    "addr:postcode": "WC2E 8PS",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13188879712",
+   "lat": 51.511021,
+   "lon": -0.130136,
+   "kind": "amenity/nightclub",
+   "name": "404 Club Not Found",
+   "tags": {
+    "name": "404 Club Not Found",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "way/277929234",
+   "lat": 51.514961,
+   "lon": -0.122078,
+   "kind": "office/company",
+   "name": "41-44 Great Queen Street",
+   "tags": {
+    "name": "41-44 Great Queen Street",
+    "office": "company",
+    "addr:street": "Great Queen Street",
+    "addr:housenumber": "41-44",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/12244969401",
+   "lat": 51.508483,
+   "lon": -0.141552,
+   "kind": "amenity/bar",
+   "name": "42 at Gymkhana",
+   "tags": {
+    "name": "42 at Gymkhana",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/6333416686",
+   "lat": 51.507935,
+   "lon": -0.138268,
+   "kind": "amenity/bar",
+   "name": "45 Jermyn Street",
+   "tags": {
+    "name": "45 Jermyn Street",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/6106646885",
+   "lat": 51.507019,
+   "lon": -0.126327,
+   "kind": "amenity/restaurant",
+   "name": "50 Kalo di Ciro Salvo Pizzeria",
+   "tags": {
+    "name": "50 Kalo di Ciro Salvo Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Northumberland Avenue",
+    "addr:housenumber": "7",
+    "addr:postcode": "WC2N 5BY",
+    "addr:city": "London",
+    "phone": "+44 20 7930 9955",
+    "website": "https://50kalo.it/"
+   }
+  },
+  {
+   "id": "node/12583128351",
+   "lat": 51.512544,
+   "lon": -0.132005,
+   "kind": "amenity/clinic",
+   "name": "56 Dean Street",
+   "tags": {
+    "name": "56 Dean Street",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Dean Street",
+    "addr:housenumber": "56",
+    "addr:postcode": "W1D 6AJ",
+    "addr:city": "London",
+    "website": "https://www.dean.st/"
+   }
+  },
+  {
+   "id": "node/675938370",
+   "lat": 51.508829,
+   "lon": -0.135828,
+   "kind": "amenity/bar",
+   "name": "5th View",
+   "tags": {
+    "name": "5th View",
+    "amenity": "bar",
+    "addr:street": "Piccadilly",
+    "addr:housenumber": "203-206",
+    "addr:city": "London",
+    "contact:phone": "+44 20 7851 2433"
+   }
+  },
+  {
+   "id": "node/14178896056",
+   "lat": 51.512726,
+   "lon": -0.132642,
+   "kind": "amenity/restaurant",
+   "name": "64 Old Compton Street",
+   "tags": {
+    "name": "64 Old Compton Street",
+    "amenity": "restaurant",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "64",
+    "addr:postcode": "W1D 4UQ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/14287583255",
+   "lat": 51.5102,
+   "lon": -0.137503,
+   "kind": "shop/clothes",
+   "name": "66 North",
+   "tags": {
+    "name": "66 North",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/279171114",
+   "lat": 51.514748,
+   "lon": -0.131139,
+   "kind": "amenity/bar",
+   "name": "68 and Boston",
+   "tags": {
+    "name": "68 and Boston",
+    "amenity": "bar",
+    "addr:street": "Greek Street",
+    "addr:housenumber": "4-5",
+    "addr:postcode": "W1D 4DD",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 17:00+; Sa 17:00-02:30",
+    "website": "http://www.68andboston.com/"
+   }
+  },
+  {
+   "id": "way/1024892001",
+   "lat": 51.516375,
+   "lon": -0.134242,
+   "kind": "office/yes",
+   "name": "70-88 Oxford Street",
+   "tags": {
+    "name": "70-88 Oxford Street",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/1084667003",
+   "lat": 51.503304,
+   "lon": -0.126967,
+   "kind": "office/government",
+   "name": "9 Downing Street",
+   "tags": {
+    "name": "9 Downing Street",
+    "office": "government",
+    "addr:street": "Downing Street",
+    "addr:housenumber": "9",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/3688180043",
+   "lat": 51.508719,
+   "lon": -0.125857,
+   "kind": "tourism/artwork",
+   "name": "A Conversation with Oscar Wilde",
+   "tags": {
+    "name": "A Conversation with Oscar Wilde",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14178877190",
+   "lat": 51.514017,
+   "lon": -0.135148,
+   "kind": "shop/clothes",
+   "name": "A Day's March",
+   "tags": {
+    "name": "A Day's March",
+    "shop": "clothes",
+    "addr:street": "Berwick Street",
+    "addr:housenumber": "24",
+    "addr:postcode": "W1F 8RG",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
+    "website": "https://www.adaysmarch.com/"
+   }
+  },
+  {
+   "id": "node/12875878683",
+   "lat": 51.50703,
+   "lon": -0.123031,
+   "kind": "shop/convenience",
+   "name": "A P Food Express",
+   "tags": {
+    "name": "A P Food Express",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5341698138",
+   "lat": 51.509771,
+   "lon": -0.123575,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "A Slots",
+   "tags": {
+    "name": "A Slots",
+    "leisure": "adult_gaming_centre"
+   }
+  },
+  {
+   "id": "node/13893916276",
+   "lat": 51.512072,
+   "lon": -0.124869,
+   "kind": "shop/clothes",
+   "name": "A.P.C.",
+   "tags": {
+    "name": "A.P.C.",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/273697615",
+   "lat": 51.513188,
+   "lon": -0.136143,
+   "kind": "shop/clothes",
+   "name": "A.P.C.",
+   "tags": {
+    "name": "A.P.C.",
+    "shop": "clothes",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "48, 48a",
+    "addr:postcode": "W1F 0LR",
+    "addr:city": "London",
+    "website": "https://www.apc.fr/wwuk/"
+   }
+  },
+  {
+   "id": "way/477968030",
+   "lat": 51.514666,
+   "lon": -0.13559,
+   "kind": "craft/tailor",
+   "name": "A1 Express Alteration Tailors",
+   "tags": {
+    "name": "A1 Express Alteration Tailors",
+    "craft": "tailor",
+    "phone": "+44 20 7473 2710"
+   }
+  },
+  {
+   "id": "node/5470268919",
+   "lat": 51.514673,
+   "lon": -0.135611,
+   "kind": "craft/dressmaker",
+   "name": "A1 Xpress Alterations Tailors",
+   "tags": {
+    "name": "A1 Xpress Alterations Tailors",
+    "craft": "dressmaker",
+    "addr:street": "D'Arblay Street",
+    "addr:housenumber": "30",
+    "addr:city": "London",
+    "website": "https://www.a1expressalterationstailors.com/a1expressalterationstailors.com/splash.html"
+   }
+  },
+  {
+   "id": "node/1330788641",
+   "lat": 51.512907,
+   "lon": -0.135088,
+   "kind": "office/employment_agency",
+   "name": "A4e",
+   "tags": {
+    "name": "A4e",
+    "office": "employment_agency",
+    "website": "http://www.mya4e.com/"
+   }
+  },
+  {
+   "id": "node/877343353",
+   "lat": 51.498158,
+   "lon": -0.131944,
+   "kind": "amenity/bicycle_rental",
+   "name": "Abbey Orchard Street",
+   "tags": {
+    "name": "Abbey Orchard Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/553157397",
+   "lat": 51.517872,
+   "lon": -0.125924,
+   "kind": "shop/art",
+   "name": "Abbott and Holder Ltd",
+   "tags": {
+    "name": "Abbott and Holder Ltd",
+    "shop": "art",
+    "addr:street": "Museum Street",
+    "addr:housenumber": "30",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/554358272",
+   "lat": 51.517578,
+   "lon": -0.125074,
+   "kind": "amenity/restaurant",
+   "name": "Abeno",
+   "tags": {
+    "name": "Abeno",
+    "amenity": "restaurant",
+    "addr:street": "Museum Street",
+    "addr:housenumber": "47",
+    "addr:postcode": "WC1A 1LY",
+    "addr:city": "London",
+    "phone": "+44 20 7405 3211",
+    "website": "https://www.abeno.co.uk/"
+   }
+  },
+  {
+   "id": "node/1097744275",
+   "lat": 51.510198,
+   "lon": -0.140036,
+   "kind": "shop/clothes",
+   "name": "Abercrombie & Fitch",
+   "tags": {
+    "name": "Abercrombie & Fitch",
+    "shop": "clothes",
+    "addr:street": "Burlington Gardens",
+    "addr:housenumber": "7",
+    "addr:postcode": "W1S 3ES",
+    "addr:city": "London",
+    "website": "https://www.abercrombie.com/"
+   }
+  },
+  {
+   "id": "node/9851343120",
+   "lat": 51.512392,
+   "lon": -0.126043,
+   "kind": "shop/clothes",
+   "name": "Abercrombie & Fitch",
+   "tags": {
+    "name": "Abercrombie & Fitch",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/273610344",
+   "lat": 51.513291,
+   "lon": -0.13925,
+   "kind": "shop/clothes",
+   "name": "Abercrombie & Fitch",
+   "tags": {
+    "name": "Abercrombie & Fitch",
+    "shop": "clothes",
+    "addr:postcode": "W1F 7DT",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/1083766765",
+   "lat": 51.497628,
+   "lon": -0.126061,
+   "kind": "amenity/bicycle_rental",
+   "name": "Abingdon Green",
+   "tags": {
+    "name": "Abingdon Green",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/1493486654",
+   "lat": 51.497869,
+   "lon": -0.126392,
+   "kind": "amenity/parking",
+   "name": "Abingdon Street Car Park",
+   "tags": {
+    "name": "Abingdon Street Car Park",
+    "amenity": "parking",
+    "addr:street": "Great College Street",
+    "addr:postcode": "SW1P 3RX",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/2414012807",
+   "lat": 51.498789,
+   "lon": -0.1338,
+   "kind": "amenity/fast_food",
+   "name": "Abokado",
+   "tags": {
+    "name": "Abokado",
+    "amenity": "fast_food",
+    "addr:street": "Broadway",
+    "addr:housenumber": "3",
+    "addr:postcode": "SW1H 0AZ",
+    "addr:city": "London",
+    "website": "https://abokado.com/"
+   }
+  },
+  {
+   "id": "node/691585431",
+   "lat": 51.510607,
+   "lon": -0.1271,
+   "kind": "amenity/fast_food",
+   "name": "Abokado",
+   "tags": {
+    "name": "Abokado",
+    "amenity": "fast_food",
+    "addr:street": "St Martin's Lane",
+    "addr:housenumber": "95",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/11222511937",
+   "lat": 51.511231,
+   "lon": -0.122474,
+   "kind": "amenity/cafe",
+   "name": "Abuelo",
+   "tags": {
+    "name": "Abuelo",
+    "amenity": "cafe",
+    "addr:street": "Southampton Street",
+    "addr:housenumber": "26",
+    "addr:postcode": "WC2E 7JA",
+    "addr:city": "London",
+    "website": "https://www.abuelocafe.co.uk/"
+   }
+  },
+  {
+   "id": "node/14178896005",
+   "lat": 51.514327,
+   "lon": -0.1345,
+   "kind": "amenity/fast_food",
+   "name": "acai berry",
+   "tags": {
+    "name": "acai berry",
+    "amenity": "fast_food",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "130",
+    "addr:postcode": "W1F 8ZN",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5568368539",
+   "lat": 51.512699,
+   "lon": -0.138693,
+   "kind": "amenity/cafe",
+   "name": "Acai Berry",
+   "tags": {
+    "name": "Acai Berry",
+    "amenity": "cafe",
+    "addr:street": "Kingly Court",
+    "addr:city": "London",
+    "website": "https://acaiberryfoods.com/"
+   }
+  },
+  {
+   "id": "node/2526549606",
+   "lat": 51.50881,
+   "lon": -0.125393,
+   "kind": "shop/fashion_accessories",
+   "name": "Accessorize",
+   "tags": {
+    "name": "Accessorize",
+    "shop": "fashion_accessories",
+    "addr:street": "Strand",
+    "addr:housenumber": "443",
+    "addr:postcode": "WC2R 0QU",
+    "addr:city": "London",
+    "website": "https://www.accessorize.com/uk/stores/4112"
+   }
+  },
+  {
+   "id": "node/5419502285",
+   "lat": 51.516154,
+   "lon": -0.132633,
+   "kind": "shop/fashion_accessories",
+   "name": "Accessorize",
+   "tags": {
+    "name": "Accessorize",
+    "shop": "fashion_accessories",
+    "website": "https://www.accessorize.com/uk/stores/4967"
+   }
+  },
+  {
+   "id": "node/4712556929",
+   "lat": 51.514795,
+   "lon": -0.135235,
+   "kind": "office/accountant",
+   "name": "Accounting Direct",
+   "tags": {
+    "name": "Accounting Direct",
+    "office": "accountant"
+   }
+  },
+  {
+   "id": "node/3638018777",
+   "lat": 51.513516,
+   "lon": -0.128034,
+   "kind": "shop/optician",
+   "name": "Ace & tate",
+   "tags": {
+    "name": "Ace & tate",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 10:30-19:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/13434490136",
+   "lat": 51.508268,
+   "lon": -0.141289,
+   "kind": "office/it",
+   "name": "Ace Intl Media Ltd",
+   "tags": {
+    "name": "Ace Intl Media Ltd",
+    "office": "it",
+    "addr:street": "Albemarle Street",
+    "addr:housenumber": "45",
+    "addr:postcode": "W1S 4JL",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/211553268",
+   "lat": 51.508322,
+   "lon": -0.141815,
+   "kind": "shop/clothes",
+   "name": "Acne Studios",
+   "tags": {
+    "name": "Acne Studios",
+    "shop": "clothes",
+    "addr:street": "Dover Street",
+    "addr:housenumber": "13",
+    "addr:postcode": "W1S 4LN",
+    "addr:city": "London",
+    "website": "https://www.acnestudios.com/"
+   }
+  },
+  {
+   "id": "node/2823668215",
+   "lat": 51.516066,
+   "lon": -0.120582,
+   "kind": "office/ngo",
+   "name": "Action for Children",
+   "tags": {
+    "name": "Action for Children",
+    "office": "ngo",
+    "addr:street": "Great Queen Street",
+    "addr:housenumber": "10",
+    "addr:city": "London",
+    "website": "https://www.actionforchildren.org.uk/"
+   }
+  },
+  {
+   "id": "node/5921940113",
+   "lat": 51.508506,
+   "lon": -0.14382,
+   "kind": "shop/hairdresser",
+   "name": "Adam",
+   "tags": {
+    "name": "Adam",
+    "shop": "hairdresser",
+    "addr:street": "Berkeley Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "W1J 8EL",
+    "addr:city": "London",
+    "website": "http://www.jooalinternational.com/"
+   }
+  },
+  {
+   "id": "way/603491262",
+   "lat": 51.49946,
+   "lon": -0.135622,
+   "kind": "amenity/pub",
+   "name": "Adam & Eve",
+   "tags": {
+    "name": "Adam & Eve",
+    "amenity": "pub",
+    "addr:street": "Petty France",
+    "addr:housenumber": "81",
+    "addr:postcode": "SW1H 9EX",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th, Sa 11:00-23:00; Fr 11:00-22:00",
+    "website": "https://www.greeneking.co.uk/pubs/greater-london/adam-and-eve"
+   }
+  },
+  {
+   "id": "node/14046884346",
+   "lat": 51.51055,
+   "lon": -0.123358,
+   "kind": "shop/chocolate",
+   "name": "Adam Handling",
+   "tags": {
+    "name": "Adam Handling",
+    "shop": "chocolate",
+    "addr:street": "Maiden Lane",
+    "addr:housenumber": "17",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/159482783",
+   "lat": 51.515035,
+   "lon": -0.135989,
+   "kind": "shop/clothes",
+   "name": "Adam Of London",
+   "tags": {
+    "name": "Adam Of London",
+    "shop": "clothes",
+    "addr:street": "Berwick Street",
+    "addr:housenumber": "44",
+    "addr:postcode": "W1F 8SE",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:30-18:30; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/3469151253",
+   "lat": 51.51368,
+   "lon": -0.118126,
+   "kind": "office/company",
+   "name": "Adecco",
+   "tags": {
+    "name": "Adecco",
+    "office": "company",
+    "contact:website": "http://www.adecco.co.uk/"
+   }
+  },
+  {
+   "id": "way/313005904",
+   "lat": 51.510239,
+   "lon": -0.123192,
+   "kind": "amenity/theatre",
+   "name": "Adelphi Theatre",
+   "tags": {
+    "name": "Adelphi Theatre",
+    "amenity": "theatre",
+    "addr:street": "Strand",
+    "addr:housenumber": "409-412",
+    "addr:postcode": "WC2R 0NS",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/14178896090",
+   "lat": 51.513286,
+   "lon": -0.139948,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/14178896054",
+   "lat": 51.512881,
+   "lon": -0.13225,
+   "kind": "amenity/pub",
+   "name": "Admiral Duncan",
+   "tags": {
+    "name": "Admiral Duncan",
+    "amenity": "pub",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "54",
+    "addr:postcode": "W1D 4UD",
+    "addr:city": "London",
+    "contact:website": "https://www.admiral-duncan.co.uk/soho"
+   }
+  },
+  {
+   "id": "node/5391163082",
+   "lat": 51.510865,
+   "lon": -0.122993,
+   "kind": "amenity/restaurant",
+   "name": "Adoh!",
+   "tags": {
+    "name": "Adoh!",
+    "amenity": "restaurant",
+    "addr:street": "Maiden Lane",
+    "addr:housenumber": "36",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5402942863",
+   "lat": 51.513606,
+   "lon": -0.129479,
+   "kind": "amenity/bureau_de_change",
+   "name": "Adot",
+   "tags": {
+    "name": "Adot",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/821344055",
+   "lat": 51.510888,
+   "lon": -0.124759,
+   "kind": "amenity/bar",
+   "name": "Adventure Bar",
+   "tags": {
+    "name": "Adventure Bar",
+    "amenity": "bar",
+    "addr:street": "Bedford Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "WC2E 9HP",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/4642042316",
+   "lat": 51.514834,
+   "lon": -0.139641,
+   "kind": "amenity/college",
+   "name": "Ady Centre / DeRose Method Soho",
+   "tags": {
+    "name": "Ady Centre / DeRose Method Soho",
+    "amenity": "college",
+    "addr:street": "Ramillies Place",
+    "addr:housenumber": "1",
+    "addr:postcode": "W1F 7LE",
+    "addr:city": "London",
+    "phone": "+44 7984 331 920",
+    "website": "https://www.derosemethodsoho.co.uk/"
+   }
+  },
+  {
+   "id": "node/13356003008",
+   "lat": 51.51439,
+   "lon": -0.127023,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/13577345310",
+   "lat": 51.512932,
+   "lon": -0.136318,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "41",
+    "addr:postcode": "W1F 9AJ",
+    "addr:city": "London",
+    "phone": "+44 20 7148 0237",
+    "website": "https://www.aesop.com/fr/en/"
+   }
+  },
+  {
+   "id": "node/3357928806",
+   "lat": 51.508108,
+   "lon": -0.1392,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Piccadilly Arcade",
+    "addr:housenumber": "2",
+    "addr:postcode": "SW1Y 6NH",
+    "addr:city": "London",
+    "phone": "+44 204 559 8322",
+    "website": "https://www.aesop.com/uk/r/aesop-piccadilly-arcade/"
+   }
+  },
+  {
+   "id": "node/969138243",
+   "lat": 51.511647,
+   "lon": -0.124155,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Covent Garden",
+    "addr:housenumber": "7",
+    "addr:postcode": "WC2E 8HN",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/291435925",
+   "lat": 51.512487,
+   "lon": -0.14045,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Regent Street",
+    "addr:housenumber": "185",
+    "addr:postcode": "W1B 4JP",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/6515248485",
+   "lat": 51.511709,
+   "lon": -0.119464,
+   "kind": "amenity/cafe",
+   "name": "Afternoon tea",
+   "tags": {
+    "name": "Afternoon tea",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13808620772",
+   "lat": 51.514064,
+   "lon": -0.134738,
+   "kind": "shop/clothes",
+   "name": "Agent Provocateur",
+   "tags": {
+    "name": "Agent Provocateur",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su,PH 12:00-18:00",
+    "website": "https://www.agentprovocateur.com/"
+   }
+  },
+  {
+   "id": "way/175151249",
+   "lat": 51.512465,
+   "lon": -0.124605,
+   "kind": "shop/clothes",
+   "name": "Agnès B.",
+   "tags": {
+    "name": "Agnès B.",
+    "shop": "clothes",
+    "addr:street": "Floral Street",
+    "addr:postcode": "WC2E 9DJ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5353083727",
+   "lat": 51.501651,
+   "lon": -0.140795,
+   "kind": "tourism/artwork",
+   "name": "Agriculture",
+   "tags": {
+    "name": "Agriculture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/196657749",
+   "lat": 51.512083,
+   "lon": -0.12011,
+   "kind": "amenity/fast_food",
+   "name": "Aguamiel",
+   "tags": {
+    "name": "Aguamiel",
+    "amenity": "fast_food",
+    "addr:street": "Wellington Street",
+    "addr:housenumber": "24",
+    "addr:postcode": "WC2E 7DD",
+    "addr:city": "London",
+    "opening_hours": "Su, Tu 12:00-20:00; Mo 12:00-19:00; We-Th 12:00-21:00; Fr-Sa 12:00-22:30"
+   }
+  },
+  {
+   "id": "node/13018465644",
+   "lat": 51.515693,
+   "lon": -0.136872,
+   "kind": "amenity/doctors",
+   "name": "AI Beauty Clinic",
+   "tags": {
+    "name": "AI Beauty Clinic",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Su 10:30-17:00"
+   }
+  },
+  {
+   "id": "way/273610380",
+   "lat": 51.513001,
+   "lon": -0.139515,
+   "kind": "amenity/bar",
+   "name": "Ain't Nothing But...",
+   "tags": {
+    "name": "Ain't Nothing But...",
+    "amenity": "bar",
+    "addr:street": "Kingly Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "W1B 5PZ",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 17:00-01:00; Fr 17:00-02:00; Sa 15:00-02:00; Su 15:00-23:30",
+    "contact:website": "http://www.aintnothinbut.co.uk/"
+   }
+  },
+  {
+   "id": "node/1611084667",
+   "lat": 51.501069,
+   "lon": -0.119673,
+   "kind": "shop/bakery",
+   "name": "AJI",
+   "tags": {
+    "name": "AJI",
+    "shop": "bakery",
+    "addr:street": "Westminster Bridge Road",
+    "addr:postcode": "SE1 7PB",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/587787640",
+   "lat": 51.501038,
+   "lon": -0.118669,
+   "kind": "amenity/restaurant",
+   "name": "Aji Zen Canteen",
+   "tags": {
+    "name": "Aji Zen Canteen",
+    "amenity": "restaurant",
+    "addr:postcode": "SE1 7PB",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/3357923644",
+   "lat": 51.51024,
+   "lon": -0.135133,
+   "kind": "leisure/fitness_centre",
+   "name": "Akasha",
+   "tags": {
+    "name": "Akasha",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/3557104795",
+   "lat": 51.513644,
+   "lon": -0.128242,
+   "kind": "office/company",
+   "name": "Akelius",
+   "tags": {
+    "name": "Akelius",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/290081122",
+   "lat": 51.509022,
+   "lon": -0.141233,
+   "kind": "shop/clothes",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "clothes",
+    "addr:street": "Old Bond Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "W1S 4QQ",
+    "addr:city": "London",
+    "website": "https://www.akris.ch/"
+   }
+  },
+  {
+   "id": "node/4981592927",
+   "lat": 51.506294,
+   "lon": -0.140007,
+   "kind": "shop/art",
+   "name": "Aktis Gallery",
+   "tags": {
+    "name": "Aktis Gallery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "way/415467431",
+   "lat": 51.506064,
+   "lon": -0.136137,
+   "kind": "shop/art",
+   "name": "Alan Cristea Gallery",
+   "tags": {
+    "name": "Alan Cristea Gallery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/4933549467",
+   "lat": 51.507435,
+   "lon": -0.137279,
+   "kind": "shop/art",
+   "name": "Alan Wheatley Art",
+   "tags": {
+    "name": "Alan Wheatley Art",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/11876483273",
+   "lat": 51.503871,
+   "lon": -0.111093,
+   "kind": "amenity/nightclub",
+   "name": "Alaska - Waterloo",
+   "tags": {
+    "name": "Alaska - Waterloo",
+    "amenity": "nightclub",
+    "addr:street": "Alaska Street",
+    "addr:housenumber": "129",
+    "addr:postcode": "SE1 8XE",
+    "addr:city": "London",
+    "website": "https://www.alaskawaterloo.com/"
+   }
+  },
+  {
+   "id": "node/14178744690",
+   "lat": 51.512189,
+   "lon": -0.138154,
+   "kind": "shop/clothes",
+   "name": "Albam",
+   "tags": {
+    "name": "Albam",
+    "shop": "clothes",
+    "addr:street": "Beak Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "W1F 9RS",
+    "addr:city": "London",
+    "website": "https://www.albamclothing.com/"
+   }
+  },
+  {
+   "id": "node/3468345307",
+   "lat": 51.509831,
+   "lon": -0.142605,
+   "kind": "amenity/charging_station",
+   "name": "Albemarle Street",
+   "tags": {
+    "name": "Albemarle Street",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/9609186773",
+   "lat": 51.509766,
+   "lon": -0.142548,
+   "kind": "amenity/charging_station",
+   "name": "Albemarle Street",
+   "tags": {
+    "name": "Albemarle Street",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/4948028469",
+   "lat": 51.506487,
+   "lon": -0.138224,
+   "kind": "shop/antiques",
+   "name": "Albert Amor",
+   "tags": {
+    "name": "Albert Amor",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/12162543201",
+   "lat": 51.51082,
+   "lon": -0.133646,
+   "kind": "amenity/bar",
+   "name": "Albert's Schloss - London",
+   "tags": {
+    "name": "Albert's Schloss - London",
+    "amenity": "bar",
+    "addr:street": "Shaftesbury Avenue",
+    "addr:housenumber": "20",
+    "addr:city": "London",
+    "opening_hours": "Mo-Su 10:00-02:00"
+   }
+  },
+  {
+   "id": "node/12912776260",
+   "lat": 51.516267,
+   "lon": -0.131076,
+   "kind": "shop/shoes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "shoes",
+    "addr:street": "Oxford Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "W1D 4NR",
+    "addr:city": "London",
+    "website": "https://aldoshoes.co.uk/pages/aldo-uk-oxford-street-east"
+   }
+  },
+  {
+   "id": "way/372771197",
+   "lat": 51.513427,
+   "lon": -0.115299,
+   "kind": "amenity/post_office",
+   "name": "Aldwych Post Office",
+   "tags": {
+    "name": "Aldwych Post Office",
+    "amenity": "post_office",
+    "addr:street": "Aldwych",
+    "addr:housenumber": "95",
+    "addr:postcode": "WC2B 4JN",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.postoffice.co.uk/branch-finder/0080101/aldwych"
+   }
+  },
+  {
+   "id": "way/148386208",
+   "lat": 51.513071,
+   "lon": -0.118817,
+   "kind": "amenity/theatre",
+   "name": "Aldwych Theatre",
+   "tags": {
+    "name": "Aldwych Theatre",
+    "amenity": "theatre",
+    "addr:street": "Aldwych",
+    "addr:city": "London",
+    "website": "http://www.aldwychtheatre.com"
+   }
+  },
+  {
+   "id": "node/5504334433",
+   "lat": 51.512214,
+   "lon": -0.13527,
+   "kind": "shop/interior_decoration",
+   "name": "Alex Eagle Studio",
+   "tags": {
+    "name": "Alex Eagle Studio",
+    "shop": "interior_decoration",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "8-10",
+    "addr:city": "London",
+    "website": "https://alexeagle.co.uk/?v=f9308c5d0596"
+   }
+  },
+  {
+   "id": "node/13893916272",
+   "lat": 51.51237,
+   "lon": -0.124697,
+   "kind": "shop/jewelry",
+   "name": "Alex Monroe",
+   "tags": {
+    "name": "Alex Monroe",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3092056165",
+   "lat": 51.508391,
+   "lon": -0.140161,
+   "kind": "shop/clothes",
+   "name": "Alexander McQueen",
+   "tags": {
+    "name": "Alexander McQueen",
+    "shop": "clothes",
+    "addr:street": "Old Bond Street",
+    "addr:housenumber": "4-5",
+    "addr:city": "London",
+    "phone": "+44 20 7355 0088",
+    "website": "https://www.alexandermcqueen.com/"
+   }
+  },
+  {
+   "id": "node/5710075878",
+   "lat": 51.508398,
+   "lon": -0.141399,
+   "kind": "shop/clothes",
+   "name": "Alexander Wang",
+   "tags": {
+    "name": "Alexander Wang",
+    "shop": "clothes",
+    "addr:street": "Albemarle Street",
+    "addr:housenumber": "43-44",
+    "addr:city": "London",
+    "website": "https://www.alexanderwang.com/gb"
+   }
+  },
+  {
+   "id": "node/2488537651",
+   "lat": 51.515955,
+   "lon": -0.123729,
+   "kind": "shop/hairdresser",
+   "name": "alfie",
+   "tags": {
+    "name": "alfie",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/3082587433",
+   "lat": 51.507942,
+   "lon": -0.138551,
+   "kind": "shop/clothes",
+   "name": "Alfred Dunhill",
+   "tags": {
+    "name": "Alfred Dunhill",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/692190694",
+   "lat": 51.512899,
+   "lon": -0.132187,
+   "kind": "shop/coffee",
+   "name": "Algerian Coffee Stores",
+   "tags": {
+    "name": "Algerian Coffee Stores",
+    "shop": "coffee",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "52",
+    "addr:postcode": "W1D 4PB",
+    "addr:city": "London",
+    "opening_hours": "Mo-We 10:00-18:00; Th-Sa 10:00-19:00",
+    "phone": "+44 20 7437 2480",
+    "website": "https://algeriancoffeestores.com"
+   }
+  },
+  {
+   "id": "node/3637935942",
+   "lat": 51.510771,
+   "lon": -0.127711,
+   "kind": "shop/books",
+   "name": "Alice Through The Looking Glass",
+   "tags": {
+    "name": "Alice Through The Looking Glass",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/21593238",
+   "lat": 51.516338,
+   "lon": -0.119321,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "58",
+    "addr:postcode": "WC2B 6DX",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 10:00-22:30",
+    "contact:phone": "+44 20 7269 5171",
+    "contact:website": "http://www.allbarone.co.uk/all-bar-one-kingsway/"
+   }
+  },
+  {
+   "id": "node/388116718",
+   "lat": 51.516717,
+   "lon": -0.128934,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4972504270",
+   "lat": 51.510003,
+   "lon": -0.130617,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar",
+    "addr:street": "Leicester Square",
+    "addr:housenumber": "46",
+    "addr:postcode": "WC2H 7LU",
+    "addr:city": "London",
+    "phone": "+44 20 3846 1451"
+   }
+  },
+  {
+   "id": "node/569524165",
+   "lat": 51.502675,
+   "lon": -0.117112,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar",
+    "addr:street": "Chicheley Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "SE1 7PY",
+    "addr:city": "London",
+    "website": "https://www.allbarone.co.uk/"
+   }
+  },
+  {
+   "id": "way/100013449",
+   "lat": 51.510698,
+   "lon": -0.124151,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar",
+    "addr:housenumber": "19",
+    "addr:postcode": "WC2E 8QH",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/71408536",
+   "lat": 51.508222,
+   "lon": -0.12431,
+   "kind": "amenity/bar",
+   "name": "All Bar One",
+   "tags": {
+    "name": "All Bar One",
+    "amenity": "bar",
+    "addr:street": "Villiers Street",
+    "addr:housenumber": "6",
+    "addr:postcode": "WC2N 6NQ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/11958124813",
+   "lat": 51.513858,
+   "lon": -0.132762,
+   "kind": "amenity/cafe",
+   "name": "All Is Joy",
+   "tags": {
+    "name": "All Is Joy",
+    "amenity": "cafe",
+    "addr:street": "Dean Street",
+    "addr:housenumber": "75",
+    "addr:city": "London",
+    "opening_hours": "Mo-Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/2273728572",
+   "lat": 51.512496,
+   "lon": -0.132797,
+   "kind": "amenity/fast_food",
+   "name": "All'Antico Vinaio",
+   "tags": {
+    "name": "All'Antico Vinaio",
+    "amenity": "fast_food",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "61",
+    "addr:postcode": "W1D 6HS",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/71408532",
+   "lat": 51.508039,
+   "lon": -0.123486,
+   "kind": "shop/convenience",
+   "name": "Allmart",
+   "tags": {
+    "name": "Allmart",
+    "shop": "convenience",
+    "addr:street": "Villiers Street",
+    "addr:housenumber": "35",
+    "addr:postcode": "WC2N 6ND",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/559946402",
+   "lat": 51.513604,
+   "lon": -0.123211,
+   "kind": "shop/clothes",
+   "name": "AllSaints",
+   "tags": {
+    "name": "AllSaints",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3457361812",
+   "lat": 51.499199,
+   "lon": -0.137895,
+   "kind": "amenity/cafe",
+   "name": "Alma",
+   "tags": {
+    "name": "Alma",
+    "amenity": "cafe",
+    "website": "https://www.almacafe.co.uk"
+   }
+  },
+  {
+   "id": "node/5678808005",
+   "lat": 51.50913,
+   "lon": -0.14037,
+   "kind": "shop/watches",
+   "name": "Almar",
+   "tags": {
+    "name": "Almar",
+    "shop": "watches",
+    "addr:street": "Burlington Arcade",
+    "addr:housenumber": "22",
+    "addr:city": "London",
+    "phone": "+44 20 7493 1409",
+    "website": "http://www.almarwatches.com/"
+   }
+  },
+  {
+   "id": "way/291127150",
+   "lat": 51.511612,
+   "lon": -0.138969,
+   "kind": "shop/clothes",
+   "name": "alo",
+   "tags": {
+    "name": "alo",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/8898290749",
+   "lat": 51.510532,
+   "lon": -0.141225,
+   "kind": "tourism/gallery",
+   "name": "Alon Zakaim Fine Art",
+   "tags": {
+    "name": "Alon Zakaim Fine Art",
+    "tourism": "gallery",
+    "addr:street": "Cork Street",
+    "addr:housenumber": "27",
+    "addr:postcode": "W1S 3NG",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/5643161035",
+   "lat": 51.511967,
+   "lon": -0.142662,
+   "kind": "shop/antiques",
+   "name": "Altea Gallery",
+   "tags": {
+    "name": "Altea Gallery",
+    "shop": "antiques",
+    "addr:street": "St George Street",
+    "addr:housenumber": "35",
+    "addr:postcode": "W1S 2FN",
+    "addr:city": "London",
+    "website": "https://alteagallery.com/"
+   }
+  },
+  {
+   "id": "node/9851198384",
+   "lat": 51.516128,
+   "lon": -0.124061,
+   "kind": "shop/hairdresser",
+   "name": "Alterity Studio",
+   "tags": {
+    "name": "Alterity Studio",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/2850023083",
+   "lat": 51.514129,
+   "lon": -0.131588,
+   "kind": "office/company",
+   "name": "Alumno",
+   "tags": {
+    "name": "Alumno",
+    "office": "company",
+    "website": "http://www.alumnodevelopments.com/"
+   }
+  },
+  {
+   "id": "way/338709482",
+   "lat": 51.509451,
+   "lon": -0.142005,
+   "kind": "shop/clothes",
+   "name": "Amanda Wakeley",
+   "tags": {
+    "name": "Amanda Wakeley",
+    "shop": "clothes",
+    "addr:street": "Albemarle Street",
+    "addr:housenumber": "18",
+    "addr:postcode": "W1S 4HR",
+    "addr:city": "London",
+    "website": "https://www.amandawakeley.com/"
+   }
+  },
+  {
+   "id": "way/553157399",
+   "lat": 51.517778,
+   "lon": -0.125843,
+   "kind": "amenity/restaurant",
+   "name": "Amarcord",
+   "tags": {
+    "name": "Amarcord",
+    "amenity": "restaurant",
+    "addr:street": "Museum Street",
+    "addr:housenumber": "28",
+    "addr:postcode": "WC1A 1LH",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/274458672",
+   "lat": 51.513239,
+   "lon": -0.134125,
+   "kind": "shop/alcohol",
+   "name": "Amathus",
+   "tags": {
+    "name": "Amathus",
+    "shop": "alcohol",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "113-117",
+    "addr:city": "London",
+    "website": "https://www.amathusdrinks.com/page/store-soho"
+   }
+  },
+  {
+   "id": "node/12677622201",
+   "lat": 51.511099,
+   "lon": -0.139776,
+   "kind": "amenity/restaurant",
+   "name": "Ambassador's Clubhouse",
+   "tags": {
+    "name": "Ambassador's Clubhouse",
+    "amenity": "restaurant",
+    "addr:street": "Heddon Street",
+    "addr:housenumber": "25",
+    "addr:postcode": "W1B 4BH",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 12:00-15:00, 17:30-23:00; Fr-Sa 12:00-02:00; Su 12:00-22:00",
+    "phone": "+44 20 3319 8100",
+    "website": "https://ambassadorsclubhouse.com/"
+   }
+  },
+  {
+   "id": "way/149173451",
+   "lat": 51.513041,
+   "lon": -0.127839,
+   "kind": "amenity/theatre",
+   "name": "Ambassadors",
+   "tags": {
+    "name": "Ambassadors",
+    "amenity": "theatre",
+    "addr:street": "West Street",
+    "addr:city": "London",
+    "website": "https://www.theambassadorstheatre.co.uk/"
+   }
+  },
+  {
+   "id": "way/352164694",
+   "lat": 51.50784,
+   "lon": -0.132238,
+   "kind": "shop/yes",
+   "name": "Amber Island",
+   "tags": {
+    "name": "Amber Island",
+    "shop": "yes",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13070421414",
+   "lat": 51.514794,
+   "lon": -0.126741,
+   "kind": "amenity/cafe",
+   "name": "Amelia",
+   "tags": {
+    "name": "Amelia",
+    "amenity": "cafe",
+    "addr:street": "Monmouth Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "WC2H 9DA",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 08:30-18:30; Fr 08:30-17:00; Sa 09:00-17:30; Su 09:30-17:30",
+    "website": "https://www.amelia.london"
+   }
+  },
+  {
+   "id": "node/14354029201",
+   "lat": 51.510623,
+   "lon": -0.12451,
+   "kind": "shop/coffee",
+   "name": "Amelia",
+   "tags": {
+    "name": "Amelia",
+    "shop": "coffee",
+    "addr:street": "Bedford Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "WC2E 9HE",
+    "website": "http://amelia.london"
+   }
+  },
+  {
+   "id": "node/11212301648",
+   "lat": 51.509581,
+   "lon": -0.123803,
+   "kind": "shop/confectionery",
+   "name": "American Candy",
+   "tags": {
+    "name": "American Candy",
+    "shop": "confectionery",
+    "addr:street": "Strand",
+    "addr:housenumber": "428",
+    "addr:postcode": "WC2R 0QE",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13462069304",
+   "lat": 51.511701,
+   "lon": -0.126395,
+   "kind": "shop/confectionery",
+   "name": "American Candy",
+   "tags": {
+    "name": "American Candy",
+    "shop": "confectionery",
+    "addr:street": "Garrick Street",
+    "addr:housenumber": "18",
+    "addr:postcode": "WC2E 9BJ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/12920922071",
+   "lat": 51.514573,
+   "lon": -0.12441,
+   "kind": "shop/clothes",
+   "name": "American Classics",
+   "tags": {
+    "name": "American Classics",
+    "shop": "clothes",
+    "addr:street": "Endell Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "WC2H 9BD",
+    "addr:city": "London",
+    "website": "https://www.americanclassicslondon.com/"
+   }
+  },
+  {
+   "id": "node/14178744672",
+   "lat": 51.513628,
+   "lon": -0.138647,
+   "kind": "shop/clothes",
+   "name": "American Classics",
+   "tags": {
+    "name": "American Classics",
+    "shop": "clothes",
+    "addr:street": "Newburgh Street",
+    "addr:housenumber": "7",
+    "addr:postcode": "W1F 7RH",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/12920922046",
+   "lat": 51.51356,
+   "lon": -0.127833,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Earlham Street",
+    "addr:housenumber": "14",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13893916270",
+   "lat": 51.511945,
+   "lon": -0.125144,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Floral Street",
+    "addr:housenumber": "21",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/14178896064",
+   "lat": 51.512909,
+   "lon": -0.136035,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "38",
+    "addr:postcode": "W1F 0JW",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/3072160734",
+   "lat": 51.508863,
+   "lon": -0.131776,
+   "kind": "amenity/restaurant",
+   "name": "Americana",
+   "tags": {
+    "name": "Americana",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2273728569",
+   "lat": 51.51279,
+   "lon": -0.132068,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "41",
+    "addr:postcode": "W1D 6HF",
+    "addr:city": "London",
+    "opening_hours": "Mo-Su 14:00-23:00",
+    "phone": "+44 20 7494 3300",
+    "website": "https://www.amorino.com/en/"
+   }
+  },
+  {
+   "id": "node/4237992289",
+   "lat": 51.511374,
+   "lon": -0.125867,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "addr:street": "Garrick Street",
+    "addr:housenumber": "7",
+    "addr:postcode": "WC2E 9AR",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/71408543",
+   "lat": 51.508077,
+   "lon": -0.123553,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "addr:street": "Villiers Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "WC2N 6ND",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/995954623",
+   "lat": 51.510522,
+   "lon": -0.12814,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/12067761713",
+   "lat": 51.514854,
+   "lon": -0.125643,
+   "kind": "office/company",
+   "name": "Ampere Electic",
+   "tags": {
+    "name": "Ampere Electic",
+    "office": "company",
+    "addr:street": "Shelton Street, Covent Garden",
+    "addr:housenumber": "71-75",
+    "addr:postcode": "WC2H 9JQ",
+    "addr:city": "London",
+    "website": "https://ampereelectric.co.uk"
+   }
+  },
+  {
+   "id": "way/475957292",
+   "lat": 51.515014,
+   "lon": -0.137449,
+   "kind": "shop/computer",
+   "name": "Amsys",
+   "tags": {
+    "name": "Amsys",
+    "shop": "computer",
+    "addr:street": "Poland Street",
+    "addr:housenumber": "44",
+    "addr:postcode": "W1F 7LZ",
+    "addr:city": "London",
+    "website": "https://www.amsys.co.uk/"
+   }
+  },
+  {
+   "id": "node/5200833131",
+   "lat": 51.499655,
+   "lon": -0.11932,
+   "kind": "amenity/cafe",
+   "name": "AMT Coffee",
+   "tags": {
+    "name": "AMT Coffee",
+    "amenity": "cafe",
+    "addr:street": "Lambeth Palace Road",
+    "addr:postcode": "SE1 7EH",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/8953731682",
+   "lat": 51.500255,
+   "lon": -0.117968,
+   "kind": "amenity/cafe",
+   "name": "AMT Coffee",
+   "tags": {
+    "name": "AMT Coffee",
+    "amenity": "cafe",
+    "addr:street": "Lambeth Palace Road",
+    "addr:postcode": "SE1 7EH",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5499048125",
+   "lat": 51.510865,
+   "lon": -0.134958,
+   "kind": "shop/jewelry",
+   "name": "Anabela Chan",
+   "tags": {
+    "name": "Anabela Chan",
+    "shop": "jewelry",
+    "addr:street": "Denman Place",
+    "addr:housenumber": "6",
+    "addr:city": "London",
+    "website": "https://anabelachan.com"
+   }
+  },
+  {
+   "id": "node/5667187481",
+   "lat": 51.510189,
+   "lon": -0.140595,
+   "kind": "craft/dressmaker",
+   "name": "Anderson & Sheppard",
+   "tags": {
+    "name": "Anderson & Sheppard",
+    "craft": "dressmaker",
+    "addr:street": "Old Burlington Street",
+    "addr:housenumber": "32",
+    "addr:city": "London",
+    "phone": "+44 20 7734 1420",
+    "website": "https://www.anderson-sheppard.co.uk/"
+   }
+  },
+  {
+   "id": "node/456278623",
+   "lat": 51.510922,
+   "lon": -0.141513,
+   "kind": "shop/furnishing",
+   "name": "Anderson & Sheppard Haberdashery",
+   "tags": {
+    "name": "Anderson & Sheppard Haberdashery",
+    "shop": "furnishing",
+    "addr:street": "Clifford Street",
+    "addr:housenumber": "17",
+    "addr:postcode": "W1S 3RQ",
+    "addr:city": "London",
+    "website": "http://www.Anderson-Sheppard.co.uk"
+   }
+  },
+  {
+   "id": "way/273697609",
+   "lat": 51.513088,
+   "lon": -0.136161,
+   "kind": "shop/art",
+   "name": "Andrew Edmunds",
+   "tags": {
+    "name": "Andrew Edmunds",
+    "shop": "art",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "44",
+    "addr:city": "London",
+    "website": "https://www.andrewedmunds.com/print-shop.html"
+   }
+  },
+  {
+   "id": "way/273697611",
+   "lat": 51.513131,
+   "lon": -0.136196,
+   "kind": "amenity/restaurant",
+   "name": "Andrew Edmunds",
+   "tags": {
+    "name": "Andrew Edmunds",
+    "amenity": "restaurant",
+    "addr:street": "Lexington Street",
+    "addr:housenumber": "46",
+    "addr:postcode": "W1F 0LP",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 12:00-15:30, 17:30-22:45; Sa 12:30-15:30, 17:30-22:45; Su 13:00-16:00, 18:00-22:30",
+    "website": "https://www.andrewedmunds.com/"
+   }
+  },
+  {
+   "id": "node/401529128",
+   "lat": 51.512607,
+   "lon": -0.128541,
+   "kind": "shop/clothes",
+   "name": "Andy & Tuly",
+   "tags": {
+    "name": "Andy & Tuly",
+    "shop": "clothes",
+    "addr:street": "Charing Cross Road",
+    "addr:housenumber": "74",
+    "addr:city": "London",
+    "contact:website": "http://www.andytuly.co.uk/"
+   }
+  },
+  {
+   "id": "node/4897347114",
+   "lat": 51.508404,
+   "lon": -0.137642,
+   "kind": "shop/clothes",
+   "name": "Andy & Tuly",
+   "tags": {
+    "name": "Andy & Tuly",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/181939042",
+   "lat": 51.515047,
+   "lon": -0.117364,
+   "kind": "shop/hairdresser",
+   "name": "Angelo Gents' Hairdressers",
+   "tags": {
+    "name": "Angelo Gents' Hairdressers",
+    "shop": "hairdresser",
+    "addr:street": "Lincoln's Inn Fields",
+    "addr:housenumber": "50a",
+    "addr:postcode": "WC2A 3PF",
+    "addr:city": "London",
+    "phone": "+44 20 7405 6251"
+   }
+  },
+  {
+   "id": "node/1567761397",
+   "lat": 51.511535,
+   "lon": -0.128232,
+   "kind": "amenity/restaurant",
+   "name": "Angus Steak House",
+   "tags": {
+    "name": "Angus Steak House",
+    "amenity": "restaurant",
+    "addr:street": "Cranbourn Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "WC2H 7AD",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 11:00-24:00; Sa,Su 10:00-24:00",
+    "website": "https://www.angussteakhouse.co.uk/"
+   }
+  },
+  {
+   "id": "node/348904266",
+   "lat": 51.510055,
+   "lon": -0.132923,
+   "kind": "amenity/restaurant",
+   "name": "Angus Steakhouse",
+   "tags": {
+    "name": "Angus Steakhouse",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13546608814",
+   "lat": 51.511555,
+   "lon": -0.121722,
+   "kind": "shop/anime",
+   "name": "Anime Kingdom",
+   "tags": {
+    "name": "Anime Kingdom",
+    "shop": "anime",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/157767118",
+   "lat": 51.515397,
+   "lon": -0.127227,
+   "kind": "shop/anime",
+   "name": "Animetal",
+   "tags": {
+    "name": "Animetal",
+    "shop": "anime"
+   }
+  },
+  {
+   "id": "way/562225202",
+   "lat": 51.514975,
+   "lon": -0.124975,
+   "kind": "shop/anime",
+   "name": "Animetal",
+   "tags": {
+    "name": "Animetal",
+    "shop": "anime",
+    "addr:street": "Endell Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "WC2H 9AG",
+    "addr:city": "London",
+    "website": "https://www.theanimetal.com/"
+   }
+  },
+  {
+   "id": "way/175151246",
+   "lat": 51.512635,
+   "lon": -0.124661,
+   "kind": "shop/clothes",
+   "name": "Anine Bing",
+   "tags": {
+    "name": "Anine Bing",
+    "shop": "clothes",
+    "addr:postcode": "WC2E 9JY",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/11816260848",
+   "lat": 51.512205,
+   "lon": -0.126894,
+   "kind": "amenity/ice_cream",
+   "name": "Anita",
+   "tags": {
+    "name": "Anita",
+    "amenity": "ice_cream",
+    "addr:street": "Upper St Martin's Lane",
+    "addr:housenumber": "4A",
+    "addr:postcode": "WC2H 9NY",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/157779529",
+   "lat": 51.512383,
+   "lon": -0.133186,
+   "kind": "shop/erotic",
+   "name": "Ann Summers",
+   "tags": {
+    "name": "Ann Summers",
+    "shop": "erotic",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "79",
+    "addr:postcode": "W1D 6QB",
+    "addr:city": "London",
+    "website": "https://www.annsummers.com/"
+   }
+  },
+  {
+   "id": "way/159498887",
+   "lat": 51.516146,
+   "lon": -0.135433,
+   "kind": "shop/erotic",
+   "name": "Ann Summers",
+   "tags": {
+    "name": "Ann Summers",
+    "shop": "erotic"
+   }
+  },
+  {
+   "id": "node/5678758410",
+   "lat": 51.508701,
+   "lon": -0.13994,
+   "kind": "shop/jewelry",
+   "name": "Annoushka",
+   "tags": {
+    "name": "Annoushka",
+    "shop": "jewelry",
+    "addr:street": "Burlington Arcade",
+    "addr:housenumber": "10-11",
+    "addr:city": "London",
+    "website": "https://www.annoushka.com/"
+   }
+  },
+  {
+   "id": "way/291435924",
+   "lat": 51.511934,
+   "lon": -0.139198,
+   "kind": "shop/clothes",
+   "name": "Anthropologie",
+   "tags": {
+    "name": "Anthropologie",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14178744661",
+   "lat": 51.513619,
+   "lon": -0.13888,
+   "kind": "amenity/bar",
+   "name": "Antidote",
+   "tags": {
+    "name": "Antidote",
+    "amenity": "bar",
+    "addr:street": "Newburgh Street",
+    "addr:housenumber": "12A",
+    "addr:postcode": "W1F 7RR",
+    "addr:city": "London",
+    "phone": "+44 20 7287 8488",
+    "website": "https://www.antidotewinebar.com/"
+   }
+  },
+  {
+   "id": "node/14287605265",
+   "lat": 51.510137,
+   "lon": -0.13737,
+   "kind": "shop/bag",
+   "name": "Antler",
+   "tags": {
+    "name": "Antler",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/401529132",
+   "lat": 51.512116,
+   "lon": -0.128299,
+   "kind": "shop/books",
+   "name": "Any Amount of Books",
+   "tags": {
+    "name": "Any Amount of Books",
+    "shop": "books",
+    "addr:street": "Charing Cross Road",
+    "addr:housenumber": "56",
+    "addr:postcode": "WC2H 0QA",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:30-19:00; Su 11:00-18:30",
+    "phone": "+44 20 7836 3697",
+    "website": "https://www.anyamountofbooks.com/"
+   }
+  },
+  {
+   "id": "node/4888948830",
+   "lat": 51.509145,
+   "lon": -0.13285,
+   "kind": "amenity/restaurant",
+   "name": "Anzu",
+   "tags": {
+    "name": "Anzu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5418562421",
+   "lat": 51.500917,
+   "lon": -0.117864,
+   "kind": "shop/supermarket",
+   "name": "AP Food Express",
+   "tags": {
+    "name": "AP Food Express",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/587780280",
+   "lat": 51.502546,
+   "lon": -0.116531,
+   "kind": "shop/convenience",
+   "name": "AP Food Express Central",
+   "tags": {
+    "name": "AP Food Express Central",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2323776027",
+   "lat": 51.51625,
+   "lon": -0.129811,
+   "kind": "amenity/nightclub",
+   "name": "Apartment 58",
+   "tags": {
+    "name": "Apartment 58",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "way/559566135",
+   "lat": 51.512649,
+   "lon": -0.122725,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/5275080632",
+   "lat": 51.500934,
+   "lon": -0.130709,
+   "kind": "office/newspaper",
+   "name": "Apollo International Art Magazine",
+   "tags": {
+    "name": "Apollo International Art Magazine",
+    "office": "newspaper",
+    "addr:street": "Old Queen Street",
+    "addr:housenumber": "22",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/149173453",
+   "lat": 51.511566,
+   "lon": -0.133441,
+   "kind": "amenity/theatre",
+   "name": "Apollo Theatre",
+   "tags": {
+    "name": "Apollo Theatre",
+    "amenity": "theatre",
+    "addr:street": "Shaftesbury Avenue",
+    "addr:housenumber": "31",
+    "addr:postcode": "W1D 7EZ",
+    "addr:city": "London",
+    "website": "https://www.nimaxtheatres.com/nimax/apollo"
+   }
+  },
+  {
+   "id": "node/3687948891",
+   "lat": 51.513594,
+   "lon": -0.127161,
+   "kind": "amenity/restaurant",
+   "name": "Apple Butter",
+   "tags": {
+    "name": "Apple Butter",
+    "amenity": "restaurant",
+    "addr:street": "Monmouth Street",
+    "addr:housenumber": "32-34",
+    "addr:postcode": "WC2H 9HA",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/968597335",
+   "lat": 51.511991,
+   "lon": -0.123069,
+   "kind": "amenity/marketplace",
+   "name": "Apple Market",
+   "tags": {
+    "name": "Apple Market",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "way/175155084",
+   "lat": 51.512243,
+   "lon": -0.123561,
+   "kind": "shop/electronics",
+   "name": "Apple Store",
+   "tags": {
+    "name": "Apple Store",
+    "shop": "electronics",
+    "addr:street": "Covent Garden Piazza",
+    "addr:housenumber": "1–7",
+    "addr:postcode": "WC2E 8HB",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 12:00-18:00",
+    "contact:phone": "+44 20 7447 1400",
+    "website": "https://www.apple.com/uk/retail/coventgarden/"
+   }
+  },
+  {
+   "id": "node/4187508637",
+   "lat": 51.507029,
+   "lon": -0.133297,
+   "kind": "shop/tailor",
+   "name": "Apsley",
+   "tags": {
+    "name": "Apsley",
+    "shop": "tailor",
+    "addr:street": "Pall Mall",
+    "addr:housenumber": "13",
+    "addr:postcode": "SW1Y 5LU",
+    "addr:city": "London",
+    "contact:website": "http://www.apsleytailors.com/"
+   }
+  },
+  {
+   "id": "node/14229445800",
+   "lat": 51.511455,
+   "lon": -0.143406,
+   "kind": "shop/jewelry",
+   "name": "Aquazzura",
+   "tags": {
+    "name": "Aquazzura",
+    "shop": "jewelry",
+    "addr:street": "New Bond Street",
+    "addr:housenumber": "26",
+    "addr:postcode": "W1S 2RJ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5712809771",
+   "lat": 51.508749,
+   "lon": -0.141755,
+   "kind": "shop/shoes",
+   "name": "Aquazzura",
+   "tags": {
+    "name": "Aquazzura",
+    "shop": "shoes",
+    "addr:street": "Albemarle Street",
+    "addr:housenumber": "38",
+    "addr:city": "London",
+    "phone": "+44 20 3828 0433",
+    "website": "https://www.aquazzura.com/en"
+   }
+  },
+  {
+   "id": "way/148386198",
+   "lat": 51.513455,
+   "lon": -0.118784,
+   "kind": "shop/furniture",
+   "name": "Aram",
+   "tags": {
+    "name": "Aram",
+    "shop": "furniture",
+    "addr:postcode": "WC2B 5SG",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/751735206",
+   "lat": 51.510618,
+   "lon": -0.116845,
+   "kind": "amenity/restaurant",
+   "name": "Aram by Imad",
+   "tags": {
+    "name": "Aram by Imad",
+    "amenity": "restaurant",
+    "website": "https://www.arambyimad.co.uk/"
+   }
+  },
+  {
+   "id": "way/157759507",
+   "lat": 51.516387,
+   "lon": -0.126086,
+   "kind": "amenity/restaurant",
+   "name": "Arancino of Sicily",
+   "tags": {
+    "name": "Arancino of Sicily",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2525504945",
+   "lat": 51.511724,
+   "lon": -0.136551,
+   "kind": "amenity/restaurant",
+   "name": "Arang",
+   "tags": {
+    "name": "Arang",
+    "amenity": "restaurant",
+    "addr:street": "Golden Square",
+    "addr:housenumber": "9",
+    "addr:city": "London",
+    "phone": "+44 20 7434 2073",
+    "website": "https://www.arang.co.uk/"
+   }
+  },
+  {
+   "id": "node/11099271126",
+   "lat": 51.515013,
+   "lon": -0.116079,
+   "kind": "amenity/cafe",
+   "name": "Arc",
+   "tags": {
+    "name": "Arc",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/968780394",
+   "lat": 51.511949,
+   "lon": -0.124114,
+   "kind": "shop/clothes",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "clothes",
+    "addr:street": "King Street",
+    "addr:housenumber": "41-42",
+    "addr:postcode": "WC2E 8JS",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 12:00-18:00",
+    "phone": "+44 20 7240 3672",
+    "website": "https://stores.arcteryx.com/shop/coventgarden"
+   }
+  },
+  {
+   "id": "way/290321033",
+   "lat": 51.509309,
+   "lon": -0.135276,
+   "kind": "shop/clothes",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "clothes",
+    "addr:street": "Piccadilly",
+    "addr:housenumber": "212",
+    "addr:postcode": "W1J 9HL",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 11:30-17:30",
+    "phone": "+44 20 7287 7429",
+    "website": "https://www.arcteryx.com/"
+   }
+  },
+  {
+   "id": "node/14046886803",
+   "lat": 51.510162,
+   "lon": -0.124141,
+   "kind": "amenity/bar",
+   "name": "Arcade",
+   "tags": {
+    "name": "Arcade",
+    "amenity": "bar",
+    "addr:street": "Bedford Street",
+    "addr:housenumber": "6",
+    "addr:postcode": "WC2E 9HZ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/10699079948",
+   "lat": 51.512809,
+   "lon": -0.117084,
+   "kind": "amenity/cafe",
+   "name": "Arcade Cafe",
+   "tags": {
+    "name": "Arcade Cafe",
+    "amenity": "cafe",
+    "addr:street": "Aldwych",
+    "addr:housenumber": "30",
+    "addr:postcode": "WC2B 4BG",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "website": "https://www.kingsvenues.com/Conferences-Meetings/Bush-House/Arcade"
+   }
+  },
+  {
+   "id": "node/11708717472",
+   "lat": 51.516278,
+   "lon": -0.129543,
+   "kind": "amenity/restaurant",
+   "name": "Arcade Food Hall",
+   "tags": {
+    "name": "Arcade Food Hall",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2559609959",
+   "lat": 51.511491,
+   "lon": -0.133915,
+   "kind": "amenity/bar",
+   "name": "Archer Street",
+   "tags": {
+    "name": "Archer Street",
+    "amenity": "bar",
+    "addr:street": "Archer Street",
+    "addr:housenumber": "3-4",
+    "addr:city": "London",
+    "website": "https://archerstreet.co.uk/"
+   }
+  },
+  {
+   "id": "node/13808172548",
+   "lat": 51.512073,
+   "lon": -0.13641,
+   "kind": "amenity/cafe",
+   "name": "Aries",
+   "tags": {
+    "name": "Aries",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/475721702",
+   "lat": 51.515535,
+   "lon": -0.137434,
+   "kind": "amenity/restaurant",
+   "name": "Arirang",
+   "tags": {
+    "name": "Arirang",
+    "amenity": "restaurant",
+    "addr:street": "Poland Street",
+    "addr:housenumber": "31-32",
+    "addr:postcode": "W1F 8QU",
+    "addr:city": "London",
+    "phone": "+44 20 7437 6633",
+    "website": "https://www.arirangrestaurantlondon.com"
+   }
+  },
+  {
+   "id": "node/5256707960",
+   "lat": 51.512452,
+   "lon": -0.124958,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "addr:street": "Long Acre",
+    "addr:housenumber": "27-29",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/585559857",
+   "lat": 51.51397,
+   "lon": -0.140868,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "addr:street": "Regent Street",
+    "addr:housenumber": "224",
+    "addr:city": "London",
+    "phone": "+44 2034 029150",
+    "website": "https://www.arket.com/en_gbp/stores/united-kingdom/london/regent-street.html"
+   }
+  },
+  {
+   "id": "node/13901968515",
+   "lat": 51.512322,
+   "lon": -0.124851,
+   "kind": "amenity/cafe",
+   "name": "Arket Café",
+   "tags": {
+    "name": "Arket Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6821298285",
+   "lat": 51.50648,
+   "lon": -0.140511,
+   "kind": "amenity/restaurant",
+   "name": "Arlington",
+   "tags": {
+    "name": "Arlington",
+    "amenity": "restaurant",
+    "addr:street": "Arlington Street",
+    "addr:housenumber": "20",
+    "addr:postcode": "SW1A 1RJ",
+    "addr:city": "London",
+    "phone": "+44 20 3856 1000",
+    "website": "https://www.arlington.london/"
+   }
+  },
+  {
+   "id": "node/4976422877",
+   "lat": 51.506531,
+   "lon": -0.140866,
+   "kind": "tourism/apartment",
+   "name": "Arlington House Apartments",
+   "tags": {
+    "name": "Arlington House Apartments",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "way/290465760",
+   "lat": 51.510829,
+   "lon": -0.139016,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes",
+    "addr:street": "Regent Street",
+    "addr:housenumber": "129",
+    "addr:postcode": "W1B 4HT",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/1896158130",
+   "lat": 51.509453,
+   "lon": -0.140599,
+   "kind": "shop/jewelry",
+   "name": "Armour-Winston Ltd",
+   "tags": {
+    "name": "Armour-Winston Ltd",
+    "shop": "jewelry",
+    "addr:street": "Burlington Arcade",
+    "addr:housenumber": "43",
+    "addr:city": "London",
+    "phone": "+44 20 7493 8937",
+    "website": "https://www.armourwinston.co.uk/"
+   }
+  },
+  {
+   "id": "way/349937256",
+   "lat": 51.512148,
+   "lon": -0.13128,
+   "kind": "amenity/cafe",
+   "name": "Arôme",
+   "tags": {
+    "name": "Arôme",
+    "amenity": "cafe",
+    "addr:street": "Shaftesbury Avenue",
+    "addr:housenumber": "90-92",
+    "addr:postcode": "W1D 5EA",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/565171620",
+   "lat": 51.512992,
+   "lon": -0.126141,
+   "kind": "amenity/cafe",
+   "name": "Arôme Bakery",
+   "tags": {
+    "name": "Arôme Bakery",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Mercer Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "WC2H 9QJ",
+    "addr:city": "London",
+    "opening_hours": "We-Sa 08:00-17:00; Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "way/554703202",
+   "lat": 51.501967,
+   "lon": -0.140716,
+   "kind": "tourism/artwork",
+   "name": "Art and Science",
+   "tags": {
+    "name": "Art and Science",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/273720743",
+   "lat": 51.513264,
+   "lon": -0.135877,
+   "kind": "amenity/studio",
+   "name": "art4noise",
+   "tags": {
+    "name": "art4noise",
+    "amenity": "studio",
+    "addr:street": "Ingestre Place",
+    "addr:housenumber": "16",
+    "addr:postcode": "W1F 0JJ",
+    "addr:city": "London",
+    "website": "http://art4noise.com/"
+   }
+  },
+  {
+   "id": "node/4920417338",
+   "lat": 51.505813,
+   "lon": -0.13781,
+   "kind": "shop/tailor",
+   "name": "Arta Bespoke Tailoring",
+   "tags": {
+    "name": "Arta Bespoke Tailoring",
+    "shop": "tailor",
+    "addr:street": "Crown Passage",
+    "addr:housenumber": "20",
+    "addr:postcode": "SW1Y 6PP",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 10:00-17:00",
+    "phone": "+44 20 7839 5511",
+    "website": "https://artatailoring.co.uk/"
+   }
+  },
+  {
+   "id": "node/1616149785",
+   "lat": 51.514068,
+   "lon": -0.124426,
+   "kind": "shop/art",
+   "name": "Artbox",
+   "tags": {
+    "name": "Artbox",
+    "shop": "art",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "way/424643458",
+   "lat": 51.517574,
+   "lon": -0.129163,
+   "kind": "shop/lighting",
+   "name": "Artemide",
+   "tags": {
+    "name": "Artemide",
+    "shop": "lighting",
+    "addr:street": "Great Russell Street",
+    "addr:housenumber": "106",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/461281900",
+   "lat": 51.513076,
+   "lon": -0.114405,
+   "kind": "tourism/artwork",
+   "name": "Arthur Harris",
+   "tags": {
+    "name": "Arthur Harris",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/289953454",
+   "lat": 51.508554,
+   "lon": -0.141951,
+   "kind": "shop/optician",
+   "name": "Arthur Morrice",
+   "tags": {
+    "name": "Arthur Morrice",
+    "shop": "optician",
+    "addr:street": "Stafford Street",
+    "addr:housenumber": "5b",
+    "addr:city": "London",
+    "website": "https://arthur-morrice.com/"
+   }
+  },
+  {
+   "id": "node/6307073869",
+   "lat": 51.509484,
+   "lon": -0.119667,
+   "kind": "tourism/artwork",
+   "name": "Arthur Sullivan",
+   "tags": {
+    "name": "Arthur Sullivan",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/175158246",
+   "lat": 51.512099,
+   "lon": -0.12755,
+   "kind": "amenity/theatre",
+   "name": "Arts Theatre",
+   "tags": {
+    "name": "Arts Theatre",
+    "amenity": "theatre",
+    "addr:street": "Great Newport Street",
+    "addr:housenumber": "6-7",
+    "addr:postcode": "WC2H 7JB",
+    "addr:city": "London",
+    "phone": "+44 20 7836 8463",
+    "website": "https://artstheatrewestend.co.uk"
+   }
+  },
+  {
+   "id": "node/6876122587",
+   "lat": 51.51169,
+   "lon": -0.11381,
+   "kind": "amenity/bicycle_rental",
+   "name": "Arundel Street",
+   "tags": {
+    "name": "Arundel Street",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/2833602401",
+   "lat": 51.510361,
+   "lon": -0.128547,
+   "kind": "amenity/restaurant",
+   "name": "Arya Bhavan",
+   "tags": {
+    "name": "Arya Bhavan",
+    "amenity": "restaurant",
+    "addr:street": "Charing Cross Road",
+    "addr:housenumber": "17",
+    "addr:city": "London",
+    "phone": "+44 20 7839 8797"
+   }
+  },
+  {
+   "id": "node/13547039540",
+   "lat": 51.511147,
+   "lon": -0.131185,
+   "kind": "amenity/bar",
+   "name": "Asador Bar & Grill",
+   "tags": {
+    "name": "Asador Bar & Grill",
+    "amenity": "bar",
+    "addr:street": "Leicester Street",
+    "addr:housenumber": "1-2",
+    "addr:postcode": "WC2H 7BL",
+    "addr:city": "London",
+    "website": "https://asadorbargrill.co.uk/"
+   }
+  },
+  {
+   "id": "node/2622714733",
+   "lat": 51.498348,
+   "lon": -0.129718,
+   "kind": "amenity/school",
+   "name": "Ashburnham House",
+   "tags": {
+    "name": "Ashburnham House",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/12345842893",
+   "lat": 51.508873,
+   "lon": -0.133648,
+   "kind": "shop/fashion_accessories",
+   "name": "Aspinal of London",
+   "tags": {
+    "name": "Aspinal of London",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/3706217483",
+   "lat": 51.512031,
+   "lon": -0.123267,
+   "kind": "shop/fashion_accessories",
+   "name": "Aspinal of London",
+   "tags": {
+    "name": "Aspinal of London",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "way/349937262",
+   "lat": 51.512848,
+   "lon": -0.131319,
+   "kind": "amenity/restaurant",
+   "name": "Assa",
+   "tags": {
+    "name": "Assa",
+    "amenity": "restaurant",
+    "addr:street": "Romilly Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "W1D 5AQ",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5158244641",
+   "lat": 51.500934,
+   "lon": -0.130836,
+   "kind": "office/ngo",
+   "name": "Association of Conservative Clubs",
+   "tags": {
+    "name": "Association of Conservative Clubs",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "way/140517891",
+   "lat": 51.507543,
+   "lon": -0.125564,
+   "kind": "office/union",
+   "name": "Association of Teachers and Lecturers",
+   "tags": {
+    "name": "Association of Teachers and Lecturers",
+    "office": "union"
+   }
+  },
+  {
+   "id": "way/140469338",
+   "lat": 51.506676,
+   "lon": -0.1277,
+   "kind": "office/association",
+   "name": "Association of the British Pharmaceutical Industry",
+   "tags": {
+    "name": "Association of the British Pharmaceutical Industry",
+    "office": "association",
+    "addr:street": "Whitehall",
+    "addr:housenumber": "12",
+    "addr:postcode": "SW1A 2DY",
+    "addr:city": "London",
+    "website": "https://www.abpi.org.uk/"
+   }
+  },
+  {
+   "id": "node/4888988643",
+   "lat": 51.508933,
+   "lon": -0.133692,
+   "kind": "shop/clothes",
+   "name": "ASSOS",
+   "tags": {
+    "name": "ASSOS",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13356003012",
+   "lat": 51.514261,
+   "lon": -0.126795,
+   "kind": "shop/jewelry",
+   "name": "Astley Clarke",
+   "tags": {
+    "name": "Astley Clarke",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/5714712978",
+   "lat": 51.508083,
+   "lon": -0.141679,
+   "kind": "shop/gift",
+   "name": "Aston Martin",
+   "tags": {
+    "name": "Aston Martin",
+    "shop": "gift",
+    "addr:street": "Dover Street",
+    "addr:housenumber": "9",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su 11:00-17:00",
+    "website": "http://www.astonmartinartofliving.com/aston-dover-street/"
+   }
+  },
+  {
+   "id": "way/476776062",
+   "lat": 51.514758,
+   "lon": -0.136622,
+   "kind": "tourism/hostel",
+   "name": "Astor Oxford Street",
+   "tags": {
+    "name": "Astor Oxford Street",
+    "tourism": "hostel",
+    "addr:street": "Noel Street",
+    "addr:housenumber": "14",
+    "addr:postcode": "W1F 8GJ",
+    "addr:city": "London",
+    "contact:website": "https://www.astorhostels.com/hostels/oxford-street"
+   }
+  },
+  {
+   "id": "node/14178896076",
+   "lat": 51.513409,
+   "lon": -0.139863,
+   "kind": "shop/jewelry",
+   "name": "Astrid & Miyu",
+   "tags": {
+    "name": "Astrid & Miyu",
+    "shop": "jewelry",
+    "addr:street": "Fouberts Place",
+    "addr:housenumber": "10",
+    "addr:postcode": "W1F 7PF",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5179995127",
+   "lat": 51.514179,
+   "lon": -0.125579,
+   "kind": "shop/jewelry",
+   "name": "Astrid & Miyu",
+   "tags": {
+    "name": "Astrid & Miyu",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/4680953869",
+   "lat": 51.50988,
+   "lon": -0.129398,
+   "kind": "amenity/bar",
+   "name": "At The Hampshire",
+   "tags": {
+    "name": "At The Hampshire",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13546608819",
+   "lat": 51.511532,
+   "lon": -0.121772,
+   "kind": "shop/art",
+   "name": "Atef's Art Gallery",
+   "tags": {
+    "name": "Atef's Art Gallery",
+    "shop": "art",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5678179846",
+   "lat": 51.509547,
+   "lon": -0.140696,
+   "kind": "shop/perfumery",
+   "name": "Atkinsons",
+   "tags": {
+    "name": "Atkinsons",
+    "shop": "perfumery",
+    "addr:street": "Burlington Arcade",
+    "addr:housenumber": "40-41",
+    "addr:city": "London",
+    "website": "https://www.atkinsons1799.com/"
+   }
+  },
+  {
+   "id": "node/10649411805",
+   "lat": 51.507498,
+   "lon": -0.114268,
+   "kind": "amenity/cafe",
+   "name": "Atrium Café",
+   "tags": {
+    "name": "Atrium Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13983133437",
+   "lat": 51.510402,
+   "lon": -0.121037,
+   "kind": "shop/collector",
+   "name": "ATS Bullion",
+   "tags": {
+    "name": "ATS Bullion",
+    "shop": "collector",
+    "addr:street": "Savoy Court",
+    "addr:housenumber": "2",
+    "addr:postcode": "WC2R 0EZ",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:30-17:00",
+    "phone": "+44 207 240 40 41",
+    "website": "http://www.atsbullion.com"
+   }
+  },
+  {
+   "id": "node/266481949",
+   "lat": 51.510911,
+   "lon": -0.139315,
+   "kind": "amenity/restaurant",
+   "name": "Aubaine",
+   "tags": {
+    "name": "Aubaine",
+    "amenity": "restaurant",
+    "addr:street": "Heddon Street",
+    "addr:housenumber": "4",
+    "addr:postcode": "W1B 4BS",
+    "addr:city": "London",
+    "website": "https://aubaine.co.uk/locations/heddon-street/"
+   }
+  },
+  {
+   "id": "way/289948516",
+   "lat": 51.509016,
+   "lon": -0.143054,
+   "kind": "amenity/restaurant",
+   "name": "Aubaine",
+   "tags": {
+    "name": "Aubaine",
+    "amenity": "restaurant",
+    "addr:street": "Dover Street",
+    "addr:housenumber": "31",
+    "addr:city": "London",
+    "website": "https://www.aubaine.co.uk/location/mayfair/"
+   }
+  },
+  {
+   "id": "node/14178896089",
+   "lat": 51.513495,
+   "lon": -0.138725,
+   "kind": "shop/clothes",
+   "name": "Aubin",
+   "tags": {
+    "name": "Aubin",
+    "shop": "clothes",
+    "addr:street": "Newburgh Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "W1F 7RX",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-18:00",
+    "phone": "+44 20 7287 9344",
+    "website": "https://aubinandwills.com/pages/store-stockists"
+   }
+  },
+  {
+   "id": "way/986920653",
+   "lat": 51.512651,
+   "lon": -0.120753,
+   "kind": "amenity/restaurant",
+   "name": "Augustus Harris",
+   "tags": {
+    "name": "Augustus Harris",
+    "amenity": "restaurant",
+    "addr:postcode": "WC2B 5JT",
+    "addr:city": "London",
+    "website": "https://www.augustusharris.com/"
+   }
+  },
+  {
+   "id": "node/9994911783",
+   "lat": 51.501767,
+   "lon": -0.115422,
+   "kind": "amenity/events_venue",
+   "name": "Aures",
+   "tags": {
+    "name": "Aures",
+    "amenity": "events_venue",
+    "addr:street": "Leake Street",
+    "addr:housenumber": "18",
+    "addr:city": "London",
+    "website": "https://www.aures-london.com/"
+   }
+  },
+  {
+   "id": "relation/5987602",
+   "lat": 51.51287,
+   "lon": -0.115602,
+   "kind": "office/diplomatic",
+   "name": "Australian High Commission",
+   "tags": {
+    "name": "Australian High Commission",
+    "office": "diplomatic",
+    "addr:street": "Strand",
+    "addr:postcode": "WC2B 4LA",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su,PH off",
+    "contact:phone": "+44 20 7379 4334",
+    "contact:website": "https://uk.embassy.gov.au/"
+   }
+  },
+  {
+   "id": "node/13808172547",
+   "lat": 51.512762,
+   "lon": -0.136878,
+   "kind": "shop/shoes",
+   "name": "Autry",
+   "tags": {
+    "name": "Autry",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11163348205",
+   "lat": 51.510894,
+   "lon": -0.123878,
+   "kind": "amenity/restaurant",
+   "name": "Ave Mario",
+   "tags": {
+    "name": "Ave Mario",
+    "amenity": "restaurant",
+    "addr:street": "Henrietta Street",
+    "addr:housenumber": "15",
+    "addr:postcode": "WC2E 8QG",
+    "addr:city": "London",
+    "opening_hours": "Mo-We 12:00-15:45, 16:45-22:30; Th-Fr 12:00-15:45, 16:45-22:45; Sa 11:00-15:30, 17:00-22:45; Su 11:00-15:30, 17:00-22:30",
+    "phone": "+44 20 4578 4370",
+    "website": "https://www.bigmammagroup.com/en/trattorias/ave-mario"
+   }
+  },
+  {
+   "id": "way/244895530",
+   "lat": 51.510707,
+   "lon": -0.123612,
+   "kind": "amenity/restaurant",
+   "name": "Ave Mario",
+   "tags": {
+    "name": "Ave Mario",
+    "amenity": "restaurant",
+    "addr:street": "Maiden Lane",
+    "addr:housenumber": "29-30",
+    "addr:postcode": "WC2E 7JS",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13809152825",
+   "lat": 51.514716,
+   "lon": -0.126758,
+   "kind": "shop/beauty",
+   "name": "Aventus Grooming",
+   "tags": {
+    "name": "Aventus Grooming",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/506308893",
+   "lat": 51.505765,
+   "lon": -0.138296,
+   "kind": "amenity/restaurant",
+   "name": "Avenue",
+   "tags": {
+    "name": "Avenue",
+    "amenity": "restaurant",
+    "addr:street": "St James",
+    "addr:housenumber": "7-9",
+    "addr:postcode": "SW1A 1EE",
+    "addr:city": "London",
+    "phone": "+44 20 7321 2111",
+    "website": "https://www.avenue-restaurant.co.uk/"
+   }
+  },
+  {
+   "id": "node/13577345308",
+   "lat": 51.512817,
+   "lon": -0.136642,
+   "kind": "shop/perfumery",
+   "name": "Avestan",
+   "tags": {
+    "name": "Avestan",
+    "shop": "perfumery",
+    "addr:street": "Beak Street",
+    "addr:housenumber": "73",
+    "addr:city": "London",
+    "website": "https://www.avestan.com/"
+   }
+  },
+  {
+   "id": "node/5943495285",
+   "lat": 51.51101,
+   "lon": -0.124395,
+   "kind": "amenity/restaurant",
+   "name": "Avobar",
+   "tags": {
+    "name": "Avobar",
+    "amenity": "restaurant",
+    "addr:street": "Henrietta Street",
+    "addr:housenumber": "23-24",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 08:00-20:00; Fr 08:00-22:00; Sa-Su 09:00-22:00",
+    "website": "https://www.avobar.co.uk/"
+   }
+  },
+  {
+   "id": "way/349922646",
+   "lat": 51.513761,
+   "lon": -0.127812,
+   "kind": "shop/bag",
+   "name": "Away",
+   "tags": {
+    "name": "Away",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/13808620780",
+   "lat": 51.512578,
+   "lon": -0.134127,
+   "kind": "shop/clothes",
+   "name": "Axe On Wax",
+   "tags": {
+    "name": "Axe On Wax",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5161246371",
+   "lat": 51.513556,
+   "lon": -0.13556,
+   "kind": "shop/shoes",
+   "name": "Axel Arigato",
+   "tags": {
+    "name": "Axel Arigato",
+    "shop": "shoes",
+    "addr:street": "Broadwick Street",
+    "addr:housenumber": "19-21",
+    "addr:city": "London",
+    "opening_hours": "Mo-We 11:00-19:00; Th-Sa 11:00-20:00; Su 12:00-18:00",
+    "website": "https://axelarigato.com/usd/stores/london"
+   }
+  },
+  {
+   "id": "way/349922641",
+   "lat": 51.513837,
+   "lon": -0.127354,
+   "kind": "shop/clothes",
+   "name": "Axel Arigato",
+   "tags": {
+    "name": "Axel Arigato",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5502653605",
+   "lat": 51.511331,
+   "lon": -0.136055,
+   "kind": "shop/hardware",
+   "name": "AZ Electrical",
+   "tags": {
+    "name": "AZ Electrical",
+    "shop": "hardware",
+    "addr:street": "Brewer Street",
+    "addr:housenumber": "60",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/5678808010",
+   "lat": 51.509316,
+   "lon": -0.140554,
+   "kind": "shop/jewelry",
+   "name": "Azza Fahmy",
+   "tags": {
+    "name": "Azza Fahmy",
+    "shop": "jewelry",
+    "addr:street": "Burlington Arcade",
+    "addr:housenumber": "27",
+    "addr:city": "London",
+    "phone": "+44 20 7499 2406",
+    "website": "https://azzafahmy.com/"
+   }
+  },
+  {
+   "id": "node/588513517",
+   "lat": 51.504393,
+   "lon": -0.114644,
+   "kind": "amenity/restaurant",
+   "name": "Azzurro",
+   "tags": {
+    "name": "Azzurro",
+    "amenity": "restaurant",
+    "addr:street": "Sutton Walk",
+    "addr:postcode": "SE1 7ND",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/72140268",
+   "lat": 51.510078,
+   "lon": -0.12192,
+   "kind": "amenity/fast_food",
+   "name": "B Bagel",
+   "tags": {
+    "name": "B Bagel",
+    "amenity": "fast_food",
+    "addr:street": "Strand",
+    "addr:housenumber": "81",
+    "addr:postcode": "WC2R 0DE",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/477053970",
+   "lat": 51.514912,
+   "lon": -0.136186,
+   "kind": "shop/hairdresser",
+   "name": "B:Zar",
+   "tags": {
+    "name": "B:Zar",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "way/157757575",
+   "lat": 51.517066,
+   "lon": -0.126778,
+   "kind": "amenity/restaurant",
+   "name": "B. Bagel",
+   "tags": {
+    "name": "B. Bagel",
+    "amenity": "restaurant",
+    "addr:street": "New Oxford Street",
+    "addr:housenumber": "52-56",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/13873463509",
+   "lat": 51.511496,
+   "lon": -0.125063,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/401529129",
+   "lat": 51.512668,
+   "lon": -0.128573,
+   "kind": "amenity/bar",
+   "name": "Baaria",
+   "tags": {
+    "name": "Baaria",
+    "amenity": "bar",
+    "addr:street": "Charing Cross Road",
+    "addr:housenumber": "76-78",
+    "addr:postcode": "WC2H 0BN",
+    "addr:city": "London",
+    "opening_hours": "08:00-22:30",
+    "contact:website": "https://www.baaria.co.uk/"
+   }
+  },
+  {
+   "id": "node/372519414",
+   "lat": 51.512368,
+   "lon": -0.130358,
+   "kind": "amenity/restaurant",
+   "name": "Bab & Suul",
+   "tags": {
+    "name": "Bab & Suul",
+    "amenity": "restaurant",
+    "addr:street": "Gerrard Place",
+    "addr:housenumber": "1",
+    "addr:postcode": "W1D 5PA",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/9851284848",
+   "lat": 51.514949,
+   "lon": -0.125516,
+   "kind": "amenity/restaurant",
+   "name": "Bab Mansour",
+   "tags": {
+    "name": "Bab Mansour",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13546608835",
+   "lat": 51.511646,
+   "lon": -0.122126,
+   "kind": "shop/art",
+   "name": "Back To The Wall",
+   "tags": {
+    "name": "Back To The Wall",
+    "shop": "art",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/485638353",
+   "lat": 51.513219,
+   "lon": -0.125725,
+   "kind": "amenity/ice_cream",
+   "name": "Badiani",
+   "tags": {
+    "name": "Badiani",
+    "amenity": "ice_cream",
+    "addr:street": "Mercer Walk",
+    "addr:housenumber": "2",
+    "addr:postcode": "WC2H 9FA",
+    "addr:city": "London",
+    "opening_hours": "Mo-Th 13:00-21:00; Fr 12:00-22:00; Sa 11:00-22:00; Su 11:00-20:00",
+    "website": "https://www.badiani1932.com/"
+   }
+  },
+  {
+   "id": "node/4555959408",
+   "lat": 51.515021,
+   "lon": -0.134588,
+   "kind": "office/it",
+   "name": "Badoo HQ",
+   "tags": {
+    "name": "Badoo HQ",
+    "office": "it",
+    "addr:street": "Sheraton Street",
+    "addr:housenumber": "2",
+    "addr:postcode": "W1F 8BH",
+    "addr:city": "London",
+    "opening_hours": "00:00-24:00"
+   }
+  },
+  {
+   "id": "node/13546608827",
+   "lat": 51.511483,
+   "lon": -0.122267,
+   "kind": "shop/bag",
+   "name": "Bag Luggages Brollies",
+   "tags": {
+    "name": "Bag Luggages Brollies",
+    "shop": "bag",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/428337479",
+   "lat": 51.503205,
+   "lon": -0.111916,
+   "kind": "amenity/fast_food",
+   "name": "Bagel Factory",
+   "tags": {
+    "name": "Bagel Factory",
+    "amenity": "fast_food",
+    "addr:postcode": "SE1 7LY",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/98535858",
+   "lat": 51.514581,
+   "lon": -0.122208,
+   "kind": "amenity/fast_food",
+   "name": "Bagel Factory",
+   "tags": {
+    "name": "Bagel Factory",
+    "amenity": "fast_food",
+    "addr:street": "Long Acre",
+    "addr:housenumber": "78",
+    "addr:postcode": "WC2E 9NG",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/587773383",
+   "lat": 51.502308,
+   "lon": -0.117693,
+   "kind": "amenity/fast_food",
+   "name": "Bagel Street",
+   "tags": {
+    "name": "Bagel Street",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/565171601",
+   "lat": 51.511932,
+   "lon": -0.126191,
+   "kind": "amenity/cafe",
+   "name": "Bageriet",
+   "tags": {
+    "name": "Bageriet",
+    "amenity": "cafe",
+    "addr:street": "Rose Street",
+    "addr:housenumber": "24",
+    "addr:postcode": "WC2E 9EA",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-19:00",
+    "phone": "+44 20 7240 0000",
+    "website": "https://www.bageriet.co.uk/"
+   }
+  },
+  {
+   "id": "node/9644366455",
+   "lat": 51.514799,
+   "lon": -0.123529,
+   "kind": "office/company",
+   "name": "Bahit & Bahit Ltd",
+   "tags": {
+    "name": "Bahit & Bahit Ltd",
+    "office": "company",
+    "addr:street": "Shelton Street",
+    "addr:housenumber": "71-75",
+    "addr:postcode": "WC2H 9JQ",
+    "addr:city": "London",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+44 20 8089 1082",
+    "website": "https://www.elidabahit.co.uk/"
+   }
+  },
+  {
+   "id": "way/670350864",
+   "lat": 51.511165,
+   "lon": -0.123857,
+   "kind": "shop/optician",
+   "name": "Bailey Nelson",
+   "tags": {
+    "name": "Bailey Nelson",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/4500046027",
+   "lat": 51.509092,
+   "lon": -0.123826,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "Strand",
+    "addr:housenumber": "50",
+    "addr:postcode": "WC2N 5RW",
+    "addr:city": "London",
+    "phone": "+44 20 7969 6000",
+    "website": "https://www.bain.uk/"
+   }
+  },
+  {
+   "id": "node/4702441793",
+   "lat": 51.510767,
+   "lon": -0.131828,
+   "kind": "shop/bakery",
+   "name": "Bake",
+   "tags": {
+    "name": "Bake",
+    "shop": "bakery",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "9",
+    "addr:postcode": "W1D 6PF",
+    "addr:city": "London",
+    "opening_hours": "Mo-Sa 12:00-22:00; Su 12:00-21:00"
+   }
+  },
+  {
+   "id": "way/339627254",
+   "lat": 51.508568,
+   "lon": -0.144229,
+   "kind": "amenity/restaurant",
+   "name": "Baku Bistro",
+   "tags": {
+    "name": "Baku Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Lansdowne Row",
+    "addr:housenumber": "22-24",
+    "addr:city": "London",
+    "website": "http://www.bakubistro.co.uk"
+   }
+  },
+  {
+   "id": "node/14063344658",
+   "lat": 51.517919,
+   "lon": -0.125359,
+   "kind": "shop/massage",
+   "name": "Balance Massage & Wellness (Tottenham Court Road)",
+   "tags": {
+    "name": "Balance Massage & Wellness (Tottenham Court Road)",
+    "shop": "massage",
+    "addr:street": "Museum Street",
+    "addr:housenumber": "40-41",
+    "addr:postcode": "WC1A 1LT",
+    "addr:city": "London",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+447949733177"
+   }
+  },
+  {
+   "id": "node/5460436160",
+   "lat": 51.512773,
+   "lon": -0.132569,
+   "kind": "amenity/restaurant",
+   "name": "Balans Soho Society",
+   "tags": {
+    "name": "Balans Soho Society",
+    "amenity": "restaurant",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "60-62",
+    "addr:city": "London",
+    "opening_hours": "Fr-Sa 09:00-06:00; We-Th 09:00-05:00; Mo-Tu 09:00-23:00; Su 09:00-01:00",
+    "website": "https://www.balans.co.uk"
+   }
+  },
+  {
+   "id": "node/13571511903",
+   "lat": 51.513323,
+   "lon": -0.131167,
+   "kind": "amenity/cafe",
+   "name": "Balans Soho Society Cafe",
+   "tags": {
+    "name": "Balans Soho Society Cafe",
+    "amenity": "cafe",
+    "addr:street": "Old Compton Street",
+    "addr:housenumber": "34",
+    "addr:postcode": "W1D 4UG",
+    "addr:city": "London",
+    "opening_hours": "08:00-23:00",
+    "phone": "+44 20 7439 3309",
+    "website": "https://www.balans.co.uk/"
+   }
+  },
+  {
+   "id": "node/14229502501",
+   "lat": 51.511356,
+   "lon": -0.143262,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "addr:street": "New Bond Street",
+    "addr:housenumber": "24-25",
+    "addr:postcode": "W1S 2PS",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/6016243285",
+   "lat": 51.513726,
+   "lon": -0.128243,
+   "kind": "amenity/restaurant",
+   "name": "Bali Bali",
+   "tags": {
+    "name": "Bali Bali",
+    "amenity": "restaurant",
+    "addr:street": "Shaftesbury Avenue",
+    "addr:housenumber": "150",
+    "addr:postcode": "WC2H 8HL",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/986888108",
+   "lat": 51.512614,
+   "lon": -0.12433,
+   "kind": "shop/shoes",
+   "name": "Balibaris",
+   "tags": {
+    "name": "Balibaris",
+    "shop": "shoes",
+    "addr:street": "Floral Street",
+    "addr:housenumber": "39",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "way/257262442",
+   "lat": 51.512377,
+   "lon": -0.121235,
+   "kind": "amenity/restaurant",
+   "name": "Balthazar London",
+   "tags": {
+    "name": "Balthazar London",
+    "amenity": "restaurant",
+    "addr:street": "Russell Street",
+    "addr:housenumber": "4-6",
+    "addr:postcode": "WC2B 5HZ",
+    "addr:city": "London",
+    "phone": "+44 20 3301 1155",
+    "website": "https://balthazarlondon.com/"
+   }
+  },
+  {
+   "id": "node/3753629930",
+   "lat": 51.513073,
+   "lon": -0.133848,
+   "kind": "amenity/restaurant",
+   "name": "Banana Tree",
+   "tags": {
+    "name": "Banana Tree",
+    "amenity": "restaurant",
+    "addr:street": "Wardour Street",
+    "addr:housenumber": "103-109",
+    "addr:postcode": "W1F 0UG",
+    "addr:city": "London",
+    "opening_hours": "Mo 12:00-22:30; Tu-Th 12:00-23:00; Fr-Sa 12:00-00:30; Su 12:00-22:30",
+    "phone": "+44 20 7437 1351",
+    "website": "https://bananatree.co.uk/restaurants/soho/"
+   }
+  },
+  {
+   "id": "way/196657743",
+   "lat": 51.512393,
+   "lon": -0.120629,
+   "kind": "amenity/restaurant",
+   "name": "Banana Tree",
+   "tags": {
+    "name": "Banana Tree",
+    "amenity": "restaurant",
+    "addr:street": "Wellington Street",
+    "addr:housenumber": "34",
+    "addr:postcode": "WC2E 7BD",
+    "addr:city": "London",
+    "opening_hours": "Mo-We 12:00-22:00; Th 12:00-22:30; Fr-Sa 12:00-23:00; Su 12:00-22:00",
+    "website": "https://bananatree.co.uk/restaurants/covent-garden/"
+   }
+  },
+  {
+   "id": "node/9268802817",
+   "lat": 51.511331,
+   "lon": -0.136392,
+   "kind": "amenity/restaurant",
+   "name": "Bancone",
+   "tags": {
+    "name": "Bancone",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-15:00, 17:00-21:30",
+    "phone": "+44 20 3034 0820",
+    "website": "https://www.bancone.co.uk/"
+   }
+  },
+  {
+   "id": "node/9893789917",
+   "lat": 51.509547,
+   "lon": -0.126412,
+   "kind": "amenity/restaurant",
+   "name": "Bancone",
+   "tags": {
+    "name": "Bancone",
+    "amenity": "restaurant",
+    "addr:street": "William IV Street",
+    "addr:housenumber": "39",
+    "addr:postcode": "WC2N 4DD",
+    "addr:city": "London",
+    "website": "https://www.bancone.co.uk/"
+   }
+  },
+  {
+   "id": "way/196659509",
+   "lat": 51.512224,
+   "lon": -0.119916,
+   "kind": "office/company",
+   "name": "Band:",
+   "tags": {
+    "name": "Band:",
+    "office": "company",
+    "addr:street": "Tavistock Street",
+    "addr:postcode": "WC2E 7PB",
+    "addr:city": "London"
+   }
+  },
+  {
+   "id": "node/9962758031",
+   "lat": 51.501463,
+   "lon": -0.114951,
+   "kind": "amenity/restaurant",
+   "name": "Banh Bao Brothers",
+   "tags": {
+    "name": "Banh Bao Brothers",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/169368767",
+   "lat": 51.49863,
+   "lon": -0.137256,
+   "kind": "amenity/restaurant",
+   "name": "Bank Restaurant & Bar",
+   "tags": {
+    "name": "Bank Restaurant & Bar",
+    "amenity": "restaurant",
+    "addr:street": "Buckingham Gate",
+    "addr:housenumber": "45",
+    "addr:postcode": "SW1E 6BS",
+    "addr:city": "London",
+    "phone": "+44 20 7630 6644",
+    "website": "https://www.individualrestaurants.com/"
+   }
+  },
+  {
+   "id": "node/13782154769",
+   "lat": 51.506951,
+   "lon": -0.132299,
+   "kind": "tourism/artwork",
+   "name": "Banksy",
+   "tags": {
+    "name": "Banksy",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4689257793",
+   "lat": 51.510483,
+   "lon": -0.143737,
+   "kind": "tourism/artwork",
+   "name": "Banksy - Shop till you drop",
+   "tags": {
+    "name": "Banksy - Shop till you drop",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/150920360",
+   "lat": 51.506656,
+   "lon": -0.132267,
+   "kind": "amenity/parking",
+   "name": "Banksy Statue",
+   "tags": {
+    "name": "Banksy Statue",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2625944868",
+   "lat": 51.496708,
+   "lon": -0.125743,
+   "kind": "leisure/fitness_centre",
+   "name": "Bannatynes Gym",
+   "tags": {
+    "name": "Bannatynes Gym",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "way/140470549",
+   "lat": 51.504577,
+   "lon": -0.125916,
+   "kind": "tourism/attraction",
+   "name": "Banqueting House",
+   "tags": {
+    "name": "Banqueting House",
+    "tourism": "attraction",
+    "addr:postcode": "SW1A 2ER",
+    "addr:city": "London",
+    "opening_hours": "Tu-Th, Sa-Su 10:00-17:00; Mo 10:00-13:00; Fr 10:00-16:00",
+    "website": "https://www.hrp.org.uk/banqueting-house/#gs.4m8l6l"
+   }
+  }
+ ]
+}

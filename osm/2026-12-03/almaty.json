@@ -1,0 +1,3900 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "almaty",
+ "point": {
+  "lat": 43.24,
+  "lon": 76.915
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:25:31.975Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:24:16Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/51275861",
+   "lat": 43.237795,
+   "lon": 76.927145,
+   "kind": "tourism/hotel",
+   "name": "\"Астана\" Қонақ Үйі",
+   "tags": {
+    "name": "\"Астана\" Қонақ Үйі",
+    "tourism": "hotel",
+    "addr:street": "Байтұрсынұлы көшесі",
+    "addr:housenumber": "113",
+    "addr:postcode": "050013",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/715501513",
+   "lat": 43.245494,
+   "lon": 76.916136,
+   "kind": "shop/car_repair",
+   "name": "\"Борода и К\"",
+   "tags": {
+    "name": "\"Борода и К\"",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/51275804",
+   "lat": 43.239906,
+   "lon": 76.920881,
+   "kind": "leisure/sports_centre",
+   "name": "\"Достық\" Спорт Кешені",
+   "tags": {
+    "name": "\"Достық\" Спорт Кешені",
+    "leisure": "sports_centre",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "48А",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/11865630528",
+   "lat": 43.236375,
+   "lon": 76.918694,
+   "kind": "tourism/artwork",
+   "name": "\"Человек на лошади\"",
+   "tags": {
+    "name": "\"Человек на лошади\"",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/699544744",
+   "lat": 43.249404,
+   "lon": 76.918722,
+   "kind": "shop/electronics",
+   "name": "1000 мелочей",
+   "tags": {
+    "name": "1000 мелочей",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/1456927180",
+   "lat": 43.237402,
+   "lon": 76.901404,
+   "kind": "shop/computer",
+   "name": "101 Ноутбук",
+   "tags": {
+    "name": "101 Ноутбук",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/6687577703",
+   "lat": 43.236715,
+   "lon": 76.912912,
+   "kind": "shop/bookmaker",
+   "name": "1xBet",
+   "tags": {
+    "name": "1xBet",
+    "shop": "bookmaker",
+    "addr:street": "улица Жандосова",
+    "addr:housenumber": "2",
+    "addr:postcode": "50040",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1456288876",
+   "lat": 43.239515,
+   "lon": 76.919381,
+   "kind": "leisure/sports_centre",
+   "name": "28. Бампер Карс",
+   "tags": {
+    "name": "28. Бампер Карс",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/1456939705",
+   "lat": 43.239429,
+   "lon": 76.907985,
+   "kind": "amenity/pharmacy",
+   "name": "36,6",
+   "tags": {
+    "name": "36,6",
+    "amenity": "pharmacy",
+    "opening_hours": "24/7",
+    "website": "http://65/"
+   }
+  },
+  {
+   "id": "node/4566259092",
+   "lat": 43.236069,
+   "lon": 76.90868,
+   "kind": "shop/motorcycle",
+   "name": "Agent Orange KTM",
+   "tags": {
+    "name": "Agent Orange KTM",
+    "shop": "motorcycle",
+    "leisure": "fitness_centre",
+    "addr:street": "Қаныш Сәтбаев көшесі",
+    "addr:housenumber": "33/51",
+    "addr:postcode": "050000",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00; Su,PH off",
+    "phone": "+7 727 266 7512",
+    "website": "https://motoshop.kz/"
+   }
+  },
+  {
+   "id": "node/10956743260",
+   "lat": 43.237665,
+   "lon": 76.928453,
+   "kind": "shop/shoes",
+   "name": "Ait",
+   "tags": {
+    "name": "Ait",
+    "shop": "shoes",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 702 139 0551;+7 707 392 6213;+7 7272 92 02 35",
+    "contact:website": "https://aitshoes.kz/"
+   }
+  },
+  {
+   "id": "node/12304095413",
+   "lat": 43.238657,
+   "lon": 76.925898,
+   "kind": "office/yes",
+   "name": "Almaty Bike",
+   "tags": {
+    "name": "Almaty Bike",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/12529322162",
+   "lat": 43.249539,
+   "lon": 76.91862,
+   "kind": "amenity/bicycle_rental",
+   "name": "Almaty Bike",
+   "tags": {
+    "name": "Almaty Bike",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12795822333",
+   "lat": 43.239553,
+   "lon": 76.907378,
+   "kind": "amenity/bicycle_rental",
+   "name": "Almaty Bike",
+   "tags": {
+    "name": "Almaty Bike",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/14235311075",
+   "lat": 43.249318,
+   "lon": 76.912075,
+   "kind": "amenity/bicycle_rental",
+   "name": "Almaty Bike",
+   "tags": {
+    "name": "Almaty Bike",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/11518354665",
+   "lat": 43.242509,
+   "lon": 76.916644,
+   "kind": "amenity/bicycle_rental",
+   "name": "Almaty Bike 3003",
+   "tags": {
+    "name": "Almaty Bike 3003",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1319184259",
+   "lat": 43.233698,
+   "lon": 76.907611,
+   "kind": "tourism/hostel",
+   "name": "Almaty Central Hostel",
+   "tags": {
+    "name": "Almaty Central Hostel",
+    "tourism": "hostel",
+    "addr:street": "Жандосов көшесі",
+    "addr:housenumber": "4Г",
+    "addr:postcode": "050057",
+    "addr:city": "Алматы",
+    "phone": "+77479926567"
+   }
+  },
+  {
+   "id": "node/4141556914",
+   "lat": 43.237049,
+   "lon": 76.901433,
+   "kind": "shop/computer",
+   "name": "Alser computers",
+   "tags": {
+    "name": "Alser computers",
+    "shop": "computer",
+    "website": "https://www.alser.kz/"
+   }
+  },
+  {
+   "id": "node/715729308",
+   "lat": 43.245717,
+   "lon": 76.910617,
+   "kind": "office/yes",
+   "name": "Alser computers",
+   "tags": {
+    "name": "Alser computers",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/8595534228",
+   "lat": 43.240424,
+   "lon": 76.90508,
+   "kind": "shop/electronics",
+   "name": "Alser.kz",
+   "tags": {
+    "name": "Alser.kz",
+    "shop": "electronics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 707 000 3003;3003",
+    "contact:website": "https://alser.kz"
+   }
+  },
+  {
+   "id": "node/1512640197",
+   "lat": 43.233359,
+   "lon": 76.904316,
+   "kind": "shop/supermarket",
+   "name": "Alsi",
+   "tags": {
+    "name": "Alsi",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/12876233967",
+   "lat": 43.24162,
+   "lon": 76.915464,
+   "kind": "craft/electronics_repair",
+   "name": "Alsi сервис",
+   "tags": {
+    "name": "Alsi сервис",
+    "craft": "electronics_repair",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00; Su off"
+   }
+  },
+  {
+   "id": "node/13828455567",
+   "lat": 43.240187,
+   "lon": 76.90523,
+   "kind": "shop/mobile_phone",
+   "name": "Altel",
+   "tags": {
+    "name": "Altel",
+    "shop": "mobile_phone",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "109В",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+7 (700) 800-08-80;+7 (727) 259-87-77",
+    "website": "https://altel.kz"
+   }
+  },
+  {
+   "id": "node/12840422698",
+   "lat": 43.240422,
+   "lon": 76.906546,
+   "kind": "amenity/bank",
+   "name": "Altyn Bank",
+   "tags": {
+    "name": "Altyn Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13388839350",
+   "lat": 43.240751,
+   "lon": 76.904334,
+   "kind": "amenity/charging_station",
+   "name": "Alva",
+   "tags": {
+    "name": "Alva",
+    "amenity": "charging_station",
+    "addr:housenumber": "109"
+   }
+  },
+  {
+   "id": "node/4320511994",
+   "lat": 43.241987,
+   "lon": 76.907623,
+   "kind": "tourism/hostel",
+   "name": "Amigo Hostel",
+   "tags": {
+    "name": "Amigo Hostel",
+    "tourism": "hostel",
+    "website": "https://amigo-hostel.kz/"
+   }
+  },
+  {
+   "id": "node/4139221990",
+   "lat": 43.238953,
+   "lon": 76.914272,
+   "kind": "office/educational_institution",
+   "name": "ANGELSTREAM INTERNATIONAL EDUCATIONAL CENTER",
+   "tags": {
+    "name": "ANGELSTREAM INTERNATIONAL EDUCATIONAL CENTER",
+    "office": "educational_institution",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "52B",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-13:00",
+    "phone": "+7(727)2920330",
+    "website": "https://www.angelstream.com/"
+   }
+  },
+  {
+   "id": "node/13388943748",
+   "lat": 43.246591,
+   "lon": 76.908269,
+   "kind": "amenity/charging_station",
+   "name": "Arilan Energy",
+   "tags": {
+    "name": "Arilan Energy",
+    "amenity": "charging_station",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "way/354916243",
+   "lat": 43.236793,
+   "lon": 76.912978,
+   "kind": "amenity/cafe",
+   "name": "Assorti Arena",
+   "tags": {
+    "name": "Assorti Arena",
+    "amenity": "cafe",
+    "addr:street": "улица Жандосова",
+    "addr:housenumber": "2",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/10311472906",
+   "lat": 43.243183,
+   "lon": 76.918107,
+   "kind": "amenity/dentist",
+   "name": "Asteria",
+   "tags": {
+    "name": "Asteria",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Құрманғазы көшесі",
+    "addr:housenumber": "143"
+   }
+  },
+  {
+   "id": "node/11345962069",
+   "lat": 43.244796,
+   "lon": 76.902824,
+   "kind": "amenity/cafe",
+   "name": "Avatar",
+   "tags": {
+    "name": "Avatar",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 14:00-06:00",
+    "contact:phone": "+7 700 700 1390;+7 775 291 8841"
+   }
+  },
+  {
+   "id": "node/13959804101",
+   "lat": 43.245896,
+   "lon": 76.911841,
+   "kind": "shop/bakery",
+   "name": "Bal",
+   "tags": {
+    "name": "Bal",
+    "shop": "bakery",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "159"
+   }
+  },
+  {
+   "id": "node/10158998927",
+   "lat": 43.241096,
+   "lon": 76.908991,
+   "kind": "shop/beauty",
+   "name": "Balla Beauty Studio",
+   "tags": {
+    "name": "Balla Beauty Studio",
+    "shop": "beauty",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "109/6 apt 1",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "phone": "+77077761119",
+    "website": "https://ballamakeup.taplink.ws"
+   }
+  },
+  {
+   "id": "node/533366955",
+   "lat": 43.235129,
+   "lon": 76.907796,
+   "kind": "amenity/bank",
+   "name": "Bank CenterCredit",
+   "tags": {
+    "name": "Bank CenterCredit",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "505",
+    "contact:website": "https://www.bcc.kz"
+   }
+  },
+  {
+   "id": "way/51275839",
+   "lat": 43.239999,
+   "lon": 76.921525,
+   "kind": "amenity/bank",
+   "name": "Bank CenterCredit",
+   "tags": {
+    "name": "Bank CenterCredit",
+    "amenity": "bank",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "48",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/4328597490",
+   "lat": 43.231534,
+   "lon": 76.91947,
+   "kind": "office/company",
+   "name": "Bank of Astana JSC",
+   "tags": {
+    "name": "Bank of Astana JSC",
+    "office": "company",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+77272596060",
+    "website": "https://www.bankastana.kz/"
+   }
+  },
+  {
+   "id": "node/12165542134",
+   "lat": 43.249005,
+   "lon": 76.923051,
+   "kind": "amenity/bank",
+   "name": "Bank RBK",
+   "tags": {
+    "name": "Bank RBK",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 727 330 9030;+7 800 0801888;7222;7888",
+    "contact:website": "https://bankrbk.kz/"
+   }
+  },
+  {
+   "id": "node/4320138524",
+   "lat": 43.244655,
+   "lon": 76.917267,
+   "kind": "amenity/restaurant",
+   "name": "Basilic",
+   "tags": {
+    "name": "Basilic",
+    "amenity": "restaurant",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1041673996",
+   "lat": 43.240585,
+   "lon": 76.910164,
+   "kind": "office/estate_agent",
+   "name": "Bazis-A",
+   "tags": {
+    "name": "Bazis-A",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/11006740906",
+   "lat": 43.242873,
+   "lon": 76.916884,
+   "kind": "shop/hardware",
+   "name": "Belle Maison",
+   "tags": {
+    "name": "Belle Maison",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/13098301129",
+   "lat": 43.237004,
+   "lon": 76.914979,
+   "kind": "office/it",
+   "name": "BellSoft",
+   "tags": {
+    "name": "BellSoft",
+    "office": "it",
+    "addr:street": "Байзакова 280",
+    "addr:postcode": "050040",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://bell-sw.com/"
+   }
+  },
+  {
+   "id": "node/12033754212",
+   "lat": 43.231816,
+   "lon": 76.92247,
+   "kind": "shop/convenience",
+   "name": "Bereke",
+   "tags": {
+    "name": "Bereke",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10175560265",
+   "lat": 43.240854,
+   "lon": 76.928233,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/5377339021",
+   "lat": 43.24998,
+   "lon": 76.919432,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "contact:phone": "+7 727 250 3020;+7 727 297 2762;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/9433748355",
+   "lat": 43.232636,
+   "lon": 76.904513,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "contact:phone": "+7 727 250 3020;+7 727 251 3962;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/9433748356",
+   "lat": 43.240519,
+   "lon": 76.92848,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "contact:phone": "+7 727 250 3020;+7 727 266 3568;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/9433748364",
+   "lat": 43.245394,
+   "lon": 76.903777,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "contact:phone": "+7 727 250 3020;+7 727 381 4587;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/1456929302",
+   "lat": 43.23478,
+   "lon": 76.90489,
+   "kind": "amenity/pharmacy",
+   "name": "Biosfera",
+   "tags": {
+    "name": "Biosfera",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4367206993",
+   "lat": 43.240078,
+   "lon": 76.903549,
+   "kind": "amenity/nightclub",
+   "name": "Bomond",
+   "tags": {
+    "name": "Bomond",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/12851007219",
+   "lat": 43.241554,
+   "lon": 76.928853,
+   "kind": "shop/beauty",
+   "name": "Bonny",
+   "tags": {
+    "name": "Bonny",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/12252742605",
+   "lat": 43.243333,
+   "lon": 76.909023,
+   "kind": "shop/outpost",
+   "name": "Boxberry",
+   "tags": {
+    "name": "Boxberry",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "contact:phone": "+7 705 819 2519",
+    "contact:website": "https://boxberrypost.kz"
+   }
+  },
+  {
+   "id": "node/12252742617",
+   "lat": 43.243997,
+   "lon": 76.908446,
+   "kind": "shop/outpost",
+   "name": "Boxberry",
+   "tags": {
+    "name": "Boxberry",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 705 317 8410",
+    "contact:website": "https://boxberrypost.kz"
+   }
+  },
+  {
+   "id": "node/13844057932",
+   "lat": 43.239254,
+   "lon": 76.919057,
+   "kind": "amenity/ice_cream",
+   "name": "Bubae tea",
+   "tags": {
+    "name": "Bubae tea",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/12875535456",
+   "lat": 43.245241,
+   "lon": 76.927402,
+   "kind": "amenity/cafe",
+   "name": "Bubble gum",
+   "tags": {
+    "name": "Bubble gum",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10719274116",
+   "lat": 43.241258,
+   "lon": 76.925324,
+   "kind": "amenity/fast_food",
+   "name": "Burger na Abaya",
+   "tags": {
+    "name": "Burger na Abaya",
+    "amenity": "fast_food",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "89",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/13980451718",
+   "lat": 43.242789,
+   "lon": 76.908524,
+   "kind": "leisure/sports_centre",
+   "name": "Cave Boulder",
+   "tags": {
+    "name": "Cave Boulder",
+    "leisure": "sports_centre",
+    "addr:street": "Манас көшесі",
+    "addr:housenumber": "22Б",
+    "addr:city": "Алматы",
+    "website": "https://caveboulder.tilda.ws/"
+   }
+  },
+  {
+   "id": "node/11385693795",
+   "lat": 43.237915,
+   "lon": 76.904699,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 702 411 3439;+7 727 375 5444;+7 800 0701405",
+    "contact:website": "https://cdek.kz"
+   }
+  },
+  {
+   "id": "node/11385693830",
+   "lat": 43.234882,
+   "lon": 76.906818,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 747 053 0740;+7 800 0701405",
+    "contact:website": "https://cdek.kz"
+   }
+  },
+  {
+   "id": "node/11505939105",
+   "lat": 43.249372,
+   "lon": 76.918261,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 705 113 5503;+7 800 0701405",
+    "contact:website": "https://cdek.kz/"
+   }
+  },
+  {
+   "id": "node/8595533468",
+   "lat": 43.244441,
+   "lon": 76.924869,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-20:00",
+    "contact:phone": "+7 707 000 4242;+7 7272 44 05 15;+7 7272 44 05 50;+7 800 0701405",
+    "contact:website": "https://cdek.kz"
+   }
+  },
+  {
+   "id": "node/7357754185",
+   "lat": 43.245237,
+   "lon": 76.908814,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Point",
+   "tags": {
+    "name": "Chicken Point",
+    "amenity": "fast_food",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "180",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+    "phone": "+77077224517",
+    "website": "https://instagram.com/chickenpoint_kz"
+   }
+  },
+  {
+   "id": "node/3890243011",
+   "lat": 43.237625,
+   "lon": 76.915247,
+   "kind": "amenity/cinema",
+   "name": "Cinema Towers",
+   "tags": {
+    "name": "Cinema Towers",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/12717843736",
+   "lat": 43.246257,
+   "lon": 76.924652,
+   "kind": "shop/convenience",
+   "name": "City Market",
+   "tags": {
+    "name": "City Market",
+    "shop": "convenience",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "116",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4212044597",
+   "lat": 43.24525,
+   "lon": 76.92735,
+   "kind": "amenity/restaurant",
+   "name": "City mixx HOME",
+   "tags": {
+    "name": "City mixx HOME",
+    "amenity": "restaurant",
+    "phone": "+77273132212"
+   }
+  },
+  {
+   "id": "node/12871359758",
+   "lat": 43.243252,
+   "lon": 76.92301,
+   "kind": "amenity/cafe",
+   "name": "Coffee Boom",
+   "tags": {
+    "name": "Coffee Boom",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3507470421",
+   "lat": 43.233707,
+   "lon": 76.905023,
+   "kind": "amenity/cafe",
+   "name": "Coffee Time",
+   "tags": {
+    "name": "Coffee Time",
+    "amenity": "cafe",
+    "addr:street": "Әуезов көшесі",
+    "addr:housenumber": "106",
+    "addr:city": "Алматы",
+    "opening_hours": "09:00-00:00",
+    "phone": "(727) 275‒30‒88"
+   }
+  },
+  {
+   "id": "node/11160863356",
+   "lat": 43.247702,
+   "lon": 76.906739,
+   "kind": "shop/coffee",
+   "name": "CoffeTOP",
+   "tags": {
+    "name": "CoffeTOP",
+    "shop": "coffee"
+   }
+  },
+  {
+   "id": "node/5447510532",
+   "lat": 43.245721,
+   "lon": 76.910802,
+   "kind": "shop/computer",
+   "name": "Copyservice",
+   "tags": {
+    "name": "Copyservice",
+    "shop": "computer",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "163",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/12829531586",
+   "lat": 43.238565,
+   "lon": 76.914721,
+   "kind": "amenity/bar",
+   "name": "Craft",
+   "tags": {
+    "name": "Craft",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4348840189",
+   "lat": 43.242499,
+   "lon": 76.927486,
+   "kind": "amenity/fast_food",
+   "name": "Crazy Chicken",
+   "tags": {
+    "name": "Crazy Chicken",
+    "amenity": "fast_food",
+    "phone": "+77763565888"
+   }
+  },
+  {
+   "id": "node/13605016052",
+   "lat": 43.236695,
+   "lon": 76.915997,
+   "kind": "shop/convenience",
+   "name": "CU",
+   "tags": {
+    "name": "CU",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/14132877584",
+   "lat": 43.234403,
+   "lon": 76.90901,
+   "kind": "shop/convenience",
+   "name": "CU",
+   "tags": {
+    "name": "CU",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/10311472903",
+   "lat": 43.242977,
+   "lon": 76.918456,
+   "kind": "office/telecommunication",
+   "name": "D-Link",
+   "tags": {
+    "name": "D-Link",
+    "office": "telecommunication",
+    "addr:street": "Құрманғазы көшесі",
+    "addr:housenumber": "143"
+   }
+  },
+  {
+   "id": "node/12875550102",
+   "lat": 43.245248,
+   "lon": 76.927444,
+   "kind": "shop/convenience",
+   "name": "Dastarkhan Market",
+   "tags": {
+    "name": "Dastarkhan Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10967399808",
+   "lat": 43.240889,
+   "lon": 76.921665,
+   "kind": "amenity/cafe",
+   "name": "Degusto Coffee",
+   "tags": {
+    "name": "Degusto Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11936375683",
+   "lat": 43.237034,
+   "lon": 76.914932,
+   "kind": "amenity/post_depot",
+   "name": "DHL International Kazakhstan",
+   "tags": {
+    "name": "DHL International Kazakhstan",
+    "amenity": "post_depot"
+   }
+  },
+  {
+   "id": "node/12829721938",
+   "lat": 43.24088,
+   "lon": 76.929681,
+   "kind": "amenity/dentist",
+   "name": "Dobro Dent",
+   "tags": {
+    "name": "Dobro Dent",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "node/715501512",
+   "lat": 43.244858,
+   "lon": 76.916235,
+   "kind": "amenity/cafe",
+   "name": "Dolan",
+   "tags": {
+    "name": "Dolan",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13242768318",
+   "lat": 43.245043,
+   "lon": 76.92379,
+   "kind": "amenity/fast_food",
+   "name": "Doner Go",
+   "tags": {
+    "name": "Doner Go",
+    "amenity": "fast_food",
+    "addr:street": "Әди Шәріпов көшесі",
+    "addr:housenumber": "106/2",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/11014279948",
+   "lat": 43.241262,
+   "lon": 76.925228,
+   "kind": "amenity/fast_food",
+   "name": "Doner na Abaya",
+   "tags": {
+    "name": "Doner na Abaya",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12062557079",
+   "lat": 43.237469,
+   "lon": 76.928494,
+   "kind": "amenity/fast_food",
+   "name": "Doner na Satbaeva",
+   "tags": {
+    "name": "Doner na Satbaeva",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/51276020",
+   "lat": 43.24246,
+   "lon": 76.92509,
+   "kind": "tourism/hotel",
+   "name": "DoubleTree by Hilton Almaty",
+   "tags": {
+    "name": "DoubleTree by Hilton Almaty",
+    "tourism": "hotel",
+    "addr:street": "Dosmukhamedov Street 115",
+    "addr:housenumber": "115",
+    "addr:postcode": "050000",
+    "addr:city": "Almaty",
+    "phone": "+7-727-3204200",
+    "website": "https://www.hilton.com/en/hotels/aladtdi-doubletree-almaty/"
+   }
+  },
+  {
+   "id": "node/12035329744",
+   "lat": 43.236682,
+   "lon": 76.915542,
+   "kind": "amenity/cafe",
+   "name": "Drinkit",
+   "tags": {
+    "name": "Drinkit",
+    "amenity": "cafe",
+    "addr:street": "Байзақов",
+    "addr:housenumber": "280",
+    "opening_hours": "Mo-Su 07:30-21:00",
+    "website": "https://drinkit.ru"
+   }
+  },
+  {
+   "id": "node/14182417965",
+   "lat": 43.240906,
+   "lon": 76.929533,
+   "kind": "amenity/cafe",
+   "name": "Drinkit",
+   "tags": {
+    "name": "Drinkit",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10111543130",
+   "lat": 43.248594,
+   "lon": 76.911806,
+   "kind": "shop/e-cigarette",
+   "name": "EcoSmoke",
+   "tags": {
+    "name": "EcoSmoke",
+    "shop": "e-cigarette",
+    "addr:street": "Байзақов көшесі",
+    "addr:housenumber": "223"
+   }
+  },
+  {
+   "id": "node/13389011542",
+   "lat": 43.235079,
+   "lon": 76.925924,
+   "kind": "amenity/charging_station",
+   "name": "EDrive",
+   "tags": {
+    "name": "EDrive",
+    "amenity": "charging_station",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12877086230",
+   "lat": 43.24085,
+   "lon": 76.921346,
+   "kind": "shop/dairy",
+   "name": "Eksponenta",
+   "tags": {
+    "name": "Eksponenta",
+    "shop": "dairy"
+   }
+  },
+  {
+   "id": "node/5546099021",
+   "lat": 43.240828,
+   "lon": 76.903478,
+   "kind": "amenity/restaurant",
+   "name": "Eldoro",
+   "tags": {
+    "name": "Eldoro",
+    "amenity": "restaurant",
+    "opening_hours": "\"renovation, opening soon\""
+   }
+  },
+  {
+   "id": "node/10956758117",
+   "lat": 43.240476,
+   "lon": 76.902947,
+   "kind": "shop/pawnbroker",
+   "name": "Elite",
+   "tags": {
+    "name": "Elite",
+    "shop": "pawnbroker",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 701 445 5333",
+    "contact:website": "https://elitelombard.kz/"
+   }
+  },
+  {
+   "id": "node/10199813625",
+   "lat": 43.24564,
+   "lon": 76.909918,
+   "kind": "amenity/dentist",
+   "name": "Estet-Dent",
+   "tags": {
+    "name": "Estet-Dent",
+    "amenity": "dentist"
+   }
+  },
+  {
+   "id": "node/12876240497",
+   "lat": 43.24109,
+   "lon": 76.914945,
+   "kind": "shop/tailor",
+   "name": "eStudio",
+   "tags": {
+    "name": "eStudio",
+    "shop": "tailor"
+   }
+  },
+  {
+   "id": "node/10311472904",
+   "lat": 43.242972,
+   "lon": 76.918323,
+   "kind": "office/coworking",
+   "name": "EURASIA36.KZ",
+   "tags": {
+    "name": "EURASIA36.KZ",
+    "office": "coworking",
+    "website": "https://eurasia36.kz"
+   }
+  },
+  {
+   "id": "node/7887242183",
+   "lat": 43.239368,
+   "lon": 76.907763,
+   "kind": "amenity/pharmacy",
+   "name": "Europharma",
+   "tags": {
+    "name": "Europharma",
+    "amenity": "pharmacy",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 701 604 2154;3303",
+    "contact:website": "https://europharma.kz/"
+   }
+  },
+  {
+   "id": "node/11143450174",
+   "lat": 43.249599,
+   "lon": 76.921492,
+   "kind": "shop/erotic",
+   "name": "Extaz.kz",
+   "tags": {
+    "name": "Extaz.kz",
+    "shop": "erotic",
+    "opening_hours": "Mo-Su 10:00-02:00",
+    "contact:phone": "+7 705 575 8969",
+    "contact:website": "https://extaz.kz"
+   }
+  },
+  {
+   "id": "node/6830324985",
+   "lat": 43.246334,
+   "lon": 76.911917,
+   "kind": "tourism/guest_house",
+   "name": "Family Hostel",
+   "tags": {
+    "name": "Family Hostel",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "way/453769175",
+   "lat": 43.238985,
+   "lon": 76.919168,
+   "kind": "tourism/theme_park",
+   "name": "Fantasy World Almaty",
+   "tags": {
+    "name": "Fantasy World Almaty",
+    "tourism": "theme_park",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "50а/1",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/14168563501",
+   "lat": 43.235406,
+   "lon": 76.92761,
+   "kind": "amenity/restaurant",
+   "name": "Fettuccine",
+   "tags": {
+    "name": "Fettuccine",
+    "amenity": "restaurant",
+    "addr:street": "Бұқар жырау гүлзары",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/10083357777",
+   "lat": 43.239282,
+   "lon": 76.905742,
+   "kind": "shop/variety_store",
+   "name": "Fix Price",
+   "tags": {
+    "name": "Fix Price",
+    "shop": "variety_store",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "68",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12871415781",
+   "lat": 43.24362,
+   "lon": 76.922994,
+   "kind": "shop/variety_store",
+   "name": "FixPrice",
+   "tags": {
+    "name": "FixPrice",
+    "shop": "variety_store"
+   }
+  },
+  {
+   "id": "node/13540968209",
+   "lat": 43.243285,
+   "lon": 76.922861,
+   "kind": "shop/convenience",
+   "name": "FlaminGo",
+   "tags": {
+    "name": "FlaminGo",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12850997717",
+   "lat": 43.241534,
+   "lon": 76.929291,
+   "kind": "shop/florist",
+   "name": "Flower Fetish",
+   "tags": {
+    "name": "Flower Fetish",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/10311472907",
+   "lat": 43.243279,
+   "lon": 76.918092,
+   "kind": "office/company",
+   "name": "FoRise group",
+   "tags": {
+    "name": "FoRise group",
+    "office": "company",
+    "addr:street": "Құрманғазы көшесі",
+    "addr:housenumber": "143"
+   }
+  },
+  {
+   "id": "node/254584286",
+   "lat": 43.239267,
+   "lon": 76.905557,
+   "kind": "amenity/bank",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-19:00;Sa 10:00-14:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz/"
+   }
+  },
+  {
+   "id": "node/12094858501",
+   "lat": 43.237072,
+   "lon": 76.915455,
+   "kind": "office/company",
+   "name": "Free Vector Visa",
+   "tags": {
+    "name": "Free Vector Visa",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:30-18:00",
+    "website": "https://freevector.kz/"
+   }
+  },
+  {
+   "id": "node/10175531367",
+   "lat": 43.239052,
+   "lon": 76.903423,
+   "kind": "shop/mobile_phone",
+   "name": "Freedom Mobile",
+   "tags": {
+    "name": "Freedom Mobile",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 747 949 9108",
+    "contact:website": "https://Fmobile.kz"
+   }
+  },
+  {
+   "id": "node/12853509822",
+   "lat": 43.243958,
+   "lon": 76.916996,
+   "kind": "shop/convenience",
+   "name": "Fresh Market",
+   "tags": {
+    "name": "Fresh Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12062557083",
+   "lat": 43.237461,
+   "lon": 76.928558,
+   "kind": "shop/sports",
+   "name": "Game Over",
+   "tags": {
+    "name": "Game Over",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/12839249504",
+   "lat": 43.240455,
+   "lon": 76.922626,
+   "kind": "amenity/fast_food",
+   "name": "Gippo",
+   "tags": {
+    "name": "Gippo",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12853495547",
+   "lat": 43.244616,
+   "lon": 76.91814,
+   "kind": "amenity/fast_food",
+   "name": "Gippo",
+   "tags": {
+    "name": "Gippo",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13784026762",
+   "lat": 43.237182,
+   "lon": 76.903611,
+   "kind": "shop/copyshop",
+   "name": "Global-Print",
+   "tags": {
+    "name": "Global-Print",
+    "shop": "copyshop",
+    "addr:street": "улица Керима Мынбаева",
+    "addr:housenumber": "38",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "way/334783321",
+   "lat": 43.240311,
+   "lon": 76.905644,
+   "kind": "shop/mall",
+   "name": "Globus",
+   "tags": {
+    "name": "Globus",
+    "shop": "mall",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "109В",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/10883113206",
+   "lat": 43.244406,
+   "lon": 76.927265,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00",
+    "contact:phone": "+7 727 358 7926",
+    "contact:website": "https://halykbank.kz"
+   }
+  },
+  {
+   "id": "node/3871212212",
+   "lat": 43.240307,
+   "lon": 76.925444,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "10:00-19:00",
+    "website": "http://ru.kkb.kz/retail/"
+   }
+  },
+  {
+   "id": "node/12840407126",
+   "lat": 43.240601,
+   "lon": 76.911161,
+   "kind": "amenity/fast_food",
+   "name": "Hardee's",
+   "tags": {
+    "name": "Hardee's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12079825058",
+   "lat": 43.245848,
+   "lon": 76.926337,
+   "kind": "amenity/bank",
+   "name": "Home Credit Bank",
+   "tags": {
+    "name": "Home Credit Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-14:00",
+    "contact:phone": "+7 771 724 1240",
+    "contact:website": "https://home.kz"
+   }
+  },
+  {
+   "id": "node/12860651741",
+   "lat": 43.246556,
+   "lon": 76.903295,
+   "kind": "amenity/cafe",
+   "name": "Hot Point",
+   "tags": {
+    "name": "Hot Point",
+    "amenity": "cafe",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/778823183",
+   "lat": 43.236274,
+   "lon": 76.927236,
+   "kind": "amenity/fast_food",
+   "name": "I’m",
+   "tags": {
+    "name": "I’m",
+    "amenity": "fast_food",
+    "addr:street": "Бұқар жырау бульвары",
+    "addr:housenumber": "14/1",
+    "addr:postcode": "050013",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 07:00-24:00",
+    "contact:phone": "+7 727 331 6313;+7 727 332 4020",
+    "contact:website": "https://foodsolutions.kz/"
+   }
+  },
+  {
+   "id": "node/9468590613",
+   "lat": 43.234769,
+   "lon": 76.908976,
+   "kind": "craft/electronics_repair",
+   "name": "Imaster",
+   "tags": {
+    "name": "Imaster",
+    "craft": "electronics_repair",
+    "addr:street": "Манас көшесі",
+    "addr:housenumber": "55",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00",
+    "contact:phone": "+7 747 777 7235;+7 777 024 7175",
+    "contact:website": "http://imasterservice.kz/"
+   }
+  },
+  {
+   "id": "node/6517379128",
+   "lat": 43.247411,
+   "lon": 76.915035,
+   "kind": "amenity/hospital",
+   "name": "IMC Mukanova",
+   "tags": {
+    "name": "IMC Mukanova",
+    "amenity": "hospital",
+    "addr:street": "Mukanov St.",
+    "addr:housenumber": "235 A-1",
+    "opening_hours": "Mo-Fr 08:30-17:30",
+    "phone": "(727) 378-64-64",
+    "website": "https://imcalmaty.kz"
+   }
+  },
+  {
+   "id": "node/13575828579",
+   "lat": 43.239844,
+   "lon": 76.902397,
+   "kind": "amenity/language_school",
+   "name": "Impulse Education",
+   "tags": {
+    "name": "Impulse Education",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/6506015985",
+   "lat": 43.239904,
+   "lon": 76.901813,
+   "kind": "office/lawyer",
+   "name": "Independent Legal Partnership",
+   "tags": {
+    "name": "Independent Legal Partnership",
+    "office": "lawyer",
+    "addr:postcode": "050008",
+    "opening_hours": "Mo-Fr 09:00-13:00, 14:00-18:00",
+    "phone": "+77072772759",
+    "website": "https://ilp.kz/"
+   }
+  },
+  {
+   "id": "node/12211242555",
+   "lat": 43.235513,
+   "lon": 76.911523,
+   "kind": "amenity/doctors",
+   "name": "Invitro",
+   "tags": {
+    "name": "Invitro",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa 08:00-12:00",
+    "contact:phone": "+7 707 258 5888",
+    "contact:website": "https://invitro.kz"
+   }
+  },
+  {
+   "id": "node/5688480921",
+   "lat": 43.240376,
+   "lon": 76.907387,
+   "kind": "office/company",
+   "name": "Invitro",
+   "tags": {
+    "name": "Invitro",
+    "office": "company",
+    "website": "https://invitro.kz/"
+   }
+  },
+  {
+   "id": "node/9868223370",
+   "lat": 43.235152,
+   "lon": 76.90493,
+   "kind": "amenity/doctors",
+   "name": "Invitro",
+   "tags": {
+    "name": "Invitro",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa-Su 08:00-12:00",
+    "contact:phone": "+7 707 258 5888",
+    "contact:website": "https://invitro.kz/"
+   }
+  },
+  {
+   "id": "node/9868223374",
+   "lat": 43.241332,
+   "lon": 76.924805,
+   "kind": "amenity/doctors",
+   "name": "Invitro",
+   "tags": {
+    "name": "Invitro",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa 08:00-12:00",
+    "contact:phone": "+7 707 258 5888",
+    "contact:website": "https://invitro.kz/"
+   }
+  },
+  {
+   "id": "node/10060976519",
+   "lat": 43.249779,
+   "lon": 76.919818,
+   "kind": "amenity/doctors",
+   "name": "Invivo",
+   "tags": {
+    "name": "Invivo",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 727 339 0480;+7 778 769 3881",
+    "contact:website": "https://invivo.kz"
+   }
+  },
+  {
+   "id": "node/10255235863",
+   "lat": 43.236551,
+   "lon": 76.922324,
+   "kind": "amenity/doctors",
+   "name": "Invivo",
+   "tags": {
+    "name": "Invivo",
+    "amenity": "doctors",
+    "opening_hours": "Mo-Fr 07:30-15:30; Sa 08:00-13:00",
+    "contact:phone": "+7 727 339 0480;+7 778 769 3881",
+    "contact:website": "https://invivo.kz"
+   }
+  },
+  {
+   "id": "node/10255235864",
+   "lat": 43.232252,
+   "lon": 76.909173,
+   "kind": "amenity/doctors",
+   "name": "Invivo",
+   "tags": {
+    "name": "Invivo",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Fr 07:30-15:30; Sa 08:00-13:00",
+    "contact:phone": "+7 727 339 0480;+7 778 769 3881",
+    "contact:website": "https://invivo.kz"
+   }
+  },
+  {
+   "id": "node/12717843737",
+   "lat": 43.246101,
+   "lon": 76.924685,
+   "kind": "amenity/pharmacy",
+   "name": "Invivo",
+   "tags": {
+    "name": "Invivo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "116",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/6765844785",
+   "lat": 43.24949,
+   "lon": 76.919727,
+   "kind": "amenity/pharmacy",
+   "name": "Invivo",
+   "tags": {
+    "name": "Invivo",
+    "amenity": "pharmacy",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "contact:phone": "+7 727 339 1871",
+    "contact:website": "https://invivo.kz"
+   }
+  },
+  {
+   "id": "node/6176263985",
+   "lat": 43.234964,
+   "lon": 76.909894,
+   "kind": "office/company",
+   "name": "IT Халықаралық Университеті",
+   "tags": {
+    "name": "IT Халықаралық Университеті",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5646826334",
+   "lat": 43.24729,
+   "lon": 76.912836,
+   "kind": "shop/electronics",
+   "name": "iTech Company",
+   "tags": {
+    "name": "iTech Company",
+    "shop": "electronics",
+    "addr:street": "Қабанбай Батыр көшесі",
+    "addr:housenumber": "216",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+7 727 3938606",
+    "website": "https://it-c.kz/"
+   }
+  },
+  {
+   "id": "node/12062557082",
+   "lat": 43.23758,
+   "lon": 76.928454,
+   "kind": "shop/hairdresser",
+   "name": "Izi",
+   "tags": {
+    "name": "Izi",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/12840427918",
+   "lat": 43.240217,
+   "lon": 76.90554,
+   "kind": "amenity/cafe",
+   "name": "Jolly",
+   "tags": {
+    "name": "Jolly",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-22:00"
+   }
+  },
+  {
+   "id": "node/12847056127",
+   "lat": 43.240081,
+   "lon": 76.903282,
+   "kind": "amenity/bank",
+   "name": "Jusan",
+   "tags": {
+    "name": "Jusan",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12877046251",
+   "lat": 43.240851,
+   "lon": 76.921002,
+   "kind": "shop/florist",
+   "name": "Kaktus",
+   "tags": {
+    "name": "Kaktus",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "way/51337371",
+   "lat": 43.245984,
+   "lon": 76.903603,
+   "kind": "amenity/restaurant",
+   "name": "Karima",
+   "tags": {
+    "name": "Karima",
+    "amenity": "restaurant",
+    "addr:street": "Әуезов көшесі",
+    "addr:housenumber": "56в",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/10595529052",
+   "lat": 43.243986,
+   "lon": 76.903018,
+   "kind": "amenity/atm",
+   "name": "Kaspi",
+   "tags": {
+    "name": "Kaspi",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/12529322166",
+   "lat": 43.249419,
+   "lon": 76.919419,
+   "kind": "amenity/parcel_locker",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/12541789105",
+   "lat": 43.247061,
+   "lon": 76.923444,
+   "kind": "amenity/atm",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/12541789108",
+   "lat": 43.247456,
+   "lon": 76.923316,
+   "kind": "amenity/bank",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13533770956",
+   "lat": 43.2454,
+   "lon": 76.921806,
+   "kind": "amenity/parcel_locker",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/13533811713",
+   "lat": 43.245134,
+   "lon": 76.92138,
+   "kind": "amenity/parcel_locker",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/5840971486",
+   "lat": 43.240524,
+   "lon": 76.923487,
+   "kind": "amenity/bank",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "bank",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "46",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+7 727 2585965",
+    "website": "https://kaspi.kz"
+   }
+  },
+  {
+   "id": "way/228991423",
+   "lat": 43.247317,
+   "lon": 76.923414,
+   "kind": "amenity/bank",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "bank",
+    "addr:street": "Әди Шәріпов көшесі",
+    "addr:housenumber": "90",
+    "addr:city": "Алматы",
+    "website": "https://www.kaspibank.kz/"
+   }
+  },
+  {
+   "id": "node/4328597489",
+   "lat": 43.23144,
+   "lon": 76.919153,
+   "kind": "office/company",
+   "name": "KazTransGas Aima",
+   "tags": {
+    "name": "KazTransGas Aima",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10719274115",
+   "lat": 43.240547,
+   "lon": 76.926085,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5688425622",
+   "lat": 43.240439,
+   "lon": 76.904761,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-00:00"
+   }
+  },
+  {
+   "id": "node/12850995484",
+   "lat": 43.241512,
+   "lon": 76.928316,
+   "kind": "amenity/clinic",
+   "name": "Kim's clinic",
+   "tags": {
+    "name": "Kim's clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/8269239015",
+   "lat": 43.246574,
+   "lon": 76.907856,
+   "kind": "shop/yes",
+   "name": "Knifeoclock.kz",
+   "tags": {
+    "name": "Knifeoclock.kz",
+    "shop": "yes",
+    "addr:street": "Ораз Исаев көшесі",
+    "addr:housenumber": "159",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7",
+    "phone": "+77766405588",
+    "website": "https://knifeoclock.kz/"
+   }
+  },
+  {
+   "id": "node/5688425425",
+   "lat": 43.239761,
+   "lon": 76.901853,
+   "kind": "shop/confectionery",
+   "name": "Kulikov",
+   "tags": {
+    "name": "Kulikov",
+    "shop": "confectionery",
+    "opening_hours": "Mo-Su 07:30-22:00",
+    "contact:phone": "+7 700 294 7495;+7 727 364 7777",
+    "contact:website": "https://kulikov.com/"
+   }
+  },
+  {
+   "id": "node/12875469070",
+   "lat": 43.244401,
+   "lon": 76.922871,
+   "kind": "amenity/cafe",
+   "name": "Lati",
+   "tags": {
+    "name": "Lati",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12846991874",
+   "lat": 43.240586,
+   "lon": 76.904931,
+   "kind": "shop/clothes",
+   "name": "LC Waikiki",
+   "tags": {
+    "name": "LC Waikiki",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6396230387",
+   "lat": 43.234333,
+   "lon": 76.924148,
+   "kind": "amenity/bar",
+   "name": "Lik Beer",
+   "tags": {
+    "name": "Lik Beer",
+    "amenity": "bar",
+    "addr:street": "бульвар Бухар Жырау",
+    "addr:housenumber": "27/5",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+7(727)-351-46-33"
+   }
+  },
+  {
+   "id": "node/12876172985",
+   "lat": 43.246038,
+   "lon": 76.920603,
+   "kind": "shop/beauty",
+   "name": "Lollipop nails",
+   "tags": {
+    "name": "Lollipop nails",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/12836770359",
+   "lat": 43.241833,
+   "lon": 76.911255,
+   "kind": "shop/chemist",
+   "name": "Lotus",
+   "tags": {
+    "name": "Lotus",
+    "shop": "chemist",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/12062557084",
+   "lat": 43.237463,
+   "lon": 76.928584,
+   "kind": "shop/clothes",
+   "name": "Lugo Brands",
+   "tags": {
+    "name": "Lugo Brands",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4661111486",
+   "lat": 43.239663,
+   "lon": 76.926742,
+   "kind": "amenity/school",
+   "name": "MACE",
+   "tags": {
+    "name": "MACE",
+    "amenity": "school",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "44",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/10804017151",
+   "lat": 43.243853,
+   "lon": 76.923099,
+   "kind": "shop/supermarket",
+   "name": "Magnum",
+   "tags": {
+    "name": "Magnum",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 09:00-24:00",
+    "contact:phone": "7766",
+    "contact:website": "https://magnum.kz/"
+   }
+  },
+  {
+   "id": "node/2389795168",
+   "lat": 43.240271,
+   "lon": 76.904978,
+   "kind": "shop/supermarket",
+   "name": "Magnum",
+   "tags": {
+    "name": "Magnum",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "contact:phone": "7766",
+    "contact:website": "https://magnum.kz/"
+   }
+  },
+  {
+   "id": "node/13844057922",
+   "lat": 43.240326,
+   "lon": 76.924339,
+   "kind": "shop/supermarket",
+   "name": "Magnum Express",
+   "tags": {
+    "name": "Magnum Express",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/699544741",
+   "lat": 43.248235,
+   "lon": 76.914014,
+   "kind": "shop/doityourself",
+   "name": "Makita",
+   "tags": {
+    "name": "Makita",
+    "shop": "doityourself"
+   }
+  },
+  {
+   "id": "node/2636592600",
+   "lat": 43.241051,
+   "lon": 76.923784,
+   "kind": "amenity/cafe",
+   "name": "Manolya",
+   "tags": {
+    "name": "Manolya",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3525031948",
+   "lat": 43.240651,
+   "lon": 76.927995,
+   "kind": "amenity/cafe",
+   "name": "marrone rosso",
+   "tags": {
+    "name": "marrone rosso",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12853465734",
+   "lat": 43.243944,
+   "lon": 76.917181,
+   "kind": "amenity/doctors",
+   "name": "MCD",
+   "tags": {
+    "name": "MCD",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "way/42648521",
+   "lat": 43.238247,
+   "lon": 76.914884,
+   "kind": "amenity/nightclub",
+   "name": "Metro",
+   "tags": {
+    "name": "Metro",
+    "amenity": "nightclub",
+    "addr:street": "Жандосов көшесі",
+    "addr:housenumber": "2Б"
+   }
+  },
+  {
+   "id": "node/12717843740",
+   "lat": 43.246591,
+   "lon": 76.923599,
+   "kind": "shop/convenience",
+   "name": "Mix Market",
+   "tags": {
+    "name": "Mix Market",
+    "shop": "convenience",
+    "addr:street": "Әди Шәріпов көшесі",
+    "addr:housenumber": "92",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12839279642",
+   "lat": 43.240519,
+   "lon": 76.922849,
+   "kind": "shop/hardware",
+   "name": "Mix Market",
+   "tags": {
+    "name": "Mix Market",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/13670467898",
+   "lat": 43.240193,
+   "lon": 76.904859,
+   "kind": "amenity/cafe",
+   "name": "Mixue",
+   "tags": {
+    "name": "Mixue",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14320687714",
+   "lat": 43.242966,
+   "lon": 76.927495,
+   "kind": "amenity/cafe",
+   "name": "Mogo&Go",
+   "tags": {
+    "name": "Mogo&Go",
+    "amenity": "cafe",
+    "addr:street": "Байтұрсынұлы көшесі",
+    "addr:housenumber": "78",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/9437128230",
+   "lat": 43.24048,
+   "lon": 76.923259,
+   "kind": "shop/cosmetics",
+   "name": "MonAmie",
+   "tags": {
+    "name": "MonAmie",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "contact:phone": "+7 707 044 2615;+7 727 378 5452;7405",
+    "contact:website": "https://www.monamie.kz/"
+   }
+  },
+  {
+   "id": "node/9437128231",
+   "lat": 43.239898,
+   "lon": 76.903524,
+   "kind": "shop/cosmetics",
+   "name": "MonAmie",
+   "tags": {
+    "name": "MonAmie",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "contact:phone": "+7 707 044 2608;+7 727 375 5945;7405",
+    "contact:website": "https://www.monamie.kz/"
+   }
+  },
+  {
+   "id": "node/9812869844",
+   "lat": 43.240073,
+   "lon": 76.918034,
+   "kind": "amenity/cafe",
+   "name": "Mooz",
+   "tags": {
+    "name": "Mooz",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12840420138",
+   "lat": 43.239935,
+   "lon": 76.903613,
+   "kind": "amenity/fast_food",
+   "name": "Mr. Donerci",
+   "tags": {
+    "name": "Mr. Donerci",
+    "amenity": "fast_food",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4454456994",
+   "lat": 43.241304,
+   "lon": 76.902569,
+   "kind": "shop/convenience",
+   "name": "My Mart",
+   "tags": {
+    "name": "My Mart",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/1529492866",
+   "lat": 43.236941,
+   "lon": 76.927551,
+   "kind": "amenity/restaurant",
+   "name": "Namaste",
+   "tags": {
+    "name": "Namaste",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12875532436",
+   "lat": 43.244339,
+   "lon": 76.922382,
+   "kind": "amenity/restaurant",
+   "name": "Navat",
+   "tags": {
+    "name": "Navat",
+    "amenity": "restaurant",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/12717756204",
+   "lat": 43.244439,
+   "lon": 76.923113,
+   "kind": "amenity/cafe",
+   "name": "Nedelka",
+   "tags": {
+    "name": "Nedelka",
+    "amenity": "cafe",
+    "addr:street": "Әди Шәріпов көшесі",
+    "addr:housenumber": "145/2",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 07:30-22:00",
+    "phone": "+77273395345",
+    "website": "https://cafenedelka.taplink.ws/"
+   }
+  },
+  {
+   "id": "node/14017347018",
+   "lat": 43.241276,
+   "lon": 76.903413,
+   "kind": "amenity/cafe",
+   "name": "Nedelka",
+   "tags": {
+    "name": "Nedelka",
+    "amenity": "cafe",
+    "addr:street": "Әуезов көшесі",
+    "addr:housenumber": "99",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 07:30-22:00",
+    "phone": "+77273396352",
+    "website": "https://cafenedelka.taplink.ws/"
+   }
+  },
+  {
+   "id": "node/7077820188",
+   "lat": 43.245287,
+   "lon": 76.903778,
+   "kind": "office/company",
+   "name": "Nielsen Kazakhstan",
+   "tags": {
+    "name": "Nielsen Kazakhstan",
+    "office": "company",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.nielsen.com/"
+   }
+  },
+  {
+   "id": "relation/18268168",
+   "lat": 43.229938,
+   "lon": 76.912987,
+   "kind": "amenity/school",
+   "name": "№10-шы ЖОББ Мектеп",
+   "tags": {
+    "name": "№10-шы ЖОББ Мектеп",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1456436657",
+   "lat": 43.242521,
+   "lon": 76.921077,
+   "kind": "amenity/kindergarten",
+   "name": "№12 Балабақша",
+   "tags": {
+    "name": "№12 Балабақша",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "relation/18284084",
+   "lat": 43.231737,
+   "lon": 76.912771,
+   "kind": "amenity/hospital",
+   "name": "№12 Емхана",
+   "tags": {
+    "name": "№12 Емхана",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/1149373470",
+   "lat": 43.231845,
+   "lon": 76.924264,
+   "kind": "amenity/school",
+   "name": "№138-ші Гимназия",
+   "tags": {
+    "name": "№138-ші Гимназия",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1326348754",
+   "lat": 43.232731,
+   "lon": 76.919617,
+   "kind": "amenity/school",
+   "name": "№51 Мектеп-Гимназия",
+   "tags": {
+    "name": "№51 Мектеп-Гимназия",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/10946290846",
+   "lat": 43.247707,
+   "lon": 76.919017,
+   "kind": "office/insurance",
+   "name": "Nomad Insurance",
+   "tags": {
+    "name": "Nomad Insurance",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 7272 59 78 59",
+    "contact:website": "https://nomad.kz/"
+   }
+  },
+  {
+   "id": "node/11830492051",
+   "lat": 43.239134,
+   "lon": 76.925792,
+   "kind": "shop/clothes",
+   "name": "Nsdress_wd",
+   "tags": {
+    "name": "Nsdress_wd",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "contact:phone": "+7 778 020 2019"
+   }
+  },
+  {
+   "id": "node/11518354669",
+   "lat": 43.24017,
+   "lon": 76.916867,
+   "kind": "amenity/bicycle_rental",
+   "name": "Ozim Scooters",
+   "tags": {
+    "name": "Ozim Scooters",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10866785454",
+   "lat": 43.243954,
+   "lon": 76.908454,
+   "kind": "shop/outpost",
+   "name": "Ozon",
+   "tags": {
+    "name": "Ozon",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 495 2321000",
+    "contact:website": "https://ozon.kz"
+   }
+  },
+  {
+   "id": "node/11118480306",
+   "lat": 43.246026,
+   "lon": 76.914932,
+   "kind": "shop/outpost",
+   "name": "Ozon",
+   "tags": {
+    "name": "Ozon",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 495 2321000",
+    "contact:website": "https://ozon.kz"
+   }
+  },
+  {
+   "id": "node/11292712192",
+   "lat": 43.248153,
+   "lon": 76.920524,
+   "kind": "shop/outpost",
+   "name": "Ozon",
+   "tags": {
+    "name": "Ozon",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 495 2321000",
+    "contact:website": "https://ozon.kz"
+   }
+  },
+  {
+   "id": "node/10228324660",
+   "lat": 43.245637,
+   "lon": 76.927418,
+   "kind": "office/lawyer",
+   "name": "Panda",
+   "tags": {
+    "name": "Panda",
+    "office": "lawyer",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 708 202 0208;+7 777 208 0913",
+    "contact:website": "https://pandamarket.kz"
+   }
+  },
+  {
+   "id": "node/1456448627",
+   "lat": 43.235391,
+   "lon": 76.904872,
+   "kind": "amenity/restaurant",
+   "name": "Panda",
+   "tags": {
+    "name": "Panda",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1516109355",
+   "lat": 43.238454,
+   "lon": 76.919047,
+   "kind": "amenity/cafe",
+   "name": "Park cafe",
+   "tags": {
+    "name": "Park cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13872070201",
+   "lat": 43.247951,
+   "lon": 76.916011,
+   "kind": "amenity/restaurant",
+   "name": "Paulaner Brauhaus Almaty",
+   "tags": {
+    "name": "Paulaner Brauhaus Almaty",
+    "amenity": "restaurant",
+    "addr:street": "Мұқанов көшесі",
+    "addr:housenumber": "190",
+    "opening_hours": "Mo-Su 12:00-01:00",
+    "website": "https://paulaner-almaty.kz/"
+   }
+  },
+  {
+   "id": "way/767509069",
+   "lat": 43.249192,
+   "lon": 76.916745,
+   "kind": "tourism/hotel",
+   "name": "Plaza Hotel Almaty",
+   "tags": {
+    "name": "Plaza Hotel Almaty",
+    "tourism": "hotel",
+    "addr:street": "Қожамқұлов көшесі",
+    "addr:housenumber": "215/120"
+   }
+  },
+  {
+   "id": "node/12581844546",
+   "lat": 43.242881,
+   "lon": 76.917214,
+   "kind": "shop/beauty",
+   "name": "Podocenter.kz",
+   "tags": {
+    "name": "Podocenter.kz",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/9670156646",
+   "lat": 43.241366,
+   "lon": 76.908796,
+   "kind": "shop/convenience",
+   "name": "Prestige",
+   "tags": {
+    "name": "Prestige",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/9695301923",
+   "lat": 43.245642,
+   "lon": 76.904234,
+   "kind": "shop/erotic",
+   "name": "Privat Tochka",
+   "tags": {
+    "name": "Privat Tochka",
+    "shop": "erotic",
+    "phone": "+7 707 9079454;+7 700 2866448",
+    "website": "https://privat-tochka.kz/"
+   }
+  },
+  {
+   "id": "node/9695203967",
+   "lat": 43.246195,
+   "lon": 76.904911,
+   "kind": "office/company",
+   "name": "PRO-POTOLOK",
+   "tags": {
+    "name": "PRO-POTOLOK",
+    "office": "company",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 09:00-16:00",
+    "phone": "+7 707 1394885",
+    "website": "https://potolok-pro.kz/"
+   }
+  },
+  {
+   "id": "way/1458064098",
+   "lat": 43.240189,
+   "lon": 76.925165,
+   "kind": "office/coworking",
+   "name": "Promenade Business Park",
+   "tags": {
+    "name": "Promenade Business Park",
+    "office": "coworking",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "44а",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/1508723547",
+   "lat": 43.240315,
+   "lon": 76.925252,
+   "kind": "amenity/cinema",
+   "name": "Promenade Cinema",
+   "tags": {
+    "name": "Promenade Cinema",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/4884673723",
+   "lat": 43.243127,
+   "lon": 76.907809,
+   "kind": "amenity/cafe",
+   "name": "Qaganat",
+   "tags": {
+    "name": "Qaganat",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1378333265",
+   "lat": 43.246062,
+   "lon": 76.915364,
+   "kind": "amenity/payment_terminal",
+   "name": "quickpay",
+   "tags": {
+    "name": "quickpay",
+    "amenity": "payment_terminal",
+    "addr:street": "Джамбула",
+    "addr:housenumber": "149",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/5769837854",
+   "lat": 43.238844,
+   "lon": 76.903582,
+   "kind": "amenity/cafe",
+   "name": "rabbit",
+   "tags": {
+    "name": "rabbit",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11583665518",
+   "lat": 43.23717,
+   "lon": 76.916594,
+   "kind": "tourism/hotel",
+   "name": "Rahat Palace Hotel",
+   "tags": {
+    "name": "Rahat Palace Hotel",
+    "tourism": "hotel",
+    "addr:street": "Қаныш Сәтбаев көшесі",
+    "addr:housenumber": "29/6",
+    "addr:postcode": "050040/A15P4Y9",
+    "addr:city": "Алматы",
+    "phone": "+7 (727) 250‒12‒34",
+    "website": "https://rahatpalace.com/"
+   }
+  },
+  {
+   "id": "node/12829763806",
+   "lat": 43.240889,
+   "lon": 76.929122,
+   "kind": "shop/hairdresser",
+   "name": "RBC",
+   "tags": {
+    "name": "RBC",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/3507463215",
+   "lat": 43.233284,
+   "lon": 76.9051,
+   "kind": "amenity/bureau_de_change",
+   "name": "Rdk-exchange",
+   "tags": {
+    "name": "Rdk-exchange",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/12553871383",
+   "lat": 43.234894,
+   "lon": 76.908926,
+   "kind": "amenity/fast_food",
+   "name": "Red Dragon",
+   "tags": {
+    "name": "Red Dragon",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "contact:phone": "+7 701 991 2708",
+    "contact:website": "https://reddragon.kz"
+   }
+  },
+  {
+   "id": "node/12553871386",
+   "lat": 43.245213,
+   "lon": 76.927589,
+   "kind": "amenity/fast_food",
+   "name": "Red Dragon",
+   "tags": {
+    "name": "Red Dragon",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "contact:phone": "+7 701 991 2708",
+    "contact:website": "https://reddragon.kz"
+   }
+  },
+  {
+   "id": "node/864702344",
+   "lat": 43.242327,
+   "lon": 76.903288,
+   "kind": "amenity/pub",
+   "name": "Reporter",
+   "tags": {
+    "name": "Reporter",
+    "amenity": "pub",
+    "opening_hours": "16:00-01:00"
+   }
+  },
+  {
+   "id": "node/1865214256",
+   "lat": 43.240613,
+   "lon": 76.913737,
+   "kind": "shop/bag",
+   "name": "Roberto Tonelli",
+   "tags": {
+    "name": "Roberto Tonelli",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/4320927234",
+   "lat": 43.237792,
+   "lon": 76.927047,
+   "kind": "amenity/car_rental",
+   "name": "RoyaAutoTravel",
+   "tags": {
+    "name": "RoyaAutoTravel",
+    "amenity": "car_rental",
+    "addr:street": "Байтұрсынұлы көшесі",
+    "addr:housenumber": "113",
+    "addr:postcode": "050022",
+    "addr:city": "Алматы",
+    "phone": "+77015069422",
+    "website": "https://www.royalautotravel.kz/"
+   }
+  },
+  {
+   "id": "way/132357414",
+   "lat": 43.239052,
+   "lon": 76.902387,
+   "kind": "shop/car_repair",
+   "name": "Rs center",
+   "tags": {
+    "name": "Rs center",
+    "shop": "car_repair",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "80",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/12839337786",
+   "lat": 43.241029,
+   "lon": 76.923561,
+   "kind": "amenity/fast_food",
+   "name": "Salam Bro",
+   "tags": {
+    "name": "Salam Bro",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12860679314",
+   "lat": 43.242761,
+   "lon": 76.903977,
+   "kind": "amenity/bureau_de_change",
+   "name": "San",
+   "tags": {
+    "name": "San",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/10967399805",
+   "lat": 43.241971,
+   "lon": 76.921725,
+   "kind": "healthcare/laboratory",
+   "name": "SAPA",
+   "tags": {
+    "name": "SAPA",
+    "healthcare": "laboratory"
+   }
+  },
+  {
+   "id": "node/10694318294",
+   "lat": 43.242326,
+   "lon": 76.927543,
+   "kind": "amenity/restaurant",
+   "name": "Saya Sushi Almaty",
+   "tags": {
+    "name": "Saya Sushi Almaty",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1456936950",
+   "lat": 43.244416,
+   "lon": 76.902928,
+   "kind": "shop/clothes",
+   "name": "Sela",
+   "tags": {
+    "name": "Sela",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9782504593",
+   "lat": 43.245197,
+   "lon": 76.908873,
+   "kind": "shop/fishing",
+   "name": "Seledkin",
+   "tags": {
+    "name": "Seledkin",
+    "shop": "fishing",
+    "addr:street": "Жамбыл көшесі",
+    "addr:housenumber": "180",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/5774442253",
+   "lat": 43.239821,
+   "lon": 76.902298,
+   "kind": "amenity/cafe",
+   "name": "Seventy Coffee",
+   "tags": {
+    "name": "Seventy Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12876239156",
+   "lat": 43.245071,
+   "lon": 76.915535,
+   "kind": "shop/beauty",
+   "name": "Shine aesthetic",
+   "tags": {
+    "name": "Shine aesthetic",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/12860677538",
+   "lat": 43.245828,
+   "lon": 76.90363,
+   "kind": "amenity/restaurant",
+   "name": "Shipudim",
+   "tags": {
+    "name": "Shipudim",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/864670767",
+   "lat": 43.244113,
+   "lon": 76.917475,
+   "kind": "amenity/marketplace",
+   "name": "Showservice",
+   "tags": {
+    "name": "Showservice",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "node/3805306632",
+   "lat": 43.24402,
+   "lon": 76.916824,
+   "kind": "amenity/restaurant",
+   "name": "Silver Spoon",
+   "tags": {
+    "name": "Silver Spoon",
+    "amenity": "restaurant",
+    "addr:street": "Шевченко көшесі",
+    "addr:housenumber": "154"
+   }
+  },
+  {
+   "id": "way/51275778",
+   "lat": 43.240657,
+   "lon": 76.911675,
+   "kind": "amenity/fuel",
+   "name": "Sinooil",
+   "tags": {
+    "name": "Sinooil",
+    "amenity": "fuel",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "109Б",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 800 0700180",
+    "contact:website": "https://sinooil.kz"
+   }
+  },
+  {
+   "id": "node/5425447398",
+   "lat": 43.232296,
+   "lon": 76.923185,
+   "kind": "amenity/pub",
+   "name": "Sir Francis Drake",
+   "tags": {
+    "name": "Sir Francis Drake",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13038487085",
+   "lat": 43.240107,
+   "lon": 76.92644,
+   "kind": "leisure/sports_centre",
+   "name": "Skala Boulder",
+   "tags": {
+    "name": "Skala Boulder",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/11830492068",
+   "lat": 43.245926,
+   "lon": 76.913293,
+   "kind": "shop/cosmetics",
+   "name": "Skin Delicious",
+   "tags": {
+    "name": "Skin Delicious",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "contact:phone": "+7 701 675 2574",
+    "contact:website": "https://skindelicious.space"
+   }
+  },
+  {
+   "id": "node/10941605291",
+   "lat": 43.237078,
+   "lon": 76.902234,
+   "kind": "shop/supermarket",
+   "name": "Small",
+   "tags": {
+    "name": "Small",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 08:30-23:00",
+    "contact:phone": "+7 800 0707170",
+    "contact:website": "https://small.kz/"
+   }
+  },
+  {
+   "id": "node/636815210",
+   "lat": 43.243992,
+   "lon": 76.902983,
+   "kind": "shop/supermarket",
+   "name": "Small",
+   "tags": {
+    "name": "Small",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 08:30-23:00",
+    "contact:phone": "+7 800 0707170",
+    "contact:website": "https://small.kz/"
+   }
+  },
+  {
+   "id": "node/9504445854",
+   "lat": 43.244955,
+   "lon": 76.920709,
+   "kind": "shop/supermarket",
+   "name": "Small",
+   "tags": {
+    "name": "Small",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 08:30-23:00",
+    "contact:phone": "+7 800 0707170",
+    "contact:website": "https://small.kz/"
+   }
+  },
+  {
+   "id": "node/5689209440",
+   "lat": 43.236823,
+   "lon": 76.915174,
+   "kind": "amenity/coworking_space",
+   "name": "SmArt.Point",
+   "tags": {
+    "name": "SmArt.Point",
+    "amenity": "coworking_space"
+   }
+  },
+  {
+   "id": "way/51276097",
+   "lat": 43.242449,
+   "lon": 76.926623,
+   "kind": "leisure/sports_centre",
+   "name": "SPLAST(спорт. клуб академии спорта и туризма)",
+   "tags": {
+    "name": "SPLAST(спорт. клуб академии спорта и туризма)",
+    "leisure": "sports_centre",
+    "addr:street": "Байтұрсынұлы көшесі",
+    "addr:housenumber": "105А",
+    "addr:postcode": "050022",
+    "addr:city": "Алматы",
+    "opening_hours": "пн/сб 06:30-21:30 вс -"
+   }
+  },
+  {
+   "id": "node/11975240758",
+   "lat": 43.247594,
+   "lon": 76.918443,
+   "kind": "office/insurance",
+   "name": "Standard Life",
+   "tags": {
+    "name": "Standard Life",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00",
+    "contact:phone": "+7 727 331 5353;7008",
+    "contact:website": "https://standardlife.kz"
+   }
+  },
+  {
+   "id": "node/9047331883",
+   "lat": 43.236867,
+   "lon": 76.915294,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 727 339 9860;+7 800 0802185",
+    "contact:website": "https://www.starbucks.com.kz/"
+   }
+  },
+  {
+   "id": "node/9047331887",
+   "lat": 43.240176,
+   "lon": 76.905068,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Fr-Sa 08:00-23:00; Mo-Th 08:00-22:00; Su 09:00-22:00",
+    "contact:phone": "+7 727 339 9860;+7 800 0802185",
+    "contact:website": "https://www.starbucks.com.kz/"
+   }
+  },
+  {
+   "id": "node/2389795172",
+   "lat": 43.240291,
+   "lon": 76.905386,
+   "kind": "shop/electronics",
+   "name": "Sulpak",
+   "tags": {
+    "name": "Sulpak",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/11345957663",
+   "lat": 43.239789,
+   "lon": 76.902068,
+   "kind": "amenity/music_school",
+   "name": "Sun Piano",
+   "tags": {
+    "name": "Sun Piano",
+    "amenity": "music_school",
+    "opening_hours": "Mo-Tu,Th-Sa 09:00-21:00",
+    "contact:phone": "+7 701 336 3333",
+    "contact:website": "https://taplink.cc/ssaltapiano"
+   }
+  },
+  {
+   "id": "node/13242768319",
+   "lat": 43.24503,
+   "lon": 76.923661,
+   "kind": "shop/clothes",
+   "name": "Sunny Sisters",
+   "tags": {
+    "name": "Sunny Sisters",
+    "shop": "clothes",
+    "addr:street": "Әди Шәріпов көшесі",
+    "addr:housenumber": "106/2",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12871405716",
+   "lat": 43.242903,
+   "lon": 76.926069,
+   "kind": "amenity/internet_cafe",
+   "name": "Taipan Cyber gaming",
+   "tags": {
+    "name": "Taipan Cyber gaming",
+    "amenity": "internet_cafe",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/41531617",
+   "lat": 43.234783,
+   "lon": 76.903099,
+   "kind": "amenity/veterinary",
+   "name": "Talisman",
+   "tags": {
+    "name": "Talisman",
+    "amenity": "veterinary",
+    "addr:street": "Әуезов көшесі",
+    "addr:housenumber": "145/8",
+    "addr:city": "Алматы",
+    "phone": "+7 (777) 733-15-15",
+    "website": "https://vetclinic.kz/"
+   }
+  },
+  {
+   "id": "node/13844057921",
+   "lat": 43.240406,
+   "lon": 76.924328,
+   "kind": "amenity/cafe",
+   "name": "Tang",
+   "tags": {
+    "name": "Tang",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/1284828311",
+   "lat": 43.236428,
+   "lon": 76.921729,
+   "kind": "amenity/bar",
+   "name": "Tangiers lounge",
+   "tags": {
+    "name": "Tangiers lounge",
+    "amenity": "bar",
+    "addr:street": "Қаныш Сәтбаев көшесі",
+    "addr:housenumber": "30/7",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "way/778823182",
+   "lat": 43.23667,
+   "lon": 76.926265,
+   "kind": "amenity/restaurant",
+   "name": "Tashkent Restaurant",
+   "tags": {
+    "name": "Tashkent Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Минин көшесі",
+    "addr:housenumber": "6а",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/13828455566",
+   "lat": 43.240193,
+   "lon": 76.905334,
+   "kind": "shop/mobile_phone",
+   "name": "Tele2",
+   "tags": {
+    "name": "Tele2",
+    "shop": "mobile_phone",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "109В",
+    "addr:postcode": "050008",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+7 (707) 000-07-07;+7 (727) 355-07-07",
+    "website": "https://tele2.kz"
+   }
+  },
+  {
+   "id": "node/10967400510",
+   "lat": 43.242893,
+   "lon": 76.923999,
+   "kind": "shop/convenience",
+   "name": "Tenge",
+   "tags": {
+    "name": "Tenge",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10311472901",
+   "lat": 43.243046,
+   "lon": 76.919072,
+   "kind": "shop/massage",
+   "name": "Thai massage 999",
+   "tags": {
+    "name": "Thai massage 999",
+    "shop": "massage",
+    "addr:street": "Құрманғазы көшесі",
+    "addr:housenumber": "141"
+   }
+  },
+  {
+   "id": "node/14169556901",
+   "lat": 43.245638,
+   "lon": 76.924309,
+   "kind": "amenity/restaurant",
+   "name": "The Pakwaan Village Restaurant",
+   "tags": {
+    "name": "The Pakwaan Village Restaurant",
+    "amenity": "restaurant",
+    "phone": "+77770208699",
+    "website": "http://www.thepakwaan.com"
+   }
+  },
+  {
+   "id": "node/6126685740",
+   "lat": 43.249236,
+   "lon": 76.916864,
+   "kind": "tourism/hotel",
+   "name": "The Plaza Hotel Almaty",
+   "tags": {
+    "name": "The Plaza Hotel Almaty",
+    "tourism": "hotel",
+    "phone": "+77273657777",
+    "website": "https://www.plazahotel.kz/"
+   }
+  },
+  {
+   "id": "node/11345962109",
+   "lat": 43.236719,
+   "lon": 76.915836,
+   "kind": "amenity/post_office",
+   "name": "Time Saving Machine",
+   "tags": {
+    "name": "Time Saving Machine",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 12:30-14:30; Su 13:30-15:30",
+    "contact:phone": "+7 777 115 7269",
+    "contact:website": "https://timesavingmachine.kz/"
+   }
+  },
+  {
+   "id": "node/10311472905",
+   "lat": 43.243046,
+   "lon": 76.91818,
+   "kind": "shop/travel_agency",
+   "name": "today.travel",
+   "tags": {
+    "name": "today.travel",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/12310909817",
+   "lat": 43.235274,
+   "lon": 76.908288,
+   "kind": "amenity/restaurant",
+   "name": "tomato",
+   "tags": {
+    "name": "tomato",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5529834805",
+   "lat": 43.240247,
+   "lon": 76.926748,
+   "kind": "tourism/information",
+   "name": "Tourist Information Center Visit Almaty",
+   "tags": {
+    "name": "Tourist Information Center Visit Almaty",
+    "tourism": "information",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "44",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+ 7 727 339 08 38",
+    "website": "https://visitalmaty.kz/en/"
+   }
+  },
+  {
+   "id": "node/9670156650",
+   "lat": 43.240452,
+   "lon": 76.909488,
+   "kind": "amenity/cafe",
+   "name": "Traveler's Coffee",
+   "tags": {
+    "name": "Traveler's Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7887229639",
+   "lat": 43.24407,
+   "lon": 76.907791,
+   "kind": "shop/tyres",
+   "name": "Tyreplus",
+   "tags": {
+    "name": "Tyreplus",
+    "shop": "tyres",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "contact:phone": "+7 727 375 4009"
+   }
+  },
+  {
+   "id": "node/12836759265",
+   "lat": 43.241681,
+   "lon": 76.911236,
+   "kind": "shop/convenience",
+   "name": "U Doma Mart",
+   "tags": {
+    "name": "U Doma Mart",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "way/51275784",
+   "lat": 43.240677,
+   "lon": 76.914106,
+   "kind": "shop/bicycle",
+   "name": "Urban Athletic",
+   "tags": {
+    "name": "Urban Athletic",
+    "shop": "bicycle",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "105Б",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/5774346853",
+   "lat": 43.246017,
+   "lon": 76.919011,
+   "kind": "amenity/restaurant",
+   "name": "veshnovka",
+   "tags": {
+    "name": "veshnovka",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12833018649",
+   "lat": 43.24156,
+   "lon": 76.929598,
+   "kind": "shop/shoes",
+   "name": "Vicco",
+   "tags": {
+    "name": "Vicco",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/10066688320",
+   "lat": 43.249272,
+   "lon": 76.919467,
+   "kind": "amenity/cafe",
+   "name": "Vilka",
+   "tags": {
+    "name": "Vilka",
+    "amenity": "cafe",
+    "addr:street": "Қарасай Батыр көшесі",
+    "addr:housenumber": "110",
+    "opening_hours": "Mo-Th 11:00-00:00, Fr-Sa 11:00-01:00, Su 12:00-00:00",
+    "contact:phone": "+7 707 222 4580;+7 707 339 4049",
+    "contact:website": "https://www.vilka.kz"
+   }
+  },
+  {
+   "id": "node/5166555325",
+   "lat": 43.237662,
+   "lon": 76.927063,
+   "kind": "amenity/car_rental",
+   "name": "Viman",
+   "tags": {
+    "name": "Viman",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/11029836223",
+   "lat": 43.244695,
+   "lon": 76.902843,
+   "kind": "shop/alcohol",
+   "name": "Volna",
+   "tags": {
+    "name": "Volna",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Tu,Th-Su 09:00-23:00; We 13:00-23:00",
+    "contact:phone": "+7 775 007 0795",
+    "contact:website": "https://www.volna.kz/"
+   }
+  },
+  {
+   "id": "node/12843777897",
+   "lat": 43.240583,
+   "lon": 76.912959,
+   "kind": "shop/outpost",
+   "name": "Wildberries",
+   "tags": {
+    "name": "Wildberries",
+    "shop": "outpost"
+   }
+  },
+  {
+   "id": "node/12876200321",
+   "lat": 43.246096,
+   "lon": 76.922157,
+   "kind": "shop/outpost",
+   "name": "Wildberries",
+   "tags": {
+    "name": "Wildberries",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/11518354647",
+   "lat": 43.243626,
+   "lon": 76.915897,
+   "kind": "shop/supermarket",
+   "name": "Wolt Market",
+   "tags": {
+    "name": "Wolt Market",
+    "shop": "supermarket",
+    "addr:street": "Мұқанов көшесі",
+    "addr:housenumber": "241",
+    "addr:city": "Алматы",
+    "opening_hours": "24/7",
+    "website": "https://wolt.com/"
+   }
+  },
+  {
+   "id": "node/12151515087",
+   "lat": 43.24046,
+   "lon": 76.909835,
+   "kind": "amenity/restaurant",
+   "name": "Yakuza",
+   "tags": {
+    "name": "Yakuza",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12839352682",
+   "lat": 43.240654,
+   "lon": 76.914453,
+   "kind": "shop/convenience",
+   "name": "Yrys",
+   "tags": {
+    "name": "Yrys",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12836755584",
+   "lat": 43.241893,
+   "lon": 76.911242,
+   "kind": "amenity/pharmacy",
+   "name": "Zerde",
+   "tags": {
+    "name": "Zerde",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "way/442804079",
+   "lat": 43.237651,
+   "lon": 76.917645,
+   "kind": "amenity/restaurant",
+   "name": "Zira",
+   "tags": {
+    "name": "Zira",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13594560443",
+   "lat": 43.242775,
+   "lon": 76.903207,
+   "kind": "shop/pet",
+   "name": "ZooOptTorg.kz",
+   "tags": {
+    "name": "ZooOptTorg.kz",
+    "shop": "pet",
+    "addr:street": "улица Ауэзова",
+    "addr:housenumber": "69",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "phone": "+77713006828"
+   }
+  },
+  {
+   "id": "node/4932855404",
+   "lat": 43.240601,
+   "lon": 76.913381,
+   "kind": "shop/beauty",
+   "name": "Zukina braids",
+   "tags": {
+    "name": "Zukina braids",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/618143953",
+   "lat": 43.243713,
+   "lon": 76.920754,
+   "kind": "amenity/university",
+   "name": "Абылай хан атындағы Қазақ Халықаралық Қатынастар және Әлем Тілдері Университеті",
+   "tags": {
+    "name": "Абылай хан атындағы Қазақ Халықаралық Қатынастар және Әлем Тілдері Университеті",
+    "amenity": "university",
+    "addr:street": "Мұратбаев көшесі",
+    "addr:housenumber": "200",
+    "addr:postcode": "000222",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+77272922373",
+    "website": "https://www.ablaikhan.kz/ru/"
+   }
+  },
+  {
+   "id": "node/11345962106",
+   "lat": 43.244063,
+   "lon": 76.918855,
+   "kind": "shop/car_parts",
+   "name": "Автобезопасность",
+   "tags": {
+    "name": "Автобезопасность",
+    "shop": "car_parts",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00",
+    "contact:phone": "+7 701 031 0452;+7 701 766 4332;+7 727 350 6010",
+    "contact:website": "https://avtobezopasnost.kz"
+   }
+  },
+  {
+   "id": "node/4884396505",
+   "lat": 43.245331,
+   "lon": 76.903689,
+   "kind": "office/estate_agent",
+   "name": "Агентство недвижимости ALEM",
+   "tags": {
+    "name": "Агентство недвижимости ALEM",
+    "office": "estate_agent",
+    "addr:street": "Ауезова",
+    "addr:housenumber": "60",
+    "addr:city": "Almaty"
+   }
+  },
+  {
+   "id": "node/13355760975",
+   "lat": 43.237938,
+   "lon": 76.917267,
+   "kind": "tourism/hotel",
+   "name": "Алан Circus",
+   "tags": {
+    "name": "Алан Circus",
+    "tourism": "hotel",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "50",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12836740049",
+   "lat": 43.241311,
+   "lon": 76.914853,
+   "kind": "office/ngo",
+   "name": "АлиЯ",
+   "tags": {
+    "name": "АлиЯ",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/8509307581",
+   "lat": 43.247572,
+   "lon": 76.924358,
+   "kind": "shop/copyshop",
+   "name": "Алма Принт",
+   "tags": {
+    "name": "Алма Принт",
+    "shop": "copyshop",
+    "addr:street": "улица Досмухамедова",
+    "addr:housenumber": "89",
+    "addr:postcode": "050012",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+7 701 726 52 40",
+    "website": "https://aprint.kz/"
+   }
+  },
+  {
+   "id": "node/12871398103",
+   "lat": 43.243211,
+   "lon": 76.92901,
+   "kind": "office/lawyer",
+   "name": "Алмалы",
+   "tags": {
+    "name": "Алмалы",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "way/256404585",
+   "lat": 43.234231,
+   "lon": 76.902636,
+   "kind": "amenity/school",
+   "name": "Алматы халықаралық мектебі",
+   "tags": {
+    "name": "Алматы халықаралық мектебі",
+    "amenity": "school",
+    "addr:street": "Қаныш Сәтбаев көшесі",
+    "addr:housenumber": "40Б",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/10792316394",
+   "lat": 43.241762,
+   "lon": 76.927654,
+   "kind": "amenity/driving_school",
+   "name": "Амур-авто",
+   "tags": {
+    "name": "Амур-авто",
+    "amenity": "driving_school",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00",
+    "contact:phone": "+7 777 666 7096",
+    "contact:website": "https://amurauto.kz/"
+   }
+  },
+  {
+   "id": "node/3525007016",
+   "lat": 43.240287,
+   "lon": 76.923054,
+   "kind": "amenity/restaurant",
+   "name": "Антрекот",
+   "tags": {
+    "name": "Антрекот",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1456937778",
+   "lat": 43.241269,
+   "lon": 76.902195,
+   "kind": "amenity/pharmacy",
+   "name": "Аптека 7",
+   "tags": {
+    "name": "Аптека 7",
+    "amenity": "pharmacy",
+    "website": "https://www.apteka7.kz/"
+   }
+  },
+  {
+   "id": "node/10967399308",
+   "lat": 43.241121,
+   "lon": 76.921756,
+   "kind": "amenity/pharmacy",
+   "name": "Аптека Со Склада",
+   "tags": {
+    "name": "Аптека Со Склада",
+    "amenity": "pharmacy",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "99",
+    "addr:city": "Алматы",
+    "opening_hours": "Mo-Su 08:00-22:00"
+   }
+  },
+  {
+   "id": "node/11368213612",
+   "lat": 43.240621,
+   "lon": 76.913613,
+   "kind": "shop/nutrition_supplements",
+   "name": "Арго",
+   "tags": {
+    "name": "Арго",
+    "shop": "nutrition_supplements",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+    "contact:phone": "+7 727 392 1465;+7 727 392 1792;+7 771 455 5558",
+    "contact:website": "https://proargo.com"
+   }
+  },
+  {
+   "id": "node/12871387827",
+   "lat": 43.242503,
+   "lon": 76.920806,
+   "kind": "amenity/social_facility",
+   "name": "Арди Арт",
+   "tags": {
+    "name": "Арди Арт",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "way/455366394",
+   "lat": 43.231708,
+   "lon": 76.915485,
+   "kind": "amenity/cafe",
+   "name": "АРКА",
+   "tags": {
+    "name": "АРКА",
+    "amenity": "cafe",
+    "addr:housenumber": "3А",
+    "addr:city": "Алматы",
+    "opening_hours": "8:00-21:00"
+   }
+  },
+  {
+   "id": "way/264553301",
+   "lat": 43.23398,
+   "lon": 76.907815,
+   "kind": "amenity/kindergarten",
+   "name": "Балажан",
+   "tags": {
+    "name": "Балажан",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "relation/18284083",
+   "lat": 43.232408,
+   "lon": 76.912929,
+   "kind": "amenity/hospital",
+   "name": "Балалар жұқпалы аурулар ауруханасы",
+   "tags": {
+    "name": "Балалар жұқпалы аурулар ауруханасы",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/1512102127",
+   "lat": 43.232456,
+   "lon": 76.910796,
+   "kind": "amenity/hospital",
+   "name": "Балаларға шұғыл медициналық көмек көрсету орталығы",
+   "tags": {
+    "name": "Балаларға шұғыл медициналық көмек көрсету орталығы",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/51275649",
+   "lat": 43.240003,
+   "lon": 76.926527,
+   "kind": "leisure/sports_centre",
+   "name": "Балуан Шолақ атындағы Спорт Кешені",
+   "tags": {
+    "name": "Балуан Шолақ атындағы Спорт Кешені",
+    "leisure": "sports_centre",
+    "addr:street": "Абай даңғылы",
+    "addr:housenumber": "44",
+    "addr:city": "Алматы",
+    "website": "https://vk.com/almatysportskz"
+   }
+  },
+  {
+   "id": "node/12049265790",
+   "lat": 43.244347,
+   "lon": 76.921195,
+   "kind": "amenity/bank",
+   "name": "Банк ЦентрКредит",
+   "tags": {
+    "name": "Банк ЦентрКредит",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "505",
+    "contact:website": "https://www.bcc.kz"
+   }
+  },
+  {
+   "id": "node/8454107215",
+   "lat": 43.2452,
+   "lon": 76.919554,
+   "kind": "amenity/public_bath",
+   "name": "Баня",
+   "tags": {
+    "name": "Баня",
+    "amenity": "public_bath",
+    "addr:street": "Мұратбаев көшесі",
+    "addr:housenumber": "211",
+    "addr:city": "Алматы"
+   }
+  },
+  {
+   "id": "node/12829543482",
+   "lat": 43.238375,
+   "lon": 76.91393,
+   "kind": "shop/hairdresser",
+   "name": "Барбер Нурдаулет",
+   "tags": {
+    "name": "Барбер Нурдаулет",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11082732129",
+   "lat": 43.243591,
+   "lon": 76.90272,
+   "kind": "shop/alcohol",
+   "name": "Барик",
+   "tags": {
+    "name": "Барик",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "contact:phone": "+7 771 800 8694;+7 771 800 8696",
+    "contact:website": "https://barik.kz"
+   }
+  },
+  {
+   "id": "node/12529322175",
+   "lat": 43.249663,
+   "lon": 76.917754,
+   "kind": "tourism/artwork",
+   "name": "Барс",
+   "tags": {
+    "name": "Барс",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1865214243",
+   "lat": 43.245614,
+   "lon": 76.925328,
+   "kind": "amenity/restaurant",
+   "name": "Бархан",
+   "tags": {
+    "name": "Бархан",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3507467412",
+   "lat": 43.233796,
+   "lon": 76.90508,
+   "kind": "shop/supermarket",
+   "name": "Беккер и Ко",
+   "tags": {
+    "name": "Беккер и Ко",
+    "shop": "supermarket",
+    "addr:street": "Әуезов көшесі",
+    "addr:housenumber": "106",
+    "addr:city": "Алматы",
+    "opening_hours": "08:00-21:00",
+    "phone": "+7(727)392-01-65;+7(727)392-01-66;+7(727)392-02-08",
+    "website": "https://becker.kz/"
+   }
+  },
+  {
+   "id": "node/10576373860",
+   "lat": 43.24203,
+   "lon": 76.927616,
+   "kind": "shop/pawnbroker",
+   "name": "Белый",
+   "tags": {
+    "name": "Белый",
+    "shop": "pawnbroker",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 747 094 4849",
+    "contact:website": "https://lombard-b.kz"
+   }
+  },
+  {
+   "id": "relation/14762223",
+   "lat": 43.242759,
+   "lon": 76.913373,
+   "kind": "leisure/park",
+   "name": "Биокомбинат Сквері",
+   "tags": {
+    "name": "Биокомбинат Сквері",
+    "leisure": "park"
+   }
+  }
+ ]
+}
