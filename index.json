@@ -1,1547 +1,1367 @@
 {
- "schema": "civic-perks.osm-mirror/2",
- "generated": "2026-12-03T23:40:30.820Z",
- "source": "OpenStreetMap via Overpass API",
- "license": "ODbL-1.0",
- "attribution": "© OpenStreetMap contributors",
- "canonical": {
-  "world": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/world/index.json",
-  "places": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/index.json",
-  "icons": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/icons/index.json",
-  "note": "This repository holds raw dated captures only. The world list, the places tree and the icons have one home: civic-perks-osm-data."
- },
- "count": 170,
- "places": 45758,
- "datasets": [
-  {
-   "city": "abu-dhabi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/abu-dhabi.json",
-   "count": 250,
-   "coverage": "disk",
-   "at": "2026-12-03T22:24:44.851Z",
-   "sha256": "d8455a310df2a94e72da18ce14249e31d307c04e8ed1f500caae7735947c22da"
-  },
-  {
-   "city": "abuja",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/abuja.json",
-   "count": 73,
-   "coverage": "disk",
-   "at": "2026-12-03T23:04:49.254Z",
-   "sha256": "308b606c74a6541c45e110cfc17794cf1d0b233bb051919f298da52bb22a8d21"
-  },
-  {
-   "city": "accra",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/accra.json",
-   "count": 256,
-   "coverage": "disk",
-   "at": "2026-12-03T22:41:16.142Z",
-   "sha256": "7465fe3dd3d80b55ca337d0e03836a7bfa5e9af4eea670c8b1f0c61c58d5b857"
-  },
-  {
-   "city": "addis-ababa",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/addis-ababa.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:42:03.138Z",
-   "sha256": "ec3287db37ee619b9ca2a027eae4e5816be6f26afca0c13ec558795408d8fe7e"
-  },
-  {
-   "city": "adelaide",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/adelaide.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:08:13.641Z",
-   "sha256": "a621044174d7fc6173d2331b200f13ca855c1d67b3ba3941919d3df1a0a7418a"
-  },
-  {
-   "city": "alexandria",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/alexandria.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:42:46.733Z",
-   "sha256": "d6f175302e992f21a7122e86acf4d95c278bf2b781c2fdd84d607a27c6bae058"
-  },
-  {
-   "city": "algiers",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/algiers.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:43:04.737Z",
-   "sha256": "048f6b893c9ec763d8ac67580926034c11c3e06b395fc8ec828544797d3f9969"
-  },
-  {
-   "city": "almaty",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/almaty.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:25:31.975Z",
-   "sha256": "f3b2bbcc77db854eeaa2fe1351ec72508145bccef6f7712e83a4f2c9b646b7e4"
-  },
-  {
-   "city": "amman",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/amman.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:26:16.966Z",
-   "sha256": "4c76b28d6f85e688624dc0b3cbe47e44cca766d709007b3d5cddf3b23fedfb6e"
-  },
-  {
-   "city": "amsterdam",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/amsterdam.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.677Z",
-   "sha256": "83b54a89be4ab9ee71af637742fc3f6cf6b424f015919757066ddfe925846902"
-  },
-  {
-   "city": "ankara",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/ankara.json",
-   "count": 176,
-   "coverage": "disk",
-   "at": "2026-12-03T22:26:56.887Z",
-   "sha256": "3cddf903cb2c33d7baf1dea99cad2abc76b5a1a6057b2561cd54d33678e76cc2"
-  },
-  {
-   "city": "astana",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/astana.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:27:34.720Z",
-   "sha256": "5c4d37713dbe6e6546da6f8527425f3ef9f37137595d42942b38f5f2543f378a"
-  },
-  {
-   "city": "athens",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/athens.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.703Z",
-   "sha256": "871ed83d77b037870d3f10ad0f2b0d4abb4ac9a1323d009e4479facb1759fc09"
-  },
-  {
-   "city": "auckland",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/auckland.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:05:29.282Z",
-   "sha256": "5fa37b8f53d329207db13a5f68cb007975a89cb2ce8e4a22dc0da198a30cde24"
-  },
-  {
-   "city": "baghdad",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/baghdad.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:28:15.291Z",
-   "sha256": "876d1cbbc1b33df9c0991882b150296f5336d49863e346aa87a248c5a36b9f27"
-  },
-  {
-   "city": "baku",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/baku.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.130Z",
-   "sha256": "2b25e53ec94fa8d57cffab997877d180b8de3fd82972a6cbe066c890bd5b5f91"
-  },
-  {
-   "city": "bangkok",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/bangkok.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:29:05.449Z",
-   "sha256": "d69be7f6c5d1f75e571ec24ce7af8d9c4a4d8861347e7245d8ab7329e3298b38"
-  },
-  {
-   "city": "barcelona",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/barcelona.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:42:54.925Z",
-   "sha256": "97b8ee413bacf8a129e2359ca1d60fd3f768615c043c1bf197dd177507868020"
-  },
-  {
-   "city": "beijing",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/beijing.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.675Z",
-   "sha256": "6abf2a5b9b22903d6142b0f16f943b8c58ec94e480c67139bf66858a4c17d3f7"
-  },
-  {
-   "city": "beirut",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/beirut.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.684Z",
-   "sha256": "d913ed7f338287e995af9f1bee5ee051cc61e272b0def66158edf19176de0278"
-  },
-  {
-   "city": "belgrade",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/belgrade.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.719Z",
-   "sha256": "529abaee968fa6f82d74151f74dda42f0e3689dd0a84f149e562a299889a3fda"
-  },
-  {
-   "city": "bengaluru",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/bengaluru.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.689Z",
-   "sha256": "24bded442fa2a020777fdeb9bef3843b0ff04690385fade6eaf2bb05abfad374"
-  },
-  {
-   "city": "berlin",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/berlin.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:44:33.041Z",
-   "sha256": "3e673c95967574a3010dd1c70b4575ac18dfa65e1016ac94d243ac4b77682f53"
-  },
-  {
-   "city": "bogota",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/bogota.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:49:26.527Z",
-   "sha256": "e610018e1c907d085d53d1db8dad52c0f1d1085d05b6ee6e8c0e774fa339528f"
-  },
-  {
-   "city": "boston",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/boston.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.878Z",
-   "sha256": "b43694ff68e60269e51df4bb3cea8fc7a30be4259b3c14d3d197cc76a0c9ca78"
-  },
-  {
-   "city": "brasilia",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/brasilia.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:50:14.410Z",
-   "sha256": "5e11278341d010bfd928a36e23260523c40d25799672cb80a1389a702d1d0166"
-  },
-  {
-   "city": "bratislava",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/bratislava.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.731Z",
-   "sha256": "30ec70ac0a762c5077ad30f29aaacdf6e42507367fc3cdd14851b7c7f7cb9253"
-  },
-  {
-   "city": "brisbane",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/brisbane.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:01:06.387Z",
-   "sha256": "6443daf2647fd5ec5e10f470b592e8d08c0e0f751033c7bc3e1c70c9f14e6067"
-  },
-  {
-   "city": "brussels",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/brussels.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.744Z",
-   "sha256": "2efe1873a514a259a5ebf494a4eeb102865f2667faf880443cb96fcdb5e8bf32"
-  },
-  {
-   "city": "bucharest",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/bucharest.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.748Z",
-   "sha256": "2a0dc420a3a6a18c47253fc9c98e2d868a2b124f0ced7dbd0cbc16748792ce4c"
-  },
-  {
-   "city": "budapest",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/budapest.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.757Z",
-   "sha256": "7e2590288385f9ffb6fd819bf7104504e3307e63ba7121555625f912c78f9543"
-  },
-  {
-   "city": "buenos-aires",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/buenos-aires.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:50:26.050Z",
-   "sha256": "69617b66972bff85f59423a438114d79673258958bcf5c0bc3bd33f9e1d840c8"
-  },
-  {
-   "city": "cairo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/cairo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:43:45.472Z",
-   "sha256": "8ca67ff7246708ede05bb6ef2e93f403b45d891416c58e15dc9b7c7e41f01758"
-  },
-  {
-   "city": "cape-town",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/cape-town.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:44:30.801Z",
-   "sha256": "a33c72255ba0cef01be6b03ebcdc2332a8d34e2abc1a994ce1e69dca31905bf2"
-  },
-  {
-   "city": "caracas",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/caracas.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:01:11.800Z",
-   "sha256": "b0769c26539f704bb894ee03d5cc6b06844b5a67146069c2c0b6fb4f1e2359df"
-  },
-  {
-   "city": "casablanca",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/casablanca.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:45:13.206Z",
-   "sha256": "45faf22160ccae0d4978e25630c77d4a7a10fdceaf5eccbe98f5b3fa6c2bb8ee"
-  },
-  {
-   "city": "chennai",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/chennai.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.694Z",
-   "sha256": "eb80d6740ac6ec68a0bb680df18e5b1cade43fa9d300b145913582933c315247"
-  },
-  {
-   "city": "chicago",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/chicago.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.888Z",
-   "sha256": "ca0f04ddd81f6ac3b8e47fb0178f47c47a341e890cce167291115010b4446046"
-  },
-  {
-   "city": "christchurch",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/christchurch.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:57:48.711Z",
-   "sha256": "d067e36eeee38757f97c20dfdf30cd468ec03983d8e0cc0780ea63e3cffe0f9d"
-  },
-  {
-   "city": "colombo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/colombo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.702Z",
-   "sha256": "92bc4263e09215f1015912f1e201d438be4102bd108f09b42edb11156c53f2a8"
-  },
-  {
-   "city": "copenhagen",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/copenhagen.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:16:31.769Z",
-   "sha256": "48b63f02bd88f43bcb1e73f79d9404884fa893baff259e93c5225f5fe9a4c411"
-  },
-  {
-   "city": "dakar",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/dakar.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:45:24.211Z",
-   "sha256": "887529f2783e11190daad95eb8411f0ea17df2dc42c86bf2873e451bc7c7e815"
-  },
-  {
-   "city": "damascus",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/damascus.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.713Z",
-   "sha256": "d0ec7a919d807e3db483bd0877413030142e5b133c9ebc5518196702a4439bce"
-  },
-  {
-   "city": "dar-es-salaam",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/dar-es-salaam.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:46:09.466Z",
-   "sha256": "60de2c0f5b356c46771662f6e42c05969893d5cdf62508e338875114348e8870"
-  },
-  {
-   "city": "delhi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/delhi.json",
-   "count": 139,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.717Z",
-   "sha256": "1cc988e52f333a264dd3797dcbe688535cc29969b310d1d27fa3c5e02f84e74b"
-  },
-  {
-   "city": "dhaka",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/dhaka.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:22:46.722Z",
-   "sha256": "c5e8e6a674becdb24f8fffa5a138a3a8265d59d37e5499ff0d5e4d4ac08743d8"
-  },
-  {
-   "city": "doha",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/doha.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:29:51.757Z",
-   "sha256": "e255ce5543063920e9220bfa5a1cd4b0f13e7aeb62349a877bd123914627264d"
-  },
-  {
-   "city": "dubai",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/dubai.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:30:06.431Z",
-   "sha256": "b7c4488789218188580a8ff8e5d1171f77d53d68f44d266a98e57232ba619e8d"
-  },
-  {
-   "city": "dublin",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/dublin.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T22:19:22.287Z",
-   "sha256": "131fddb88bc6f14bd61b83271f6d5fd8acc73a5edf33bba27e3dfc7e93897e7a"
-  },
-  {
-   "city": "durban",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/durban.json",
-   "count": 150,
-   "coverage": "disk",
-   "at": "2026-12-03T23:06:21.514Z",
-   "sha256": "af35ef91c281345a09198aa0040f6b2f02865210a5bf7aa3beb5659c934f9f6d"
-  },
-  {
-   "city": "edinburgh",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/edinburgh.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T22:20:06.746Z",
-   "sha256": "7602faa796d575f257dbf92ba457b8dc42b8d3f365e62aee7a0162414ff3de96"
-  },
-  {
-   "city": "florence",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/florence.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T22:20:46.290Z",
-   "sha256": "c3f858252b7200af102ff36f7698a7f49461eb3e1cbf2c2071569a2fa7f3b7d8"
-  },
-  {
-   "city": "geneva",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/geneva.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:06:30.646Z",
-   "sha256": "982b4222a69054d3171a23e693eddc326066a4db6aee78905aa1d7d3801a7539"
-  },
-  {
-   "city": "guangzhou",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/guangzhou.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.136Z",
-   "sha256": "e7aeeba06d205fdde34bb0d91e171358c16003f3aa556e27c17d00bf2fe45d39"
-  },
-  {
-   "city": "guatemala-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/guatemala-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.892Z",
-   "sha256": "9ce5b372387f8f09ef1dca64d936029a4d6b701f620fc52870bd2d5f7b929f20"
-  },
-  {
-   "city": "hanoi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/hanoi.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:30:49.317Z",
-   "sha256": "506564e04931a7ebce0568195b403a11908d5e1a723543b654838d5c9c2c5ac5"
-  },
-  {
-   "city": "harare",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/harare.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:46:54.282Z",
-   "sha256": "5a2aa561d4734a831a0f16ef15a57233f6f04ded95d634c96b81ea0a87dcb143"
-  },
-  {
-   "city": "havana",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/havana.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.900Z",
-   "sha256": "0f5b1823fbd98467b1a73cec318ab700d03187ac2179a1367e8ac6a84e553dc3"
-  },
-  {
-   "city": "helsinki",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/helsinki.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:18:27.303Z",
-   "sha256": "10cdef4c5711da9ba95f217fd390e6a61a8e0018e632f0c466935912366544eb"
-  },
-  {
-   "city": "ho-chi-minh-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/ho-chi-minh-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:31:31.987Z",
-   "sha256": "e89d88488bcf78c4de414f8e068bf0cecbec7f63e2c54c4063622b55aace2973"
-  },
-  {
-   "city": "hong-kong",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/hong-kong.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:32:25.367Z",
-   "sha256": "237741addc76d390a4376fa72316d6400d6cc26fb6a8a83fb2f3d4aa3ac3ca3d"
-  },
-  {
-   "city": "honolulu",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/honolulu.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.904Z",
-   "sha256": "d1112d11c7405c0e858f4b3e21d97b193a405edef00d29cc7d47b77f4074c2de"
-  },
-  {
-   "city": "islamabad",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/islamabad.json",
-   "count": 172,
-   "coverage": "disk",
-   "at": "2026-12-03T22:33:19.251Z",
-   "sha256": "f3d6ec0dfb678f58e746eec485a7dd9d8f0eeb93d923f1ceb365beb3e4ae57c3"
-  },
-  {
-   "city": "istanbul",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/istanbul.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.159Z",
-   "sha256": "a2f0bc2333cf5d49a547c2cc2dc1ade136fb809010eff05b0aa21195d5dbb6db"
-  },
-  {
-   "city": "jakarta",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/jakarta.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.163Z",
-   "sha256": "58e78c807ca3a1e0268485a3f863ead1f8725dd33a0a8778556a4ad4d5474c47"
-  },
-  {
-   "city": "jeddah",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/jeddah.json",
-   "count": 81,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.165Z",
-   "sha256": "d576242378551b2490b8e4dfc0617ddf32adc1d5a4e6a619b1dde3f0bb0aec3d"
-  },
-  {
-   "city": "jerusalem",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/jerusalem.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.168Z",
-   "sha256": "c5ab2adb2d60169d4a0d1348a697c968a4680a75fda971d2adb5be69343ef294"
-  },
-  {
-   "city": "johannesburg",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/johannesburg.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:02:08.770Z",
-   "sha256": "3fdc813f17f076feb2a82cd5a4199e7652b85af9c01f43d81110497d2672364d"
-  },
-  {
-   "city": "kabul",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kabul.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.172Z",
-   "sha256": "96f947dab25333f7fcd76711094abe71ea233981b3888a9bab331d048755a811"
-  },
-  {
-   "city": "kampala",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kampala.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:47:38.408Z",
-   "sha256": "0a1298c95ace94e199c96e86c1427aa2f2b6fa7d10bc7b16cf3bce59c2bbb31e"
-  },
-  {
-   "city": "karachi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/karachi.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:34:43.178Z",
-   "sha256": "6355a54fc6427be204f247fabf7ac7e86021e97f4000edf34bab414a5407301f"
-  },
-  {
-   "city": "kathmandu",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kathmandu.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.851Z",
-   "sha256": "0e535aa1aa30706acc085fbb526be996ae32f97330a9e8bc9ac333cff04e7344"
-  },
-  {
-   "city": "kigali",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kigali.json",
-   "count": 188,
-   "coverage": "disk",
-   "at": "2026-12-03T23:03:17.571Z",
-   "sha256": "80a2e3113a50174b74880312c6f57d7022df641b95bda8e5e8cbbb6a6c5b3adf"
-  },
-  {
-   "city": "kingston",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kingston.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.908Z",
-   "sha256": "d9ebb2b243895ac62c05477fb965fa25116f083c26b3fcf382f2874e2120e01e"
-  },
-  {
-   "city": "kinshasa",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kinshasa.json",
-   "count": 110,
-   "coverage": "disk",
-   "at": "2026-12-03T22:47:49.402Z",
-   "sha256": "d7b8ba46f7c26543a9e859671b1a79c5815cfc381b9bd1a9aad1d1638dfd4941"
-  },
-  {
-   "city": "kolkata",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kolkata.json",
-   "count": 106,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.854Z",
-   "sha256": "44e417f97965cfbf43484b1ae915386f9126a73cfb534e98f410e33fd5cabce5"
-  },
-  {
-   "city": "kuala-lumpur",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kuala-lumpur.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.860Z",
-   "sha256": "f054085b701a70aef068e468d6b379d5da1e355a5304553e6a326892abeb2346"
-  },
-  {
-   "city": "kuwait-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kuwait-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.864Z",
-   "sha256": "ba43bd85ed49b4f2e05e168b6138aee9eaaa80a44008a06b77363dd1001d9b43"
-  },
-  {
-   "city": "kyiv",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kyiv.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:18:27.336Z",
-   "sha256": "0e13f186baa79407c3884771aa03df79db62d349b93897513c67cff88746e6c6"
-  },
-  {
-   "city": "kyoto",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/kyoto.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.892Z",
-   "sha256": "f05fb8d5ee90bd27a9f44891d9591cd7a35acddb03a434202f0dd83ed3ec8b71"
-  },
-  {
-   "city": "lagos",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/lagos.json",
-   "count": 45,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.877Z",
-   "sha256": "0114def5e5e44f5808bbf7eba1ab00c2117071c08621902c8904c5cbe03886b7"
-  },
-  {
-   "city": "lahore",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/lahore.json",
-   "count": 53,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.895Z",
-   "sha256": "29c9fae8d39885f2decabbb69ecbb8df95828acbb3cb509a673f0f19b6a07457"
-  },
-  {
-   "city": "las-vegas",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/las-vegas.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.910Z",
-   "sha256": "17de75e5e9813a442b449c8ae7dbec88deeedf8a4416b58fb1927e6c5f3a0fb7"
-  },
-  {
-   "city": "lima",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/lima.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:51:10.232Z",
-   "sha256": "012aeaabd64d6cb543a16bc0598617b28121f6c51e4e6fb63091035f0022571e"
-  },
-  {
-   "city": "lisbon",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/lisbon.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:40:30.654Z",
-   "sha256": "34b8149d92c462664a956eaf2395e6fc9e7b3e3da2ec1e15b02e07af1b45e33d"
-  },
-  {
-   "city": "ljubljana",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/ljubljana.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:18:27.343Z",
-   "sha256": "f3cdc014903fe5dc7c8ba2885d9ba1d352a72fd4df76e5fea16008cfe51ae47c"
-  },
-  {
-   "city": "london",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/london.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:18:27.360Z",
-   "sha256": "8ab32fccc48b850cc8ce4ad4495c891072834265fedea201aaa8fd226144c3c8"
-  },
-  {
-   "city": "los-angeles",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/los-angeles.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:54:46.915Z",
-   "sha256": "9dd249ea1cd6f6bc5c0123f323b335d1d3b33fcb6d5276b82a881950f39e7ae8"
-  },
-  {
-   "city": "luanda",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/luanda.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.880Z",
-   "sha256": "78d1d7e2529af30b497d5ca15e9e8d72771e72d974366a05d776431567dc911a"
-  },
-  {
-   "city": "luxembourg-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/luxembourg-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.621Z",
-   "sha256": "f38400b794e2bf0ab488c85c8c4356c9f8e89bda2a884f8dbe9a44e12a7e85ae"
-  },
-  {
-   "city": "madrid",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/madrid.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:42:10.813Z",
-   "sha256": "2a0f2cab642508651eeed730782b09f6d51a6fcde563f86a6caeffd97bf94af4"
-  },
-  {
-   "city": "manila",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/manila.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.900Z",
-   "sha256": "8ca767adb06293f93fe13f1e555c2a5b737ea8d4f69a3366e77468b811a9f4da"
-  },
-  {
-   "city": "maputo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/maputo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.889Z",
-   "sha256": "9ed87d555ee58bc5f237b342ab3a32b22d4ae093769d430ce4c65c79c3b13ce3"
-  },
-  {
-   "city": "marrakesh",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/marrakesh.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.897Z",
-   "sha256": "13549cd4fa5a3ff32ff80bddb90e2ace17603404c67730d6872aa936db17027b"
-  },
-  {
-   "city": "melbourne",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/melbourne.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:58:05.699Z",
-   "sha256": "b1fa1f455979c585e3727d9962a7650c31b826a11a2b48551c3fb418c972c220"
-  },
-  {
-   "city": "mexico-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/mexico-city.json",
-   "count": 248,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.050Z",
-   "sha256": "5a1c9bb268bb97c6fcdc17c2d85dbc9dff622f20e52f699dcec28f21c3b19975"
-  },
-  {
-   "city": "miami",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/miami.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.053Z",
-   "sha256": "407f998e3d1d6894b6ca5b2c4c91af8fe166f17d655f4a3ca92f2cb59f5a7d82"
-  },
-  {
-   "city": "milan",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/milan.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.633Z",
-   "sha256": "5816043006d3bf7776c4bd4936be7ce923232438270d064562874256cf9d1687"
-  },
-  {
-   "city": "monaco",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/monaco.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.638Z",
-   "sha256": "a36e64b1bc2f71153b8aefd3aca54735437f591047553240dfa598562698e462"
-  },
-  {
-   "city": "montevideo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/montevideo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:51:58.437Z",
-   "sha256": "9932bed06ec4c488bf81680f4807d5e2edd26c03c66b11c118a1c60bc4ec1f94"
-  },
-  {
-   "city": "montreal",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/montreal.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.057Z",
-   "sha256": "26259d12739167554399ec941ab17fe09d8e284329eae19df874df2683f85925"
-  },
-  {
-   "city": "moscow",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/moscow.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.651Z",
-   "sha256": "0023f01c303215d6527cadd2bd1222afa0c1554becddc17d19571cc5aa7b44d8"
-  },
-  {
-   "city": "mumbai",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/mumbai.json",
-   "count": 147,
-   "coverage": "disk",
-   "at": "2026-12-03T22:35:35.903Z",
-   "sha256": "b27efc7766e282813b7807aa1d7b20d934932e5b99b2fa7a51385eea31b1ec2a"
-  },
-  {
-   "city": "munich",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/munich.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.664Z",
-   "sha256": "17cd4cf87016683a90fb92801864e41057c7a158c00452ac9ae23ce309aa3d5e"
-  },
-  {
-   "city": "muscat",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/muscat.json",
-   "count": 46,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.720Z",
-   "sha256": "5ad0c708fc463f8a01c8e743ec399a91133f67c4085fd8380e9e6cf5b2043e68"
-  },
-  {
-   "city": "nairobi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/nairobi.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.906Z",
-   "sha256": "8d72759cc30dbdf08409fd6d529aa29185f339afb784e9d99c154e067cb43932"
-  },
-  {
-   "city": "naples",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/naples.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.671Z",
-   "sha256": "9666ed2e1a8b4824bc530c3d1f331db891e0ebc91947cd5018f4e0108b807a99"
-  },
-  {
-   "city": "new-york-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/new-york-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.067Z",
-   "sha256": "2b2da98172e5f9b1121284b22421be15fc2dd06f36d30b8e5d7da1e2a7cae177"
-  },
-  {
-   "city": "nicosia",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/nicosia.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.728Z",
-   "sha256": "5ea3c2e45cfbbb119227dededa175623c9fec8d520f3cda8b04737944fefe8bb"
-  },
-  {
-   "city": "osaka",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/osaka.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.768Z",
-   "sha256": "9060c7476ae39261a7ecabcafc21cfd27078c2868f4ed481aff17b0e8312c0a5"
-  },
-  {
-   "city": "oslo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/oslo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.680Z",
-   "sha256": "dd748c83c111aeeca9748df37ab2164d0309ac9aa2a7a19501b3d7c8fdb8216f"
-  },
-  {
-   "city": "panama-city",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/panama-city.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.072Z",
-   "sha256": "b9ab5eb4bb88e5f7ddc144a7c483e0498259d7a0e52218d4e6d2b4dd071fd673"
-  },
-  {
-   "city": "paris",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/paris.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:43:37.825Z",
-   "sha256": "cdae142d85f1a6d8f5b799b3be9efa27092436f984cf8c1db3020c2dc7c1c366"
-  },
-  {
-   "city": "perth",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/perth.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T23:07:26.037Z",
-   "sha256": "ae176c4bad7505183ae32af35d221b5f34f6d073e05541f4df3aa5a94eebfb49"
-  },
-  {
-   "city": "phnom-penh",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/phnom-penh.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.772Z",
-   "sha256": "da425f176e9cdb4617385ff7722771f30b6a6889f9a479f07cbe9c750f5833bd"
-  },
-  {
-   "city": "port-moresby",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/port-moresby.json",
-   "count": 46,
-   "coverage": "disk",
-   "at": "2026-12-03T22:58:51.043Z",
-   "sha256": "84ef1bc5a3c78017f037820d3175ec8072488fd385e25bacfdfc56bc92b767fd"
-  },
-  {
-   "city": "porto-alegre",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/porto-alegre.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:52:48.685Z",
-   "sha256": "f2967cfa262048151353d4932e7a6642a6cbad8e9261b2835941e692d38eadf2"
-  },
-  {
-   "city": "porto",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/porto.json",
-   "count": 200,
-   "coverage": "disk",
-   "at": "2026-12-03T21:41:10.589Z",
-   "sha256": "83b83a4a5b2a10215acd98093f7be3efe6632b6153d5215441fe40841832961a"
-  },
-  {
-   "city": "prague",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/prague.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:13:34.695Z",
-   "sha256": "0e8024ca0fdde963263a535d0233cbd9624c2592378630009e210dc355d8ba1f"
-  },
-  {
-   "city": "pretoria",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/pretoria.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.912Z",
-   "sha256": "303e8def806186f0556933a7ecb8e029c6c938c65ae02263332c5d08246afae7"
-  },
-  {
-   "city": "quito",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/quito.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:52:58.685Z",
-   "sha256": "66a845922c0ad582650953d1a9951135d71a741c7ceb0b5ef50ad84765f09273"
-  },
-  {
-   "city": "recife",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/recife.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:53:54.369Z",
-   "sha256": "38d1094ac64baffd6ceb219ed00c894d12317d27b3b3de270da3ac57befb6207"
-  },
-  {
-   "city": "reykjavik",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/reykjavik.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.375Z",
-   "sha256": "ba20af6ba5c2261df8e046415a471f56a6ec7176ff19fc04073bfd5f1e2957c0"
-  },
-  {
-   "city": "riga",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/riga.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.383Z",
-   "sha256": "cd147b723c950ef8ed3845799b7d2cb1ce47799b0b7877533406957d57e8570e"
-  },
-  {
-   "city": "rio-de-janeiro",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/rio-de-janeiro.json",
-   "count": 266,
-   "coverage": "disk",
-   "at": "2026-12-03T22:53:54.372Z",
-   "sha256": "bded8adac7760f62fdd5ced44f766aa88dbcad2967129eeb1f7ff1c635acf4d1"
-  },
-  {
-   "city": "riyadh",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/riyadh.json",
-   "count": 90,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.775Z",
-   "sha256": "bbe54ad5ecb9369b9836165792e4b0094a88521c687176c63fc77e602681ecd2"
-  },
-  {
-   "city": "rome",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/rome.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.392Z",
-   "sha256": "fed844e8d0298e999b187fa78b1430d0b343bde475ed63bad44726ad92363997"
-  },
-  {
-   "city": "saint-petersburg",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/saint-petersburg.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.402Z",
-   "sha256": "d4c591569afe80d8a24d54fe4dc4497e2d51842cc1ff66452d3f1adf5e2b2541"
-  },
-  {
-   "city": "salvador",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/salvador.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:53:54.377Z",
-   "sha256": "d9c7d443d0a9bc9864fe1e842532b4a81b3849d94159bd653690aaff4c223ba1"
-  },
-  {
-   "city": "san-francisco",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/san-francisco.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.078Z",
-   "sha256": "8c1d96803a356d45eb0d5d0360be20df14abc00dd06125cbe4f92d24f559c9c2"
-  },
-  {
-   "city": "san-juan",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/san-juan.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.082Z",
-   "sha256": "fe9145c4a1d31060037644cf935b9325996bc7e6304e6b0d321257b2642b263e"
-  },
-  {
-   "city": "santiago",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/santiago.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:53:54.389Z",
-   "sha256": "9d1d3596a68b1f53c95c41fccaf4b8062e4e5dc2f55c9b30e7a01616956c046d"
-  },
-  {
-   "city": "santo-domingo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/santo-domingo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:55:33.085Z",
-   "sha256": "8ca2a31b1895ec5016a8963c4e854008604ba869b3fdc2e3f0ca8eb188565134"
-  },
-  {
-   "city": "sao-paulo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/sao-paulo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:53:54.396Z",
-   "sha256": "720a2a6f5c430f52195ab90c2a8016be1a76349b5d51df8cf7b7b26561e4f0f0"
-  },
-  {
-   "city": "sarajevo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/sarajevo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.407Z",
-   "sha256": "a796bd309de2e0c54a0cea2d66eeed7207d46164d16f3009b318bb6c483023a4"
-  },
-  {
-   "city": "seattle",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/seattle.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:56:27.485Z",
-   "sha256": "aa1d541fe036759d2ebdcaadd44c6fea31d0f74b592f3faf5fd0b9471624beed"
-  },
-  {
-   "city": "seoul",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/seoul.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.811Z",
-   "sha256": "1c305c1fb9e0a08ae7c01e3f9e5bb7cb66e0a08b22ebe539391a9f9d35da30ee"
-  },
-  {
-   "city": "shanghai",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/shanghai.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.817Z",
-   "sha256": "ffe46e31e89409c69f3ee109556401a2f9b299cc3d73aef29d50c1b67fab4561"
-  },
-  {
-   "city": "shenzhen",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/shenzhen.json",
-   "count": 192,
-   "coverage": "disk",
-   "at": "2026-12-03T22:36:32.820Z",
-   "sha256": "2a2b0231ad3f99b8ce30bfc7b184c9e1530a5f284963a953d3d08f9093b45db6"
-  },
-  {
-   "city": "singapore",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/singapore.json",
-   "count": 227,
-   "coverage": "disk",
-   "at": "2026-12-03T22:37:07.555Z",
-   "sha256": "f808a587cd42682e4dd733efae971a7626db0897136ff327f22c2e64f5e5db9d"
-  },
-  {
-   "city": "skopje",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/skopje.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.415Z",
-   "sha256": "2d8a90cefe254f6b597c995c26859c3a1d7e8c7f04013fa7037bbdb4a25f189c"
-  },
-  {
-   "city": "sofia",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/sofia.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.441Z",
-   "sha256": "c98c51cf5f37ec471e108317500ac0c4780d1fa1731e389ba6ce2e104a810dfd"
-  },
-  {
-   "city": "stockholm",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/stockholm.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:14:27.449Z",
-   "sha256": "c7f77b23270835293a58b835226bf5d19d4aa5e2dbd66c32323a52fa0c7c9c70"
-  },
-  {
-   "city": "suva",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/suva.json",
-   "count": 69,
-   "coverage": "disk",
-   "at": "2026-12-03T22:59:23.191Z",
-   "sha256": "726cf23ec44e4bc0fef1ef214e65cf62dcb1c7e8550c52d44f77123f6b7794da"
-  },
-  {
-   "city": "sydney",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/sydney.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T23:00:00.729Z",
-   "sha256": "4f8743b4272fad6baeca1451ef84f0251ddbd279ecd9d2a237b94f39288818e0"
-  },
-  {
-   "city": "taipei",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/taipei.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:37:45.331Z",
-   "sha256": "cffbff5d810a8c459a7c5a7aa91e27fc23a8d89cec6a9b6bc9636755b7378984"
-  },
-  {
-   "city": "tallinn",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tallinn.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.053Z",
-   "sha256": "686b3393a8b1d07351e14591f7f6f717269170c50e40695f36d41da4fc023f72"
-  },
-  {
-   "city": "tashkent",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tashkent.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:38:29.077Z",
-   "sha256": "ae96a5f0ecf07086489f5a18a1b334816f47ed57a1e043c86bc7e7015d3fd0b8"
-  },
-  {
-   "city": "tbilisi",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tbilisi.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.402Z",
-   "sha256": "1128cf317b0a345a6e552cfd8069a4654557cbb52867891971bb63010c46504d"
-  },
-  {
-   "city": "tehran",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tehran.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.408Z",
-   "sha256": "eefe61dc8f40be8a00e631890e72dea3841579d826cbb6d041f7bf307998351b"
-  },
-  {
-   "city": "tel-aviv",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tel-aviv.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.415Z",
-   "sha256": "48ebf0b8014cebc1448572b10c3cededf0860201cd1bef58fe8d15a2ab5d1bc0"
-  },
-  {
-   "city": "tirana",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tirana.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.063Z",
-   "sha256": "7667c96aa2af60cee60006251b481168c37066e5d674752a74284877f17b0e21"
-  },
-  {
-   "city": "tokyo",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tokyo.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.434Z",
-   "sha256": "72f8a05f2be4621742143e13e33732c3c5056f07f2625ac86e6fe460b22b6b73"
-  },
-  {
-   "city": "toronto",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/toronto.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:56:27.493Z",
-   "sha256": "48a96487003164a5870165f468b3c0e8223685ca777d04cb18bf8d4d34b36662"
-  },
-  {
-   "city": "tripoli",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tripoli.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.921Z",
-   "sha256": "6c26ae1aa44857610ffafeb1f3ae8ed4ba368533dc3dd5be9657c57f72dbe44e"
-  },
-  {
-   "city": "tunis",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/tunis.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:48:42.931Z",
-   "sha256": "8cddd707462c7441f2894dde884eef03d54a6087ae7febb0945b7e01dda06364"
-  },
-  {
-   "city": "ulaanbaatar",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/ulaanbaatar.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.446Z",
-   "sha256": "385fd38e51e6b197de78eeacd364cd0b44bf5710d588a322bb9addaf315b8c95"
-  },
-  {
-   "city": "valletta",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/valletta.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.068Z",
-   "sha256": "4fc955ff289d31954283a1ad4722cb2f7b546c38270bedd7cc86372ecd86796e"
-  },
-  {
-   "city": "vancouver",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/vancouver.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:56:27.499Z",
-   "sha256": "ac282c1d22dfdf58c263836eef739c4328ce852d4e32ea6375d27fc780e10d90"
-  },
-  {
-   "city": "venice",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/venice.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.077Z",
-   "sha256": "854c2a0e87185567677582e33b1a792c376c94a957b698eff6db477438a922b3"
-  },
-  {
-   "city": "vienna",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/vienna.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.090Z",
-   "sha256": "21a9e7e759b83a165b5c34b8fd13d487e9b0d23b9edc00a3ba1082f8a83a9a50"
-  },
-  {
-   "city": "vientiane",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/vientiane.json",
-   "count": 231,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.449Z",
-   "sha256": "c73ca89d7e458fc6da872ec913c3e30ca294a9aff93a100d7b7b2c9129a6b4a0"
-  },
-  {
-   "city": "vilnius",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/vilnius.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.118Z",
-   "sha256": "f06a5f9d5231868fc71a3a34053a35a158e18ed0ef10d1f6b7fc86a02f814195"
-  },
-  {
-   "city": "warsaw",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/warsaw.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.137Z",
-   "sha256": "d2e71de67222a4360f01810f75169740b9f80733a49101592217d3af46e7788f"
-  },
-  {
-   "city": "washington-d-c",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/washington-d-c.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:56:27.504Z",
-   "sha256": "342208823376e8baff532257bd6b22319581e632a1f08468a517c31ac641232e"
-  },
-  {
-   "city": "wellington",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/wellington.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T23:00:00.737Z",
-   "sha256": "f11f7d73c61ce0d8f2745f072b6d6ccd98373f6d0c15b3aec48a92b6d4b79ebf"
-  },
-  {
-   "city": "yangon",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/yangon.json",
-   "count": 197,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.452Z",
-   "sha256": "f230a24888a8334175b0e29f88055d8ac2d2ea790e27a5a57bca69d835c8d916"
-  },
-  {
-   "city": "yerevan",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/yerevan.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:23:43.469Z",
-   "sha256": "98f5f89db158f52835e6ebe3dc3e59a7f7c3370a813eddada44d4d2068409c66"
-  },
-  {
-   "city": "zagreb",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/zagreb.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:17:41.148Z",
-   "sha256": "8d1cf958571bea1b2757867b3d26ede639589fa83416ac817281889673ff96f2"
-  },
-  {
-   "city": "zurich",
-   "date": "2026-12-03",
-   "file": "osm/2026-12-03/zurich.json",
-   "count": 300,
-   "coverage": "disk",
-   "at": "2026-12-03T22:15:20.142Z",
-   "sha256": "0afac8d58fa9d55882237d7511b4924fd12940faafd5b85c9aa15e03778c7f09"
-  }
- ]
+  "version": 1,
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "datasets": [
+    {
+      "path": "osm/2026-12-03/abu-dhabi.json",
+      "day": "2026-12-03",
+      "count": 250,
+      "bytes": 61194,
+      "sha256": "d8455a310df2a94e72da18ce14249e31d307c04e8ed1f500caae7735947c22da",
+      "at": "2026-12-03T22:24:44.851Z"
+    },
+    {
+      "path": "osm/2026-12-03/abuja.json",
+      "day": "2026-12-03",
+      "count": 73,
+      "bytes": 19554,
+      "sha256": "308b606c74a6541c45e110cfc17794cf1d0b233bb051919f298da52bb22a8d21",
+      "at": "2026-12-03T23:04:49.254Z"
+    },
+    {
+      "path": "osm/2026-12-03/accra.json",
+      "day": "2026-12-03",
+      "count": 256,
+      "bytes": 69851,
+      "sha256": "7465fe3dd3d80b55ca337d0e03836a7bfa5e9af4eea670c8b1f0c61c58d5b857",
+      "at": "2026-12-03T22:41:16.142Z"
+    },
+    {
+      "path": "osm/2026-12-03/addis-ababa.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 72290,
+      "sha256": "ec3287db37ee619b9ca2a027eae4e5816be6f26afca0c13ec558795408d8fe7e",
+      "at": "2026-12-03T22:42:03.138Z"
+    },
+    {
+      "path": "osm/2026-12-03/adelaide.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 55450,
+      "sha256": "a621044174d7fc6173d2331b200f13ca855c1d67b3ba3941919d3df1a0a7418a",
+      "at": "2026-12-03T23:08:13.641Z"
+    },
+    {
+      "path": "osm/2026-12-03/alexandria.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 65760,
+      "sha256": "d6f175302e992f21a7122e86acf4d95c278bf2b781c2fdd84d607a27c6bae058",
+      "at": "2026-12-03T22:42:46.733Z"
+    },
+    {
+      "path": "osm/2026-12-03/algiers.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81149,
+      "sha256": "048f6b893c9ec763d8ac67580926034c11c3e06b395fc8ec828544797d3f9969",
+      "at": "2026-12-03T22:43:04.737Z"
+    },
+    {
+      "path": "osm/2026-12-03/almaty.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 87295,
+      "sha256": "f3b2bbcc77db854eeaa2fe1351ec72508145bccef6f7712e83a4f2c9b646b7e4",
+      "at": "2026-12-03T22:25:31.975Z"
+    },
+    {
+      "path": "osm/2026-12-03/amman.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 71877,
+      "sha256": "4c76b28d6f85e688624dc0b3cbe47e44cca766d709007b3d5cddf3b23fedfb6e",
+      "at": "2026-12-03T22:26:16.966Z"
+    },
+    {
+      "path": "osm/2026-12-03/amsterdam.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 106663,
+      "sha256": "83b54a89be4ab9ee71af637742fc3f6cf6b424f015919757066ddfe925846902",
+      "at": "2026-12-03T22:16:31.677Z"
+    },
+    {
+      "path": "osm/2026-12-03/ankara.json",
+      "day": "2026-12-03",
+      "count": 176,
+      "bytes": 47102,
+      "sha256": "3cddf903cb2c33d7baf1dea99cad2abc76b5a1a6057b2561cd54d33678e76cc2",
+      "at": "2026-12-03T22:26:56.887Z"
+    },
+    {
+      "path": "osm/2026-12-03/astana.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 91393,
+      "sha256": "5c4d37713dbe6e6546da6f8527425f3ef9f37137595d42942b38f5f2543f378a",
+      "at": "2026-12-03T22:27:34.720Z"
+    },
+    {
+      "path": "osm/2026-12-03/athens.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89026,
+      "sha256": "871ed83d77b037870d3f10ad0f2b0d4abb4ac9a1323d009e4479facb1759fc09",
+      "at": "2026-12-03T22:16:31.703Z"
+    },
+    {
+      "path": "osm/2026-12-03/auckland.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 58130,
+      "sha256": "5fa37b8f53d329207db13a5f68cb007975a89cb2ce8e4a22dc0da198a30cde24",
+      "at": "2026-12-03T23:05:29.282Z"
+    },
+    {
+      "path": "osm/2026-12-03/baghdad.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80136,
+      "sha256": "876d1cbbc1b33df9c0991882b150296f5336d49863e346aa87a248c5a36b9f27",
+      "at": "2026-12-03T22:28:15.291Z"
+    },
+    {
+      "path": "osm/2026-12-03/baku.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 85844,
+      "sha256": "2b25e53ec94fa8d57cffab997877d180b8de3fd82972a6cbe066c890bd5b5f91",
+      "at": "2026-12-03T22:34:43.130Z"
+    },
+    {
+      "path": "osm/2026-12-03/bangkok.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83439,
+      "sha256": "d69be7f6c5d1f75e571ec24ce7af8d9c4a4d8861347e7245d8ab7329e3298b38",
+      "at": "2026-12-03T22:29:05.449Z"
+    },
+    {
+      "path": "osm/2026-12-03/barcelona.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 56738,
+      "sha256": "97b8ee413bacf8a129e2359ca1d60fd3f768615c043c1bf197dd177507868020",
+      "at": "2026-12-03T21:42:54.925Z"
+    },
+    {
+      "path": "osm/2026-12-03/beijing.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 72456,
+      "sha256": "6abf2a5b9b22903d6142b0f16f943b8c58ec94e480c67139bf66858a4c17d3f7",
+      "at": "2026-12-03T22:22:46.675Z"
+    },
+    {
+      "path": "osm/2026-12-03/beirut.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 66325,
+      "sha256": "d913ed7f338287e995af9f1bee5ee051cc61e272b0def66158edf19176de0278",
+      "at": "2026-12-03T22:22:46.684Z"
+    },
+    {
+      "path": "osm/2026-12-03/belgrade.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89569,
+      "sha256": "529abaee968fa6f82d74151f74dda42f0e3689dd0a84f149e562a299889a3fda",
+      "at": "2026-12-03T22:16:31.719Z"
+    },
+    {
+      "path": "osm/2026-12-03/bengaluru.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76079,
+      "sha256": "24bded442fa2a020777fdeb9bef3843b0ff04690385fade6eaf2bb05abfad374",
+      "at": "2026-12-03T22:22:46.689Z"
+    },
+    {
+      "path": "osm/2026-12-03/berlin.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 83075,
+      "sha256": "3e673c95967574a3010dd1c70b4575ac18dfa65e1016ac94d243ac4b77682f53",
+      "at": "2026-12-03T21:44:33.041Z"
+    },
+    {
+      "path": "osm/2026-12-03/bogota.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76141,
+      "sha256": "e610018e1c907d085d53d1db8dad52c0f1d1085d05b6ee6e8c0e774fa339528f",
+      "at": "2026-12-03T22:49:26.527Z"
+    },
+    {
+      "path": "osm/2026-12-03/boston.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 103226,
+      "sha256": "b43694ff68e60269e51df4bb3cea8fc7a30be4259b3c14d3d197cc76a0c9ca78",
+      "at": "2026-12-03T22:54:46.878Z"
+    },
+    {
+      "path": "osm/2026-12-03/brasilia.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 78050,
+      "sha256": "5e11278341d010bfd928a36e23260523c40d25799672cb80a1389a702d1d0166",
+      "at": "2026-12-03T22:50:14.410Z"
+    },
+    {
+      "path": "osm/2026-12-03/bratislava.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89863,
+      "sha256": "30ec70ac0a762c5077ad30f29aaacdf6e42507367fc3cdd14851b7c7f7cb9253",
+      "at": "2026-12-03T22:16:31.731Z"
+    },
+    {
+      "path": "osm/2026-12-03/brisbane.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 52049,
+      "sha256": "6443daf2647fd5ec5e10f470b592e8d08c0e0f751033c7bc3e1c70c9f14e6067",
+      "at": "2026-12-03T23:01:06.387Z"
+    },
+    {
+      "path": "osm/2026-12-03/brussels.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81703,
+      "sha256": "2efe1873a514a259a5ebf494a4eeb102865f2667faf880443cb96fcdb5e8bf32",
+      "at": "2026-12-03T22:16:31.744Z"
+    },
+    {
+      "path": "osm/2026-12-03/bucharest.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 100094,
+      "sha256": "2a0dc420a3a6a18c47253fc9c98e2d868a2b124f0ced7dbd0cbc16748792ce4c",
+      "at": "2026-12-03T22:16:31.748Z"
+    },
+    {
+      "path": "osm/2026-12-03/budapest.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 112270,
+      "sha256": "7e2590288385f9ffb6fd819bf7104504e3307e63ba7121555625f912c78f9543",
+      "at": "2026-12-03T22:16:31.757Z"
+    },
+    {
+      "path": "osm/2026-12-03/buenos-aires.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 87653,
+      "sha256": "69617b66972bff85f59423a438114d79673258958bcf5c0bc3bd33f9e1d840c8",
+      "at": "2026-12-03T22:50:26.050Z"
+    },
+    {
+      "path": "osm/2026-12-03/cairo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80381,
+      "sha256": "8ca67ff7246708ede05bb6ef2e93f403b45d891416c58e15dc9b7c7e41f01758",
+      "at": "2026-12-03T22:43:45.472Z"
+    },
+    {
+      "path": "osm/2026-12-03/cape-town.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 90007,
+      "sha256": "a33c72255ba0cef01be6b03ebcdc2332a8d34e2abc1a994ce1e69dca31905bf2",
+      "at": "2026-12-03T22:44:30.801Z"
+    },
+    {
+      "path": "osm/2026-12-03/caracas.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 69770,
+      "sha256": "b0769c26539f704bb894ee03d5cc6b06844b5a67146069c2c0b6fb4f1e2359df",
+      "at": "2026-12-03T23:01:11.800Z"
+    },
+    {
+      "path": "osm/2026-12-03/casablanca.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80526,
+      "sha256": "45faf22160ccae0d4978e25630c77d4a7a10fdceaf5eccbe98f5b3fa6c2bb8ee",
+      "at": "2026-12-03T22:45:13.206Z"
+    },
+    {
+      "path": "osm/2026-12-03/chennai.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 68578,
+      "sha256": "eb80d6740ac6ec68a0bb680df18e5b1cade43fa9d300b145913582933c315247",
+      "at": "2026-12-03T22:22:46.694Z"
+    },
+    {
+      "path": "osm/2026-12-03/chicago.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 108256,
+      "sha256": "ca0f04ddd81f6ac3b8e47fb0178f47c47a341e890cce167291115010b4446046",
+      "at": "2026-12-03T22:54:46.888Z"
+    },
+    {
+      "path": "osm/2026-12-03/christchurch.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 97944,
+      "sha256": "d067e36eeee38757f97c20dfdf30cd468ec03983d8e0cc0780ea63e3cffe0f9d",
+      "at": "2026-12-03T22:57:48.711Z"
+    },
+    {
+      "path": "osm/2026-12-03/colombo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80653,
+      "sha256": "92bc4263e09215f1015912f1e201d438be4102bd108f09b42edb11156c53f2a8",
+      "at": "2026-12-03T22:22:46.702Z"
+    },
+    {
+      "path": "osm/2026-12-03/copenhagen.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 78293,
+      "sha256": "48b63f02bd88f43bcb1e73f79d9404884fa893baff259e93c5225f5fe9a4c411",
+      "at": "2026-12-03T22:16:31.769Z"
+    },
+    {
+      "path": "osm/2026-12-03/dakar.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 75727,
+      "sha256": "887529f2783e11190daad95eb8411f0ea17df2dc42c86bf2873e451bc7c7e815",
+      "at": "2026-12-03T22:45:24.211Z"
+    },
+    {
+      "path": "osm/2026-12-03/damascus.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81542,
+      "sha256": "d0ec7a919d807e3db483bd0877413030142e5b133c9ebc5518196702a4439bce",
+      "at": "2026-12-03T22:22:46.713Z"
+    },
+    {
+      "path": "osm/2026-12-03/dar-es-salaam.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76640,
+      "sha256": "60de2c0f5b356c46771662f6e42c05969893d5cdf62508e338875114348e8870",
+      "at": "2026-12-03T22:46:09.466Z"
+    },
+    {
+      "path": "osm/2026-12-03/delhi.json",
+      "day": "2026-12-03",
+      "count": 139,
+      "bytes": 35077,
+      "sha256": "1cc988e52f333a264dd3797dcbe688535cc29969b310d1d27fa3c5e02f84e74b",
+      "at": "2026-12-03T22:22:46.717Z"
+    },
+    {
+      "path": "osm/2026-12-03/dhaka.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 77900,
+      "sha256": "c5e8e6a674becdb24f8fffa5a138a3a8265d59d37e5499ff0d5e4d4ac08743d8",
+      "at": "2026-12-03T22:22:46.722Z"
+    },
+    {
+      "path": "osm/2026-12-03/doha.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 73061,
+      "sha256": "e255ce5543063920e9220bfa5a1cd4b0f13e7aeb62349a877bd123914627264d",
+      "at": "2026-12-03T22:29:51.757Z"
+    },
+    {
+      "path": "osm/2026-12-03/dubai.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 77775,
+      "sha256": "b7c4488789218188580a8ff8e5d1171f77d53d68f44d266a98e57232ba619e8d",
+      "at": "2026-12-03T22:30:06.431Z"
+    },
+    {
+      "path": "osm/2026-12-03/dublin.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 64139,
+      "sha256": "131fddb88bc6f14bd61b83271f6d5fd8acc73a5edf33bba27e3dfc7e93897e7a",
+      "at": "2026-12-03T22:19:22.287Z"
+    },
+    {
+      "path": "osm/2026-12-03/durban.json",
+      "day": "2026-12-03",
+      "count": 150,
+      "bytes": 40035,
+      "sha256": "af35ef91c281345a09198aa0040f6b2f02865210a5bf7aa3beb5659c934f9f6d",
+      "at": "2026-12-03T23:06:21.514Z"
+    },
+    {
+      "path": "osm/2026-12-03/edinburgh.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 76646,
+      "sha256": "7602faa796d575f257dbf92ba457b8dc42b8d3f365e62aee7a0162414ff3de96",
+      "at": "2026-12-03T22:20:06.746Z"
+    },
+    {
+      "path": "osm/2026-12-03/florence.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 59955,
+      "sha256": "c3f858252b7200af102ff36f7698a7f49461eb3e1cbf2c2071569a2fa7f3b7d8",
+      "at": "2026-12-03T22:20:46.290Z"
+    },
+    {
+      "path": "osm/2026-12-03/geneva.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 66990,
+      "sha256": "982b4222a69054d3171a23e693eddc326066a4db6aee78905aa1d7d3801a7539",
+      "at": "2026-12-03T23:06:30.646Z"
+    },
+    {
+      "path": "osm/2026-12-03/guangzhou.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 72723,
+      "sha256": "e7aeeba06d205fdde34bb0d91e171358c16003f3aa556e27c17d00bf2fe45d39",
+      "at": "2026-12-03T22:34:43.136Z"
+    },
+    {
+      "path": "osm/2026-12-03/guatemala-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80038,
+      "sha256": "9ce5b372387f8f09ef1dca64d936029a4d6b701f620fc52870bd2d5f7b929f20",
+      "at": "2026-12-03T22:54:46.892Z"
+    },
+    {
+      "path": "osm/2026-12-03/hanoi.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84312,
+      "sha256": "506564e04931a7ebce0568195b403a11908d5e1a723543b654838d5c9c2c5ac5",
+      "at": "2026-12-03T22:30:49.317Z"
+    },
+    {
+      "path": "osm/2026-12-03/harare.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84060,
+      "sha256": "5a2aa561d4734a831a0f16ef15a57233f6f04ded95d634c96b81ea0a87dcb143",
+      "at": "2026-12-03T22:46:54.282Z"
+    },
+    {
+      "path": "osm/2026-12-03/havana.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 90157,
+      "sha256": "0f5b1823fbd98467b1a73cec318ab700d03187ac2179a1367e8ac6a84e553dc3",
+      "at": "2026-12-03T22:54:46.900Z"
+    },
+    {
+      "path": "osm/2026-12-03/helsinki.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 107642,
+      "sha256": "10cdef4c5711da9ba95f217fd390e6a61a8e0018e632f0c466935912366544eb",
+      "at": "2026-12-03T22:18:27.303Z"
+    },
+    {
+      "path": "osm/2026-12-03/ho-chi-minh-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80214,
+      "sha256": "e89d88488bcf78c4de414f8e068bf0cecbec7f63e2c54c4063622b55aace2973",
+      "at": "2026-12-03T22:31:31.987Z"
+    },
+    {
+      "path": "osm/2026-12-03/hong-kong.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 88367,
+      "sha256": "237741addc76d390a4376fa72316d6400d6cc26fb6a8a83fb2f3d4aa3ac3ca3d",
+      "at": "2026-12-03T22:32:25.367Z"
+    },
+    {
+      "path": "osm/2026-12-03/honolulu.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 101245,
+      "sha256": "d1112d11c7405c0e858f4b3e21d97b193a405edef00d29cc7d47b77f4074c2de",
+      "at": "2026-12-03T22:54:46.904Z"
+    },
+    {
+      "path": "osm/2026-12-03/islamabad.json",
+      "day": "2026-12-03",
+      "count": 172,
+      "bytes": 48037,
+      "sha256": "f3d6ec0dfb678f58e746eec485a7dd9d8f0eeb93d923f1ceb365beb3e4ae57c3",
+      "at": "2026-12-03T22:33:19.251Z"
+    },
+    {
+      "path": "osm/2026-12-03/istanbul.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 82922,
+      "sha256": "a2f0bc2333cf5d49a547c2cc2dc1ade136fb809010eff05b0aa21195d5dbb6db",
+      "at": "2026-12-03T22:34:43.159Z"
+    },
+    {
+      "path": "osm/2026-12-03/jakarta.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80047,
+      "sha256": "58e78c807ca3a1e0268485a3f863ead1f8725dd33a0a8778556a4ad4d5474c47",
+      "at": "2026-12-03T22:34:43.163Z"
+    },
+    {
+      "path": "osm/2026-12-03/jeddah.json",
+      "day": "2026-12-03",
+      "count": 81,
+      "bytes": 22317,
+      "sha256": "d576242378551b2490b8e4dfc0617ddf32adc1d5a4e6a619b1dde3f0bb0aec3d",
+      "at": "2026-12-03T22:34:43.165Z"
+    },
+    {
+      "path": "osm/2026-12-03/jerusalem.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 75640,
+      "sha256": "c5ab2adb2d60169d4a0d1348a697c968a4680a75fda971d2adb5be69343ef294",
+      "at": "2026-12-03T22:34:43.168Z"
+    },
+    {
+      "path": "osm/2026-12-03/johannesburg.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 54066,
+      "sha256": "3fdc813f17f076feb2a82cd5a4199e7652b85af9c01f43d81110497d2672364d",
+      "at": "2026-12-03T23:02:08.770Z"
+    },
+    {
+      "path": "osm/2026-12-03/kabul.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 72956,
+      "sha256": "96f947dab25333f7fcd76711094abe71ea233981b3888a9bab331d048755a811",
+      "at": "2026-12-03T22:34:43.172Z"
+    },
+    {
+      "path": "osm/2026-12-03/kampala.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81594,
+      "sha256": "0a1298c95ace94e199c96e86c1427aa2f2b6fa7d10bc7b16cf3bce59c2bbb31e",
+      "at": "2026-12-03T22:47:38.408Z"
+    },
+    {
+      "path": "osm/2026-12-03/karachi.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 103089,
+      "sha256": "6355a54fc6427be204f247fabf7ac7e86021e97f4000edf34bab414a5407301f",
+      "at": "2026-12-03T22:34:43.178Z"
+    },
+    {
+      "path": "osm/2026-12-03/kathmandu.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76064,
+      "sha256": "0e535aa1aa30706acc085fbb526be996ae32f97330a9e8bc9ac333cff04e7344",
+      "at": "2026-12-03T22:35:35.851Z"
+    },
+    {
+      "path": "osm/2026-12-03/kigali.json",
+      "day": "2026-12-03",
+      "count": 188,
+      "bytes": 45632,
+      "sha256": "80a2e3113a50174b74880312c6f57d7022df641b95bda8e5e8cbbb6a6c5b3adf",
+      "at": "2026-12-03T23:03:17.571Z"
+    },
+    {
+      "path": "osm/2026-12-03/kingston.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76556,
+      "sha256": "d9ebb2b243895ac62c05477fb965fa25116f083c26b3fcf382f2874e2120e01e",
+      "at": "2026-12-03T22:54:46.908Z"
+    },
+    {
+      "path": "osm/2026-12-03/kinshasa.json",
+      "day": "2026-12-03",
+      "count": 110,
+      "bytes": 31257,
+      "sha256": "d7b8ba46f7c26543a9e859671b1a79c5815cfc381b9bd1a9aad1d1638dfd4941",
+      "at": "2026-12-03T22:47:49.402Z"
+    },
+    {
+      "path": "osm/2026-12-03/kolkata.json",
+      "day": "2026-12-03",
+      "count": 106,
+      "bytes": 29257,
+      "sha256": "44e417f97965cfbf43484b1ae915386f9126a73cfb534e98f410e33fd5cabce5",
+      "at": "2026-12-03T22:35:35.854Z"
+    },
+    {
+      "path": "osm/2026-12-03/kuala-lumpur.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80737,
+      "sha256": "f054085b701a70aef068e468d6b379d5da1e355a5304553e6a326892abeb2346",
+      "at": "2026-12-03T22:35:35.860Z"
+    },
+    {
+      "path": "osm/2026-12-03/kuwait-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 70900,
+      "sha256": "ba43bd85ed49b4f2e05e168b6138aee9eaaa80a44008a06b77363dd1001d9b43",
+      "at": "2026-12-03T22:35:35.864Z"
+    },
+    {
+      "path": "osm/2026-12-03/kyiv.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 85863,
+      "sha256": "0e13f186baa79407c3884771aa03df79db62d349b93897513c67cff88746e6c6",
+      "at": "2026-12-03T22:18:27.336Z"
+    },
+    {
+      "path": "osm/2026-12-03/kyoto.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 70347,
+      "sha256": "f05fb8d5ee90bd27a9f44891d9591cd7a35acddb03a434202f0dd83ed3ec8b71",
+      "at": "2026-12-03T22:35:35.892Z"
+    },
+    {
+      "path": "osm/2026-12-03/lagos.json",
+      "day": "2026-12-03",
+      "count": 45,
+      "bytes": 11875,
+      "sha256": "0114def5e5e44f5808bbf7eba1ab00c2117071c08621902c8904c5cbe03886b7",
+      "at": "2026-12-03T22:48:42.877Z"
+    },
+    {
+      "path": "osm/2026-12-03/lahore.json",
+      "day": "2026-12-03",
+      "count": 53,
+      "bytes": 14561,
+      "sha256": "29c9fae8d39885f2decabbb69ecbb8df95828acbb3cb509a673f0f19b6a07457",
+      "at": "2026-12-03T22:35:35.895Z"
+    },
+    {
+      "path": "osm/2026-12-03/las-vegas.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 95259,
+      "sha256": "17de75e5e9813a442b449c8ae7dbec88deeedf8a4416b58fb1927e6c5f3a0fb7",
+      "at": "2026-12-03T22:54:46.910Z"
+    },
+    {
+      "path": "osm/2026-12-03/lima.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83390,
+      "sha256": "012aeaabd64d6cb543a16bc0598617b28121f6c51e4e6fb63091035f0022571e",
+      "at": "2026-12-03T22:51:10.232Z"
+    },
+    {
+      "path": "osm/2026-12-03/lisbon.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 66087,
+      "sha256": "34b8149d92c462664a956eaf2395e6fc9e7b3e3da2ec1e15b02e07af1b45e33d",
+      "at": "2026-12-03T21:40:30.654Z"
+    },
+    {
+      "path": "osm/2026-12-03/ljubljana.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 98480,
+      "sha256": "f3cdc014903fe5dc7c8ba2885d9ba1d352a72fd4df76e5fea16008cfe51ae47c",
+      "at": "2026-12-03T22:18:27.343Z"
+    },
+    {
+      "path": "osm/2026-12-03/london.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 96741,
+      "sha256": "8ab32fccc48b850cc8ce4ad4495c891072834265fedea201aaa8fd226144c3c8",
+      "at": "2026-12-03T22:18:27.360Z"
+    },
+    {
+      "path": "osm/2026-12-03/los-angeles.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 97792,
+      "sha256": "9dd249ea1cd6f6bc5c0123f323b335d1d3b33fcb6d5276b82a881950f39e7ae8",
+      "at": "2026-12-03T22:54:46.915Z"
+    },
+    {
+      "path": "osm/2026-12-03/luanda.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 88349,
+      "sha256": "78d1d7e2529af30b497d5ca15e9e8d72771e72d974366a05d776431567dc911a",
+      "at": "2026-12-03T22:48:42.880Z"
+    },
+    {
+      "path": "osm/2026-12-03/luxembourg-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 94970,
+      "sha256": "f38400b794e2bf0ab488c85c8c4356c9f8e89bda2a884f8dbe9a44e12a7e85ae",
+      "at": "2026-12-03T22:13:34.621Z"
+    },
+    {
+      "path": "osm/2026-12-03/madrid.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 65574,
+      "sha256": "2a0f2cab642508651eeed730782b09f6d51a6fcde563f86a6caeffd97bf94af4",
+      "at": "2026-12-03T21:42:10.813Z"
+    },
+    {
+      "path": "osm/2026-12-03/manila.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80000,
+      "sha256": "8ca767adb06293f93fe13f1e555c2a5b737ea8d4f69a3366e77468b811a9f4da",
+      "at": "2026-12-03T22:35:35.900Z"
+    },
+    {
+      "path": "osm/2026-12-03/maputo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83859,
+      "sha256": "9ed87d555ee58bc5f237b342ab3a32b22d4ae093769d430ce4c65c79c3b13ce3",
+      "at": "2026-12-03T22:48:42.889Z"
+    },
+    {
+      "path": "osm/2026-12-03/marrakesh.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 77690,
+      "sha256": "13549cd4fa5a3ff32ff80bddb90e2ace17603404c67730d6872aa936db17027b",
+      "at": "2026-12-03T22:48:42.897Z"
+    },
+    {
+      "path": "osm/2026-12-03/melbourne.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84998,
+      "sha256": "b1fa1f455979c585e3727d9962a7650c31b826a11a2b48551c3fb418c972c220",
+      "at": "2026-12-03T22:58:05.699Z"
+    },
+    {
+      "path": "osm/2026-12-03/mexico-city.json",
+      "day": "2026-12-03",
+      "count": 248,
+      "bytes": 61563,
+      "sha256": "5a1c9bb268bb97c6fcdc17c2d85dbc9dff622f20e52f699dcec28f21c3b19975",
+      "at": "2026-12-03T22:55:33.050Z"
+    },
+    {
+      "path": "osm/2026-12-03/miami.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 106321,
+      "sha256": "407f998e3d1d6894b6ca5b2c4c91af8fe166f17d655f4a3ca92f2cb59f5a7d82",
+      "at": "2026-12-03T22:55:33.053Z"
+    },
+    {
+      "path": "osm/2026-12-03/milan.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 100763,
+      "sha256": "5816043006d3bf7776c4bd4936be7ce923232438270d064562874256cf9d1687",
+      "at": "2026-12-03T22:13:34.633Z"
+    },
+    {
+      "path": "osm/2026-12-03/monaco.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89162,
+      "sha256": "a36e64b1bc2f71153b8aefd3aca54735437f591047553240dfa598562698e462",
+      "at": "2026-12-03T22:13:34.638Z"
+    },
+    {
+      "path": "osm/2026-12-03/montevideo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 94269,
+      "sha256": "9932bed06ec4c488bf81680f4807d5e2edd26c03c66b11c118a1c60bc4ec1f94",
+      "at": "2026-12-03T22:51:58.437Z"
+    },
+    {
+      "path": "osm/2026-12-03/montreal.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 87873,
+      "sha256": "26259d12739167554399ec941ab17fe09d8e284329eae19df874df2683f85925",
+      "at": "2026-12-03T22:55:33.057Z"
+    },
+    {
+      "path": "osm/2026-12-03/moscow.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 90080,
+      "sha256": "0023f01c303215d6527cadd2bd1222afa0c1554becddc17d19571cc5aa7b44d8",
+      "at": "2026-12-03T22:13:34.651Z"
+    },
+    {
+      "path": "osm/2026-12-03/mumbai.json",
+      "day": "2026-12-03",
+      "count": 147,
+      "bytes": 40595,
+      "sha256": "b27efc7766e282813b7807aa1d7b20d934932e5b99b2fa7a51385eea31b1ec2a",
+      "at": "2026-12-03T22:35:35.903Z"
+    },
+    {
+      "path": "osm/2026-12-03/munich.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 111914,
+      "sha256": "17cd4cf87016683a90fb92801864e41057c7a158c00452ac9ae23ce309aa3d5e",
+      "at": "2026-12-03T22:13:34.664Z"
+    },
+    {
+      "path": "osm/2026-12-03/muscat.json",
+      "day": "2026-12-03",
+      "count": 46,
+      "bytes": 11615,
+      "sha256": "5ad0c708fc463f8a01c8e743ec399a91133f67c4085fd8380e9e6cf5b2043e68",
+      "at": "2026-12-03T22:36:32.720Z"
+    },
+    {
+      "path": "osm/2026-12-03/nairobi.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 85616,
+      "sha256": "8d72759cc30dbdf08409fd6d529aa29185f339afb784e9d99c154e067cb43932",
+      "at": "2026-12-03T22:48:42.906Z"
+    },
+    {
+      "path": "osm/2026-12-03/naples.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 91790,
+      "sha256": "9666ed2e1a8b4824bc530c3d1f331db891e0ebc91947cd5018f4e0108b807a99",
+      "at": "2026-12-03T22:13:34.671Z"
+    },
+    {
+      "path": "osm/2026-12-03/new-york-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 100531,
+      "sha256": "2b2da98172e5f9b1121284b22421be15fc2dd06f36d30b8e5d7da1e2a7cae177",
+      "at": "2026-12-03T22:55:33.067Z"
+    },
+    {
+      "path": "osm/2026-12-03/nicosia.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 77819,
+      "sha256": "5ea3c2e45cfbbb119227dededa175623c9fec8d520f3cda8b04737944fefe8bb",
+      "at": "2026-12-03T22:36:32.728Z"
+    },
+    {
+      "path": "osm/2026-12-03/osaka.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 66808,
+      "sha256": "9060c7476ae39261a7ecabcafc21cfd27078c2868f4ed481aff17b0e8312c0a5",
+      "at": "2026-12-03T22:36:32.768Z"
+    },
+    {
+      "path": "osm/2026-12-03/oslo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80335,
+      "sha256": "dd748c83c111aeeca9748df37ab2164d0309ac9aa2a7a19501b3d7c8fdb8216f",
+      "at": "2026-12-03T22:13:34.680Z"
+    },
+    {
+      "path": "osm/2026-12-03/panama-city.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 79540,
+      "sha256": "b9ab5eb4bb88e5f7ddc144a7c483e0498259d7a0e52218d4e6d2b4dd071fd673",
+      "at": "2026-12-03T22:55:33.072Z"
+    },
+    {
+      "path": "osm/2026-12-03/paris.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 66577,
+      "sha256": "cdae142d85f1a6d8f5b799b3be9efa27092436f984cf8c1db3020c2dc7c1c366",
+      "at": "2026-12-03T21:43:37.825Z"
+    },
+    {
+      "path": "osm/2026-12-03/perth.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 65443,
+      "sha256": "ae176c4bad7505183ae32af35d221b5f34f6d073e05541f4df3aa5a94eebfb49",
+      "at": "2026-12-03T23:07:26.037Z"
+    },
+    {
+      "path": "osm/2026-12-03/phnom-penh.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 74696,
+      "sha256": "da425f176e9cdb4617385ff7722771f30b6a6889f9a479f07cbe9c750f5833bd",
+      "at": "2026-12-03T22:36:32.772Z"
+    },
+    {
+      "path": "osm/2026-12-03/port-moresby.json",
+      "day": "2026-12-03",
+      "count": 46,
+      "bytes": 12493,
+      "sha256": "84ef1bc5a3c78017f037820d3175ec8072488fd385e25bacfdfc56bc92b767fd",
+      "at": "2026-12-03T22:58:51.043Z"
+    },
+    {
+      "path": "osm/2026-12-03/porto-alegre.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92677,
+      "sha256": "f2967cfa262048151353d4932e7a6642a6cbad8e9261b2835941e692d38eadf2",
+      "at": "2026-12-03T22:52:48.685Z"
+    },
+    {
+      "path": "osm/2026-12-03/porto.json",
+      "day": "2026-12-03",
+      "count": 200,
+      "bytes": 57379,
+      "sha256": "83b83a4a5b2a10215acd98093f7be3efe6632b6153d5215441fe40841832961a",
+      "at": "2026-12-03T21:41:10.589Z"
+    },
+    {
+      "path": "osm/2026-12-03/prague.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 96243,
+      "sha256": "0e8024ca0fdde963263a535d0233cbd9624c2592378630009e210dc355d8ba1f",
+      "at": "2026-12-03T22:13:34.695Z"
+    },
+    {
+      "path": "osm/2026-12-03/pretoria.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83242,
+      "sha256": "303e8def806186f0556933a7ecb8e029c6c938c65ae02263332c5d08246afae7",
+      "at": "2026-12-03T22:48:42.912Z"
+    },
+    {
+      "path": "osm/2026-12-03/quito.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 78298,
+      "sha256": "66a845922c0ad582650953d1a9951135d71a741c7ceb0b5ef50ad84765f09273",
+      "at": "2026-12-03T22:52:58.685Z"
+    },
+    {
+      "path": "osm/2026-12-03/recife.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 88964,
+      "sha256": "38d1094ac64baffd6ceb219ed00c894d12317d27b3b3de270da3ac57befb6207",
+      "at": "2026-12-03T22:53:54.369Z"
+    },
+    {
+      "path": "osm/2026-12-03/reykjavik.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92149,
+      "sha256": "ba20af6ba5c2261df8e046415a471f56a6ec7176ff19fc04073bfd5f1e2957c0",
+      "at": "2026-12-03T22:14:27.375Z"
+    },
+    {
+      "path": "osm/2026-12-03/riga.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 117037,
+      "sha256": "cd147b723c950ef8ed3845799b7d2cb1ce47799b0b7877533406957d57e8570e",
+      "at": "2026-12-03T22:14:27.383Z"
+    },
+    {
+      "path": "osm/2026-12-03/rio-de-janeiro.json",
+      "day": "2026-12-03",
+      "count": 266,
+      "bytes": 76546,
+      "sha256": "bded8adac7760f62fdd5ced44f766aa88dbcad2967129eeb1f7ff1c635acf4d1",
+      "at": "2026-12-03T22:53:54.372Z"
+    },
+    {
+      "path": "osm/2026-12-03/riyadh.json",
+      "day": "2026-12-03",
+      "count": 90,
+      "bytes": 23318,
+      "sha256": "bbe54ad5ecb9369b9836165792e4b0094a88521c687176c63fc77e602681ecd2",
+      "at": "2026-12-03T22:36:32.775Z"
+    },
+    {
+      "path": "osm/2026-12-03/rome.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 98436,
+      "sha256": "fed844e8d0298e999b187fa78b1430d0b343bde475ed63bad44726ad92363997",
+      "at": "2026-12-03T22:14:27.392Z"
+    },
+    {
+      "path": "osm/2026-12-03/saint-petersburg.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83703,
+      "sha256": "d4c591569afe80d8a24d54fe4dc4497e2d51842cc1ff66452d3f1adf5e2b2541",
+      "at": "2026-12-03T22:14:27.402Z"
+    },
+    {
+      "path": "osm/2026-12-03/salvador.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84464,
+      "sha256": "d9c7d443d0a9bc9864fe1e842532b4a81b3849d94159bd653690aaff4c223ba1",
+      "at": "2026-12-03T22:53:54.377Z"
+    },
+    {
+      "path": "osm/2026-12-03/san-francisco.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 99435,
+      "sha256": "8c1d96803a356d45eb0d5d0360be20df14abc00dd06125cbe4f92d24f559c9c2",
+      "at": "2026-12-03T22:55:33.078Z"
+    },
+    {
+      "path": "osm/2026-12-03/san-juan.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 75815,
+      "sha256": "fe9145c4a1d31060037644cf935b9325996bc7e6304e6b0d321257b2642b263e",
+      "at": "2026-12-03T22:55:33.082Z"
+    },
+    {
+      "path": "osm/2026-12-03/santiago.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 82436,
+      "sha256": "9d1d3596a68b1f53c95c41fccaf4b8062e4e5dc2f55c9b30e7a01616956c046d",
+      "at": "2026-12-03T22:53:54.389Z"
+    },
+    {
+      "path": "osm/2026-12-03/santo-domingo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89017,
+      "sha256": "8ca2a31b1895ec5016a8963c4e854008604ba869b3fdc2e3f0ca8eb188565134",
+      "at": "2026-12-03T22:55:33.085Z"
+    },
+    {
+      "path": "osm/2026-12-03/sao-paulo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 97464,
+      "sha256": "720a2a6f5c430f52195ab90c2a8016be1a76349b5d51df8cf7b7b26561e4f0f0",
+      "at": "2026-12-03T22:53:54.396Z"
+    },
+    {
+      "path": "osm/2026-12-03/sarajevo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89294,
+      "sha256": "a796bd309de2e0c54a0cea2d66eeed7207d46164d16f3009b318bb6c483023a4",
+      "at": "2026-12-03T22:14:27.407Z"
+    },
+    {
+      "path": "osm/2026-12-03/seattle.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 120880,
+      "sha256": "aa1d541fe036759d2ebdcaadd44c6fea31d0f74b592f3faf5fd0b9471624beed",
+      "at": "2026-12-03T22:56:27.485Z"
+    },
+    {
+      "path": "osm/2026-12-03/seoul.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 82796,
+      "sha256": "1c305c1fb9e0a08ae7c01e3f9e5bb7cb66e0a08b22ebe539391a9f9d35da30ee",
+      "at": "2026-12-03T22:36:32.811Z"
+    },
+    {
+      "path": "osm/2026-12-03/shanghai.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76987,
+      "sha256": "ffe46e31e89409c69f3ee109556401a2f9b299cc3d73aef29d50c1b67fab4561",
+      "at": "2026-12-03T22:36:32.817Z"
+    },
+    {
+      "path": "osm/2026-12-03/shenzhen.json",
+      "day": "2026-12-03",
+      "count": 192,
+      "bytes": 48560,
+      "sha256": "2a2b0231ad3f99b8ce30bfc7b184c9e1530a5f284963a953d3d08f9093b45db6",
+      "at": "2026-12-03T22:36:32.820Z"
+    },
+    {
+      "path": "osm/2026-12-03/singapore.json",
+      "day": "2026-12-03",
+      "count": 227,
+      "bytes": 70498,
+      "sha256": "f808a587cd42682e4dd733efae971a7626db0897136ff327f22c2e64f5e5db9d",
+      "at": "2026-12-03T22:37:07.555Z"
+    },
+    {
+      "path": "osm/2026-12-03/skopje.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81872,
+      "sha256": "2d8a90cefe254f6b597c995c26859c3a1d7e8c7f04013fa7037bbdb4a25f189c",
+      "at": "2026-12-03T22:14:27.415Z"
+    },
+    {
+      "path": "osm/2026-12-03/sofia.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 83244,
+      "sha256": "c98c51cf5f37ec471e108317500ac0c4780d1fa1731e389ba6ce2e104a810dfd",
+      "at": "2026-12-03T22:14:27.441Z"
+    },
+    {
+      "path": "osm/2026-12-03/stockholm.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92442,
+      "sha256": "c7f77b23270835293a58b835226bf5d19d4aa5e2dbd66c32323a52fa0c7c9c70",
+      "at": "2026-12-03T22:14:27.449Z"
+    },
+    {
+      "path": "osm/2026-12-03/suva.json",
+      "day": "2026-12-03",
+      "count": 69,
+      "bytes": 18384,
+      "sha256": "726cf23ec44e4bc0fef1ef214e65cf62dcb1c7e8550c52d44f77123f6b7794da",
+      "at": "2026-12-03T22:59:23.191Z"
+    },
+    {
+      "path": "osm/2026-12-03/sydney.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 81271,
+      "sha256": "4f8743b4272fad6baeca1451ef84f0251ddbd279ecd9d2a237b94f39288818e0",
+      "at": "2026-12-03T23:00:00.729Z"
+    },
+    {
+      "path": "osm/2026-12-03/taipei.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84901,
+      "sha256": "cffbff5d810a8c459a7c5a7aa91e27fc23a8d89cec6a9b6bc9636755b7378984",
+      "at": "2026-12-03T22:37:45.331Z"
+    },
+    {
+      "path": "osm/2026-12-03/tallinn.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92569,
+      "sha256": "686b3393a8b1d07351e14591f7f6f717269170c50e40695f36d41da4fc023f72",
+      "at": "2026-12-03T22:17:41.053Z"
+    },
+    {
+      "path": "osm/2026-12-03/tashkent.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89933,
+      "sha256": "ae96a5f0ecf07086489f5a18a1b334816f47ed57a1e043c86bc7e7015d3fd0b8",
+      "at": "2026-12-03T22:38:29.077Z"
+    },
+    {
+      "path": "osm/2026-12-03/tbilisi.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 80782,
+      "sha256": "1128cf317b0a345a6e552cfd8069a4654557cbb52867891971bb63010c46504d",
+      "at": "2026-12-03T22:23:43.402Z"
+    },
+    {
+      "path": "osm/2026-12-03/tehran.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 90886,
+      "sha256": "eefe61dc8f40be8a00e631890e72dea3841579d826cbb6d041f7bf307998351b",
+      "at": "2026-12-03T22:23:43.408Z"
+    },
+    {
+      "path": "osm/2026-12-03/tel-aviv.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 84577,
+      "sha256": "48ebf0b8014cebc1448572b10c3cededf0860201cd1bef58fe8d15a2ab5d1bc0",
+      "at": "2026-12-03T22:23:43.415Z"
+    },
+    {
+      "path": "osm/2026-12-03/tirana.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 89561,
+      "sha256": "7667c96aa2af60cee60006251b481168c37066e5d674752a74284877f17b0e21",
+      "at": "2026-12-03T22:17:41.063Z"
+    },
+    {
+      "path": "osm/2026-12-03/tokyo.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 76011,
+      "sha256": "72f8a05f2be4621742143e13e33732c3c5056f07f2625ac86e6fe460b22b6b73",
+      "at": "2026-12-03T22:23:43.434Z"
+    },
+    {
+      "path": "osm/2026-12-03/toronto.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 94900,
+      "sha256": "48a96487003164a5870165f468b3c0e8223685ca777d04cb18bf8d4d34b36662",
+      "at": "2026-12-03T22:56:27.493Z"
+    },
+    {
+      "path": "osm/2026-12-03/tripoli.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 86555,
+      "sha256": "6c26ae1aa44857610ffafeb1f3ae8ed4ba368533dc3dd5be9657c57f72dbe44e",
+      "at": "2026-12-03T22:48:42.921Z"
+    },
+    {
+      "path": "osm/2026-12-03/tunis.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 73337,
+      "sha256": "8cddd707462c7441f2894dde884eef03d54a6087ae7febb0945b7e01dda06364",
+      "at": "2026-12-03T22:48:42.931Z"
+    },
+    {
+      "path": "osm/2026-12-03/ulaanbaatar.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 75680,
+      "sha256": "385fd38e51e6b197de78eeacd364cd0b44bf5710d588a322bb9addaf315b8c95",
+      "at": "2026-12-03T22:23:43.446Z"
+    },
+    {
+      "path": "osm/2026-12-03/valletta.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 85815,
+      "sha256": "4fc955ff289d31954283a1ad4722cb2f7b546c38270bedd7cc86372ecd86796e",
+      "at": "2026-12-03T22:17:41.068Z"
+    },
+    {
+      "path": "osm/2026-12-03/vancouver.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 112707,
+      "sha256": "ac282c1d22dfdf58c263836eef739c4328ce852d4e32ea6375d27fc780e10d90",
+      "at": "2026-12-03T22:56:27.499Z"
+    },
+    {
+      "path": "osm/2026-12-03/venice.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92431,
+      "sha256": "854c2a0e87185567677582e33b1a792c376c94a957b698eff6db477438a922b3",
+      "at": "2026-12-03T22:17:41.077Z"
+    },
+    {
+      "path": "osm/2026-12-03/vienna.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 103626,
+      "sha256": "21a9e7e759b83a165b5c34b8fd13d487e9b0d23b9edc00a3ba1082f8a83a9a50",
+      "at": "2026-12-03T22:17:41.090Z"
+    },
+    {
+      "path": "osm/2026-12-03/vientiane.json",
+      "day": "2026-12-03",
+      "count": 231,
+      "bytes": 58935,
+      "sha256": "c73ca89d7e458fc6da872ec913c3e30ca294a9aff93a100d7b7b2c9129a6b4a0",
+      "at": "2026-12-03T22:23:43.449Z"
+    },
+    {
+      "path": "osm/2026-12-03/vilnius.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 111352,
+      "sha256": "f06a5f9d5231868fc71a3a34053a35a158e18ed0ef10d1f6b7fc86a02f814195",
+      "at": "2026-12-03T22:17:41.118Z"
+    },
+    {
+      "path": "osm/2026-12-03/warsaw.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 100370,
+      "sha256": "d2e71de67222a4360f01810f75169740b9f80733a49101592217d3af46e7788f",
+      "at": "2026-12-03T22:17:41.137Z"
+    },
+    {
+      "path": "osm/2026-12-03/washington-d-c.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 103555,
+      "sha256": "342208823376e8baff532257bd6b22319581e632a1f08468a517c31ac641232e",
+      "at": "2026-12-03T22:56:27.504Z"
+    },
+    {
+      "path": "osm/2026-12-03/wellington.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 91108,
+      "sha256": "f11f7d73c61ce0d8f2745f072b6d6ccd98373f6d0c15b3aec48a92b6d4b79ebf",
+      "at": "2026-12-03T23:00:00.737Z"
+    },
+    {
+      "path": "osm/2026-12-03/yangon.json",
+      "day": "2026-12-03",
+      "count": 197,
+      "bytes": 55453,
+      "sha256": "f230a24888a8334175b0e29f88055d8ac2d2ea790e27a5a57bca69d835c8d916",
+      "at": "2026-12-03T22:23:43.452Z"
+    },
+    {
+      "path": "osm/2026-12-03/yerevan.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 92301,
+      "sha256": "98f5f89db158f52835e6ebe3dc3e59a7f7c3370a813eddada44d4d2068409c66",
+      "at": "2026-12-03T22:23:43.469Z"
+    },
+    {
+      "path": "osm/2026-12-03/zagreb.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 96612,
+      "sha256": "8d1cf958571bea1b2757867b3d26ede639589fa83416ac817281889673ff96f2",
+      "at": "2026-12-03T22:17:41.148Z"
+    },
+    {
+      "path": "osm/2026-12-03/zurich.json",
+      "day": "2026-12-03",
+      "count": 300,
+      "bytes": 107235,
+      "sha256": "0afac8d58fa9d55882237d7511b4924fd12940faafd5b85c9aa15e03778c7f09",
+      "at": "2026-12-03T22:15:20.142Z"
+    }
+  ]
 }
