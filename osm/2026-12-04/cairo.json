@@ -1,0 +1,3692 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "cairo",
+ "point": {
+  "lat": 30.04444,
+  "lon": 31.23583
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:43:45.472Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:42:34Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/3145727531",
+   "lat": 30.050666,
+   "lon": 31.240309,
+   "kind": "amenity/fast_food",
+   "name": "Abkehr Saa",
+   "tags": {
+    "name": "Abkehr Saa",
+    "amenity": "fast_food",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/769736578",
+   "lat": 30.049439,
+   "lon": 31.237458,
+   "kind": "amenity/restaurant",
+   "name": "Abu Khaled",
+   "tags": {
+    "name": "Abu Khaled",
+    "amenity": "restaurant",
+    "addr:street": "شارع شمبليون",
+    "addr:housenumber": "13",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/4632676094",
+   "lat": 30.048904,
+   "lon": 31.239371,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/9312931771",
+   "lat": 30.047133,
+   "lon": 31.235185,
+   "kind": "amenity/bank",
+   "name": "Ahli United Bank",
+   "tags": {
+    "name": "Ahli United Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3220051546",
+   "lat": 30.047227,
+   "lon": 31.238588,
+   "kind": "amenity/pharmacy",
+   "name": "Al Azaby",
+   "tags": {
+    "name": "Al Azaby",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/10197496118",
+   "lat": 30.04746,
+   "lon": 31.239289,
+   "kind": "amenity/restaurant",
+   "name": "Al Hamra street",
+   "tags": {
+    "name": "Al Hamra street",
+    "amenity": "restaurant",
+    "addr:street": "أمام مطعم القزاز, Mohammed Sabri Abou Alam, Bab Al Louq, Abdeen, Cairo Governorate 4280124, Egypt"
+   }
+  },
+  {
+   "id": "way/1482480295",
+   "lat": 30.046193,
+   "lon": 31.226411,
+   "kind": "leisure/garden",
+   "name": "Al Zohriya Garden",
+   "tags": {
+    "name": "Al Zohriya Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/4949884608",
+   "lat": 30.05249,
+   "lon": 31.242342,
+   "kind": "shop/pastry",
+   "name": "Al-'Abd",
+   "tags": {
+    "name": "Al-'Abd",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/13230448229",
+   "lat": 30.036932,
+   "lon": 31.231111,
+   "kind": "amenity/bank",
+   "name": "Alex Bank",
+   "tags": {
+    "name": "Alex Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9721400843",
+   "lat": 30.047265,
+   "lon": 31.235304,
+   "kind": "tourism/hotel",
+   "name": "Almadiafa - المضيفه",
+   "tags": {
+    "name": "Almadiafa - المضيفه",
+    "tourism": "hotel",
+    "addr:street": "Champollion Street",
+    "addr:housenumber": "4",
+    "addr:postcode": "11556",
+    "addr:city": "Cairo"
+   }
+  },
+  {
+   "id": "node/5812620254",
+   "lat": 30.046528,
+   "lon": 31.244053,
+   "kind": "amenity/restaurant",
+   "name": "Altukol Sudanese",
+   "tags": {
+    "name": "Altukol Sudanese",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/768977205",
+   "lat": 30.045386,
+   "lon": 31.239678,
+   "kind": "tourism/hotel",
+   "name": "Amin Hotel",
+   "tags": {
+    "name": "Amin Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع الفلكي",
+    "addr:housenumber": "34",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/9369442117",
+   "lat": 30.046327,
+   "lon": 31.240341,
+   "kind": "amenity/fast_food",
+   "name": "Amr Streer Breakfast",
+   "tags": {
+    "name": "Amr Streer Breakfast",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/98244303",
+   "lat": 30.04263,
+   "lon": 31.236537,
+   "kind": "office/educational_institution",
+   "name": "Arabic Language Institute",
+   "tags": {
+    "name": "Arabic Language Institute",
+    "office": "educational_institution",
+    "addr:street": "شارع القصر العيني",
+    "addr:housenumber": "113",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/13440354901",
+   "lat": 30.049717,
+   "lon": 31.241457,
+   "kind": "amenity/cafe",
+   "name": "Art Space",
+   "tags": {
+    "name": "Art Space",
+    "amenity": "cafe",
+    "addr:street": "شارع الشواربي",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/13397561245",
+   "lat": 30.049525,
+   "lon": 31.240035,
+   "kind": "tourism/hotel",
+   "name": "Atlantis Hotel",
+   "tags": {
+    "name": "Atlantis Hotel",
+    "tourism": "hotel",
+    "addr:street": "Talaat Harb",
+    "addr:postcode": "11518",
+    "addr:city": "Cairo",
+    "opening_hours": "24/7",
+    "phone": "+223933039",
+    "website": "https://www.facebook.com/Atlantis.cai.hotel"
+   }
+  },
+  {
+   "id": "node/13442349986",
+   "lat": 30.047002,
+   "lon": 31.232889,
+   "kind": "tourism/artwork",
+   "name": "Auguste Mariette",
+   "tags": {
+    "name": "Auguste Mariette",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5346018581",
+   "lat": 30.051262,
+   "lon": 31.244407,
+   "kind": "amenity/cafe",
+   "name": "Azar Hotek***",
+   "tags": {
+    "name": "Azar Hotek***",
+    "amenity": "cafe",
+    "addr:street": "شارع عدلي",
+    "addr:housenumber": "09",
+    "addr:city": "cairo",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/10797729814",
+   "lat": 30.046253,
+   "lon": 31.23257,
+   "kind": "amenity/restaurant",
+   "name": "Bab El-Sharq",
+   "tags": {
+    "name": "Bab El-Sharq",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12307083101",
+   "lat": 30.050766,
+   "lon": 31.243622,
+   "kind": "shop/shoes",
+   "name": "Babel",
+   "tags": {
+    "name": "Babel",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5348048523",
+   "lat": 30.047245,
+   "lon": 31.245907,
+   "kind": "amenity/bank",
+   "name": "Banco MAR cambio",
+   "tags": {
+    "name": "Banco MAR cambio",
+    "amenity": "bank",
+    "addr:street": "رشدي"
+   }
+  },
+  {
+   "id": "relation/10664548",
+   "lat": 30.048392,
+   "lon": 31.238705,
+   "kind": "amenity/bank",
+   "name": "Banque du Caire",
+   "tags": {
+    "name": "Banque du Caire",
+    "amenity": "bank",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "22",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/13230457354",
+   "lat": 30.041468,
+   "lon": 31.23538,
+   "kind": "amenity/bank",
+   "name": "Banque Misr",
+   "tags": {
+    "name": "Banque Misr",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14156095267",
+   "lat": 30.044676,
+   "lon": 31.240957,
+   "kind": "amenity/bank",
+   "name": "Banque Misr",
+   "tags": {
+    "name": "Banque Misr",
+    "amenity": "bank",
+    "addr:street": "شارع التحرير",
+    "addr:housenumber": "26VR+R99",
+    "opening_hours": "08:30-15:00"
+   }
+  },
+  {
+   "id": "node/13177651407",
+   "lat": 30.050176,
+   "lon": 31.240055,
+   "kind": "amenity/restaurant",
+   "name": "Bazooka",
+   "tags": {
+    "name": "Bazooka",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12309397301",
+   "lat": 30.052557,
+   "lon": 31.240995,
+   "kind": "amenity/cafe",
+   "name": "Beetle",
+   "tags": {
+    "name": "Beetle",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12312169201",
+   "lat": 30.034883,
+   "lon": 31.236931,
+   "kind": "amenity/cafe",
+   "name": "Bennu",
+   "tags": {
+    "name": "Bennu",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11994416188",
+   "lat": 30.035261,
+   "lon": 31.235824,
+   "kind": "shop/convenience",
+   "name": "BİM",
+   "tags": {
+    "name": "BİM",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4531486792",
+   "lat": 30.042247,
+   "lon": 31.237517,
+   "kind": "shop/clothes",
+   "name": "Blue",
+   "tags": {
+    "name": "Blue",
+    "shop": "clothes",
+    "addr:street": "شارع الفلكي",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/14189677632",
+   "lat": 30.041937,
+   "lon": 31.239728,
+   "kind": "amenity/cafe",
+   "name": "BTTR MRNGS",
+   "tags": {
+    "name": "BTTR MRNGS",
+    "amenity": "cafe",
+    "addr:street": "شارع منصور",
+    "addr:city": "القاهرة",
+    "phone": "+201117002477",
+    "website": "https://quickress.com/@bttrmrngs"
+   }
+  },
+  {
+   "id": "node/12167745106",
+   "lat": 30.04922,
+   "lon": 31.237648,
+   "kind": "shop/shoes",
+   "name": "Bulga",
+   "tags": {
+    "name": "Bulga",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/13177651504",
+   "lat": 30.050536,
+   "lon": 31.242818,
+   "kind": "amenity/restaurant",
+   "name": "Burger king",
+   "tags": {
+    "name": "Burger king",
+    "amenity": "restaurant",
+    "addr:street": "Sherif Pasha Street",
+    "addr:housenumber": "33"
+   }
+  },
+  {
+   "id": "node/11962649664",
+   "lat": 30.046872,
+   "lon": 31.234067,
+   "kind": "amenity/cafe",
+   "name": "Caf",
+   "tags": {
+    "name": "Caf",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "contact:phone": "+20 12 26026250",
+    "contact:website": "https://www.cafcafeeg.com"
+   }
+  },
+  {
+   "id": "node/3220050770",
+   "lat": 30.046877,
+   "lon": 31.238698,
+   "kind": "amenity/cafe",
+   "name": "Café Al Bustan",
+   "tags": {
+    "name": "Café Al Bustan",
+    "amenity": "cafe",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/11168835105",
+   "lat": 30.04261,
+   "lon": 31.232034,
+   "kind": "amenity/cafe",
+   "name": "Cafe Carniche",
+   "tags": {
+    "name": "Cafe Carniche",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13395442620",
+   "lat": 30.044721,
+   "lon": 31.234652,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cairo Bike",
+   "tags": {
+    "name": "Cairo Bike",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/767656902",
+   "lat": 30.053007,
+   "lon": 31.241707,
+   "kind": "tourism/hostel",
+   "name": "cairo view hostel",
+   "tags": {
+    "name": "cairo view hostel",
+    "tourism": "hostel",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "44",
+    "addr:postcode": "11574"
+   }
+  },
+  {
+   "id": "node/11983462264",
+   "lat": 30.047057,
+   "lon": 31.243886,
+   "kind": "tourism/hotel",
+   "name": "Cairo View Hotel",
+   "tags": {
+    "name": "Cairo View Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14189677633",
+   "lat": 30.045868,
+   "lon": 31.239358,
+   "kind": "amenity/restaurant",
+   "name": "CaiRoma",
+   "tags": {
+    "name": "CaiRoma",
+    "amenity": "restaurant",
+    "addr:street": "شارع يوسف الجندي",
+    "addr:city": "القاهرة",
+    "opening_hours": "Mo-Su 15:00-24:30",
+    "phone": "+20223923228",
+    "website": "https://cairomarestaurant.com/"
+   }
+  },
+  {
+   "id": "way/768980716",
+   "lat": 30.048243,
+   "lon": 31.239768,
+   "kind": "tourism/hotel",
+   "name": "Capital Hotel",
+   "tags": {
+    "name": "Capital Hotel",
+    "tourism": "hotel",
+    "addr:street": "ممر بهلر",
+    "addr:housenumber": "1",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/12307136002",
+   "lat": 30.05106,
+   "lon": 31.244365,
+   "kind": "amenity/cafe",
+   "name": "Caribou",
+   "tags": {
+    "name": "Caribou",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/767656908",
+   "lat": 30.053237,
+   "lon": 31.240866,
+   "kind": "amenity/restaurant",
+   "name": "Carlton Roof Garden",
+   "tags": {
+    "name": "Carlton Roof Garden",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 07:00-01:00"
+   }
+  },
+  {
+   "id": "node/10677660945",
+   "lat": 30.050643,
+   "lon": 31.236165,
+   "kind": "tourism/hostel",
+   "name": "Castle Hostel",
+   "tags": {
+    "name": "Castle Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/6681475881",
+   "lat": 30.04307,
+   "lon": 31.241632,
+   "kind": "tourism/hotel",
+   "name": "Castle Hotel",
+   "tags": {
+    "name": "Castle Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع نوبار",
+    "addr:housenumber": "53",
+    "addr:postcode": "11613"
+   }
+  },
+  {
+   "id": "way/98244315",
+   "lat": 30.043003,
+   "lon": 31.239286,
+   "kind": "tourism/hostel",
+   "name": "cecilia",
+   "tags": {
+    "name": "cecilia",
+    "tourism": "hostel",
+    "addr:street": "شارع الفلكي",
+    "addr:housenumber": "47",
+    "addr:postcode": "11513",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/6955851271",
+   "lat": 30.050466,
+   "lon": 31.2334,
+   "kind": "amenity/cafe",
+   "name": "chairs on walking way",
+   "tags": {
+    "name": "chairs on walking way",
+    "amenity": "cafe",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/12450888303",
+   "lat": 30.051172,
+   "lon": 31.240754,
+   "kind": "tourism/hostel",
+   "name": "Cheers Hostel",
+   "tags": {
+    "name": "Cheers Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/513586595",
+   "lat": 30.048483,
+   "lon": 31.228467,
+   "kind": "amenity/restaurant",
+   "name": "Chili's",
+   "tags": {
+    "name": "Chili's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11994099965",
+   "lat": 30.035455,
+   "lon": 31.235574,
+   "kind": "amenity/bank",
+   "name": "CIB Central International Bank",
+   "tags": {
+    "name": "CIB Central International Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/1293893155",
+   "lat": 30.035479,
+   "lon": 31.235589,
+   "kind": "amenity/bank",
+   "name": "CIB Central International Bank",
+   "tags": {
+    "name": "CIB Central International Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1772677318",
+   "lat": 30.043608,
+   "lon": 31.237247,
+   "kind": "amenity/cafe",
+   "name": "Cilantro",
+   "tags": {
+    "name": "Cilantro",
+    "amenity": "cafe",
+    "addr:street": "Mohamed Mahmoud"
+   }
+  },
+  {
+   "id": "way/1116281354",
+   "lat": 30.049643,
+   "lon": 31.242625,
+   "kind": "amenity/fast_food",
+   "name": "Cinnabon",
+   "tags": {
+    "name": "Cinnabon",
+    "amenity": "fast_food",
+    "addr:street": "شارع شريف باشا",
+    "addr:housenumber": "25",
+    "addr:postcode": "11513",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/11161691150",
+   "lat": 30.046297,
+   "lon": 31.235355,
+   "kind": "tourism/hotel",
+   "name": "Cleopatra Hotel",
+   "tags": {
+    "name": "Cleopatra Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/977124699",
+   "lat": 30.052374,
+   "lon": 31.242804,
+   "kind": "office/architect",
+   "name": "Cluster",
+   "tags": {
+    "name": "Cluster",
+    "office": "architect",
+    "addr:street": "شارع شريف باشا;شارع شريف",
+    "addr:housenumber": "43",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/11983462263",
+   "lat": 30.047012,
+   "lon": 31.243276,
+   "kind": "amenity/fuel",
+   "name": "co.op",
+   "tags": {
+    "name": "co.op",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/10024425991",
+   "lat": 30.049834,
+   "lon": 31.240308,
+   "kind": "tourism/gallery",
+   "name": "Contemporary Image Collective (CIC) - مركز الصورة المعاصرة",
+   "tags": {
+    "name": "Contemporary Image Collective (CIC) - مركز الصورة المعاصرة",
+    "tourism": "gallery",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "27",
+    "addr:city": "القاهرة",
+    "opening_hours": "Su-Th 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/4410166689",
+   "lat": 30.049079,
+   "lon": 31.242177,
+   "kind": "amenity/cafe",
+   "name": "Costa",
+   "tags": {
+    "name": "Costa",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-02:00"
+   }
+  },
+  {
+   "id": "node/13230482591",
+   "lat": 30.039556,
+   "lon": 31.234849,
+   "kind": "office/company",
+   "name": "CPC",
+   "tags": {
+    "name": "CPC",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/772279716",
+   "lat": 30.05102,
+   "lon": 31.242725,
+   "kind": "amenity/cafe",
+   "name": "Crafted Home كرافتيد هوم",
+   "tags": {
+    "name": "Crafted Home كرافتيد هوم",
+    "amenity": "cafe",
+    "addr:street": "شارع عدلي",
+    "addr:housenumber": "26",
+    "addr:postcode": "11518",
+    "opening_hours": "10:00-22:00",
+    "phone": "01551109792",
+    "website": "https://www.facebook.com/craftedhome.eg"
+   }
+  },
+  {
+   "id": "node/14361479206",
+   "lat": 30.037173,
+   "lon": 31.230268,
+   "kind": "amenity/bank",
+   "name": "Credit Agricole",
+   "tags": {
+    "name": "Credit Agricole",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6988039624",
+   "lat": 30.048592,
+   "lon": 31.243259,
+   "kind": "tourism/hotel",
+   "name": "Crown Hotel",
+   "tags": {
+    "name": "Crown Hotel",
+    "tourism": "hotel",
+    "addr:housenumber": "16"
+   }
+  },
+  {
+   "id": "node/7128432885",
+   "lat": 30.048127,
+   "lon": 31.237395,
+   "kind": "tourism/hostel",
+   "name": "Dahab Hostel",
+   "tags": {
+    "name": "Dahab Hostel",
+    "tourism": "hostel",
+    "addr:street": "شارع محمود بسيوني",
+    "addr:housenumber": "26",
+    "addr:postcode": "11556",
+    "addr:city": "القاهرة",
+    "opening_hours": "24/7",
+    "phone": "+20 2 2579 9104",
+    "website": "https://www.dahabhostel.com/"
+   }
+  },
+  {
+   "id": "node/6851413792",
+   "lat": 30.039542,
+   "lon": 31.23316,
+   "kind": "amenity/bar",
+   "name": "Dos canas",
+   "tags": {
+    "name": "Dos canas",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13177651606",
+   "lat": 30.046693,
+   "lon": 31.246743,
+   "kind": "amenity/pharmacy",
+   "name": "Dr George Anwar ferig",
+   "tags": {
+    "name": "Dr George Anwar ferig",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/11994576949",
+   "lat": 30.038162,
+   "lon": 31.235936,
+   "kind": "amenity/cafe",
+   "name": "E-raiak",
+   "tags": {
+    "name": "E-raiak",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13177652002",
+   "lat": 30.050558,
+   "lon": 31.242549,
+   "kind": "amenity/bank",
+   "name": "Egbank",
+   "tags": {
+    "name": "Egbank",
+    "amenity": "bank",
+    "addr:street": "Sherif Pasha Street",
+    "addr:housenumber": "33"
+   }
+  },
+  {
+   "id": "node/4674795492",
+   "lat": 30.051022,
+   "lon": 31.243695,
+   "kind": "amenity/restaurant",
+   "name": "Eish wa Malh",
+   "tags": {
+    "name": "Eish wa Malh",
+    "amenity": "restaurant",
+    "addr:city": "القاهرة",
+    "opening_hours": "Mo-Su 09:00-01:00",
+    "phone": "+20223931457"
+   }
+  },
+  {
+   "id": "node/6557101085",
+   "lat": 30.04872,
+   "lon": 31.239373,
+   "kind": "shop/bakery",
+   "name": "El Abd",
+   "tags": {
+    "name": "El Abd",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/11429487538",
+   "lat": 30.050209,
+   "lon": 31.243342,
+   "kind": "amenity/fast_food",
+   "name": "El Shark",
+   "tags": {
+    "name": "El Shark",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9312931776",
+   "lat": 30.048296,
+   "lon": 31.237195,
+   "kind": "shop/dry_cleaning",
+   "name": "El-Safwa",
+   "tags": {
+    "name": "El-Safwa",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/5458241922",
+   "lat": 30.04951,
+   "lon": 31.239911,
+   "kind": "shop/bakery",
+   "name": "Elabd patisserie",
+   "tags": {
+    "name": "Elabd patisserie",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13633987501",
+   "lat": 30.036883,
+   "lon": 31.232604,
+   "kind": "tourism/hotel",
+   "name": "Elegance Grand City Hotel",
+   "tags": {
+    "name": "Elegance Grand City Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع جمال الدين ابو المحاسن",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/12312858801",
+   "lat": 30.043311,
+   "lon": 31.239922,
+   "kind": "amenity/restaurant",
+   "name": "Elsonny",
+   "tags": {
+    "name": "Elsonny",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/686194626",
+   "lat": 30.041042,
+   "lon": 31.233621,
+   "kind": "office/diplomatic",
+   "name": "Embassy of the United States",
+   "tags": {
+    "name": "Embassy of the United States",
+    "office": "diplomatic",
+    "addr:street": "شارع توفيق دياب",
+    "addr:housenumber": "5",
+    "addr:city": "القاهرة",
+    "phone": "+20-2 2797 3300",
+    "website": "https://eg.usembassy.gov"
+   }
+  },
+  {
+   "id": "node/13710602201",
+   "lat": 30.048468,
+   "lon": 31.234772,
+   "kind": "amenity/cafe",
+   "name": "EUGÉNIE CAFE",
+   "tags": {
+    "name": "EUGÉNIE CAFE",
+    "amenity": "cafe",
+    "addr:street": "شارع مريت باشا",
+    "addr:housenumber": "19"
+   }
+  },
+  {
+   "id": "node/12169116330",
+   "lat": 30.043926,
+   "lon": 31.239985,
+   "kind": "amenity/cafe",
+   "name": "Expresso",
+   "tags": {
+    "name": "Expresso",
+    "amenity": "cafe",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/13230500387",
+   "lat": 30.03716,
+   "lon": 31.233228,
+   "kind": "amenity/cafe",
+   "name": "Falak",
+   "tags": {
+    "name": "Falak",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13230508845",
+   "lat": 30.037142,
+   "lon": 31.233119,
+   "kind": "tourism/gallery",
+   "name": "Falak Art Gallery",
+   "tags": {
+    "name": "Falak Art Gallery",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "way/769795086",
+   "lat": 30.04412,
+   "lon": 31.239017,
+   "kind": "amenity/theatre",
+   "name": "Falaki Theater",
+   "tags": {
+    "name": "Falaki Theater",
+    "amenity": "theatre",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/2789855480",
+   "lat": 30.046583,
+   "lon": 31.238197,
+   "kind": "amenity/restaurant",
+   "name": "Felfela",
+   "tags": {
+    "name": "Felfela",
+    "amenity": "restaurant",
+    "addr:street": "عطفه مصطفى ابو هيف",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "phone": "+20223900784",
+    "website": "https://felfelaegypt.com/menu/"
+   }
+  },
+  {
+   "id": "node/1772672568",
+   "lat": 30.048267,
+   "lon": 31.24254,
+   "kind": "tourism/hostel",
+   "name": "Freedom Hostel",
+   "tags": {
+    "name": "Freedom Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/2925364144",
+   "lat": 30.052531,
+   "lon": 31.243457,
+   "kind": "office/company",
+   "name": "Gargour Technologies",
+   "tags": {
+    "name": "Gargour Technologies",
+    "office": "company",
+    "addr:street": "26 يوليو",
+    "addr:housenumber": "18 أ شارع 26 يوليو",
+    "addr:city": "cairo",
+    "opening_hours": "09:00+"
+   }
+  },
+  {
+   "id": "node/5569557128",
+   "lat": 30.048832,
+   "lon": 31.242138,
+   "kind": "shop/clothes",
+   "name": "Gioia Lingerie",
+   "tags": {
+    "name": "Gioia Lingerie",
+    "shop": "clothes",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/5163915222",
+   "lat": 30.050524,
+   "lon": 31.233137,
+   "kind": "shop/ticket",
+   "name": "Go Bus Caïro-Tahrir office",
+   "tags": {
+    "name": "Go Bus Caïro-Tahrir office",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/3220031413",
+   "lat": 30.045738,
+   "lon": 31.236004,
+   "kind": "amenity/library",
+   "name": "Goethe-Institut Library",
+   "tags": {
+    "name": "Goethe-Institut Library",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/769795083",
+   "lat": 30.044303,
+   "lon": 31.238712,
+   "kind": "office/educational_institution",
+   "name": "Greek Campus",
+   "tags": {
+    "name": "Greek Campus",
+    "office": "educational_institution",
+    "addr:street": "شارع يوسف الجندي",
+    "addr:housenumber": "26VQ+MC3",
+    "addr:city": "القاهرة",
+    "opening_hours": "09:00-20:00",
+    "phone": "+201102365008"
+   }
+  },
+  {
+   "id": "node/6557076288",
+   "lat": 30.047557,
+   "lon": 31.238335,
+   "kind": "amenity/restaurant",
+   "name": "Greek club",
+   "tags": {
+    "name": "Greek club",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/769165198",
+   "lat": 30.049128,
+   "lon": 31.239285,
+   "kind": "tourism/hotel",
+   "name": "Gresham",
+   "tags": {
+    "name": "Gresham",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/10694272502",
+   "lat": 30.048575,
+   "lon": 31.238715,
+   "kind": "tourism/hotel",
+   "name": "Gresham Hotel",
+   "tags": {
+    "name": "Gresham Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/1559977522",
+   "lat": 30.050741,
+   "lon": 31.245186,
+   "kind": "amenity/cafe",
+   "name": "Groppi Garden - Tharwat",
+   "tags": {
+    "name": "Groppi Garden - Tharwat",
+    "amenity": "cafe",
+    "addr:street": "شارع عبد الخالق ثروت",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 07:00-01:00",
+    "phone": "01005142444 - 01005142445 - 01005142446",
+    "website": "https://www.groppi-eg.com/"
+   }
+  },
+  {
+   "id": "node/2789865194",
+   "lat": 30.043812,
+   "lon": 31.236395,
+   "kind": "amenity/fast_food",
+   "name": "Hardee's",
+   "tags": {
+    "name": "Hardee's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12301575401",
+   "lat": 30.040362,
+   "lon": 31.235166,
+   "kind": "amenity/cafe",
+   "name": "Hegazy Cafe",
+   "tags": {
+    "name": "Hegazy Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/98066729",
+   "lat": 30.047689,
+   "lon": 31.234903,
+   "kind": "tourism/hostel",
+   "name": "Heritage Hostel",
+   "tags": {
+    "name": "Heritage Hostel",
+    "tourism": "hostel",
+    "addr:street": "شارع مريت باشا",
+    "addr:housenumber": "13A",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/10712782905",
+   "lat": 30.047185,
+   "lon": 31.240112,
+   "kind": "tourism/hostel",
+   "name": "Holy Sheet Hostel",
+   "tags": {
+    "name": "Holy Sheet Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/12260442801",
+   "lat": 30.049705,
+   "lon": 31.239175,
+   "kind": "tourism/hotel",
+   "name": "Holy Sheet Plus Hotel",
+   "tags": {
+    "name": "Holy Sheet Plus Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4280211689",
+   "lat": 30.042127,
+   "lon": 31.242053,
+   "kind": "tourism/attraction",
+   "name": "Home",
+   "tags": {
+    "name": "Home",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/12945396001",
+   "lat": 30.049286,
+   "lon": 31.239257,
+   "kind": "tourism/hotel",
+   "name": "Hostgram",
+   "tags": {
+    "name": "Hostgram",
+    "tourism": "hotel",
+    "addr:street": "شارع معروف",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/12450887603",
+   "lat": 30.051161,
+   "lon": 31.240771,
+   "kind": "tourism/hotel",
+   "name": "Hotel Golden Plaza",
+   "tags": {
+    "name": "Hotel Golden Plaza",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/769165197",
+   "lat": 30.049269,
+   "lon": 31.239081,
+   "kind": "tourism/hotel",
+   "name": "hotel Velvet 1915",
+   "tags": {
+    "name": "hotel Velvet 1915",
+    "tourism": "hotel",
+    "addr:street": "شارع معروف;2 Maarouf street",
+    "addr:housenumber": "2",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة",
+    "phone": "0020225755943"
+   }
+  },
+  {
+   "id": "node/820771840",
+   "lat": 30.047118,
+   "lon": 31.23725,
+   "kind": "amenity/atm",
+   "name": "HSBC",
+   "tags": {
+    "name": "HSBC",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/98328368",
+   "lat": 30.04674,
+   "lon": 31.236626,
+   "kind": "amenity/bank",
+   "name": "HSBC",
+   "tags": {
+    "name": "HSBC",
+    "amenity": "bank",
+    "addr:street": "شارع قصر النيل",
+    "addr:housenumber": "5",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/13230496512",
+   "lat": 30.0371,
+   "lon": 31.233157,
+   "kind": "shop/art",
+   "name": "Inkjection",
+   "tags": {
+    "name": "Inkjection",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "way/1531391113",
+   "lat": 30.053814,
+   "lon": 31.237943,
+   "kind": "amenity/bus_station",
+   "name": "Isaaf",
+   "tags": {
+    "name": "Isaaf",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/317180903",
+   "lat": 30.041908,
+   "lon": 31.233777,
+   "kind": "amenity/library",
+   "name": "Japanese foundation Cairo office",
+   "tags": {
+    "name": "Japanese foundation Cairo office",
+    "amenity": "library",
+    "opening_hours": "10:00-17:30"
+   }
+  },
+  {
+   "id": "node/3358845731",
+   "lat": 30.039275,
+   "lon": 31.23005,
+   "kind": "amenity/library",
+   "name": "Japanese foundation Cairo office",
+   "tags": {
+    "name": "Japanese foundation Cairo office",
+    "amenity": "library",
+    "opening_hours": "10:00-17:30"
+   }
+  },
+  {
+   "id": "node/99200232",
+   "lat": 30.041538,
+   "lon": 31.235526,
+   "kind": "amenity/library",
+   "name": "Japanese foundation Cairo office",
+   "tags": {
+    "name": "Japanese foundation Cairo office",
+    "amenity": "library",
+    "opening_hours": "10:00-17:30"
+   }
+  },
+  {
+   "id": "node/9312931774",
+   "lat": 30.048318,
+   "lon": 31.237209,
+   "kind": "amenity/cafe",
+   "name": "Jarat Al-Qamar Café",
+   "tags": {
+    "name": "Jarat Al-Qamar Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12304384901",
+   "lat": 30.044509,
+   "lon": 31.236845,
+   "kind": "amenity/cafe",
+   "name": "Juice",
+   "tags": {
+    "name": "Juice",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3220023870",
+   "lat": 30.049952,
+   "lon": 31.241865,
+   "kind": "amenity/cafe",
+   "name": "Kapri",
+   "tags": {
+    "name": "Kapri",
+    "amenity": "cafe",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/686194642",
+   "lat": 30.042163,
+   "lon": 31.23478,
+   "kind": "amenity/place_of_worship",
+   "name": "Kasr El Dobara Evangelical Church",
+   "tags": {
+    "name": "Kasr El Dobara Evangelical Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11443515930",
+   "lat": 30.046819,
+   "lon": 31.241459,
+   "kind": "amenity/fast_food",
+   "name": "Kazaz",
+   "tags": {
+    "name": "Kazaz",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/98246970",
+   "lat": 30.047087,
+   "lon": 31.239235,
+   "kind": "amenity/fast_food",
+   "name": "Kazaz",
+   "tags": {
+    "name": "Kazaz",
+    "amenity": "fast_food",
+    "addr:street": "شارع البستان السعيدي",
+    "addr:housenumber": "7",
+    "addr:postcode": "11513",
+    "addr:city": "القاهرة",
+    "phone": "16903",
+    "website": "www.kazazegypt.com"
+   }
+  },
+  {
+   "id": "node/3220050771",
+   "lat": 30.047557,
+   "lon": 31.239637,
+   "kind": "amenity/bar",
+   "name": "King bar",
+   "tags": {
+    "name": "King bar",
+    "amenity": "bar",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/767422875",
+   "lat": 30.050269,
+   "lon": 31.240592,
+   "kind": "amenity/fast_food",
+   "name": "koshari Tahrir",
+   "tags": {
+    "name": "koshari Tahrir",
+    "amenity": "fast_food",
+    "addr:street": "شارع عبد الخالق ثروت",
+    "addr:housenumber": "17",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/1912904268",
+   "lat": 30.049914,
+   "lon": 31.242014,
+   "kind": "amenity/cafe",
+   "name": "Kunst Gallery and Cafe",
+   "tags": {
+    "name": "Kunst Gallery and Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7159412645",
+   "lat": 30.047293,
+   "lon": 31.237879,
+   "kind": "shop/books",
+   "name": "L'Orientaliste",
+   "tags": {
+    "name": "L'Orientaliste",
+    "shop": "books",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "15",
+    "addr:city": "القاهرة",
+    "opening_hours": "Mo-Th,Su 10:00-20:00; Fr 10:00-16:00; Sa off"
+   }
+  },
+  {
+   "id": "node/12167745105",
+   "lat": 30.049238,
+   "lon": 31.237612,
+   "kind": "shop/fashion_accessories",
+   "name": "La Boga",
+   "tags": {
+    "name": "La Boga",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/4770480921",
+   "lat": 30.052615,
+   "lon": 31.241769,
+   "kind": "tourism/hotel",
+   "name": "Lavie Hotel",
+   "tags": {
+    "name": "Lavie Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/7101783585",
+   "lat": 30.050544,
+   "lon": 31.243462,
+   "kind": "shop/books",
+   "name": "Lehnert & Landrock",
+   "tags": {
+    "name": "Lehnert & Landrock",
+    "shop": "books",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/990578904",
+   "lat": 30.052008,
+   "lon": 31.242192,
+   "kind": "shop/books",
+   "name": "Lehnert & Landrock",
+   "tags": {
+    "name": "Lehnert & Landrock",
+    "shop": "books",
+    "addr:street": "شارع شريف باشا;شارع شريف",
+    "addr:housenumber": "44",
+    "addr:postcode": "11513",
+    "opening_hours": "10:00-19:00",
+    "phone": "+2023927606"
+   }
+  },
+  {
+   "id": "node/9312931778",
+   "lat": 30.047746,
+   "lon": 31.243357,
+   "kind": "amenity/community_centre",
+   "name": "Liszt Institute",
+   "tags": {
+    "name": "Liszt Institute",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/8234992517",
+   "lat": 30.048368,
+   "lon": 31.236045,
+   "kind": "amenity/fast_food",
+   "name": "Local restaurant",
+   "tags": {
+    "name": "Local restaurant",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6681475579",
+   "lat": 30.043186,
+   "lon": 31.24411,
+   "kind": "office/estate_agent",
+   "name": "Location - للتسويق العقاري",
+   "tags": {
+    "name": "Location - للتسويق العقاري",
+    "office": "estate_agent",
+    "addr:street": "شارع محمد فريد",
+    "addr:housenumber": "105",
+    "addr:postcode": "11613",
+    "opening_hours": "10:00-18:00",
+    "phone": "01013116883"
+   }
+  },
+  {
+   "id": "node/13748042775",
+   "lat": 30.048065,
+   "lon": 31.243045,
+   "kind": "tourism/hostel",
+   "name": "Lucky Hostel",
+   "tags": {
+    "name": "Lucky Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/3220029222",
+   "lat": 30.049926,
+   "lon": 31.24223,
+   "kind": "amenity/fast_food",
+   "name": "MacDonalds",
+   "tags": {
+    "name": "MacDonalds",
+    "amenity": "fast_food",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/13230479066",
+   "lat": 30.038006,
+   "lon": 31.233844,
+   "kind": "amenity/fast_food",
+   "name": "Mahrous",
+   "tags": {
+    "name": "Mahrous",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11443515931",
+   "lat": 30.047349,
+   "lon": 31.242369,
+   "kind": "amenity/fast_food",
+   "name": "Makani",
+   "tags": {
+    "name": "Makani",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3220013862",
+   "lat": 30.047343,
+   "lon": 31.235242,
+   "kind": "shop/art",
+   "name": "Mashrabia Gallery",
+   "tags": {
+    "name": "Mashrabia Gallery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/13177658001",
+   "lat": 30.046118,
+   "lon": 31.239431,
+   "kind": "shop/convenience",
+   "name": "Mazaya market",
+   "tags": {
+    "name": "Mazaya market",
+    "shop": "convenience",
+    "addr:street": "Youssef Al Gendy Street",
+    "addr:housenumber": "21"
+   }
+  },
+  {
+   "id": "node/14189760885",
+   "lat": 30.048083,
+   "lon": 31.236563,
+   "kind": "amenity/restaurant",
+   "name": "Mazeej Balad Rooftop",
+   "tags": {
+    "name": "Mazeej Balad Rooftop",
+    "amenity": "restaurant",
+    "addr:street": "شارع محمود بسيوني",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 10:00-01:00",
+    "phone": "+201055570001",
+    "website": "https://linktr.ee/mazeejhotels"
+   }
+  },
+  {
+   "id": "node/6254455935",
+   "lat": 30.051567,
+   "lon": 31.241306,
+   "kind": "amenity/cinema",
+   "name": "Metro Cinema",
+   "tags": {
+    "name": "Metro Cinema",
+    "amenity": "cinema",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/165500633",
+   "lat": 30.051486,
+   "lon": 31.240573,
+   "kind": "amenity/cinema",
+   "name": "Miami cinema",
+   "tags": {
+    "name": "Miami cinema",
+    "amenity": "cinema",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/11993719939",
+   "lat": 30.038124,
+   "lon": 31.234864,
+   "kind": "amenity/fuel",
+   "name": "Misr",
+   "tags": {
+    "name": "Misr",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "relation/10659970",
+   "lat": 30.046647,
+   "lon": 31.240264,
+   "kind": "shop/supermarket",
+   "name": "Misria",
+   "tags": {
+    "name": "Misria",
+    "shop": "supermarket",
+    "addr:street": "شارع الفلكي",
+    "addr:housenumber": "32",
+    "addr:postcode": "11513",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/3220031878",
+   "lat": 30.045845,
+   "lon": 31.235784,
+   "kind": "amenity/fuel",
+   "name": "Mobil",
+   "tags": {
+    "name": "Mobil",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/169999190",
+   "lat": 30.034269,
+   "lon": 31.238715,
+   "kind": "amenity/school",
+   "name": "Mobtadian secondary Experimental Language School",
+   "tags": {
+    "name": "Mobtadian secondary Experimental Language School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/165849552",
+   "lat": 30.043022,
+   "lon": 31.225963,
+   "kind": "amenity/library",
+   "name": "Music Library",
+   "tags": {
+    "name": "Music Library",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/777088969",
+   "lat": 30.04641,
+   "lon": 31.24685,
+   "kind": "amenity/bank",
+   "name": "National Bank Of Egypt",
+   "tags": {
+    "name": "National Bank Of Egypt",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12441152601",
+   "lat": 30.051174,
+   "lon": 31.24078,
+   "kind": "tourism/hotel",
+   "name": "Nour Hotel",
+   "tags": {
+    "name": "Nour Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5108337680",
+   "lat": 30.051409,
+   "lon": 31.242011,
+   "kind": "shop/yes",
+   "name": "Omar Afandy",
+   "tags": {
+    "name": "Omar Afandy",
+    "shop": "yes",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/13230460326",
+   "lat": 30.040287,
+   "lon": 31.235153,
+   "kind": "amenity/fast_food",
+   "name": "Omer Juice",
+   "tags": {
+    "name": "Omer Juice",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9739594048",
+   "lat": 30.047943,
+   "lon": 31.232956,
+   "kind": "amenity/cafe",
+   "name": "Onaty",
+   "tags": {
+    "name": "Onaty",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3157899661",
+   "lat": 30.045159,
+   "lon": 31.237089,
+   "kind": "shop/interior_decoration",
+   "name": "Oum El Dounia",
+   "tags": {
+    "name": "Oum El Dounia",
+    "shop": "interior_decoration",
+    "addr:street": "Talat Harb",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/11171800435",
+   "lat": 30.043243,
+   "lon": 31.232033,
+   "kind": "amenity/restaurant",
+   "name": "Pane Vino",
+   "tags": {
+    "name": "Pane Vino",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10694272503",
+   "lat": 30.048074,
+   "lon": 31.23868,
+   "kind": "amenity/restaurant",
+   "name": "Pizza Hut",
+   "tags": {
+    "name": "Pizza Hut",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2789865735",
+   "lat": 30.043719,
+   "lon": 31.236554,
+   "kind": "amenity/restaurant",
+   "name": "Pizza Hut",
+   "tags": {
+    "name": "Pizza Hut",
+    "amenity": "restaurant",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/98328366",
+   "lat": 30.047353,
+   "lon": 31.236829,
+   "kind": "amenity/theatre",
+   "name": "Qasr el Nil Theatre",
+   "tags": {
+    "name": "Qasr el Nil Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "relation/19531749",
+   "lat": 30.050549,
+   "lon": 31.231974,
+   "kind": "tourism/hotel",
+   "name": "Ramses Hilton",
+   "tags": {
+    "name": "Ramses Hilton",
+    "tourism": "hotel",
+    "addr:street": "كورنيش النيل",
+    "addr:housenumber": "1115",
+    "addr:postcode": "12344",
+    "addr:city": "القاهرة",
+    "contact:phone": "+20 2 25777444",
+    "website": "https://www.hilton.com/en/hotels/cairhtw-ramses-hilton/"
+   }
+  },
+  {
+   "id": "way/315870557",
+   "lat": 30.049453,
+   "lon": 31.237981,
+   "kind": "amenity/theatre",
+   "name": "Rawabet Townhouse Theater",
+   "tags": {
+    "name": "Rawabet Townhouse Theater",
+    "amenity": "theatre",
+    "addr:street": "شارع حسين باشا المعماري",
+    "addr:housenumber": "5L",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/4563709491",
+   "lat": 30.048999,
+   "lon": 31.239637,
+   "kind": "tourism/hotel",
+   "name": "Regent House Hotel",
+   "tags": {
+    "name": "Regent House Hotel",
+    "tourism": "hotel",
+    "addr:street": "Maruf Street",
+    "addr:housenumber": "2",
+    "phone": "01000535541"
+   }
+  },
+  {
+   "id": "node/9312931773",
+   "lat": 30.048243,
+   "lon": 31.237156,
+   "kind": "shop/travel_agency",
+   "name": "Roland Travel",
+   "tags": {
+    "name": "Roland Travel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/14189312335",
+   "lat": 30.035394,
+   "lon": 31.231372,
+   "kind": "amenity/cafe",
+   "name": "Room Art Space",
+   "tags": {
+    "name": "Room Art Space",
+    "amenity": "cafe",
+    "addr:street": "شارع اتحاد المحامين العرب",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "phone": "+201000681543",
+    "website": "https://www.roomart.space/"
+   }
+  },
+  {
+   "id": "node/12304236988",
+   "lat": 30.044626,
+   "lon": 31.237037,
+   "kind": "amenity/restaurant",
+   "name": "Rouh Beirut",
+   "tags": {
+    "name": "Rouh Beirut",
+    "amenity": "restaurant",
+    "addr:street": "شارع التحرير",
+    "addr:housenumber": "162"
+   }
+  },
+  {
+   "id": "node/14110615202",
+   "lat": 30.045006,
+   "lon": 31.236456,
+   "kind": "tourism/hotel",
+   "name": "Royal Town Hotel",
+   "tags": {
+    "name": "Royal Town Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع مريت باشا",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/6553803585",
+   "lat": 30.042434,
+   "lon": 31.232637,
+   "kind": "amenity/restaurant",
+   "name": "Sabaya",
+   "tags": {
+    "name": "Sabaya",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14189773847",
+   "lat": 30.050923,
+   "lon": 31.244349,
+   "kind": "amenity/restaurant",
+   "name": "Samak Laban",
+   "tags": {
+    "name": "Samak Laban",
+    "amenity": "restaurant",
+    "addr:street": "شارع محمد فريد",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+201283222983",
+    "website": "https://www.samaklabanstudio.com/"
+   }
+  },
+  {
+   "id": "node/3358852828",
+   "lat": 30.046043,
+   "lon": 31.242385,
+   "kind": "shop/books",
+   "name": "Sanabel",
+   "tags": {
+    "name": "Sanabel",
+    "shop": "books",
+    "addr:street": "شارع البطل أحمد عبد العزيز",
+    "addr:housenumber": "5",
+    "addr:city": "Cairo"
+   }
+  },
+  {
+   "id": "node/12167745103",
+   "lat": 30.049201,
+   "lon": 31.23768,
+   "kind": "shop/clothes",
+   "name": "Saqhoute",
+   "tags": {
+    "name": "Saqhoute",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/768636297",
+   "lat": 30.046618,
+   "lon": 31.239076,
+   "kind": "tourism/hotel",
+   "name": "Sara Inn",
+   "tags": {
+    "name": "Sara Inn",
+    "tourism": "hotel",
+    "addr:street": "شارع البستان السعيدي",
+    "addr:housenumber": "1",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "node/9318123795",
+   "lat": 30.047904,
+   "lon": 31.237907,
+   "kind": "shop/gift",
+   "name": "Scarabe Bazar",
+   "tags": {
+    "name": "Scarabe Bazar",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/1259516961",
+   "lat": 30.051247,
+   "lon": 31.243374,
+   "kind": "tourism/hostel",
+   "name": "Select Hotel",
+   "tags": {
+    "name": "Select Hotel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/9312931787",
+   "lat": 30.04817,
+   "lon": 31.237093,
+   "kind": "shop/kiosk",
+   "name": "Smoking",
+   "tags": {
+    "name": "Smoking",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/13398263936",
+   "lat": 30.050203,
+   "lon": 31.239218,
+   "kind": "tourism/hotel",
+   "name": "Soft Hotel",
+   "tags": {
+    "name": "Soft Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13442349979",
+   "lat": 30.046948,
+   "lon": 31.233551,
+   "kind": "tourism/artwork",
+   "name": "Sphinx of Thutmosis III",
+   "tags": {
+    "name": "Sphinx of Thutmosis III",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13442349980",
+   "lat": 30.046951,
+   "lon": 31.233705,
+   "kind": "tourism/artwork",
+   "name": "Sphinx of Thutmosis III",
+   "tags": {
+    "name": "Sphinx of Thutmosis III",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/326374618",
+   "lat": 30.053421,
+   "lon": 31.237802,
+   "kind": "amenity/school",
+   "name": "St. Andrews Refugee Services",
+   "tags": {
+    "name": "St. Andrews Refugee Services",
+    "amenity": "school",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/10242231210",
+   "lat": 30.051973,
+   "lon": 31.241532,
+   "kind": "office/company",
+   "name": "Startup Haus Cairo",
+   "tags": {
+    "name": "Startup Haus Cairo",
+    "office": "company",
+    "opening_hours": "Mo-Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/3220052503",
+   "lat": 30.046579,
+   "lon": 31.238055,
+   "kind": "amenity/bar",
+   "name": "Stella bar",
+   "tags": {
+    "name": "Stella bar",
+    "amenity": "bar",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/772279695",
+   "lat": 30.050915,
+   "lon": 31.245792,
+   "kind": "amenity/restaurant",
+   "name": "Sudan Restaurant",
+   "tags": {
+    "name": "Sudan Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "شارع عدلي",
+    "addr:housenumber": "6",
+    "addr:postcode": "11518",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/9306445768",
+   "lat": 30.048268,
+   "lon": 31.23734,
+   "kind": "tourism/hotel",
+   "name": "Suisse Hotel",
+   "tags": {
+    "name": "Suisse Hotel",
+    "tourism": "hotel",
+    "addr:street": "شارع محمود بسيوني",
+    "addr:housenumber": "26"
+   }
+  },
+  {
+   "id": "node/6634280473",
+   "lat": 30.053164,
+   "lon": 31.241669,
+   "kind": "tourism/hostel",
+   "name": "Sultan Hostel",
+   "tags": {
+    "name": "Sultan Hostel",
+    "tourism": "hostel",
+    "addr:street": "شارع سوق التوفيقيه",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/4796413021",
+   "lat": 30.050968,
+   "lon": 31.234216,
+   "kind": "shop/ticket",
+   "name": "Superjet Bus",
+   "tags": {
+    "name": "Superjet Bus",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/13639121801",
+   "lat": 30.042762,
+   "lon": 31.240398,
+   "kind": "amenity/restaurant",
+   "name": "Tablya Balady",
+   "tags": {
+    "name": "Tablya Balady",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3220035007",
+   "lat": 30.047975,
+   "lon": 31.241571,
+   "kind": "office/ngo",
+   "name": "Tadamoun",
+   "tags": {
+    "name": "Tadamoun",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/10933640206",
+   "lat": 30.048647,
+   "lon": 31.234863,
+   "kind": "tourism/hotel",
+   "name": "Tahrir Plaza Suites Hotel",
+   "tags": {
+    "name": "Tahrir Plaza Suites Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/11994416187",
+   "lat": 30.035192,
+   "lon": 31.236183,
+   "kind": "amenity/restaurant",
+   "name": "Tasha",
+   "tags": {
+    "name": "Tasha",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9312931779",
+   "lat": 30.048192,
+   "lon": 31.23711,
+   "kind": "shop/convenience",
+   "name": "Tharwat Market",
+   "tags": {
+    "name": "Tharwat Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/6431487733",
+   "lat": 30.042087,
+   "lon": 31.231877,
+   "kind": "tourism/hotel",
+   "name": "The Shepherd Hotel",
+   "tags": {
+    "name": "The Shepherd Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/686194627",
+   "lat": 30.042137,
+   "lon": 31.231879,
+   "kind": "tourism/hotel",
+   "name": "The Shepherd Hotel",
+   "tags": {
+    "name": "The Shepherd Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13230457355",
+   "lat": 30.041209,
+   "lon": 31.235334,
+   "kind": "amenity/bank",
+   "name": "The United Bank",
+   "tags": {
+    "name": "The United Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/769165203",
+   "lat": 30.049052,
+   "lon": 31.238021,
+   "kind": "shop/art",
+   "name": "Townhouse",
+   "tags": {
+    "name": "Townhouse",
+    "shop": "art",
+    "addr:street": "شارع حسين باشا المعماري",
+    "addr:housenumber": "8",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/12089110555",
+   "lat": 30.0389,
+   "lon": 31.2381,
+   "kind": "office/diplomatic",
+   "name": "Turkish Embassy",
+   "tags": {
+    "name": "Turkish Embassy",
+    "office": "diplomatic",
+    "opening_hours": "Su-Th 09:00-17:00",
+    "contact:phone": "+20 2 27978400",
+    "contact:website": "https://kahire-be.mfa.gov.tr/"
+   }
+  },
+  {
+   "id": "node/12167745104",
+   "lat": 30.049166,
+   "lon": 31.237725,
+   "kind": "shop/clothes",
+   "name": "up fuse",
+   "tags": {
+    "name": "up fuse",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12309591801",
+   "lat": 30.051139,
+   "lon": 31.240804,
+   "kind": "amenity/cafe",
+   "name": "Up Town",
+   "tags": {
+    "name": "Up Town",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13624605101",
+   "lat": 30.037284,
+   "lon": 31.234237,
+   "kind": "amenity/cafe",
+   "name": "Vasko",
+   "tags": {
+    "name": "Vasko",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6634280474",
+   "lat": 30.053184,
+   "lon": 31.241609,
+   "kind": "tourism/hostel",
+   "name": "Venice Hosokawaya",
+   "tags": {
+    "name": "Venice Hosokawaya",
+    "tourism": "hostel",
+    "addr:street": "شارع سوق التوفيقيه",
+    "addr:housenumber": "4",
+    "addr:city": "Cairo"
+   }
+  },
+  {
+   "id": "way/98244304",
+   "lat": 30.047185,
+   "lon": 31.2365,
+   "kind": "amenity/nightclub",
+   "name": "Vent",
+   "tags": {
+    "name": "Vent",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/9306445771",
+   "lat": 30.048155,
+   "lon": 31.237296,
+   "kind": "tourism/hostel",
+   "name": "Vienna Hostel",
+   "tags": {
+    "name": "Vienna Hostel",
+    "tourism": "hostel",
+    "addr:street": "شارع محمود بسيوني",
+    "addr:housenumber": "26",
+    "opening_hours": "24/7",
+    "phone": "+20 122 589 5745",
+    "website": "https://hotel-5094.business.site/"
+   }
+  },
+  {
+   "id": "relation/10710577",
+   "lat": 30.050098,
+   "lon": 31.24383,
+   "kind": "office/telecommunication",
+   "name": "Vodafone",
+   "tags": {
+    "name": "Vodafone",
+    "office": "telecommunication",
+    "addr:street": "شارع عبد الخالق ثروت",
+    "addr:housenumber": "33",
+    "addr:postcode": "11518",
+    "opening_hours": "Th-Mo 09:00-21:30; Tu-We 09:00-22:30"
+   }
+  },
+  {
+   "id": "node/3243384545",
+   "lat": 30.050431,
+   "lon": 31.235959,
+   "kind": "tourism/hostel",
+   "name": "Wake Up Cairo Hostel",
+   "tags": {
+    "name": "Wake Up Cairo Hostel",
+    "tourism": "hostel",
+    "addr:street": "Ramsis St",
+    "addr:housenumber": "33A",
+    "addr:city": "Cairo",
+    "phone": "+2 0120402292",
+    "website": "http://www.wakeupcairohostel.com/"
+   }
+  },
+  {
+   "id": "node/7170099233",
+   "lat": 30.04665,
+   "lon": 31.225049,
+   "kind": "tourism/attraction",
+   "name": "Zamalek tree",
+   "tags": {
+    "name": "Zamalek tree",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/10242231209",
+   "lat": 30.049383,
+   "lon": 31.24065,
+   "kind": "amenity/fast_food",
+   "name": "Реторан Валенсия",
+   "tags": {
+    "name": "Реторан Валенсия",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6198615086",
+   "lat": 30.038304,
+   "lon": 31.243909,
+   "kind": "shop/greengrocer",
+   "name": "Рынок",
+   "tags": {
+    "name": "Рынок",
+    "shop": "greengrocer"
+   }
+  },
+  {
+   "id": "node/13449999257",
+   "lat": 30.044713,
+   "lon": 31.227492,
+   "kind": "tourism/artwork",
+   "name": "أحمد شوقى",
+   "tags": {
+    "name": "أحمد شوقى",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12307630601",
+   "lat": 30.045257,
+   "lon": 31.242732,
+   "kind": "amenity/restaurant",
+   "name": "أسماك الشامي",
+   "tags": {
+    "name": "أسماك الشامي",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "relation/2844528",
+   "lat": 30.042589,
+   "lon": 31.224032,
+   "kind": "amenity/theatre",
+   "name": "أوبرا القاهرة",
+   "tags": {
+    "name": "أوبرا القاهرة",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/495070290",
+   "lat": 30.050553,
+   "lon": 31.238633,
+   "kind": "tourism/hotel",
+   "name": "أوديون",
+   "tags": {
+    "name": "أوديون",
+    "tourism": "hotel",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/768018735",
+   "lat": 30.042837,
+   "lon": 31.232341,
+   "kind": "tourism/hotel",
+   "name": "إنتركونتيننتال سميراميس",
+   "tags": {
+    "name": "إنتركونتيننتال سميراميس",
+    "tourism": "hotel",
+    "website": "https://www.ihg.com/intercontinental/hotels/gb/en/cairo/croha/hoteldetail"
+   }
+  },
+  {
+   "id": "node/513586597",
+   "lat": 30.048032,
+   "lon": 31.228507,
+   "kind": "amenity/restaurant",
+   "name": "استديو مصر",
+   "tags": {
+    "name": "استديو مصر",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9709448017",
+   "lat": 30.03753,
+   "lon": 31.241194,
+   "kind": "amenity/restaurant",
+   "name": "اسماك دهب",
+   "tags": {
+    "name": "اسماك دهب",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1259516857",
+   "lat": 30.044327,
+   "lon": 31.241715,
+   "kind": "amenity/fuel",
+   "name": "اسو",
+   "tags": {
+    "name": "اسو",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/97229401",
+   "lat": 30.051832,
+   "lon": 31.227776,
+   "kind": "amenity/restaurant",
+   "name": "الباشا",
+   "tags": {
+    "name": "الباشا",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4986625321",
+   "lat": 30.043604,
+   "lon": 31.235055,
+   "kind": "amenity/doctors",
+   "name": "البسط",
+   "tags": {
+    "name": "البسط",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "relation/10662384",
+   "lat": 30.047832,
+   "lon": 31.241923,
+   "kind": "amenity/bank",
+   "name": "البنك الاهلى المصرى",
+   "tags": {
+    "name": "البنك الاهلى المصرى",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/775636059",
+   "lat": 30.035486,
+   "lon": 31.232504,
+   "kind": "amenity/bank",
+   "name": "البنك العربي الأفريقي الدولي",
+   "tags": {
+    "name": "البنك العربي الأفريقي الدولي",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4688097389",
+   "lat": 30.048344,
+   "lon": 31.241513,
+   "kind": "amenity/bank",
+   "name": "البنك العربي الإفريقي",
+   "tags": {
+    "name": "البنك العربي الإفريقي",
+    "amenity": "bank",
+    "addr:street": "شارع علوي",
+    "addr:housenumber": "12",
+    "addr:postcode": "11513"
+   }
+  },
+  {
+   "id": "relation/10662383",
+   "lat": 30.048406,
+   "lon": 31.241932,
+   "kind": "amenity/bank",
+   "name": "البنك المركزي",
+   "tags": {
+    "name": "البنك المركزي",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/9318123798",
+   "lat": 30.049311,
+   "lon": 31.246198,
+   "kind": "amenity/bank",
+   "name": "التجاري وفا بنك",
+   "tags": {
+    "name": "التجاري وفا بنك",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/478582334",
+   "lat": 30.044492,
+   "lon": 31.238332,
+   "kind": "amenity/fast_food",
+   "name": "التحرير",
+   "tags": {
+    "name": "التحرير",
+    "amenity": "fast_food",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/28850198",
+   "lat": 30.042909,
+   "lon": 31.236621,
+   "kind": "amenity/university",
+   "name": "الجامعة الأمريكية بالقاهرة",
+   "tags": {
+    "name": "الجامعة الأمريكية بالقاهرة",
+    "amenity": "university",
+    "addr:city": "القاهرة",
+    "website": "https://www.aucegypt.edu/"
+   }
+  },
+  {
+   "id": "node/4475944776",
+   "lat": 30.045631,
+   "lon": 31.245529,
+   "kind": "shop/confectionery",
+   "name": "الجوادي",
+   "tags": {
+    "name": "الجوادي",
+    "shop": "confectionery",
+    "addr:street": "شارع عبد السلام عارف"
+   }
+  },
+  {
+   "id": "node/5464485528",
+   "lat": 30.043338,
+   "lon": 31.23915,
+   "kind": "office/company",
+   "name": "الحرم اليوناني",
+   "tags": {
+    "name": "الحرم اليوناني",
+    "office": "company",
+    "addr:street": "شارع الفلكي",
+    "addr:housenumber": "28"
+   }
+  },
+  {
+   "id": "node/5464485624",
+   "lat": 30.044626,
+   "lon": 31.239408,
+   "kind": "office/company",
+   "name": "الحرم اليوناني",
+   "tags": {
+    "name": "الحرم اليوناني",
+    "office": "company",
+    "addr:street": "شارع الفلكي",
+    "addr:housenumber": "28",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/331150968",
+   "lat": 30.045226,
+   "lon": 31.24046,
+   "kind": "amenity/cafe",
+   "name": "الحرية",
+   "tags": {
+    "name": "الحرية",
+    "amenity": "cafe",
+    "addr:street": "شارع عبد السلام عارف - البستان سابقا",
+    "addr:city": "القاهرة",
+    "opening_hours": "Mo-Su 06:00-03:00",
+    "phone": "+20223920397"
+   }
+  },
+  {
+   "id": "node/4362838989",
+   "lat": 30.046184,
+   "lon": 31.235101,
+   "kind": "shop/travel_agency",
+   "name": "الخطوط الجوية السودانيه",
+   "tags": {
+    "name": "الخطوط الجوية السودانيه",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/4811370721",
+   "lat": 30.049061,
+   "lon": 31.243414,
+   "kind": "shop/ticket",
+   "name": "الخطوط الجوية العربية الليبية",
+   "tags": {
+    "name": "الخطوط الجوية العربية الليبية",
+    "shop": "ticket",
+    "addr:street": "شارع قصر النيل",
+    "addr:city": "القاهرة",
+    "phone": "+20 2 23924683"
+   }
+  },
+  {
+   "id": "node/6641324285",
+   "lat": 30.046635,
+   "lon": 31.237989,
+   "kind": "shop/ticket",
+   "name": "الخطوط الجوية العربية الليبية",
+   "tags": {
+    "name": "الخطوط الجوية العربية الليبية",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "way/502658724",
+   "lat": 30.052923,
+   "lon": 31.242293,
+   "kind": "shop/ticket",
+   "name": "الخطوط الجوية الليبية القاهرة",
+   "tags": {
+    "name": "الخطوط الجوية الليبية القاهرة",
+    "shop": "ticket",
+    "addr:street": "شارع 26 يوليو",
+    "addr:housenumber": "17",
+    "addr:postcode": "11574"
+   }
+  },
+  {
+   "id": "way/97229404",
+   "lat": 30.050348,
+   "lon": 31.228012,
+   "kind": "amenity/place_of_worship",
+   "name": "السرايا",
+   "tags": {
+    "name": "السرايا",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/12163138648",
+   "lat": 30.03941,
+   "lon": 31.231255,
+   "kind": "office/diplomatic",
+   "name": "السفارة البريطانية بالقاهرة",
+   "tags": {
+    "name": "السفارة البريطانية بالقاهرة",
+    "office": "diplomatic",
+    "addr:street": "شارع احمد راغب",
+    "addr:housenumber": "7",
+    "addr:city": "القاهرة",
+    "opening_hours": "Su-We 08:00-15:30 open \"By appointment only\";Th 08:00-14:00 open \"By appointment only\";PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-embassy-cairo"
+   }
+  },
+  {
+   "id": "way/777639499",
+   "lat": 30.051291,
+   "lon": 31.239718,
+   "kind": "office/diplomatic",
+   "name": "السفارة السوسرية",
+   "tags": {
+    "name": "السفارة السوسرية",
+    "office": "diplomatic",
+    "addr:street": "شارع عبد الخالق ثروت",
+    "addr:housenumber": "10",
+    "addr:postcode": "11511",
+    "addr:city": "القاهرة",
+    "website": "https://www.eda.admin.ch/cairo"
+   }
+  },
+  {
+   "id": "node/7014986185",
+   "lat": 30.052669,
+   "lon": 31.242523,
+   "kind": "shop/confectionery",
+   "name": "العبد للحلويات",
+   "tags": {
+    "name": "العبد للحلويات",
+    "shop": "confectionery",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "relation/11265740",
+   "lat": 30.035943,
+   "lon": 31.23369,
+   "kind": "shop/supermarket",
+   "name": "العجيل",
+   "tags": {
+    "name": "العجيل",
+    "shop": "supermarket",
+    "phone": "+20111866363"
+   }
+  },
+  {
+   "id": "node/4688097289",
+   "lat": 30.048579,
+   "lon": 31.24163,
+   "kind": "amenity/bank",
+   "name": "العربي الإفريقي",
+   "tags": {
+    "name": "العربي الإفريقي",
+    "amenity": "bank",
+    "addr:street": "شارع علوي",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/8440208218",
+   "lat": 30.035678,
+   "lon": 31.232907,
+   "kind": "amenity/cafe",
+   "name": "الڤيلا",
+   "tags": {
+    "name": "الڤيلا",
+    "amenity": "cafe",
+    "addr:street": "شارع عائشه التيموريه",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "way/97145195",
+   "lat": 30.053758,
+   "lon": 31.236869,
+   "kind": "office/diplomatic",
+   "name": "القنصلية الإيطالية",
+   "tags": {
+    "name": "القنصلية الإيطالية",
+    "office": "diplomatic",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/14097003455",
+   "lat": 30.044132,
+   "lon": 31.237828,
+   "kind": "shop/radiotechnics",
+   "name": "الكترونيات الجمال",
+   "tags": {
+    "name": "الكترونيات الجمال",
+    "shop": "radiotechnics"
+   }
+  },
+  {
+   "id": "node/4214208923",
+   "lat": 30.039977,
+   "lon": 31.243796,
+   "kind": "shop/beverages",
+   "name": "الكرنك عصائر وقنبله",
+   "tags": {
+    "name": "الكرنك عصائر وقنبله",
+    "shop": "beverages",
+    "addr:street": "شارع حسني عباس"
+   }
+  },
+  {
+   "id": "way/10873198",
+   "lat": 30.047847,
+   "lon": 31.233602,
+   "kind": "tourism/museum",
+   "name": "المتحف المصري",
+   "tags": {
+    "name": "المتحف المصري",
+    "tourism": "museum",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 09:00-16:00",
+    "website": "https://egyptianmuseumcairo.eg/emc/ar/"
+   }
+  },
+  {
+   "id": "way/28827204",
+   "lat": 30.042284,
+   "lon": 31.240842,
+   "kind": "amenity/school",
+   "name": "المدرسة الألمانية باب اللوق",
+   "tags": {
+    "name": "المدرسة الألمانية باب اللوق",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/165498921",
+   "lat": 30.042475,
+   "lon": 31.22369,
+   "kind": "amenity/social_centre",
+   "name": "المركز الثقافي الوطني",
+   "tags": {
+    "name": "المركز الثقافي الوطني",
+    "amenity": "social_centre",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/3143785729",
+   "lat": 30.038054,
+   "lon": 31.238412,
+   "kind": "amenity/music_venue",
+   "name": "المركز المصري للثقافة والفنون (مكان)",
+   "tags": {
+    "name": "المركز المصري للثقافة والفنون (مكان)",
+    "amenity": "music_venue",
+    "addr:street": "Saad Zagloul Street",
+    "addr:housenumber": "1",
+    "addr:city": "Cairo",
+    "phone": "+202 2792 0878",
+    "website": "https://www.egyptmusic.org"
+   }
+  },
+  {
+   "id": "node/4596835193",
+   "lat": 30.048437,
+   "lon": 31.246652,
+   "kind": "office/government",
+   "name": "المقاولون العرب",
+   "tags": {
+    "name": "المقاولون العرب",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/767422880",
+   "lat": 30.051099,
+   "lon": 31.241258,
+   "kind": "office/government",
+   "name": "المقاولون العرب",
+   "tags": {
+    "name": "المقاولون العرب",
+    "office": "government",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "33",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/97145191",
+   "lat": 30.051266,
+   "lon": 31.232877,
+   "kind": "shop/mall",
+   "name": "الملحق التجاري",
+   "tags": {
+    "name": "الملحق التجاري",
+    "shop": "mall",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/169999191",
+   "lat": 30.035049,
+   "lon": 31.238377,
+   "kind": "amenity/hospital",
+   "name": "المنيرة العام",
+   "tags": {
+    "name": "المنيرة العام",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/6245948985",
+   "lat": 30.047635,
+   "lon": 31.238068,
+   "kind": "amenity/community_centre",
+   "name": "النادي اليوناني",
+   "tags": {
+    "name": "النادي اليوناني",
+    "amenity": "community_centre",
+    "addr:street": "شارع محمد بيسوني",
+    "opening_hours": "Mo-Su 12:00-02:00"
+   }
+  },
+  {
+   "id": "node/4391694894",
+   "lat": 30.046073,
+   "lon": 31.239099,
+   "kind": "shop/radiotechnics",
+   "name": "النخيلى للكترونيات",
+   "tags": {
+    "name": "النخيلى للكترونيات",
+    "shop": "radiotechnics"
+   }
+  },
+  {
+   "id": "node/573794410",
+   "lat": 30.045989,
+   "lon": 31.239203,
+   "kind": "shop/mall",
+   "name": "النخيلي",
+   "tags": {
+    "name": "النخيلي",
+    "shop": "mall",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/30925785",
+   "lat": 30.045928,
+   "lon": 31.232643,
+   "kind": "tourism/hotel",
+   "name": "النيل",
+   "tags": {
+    "name": "النيل",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8612016769",
+   "lat": 30.035272,
+   "lon": 31.233704,
+   "kind": "shop/supermarket",
+   "name": "النيل الأزرق",
+   "tags": {
+    "name": "النيل الأزرق",
+    "shop": "supermarket",
+    "phone": "+20227920521"
+   }
+  },
+  {
+   "id": "node/4958323008",
+   "lat": 30.039223,
+   "lon": 31.240842,
+   "kind": "office/government",
+   "name": "الهيئة القومية للتأمين الاجتماعي - صندوق العاملين بالقطاع الحكومي",
+   "tags": {
+    "name": "الهيئة القومية للتأمين الاجتماعي - صندوق العاملين بالقطاع الحكومي",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4363595489",
+   "lat": 30.047602,
+   "lon": 31.245036,
+   "kind": "tourism/artwork",
+   "name": "ايجوث",
+   "tags": {
+    "name": "ايجوث",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9368097119",
+   "lat": 30.05163,
+   "lon": 31.241397,
+   "kind": "amenity/ice_cream",
+   "name": "ب لبن",
+   "tags": {
+    "name": "ب لبن",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "way/768980725",
+   "lat": 30.048809,
+   "lon": 31.240361,
+   "kind": "amenity/fast_food",
+   "name": "بابا عبدو",
+   "tags": {
+    "name": "بابا عبدو",
+    "amenity": "fast_food",
+    "addr:street": "شارع البورصه الجديده",
+    "addr:housenumber": "3",
+    "addr:postcode": "11513",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/10005216803",
+   "lat": 30.051785,
+   "lon": 31.241795,
+   "kind": "tourism/hotel",
+   "name": "براسبيل",
+   "tags": {
+    "name": "براسبيل",
+    "tourism": "hotel",
+    "website": "https://www.brassbell.net"
+   }
+  },
+  {
+   "id": "way/767933342",
+   "lat": 30.04603,
+   "lon": 31.224313,
+   "kind": "tourism/attraction",
+   "name": "برج القاهرة",
+   "tags": {
+    "name": "برج القاهرة",
+    "tourism": "attraction",
+    "addr:street": "البرج"
+   }
+  },
+  {
+   "id": "way/767419001",
+   "lat": 30.050362,
+   "lon": 31.237898,
+   "kind": "amenity/fast_food",
+   "name": "بطاطس اند زلابيا",
+   "tags": {
+    "name": "بطاطس اند زلابيا",
+    "amenity": "fast_food",
+    "addr:street": "شارع شمبليون;الزمالك",
+    "addr:housenumber": "42",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/384964690",
+   "lat": 30.045485,
+   "lon": 31.228611,
+   "kind": "amenity/restaurant",
+   "name": "بلو نيل بوت",
+   "tags": {
+    "name": "بلو نيل بوت",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/387488353",
+   "lat": 30.051514,
+   "lon": 31.244547,
+   "kind": "tourism/hotel",
+   "name": "بنسيون روما",
+   "tags": {
+    "name": "بنسيون روما",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1262216201",
+   "lat": 30.047863,
+   "lon": 31.238854,
+   "kind": "amenity/bank",
+   "name": "بنك ابو ظبى",
+   "tags": {
+    "name": "بنك ابو ظبى",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/107511576",
+   "lat": 30.051544,
+   "lon": 31.239335,
+   "kind": "amenity/bank",
+   "name": "بنك الاستثمار العربى",
+   "tags": {
+    "name": "بنك الاستثمار العربى",
+    "amenity": "bank",
+    "addr:street": "شارع عبد الخالق ثروت",
+    "addr:housenumber": "8",
+    "addr:postcode": "11519",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/775636058",
+   "lat": 30.035656,
+   "lon": 31.232896,
+   "kind": "amenity/bank",
+   "name": "بنك عودة",
+   "tags": {
+    "name": "بنك عودة",
+    "amenity": "bank",
+    "addr:street": "شارع عائشه التيموريه",
+    "addr:housenumber": "1",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/4959644223",
+   "lat": 30.039295,
+   "lon": 31.240613,
+   "kind": "amenity/bank",
+   "name": "بنك مصر",
+   "tags": {
+    "name": "بنك مصر",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/365265748",
+   "lat": 30.0436,
+   "lon": 31.237771,
+   "kind": "craft/pottery",
+   "name": "بوتري",
+   "tags": {
+    "name": "بوتري",
+    "craft": "pottery"
+   }
+  },
+  {
+   "id": "node/6832607385",
+   "lat": 30.039753,
+   "lon": 31.232911,
+   "kind": "amenity/restaurant",
+   "name": "تبولة",
+   "tags": {
+    "name": "تبولة",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4739480421",
+   "lat": 30.045477,
+   "lon": 31.237878,
+   "kind": "shop/electronics",
+   "name": "تكنو ساينت",
+   "tags": {
+    "name": "تكنو ساينت",
+    "shop": "electronics",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "way/36052852",
+   "lat": 30.053569,
+   "lon": 31.231163,
+   "kind": "amenity/studio",
+   "name": "تلفزيون وراديو ماسبيرو",
+   "tags": {
+    "name": "تلفزيون وراديو ماسبيرو",
+    "amenity": "studio",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/9912724992",
+   "lat": 30.043928,
+   "lon": 31.234786,
+   "kind": "tourism/artwork",
+   "name": "تمثال السيد عمر مكرم",
+   "tags": {
+    "name": "تمثال السيد عمر مكرم",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14124109767",
+   "lat": 30.038937,
+   "lon": 31.240336,
+   "kind": "tourism/artwork",
+   "name": "تمثال لاظوغلي باشا",
+   "tags": {
+    "name": "تمثال لاظوغلي باشا",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13326057801",
+   "lat": 30.046242,
+   "lon": 31.237463,
+   "kind": "amenity/restaurant",
+   "name": "توم اند بسل",
+   "tags": {
+    "name": "توم اند بسل",
+    "amenity": "restaurant",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "8",
+    "website": "http://www.tomandbasal.com"
+   }
+  },
+  {
+   "id": "node/3220021240",
+   "lat": 30.045239,
+   "lon": 31.240244,
+   "kind": "amenity/fast_food",
+   "name": "جاد",
+   "tags": {
+    "name": "جاد",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3229597243",
+   "lat": 30.0528,
+   "lon": 31.242912,
+   "kind": "amenity/fast_food",
+   "name": "جاد",
+   "tags": {
+    "name": "جاد",
+    "amenity": "fast_food",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/7172008385",
+   "lat": 30.050819,
+   "lon": 31.240519,
+   "kind": "tourism/hostel",
+   "name": "جاردنيا هوستيل",
+   "tags": {
+    "name": "جاردنيا هوستيل",
+    "tourism": "hostel",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "32",
+    "addr:postcode": "11956",
+    "opening_hours": "24/7",
+    "phone": "01155775592"
+   }
+  },
+  {
+   "id": "node/7159412212",
+   "lat": 30.047496,
+   "lon": 31.242202,
+   "kind": "amenity/bar",
+   "name": "جامايكا",
+   "tags": {
+    "name": "جامايكا",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4739448524",
+   "lat": 30.04542,
+   "lon": 31.23854,
+   "kind": "shop/computer",
+   "name": "جراج البستان",
+   "tags": {
+    "name": "جراج البستان",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/1262216226",
+   "lat": 30.047602,
+   "lon": 31.238069,
+   "kind": "amenity/cafe",
+   "name": "جروبي",
+   "tags": {
+    "name": "جروبي",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:city": "Cairo",
+    "opening_hours": "Mo-Su 07:00-01:00",
+    "phone": "+20223911871"
+   }
+  },
+  {
+   "id": "node/331151945",
+   "lat": 30.046013,
+   "lon": 31.246357,
+   "kind": "amenity/theatre",
+   "name": "جمهورية",
+   "tags": {
+    "name": "جمهورية",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/1232410843",
+   "lat": 30.049593,
+   "lon": 31.232677,
+   "kind": "amenity/bus_station",
+   "name": "جو باص التحرير",
+   "tags": {
+    "name": "جو باص التحرير",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "way/41415058",
+   "lat": 30.044773,
+   "lon": 31.227462,
+   "kind": "leisure/park",
+   "name": "حديقة الأندلس",
+   "tags": {
+    "name": "حديقة الأندلس",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/28801283",
+   "lat": 30.041922,
+   "lon": 31.225694,
+   "kind": "leisure/park",
+   "name": "حديقة الحرية",
+   "tags": {
+    "name": "حديقة الحرية",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "relation/16886724",
+   "lat": 30.046813,
+   "lon": 31.225657,
+   "kind": "leisure/park",
+   "name": "حديقة الزهرية",
+   "tags": {
+    "name": "حديقة الزهرية",
+    "leisure": "park",
+    "addr:street": "شارع البرج",
+    "addr:city": "Cairo"
+   }
+  },
+  {
+   "id": "way/1475275866",
+   "lat": 30.049869,
+   "lon": 31.227095,
+   "kind": "leisure/park",
+   "name": "حديقة النهر",
+   "tags": {
+    "name": "حديقة النهر",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/928437240",
+   "lat": 30.034542,
+   "lon": 31.235891,
+   "kind": "leisure/park",
+   "name": "حديقة دار العلوم",
+   "tags": {
+    "name": "حديقة دار العلوم",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/1467270537",
+   "lat": 30.037593,
+   "lon": 31.237927,
+   "kind": "leisure/park",
+   "name": "حديقة ضريح سعد زغلول",
+   "tags": {
+    "name": "حديقة ضريح سعد زغلول",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/384960175",
+   "lat": 30.044557,
+   "lon": 31.227887,
+   "kind": "leisure/garden",
+   "name": "حديقة محافظة القاهرة",
+   "tags": {
+    "name": "حديقة محافظة القاهرة",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/9312931772",
+   "lat": 30.048467,
+   "lon": 31.243005,
+   "kind": "amenity/fast_food",
+   "name": "خير زمان",
+   "tags": {
+    "name": "خير زمان",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10981641912",
+   "lat": 30.035833,
+   "lon": 31.239397,
+   "kind": "shop/supermarket",
+   "name": "خير زمان بوبار",
+   "tags": {
+    "name": "خير زمان بوبار",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/4629575889",
+   "lat": 30.035707,
+   "lon": 31.239479,
+   "kind": "shop/supermarket",
+   "name": "خير زمان سوبر ماركت",
+   "tags": {
+    "name": "خير زمان سوبر ماركت",
+    "shop": "supermarket",
+    "phone": "19073"
+   }
+  },
+  {
+   "id": "way/28850373",
+   "lat": 30.052644,
+   "lon": 31.239411,
+   "kind": "amenity/courthouse",
+   "name": "دار القضاء العالى",
+   "tags": {
+    "name": "دار القضاء العالى",
+    "amenity": "courthouse",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/5301186222",
+   "lat": 30.050638,
+   "lon": 31.242911,
+   "kind": "shop/books",
+   "name": "دار المعارف",
+   "tags": {
+    "name": "دار المعارف",
+    "shop": "books",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/4416387196",
+   "lat": 30.050324,
+   "lon": 31.241339,
+   "kind": "amenity/fast_food",
+   "name": "دجاج كنتاكي",
+   "tags": {
+    "name": "دجاج كنتاكي",
+    "amenity": "fast_food",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/9258323118",
+   "lat": 30.045357,
+   "lon": 31.240034,
+   "kind": "amenity/clinic",
+   "name": "دكتور حسام قنديل",
+   "tags": {
+    "name": "دكتور حسام قنديل",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "node/5969399785",
+   "lat": 30.04608,
+   "lon": 31.241042,
+   "kind": "amenity/nursing_home",
+   "name": "دكتورة آن",
+   "tags": {
+    "name": "دكتورة آن",
+    "amenity": "nursing_home"
+   }
+  },
+  {
+   "id": "way/1465589099",
+   "lat": 30.044617,
+   "lon": 31.245433,
+   "kind": "office/government",
+   "name": "ديوان محافظة القاهرة",
+   "tags": {
+    "name": "ديوان محافظة القاهرة",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/13358795157",
+   "lat": 30.050238,
+   "lon": 31.243881,
+   "kind": "shop/books",
+   "name": "ذا ريدرز كورنر",
+   "tags": {
+    "name": "ذا ريدرز كورنر",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 11:00-18:00",
+    "phone": "+20223928801"
+   }
+  },
+  {
+   "id": "way/97941692",
+   "lat": 30.044988,
+   "lon": 31.223612,
+   "kind": "leisure/pitch",
+   "name": "ستاد مختار التتش",
+   "tags": {
+    "name": "ستاد مختار التتش",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "node/12896677001",
+   "lat": 30.049287,
+   "lon": 31.236574,
+   "kind": "amenity/restaurant",
+   "name": "سعد الحرامي",
+   "tags": {
+    "name": "سعد الحرامي",
+    "amenity": "restaurant",
+    "addr:street": "شارع محمد حلمي ابراهيم"
+   }
+  },
+  {
+   "id": "node/1132406623",
+   "lat": 30.043433,
+   "lon": 31.22711,
+   "kind": "tourism/artwork",
+   "name": "سعد زغلول",
+   "tags": {
+    "name": "سعد زغلول",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/693099428",
+   "lat": 30.039096,
+   "lon": 31.232693,
+   "kind": "office/diplomatic",
+   "name": "سفارة بلجيكا",
+   "tags": {
+    "name": "سفارة بلجيكا",
+    "office": "diplomatic",
+    "addr:street": "Kamal El-Shinawy",
+    "addr:housenumber": "20",
+    "addr:postcode": "11511",
+    "addr:city": "Cairo",
+    "website": "https://egypt.diplomatie.belgium.be/"
+   }
+  },
+  {
+   "id": "way/98244292",
+   "lat": 30.044235,
+   "lon": 31.239821,
+   "kind": "amenity/marketplace",
+   "name": "سوق خضار باب اللوق",
+   "tags": {
+    "name": "سوق خضار باب اللوق",
+    "amenity": "marketplace",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/9912724989",
+   "lat": 30.042371,
+   "lon": 31.233089,
+   "kind": "tourism/artwork",
+   "name": "سيمون بوليفار",
+   "tags": {
+    "name": "سيمون بوليفار",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/767656893",
+   "lat": 30.051999,
+   "lon": 31.241053,
+   "kind": "tourism/attraction",
+   "name": "شارع شقة الزاهرة",
+   "tags": {
+    "name": "شارع شقة الزاهرة",
+    "tourism": "attraction",
+    "addr:street": "شارع طلعت حرب",
+    "addr:housenumber": "42",
+    "addr:postcode": "11519"
+   }
+  },
+  {
+   "id": "node/6632610485",
+   "lat": 30.052177,
+   "lon": 31.230625,
+   "kind": "office/company",
+   "name": "شركة القمه العربيه",
+   "tags": {
+    "name": "شركة القمه العربيه",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/28828010",
+   "lat": 30.051413,
+   "lon": 31.243749,
+   "kind": "amenity/place_of_worship",
+   "name": "شعار هشامايم",
+   "tags": {
+    "name": "شعار هشامايم",
+    "amenity": "place_of_worship",
+    "addr:city": "القاهرة"
+   }
+  },
+  {
+   "id": "node/6302088285",
+   "lat": 30.050716,
+   "lon": 31.242446,
+   "kind": "tourism/guest_house",
+   "name": "شقة مدام هند",
+   "tags": {
+    "name": "شقة مدام هند",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/13358795155",
+   "lat": 30.04984,
+   "lon": 31.24313,
+   "kind": "shop/furniture",
+   "name": "صالة مزادات كاتساروس",
+   "tags": {
+    "name": "صالة مزادات كاتساروس",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "way/767418927",
+   "lat": 30.053841,
+   "lon": 31.238674,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية الإسعاف",
+   "tags": {
+    "name": "صيدلية الإسعاف",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9431633202",
+   "lat": 30.050535,
+   "lon": 31.243245,
+   "kind": "amenity/pharmacy",
+   "name": "صيدلية الاسعاف برمسيس",
+   "tags": {
+    "name": "صيدلية الاسعاف برمسيس",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/474800560",
+   "lat": 30.04761,
+   "lon": 31.238494,
+   "kind": "tourism/artwork",
+   "name": "طلعت حرب",
+   "tags": {
+    "name": "طلعت حرب",
+    "tourism": "artwork"
+   }
+  }
+ ]
+}

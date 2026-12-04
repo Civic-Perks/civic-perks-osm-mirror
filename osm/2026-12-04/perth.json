@@ -1,0 +1,2754 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "perth",
+ "point": {
+  "lat": -31.95583,
+  "lon": 115.85972
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T23:07:26.037Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T23:05:49Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/4455011604",
+   "lat": -31.955348,
+   "lon": 115.859148,
+   "kind": "tourism/artwork",
+   "name": "\"Footsteps in Time\" Sculpture",
+   "tags": {
+    "name": "\"Footsteps in Time\" Sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4455013742",
+   "lat": -31.952997,
+   "lon": 115.850763,
+   "kind": "tourism/artwork",
+   "name": "\"Going Home\" (Kangaroos with Briefcases) Sculpture",
+   "tags": {
+    "name": "\"Going Home\" (Kangaroos with Briefcases) Sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4306851289",
+   "lat": -31.954665,
+   "lon": 115.860028,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1653255534",
+   "lat": -31.952719,
+   "lon": 115.861328,
+   "kind": "tourism/hotel",
+   "name": "Adina Apartment Hotel",
+   "tags": {
+    "name": "Adina Apartment Hotel",
+    "tourism": "hotel",
+    "addr:street": "Barrack Street",
+    "addr:housenumber": "138",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/4418640989",
+   "lat": -31.947967,
+   "lon": 115.856585,
+   "kind": "amenity/bar",
+   "name": "Alibi",
+   "tags": {
+    "name": "Alibi",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4611138489",
+   "lat": -31.95181,
+   "lon": 115.85404,
+   "kind": "amenity/bar",
+   "name": "Amplifier",
+   "tags": {
+    "name": "Amplifier",
+    "amenity": "bar",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "383",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/490671292",
+   "lat": -31.948103,
+   "lon": 115.856847,
+   "kind": "amenity/pub",
+   "name": "An Sibin",
+   "tags": {
+    "name": "An Sibin",
+    "amenity": "pub",
+    "addr:street": "James Street",
+    "addr:housenumber": "147",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo 12:00-24:00; Tu-Th 15:00-24:00; Fr-Su 12:00-01:00",
+    "phone": "+61 8 9460 9997",
+    "website": "https://ansibinperth.com.au/"
+   }
+  },
+  {
+   "id": "node/1818461154",
+   "lat": -31.954779,
+   "lon": 115.854365,
+   "kind": "amenity/atm",
+   "name": "ANZ",
+   "tags": {
+    "name": "ANZ",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4455004376",
+   "lat": -31.955863,
+   "lon": 115.860797,
+   "kind": "tourism/artwork",
+   "name": "Ascalon",
+   "tags": {
+    "name": "Ascalon",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4347308524",
+   "lat": -31.950599,
+   "lon": 115.863683,
+   "kind": "amenity/atm",
+   "name": "atmx",
+   "tags": {
+    "name": "atmx",
+    "amenity": "atm",
+    "addr:street": "Stirling Street",
+    "addr:housenumber": "60-62",
+    "opening_hours": "24/7",
+    "website": "https://atmx.com.au"
+   }
+  },
+  {
+   "id": "node/4347308504",
+   "lat": -31.952414,
+   "lon": 115.858225,
+   "kind": "office/ngo",
+   "name": "Australian Red Cross Blood Service",
+   "tags": {
+    "name": "Australian Red Cross Blood Service",
+    "office": "ngo",
+    "healthcare": "blood_donation",
+    "opening_hours": "Mo 09:00-19:30; Tu 07:00-18:30; We 08:15-19:30; Th 07:00-19:00; Fr 07:00-14:30; Su 08:00-15:30",
+    "contact:website": "http://www.donateblood.com.au/ready-to-donate/donor-centre/perth-blood-donor-centre"
+   }
+  },
+  {
+   "id": "node/4272630990",
+   "lat": -31.947979,
+   "lon": 115.859236,
+   "kind": "office/government",
+   "name": "Australian Taxation Office",
+   "tags": {
+    "name": "Australian Taxation Office",
+    "office": "government",
+    "addr:street": "Francis Street",
+    "addr:housenumber": "45",
+    "website": "https://www.ato.gov.au/"
+   }
+  },
+  {
+   "id": "node/4601038094",
+   "lat": -31.950992,
+   "lon": 115.867621,
+   "kind": "amenity/bar",
+   "name": "Badlands Bar",
+   "tags": {
+    "name": "Badlands Bar",
+    "amenity": "bar",
+    "addr:street": "Aberdeen Street",
+    "addr:housenumber": "3",
+    "addr:postcode": "6000",
+    "website": "https://badlands.bar/"
+   }
+  },
+  {
+   "id": "node/4498904867",
+   "lat": -31.956202,
+   "lon": 115.858436,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "The Esplanade",
+    "addr:housenumber": "2",
+    "phone": "+61 8 6211 3500",
+    "website": "https://www.bain.com/offices/australia/en_us/index.aspx"
+   }
+  },
+  {
+   "id": "node/4476109855",
+   "lat": -31.951961,
+   "lon": 115.85834,
+   "kind": "amenity/restaurant",
+   "name": "Bam Bam Boo",
+   "tags": {
+    "name": "Bam Bam Boo",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Tu 11:30-14:30; Fr 11:30-20:30; Sa 11:30-20:00; Su 11:30-18:30; We-Th 11:30-19:30"
+   }
+  },
+  {
+   "id": "node/492489129",
+   "lat": -31.948728,
+   "lon": 115.858273,
+   "kind": "amenity/restaurant",
+   "name": "Bangkok Brothers",
+   "tags": {
+    "name": "Bangkok Brothers",
+    "amenity": "restaurant",
+    "addr:street": "James Street",
+    "addr:housenumber": "91",
+    "addr:postcode": "6003",
+    "phone": "+61 499 545 888",
+    "website": "https://www.bangkokbrothers.com.au/"
+   }
+  },
+  {
+   "id": "node/1972156820",
+   "lat": -31.951487,
+   "lon": 115.85698,
+   "kind": "amenity/bank",
+   "name": "Bankwest",
+   "tags": {
+    "name": "Bankwest",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1717885080",
+   "lat": -31.953862,
+   "lon": 115.850886,
+   "kind": "amenity/cafe",
+   "name": "Barista 235",
+   "tags": {
+    "name": "Barista 235",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4513331823",
+   "lat": -31.955357,
+   "lon": 115.859817,
+   "kind": "amenity/clock",
+   "name": "Barrack Street",
+   "tags": {
+    "name": "Barrack Street",
+    "amenity": "clock"
+   }
+  },
+  {
+   "id": "node/2285505815",
+   "lat": -31.96036,
+   "lon": 115.858616,
+   "kind": "amenity/ferry_terminal",
+   "name": "Barrack Street Jetty",
+   "tags": {
+    "name": "Barrack Street Jetty",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/1818461155",
+   "lat": -31.954588,
+   "lon": 115.854373,
+   "kind": "amenity/cafe",
+   "name": "Basilica",
+   "tags": {
+    "name": "Basilica",
+    "amenity": "cafe",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "125",
+    "opening_hours": "Mo,Fr 06:00-14:30; Tu-Th 06:00-15:00",
+    "website": "https://www.basilicaperth.com/"
+   }
+  },
+  {
+   "id": "node/3266769454",
+   "lat": -31.949309,
+   "lon": 115.858811,
+   "kind": "shop/florist",
+   "name": "Beans & Bunches",
+   "tags": {
+    "name": "Beans & Bunches",
+    "shop": "florist",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 09:00-19:00; Sa 10:00-17:00",
+    "phone": "+61 8 9227 6754",
+    "website": "https://beansandbunches.com.au/"
+   }
+  },
+  {
+   "id": "node/1093402697",
+   "lat": -31.951924,
+   "lon": 115.85535,
+   "kind": "amenity/pub",
+   "name": "Belgian Beer Cafe",
+   "tags": {
+    "name": "Belgian Beer Cafe",
+    "amenity": "pub",
+    "opening_hours": "Mo,Tu,Su 11:00-23:00; We,Th 11:00-23:55; Fr,Sa 11:00-01:00",
+    "phone": "+61 8 9321 4094",
+    "website": "https://www.belgianbeer.com.au"
+   }
+  },
+  {
+   "id": "node/4454873766",
+   "lat": -31.958898,
+   "lon": 115.856767,
+   "kind": "tourism/artwork",
+   "name": "Bessie Rischbieth",
+   "tags": {
+    "name": "Bessie Rischbieth",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4252916832",
+   "lat": -31.949316,
+   "lon": 115.859334,
+   "kind": "amenity/restaurant",
+   "name": "Bivouac",
+   "tags": {
+    "name": "Bivouac",
+    "amenity": "restaurant",
+    "addr:street": "William Street",
+    "addr:housenumber": "198",
+    "opening_hours": "Tu-Sa 12:00+",
+    "phone": "+61 8 9227 0883",
+    "website": "https://bivouac.com.au/"
+   }
+  },
+  {
+   "id": "node/3266865469",
+   "lat": -31.948853,
+   "lon": 115.858551,
+   "kind": "amenity/fast_food",
+   "name": "Blue Sea Cafe",
+   "tags": {
+    "name": "Blue Sea Cafe",
+    "amenity": "fast_food",
+    "addr:street": "James Street",
+    "addr:housenumber": "79",
+    "addr:postcode": "6003",
+    "phone": "+61 8 9328 7070"
+   }
+  },
+  {
+   "id": "node/1818461148",
+   "lat": -31.95453,
+   "lon": 115.855227,
+   "kind": "amenity/bar",
+   "name": "Bobèche",
+   "tags": {
+    "name": "Bobèche",
+    "amenity": "bar",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "131",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/1093402710",
+   "lat": -31.953335,
+   "lon": 115.860629,
+   "kind": "amenity/cafe",
+   "name": "Breve Cafe & Bar",
+   "tags": {
+    "name": "Breve Cafe & Bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/835521131",
+   "lat": -31.947802,
+   "lon": 115.859962,
+   "kind": "tourism/hostel",
+   "name": "Britannia on William",
+   "tags": {
+    "name": "Britannia on William",
+    "tourism": "hostel",
+    "addr:street": "William Street",
+    "addr:housenumber": "253",
+    "addr:postcode": "6003",
+    "phone": "+61 8 9227 6000",
+    "website": "https://www.perthbritannia.com/"
+   }
+  },
+  {
+   "id": "node/491331923",
+   "lat": -31.948573,
+   "lon": 115.85948,
+   "kind": "shop/chemist",
+   "name": "Busy Bee",
+   "tags": {
+    "name": "Busy Bee",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/491331938",
+   "lat": -31.949203,
+   "lon": 115.859084,
+   "kind": "amenity/pharmacy",
+   "name": "Busy Bee Pharmacy",
+   "tags": {
+    "name": "Busy Bee Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "William Street",
+    "addr:housenumber": "201-205",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Th 06:00-21:00; Fr 06:00-22:00; Sa 09:00-22:00; Su 09:00-19:00",
+    "phone": "+61 8 9328 7885",
+    "website": "http://busybeepharmacy.wix.com/busybeepharmacy"
+   }
+  },
+  {
+   "id": "node/1717904415",
+   "lat": -31.951367,
+   "lon": 115.856668,
+   "kind": "amenity/bar",
+   "name": "Caballito",
+   "tags": {
+    "name": "Caballito",
+    "amenity": "bar",
+    "addr:street": "Queen Street",
+    "addr:housenumber": "26",
+    "opening_hours": "We-Sa 16:00-23:00"
+   }
+  },
+  {
+   "id": "node/1717885085",
+   "lat": -31.955691,
+   "lon": 115.855601,
+   "kind": "amenity/cafe",
+   "name": "Caffissimo",
+   "tags": {
+    "name": "Caffissimo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1717885128",
+   "lat": -31.955077,
+   "lon": 115.855837,
+   "kind": "amenity/cafe",
+   "name": "Caffissimo",
+   "tags": {
+    "name": "Caffissimo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1361238028",
+   "lat": -31.954349,
+   "lon": 115.857827,
+   "kind": "shop/clothes",
+   "name": "Calibre",
+   "tags": {
+    "name": "Calibre",
+    "shop": "clothes",
+    "opening_hours": "Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 11:00-17:00",
+    "phone": "+61 8 9486 1210",
+    "website": "https://www.calibre.com.au/"
+   }
+  },
+  {
+   "id": "node/1972156822",
+   "lat": -31.949511,
+   "lon": 115.857997,
+   "kind": "amenity/restaurant",
+   "name": "Canton Roe",
+   "tags": {
+    "name": "Canton Roe",
+    "amenity": "restaurant",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "20",
+    "opening_hours": "Th-Tu 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/4476377463",
+   "lat": -31.947314,
+   "lon": 115.863937,
+   "kind": "shop/chemist",
+   "name": "Caring Pharmacy",
+   "tags": {
+    "name": "Caring Pharmacy",
+    "shop": "chemist",
+    "addr:street": "Newcastle Street",
+    "addr:housenumber": "154-156",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 08:30-19:00; Sa 09:00-16:00",
+    "phone": "+61 8 9328 9447",
+    "website": "https://www.caringpharmacy.com.au/"
+   }
+  },
+  {
+   "id": "node/1818461149",
+   "lat": -31.956053,
+   "lon": 115.854022,
+   "kind": "amenity/atm",
+   "name": "CashZone",
+   "tags": {
+    "name": "CashZone",
+    "amenity": "atm",
+    "addr:street": "Mounts Bay Road",
+    "addr:housenumber": "3",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 05:00-01:00; Sa 05:30-24:30; Su 06:00-24:00"
+   }
+  },
+  {
+   "id": "node/3617531867",
+   "lat": -31.951824,
+   "lon": 115.855065,
+   "kind": "shop/convenience",
+   "name": "Central Convenience Express Kings Corner",
+   "tags": {
+    "name": "Central Convenience Express Kings Corner",
+    "shop": "convenience",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "349",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/3266769451",
+   "lat": -31.949285,
+   "lon": 115.859033,
+   "kind": "amenity/cafe",
+   "name": "Cheeky Waffle",
+   "tags": {
+    "name": "Cheeky Waffle",
+    "amenity": "cafe",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/492489107",
+   "lat": -31.949026,
+   "lon": 115.858935,
+   "kind": "amenity/cafe",
+   "name": "Chet's Cafe",
+   "tags": {
+    "name": "Chet's Cafe",
+    "amenity": "cafe",
+    "addr:street": "James Street",
+    "addr:housenumber": "67",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Fr 05:00-15:00; Sa 06:00-15:00",
+    "phone": "+61 439 722 455",
+    "website": "http://www.kostasnorthbridge.com/"
+   }
+  },
+  {
+   "id": "node/4252916833",
+   "lat": -31.949604,
+   "lon": 115.859174,
+   "kind": "amenity/ice_cream",
+   "name": "Chicho Gelato",
+   "tags": {
+    "name": "Chicho Gelato",
+    "amenity": "ice_cream",
+    "addr:street": "William Street",
+    "addr:housenumber": "180",
+    "opening_hours": "Su-We 12:00-22:00; Th-Sa 12:00-23:00",
+    "contact:phone": "+61 423 480 520",
+    "contact:website": "http://chichogelato.com/"
+   }
+  },
+  {
+   "id": "node/4586511256",
+   "lat": -31.957332,
+   "lon": 115.86561,
+   "kind": "tourism/information",
+   "name": "Chinese Visa Application Service Centre",
+   "tags": {
+    "name": "Chinese Visa Application Service Centre",
+    "tourism": "information",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "256",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9220 3800",
+    "website": "http://www.visaforchina.org/PER_EN/aboutus/268881.shtml"
+   }
+  },
+  {
+   "id": "node/1707874182",
+   "lat": -31.95453,
+   "lon": 115.857836,
+   "kind": "amenity/food_court",
+   "name": "City Canteen",
+   "tags": {
+    "name": "City Canteen",
+    "amenity": "food_court",
+    "opening_hours": "Mo-Th 07:00-17:00; Fr 07:00-21:00; Sa 08:00-17:00; Su 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/1818461146",
+   "lat": -31.955087,
+   "lon": 115.854723,
+   "kind": "amenity/fast_food",
+   "name": "City Square Café Court",
+   "tags": {
+    "name": "City Square Café Court",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/492136282",
+   "lat": -31.958674,
+   "lon": 115.863467,
+   "kind": "amenity/parking",
+   "name": "Concert Hall Car Park",
+   "tags": {
+    "name": "Concert Hall Car Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/530785705",
+   "lat": -31.948816,
+   "lon": 115.858468,
+   "kind": "amenity/nightclub",
+   "name": "Connections Nightclub",
+   "tags": {
+    "name": "Connections Nightclub",
+    "amenity": "nightclub",
+    "addr:street": "James Street",
+    "addr:housenumber": "81",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/571166103",
+   "lat": -31.955516,
+   "lon": 115.852275,
+   "kind": "amenity/parking_entrance",
+   "name": "Convention Centre Car Park",
+   "tags": {
+    "name": "Convention Centre Car Park",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4433861989",
+   "lat": -31.945993,
+   "lon": 115.858191,
+   "kind": "shop/bakery",
+   "name": "Corica Pastries",
+   "tags": {
+    "name": "Corica Pastries",
+    "shop": "bakery",
+    "addr:street": "Aberdeen Street",
+    "addr:housenumber": "106",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-15:00",
+    "phone": "+61 8 9328 8196",
+    "website": "https://www.coricapastries.com.au/"
+   }
+  },
+  {
+   "id": "node/1717885112",
+   "lat": -31.956903,
+   "lon": 115.860806,
+   "kind": "amenity/parking",
+   "name": "CPP Council House Car Park",
+   "tags": {
+    "name": "CPP Council House Car Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4569949750",
+   "lat": -31.958326,
+   "lon": 115.865347,
+   "kind": "office/company",
+   "name": "Cubic Transportation Systems",
+   "tags": {
+    "name": "Cubic Transportation Systems",
+    "office": "company",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "263",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9240 0000",
+    "website": "https://www.cubic.com/"
+   }
+  },
+  {
+   "id": "node/2941411735",
+   "lat": -31.957172,
+   "lon": 115.868499,
+   "kind": "amenity/bicycle_rental",
+   "name": "Cycle Centre Perth",
+   "tags": {
+    "name": "Cycle Centre Perth",
+    "amenity": "bicycle_rental",
+    "addr:street": "Hay Street",
+    "addr:housenumber": "326",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa 09:00-16:00; Su 13:00-16:00",
+    "phone": "+61 8 9325 1176"
+   }
+  },
+  {
+   "id": "node/1361238026",
+   "lat": -31.954373,
+   "lon": 115.857923,
+   "kind": "shop/clothes",
+   "name": "Dangerfield",
+   "tags": {
+    "name": "Dangerfield",
+    "shop": "clothes",
+    "opening_hours": "Mo-Th,Sa 09:00-17:00; Fr 09:00-19:00; Su 11:00-16:00",
+    "phone": "+61 8 9322 1020",
+    "website": "https://dangerfield.com.au/"
+   }
+  },
+  {
+   "id": "node/2669753366",
+   "lat": -31.952036,
+   "lon": 115.857921,
+   "kind": "office/government",
+   "name": "Department of Planning, Lands and Heritage",
+   "tags": {
+    "name": "Department of Planning, Lands and Heritage",
+    "office": "government",
+    "contact:phone": "+61 8 6551 8002",
+    "contact:website": "https://www.wa.gov.au/organisation/department-of-planning-lands-and-heritage"
+   }
+  },
+  {
+   "id": "node/4664863509",
+   "lat": -31.952614,
+   "lon": 115.87088,
+   "kind": "amenity/parking_space",
+   "name": "disabled parking",
+   "tags": {
+    "name": "disabled parking",
+    "amenity": "parking_space"
+   }
+  },
+  {
+   "id": "node/1717885086",
+   "lat": -31.95758,
+   "lon": 115.865579,
+   "kind": "amenity/cafe",
+   "name": "Dôme",
+   "tags": {
+    "name": "Dôme",
+    "amenity": "cafe",
+    "website": "https://www.domecoffees.com/"
+   }
+  },
+  {
+   "id": "node/1717885099",
+   "lat": -31.954544,
+   "lon": 115.854163,
+   "kind": "amenity/cafe",
+   "name": "Dôme",
+   "tags": {
+    "name": "Dôme",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3266583338",
+   "lat": -31.949281,
+   "lon": 115.857575,
+   "kind": "office/architect",
+   "name": "Donaldson + Warn Architects",
+   "tags": {
+    "name": "Donaldson + Warn Architects",
+    "office": "architect",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "38",
+    "phone": "+61 8 9328 4475",
+    "website": "http://www.donaldsonandwarn.com.au"
+   }
+  },
+  {
+   "id": "node/3266769449",
+   "lat": -31.949323,
+   "lon": 115.859009,
+   "kind": "amenity/fast_food",
+   "name": "Downtown Cafe",
+   "tags": {
+    "name": "Downtown Cafe",
+    "amenity": "fast_food",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "website": "https://downtowncafenorthbridge.com.au/"
+   }
+  },
+  {
+   "id": "node/1653255523",
+   "lat": -31.952789,
+   "lon": 115.861293,
+   "kind": "amenity/restaurant",
+   "name": "Drunk Elephant Bar & Bistro",
+   "tags": {
+    "name": "Drunk Elephant Bar & Bistro",
+    "amenity": "restaurant",
+    "phone": "+61 8 9225 6388",
+    "website": "https://www.bar138.com.au/"
+   }
+  },
+  {
+   "id": "node/1093396175",
+   "lat": -31.954326,
+   "lon": 115.852791,
+   "kind": "amenity/pub;taxi",
+   "name": "Durty Nelly's",
+   "tags": {
+    "name": "Durty Nelly's",
+    "amenity": "pub;taxi"
+   }
+  },
+  {
+   "id": "node/1609142526",
+   "lat": -31.958204,
+   "lon": 115.856029,
+   "kind": "amenity/ferry_terminal",
+   "name": "Elizabeth Quay Ferry Terminal",
+   "tags": {
+    "name": "Elizabeth Quay Ferry Terminal",
+    "amenity": "ferry_terminal",
+    "website": "https://136213.mobi/RealTime/RealTimeStopResults.aspx?SN=99997&SNTEXT=Elizabeth%20Quay%20-%20From%20Perth"
+   }
+  },
+  {
+   "id": "node/4428474792",
+   "lat": -31.946831,
+   "lon": 115.862728,
+   "kind": "amenity/cafe",
+   "name": "Emma's Cafe Delight",
+   "tags": {
+    "name": "Emma's Cafe Delight",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1717885122",
+   "lat": -31.954175,
+   "lon": 115.862366,
+   "kind": "tourism/hotel",
+   "name": "European Hotel",
+   "tags": {
+    "name": "European Hotel",
+    "tourism": "hotel",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "97",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9325 3900",
+    "website": "https://europeanhotel.com.au"
+   }
+  },
+  {
+   "id": "node/583478419",
+   "lat": -31.949189,
+   "lon": 115.858766,
+   "kind": "amenity/bar",
+   "name": "Ezra Pound",
+   "tags": {
+    "name": "Ezra Pound",
+    "amenity": "bar",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "opening_hours": "Tu-Sa 13:00-24:00; Su 13:00-22:00; Mo off",
+    "phone": "+61 415 757 666",
+    "website": "https://www.ezrapound.com.au/"
+   }
+  },
+  {
+   "id": "node/1665258529",
+   "lat": -31.958773,
+   "lon": 115.867862,
+   "kind": "amenity/pub",
+   "name": "Fenians",
+   "tags": {
+    "name": "Fenians",
+    "amenity": "pub",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "221",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Sa 12:00+; Su 12:00-22:00",
+    "phone": "+61 8 9425 1634",
+    "website": "https://feniansirishpub.com.au/"
+   }
+  },
+  {
+   "id": "node/4454848647",
+   "lat": -31.959005,
+   "lon": 115.855196,
+   "kind": "tourism/artwork",
+   "name": "First Contact",
+   "tags": {
+    "name": "First Contact",
+    "tourism": "artwork",
+    "website": "https://developmentwa.com.au/projects/redevelopment/elizabeth-quay/first-contact"
+   }
+  },
+  {
+   "id": "node/1818464712",
+   "lat": -31.955016,
+   "lon": 115.852696,
+   "kind": "amenity/cafe",
+   "name": "Flour Drum",
+   "tags": {
+    "name": "Flour Drum",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/492489147",
+   "lat": -31.948258,
+   "lon": 115.857881,
+   "kind": "amenity/restaurant",
+   "name": "Fortune Arrives at the Door Seafood Restaurant",
+   "tags": {
+    "name": "Fortune Arrives at the Door Seafood Restaurant",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-We 10:30-15:00; Fr 10:30-15:00,17:30-21:30; Sa-Su 10:00-15:00,17:30-21:30; Th off"
+   }
+  },
+  {
+   "id": "node/1361238040",
+   "lat": -31.954251,
+   "lon": 115.85787,
+   "kind": "shop/clothes",
+   "name": "French Connection",
+   "tags": {
+    "name": "French Connection",
+    "shop": "clothes",
+    "opening_hours": "Mo-Th 09:00-17:30; Fr 09:00-18:00; Sa 09:00-17:00; Su 11:00-17:00",
+    "phone": "+61 8 6118 0887",
+    "website": "https://www.decjuba.com.au/"
+   }
+  },
+  {
+   "id": "node/4569931392",
+   "lat": -31.946754,
+   "lon": 115.856697,
+   "kind": "amenity/bar",
+   "name": "Frisk",
+   "tags": {
+    "name": "Frisk",
+    "amenity": "bar",
+    "addr:street": "Francis Street"
+   }
+  },
+  {
+   "id": "node/4252916834",
+   "lat": -31.949394,
+   "lon": 115.859278,
+   "kind": "amenity/restaurant",
+   "name": "Govindas Hare Krishna Food",
+   "tags": {
+    "name": "Govindas Hare Krishna Food",
+    "amenity": "restaurant",
+    "addr:street": "William Street",
+    "addr:housenumber": "194",
+    "opening_hours": "Mo-Sa 11:30-19:00; Su 11:30-17:00; PH off",
+    "phone": "+61 8 9227 1684"
+   }
+  },
+  {
+   "id": "node/1952464898",
+   "lat": -31.954511,
+   "lon": 115.854879,
+   "kind": "amenity/fast_food",
+   "name": "Grill'd",
+   "tags": {
+    "name": "Grill'd",
+    "amenity": "fast_food",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "125",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9226 4888",
+    "website": "https://www.grilld.com.au/restaurants/western-australia/perth/brookfield-place"
+   }
+  },
+  {
+   "id": "node/3266865470",
+   "lat": -31.948784,
+   "lon": 115.858397,
+   "kind": "amenity/fast_food",
+   "name": "Guzman y Gomez",
+   "tags": {
+    "name": "Guzman y Gomez",
+    "amenity": "fast_food",
+    "addr:street": "James Street",
+    "addr:housenumber": "87",
+    "opening_hours": "Su-Th 11:00-21:00; Fr-Sa 11:00-23:00",
+    "phone": "+61 8 6365 4552",
+    "website": "https://www.guzmanygomez.com.au/locations/northbridge/"
+   }
+  },
+  {
+   "id": "node/3266637592",
+   "lat": -31.949215,
+   "lon": 115.857264,
+   "kind": "amenity/restaurant",
+   "name": "Hakata Gensuke Chicken Ramen",
+   "tags": {
+    "name": "Hakata Gensuke Chicken Ramen",
+    "amenity": "restaurant",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "62",
+    "opening_hours": "Mo-Sa 11:30-24:00; Su 11:30-21:30",
+    "phone": "+61 8 6248 2033",
+    "website": "https://gensuke.com.au/"
+   }
+  },
+  {
+   "id": "node/3823720857",
+   "lat": -31.953079,
+   "lon": 115.860603,
+   "kind": "amenity/cafe",
+   "name": "Henry Saw Cafe",
+   "tags": {
+    "name": "Henry Saw Cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa 08:00-14:00",
+    "website": "https://www.museumofperth.com.au/"
+   }
+  },
+  {
+   "id": "node/2507811873",
+   "lat": -31.946645,
+   "lon": 115.857288,
+   "kind": "leisure/miniature_golf",
+   "name": "Holey Moley",
+   "tags": {
+    "name": "Holey Moley",
+    "leisure": "miniature_golf",
+    "addr:street": "Lake Street",
+    "addr:housenumber": "53-55",
+    "addr:postcode": "6003",
+    "phone": "+61 8 9228 4433"
+   }
+  },
+  {
+   "id": "node/1612249016",
+   "lat": -31.950118,
+   "lon": 115.864152,
+   "kind": "tourism/hostel",
+   "name": "Hostel G",
+   "tags": {
+    "name": "Hostel G",
+    "tourism": "hostel",
+    "addr:street": "Stirling Street",
+    "addr:housenumber": "80",
+    "opening_hours": "24/7",
+    "phone": "+61 8 6559 3899",
+    "website": "https://www.hostelgperth.com/"
+   }
+  },
+  {
+   "id": "node/4252916831",
+   "lat": -31.949097,
+   "lon": 115.859652,
+   "kind": "tourism/hotel",
+   "name": "Hotel Alex",
+   "tags": {
+    "name": "Hotel Alex",
+    "tourism": "hotel",
+    "addr:street": "James Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "6000",
+    "phone": "+61 8 6430 4000",
+    "website": "https://alexhotel.com.au"
+   }
+  },
+  {
+   "id": "node/2054478022",
+   "lat": -31.953015,
+   "lon": 115.857433,
+   "kind": "amenity/fast_food",
+   "name": "Hungry Jack's",
+   "tags": {
+    "name": "Hungry Jack's",
+    "amenity": "fast_food",
+    "addr:street": "William Street",
+    "addr:housenumber": "92",
+    "addr:postcode": "6000",
+    "opening_hours": "24/7",
+    "phone": "+61 8 6266 6930",
+    "website": "https://www.hungryjacks.com.au/"
+   }
+  },
+  {
+   "id": "node/3423652727",
+   "lat": -31.952604,
+   "lon": 115.861004,
+   "kind": "shop/clothes",
+   "name": "Hurley Burley Costumes & Clothing",
+   "tags": {
+    "name": "Hurley Burley Costumes & Clothing",
+    "shop": "clothes",
+    "addr:street": "Barrack Street",
+    "addr:housenumber": "141",
+    "phone": "+61 487 880 110",
+    "website": "https://hurly-burly.com.au/"
+   }
+  },
+  {
+   "id": "node/729404992",
+   "lat": -31.954597,
+   "lon": 115.862339,
+   "kind": "tourism/hotel",
+   "name": "Hyde",
+   "tags": {
+    "name": "Hyde",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/3266637590",
+   "lat": -31.947671,
+   "lon": 115.85963,
+   "kind": "amenity/bar",
+   "name": "i Darts NIX",
+   "tags": {
+    "name": "i Darts NIX",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 18:00-24:00",
+    "website": "https://www.idarts.com.au/"
+   }
+  },
+  {
+   "id": "node/4418640990",
+   "lat": -31.947548,
+   "lon": 115.856317,
+   "kind": "amenity/restaurant",
+   "name": "Istanbul Cafe",
+   "tags": {
+    "name": "Istanbul Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3266769450",
+   "lat": -31.949389,
+   "lon": 115.858969,
+   "kind": "amenity/fast_food",
+   "name": "Italian Slice",
+   "tags": {
+    "name": "Italian Slice",
+    "amenity": "fast_food",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/4332188150",
+   "lat": -31.94566,
+   "lon": 115.856774,
+   "kind": "amenity/nightclub",
+   "name": "Jack Rabbit Slim's",
+   "tags": {
+    "name": "Jack Rabbit Slim's",
+    "amenity": "nightclub",
+    "addr:street": "Aberdeen Street",
+    "addr:housenumber": "133",
+    "addr:postcode": "6003",
+    "opening_hours": "Fr,Sa 21:00-05:00",
+    "phone": "+61 8 9325 6677",
+    "website": "https://jackrabbitslims.net/"
+   }
+  },
+  {
+   "id": "node/3266865463",
+   "lat": -31.949572,
+   "lon": 115.85882,
+   "kind": "shop/spices",
+   "name": "Kakulas Brothers",
+   "tags": {
+    "name": "Kakulas Brothers",
+    "shop": "spices",
+    "addr:street": "William Street",
+    "addr:housenumber": "183",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Fr 08:00-17:30, Sa 08:00-17:00, Su 11:00-16:00, PH off",
+    "contact:phone": "+61 8 9328 5285",
+    "website": "http://kakulasbros.com.au/"
+   }
+  },
+  {
+   "id": "node/4252916838",
+   "lat": -31.951453,
+   "lon": 115.858112,
+   "kind": "amenity/fast_food",
+   "name": "Kamakura Warabi-Mochi",
+   "tags": {
+    "name": "Kamakura Warabi-Mochi",
+    "amenity": "fast_food",
+    "addr:street": "Wellington Street",
+    "addr:housenumber": "150",
+    "opening_hours": "Mo-Th 11:00-19:30; Fr 11:00-21:30; Sa 10:30-21:30; Su 10:30-18:00"
+   }
+  },
+  {
+   "id": "node/3423615483",
+   "lat": -31.953951,
+   "lon": 115.861547,
+   "kind": "tourism/hostel",
+   "name": "Kangaroo Inn",
+   "tags": {
+    "name": "Kangaroo Inn",
+    "tourism": "hostel",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "123",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9325 3508",
+    "website": "https://kangarooinn.com.au/"
+   }
+  },
+  {
+   "id": "node/4455020920",
+   "lat": -31.956149,
+   "lon": 115.860307,
+   "kind": "tourism/artwork",
+   "name": "Kangaroos on the Terrace",
+   "tags": {
+    "name": "Kangaroos on the Terrace",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3617550880",
+   "lat": -31.952963,
+   "lon": 115.857457,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "addr:street": "William Street",
+    "addr:housenumber": "92",
+    "opening_hours": "Mo-Th,Sa-Su 10:00-21:30; Fr 10:00-22:00",
+    "phone": "+61 8 9322 3455",
+    "website": "https://www.kfc.com.au/"
+   }
+  },
+  {
+   "id": "node/4765759021",
+   "lat": -31.945391,
+   "lon": 115.858542,
+   "kind": "amenity/cafe",
+   "name": "Little Bird Cafe",
+   "tags": {
+    "name": "Little Bird Cafe",
+    "amenity": "cafe",
+    "addr:street": "Lake Street",
+    "addr:housenumber": "100"
+   }
+  },
+  {
+   "id": "node/4476119983",
+   "lat": -31.950196,
+   "lon": 115.860653,
+   "kind": "amenity/cafe",
+   "name": "Livingstone's Urban Jungle",
+   "tags": {
+    "name": "Livingstone's Urban Jungle",
+    "amenity": "cafe",
+    "addr:street": "Perth Cultural Centre",
+    "addr:housenumber": "Pod 2",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 06:30-16:00; Sa 09:00-16:00; Su 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/4080877186",
+   "lat": -31.95974,
+   "lon": 115.857678,
+   "kind": "amenity/cafe",
+   "name": "London Cafe",
+   "tags": {
+    "name": "London Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3266769455",
+   "lat": -31.94943,
+   "lon": 115.858943,
+   "kind": "amenity/fast_food",
+   "name": "Lord of the Fries",
+   "tags": {
+    "name": "Lord of the Fries",
+    "amenity": "fast_food",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/1717885088",
+   "lat": -31.954877,
+   "lon": 115.853112,
+   "kind": "amenity/cafe",
+   "name": "LouVe",
+   "tags": {
+    "name": "LouVe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1717889519",
+   "lat": -31.952939,
+   "lon": 115.853352,
+   "kind": "amenity/cafe",
+   "name": "Lowdown Espresso",
+   "tags": {
+    "name": "Lowdown Espresso",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4262004789",
+   "lat": -31.946479,
+   "lon": 115.856508,
+   "kind": "amenity/car_rental",
+   "name": "Lucky Rentals Perth",
+   "tags": {
+    "name": "Lucky Rentals Perth",
+    "amenity": "car_rental",
+    "addr:street": "Francis Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Fr 09:00-16:30; Sa 09:00-13:00",
+    "phone": "+61 8 6161 9092",
+    "website": "https://www.lucky-rentals.com.au/"
+   }
+  },
+  {
+   "id": "node/1361264142",
+   "lat": -31.952452,
+   "lon": 115.858042,
+   "kind": "shop/clothes",
+   "name": "Lululemon",
+   "tags": {
+    "name": "Lululemon",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1361238037",
+   "lat": -31.954268,
+   "lon": 115.85795,
+   "kind": "shop/clothes",
+   "name": "M.J. Bale",
+   "tags": {
+    "name": "M.J. Bale",
+    "shop": "clothes",
+    "phone": "+61 8 6146 2750",
+    "website": "https://www.mjbale.com/"
+   }
+  },
+  {
+   "id": "node/3617522857",
+   "lat": -31.951874,
+   "lon": 115.858295,
+   "kind": "amenity/cafe",
+   "name": "Max + Sons",
+   "tags": {
+    "name": "Max + Sons",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:30-16:30"
+   }
+  },
+  {
+   "id": "node/1362763287",
+   "lat": -31.953161,
+   "lon": 115.857366,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Hay Street Mall",
+    "addr:housenumber": "726",
+    "addr:postcode": "6000",
+    "opening_hours": "24/7",
+    "phone": "+61 8 9321 2032",
+    "website": "https://www.mcdonalds.com/au/en-au/location/wa/perth/william-street-wa/william-street-shop-13-726-hay-st/950294.html"
+   }
+  },
+  {
+   "id": "node/1717885095",
+   "lat": -31.95555,
+   "lon": 115.852393,
+   "kind": "amenity/restaurant",
+   "name": "Metro Bar and Bistro",
+   "tags": {
+    "name": "Metro Bar and Bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/490671290",
+   "lat": -31.947717,
+   "lon": 115.856723,
+   "kind": "amenity/restaurant",
+   "name": "Midori",
+   "tags": {
+    "name": "Midori",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3500698289",
+   "lat": -31.954396,
+   "lon": 115.858357,
+   "kind": "amenity/cafe",
+   "name": "Mo Expresso",
+   "tags": {
+    "name": "Mo Expresso",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2769088971",
+   "lat": -31.954927,
+   "lon": 115.848303,
+   "kind": "tourism/hotel",
+   "name": "Mounts Bay Waters Apartment",
+   "tags": {
+    "name": "Mounts Bay Waters Apartment",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/885887069",
+   "lat": -31.952178,
+   "lon": 115.855682,
+   "kind": "amenity/cafe",
+   "name": "Murray Mews",
+   "tags": {
+    "name": "Murray Mews",
+    "amenity": "cafe",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "329",
+    "phone": "+61 8 6119 7987",
+    "website": "https://murraymews.com"
+   }
+  },
+  {
+   "id": "node/1362763268",
+   "lat": -31.952591,
+   "lon": 115.859975,
+   "kind": "shop/department_store",
+   "name": "Myer",
+   "tags": {
+    "name": "Myer",
+    "shop": "department_store",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "200",
+    "opening_hours": "Mo-Th 09:00-17:30; Fr 09:00-21:00; Sa 09:00-17:00; Su 11:00-17:00",
+    "website": "https://www.myer.com.au/store-locator/perth-city-western-australia"
+   }
+  },
+  {
+   "id": "node/1717885137",
+   "lat": -31.954915,
+   "lon": 115.857773,
+   "kind": "amenity/bank",
+   "name": "NAB",
+   "tags": {
+    "name": "NAB",
+    "amenity": "bank",
+    "opening_hours": "Mo-Th 09:30-16:00; Fr 09:30-17:00"
+   }
+  },
+  {
+   "id": "node/3294728782",
+   "lat": -31.958998,
+   "lon": 115.849276,
+   "kind": "amenity/toilets",
+   "name": "Narrows Interchange Public Toilets",
+   "tags": {
+    "name": "Narrows Interchange Public Toilets",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/3266865472",
+   "lat": -31.948642,
+   "lon": 115.858082,
+   "kind": "shop/tailor",
+   "name": "New York Tailors",
+   "tags": {
+    "name": "New York Tailors",
+    "shop": "tailor",
+    "addr:street": "James Street",
+    "addr:housenumber": "99",
+    "addr:postcode": "6003",
+    "phone": "+61 8 9328 5649"
+   }
+  },
+  {
+   "id": "node/3103454271",
+   "lat": -31.955799,
+   "lon": 115.858918,
+   "kind": "office/consulting",
+   "name": "Next Learning",
+   "tags": {
+    "name": "Next Learning",
+    "office": "consulting",
+    "website": "https://www.nextlearning.com.au/"
+   }
+  },
+  {
+   "id": "node/1717885104",
+   "lat": -31.951895,
+   "lon": 115.851368,
+   "kind": "amenity/restaurant",
+   "name": "Nippon Izakaya Bar + Kitchen",
+   "tags": {
+    "name": "Nippon Izakaya Bar + Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "250",
+    "addr:postcode": "6000",
+    "website": "https://www.nipponbarandkitchen.com.au/"
+   }
+  },
+  {
+   "id": "node/4192833289",
+   "lat": -31.951509,
+   "lon": 115.85364,
+   "kind": "amenity/restaurant",
+   "name": "Noodle Heaven",
+   "tags": {
+    "name": "Noodle Heaven",
+    "amenity": "restaurant",
+    "addr:street": "Shafto Lane",
+    "addr:housenumber": "9",
+    "phone": "+61 8 6114 8443",
+    "website": "https://www.noodleforum.com.au/"
+   }
+  },
+  {
+   "id": "node/1113853154",
+   "lat": -31.947385,
+   "lon": 115.857284,
+   "kind": "amenity/pub",
+   "name": "Northbridge Brewing Company",
+   "tags": {
+    "name": "Northbridge Brewing Company",
+    "amenity": "pub",
+    "addr:street": "Lake Street",
+    "addr:housenumber": "44",
+    "addr:postcode": "6003",
+    "opening_hours": "Su-Th 11:00+, Fr,Sa 11:00-02:00",
+    "website": "https://northbridgebrewingco.com.au"
+   }
+  },
+  {
+   "id": "node/4476377464",
+   "lat": -31.947356,
+   "lon": 115.863725,
+   "kind": "amenity/clinic",
+   "name": "Northbridge Medical Centre",
+   "tags": {
+    "name": "Northbridge Medical Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Newcastle Street",
+    "addr:housenumber": "154",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa 09:00-16:00; Su off",
+    "website": "https://www.northbridgemedical.com.au/"
+   }
+  },
+  {
+   "id": "node/492098375",
+   "lat": -31.958992,
+   "lon": 115.867774,
+   "kind": "tourism/hotel",
+   "name": "Novotel Perth Langley",
+   "tags": {
+    "name": "Novotel Perth Langley",
+    "tourism": "hotel",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "221",
+    "addr:postcode": "6000",
+    "contact:phone": "+61 8 9221 1200",
+    "contact:website": "https://www.novotelperthlangley.com.au/"
+   }
+  },
+  {
+   "id": "node/4118964089",
+   "lat": -31.948374,
+   "lon": 115.858138,
+   "kind": "amenity/restaurant",
+   "name": "Outback Jack's",
+   "tags": {
+    "name": "Outback Jack's",
+    "amenity": "restaurant",
+    "addr:street": "James Street",
+    "addr:housenumber": "124",
+    "opening_hours": "Su-Th 11:30-20:30; Fr-Sa 11:30-21:30",
+    "phone": "+61 8 9227 7346",
+    "website": "https://www.outbackjacks.com.au/"
+   }
+  },
+  {
+   "id": "node/492098373",
+   "lat": -31.958981,
+   "lon": 115.868265,
+   "kind": "tourism/hotel",
+   "name": "Pan Pacific Perth",
+   "tags": {
+    "name": "Pan Pacific Perth",
+    "tourism": "hotel",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "207",
+    "phone": "+61 8 9224 7777",
+    "website": "https://www.panpacific.com/en/hotels-and-resorts/pp-perth.html"
+   }
+  },
+  {
+   "id": "node/492489136",
+   "lat": -31.948607,
+   "lon": 115.858004,
+   "kind": "amenity/restaurant",
+   "name": "PappaRich",
+   "tags": {
+    "name": "PappaRich",
+    "amenity": "restaurant",
+    "addr:street": "James Street",
+    "addr:housenumber": "101",
+    "opening_hours": "Mo-Th 10:30-21:00; Fr-Sa 10:30-22:00; Su 10:30-21:00",
+    "phone": "+61 8 6361 1766",
+    "website": "https://www.papparich.net.au/"
+   }
+  },
+  {
+   "id": "node/3500698290",
+   "lat": -31.954449,
+   "lon": 115.858406,
+   "kind": "craft/tailor",
+   "name": "Parker & Co",
+   "tags": {
+    "name": "Parker & Co",
+    "craft": "tailor"
+   }
+  },
+  {
+   "id": "node/4735957478",
+   "lat": -31.954559,
+   "lon": 115.852965,
+   "kind": "tourism/hotel",
+   "name": "Parmelia Hilton Perth",
+   "tags": {
+    "name": "Parmelia Hilton Perth",
+    "tourism": "hotel",
+    "addr:street": "Mill Street",
+    "addr:housenumber": "14",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9215 2000",
+    "website": "https://www.hilton.com/en/hotels/perhitw-parmelia-hilton-perth/"
+   }
+  },
+  {
+   "id": "node/729404823",
+   "lat": -31.954392,
+   "lon": 115.862807,
+   "kind": "tourism/hotel",
+   "name": "Pensione Hotel",
+   "tags": {
+    "name": "Pensione Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4448957075",
+   "lat": -31.949993,
+   "lon": 115.856995,
+   "kind": "amenity/bus_station",
+   "name": "Perth Busport",
+   "tags": {
+    "name": "Perth Busport",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/4765759221",
+   "lat": -31.945846,
+   "lon": 115.857863,
+   "kind": "tourism/hostel",
+   "name": "Perth Central Backpackers",
+   "tags": {
+    "name": "Perth Central Backpackers",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/1093396178",
+   "lat": -31.952535,
+   "lon": 115.853301,
+   "kind": "amenity/post_office",
+   "name": "Perth Cloisters Sq Post Office",
+   "tags": {
+    "name": "Perth Cloisters Sq Post Office",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://auspost.com.au/locate/post-office/wa/perth/6000/perth-post-office-632585"
+   }
+  },
+  {
+   "id": "node/4774711565",
+   "lat": -31.95734,
+   "lon": 115.865104,
+   "kind": "shop/convenience",
+   "name": "Perth Convenience Store",
+   "tags": {
+    "name": "Perth Convenience Store",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/441571486",
+   "lat": -31.950008,
+   "lon": 115.862622,
+   "kind": "amenity/police",
+   "name": "Perth District Police Station",
+   "tags": {
+    "name": "Perth District Police Station",
+    "amenity": "police",
+    "website": "https://www.police.wa.gov.au/"
+   }
+  },
+  {
+   "id": "node/1717888899",
+   "lat": -31.954815,
+   "lon": 115.858648,
+   "kind": "amenity/post_office",
+   "name": "Perth St Georges Terrace GPO",
+   "tags": {
+    "name": "Perth St Georges Terrace GPO",
+    "amenity": "post_office",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "66",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "website": "https://auspost.com.au/locate/post-office/wa/perth/6000/perth-post-office-641772"
+   }
+  },
+  {
+   "id": "node/4252916835",
+   "lat": -31.949463,
+   "lon": 115.859237,
+   "kind": "shop/books",
+   "name": "Planet Books",
+   "tags": {
+    "name": "Planet Books",
+    "shop": "books",
+    "addr:street": "William Street",
+    "addr:housenumber": "192",
+    "opening_hours": "Mo-We 10:00-21:00; Th-Sa 10:00-22:30; Su 10:30-21:00",
+    "phone": "+61 8 9328 7464",
+    "website": "https://planetbooks.com.au/"
+   }
+  },
+  {
+   "id": "node/492489139",
+   "lat": -31.948329,
+   "lon": 115.858038,
+   "kind": "leisure/sports_centre",
+   "name": "Pot Black",
+   "tags": {
+    "name": "Pot Black",
+    "leisure": "sports_centre",
+    "addr:street": "James Street",
+    "addr:housenumber": "106",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Sa 10:00-04:00; Su 12:00-24:00",
+    "phone": "+61 8 9227 7422",
+    "website": "https://www.pbcentre.com.au/northbridge"
+   }
+  },
+  {
+   "id": "node/3266640946",
+   "lat": -31.948541,
+   "lon": 115.857794,
+   "kind": "amenity/cafe",
+   "name": "Presotea",
+   "tags": {
+    "name": "Presotea",
+    "amenity": "cafe",
+    "addr:street": "James Street",
+    "addr:housenumber": "109",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/3266865468",
+   "lat": -31.948901,
+   "lon": 115.858656,
+   "kind": "amenity/fast_food",
+   "name": "Prestige Kebab House",
+   "tags": {
+    "name": "Prestige Kebab House",
+    "amenity": "fast_food",
+    "addr:street": "James Street",
+    "addr:housenumber": "77",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo 06:00-03:00; Tu 06:00-02:00; We-Th 06:00-03:00; Fr-Sa 06:00-05:00; Su 06:00-02:00",
+    "phone": "+61 8 9328 8333"
+   }
+  },
+  {
+   "id": "node/1717904414",
+   "lat": -31.951477,
+   "lon": 115.855059,
+   "kind": "amenity/bar",
+   "name": "Prince Lane Bar",
+   "tags": {
+    "name": "Prince Lane Bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1952464895",
+   "lat": -31.954912,
+   "lon": 115.855314,
+   "kind": "amenity/restaurant",
+   "name": "Print Hall",
+   "tags": {
+    "name": "Print Hall",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/490664801",
+   "lat": -31.947366,
+   "lon": 115.855327,
+   "kind": "amenity/restaurant",
+   "name": "Red Chilli Sichuan Restaurant",
+   "tags": {
+    "name": "Red Chilli Sichuan Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4348225110",
+   "lat": -31.951785,
+   "lon": 115.858202,
+   "kind": "amenity/restaurant",
+   "name": "Ribs & Burgers",
+   "tags": {
+    "name": "Ribs & Burgers",
+    "amenity": "restaurant",
+    "opening_hours": "Su-Th 11:00-21:30; Fr-Sa 11:00-22:00",
+    "website": "https://ribsandburgers.com/au/locations/wa/william-street/"
+   }
+  },
+  {
+   "id": "node/4306802390",
+   "lat": -31.959884,
+   "lon": 115.871389,
+   "kind": "shop/supermarket",
+   "name": "Rise",
+   "tags": {
+    "name": "Rise",
+    "shop": "supermarket",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4119084893",
+   "lat": -31.959896,
+   "lon": 115.858283,
+   "kind": "amenity/cafe",
+   "name": "Riverside Cafe",
+   "tags": {
+    "name": "Riverside Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4481031190",
+   "lat": -31.953994,
+   "lon": 115.847742,
+   "kind": "tourism/hotel",
+   "name": "Riverview On Mount",
+   "tags": {
+    "name": "Riverview On Mount",
+    "tourism": "hotel",
+    "addr:street": "Mount Street",
+    "addr:housenumber": "42"
+   }
+  },
+  {
+   "id": "node/4476109856",
+   "lat": -31.952225,
+   "lon": 115.858136,
+   "kind": "amenity/fast_food",
+   "name": "Roll'd",
+   "tags": {
+    "name": "Roll'd",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2763159934",
+   "lat": -31.947995,
+   "lon": 115.857287,
+   "kind": "amenity/cafe",
+   "name": "San Churro Northbridge",
+   "tags": {
+    "name": "San Churro Northbridge",
+    "amenity": "cafe",
+    "addr:street": "James Street",
+    "addr:housenumber": "132",
+    "website": "https://www.sanchurro.com/"
+   }
+  },
+  {
+   "id": "node/4252916836",
+   "lat": -31.949229,
+   "lon": 115.859387,
+   "kind": "amenity/restaurant",
+   "name": "Sauma",
+   "tags": {
+    "name": "Sauma",
+    "amenity": "restaurant",
+    "addr:street": "William Street",
+    "addr:housenumber": "200",
+    "opening_hours": "Tu-We 17:00-22:30; Th-Su 11:30-22:30",
+    "phone": "+61 8 9227 8682",
+    "website": "https://www.sauma.com.au/"
+   }
+  },
+  {
+   "id": "node/1717885087",
+   "lat": -31.954839,
+   "lon": 115.856242,
+   "kind": "amenity/restaurant",
+   "name": "Sentinel Bar & Grill",
+   "tags": {
+    "name": "Sentinel Bar & Grill",
+    "amenity": "restaurant",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "111",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 11:30-21:30; Sa 17:30-22:00",
+    "website": "https://sentinelbar.com.au"
+   }
+  },
+  {
+   "id": "node/4272718497",
+   "lat": -31.953203,
+   "lon": 115.856273,
+   "kind": "office/government",
+   "name": "Services Australia",
+   "tags": {
+    "name": "Services Australia",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "website": "https://servicesaustralia.gov.au"
+   }
+  },
+  {
+   "id": "node/4252916837",
+   "lat": -31.948864,
+   "lon": 115.859602,
+   "kind": "amenity/restaurant",
+   "name": "Shadow Wine Bar & Dinning Room",
+   "tags": {
+    "name": "Shadow Wine Bar & Dinning Room",
+    "amenity": "restaurant",
+    "addr:street": "William Street",
+    "addr:housenumber": "214",
+    "opening_hours": "Mo-Fr 12:00+; Sa-Su 10:00+",
+    "phone": "+61 8 6430 4010",
+    "website": "https://www.shadowwinebar.com.au/"
+   }
+  },
+  {
+   "id": "node/491331942",
+   "lat": -31.94906,
+   "lon": 115.859009,
+   "kind": "amenity/restaurant",
+   "name": "Shanghai Street",
+   "tags": {
+    "name": "Shanghai Street",
+    "amenity": "restaurant",
+    "addr:street": "James Street",
+    "addr:housenumber": "63",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/3266769458",
+   "lat": -31.949462,
+   "lon": 115.858923,
+   "kind": "shop/tobacco",
+   "name": "Shed Accessories",
+   "tags": {
+    "name": "Shed Accessories",
+    "shop": "tobacco",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/1972156819",
+   "lat": -31.949454,
+   "lon": 115.8579,
+   "kind": "amenity/restaurant",
+   "name": "Six Fortune",
+   "tags": {
+    "name": "Six Fortune",
+    "amenity": "restaurant",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "26",
+    "opening_hours": "Mo-Fr 10:00-15:00,17:45-22:00; Sa-Su 09:45-15:00,17:30-22:00",
+    "phone": "+61 8 9328 9288"
+   }
+  },
+  {
+   "id": "node/1972157551",
+   "lat": -31.95485,
+   "lon": 115.855306,
+   "kind": "amenity/cafe",
+   "name": "Small Print",
+   "tags": {
+    "name": "Small Print",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3266587326",
+   "lat": -31.949047,
+   "lon": 115.857731,
+   "kind": "amenity/bar",
+   "name": "Sneaky Tony's",
+   "tags": {
+    "name": "Sneaky Tony's",
+    "amenity": "bar",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "38",
+    "opening_hours": "We-Su 16:00-24:00"
+   }
+  },
+  {
+   "id": "node/4454865216",
+   "lat": -31.957576,
+   "lon": 115.85705,
+   "kind": "tourism/artwork",
+   "name": "Spanda",
+   "tags": {
+    "name": "Spanda",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3266769456",
+   "lat": -31.949297,
+   "lon": 115.858644,
+   "kind": "shop/clothes",
+   "name": "StreetX",
+   "tags": {
+    "name": "StreetX",
+    "shop": "clothes",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "phone": "+61 426 818 871",
+    "website": "https://www.streetx.com.au/"
+   }
+  },
+  {
+   "id": "node/3266865465",
+   "lat": -31.949662,
+   "lon": 115.858797,
+   "kind": "amenity/cafe",
+   "name": "Stretch",
+   "tags": {
+    "name": "Stretch",
+    "amenity": "cafe",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Fr 07:00-14:30; Sa-Su 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/4774711566",
+   "lat": -31.957728,
+   "lon": 115.86596,
+   "kind": "amenity/fast_food",
+   "name": "Subway",
+   "tags": {
+    "name": "Subway",
+    "amenity": "fast_food",
+    "website": "https://www.subway.com.au/"
+   }
+  },
+  {
+   "id": "node/492489112",
+   "lat": -31.948967,
+   "lon": 115.858802,
+   "kind": "amenity/fast_food",
+   "name": "Subway",
+   "tags": {
+    "name": "Subway",
+    "amenity": "fast_food",
+    "addr:street": "James Street",
+    "addr:housenumber": "71",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Th 07:00-20:00; Fr 07:00-24:00; Sa 07:30-19:30; Su 09:00-20:00",
+    "phone": "+61 8 9227 1197",
+    "website": "https://www.subway.com.au/"
+   }
+  },
+  {
+   "id": "node/1952464903",
+   "lat": -31.954814,
+   "lon": 115.854356,
+   "kind": "amenity/atm",
+   "name": "Suncorp",
+   "tags": {
+    "name": "Suncorp",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4476377462",
+   "lat": -31.947146,
+   "lon": 115.863793,
+   "kind": "shop/supermarket",
+   "name": "Supa IGA",
+   "tags": {
+    "name": "Supa IGA",
+    "shop": "supermarket",
+    "addr:street": "Newcastle Street",
+    "addr:housenumber": "150",
+    "opening_hours": "Mo-Sa 07:00-20:55; Su 08:00-21:00",
+    "phone": "+61 8 9228 2152",
+    "website": "https://www.iga.com.au/stores/#view=storedetail&storeId=15427"
+   }
+  },
+  {
+   "id": "node/1610020485",
+   "lat": -31.949,
+   "lon": 115.858876,
+   "kind": "shop/convenience",
+   "name": "Super Ezy Convenience Store",
+   "tags": {
+    "name": "Super Ezy Convenience Store",
+    "shop": "convenience",
+    "addr:street": "James Street",
+    "addr:housenumber": "73",
+    "addr:postcode": "6003",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/3266769452",
+   "lat": -31.949291,
+   "lon": 115.858777,
+   "kind": "amenity/cafe",
+   "name": "Superstar Waffles",
+   "tags": {
+    "name": "Superstar Waffles",
+    "amenity": "cafe",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Th 13:00-22:00; Fr-Sa 13:00-23:00; Su 13:00-22:00"
+   }
+  },
+  {
+   "id": "node/1818461159",
+   "lat": -31.954749,
+   "lon": 115.854112,
+   "kind": "amenity/fast_food",
+   "name": "Sushimaster",
+   "tags": {
+    "name": "Sushimaster",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1361227671",
+   "lat": -31.952483,
+   "lon": 115.858198,
+   "kind": "shop/watches",
+   "name": "Swatch",
+   "tags": {
+    "name": "Swatch",
+    "shop": "watches"
+   }
+  },
+  {
+   "id": "node/4646406895",
+   "lat": -31.95256,
+   "lon": 115.861424,
+   "kind": "amenity/restaurant",
+   "name": "Taka's Kitchen",
+   "tags": {
+    "name": "Taka's Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Barrack Street",
+    "addr:housenumber": "148",
+    "opening_hours": "Mo,Tu,Th,Sa 11:00-19:00; Fr 11:00-20:00; We,Su off"
+   }
+  },
+  {
+   "id": "node/1717885111",
+   "lat": -31.954954,
+   "lon": 115.858138,
+   "kind": "amenity/cafe",
+   "name": "Tartine Cafe",
+   "tags": {
+    "name": "Tartine Cafe",
+    "amenity": "cafe",
+    "addr:street": "Trinity Arcade",
+    "addr:housenumber": "72"
+   }
+  },
+  {
+   "id": "node/3266769453",
+   "lat": -31.949372,
+   "lon": 115.858811,
+   "kind": "shop/hairdresser",
+   "name": "Taylor Weir International School of Hairdressing",
+   "tags": {
+    "name": "Taylor Weir International School of Hairdressing",
+    "shop": "hairdresser",
+    "addr:street": "William Street",
+    "addr:housenumber": "189",
+    "addr:postcode": "6003",
+    "phone": "+61 8 6103 0488",
+    "website": "https://www.taylorweir.com.au/"
+   }
+  },
+  {
+   "id": "node/2463521500",
+   "lat": -31.953982,
+   "lon": 115.858179,
+   "kind": "amenity/telephone",
+   "name": "Telstra Payphone",
+   "tags": {
+    "name": "Telstra Payphone",
+    "amenity": "telephone",
+    "phone": "+61 8 9485 0763"
+   }
+  },
+  {
+   "id": "node/4418628790",
+   "lat": -31.947597,
+   "lon": 115.856444,
+   "kind": "amenity/restaurant",
+   "name": "Thailicious",
+   "tags": {
+    "name": "Thailicious",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4118936691",
+   "lat": -31.95233,
+   "lon": 115.857756,
+   "kind": "amenity/bar",
+   "name": "The Aviary",
+   "tags": {
+    "name": "The Aviary",
+    "amenity": "bar",
+    "website": "https://www.theaviaryperth.com.au/"
+   }
+  },
+  {
+   "id": "node/3266865464",
+   "lat": -31.949626,
+   "lon": 115.85882,
+   "kind": "amenity/nightclub",
+   "name": "The Bird",
+   "tags": {
+    "name": "The Bird",
+    "amenity": "nightclub",
+    "addr:street": "William Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "6003",
+    "opening_hours": "Mo-Sa 12:00-24:00; Su 12:00-22:00",
+    "website": "https://www.williamstreetbird.com/"
+   }
+  },
+  {
+   "id": "node/3266588951",
+   "lat": -31.949344,
+   "lon": 115.857666,
+   "kind": "amenity/restaurant",
+   "name": "The Bonsai Restaurant & Cafe Lounge",
+   "tags": {
+    "name": "The Bonsai Restaurant & Cafe Lounge",
+    "amenity": "restaurant",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "30",
+    "opening_hours": "We-Su 18:00-21:00",
+    "phone": "+61 8 9227 5756",
+    "website": "http://www.the-bonsai.net"
+   }
+  },
+  {
+   "id": "node/1361264135",
+   "lat": -31.952471,
+   "lon": 115.857944,
+   "kind": "amenity/cafe",
+   "name": "The Coffee Club",
+   "tags": {
+    "name": "The Coffee Club",
+    "amenity": "cafe",
+    "website": "https://www.coffeeclub.com.au/"
+   }
+  },
+  {
+   "id": "node/4774711567",
+   "lat": -31.958337,
+   "lon": 115.868021,
+   "kind": "amenity/cafe",
+   "name": "The Coffee Club",
+   "tags": {
+    "name": "The Coffee Club",
+    "amenity": "cafe",
+    "addr:street": "Adelaide Terrace",
+    "addr:housenumber": "226",
+    "addr:postcode": "6000",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa-Su 07:30-15:00",
+    "phone": "+61 8 6459 3701",
+    "website": "https://www.coffeeclub.com.au/"
+   }
+  },
+  {
+   "id": "node/4476334593",
+   "lat": -31.952176,
+   "lon": 115.858042,
+   "kind": "amenity/restaurant",
+   "name": "The East Village",
+   "tags": {
+    "name": "The East Village",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "node/1717904413",
+   "lat": -31.951472,
+   "lon": 115.853847,
+   "kind": "amenity/pub",
+   "name": "The Generous Squire",
+   "tags": {
+    "name": "The Generous Squire",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1767577845",
+   "lat": -31.95458,
+   "lon": 115.855203,
+   "kind": "amenity/restaurant",
+   "name": "The Heritage",
+   "tags": {
+    "name": "The Heritage",
+    "amenity": "restaurant",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "131",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/278595131",
+   "lat": -31.95058,
+   "lon": 115.86323,
+   "kind": "tourism/hostel",
+   "name": "The Hive Hostel",
+   "tags": {
+    "name": "The Hive Hostel",
+    "tourism": "hostel",
+    "addr:street": "Stirling Street",
+    "addr:housenumber": "55-63",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9227 7557",
+    "website": "https://www.thehivehostel.com.au/"
+   }
+  },
+  {
+   "id": "node/4418303690",
+   "lat": -31.959179,
+   "lon": 115.856619,
+   "kind": "amenity/pub",
+   "name": "The Island Brew House",
+   "tags": {
+    "name": "The Island Brew House",
+    "amenity": "pub",
+    "phone": "+61 8 9243 2711",
+    "website": "https://www.theislandeq.com.au"
+   }
+  },
+  {
+   "id": "node/4549310290",
+   "lat": -31.959804,
+   "lon": 115.858769,
+   "kind": "amenity/bar",
+   "name": "The Lucky Shag Water",
+   "tags": {
+    "name": "The Lucky Shag Water",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/600328446",
+   "lat": -31.946039,
+   "lon": 115.861064,
+   "kind": "amenity/restaurant",
+   "name": "The Moon",
+   "tags": {
+    "name": "The Moon",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 17:00-00:00; Fr 17:00-01:00; Sa 12:00-01:00; Su 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/835521141",
+   "lat": -31.948886,
+   "lon": 115.862252,
+   "kind": "tourism/hostel",
+   "name": "The Old Swan Barracks",
+   "tags": {
+    "name": "The Old Swan Barracks",
+    "tourism": "hostel",
+    "addr:street": "Francis Street",
+    "addr:housenumber": "2-8",
+    "addr:postcode": "6000",
+    "phone": "+61 8 9428 0000"
+   }
+  },
+  {
+   "id": "node/490664805",
+   "lat": -31.947652,
+   "lon": 115.856576,
+   "kind": "amenity/restaurant",
+   "name": "The Spaniard",
+   "tags": {
+    "name": "The Spaniard",
+    "amenity": "restaurant",
+    "addr:street": "James Street",
+    "addr:housenumber": "158",
+    "addr:postcode": "6003",
+    "opening_hours": "Tu-Th 17:00-00:00; Fr, Sa 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/3266588952",
+   "lat": -31.94942,
+   "lon": 115.857794,
+   "kind": "amenity/bar",
+   "name": "The Standard",
+   "tags": {
+    "name": "The Standard",
+    "amenity": "bar",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Th 16:00-24:00; Fr-Sa 12:00-24:00; Su 12:00-22:00",
+    "phone": "+61 8 9228 1331",
+    "website": "https://www.thestandardperth.com.au/"
+   }
+  },
+  {
+   "id": "node/599591855",
+   "lat": -31.958776,
+   "lon": 115.869415,
+   "kind": "amenity/car_rental",
+   "name": "Thrifty",
+   "tags": {
+    "name": "Thrifty",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/3266865471",
+   "lat": -31.948754,
+   "lon": 115.85833,
+   "kind": "amenity/bar",
+   "name": "Tiki as FK",
+   "tags": {
+    "name": "Tiki as FK",
+    "amenity": "bar",
+    "addr:street": "James Street",
+    "addr:housenumber": "91a",
+    "addr:postcode": "6003",
+    "opening_hours": "We-Sa 16:00+"
+   }
+  },
+  {
+   "id": "node/491331934",
+   "lat": -31.94899,
+   "lon": 115.859563,
+   "kind": "amenity/cafe",
+   "name": "Toctoc",
+   "tags": {
+    "name": "Toctoc",
+    "amenity": "cafe",
+    "addr:street": "William Street",
+    "addr:housenumber": "208",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-21:00",
+    "phone": "+61 481 872 111"
+   }
+  },
+  {
+   "id": "node/1717888898",
+   "lat": -31.9522,
+   "lon": 115.851937,
+   "kind": "amenity/restaurant",
+   "name": "Tony Roma's",
+   "tags": {
+    "name": "Tony Roma's",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/4348223786",
+   "lat": -31.951787,
+   "lon": 115.852118,
+   "kind": "shop/bicycle",
+   "name": "Trek",
+   "tags": {
+    "name": "Trek",
+    "shop": "bicycle",
+    "addr:street": "Hay Street",
+    "addr:housenumber": "922",
+    "opening_hours": "Mo-Fr 09:00-17:30"
+   }
+  },
+  {
+   "id": "node/1767577852",
+   "lat": -31.954494,
+   "lon": 115.85507,
+   "kind": "amenity/restaurant",
+   "name": "Trustee",
+   "tags": {
+    "name": "Trustee",
+    "amenity": "restaurant",
+    "addr:street": "St Georges Terrace",
+    "addr:housenumber": "133",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/4428444397",
+   "lat": -31.949095,
+   "lon": 115.857403,
+   "kind": "amenity/restaurant",
+   "name": "Uncle Billy's",
+   "tags": {
+    "name": "Uncle Billy's",
+    "amenity": "restaurant",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "60-66",
+    "addr:postcode": "6003",
+    "website": "https://www.uncle-billys.com.au/"
+   }
+  },
+  {
+   "id": "node/3423683963",
+   "lat": -31.950951,
+   "lon": 115.856627,
+   "kind": "shop/clothes",
+   "name": "Uniform Fashions",
+   "tags": {
+    "name": "Uniform Fashions",
+    "shop": "clothes",
+    "addr:street": "Wellington Street",
+    "addr:housenumber": "567",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/2507811880",
+   "lat": -31.948657,
+   "lon": 115.859427,
+   "kind": "amenity/bar",
+   "name": "Universal Bar",
+   "tags": {
+    "name": "Universal Bar",
+    "amenity": "bar",
+    "addr:street": "William Street",
+    "addr:housenumber": "221",
+    "addr:postcode": "6003",
+    "phone": "+61 8 9227 6771",
+    "website": "https://www.universalbar.com.au/"
+   }
+  },
+  {
+   "id": "node/4252916840",
+   "lat": -31.949346,
+   "lon": 115.859306,
+   "kind": "amenity/doctors",
+   "name": "Vines GP Clinic",
+   "tags": {
+    "name": "Vines GP Clinic",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "William Street",
+    "addr:housenumber": "196A",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+61 8 6383 9988",
+    "website": "https://www.vinesmedicalpractice.com"
+   }
+  },
+  {
+   "id": "node/3266637591",
+   "lat": -31.949252,
+   "lon": 115.857334,
+   "kind": "amenity/karaoke_box",
+   "name": "VIP Lounge",
+   "tags": {
+    "name": "VIP Lounge",
+    "amenity": "karaoke_box",
+    "addr:street": "Roe Street",
+    "addr:housenumber": "60",
+    "addr:postcode": "6003",
+    "website": "https://roestvip.com.au/"
+   }
+  },
+  {
+   "id": "node/492489150",
+   "lat": -31.948193,
+   "lon": 115.857738,
+   "kind": "amenity/bank",
+   "name": "Westpac",
+   "tags": {
+    "name": "Westpac",
+    "amenity": "bank",
+    "addr:street": "James Street",
+    "addr:housenumber": "116",
+    "addr:postcode": "6003"
+   }
+  },
+  {
+   "id": "node/3423672382",
+   "lat": -31.951831,
+   "lon": 115.85926,
+   "kind": "shop/books",
+   "name": "White Dwarf Books",
+   "tags": {
+    "name": "White Dwarf Books",
+    "shop": "books",
+    "opening_hours": "Mo-Th 10:30-18:30; Fr 10:30-20:30; Sa 10:00-17:00; Su 12:00-15:00",
+    "phone": "+61 8 9481 3468",
+    "website": "https://www.whitedwarfbooks.com/"
+   }
+  },
+  {
+   "id": "node/4476377461",
+   "lat": -31.946845,
+   "lon": 115.863858,
+   "kind": "amenity/parking",
+   "name": "Wilson Parking",
+   "tags": {
+    "name": "Wilson Parking",
+    "amenity": "parking",
+    "addr:street": "Newcastle Street",
+    "addr:housenumber": "154",
+    "addr:postcode": "6000"
+   }
+  },
+  {
+   "id": "node/1818461153",
+   "lat": -31.954692,
+   "lon": 115.854338,
+   "kind": "amenity/pharmacy",
+   "name": "Wizard pharmacy",
+   "tags": {
+    "name": "Wizard pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/1361238034",
+   "lat": -31.954697,
+   "lon": 115.857647,
+   "kind": "shop/supermarket",
+   "name": "Woolworths",
+   "tags": {
+    "name": "Woolworths",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 11:00-17:00",
+    "phone": "+61 8 6318 9963",
+    "website": "https://www.woolworths.com.au/"
+   }
+  },
+  {
+   "id": "node/369959816",
+   "lat": -31.95301,
+   "lon": 115.860422,
+   "kind": "shop/supermarket",
+   "name": "Woolworths",
+   "tags": {
+    "name": "Woolworths",
+    "shop": "supermarket",
+    "addr:street": "Murray Street",
+    "addr:housenumber": "166",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:00-17:00; Su 11:00-17:00",
+    "phone": "+61 8 9203 3503",
+    "website": "https://www.woolworths.com.au/"
+   }
+  },
+  {
+   "id": "node/492489153",
+   "lat": -31.948077,
+   "lon": 115.857483,
+   "kind": "amenity/fast_food",
+   "name": "Zambrero",
+   "tags": {
+    "name": "Zambrero",
+    "amenity": "fast_food",
+    "addr:street": "James Street",
+    "addr:housenumber": "128A",
+    "addr:postcode": "6003",
+    "website": "https://www.zambrero.com/"
+   }
+  }
+ ]
+}

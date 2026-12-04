@@ -1,0 +1,4800 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "seattle",
+ "point": {
+  "lat": 47.605,
+  "lon": -122.33
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:56:27.485Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:54:43Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4238241210",
+   "lat": 47.608969,
+   "lon": -122.318227,
+   "kind": "tourism/artwork",
+   "name": "\"Untitled\" Joel Shapiro",
+   "tags": {
+    "name": "\"Untitled\" Joel Shapiro",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2375459055",
+   "lat": 47.605383,
+   "lon": -122.324238,
+   "kind": "leisure/fitness_centre",
+   "name": "& Fitness",
+   "tags": {
+    "name": "& Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "9th Avenue",
+    "addr:housenumber": "504",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "phone": "+1-206-462-4308",
+    "website": "https://www.ampersandfitnessgym.com/first-hill-gym-seattle"
+   }
+  },
+  {
+   "id": "node/2404255559",
+   "lat": 47.605923,
+   "lon": -122.337655,
+   "kind": "shop/hairdresser",
+   "name": "028 Barber Shop",
+   "tags": {
+    "name": "028 Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1123",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/3211778865",
+   "lat": 47.604124,
+   "lon": -122.329219,
+   "kind": "tourism/artwork",
+   "name": "112 Wristwatches",
+   "tags": {
+    "name": "112 Wristwatches",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3996640536",
+   "lat": 47.606986,
+   "lon": -122.335769,
+   "kind": "amenity/parking",
+   "name": "1201 Third Avenue Parking",
+   "tags": {
+    "name": "1201 Third Avenue Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/1036639868",
+   "lat": 47.607275,
+   "lon": -122.316452,
+   "kind": "leisure/park",
+   "name": "12th Ave Square Park",
+   "tags": {
+    "name": "12th Ave Square Park",
+    "leisure": "park",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "564",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 04:00-23:30",
+    "website": "https://www.seattle.gov/parks/find/parks/12th-ave-square-park"
+   }
+  },
+  {
+   "id": "node/5109525722",
+   "lat": 47.598112,
+   "lon": -122.331207,
+   "kind": "amenity/restaurant",
+   "name": "13 Coins",
+   "tags": {
+    "name": "13 Coins",
+    "amenity": "restaurant",
+    "addr:street": "South King Street",
+    "addr:housenumber": "255",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 07:00-23:00; Fr,Sa 07:00-01:00",
+    "phone": "+1-206-682-2513",
+    "website": "https://www.13coins.com"
+   }
+  },
+  {
+   "id": "node/14020471601",
+   "lat": 47.60106,
+   "lon": -122.336261,
+   "kind": "tourism/information",
+   "name": "1868",
+   "tags": {
+    "name": "1868",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/2404255444",
+   "lat": 47.607085,
+   "lon": -122.33357,
+   "kind": "amenity/restaurant",
+   "name": "1928 Tap and Grill",
+   "tags": {
+    "name": "1928 Tap and Grill",
+    "amenity": "restaurant",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1102",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr,Sa 11:00-24:00; Su 11:00-23:00",
+    "phone": "+1-425-550-5086",
+    "website": "https://1928tapandgrill.com"
+   }
+  },
+  {
+   "id": "way/140628831",
+   "lat": 47.602762,
+   "lon": -122.334933,
+   "kind": "amenity/parking",
+   "name": "1st and Columbia Parking Garage",
+   "tags": {
+    "name": "1st and Columbia Parking Garage",
+    "amenity": "parking",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "721",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 06:00-24:00; Sa,Su 08:00-24:00",
+    "phone": "+1-206-713-4810"
+   }
+  },
+  {
+   "id": "node/2159322937",
+   "lat": 47.613112,
+   "lon": -122.320969,
+   "kind": "amenity/restaurant",
+   "name": "206 Burger Company",
+   "tags": {
+    "name": "206 Burger Company",
+    "amenity": "restaurant",
+    "addr:street": "Broadway",
+    "addr:housenumber": "1401",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Su-Th 10:00-21:00; Fr-Sa 10:00-24:00",
+    "contact:phone": "+1-206-717-2867",
+    "website": "https://206burgercompany.com"
+   }
+  },
+  {
+   "id": "node/2397471615",
+   "lat": 47.608488,
+   "lon": -122.341452,
+   "kind": "office/advertising_agency",
+   "name": "206Agency",
+   "tags": {
+    "name": "206Agency",
+    "office": "advertising_agency",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "1505",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "website": "https://www.206agency.com/"
+   }
+  },
+  {
+   "id": "node/10744045864",
+   "lat": 47.59992,
+   "lon": -122.33312,
+   "kind": "amenity/events_venue",
+   "name": "210 Seattle",
+   "tags": {
+    "name": "210 Seattle",
+    "amenity": "events_venue",
+    "addr:street": "Occidental Avenue South",
+    "addr:housenumber": "301",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.210studioseattle.com"
+   }
+  },
+  {
+   "id": "node/2327741524",
+   "lat": 47.612024,
+   "lon": -122.339931,
+   "kind": "amenity/cafe",
+   "name": "3rd Ave Cafe",
+   "tags": {
+    "name": "3rd Ave Cafe",
+    "amenity": "cafe",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "1908",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/3211770099",
+   "lat": 47.599317,
+   "lon": -122.330183,
+   "kind": "tourism/artwork",
+   "name": "4 (Where shall I go ahead?)",
+   "tags": {
+    "name": "4 (Where shall I go ahead?)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/439990194",
+   "lat": 47.598673,
+   "lon": -122.3352,
+   "kind": "office/yes",
+   "name": "450 Alaskan",
+   "tags": {
+    "name": "450 Alaskan",
+    "office": "yes",
+    "addr:street": "Alaskan Way South",
+    "addr:housenumber": "450",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.hudsonpacificproperties.com/office/450-alaskan"
+   }
+  },
+  {
+   "id": "node/2351711778",
+   "lat": 47.601435,
+   "lon": -122.330062,
+   "kind": "amenity/arts_centre",
+   "name": "4Culture",
+   "tags": {
+    "name": "4Culture",
+    "amenity": "arts_centre",
+    "addr:street": "Prefontaine Place South",
+    "addr:housenumber": "101",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-206-296-7580",
+    "website": "https://www.4culture.org/"
+   }
+  },
+  {
+   "id": "node/3996640537",
+   "lat": 47.607258,
+   "lon": -122.3342,
+   "kind": "amenity/dentist",
+   "name": "4th and Seneca Dental",
+   "tags": {
+    "name": "4th and Seneca Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1119",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 08:00-17:00",
+    "phone": "+1-206-623-4400",
+    "website": "https://www.4thandsenecadental.com/"
+   }
+  },
+  {
+   "id": "node/2404244790",
+   "lat": 47.607879,
+   "lon": -122.334273,
+   "kind": "amenity/cafe",
+   "name": "4th Avenue Espresso Bar",
+   "tags": {
+    "name": "4th Avenue Espresso Bar",
+    "amenity": "cafe",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1208",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 06:00-12:00; Sa,Su 07:00-13:00",
+    "phone": "+1-206-287-4008",
+    "website": "https://www.fairmont.com/en/hotels/seattle/fairmont-olympic-hotel/dining/4th-ave-espresso.restaurant.html"
+   }
+  },
+  {
+   "id": "node/2404244806",
+   "lat": 47.609168,
+   "lon": -122.333984,
+   "kind": "amenity/theatre",
+   "name": "5th Avenue Theater",
+   "tags": {
+    "name": "5th Avenue Theater",
+    "amenity": "theatre",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1308",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-625-1900",
+    "website": "https://www.5thavenue.org/"
+   }
+  },
+  {
+   "id": "node/2434531596",
+   "lat": 47.597403,
+   "lon": -122.324497,
+   "kind": "amenity/restaurant",
+   "name": "663 Bistro",
+   "tags": {
+    "name": "663 Bistro",
+    "amenity": "restaurant",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "663",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+1-206-667-8760",
+    "website": "http://663-bistro.com"
+   }
+  },
+  {
+   "id": "way/921809839",
+   "lat": 47.60923,
+   "lon": -122.333161,
+   "kind": "amenity/parking",
+   "name": "6th Avenue Garage - Hilton Seattle Parking",
+   "tags": {
+    "name": "6th Avenue Garage - Hilton Seattle Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2404316437",
+   "lat": 47.604863,
+   "lon": -122.33309,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "820",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-682-2866",
+    "website": "https://www.7-eleven.com/locations/wa/seattle/810-3rd-ave-37068"
+   }
+  },
+  {
+   "id": "node/5283345523",
+   "lat": 47.606146,
+   "lon": -122.324203,
+   "kind": "shop/convenience",
+   "name": "76",
+   "tags": {
+    "name": "76",
+    "shop": "convenience",
+    "addr:street": "James Street",
+    "addr:housenumber": "914",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/5283345524",
+   "lat": 47.60604,
+   "lon": -122.324105,
+   "kind": "amenity/fuel",
+   "name": "76",
+   "tags": {
+    "name": "76",
+    "amenity": "fuel",
+    "addr:street": "James Street",
+    "addr:housenumber": "914",
+    "opening_hours": "24/7",
+    "website": "https://www.76.com/station/U76-DEALIN-INC-0000802908/"
+   }
+  },
+  {
+   "id": "node/2397493451",
+   "lat": 47.60815,
+   "lon": -122.339135,
+   "kind": "shop/gift",
+   "name": "8th Generation",
+   "tags": {
+    "name": "8th Generation",
+    "shop": "gift",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1406",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "phone": "+1-206-695-2907",
+    "website": "https://eighthgeneration.com"
+   }
+  },
+  {
+   "id": "node/2397493609",
+   "lat": 47.607826,
+   "lon": -122.339497,
+   "kind": "office/property_management",
+   "name": "98 Union",
+   "tags": {
+    "name": "98 Union",
+    "office": "property_management",
+    "addr:street": "Union Street",
+    "addr:housenumber": "98",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-624-9923",
+    "website": "https://www.theseattlecondogroup.com/98-union"
+   }
+  },
+  {
+   "id": "way/140676001",
+   "lat": 47.609329,
+   "lon": -122.328674,
+   "kind": "amenity/parking",
+   "name": "9th Avenue Garage",
+   "tags": {
+    "name": "9th Avenue Garage",
+    "amenity": "parking",
+    "addr:street": "9th Avenue",
+    "addr:housenumber": "1101",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2434527348",
+   "lat": 47.599041,
+   "lon": -122.32474,
+   "kind": "amenity/restaurant",
+   "name": "À Châu",
+   "tags": {
+    "name": "À Châu",
+    "amenity": "restaurant",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "655",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/1328054900",
+   "lat": 47.609983,
+   "lon": -122.31664,
+   "kind": "tourism/information",
+   "name": "A Commitment to Sustainability",
+   "tags": {
+    "name": "A Commitment to Sustainability",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4844750938",
+   "lat": 47.609607,
+   "lon": -122.329585,
+   "kind": "amenity/fast_food",
+   "name": "A Pizza Mart",
+   "tags": {
+    "name": "A Pizza Mart",
+    "amenity": "fast_food",
+    "addr:street": "Seneca Street",
+    "addr:housenumber": "800",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-02:30; Sa 15:00-02:30; Su 15:30-02:30",
+    "phone": "+1-206-623-0777",
+    "website": "https://www.apizzamartfirsthill.com/"
+   }
+  },
+  {
+   "id": "node/2434527369",
+   "lat": 47.598242,
+   "lon": -122.324272,
+   "kind": "amenity/restaurant",
+   "name": "A+ Hong Kong Kitchen",
+   "tags": {
+    "name": "A+ Hong Kong Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "6th Avenue South",
+    "addr:housenumber": "419",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,We-Fr 11:00-21:00; Sa,Su 10:00-21:00",
+    "phone": "+1-206-682-1267",
+    "website": "https://www.aplushongkongkitchen.com"
+   }
+  },
+  {
+   "id": "node/2434527207",
+   "lat": 47.598541,
+   "lon": -122.326532,
+   "kind": "amenity/restaurant",
+   "name": "A+ Kitchen",
+   "tags": {
+    "name": "A+ Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "6th Avenue South",
+    "addr:housenumber": "419",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Mo 10:00-21:00",
+    "phone": "+1-206-682-1267",
+    "website": "https://www.aplushongkongkitchen.com/"
+   }
+  },
+  {
+   "id": "node/2434527309",
+   "lat": 47.598238,
+   "lon": -122.326187,
+   "kind": "shop/travel_agency",
+   "name": "AA Travel",
+   "tags": {
+    "name": "AA Travel",
+    "shop": "travel_agency",
+    "addr:street": "South King Street",
+    "addr:housenumber": "601",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-628-8888"
+   }
+  },
+  {
+   "id": "node/8014747444",
+   "lat": 47.601107,
+   "lon": -122.325436,
+   "kind": "office/company",
+   "name": "ABC Legal Services",
+   "tags": {
+    "name": "ABC Legal Services",
+    "office": "company",
+    "phone": "+1-206-521-9000",
+    "website": "https://www.abclegal.com"
+   }
+  },
+  {
+   "id": "node/3006174390",
+   "lat": 47.607262,
+   "lon": -122.336597,
+   "kind": "shop/art",
+   "name": "Abmeyer & Wood Fine Art",
+   "tags": {
+    "name": "Abmeyer & Wood Fine Art",
+    "shop": "art",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "1210",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/3006168286",
+   "lat": 47.612545,
+   "lon": -122.339597,
+   "kind": "shop/doityourself",
+   "name": "Ace Hardware",
+   "tags": {
+    "name": "Ace Hardware",
+    "shop": "doityourself",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1915",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa,Su 10:00-17:00",
+    "phone": "+1-206-454-7999",
+    "website": "https://www.acehardware.com/mystore/index.jsp"
+   }
+  },
+  {
+   "id": "way/235387638",
+   "lat": 47.598212,
+   "lon": -122.3202,
+   "kind": "amenity/social_facility",
+   "name": "ACRS Food Bank",
+   "tags": {
+    "name": "ACRS Food Bank",
+    "amenity": "social_facility",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "800",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We,Fr 10:00-13:00",
+    "phone": "+1-206-292-5714",
+    "website": "https://acrs.org/services/aging-services-for-older-adults/acrs-food-bank/"
+   }
+  },
+  {
+   "id": "node/2404211190",
+   "lat": 47.61085,
+   "lon": -122.332326,
+   "kind": "amenity/theatre",
+   "name": "ACT Theatre",
+   "tags": {
+    "name": "ACT Theatre",
+    "amenity": "theatre",
+    "addr:street": "Union Street",
+    "addr:housenumber": "700",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "website": "https://www.unionartscenter.org/"
+   }
+  },
+  {
+   "id": "node/3211770152",
+   "lat": 47.606739,
+   "lon": -122.332864,
+   "kind": "tourism/artwork",
+   "name": "Activity in Growth",
+   "tags": {
+    "name": "Activity in Growth",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2404231197",
+   "lat": 47.610922,
+   "lon": -122.335512,
+   "kind": "tourism/gallery",
+   "name": "Actual",
+   "tags": {
+    "name": "Actual",
+    "tourism": "gallery",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "website": "https://actualize.space"
+   }
+  },
+  {
+   "id": "node/2351730639",
+   "lat": 47.597428,
+   "lon": -122.333943,
+   "kind": "office/advertising_agency",
+   "name": "Actuate Media",
+   "tags": {
+    "name": "Actuate Media",
+    "office": "advertising_agency",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "532",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/6418478813",
+   "lat": 47.607637,
+   "lon": -122.33494,
+   "kind": "office/educational_institution",
+   "name": "Ada Developers Academy HQ",
+   "tags": {
+    "name": "Ada Developers Academy HQ",
+    "office": "educational_institution",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1215",
+    "addr:postcode": "98161",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-224-225-5232",
+    "website": "https://www.adadevelopersacademy.org/"
+   }
+  },
+  {
+   "id": "node/8930777428",
+   "lat": 47.60518,
+   "lon": -122.335383,
+   "kind": "tourism/artwork",
+   "name": "Adam",
+   "tags": {
+    "name": "Adam",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12091163595",
+   "lat": 47.614238,
+   "lon": -122.325277,
+   "kind": "office/company",
+   "name": "Add3",
+   "tags": {
+    "name": "Add3",
+    "office": "company",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "500",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-206-568-3772",
+    "website": "https://www.add3.com/"
+   }
+  },
+  {
+   "id": "node/14234496986",
+   "lat": 47.610133,
+   "lon": -122.328651,
+   "kind": "healthcare/rehabilitation",
+   "name": "Addiction Rehab Seattle",
+   "tags": {
+    "name": "Addiction Rehab Seattle",
+    "healthcare": "rehabilitation",
+    "addr:street": "1201 3rd Ave, Suite 1100",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-253-366-5672",
+    "website": "http://addictionrehabseattle.com/"
+   }
+  },
+  {
+   "id": "node/2397497085",
+   "lat": 47.608814,
+   "lon": -122.34057,
+   "kind": "amenity/cafe",
+   "name": "Aditi Chai",
+   "tags": {
+    "name": "Aditi Chai",
+    "amenity": "cafe",
+    "addr:street": "Pike Place",
+    "addr:housenumber": "1500",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,We-Fr,Su 09:00-16:00; Sa 09:00-17:00",
+    "website": "https://aditichai.com"
+   }
+  },
+  {
+   "id": "node/4366700291",
+   "lat": 47.606086,
+   "lon": -122.33386,
+   "kind": "craft/photographer",
+   "name": "Adonis Commercial Photography",
+   "tags": {
+    "name": "Adonis Commercial Photography",
+    "craft": "photographer",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1001",
+    "website": "https://www.adonisphoto.com/"
+   }
+  },
+  {
+   "id": "node/2434531627",
+   "lat": 47.596375,
+   "lon": -122.322044,
+   "kind": "shop/hairdresser",
+   "name": "Adore",
+   "tags": {
+    "name": "Adore",
+    "shop": "hairdresser",
+    "addr:street": "8th Avenue South",
+    "addr:housenumber": "718",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2158768863",
+   "lat": 47.615099,
+   "lon": -122.327073,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "East Pine Street",
+    "addr:housenumber": "321",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+1-206-403-1449",
+    "website": "https://www.aesop.com/stores/us/wa/seattle"
+   }
+  },
+  {
+   "id": "node/13436479928",
+   "lat": 47.612743,
+   "lon": -122.336693,
+   "kind": "healthcare/alternative",
+   "name": "Aesthetics & Electrology Seattle",
+   "tags": {
+    "name": "Aesthetics & Electrology Seattle",
+    "healthcare": "alternative",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "509",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 11:00-18:30; Su 11:00-17:30",
+    "phone": "+1-206-457-5885",
+    "website": "https://www.aestheticsseattle.com/"
+   }
+  },
+  {
+   "id": "node/2397497098",
+   "lat": 47.609202,
+   "lon": -122.340597,
+   "kind": "healthcare/alternative",
+   "name": "Ageless Acupuncture",
+   "tags": {
+    "name": "Ageless Acupuncture",
+    "healthcare": "alternative",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1515",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo 10:00-18:00; Tu-Sa 11:00-18:00",
+    "phone": "+1-206-903-1888",
+    "website": "http://www.agelessacupuncture.org/"
+   }
+  },
+  {
+   "id": "node/5799687018",
+   "lat": 47.612864,
+   "lon": -122.334905,
+   "kind": "shop/clothes",
+   "name": "AGoodFun",
+   "tags": {
+    "name": "AGoodFun",
+    "shop": "clothes",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "600",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 13:00-19:00",
+    "phone": "+1-206-623-0753",
+    "website": "https://www.agoodfun.com/stores"
+   }
+  },
+  {
+   "id": "node/6737269688",
+   "lat": 47.597312,
+   "lon": -122.32463,
+   "kind": "shop/electronics",
+   "name": "AI Video",
+   "tags": {
+    "name": "AI Video",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/2159322965",
+   "lat": 47.613402,
+   "lon": -122.320527,
+   "kind": "shop/car_repair",
+   "name": "Aker's",
+   "tags": {
+    "name": "Aker's",
+    "shop": "car_repair",
+    "addr:street": "Broadway",
+    "addr:housenumber": "1414",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "contact:phone": "+1-206-329-5253",
+    "website": "http://akersporsche.com/"
+   }
+  },
+  {
+   "id": "node/2351712218",
+   "lat": 47.601605,
+   "lon": -122.330611,
+   "kind": "office/bail_bond_agent",
+   "name": "Aladdin Bail Bonds",
+   "tags": {
+    "name": "Aladdin Bail Bonds",
+    "office": "bail_bond_agent",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "225",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "phone": "+1-206-287-9999"
+   }
+  },
+  {
+   "id": "node/12892039578",
+   "lat": 47.611287,
+   "lon": -122.339532,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "1601",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa,Su 07:30-16:00",
+    "phone": "+1-888-826-6893",
+    "website": "https://www.alamo.com/en/car-rental-locations/us/wa/downtown-seattle-45x6.html"
+   }
+  },
+  {
+   "id": "node/2351700808",
+   "lat": 47.602082,
+   "lon": -122.331041,
+   "kind": "amenity/cafe",
+   "name": "Alaskan Cafe",
+   "tags": {
+    "name": "Alaskan Cafe",
+    "amenity": "cafe",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "501",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2404231221",
+   "lat": 47.611338,
+   "lon": -122.333459,
+   "kind": "amenity/restaurant",
+   "name": "Alder & Ash",
+   "tags": {
+    "name": "Alder & Ash",
+    "amenity": "restaurant",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "629",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "phone": "+1-206-486-7699",
+    "website": "https://www.alderandashsea.com/"
+   }
+  },
+  {
+   "id": "node/2327794619",
+   "lat": 47.612502,
+   "lon": -122.3381,
+   "kind": "shop/clothes",
+   "name": "Alexandra's",
+   "tags": {
+    "name": "Alexandra's",
+    "shop": "clothes",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "412",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,Tu 11:00-18:00; Th-Sa 11:00-19:00; Su 12:00-17:00",
+    "phone": "+1-206-475-8091",
+    "website": "https://alexandrasonline.com/"
+   }
+  },
+  {
+   "id": "node/5272454120",
+   "lat": 47.608257,
+   "lon": -122.340364,
+   "kind": "amenity/bar",
+   "name": "Alibi Room",
+   "tags": {
+    "name": "Alibi Room",
+    "amenity": "bar",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "85",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:30-02:00",
+    "phone": "+1-206-623-3180",
+    "website": "https://www.thealibiroom.com/"
+   }
+  },
+  {
+   "id": "node/2434527323",
+   "lat": 47.59825,
+   "lon": -122.325568,
+   "kind": "shop/florist",
+   "name": "Alice's Floral Designs",
+   "tags": {
+    "name": "Alice's Floral Designs",
+    "shop": "florist",
+    "addr:street": "South King Street",
+    "addr:housenumber": "617",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 10:30-18:00",
+    "phone": "+1-206-621-1029",
+    "website": "http://alicesfloraldesigns.com/"
+   }
+  },
+  {
+   "id": "node/4955910230",
+   "lat": 47.604207,
+   "lon": -122.328403,
+   "kind": "office/bail_bond_agent",
+   "name": "All City Bail Bonds",
+   "tags": {
+    "name": "All City Bail Bonds",
+    "office": "bail_bond_agent",
+    "addr:street": "6th Avenue",
+    "addr:housenumber": "601",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "phone": "+1-206-622-9999",
+    "website": "https://www.allcitybailbonds.com/locations/seattle"
+   }
+  },
+  {
+   "id": "node/13102292801",
+   "lat": 47.604986,
+   "lon": -122.336269,
+   "kind": "amenity/restaurant",
+   "name": "All Water Seafood and Oyster Bar",
+   "tags": {
+    "name": "All Water Seafood and Oyster Bar",
+    "amenity": "restaurant",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1000",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+1-206-357-9000",
+    "website": "https://www.allwaterseattle.com/"
+   }
+  },
+  {
+   "id": "node/4438089560",
+   "lat": 47.611292,
+   "lon": -122.336674,
+   "kind": "office/company",
+   "name": "Allrecipes.com",
+   "tags": {
+    "name": "Allrecipes.com",
+    "office": "company",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "413",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2404230927",
+   "lat": 47.611377,
+   "lon": -122.33651,
+   "kind": "shop/clothes",
+   "name": "AllSaints",
+   "tags": {
+    "name": "AllSaints",
+    "shop": "clothes",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1511",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "phone": "+1-206-508-0018",
+    "website": "https://www.allsaints.com/us/stores/united-states/seattle/allsaints-seattle"
+   }
+  },
+  {
+   "id": "node/13768625382",
+   "lat": 47.598986,
+   "lon": -122.3199,
+   "kind": "office/insurance",
+   "name": "Allstate",
+   "tags": {
+    "name": "Allstate",
+    "office": "insurance",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "913"
+   }
+  },
+  {
+   "id": "way/360439951",
+   "lat": 47.597401,
+   "lon": -122.32719,
+   "kind": "amenity/restaurant",
+   "name": "Aloha Plates",
+   "tags": {
+    "name": "Aloha Plates",
+    "amenity": "restaurant",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "511",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-20:30",
+    "phone": "+1-206-944-3149",
+    "website": "https://www.alohaplates-sea.com"
+   }
+  },
+  {
+   "id": "node/4029226797",
+   "lat": 47.609565,
+   "lon": -122.332522,
+   "kind": "shop/copyshop",
+   "name": "AlphaGraphics",
+   "tags": {
+    "name": "AlphaGraphics",
+    "shop": "copyshop",
+    "craft": "signmaker"
+   }
+  },
+  {
+   "id": "node/2159323247",
+   "lat": 47.607413,
+   "lon": -122.328261,
+   "kind": "shop/hairdresser",
+   "name": "Aluxe Beauty Salon",
+   "tags": {
+    "name": "Aluxe Beauty Salon",
+    "shop": "hairdresser",
+    "addr:street": "8th Avenue",
+    "addr:housenumber": "907",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 10:00-19:00",
+    "website": "https://aluxebeauty.wixsite.com/aluxe-beauty"
+   }
+  },
+  {
+   "id": "node/2434531565",
+   "lat": 47.59739,
+   "lon": -122.325562,
+   "kind": "shop/massage",
+   "name": "Amasia Acupuncture Massage Herbs Center",
+   "tags": {
+    "name": "Amasia Acupuncture Massage Herbs Center",
+    "shop": "massage",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "621",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.amasiaacupuncture.com/"
+   }
+  },
+  {
+   "id": "node/4326512461",
+   "lat": 47.613148,
+   "lon": -122.335533,
+   "kind": "amenity/cinema",
+   "name": "AMC Pacific Place 11",
+   "tags": {
+    "name": "AMC Pacific Place 11",
+    "amenity": "cinema",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "600",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-652-8908",
+    "website": "https://www.amctheatres.com/movie-theatres/seattle-tacoma/amc-pacific-place-11"
+   }
+  },
+  {
+   "id": "node/2404269726",
+   "lat": 47.607323,
+   "lon": -122.334377,
+   "kind": "shop/tailor",
+   "name": "American Freestyle Alterations",
+   "tags": {
+    "name": "American Freestyle Alterations",
+    "shop": "tailor",
+    "addr:street": "Seneca Street",
+    "addr:housenumber": "319",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+    "phone": "+1-206-624-0799"
+   }
+  },
+  {
+   "id": "way/543831126",
+   "lat": 47.608993,
+   "lon": -122.329073,
+   "kind": "amenity/restaurant",
+   "name": "Ananas Pizzeria",
+   "tags": {
+    "name": "Ananas Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "8th Avenue",
+    "addr:housenumber": "1106",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 16:00-24:00; Fr,Sa 16:00-01:00",
+    "phone": "+1-206-906-9923",
+    "website": "https://ananaspizzeria.com"
+   }
+  },
+  {
+   "id": "node/3211770104",
+   "lat": 47.601067,
+   "lon": -122.331617,
+   "kind": "tourism/artwork",
+   "name": "Anawog",
+   "tags": {
+    "name": "Anawog",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5256944642",
+   "lat": 47.613374,
+   "lon": -122.334677,
+   "kind": "amenity/cafe",
+   "name": "Anchorhead Coffee Co",
+   "tags": {
+    "name": "Anchorhead Coffee Co",
+    "amenity": "cafe",
+    "addr:street": "7th Avenue",
+    "addr:housenumber": "1600",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "07:00-18:00",
+    "website": "https://anchorheadcoffee.com"
+   }
+  },
+  {
+   "id": "node/2404249286",
+   "lat": 47.606741,
+   "lon": -122.337833,
+   "kind": "shop/clothes",
+   "name": "Ancient Grounds",
+   "tags": {
+    "name": "Ancient Grounds",
+    "shop": "clothes",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1220",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 11:00-18:00",
+    "phone": "+1-206-749-0747",
+    "website": "https://www.ancientgroundsseattle.com/"
+   }
+  },
+  {
+   "id": "node/2866810701",
+   "lat": 47.612359,
+   "lon": -122.337685,
+   "kind": "amenity/restaurant",
+   "name": "Andaluca",
+   "tags": {
+    "name": "Andaluca",
+    "amenity": "restaurant",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "407",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-11:00, Sa,Su 07:00-12:00, Tu-Th 17:00-21:00, Fr,Sa 17:00-22:00",
+    "phone": "+1-206-623-8700",
+    "website": "https://www.reserveatandaluca.com/"
+   }
+  },
+  {
+   "id": "node/6148538788",
+   "lat": 47.614631,
+   "lon": -122.334306,
+   "kind": "amenity/restaurant",
+   "name": "Andare",
+   "tags": {
+    "name": "Andare",
+    "amenity": "restaurant",
+    "addr:street": "Howell Street",
+    "addr:housenumber": "808",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 06:30-24:00; Fr,Sa 06:30-01:00",
+    "phone": "+1-206-859-6777",
+    "website": "https://www.hyatt.com/en-US/hotel/washington/hyatt-regency-seattle/sears/dining"
+   }
+  },
+  {
+   "id": "node/2159322654",
+   "lat": 47.609151,
+   "lon": -122.32591,
+   "kind": "shop/shoes",
+   "name": "Anderson's Comfort Footwear",
+   "tags": {
+    "name": "Anderson's Comfort Footwear",
+    "shop": "shoes",
+    "addr:street": "Madison Street",
+    "addr:housenumber": "1012",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-15:00",
+    "phone": "+1-206-682-1737",
+    "website": "https://www.andersonfootwear.com/"
+   }
+  },
+  {
+   "id": "node/2434520598",
+   "lat": 47.599507,
+   "lon": -122.326189,
+   "kind": "shop/bakery",
+   "name": "Anh Ơi Bake Shop",
+   "tags": {
+    "name": "Anh Ơi Bake Shop",
+    "shop": "bakery",
+    "addr:street": "6th Avenue South",
+    "addr:housenumber": "314",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Su 10:00-17:00",
+    "website": "https://www.ohanhoi.com/"
+   }
+  },
+  {
+   "id": "node/2351711797",
+   "lat": 47.599936,
+   "lon": -122.333892,
+   "kind": "amenity/nightclub",
+   "name": "Antipode Gallery",
+   "tags": {
+    "name": "Antipode Gallery",
+    "amenity": "nightclub",
+    "tourism": "gallery",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "103",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.antipodeseattle.com/"
+   }
+  },
+  {
+   "id": "node/2397481290",
+   "lat": 47.611263,
+   "lon": -122.342113,
+   "kind": "shop/hairdresser",
+   "name": "Antonio",
+   "tags": {
+    "name": "Antonio",
+    "shop": "hairdresser",
+    "addr:street": "Virginia Street",
+    "addr:housenumber": "113",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Fr 08:30-19:00; Sa 08:30-18:00",
+    "phone": "+1-206-735-7566",
+    "website": "https://www.antoniothesalon.com/"
+   }
+  },
+  {
+   "id": "node/14444166495",
+   "lat": 47.611881,
+   "lon": -122.337217,
+   "kind": "office/construction_company",
+   "name": "Anyvision Home Remodeling Inc.",
+   "tags": {
+    "name": "Anyvision Home Remodeling Inc.",
+    "office": "construction_company",
+    "craft": "builder",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1601",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 09:00-18:00;Fr 09:00-16:00;Su 09:00-18:00",
+    "phone": "+1 425-515-5796",
+    "website": "https://www.anyvision-homeremodeling.com"
+   }
+  },
+  {
+   "id": "node/2375303465",
+   "lat": 47.606339,
+   "lon": -122.316299,
+   "kind": "leisure/sports_centre",
+   "name": "Arcaro Boxing",
+   "tags": {
+    "name": "Arcaro Boxing",
+    "leisure": "sports_centre",
+    "addr:street": "East Jefferson Street",
+    "addr:housenumber": "1208",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 06:00-20:00; Sa 07:30-15:00; Su 08:30-12:00",
+    "phone": "+1-206-250-3655",
+    "website": "http://www.arcaroboxing.com/"
+   }
+  },
+  {
+   "id": "node/11989455849",
+   "lat": 47.601034,
+   "lon": -122.333416,
+   "kind": "shop/clothes",
+   "name": "Arch Rivals Studios",
+   "tags": {
+    "name": "Arch Rivals Studios",
+    "shop": "clothes",
+    "addr:street": "South Washington Street",
+    "addr:housenumber": "116 1/2",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 14:00-22:00; Sa-Su 14:00-24:00",
+    "website": "https://archrivalsstudios.com/"
+   }
+  },
+  {
+   "id": "node/5247934603",
+   "lat": 47.614199,
+   "lon": -122.323003,
+   "kind": "shop/furniture",
+   "name": "Arden Home",
+   "tags": {
+    "name": "Arden Home",
+    "shop": "furniture",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "710",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Fr 11:00-18:00; Sa,Su 12:00-17:00",
+    "phone": "+1-206-566-5995",
+    "website": "https://ardenhome.com/"
+   }
+  },
+  {
+   "id": "node/1398970156",
+   "lat": 47.600165,
+   "lon": -122.334402,
+   "kind": "craft/caterer",
+   "name": "Argentum Coffee And Bakery",
+   "tags": {
+    "name": "Argentum Coffee And Bakery",
+    "craft": "caterer",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "221",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.ohsunbanchan.com/"
+   }
+  },
+  {
+   "id": "way/234810726",
+   "lat": 47.605058,
+   "lon": -122.34033,
+   "kind": "tourism/attraction",
+   "name": "Argosy Cruises",
+   "tags": {
+    "name": "Argosy Cruises",
+    "tourism": "attraction",
+    "addr:street": "Alaskan Way",
+    "addr:housenumber": "1101",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 10:00-17:25",
+    "phone": "+1-206-623-1445",
+    "website": "https://www.argosycruises.com/"
+   }
+  },
+  {
+   "id": "way/232078505",
+   "lat": 47.610134,
+   "lon": -122.33277,
+   "kind": "leisure/garden",
+   "name": "Arne Gillam Courtyard",
+   "tags": {
+    "name": "Arne Gillam Courtyard",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/14073728301",
+   "lat": 47.603481,
+   "lon": -122.337394,
+   "kind": "amenity/cafe",
+   "name": "aroom",
+   "tags": {
+    "name": "aroom",
+    "amenity": "cafe",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "904",
+    "addr:postcode": "98104",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "phone": "+1-206-960-9609",
+    "website": "https://www.aroomers.com/?location=LGV43C6R29V41"
+   }
+  },
+  {
+   "id": "node/6467175704",
+   "lat": 47.598301,
+   "lon": -122.329913,
+   "kind": "amenity/arts_centre",
+   "name": "Art at King Street Station",
+   "tags": {
+    "name": "Art at King Street Station",
+    "amenity": "arts_centre",
+    "opening_hours": "Mo-Tu,Su off; We-Sa 11:00-17:00",
+    "phone": "+1-206-684-7171"
+   }
+  },
+  {
+   "id": "node/11043259572",
+   "lat": 47.610343,
+   "lon": -122.340156,
+   "kind": "shop/houseware",
+   "name": "Art on the Table",
+   "tags": {
+    "name": "Art on the Table",
+    "shop": "houseware",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "1601",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "phone": "+1-206-376-5619",
+    "website": "https://www.art-onthetable.com/"
+   }
+  },
+  {
+   "id": "node/2158768884",
+   "lat": 47.615075,
+   "lon": -122.325907,
+   "kind": "shop/craft",
+   "name": "Art Primo",
+   "tags": {
+    "name": "Art Primo",
+    "shop": "craft",
+    "addr:street": "East Pine Street",
+    "addr:housenumber": "415",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 12:00-19:00; Su 12:00-16:00; Mo off",
+    "contact:phone": "+1-206-365-4083",
+    "contact:website": "https://artprimo.com/catalog/index.php"
+   }
+  },
+  {
+   "id": "node/5640141222",
+   "lat": 47.610312,
+   "lon": -122.341033,
+   "kind": "amenity/cafe",
+   "name": "artly",
+   "tags": {
+    "name": "artly",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2434531611",
+   "lat": 47.596297,
+   "lon": -122.32357,
+   "kind": "shop/antiques",
+   "name": "Arts of China",
+   "tags": {
+    "name": "Arts of China",
+    "shop": "antiques",
+    "addr:street": "South Lane Street",
+    "addr:housenumber": "707",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2351730631",
+   "lat": 47.5979,
+   "lon": -122.333938,
+   "kind": "shop/art",
+   "name": "ArtX Contemporary",
+   "tags": {
+    "name": "ArtX Contemporary",
+    "shop": "art",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "512",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 11:00-17:30",
+    "phone": "+1-206-839-0377",
+    "website": "https://www.artxcontemporary.com/"
+   }
+  },
+  {
+   "id": "node/2351712458",
+   "lat": 47.599345,
+   "lon": -122.333977,
+   "kind": "shop/books",
+   "name": "Arundel Books",
+   "tags": {
+    "name": "Arundel Books",
+    "shop": "books",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "322",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+1-206-624-4442",
+    "website": "https://www.arundelbooks.com/"
+   }
+  },
+  {
+   "id": "node/2351695567",
+   "lat": 47.600513,
+   "lon": -122.331795,
+   "kind": "amenity/restaurant",
+   "name": "Asia Ginger Teriyaki",
+   "tags": {
+    "name": "Asia Ginger Teriyaki",
+    "amenity": "restaurant",
+    "addr:street": "2nd Avenue South",
+    "addr:housenumber": "209",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-14:30",
+    "phone": "+1-206-264-0500",
+    "website": "https://www.asiaginger.com/"
+   }
+  },
+  {
+   "id": "node/2434527198",
+   "lat": 47.598632,
+   "lon": -122.322292,
+   "kind": "shop/travel_agency",
+   "name": "Associate Travel",
+   "tags": {
+    "name": "Associate Travel",
+    "shop": "travel_agency",
+    "addr:street": "8th Avenue South",
+    "addr:housenumber": "416",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2365885506",
+   "lat": 47.601594,
+   "lon": -122.329239,
+   "kind": "office/lawyer",
+   "name": "Associated Counsel for the Accused (ACS)",
+   "tags": {
+    "name": "Associated Counsel for the Accused (ACS)",
+    "office": "lawyer",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "323",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2375220641",
+   "lat": 47.609668,
+   "lon": -122.316387,
+   "kind": "amenity/doctors",
+   "name": "Associates in Behavioral Health",
+   "tags": {
+    "name": "Associates in Behavioral Health",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "818",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "phone": "+1-206-329-5255"
+   }
+  },
+  {
+   "id": "node/3211770148",
+   "lat": 47.606788,
+   "lon": -122.3323,
+   "kind": "tourism/artwork",
+   "name": "Astronomy by Day (and Other Oxymorons)",
+   "tags": {
+    "name": "Astronomy by Day (and Other Oxymorons)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2351711842",
+   "lat": 47.599316,
+   "lon": -122.33392,
+   "kind": "amenity/studio",
+   "name": "Asylum Collective",
+   "tags": {
+    "name": "Asylum Collective",
+    "amenity": "studio",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "108",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "contact:phone": "+1-313-312-8003",
+    "contact:website": "https://asylumcollective.org/"
+   }
+  },
+  {
+   "id": "node/14104245367",
+   "lat": 47.613945,
+   "lon": -122.327226,
+   "kind": "shop/tattoo",
+   "name": "At The Waverly",
+   "tags": {
+    "name": "At The Waverly",
+    "shop": "tattoo",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "303",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "\"by appointment\"",
+    "website": "https://www.atthewaverly.com/"
+   }
+  },
+  {
+   "id": "node/3584221908",
+   "lat": 47.611548,
+   "lon": -122.334592,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "6th Avenue",
+    "addr:housenumber": "1504",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-18:00",
+    "phone": "+1-206-264-9237",
+    "website": "https://www.att.com/stores/washington/seattle/244190"
+   }
+  },
+  {
+   "id": "node/2351695673",
+   "lat": 47.602414,
+   "lon": -122.335489,
+   "kind": "office/architect",
+   "name": "Atelier Drome LLP",
+   "tags": {
+    "name": "Atelier Drome LLP",
+    "office": "architect",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "622",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/4844780496",
+   "lat": 47.610391,
+   "lon": -122.322227,
+   "kind": "healthcare/physiotherapist",
+   "name": "ATI Physical Therapy",
+   "tags": {
+    "name": "ATI Physical Therapy",
+    "healthcare": "physiotherapist",
+    "addr:street": "Madison Street",
+    "addr:housenumber": "1305",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/3664980027",
+   "lat": 47.605025,
+   "lon": -122.334328,
+   "kind": "amenity/fast_food",
+   "name": "Atlantic Street Pizza",
+   "tags": {
+    "name": "Atlantic Street Pizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12570559510",
+   "lat": 47.59972,
+   "lon": -122.330455,
+   "kind": "office/company",
+   "name": "Atlas Networks",
+   "tags": {
+    "name": "Atlas Networks",
+    "office": "company",
+    "addr:street": "3rd Avenue South",
+    "addr:housenumber": "307",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-206-395-7222",
+    "website": "https://atlasnet.com/"
+   }
+  },
+  {
+   "id": "node/2158750785",
+   "lat": 47.614198,
+   "lon": -122.321693,
+   "kind": "shop/cosmetics",
+   "name": "Aveda",
+   "tags": {
+    "name": "Aveda",
+    "shop": "cosmetics",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "802",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo 09:00-17:30; Tu-Sa 08:30-17:30",
+    "phone": "+1-206-302-1044",
+    "website": "https://avedaarts.edu/locations/seattle/"
+   }
+  },
+  {
+   "id": "node/5799687014",
+   "lat": 47.612826,
+   "lon": -122.335619,
+   "kind": "shop/cosmetics",
+   "name": "Aveda",
+   "tags": {
+    "name": "Aveda",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/2561809361",
+   "lat": 47.613247,
+   "lon": -122.338742,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1919",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa,Su 08:00-14:00",
+    "phone": "+1-206-448-1700",
+    "website": "https://www.avis.com/en/locations/us/wa/seattle/se2"
+   }
+  },
+  {
+   "id": "node/9224006959",
+   "lat": 47.595306,
+   "lon": -122.326168,
+   "kind": "office/company",
+   "name": "AVMS",
+   "tags": {
+    "name": "AVMS",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/2351712305",
+   "lat": 47.599748,
+   "lon": -122.333971,
+   "kind": "tourism/gallery",
+   "name": "AXIS Pioneer Square",
+   "tags": {
+    "name": "AXIS Pioneer Square",
+    "tourism": "gallery",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "308",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2159323138",
+   "lat": 47.613953,
+   "lon": -122.322289,
+   "kind": "amenity/restaurant",
+   "name": "Ayutthaya Thai Cuisine",
+   "tags": {
+    "name": "Ayutthaya Thai Cuisine",
+    "amenity": "restaurant",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "727",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Th 12:00-15:00,16:30-21:30; Fr 12:00-15:00,16:30-22:00; Sa 12:00-22:00; Su 16:30-21:00",
+    "phone": "+1-206-324-8833",
+    "website": "http://ayutthayathaiseattle.com/"
+   }
+  },
+  {
+   "id": "node/2351730638",
+   "lat": 47.597512,
+   "lon": -122.333942,
+   "kind": "shop/art",
+   "name": "Azuma Gallery",
+   "tags": {
+    "name": "Azuma Gallery",
+    "shop": "art",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "530",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Th-Sa 12:30-17:30; Tu-We \"by appointment\"",
+    "phone": "+1-206-622-5599",
+    "website": "https://www.azumagallery.com/"
+   }
+  },
+  {
+   "id": "node/2404249294",
+   "lat": 47.606553,
+   "lon": -122.339222,
+   "kind": "shop/furniture",
+   "name": "B & B Italia",
+   "tags": {
+    "name": "B & B Italia",
+    "shop": "furniture",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "1300",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-18:00",
+    "website": "https://divafurnitureseattle.com/"
+   }
+  },
+  {
+   "id": "way/228868295",
+   "lat": 47.607011,
+   "lon": -122.316503,
+   "kind": "amenity/restaurant",
+   "name": "Ba Bar",
+   "tags": {
+    "name": "Ba Bar",
+    "amenity": "restaurant",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "550",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Su-Th 09:00-02:00; Fr-Sa 09:00-04:00",
+    "website": "https://babarseattle.com/"
+   }
+  },
+  {
+   "id": "node/6737269685",
+   "lat": 47.59813,
+   "lon": -122.325965,
+   "kind": "office/company",
+   "name": "Baba Mama",
+   "tags": {
+    "name": "Baba Mama",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/2351695513",
+   "lat": 47.601003,
+   "lon": -122.333148,
+   "kind": "amenity/bar",
+   "name": "Baba Yaga",
+   "tags": {
+    "name": "Baba Yaga",
+    "amenity": "bar",
+    "addr:street": "South Washington Street",
+    "addr:housenumber": "124",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-02:00; Sa-Su 09:00-02:00",
+    "website": "https://babayagaseattle.com/"
+   }
+  },
+  {
+   "id": "node/3211770147",
+   "lat": 47.606551,
+   "lon": -122.332868,
+   "kind": "tourism/artwork",
+   "name": "Babe, The Phoenix Fairy, and The Magic Grove",
+   "tags": {
+    "name": "Babe, The Phoenix Fairy, and The Magic Grove",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2159323095",
+   "lat": 47.613949,
+   "lon": -122.322948,
+   "kind": "shop/erotic",
+   "name": "Babeland",
+   "tags": {
+    "name": "Babeland",
+    "shop": "erotic",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "707",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "phone": "+1-206-687-6966",
+    "website": "http://www.babeland.com/"
+   }
+  },
+  {
+   "id": "node/2397446914",
+   "lat": 47.611315,
+   "lon": -122.342709,
+   "kind": "shop/baby_goods",
+   "name": "Baby & Company",
+   "tags": {
+    "name": "Baby & Company",
+    "shop": "baby_goods",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "2004",
+    "addr:postcode": "98121",
+    "addr:city": "Seattle",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/4137555551",
+   "lat": 47.610051,
+   "lon": -122.341387,
+   "kind": "amenity/restaurant",
+   "name": "Bacco Cafe",
+   "tags": {
+    "name": "Bacco Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "86",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 07:00-15:00",
+    "phone": "+1-206-355-8887",
+    "website": "https://www.baccocafe.com"
+   }
+  },
+  {
+   "id": "node/2351695634",
+   "lat": 47.601856,
+   "lon": -122.335329,
+   "kind": "craft/winery",
+   "name": "Bacovino",
+   "tags": {
+    "name": "Bacovino",
+    "craft": "winery",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "600",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/6737285794",
+   "lat": 47.599361,
+   "lon": -122.32424,
+   "kind": "shop/florist",
+   "name": "Bahtoh",
+   "tags": {
+    "name": "Bahtoh",
+    "shop": "florist",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "672",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+1-206-467-4704",
+    "website": "https://www.bahtoh.com/"
+   }
+  },
+  {
+   "id": "way/25807509",
+   "lat": 47.600851,
+   "lon": -122.315469,
+   "kind": "amenity/school",
+   "name": "Bailey Gatzert Elementary School",
+   "tags": {
+    "name": "Bailey Gatzert Elementary School",
+    "amenity": "school",
+    "addr:street": "East Yesler Way",
+    "addr:housenumber": "1301",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-206-252-2810",
+    "website": "https://gatzertes.seattleschools.org/"
+   }
+  },
+  {
+   "id": "node/5911077336",
+   "lat": 47.606454,
+   "lon": -122.331268,
+   "kind": "office/company",
+   "name": "Bain & Company",
+   "tags": {
+    "name": "Bain & Company",
+    "office": "company",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "920",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-830-2700",
+    "website": "https://www.bain.com/offices/seattle/"
+   }
+  },
+  {
+   "id": "node/14345749401",
+   "lat": 47.608577,
+   "lon": -122.340838,
+   "kind": "shop/hairdresser",
+   "name": "Balcony Barber Shop",
+   "tags": {
+    "name": "Balcony Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "Pike Place",
+    "addr:housenumber": "1501",
+    "addr:postcode": "98101",
+    "opening_hours": "Mo, We-Sa 10:30-17:00; Su 11:15-17:00",
+    "website": "https://www.balconybarber.shop/"
+   }
+  },
+  {
+   "id": "node/1785487676",
+   "lat": 47.601935,
+   "lon": -122.331839,
+   "kind": "amenity/restaurant",
+   "name": "Bandol",
+   "tags": {
+    "name": "Bandol",
+    "amenity": "restaurant",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "506",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-624-0332",
+    "website": "https://www.divaespresso.com/"
+   }
+  },
+  {
+   "id": "node/8597654296",
+   "lat": 47.613794,
+   "lon": -122.321629,
+   "kind": "amenity/veterinary",
+   "name": "Banfield Pet Hospital",
+   "tags": {
+    "name": "Banfield Pet Hospital",
+    "amenity": "veterinary",
+    "addr:street": "Harvard Avenue",
+    "addr:housenumber": "1426",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 07:00-18:00; Su 09:00-17:00",
+    "phone": "+1-206-302-7729",
+    "website": "https://www.banfield.com/locations/veterinarians/wa/seattle/cap"
+   }
+  },
+  {
+   "id": "node/2404244807",
+   "lat": 47.608409,
+   "lon": -122.335351,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1309",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "website": "https://locators.bankofamerica.com/wa/seattle/financial-centers-seattle-8358.html"
+   }
+  },
+  {
+   "id": "node/3847955257",
+   "lat": 47.608401,
+   "lon": -122.33527,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4438089561",
+   "lat": 47.610553,
+   "lon": -122.336531,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "408",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+1-206-358-0529",
+    "website": "https://locators.bankofamerica.com/wa/seattle/financial-centers-seattle-11277.html"
+   }
+  },
+  {
+   "id": "node/4458635031",
+   "lat": 47.605953,
+   "lon": -122.333901,
+   "kind": "office/company",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4763099523",
+   "lat": 47.606499,
+   "lon": -122.333627,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "website": "https://locators.bankofamerica.com/wa/seattle/financial-centers-seattle-16815.html"
+   }
+  },
+  {
+   "id": "way/235385550",
+   "lat": 47.598982,
+   "lon": -122.326701,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "525",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 10:00-14:00",
+    "website": "https://locators.bankofamerica.com/wa/seattle/financial-centers-seattle-8099.html"
+   }
+  },
+  {
+   "id": "node/3664975529",
+   "lat": 47.605517,
+   "lon": -122.335162,
+   "kind": "amenity/atm",
+   "name": "Banner Bank",
+   "tags": {
+    "name": "Banner Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/3664980125",
+   "lat": 47.605563,
+   "lon": -122.335196,
+   "kind": "amenity/bank",
+   "name": "Banner Bank",
+   "tags": {
+    "name": "Banner Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2434527393",
+   "lat": 47.598237,
+   "lon": -122.323461,
+   "kind": "shop/convenience",
+   "name": "Bao An Tang",
+   "tags": {
+    "name": "Bao An Tang",
+    "shop": "convenience",
+    "addr:street": "South King Street",
+    "addr:housenumber": "705",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-18:00",
+    "phone": "+1-206-227-1619"
+   }
+  },
+  {
+   "id": "node/5256944640",
+   "lat": 47.613829,
+   "lon": -122.333596,
+   "kind": "amenity/restaurant",
+   "name": "Bao Home",
+   "tags": {
+    "name": "Bao Home",
+    "amenity": "restaurant",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "809",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-14:30,15:30-20:45",
+    "website": "https://baohome.peblla.com/"
+   }
+  },
+  {
+   "id": "node/5745627836",
+   "lat": 47.606068,
+   "lon": -122.314839,
+   "kind": "amenity/bar",
+   "name": "Bar Bayonne",
+   "tags": {
+    "name": "Bar Bayonne",
+    "amenity": "bar",
+    "addr:street": "East Jefferson Street",
+    "addr:housenumber": "1315",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 13:00-21:00",
+    "website": "https://barbayonne.com"
+   }
+  },
+  {
+   "id": "node/2351724001",
+   "lat": 47.598848,
+   "lon": -122.334414,
+   "kind": "amenity/bar",
+   "name": "Bar Sosta",
+   "tags": {
+    "name": "Bar Sosta",
+    "amenity": "bar",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "409",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Fr 16:00-22:00; Sa 16:30-22:00",
+    "phone": "+1-206-596-8940",
+    "website": "https://barsosta.com/"
+   }
+  },
+  {
+   "id": "node/6737287785",
+   "lat": 47.599405,
+   "lon": -122.325548,
+   "kind": "shop/hairdresser",
+   "name": "Barber Shop",
+   "tags": {
+    "name": "Barber Shop",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/2404231211",
+   "lat": 47.611198,
+   "lon": -122.334787,
+   "kind": "shop/books",
+   "name": "Barnes & Noble",
+   "tags": {
+    "name": "Barnes & Noble",
+    "shop": "books",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "520",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 09:00-20:00; Fr,Sa 09:00-21:00; Su 10:00-20:00",
+    "phone": "+1-206-291-9088",
+    "website": "https://stores.barnesandnoble.com/store/3592"
+   }
+  },
+  {
+   "id": "node/2351695624",
+   "lat": 47.601004,
+   "lon": -122.331813,
+   "kind": "shop/pawnbroker",
+   "name": "Barney's Jewelry & Loan",
+   "tags": {
+    "name": "Barney's Jewelry & Loan",
+    "shop": "pawnbroker",
+    "addr:street": "2nd Avenue Extension South",
+    "addr:housenumber": "401",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+1-206-623-6654",
+    "website": "https://barneysjewelryandloan.com/"
+   }
+  },
+  {
+   "id": "way/140676007",
+   "lat": 47.609589,
+   "lon": -122.326469,
+   "kind": "tourism/hotel",
+   "name": "Baroness Hotel",
+   "tags": {
+    "name": "Baroness Hotel",
+    "tourism": "hotel",
+    "addr:street": "Spring Street",
+    "addr:housenumber": "1005",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-583-6453",
+    "website": "https://www.baronesshotel.com/"
+   }
+  },
+  {
+   "id": "node/2375220578",
+   "lat": 47.60954,
+   "lon": -122.316567,
+   "kind": "amenity/cafe",
+   "name": "Batch Baking Company",
+   "tags": {
+    "name": "Batch Baking Company",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "808",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 11:00-18:00",
+    "website": "https://www.batchbakingco.com"
+   }
+  },
+  {
+   "id": "node/2397493516",
+   "lat": 47.608326,
+   "lon": -122.339778,
+   "kind": "shop/confectionery",
+   "name": "Baxter & Frost",
+   "tags": {
+    "name": "Baxter & Frost",
+    "shop": "confectionery",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1419",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo 10:00-18:00; Tu,We 11:00-18:00; Th 10:00-19:00; Fr,Su 09:00-19:00; Sa 09:00-20:00",
+    "phone": "+1-206-485-7025",
+    "website": "https://baxterandfrost.com/"
+   }
+  },
+  {
+   "id": "node/6737287588",
+   "lat": 47.599345,
+   "lon": -122.32653,
+   "kind": "shop/travel_agency",
+   "name": "Bayani Travel",
+   "tags": {
+    "name": "Bayani Travel",
+    "shop": "travel_agency",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "526",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://bayanitravel.com"
+   }
+  },
+  {
+   "id": "node/5282694393",
+   "lat": 47.601854,
+   "lon": -122.334717,
+   "kind": "amenity/restaurant",
+   "name": "Bé Mi",
+   "tags": {
+    "name": "Bé Mi",
+    "amenity": "restaurant",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "90",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Fr 11:00-15:00; Sa 12:00-16:00",
+    "phone": "+1-206-627-0065"
+   }
+  },
+  {
+   "id": "node/5589433779",
+   "lat": 47.597883,
+   "lon": -122.32395,
+   "kind": "craft/plumber",
+   "name": "Beacon Plumbing",
+   "tags": {
+    "name": "Beacon Plumbing",
+    "craft": "plumber",
+    "addr:street": "7th Avenue South",
+    "addr:housenumber": "515",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "phone": "+1-206-485-0433",
+    "website": "https://www.beaconplumbing.net/"
+   }
+  },
+  {
+   "id": "way/360439965",
+   "lat": 47.597394,
+   "lon": -122.327051,
+   "kind": "amenity/restaurant",
+   "name": "BeanFish",
+   "tags": {
+    "name": "BeanFish",
+    "amenity": "restaurant",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "517",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+1-206-790-7656",
+    "website": "https://beanfish.net/"
+   }
+  },
+  {
+   "id": "node/3211770103",
+   "lat": 47.600733,
+   "lon": -122.33325,
+   "kind": "tourism/artwork",
+   "name": "Bear (Totem)",
+   "tags": {
+    "name": "Bear (Totem)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2351730658",
+   "lat": 47.596575,
+   "lon": -122.333938,
+   "kind": "shop/clothes",
+   "name": "Beast Mode Apparel",
+   "tags": {
+    "name": "Beast Mode Apparel",
+    "shop": "clothes",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "558",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 11:00-19:00",
+    "phone": "+1-206-519-7960",
+    "website": "https://www.beastmodeonline.com/"
+   }
+  },
+  {
+   "id": "node/4147984889",
+   "lat": 47.604779,
+   "lon": -122.329881,
+   "kind": "amenity/restaurant",
+   "name": "Bebas & Amigos",
+   "tags": {
+    "name": "Bebas & Amigos",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2404244875",
+   "lat": 47.609889,
+   "lon": -122.333749,
+   "kind": "shop/clothes",
+   "name": "Beckett & Robb",
+   "tags": {
+    "name": "Beckett & Robb",
+    "shop": "clothes",
+    "addr:street": "Union Street",
+    "addr:housenumber": "519",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+1-206-331-3744",
+    "website": "https://www.beckettrobb.com"
+   }
+  },
+  {
+   "id": "node/2397485856",
+   "lat": 47.609582,
+   "lon": -122.341816,
+   "kind": "shop/cheese",
+   "name": "Beecher's Handmade Cheese",
+   "tags": {
+    "name": "Beecher's Handmade Cheese",
+    "shop": "cheese",
+    "addr:street": "Pike Place",
+    "addr:housenumber": "1600",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+1-206-956-1964",
+    "website": "https://www.beechershandmadecheese.com/cafe/pike-place-market/"
+   }
+  },
+  {
+   "id": "node/2351695471",
+   "lat": 47.601388,
+   "lon": -122.334394,
+   "kind": "shop/books",
+   "name": "Beguiled Books",
+   "tags": {
+    "name": "Beguiled Books",
+    "shop": "books",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "109",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Th 11:00-18:00; Fr-Sa 11:00-20:00; Su 11:00-16:00",
+    "website": "https://www.beguiledbooks.com"
+   }
+  },
+  {
+   "id": "node/5750021212",
+   "lat": 47.605738,
+   "lon": -122.333238,
+   "kind": "amenity/cafe",
+   "name": "Belle Epicurean",
+   "tags": {
+    "name": "Belle Epicurean",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "925",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 07:00-14:00; Fr 07:00-11:00",
+    "phone": "+1-206-262-9306",
+    "website": "https://www.belleepicurean.com/"
+   }
+  },
+  {
+   "id": "node/2327741561",
+   "lat": 47.611831,
+   "lon": -122.340284,
+   "kind": "shop/storage_rental",
+   "name": "Belltown Self Storage",
+   "tags": {
+    "name": "Belltown Self Storage",
+    "shop": "storage_rental",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "1915",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 09:00-17:00",
+    "phone": "+1-206-973-3680",
+    "website": "https://www.storagecourt.com/facility/seattle/belltown-self-storage"
+   }
+  },
+  {
+   "id": "node/10673972905",
+   "lat": 47.597403,
+   "lon": -122.326208,
+   "kind": "amenity/restaurant",
+   "name": "Bellwether BBQ & Grill",
+   "tags": {
+    "name": "Bellwether BBQ & Grill",
+    "amenity": "restaurant",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "609",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 17:00-22:30; Fr 17:00-23:30; Sa 12:00-23:30",
+    "phone": "+1-206-223-8528",
+    "website": "https://bellwetherbbq.com"
+   }
+  },
+  {
+   "id": "node/2404231096",
+   "lat": 47.611595,
+   "lon": -122.336179,
+   "kind": "shop/jewelry",
+   "name": "Ben Bridge",
+   "tags": {
+    "name": "Ben Bridge",
+    "shop": "jewelry",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1530",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 10:00-17:30; Su 11:00-17:00",
+    "phone": "+1-206-628-6800",
+    "website": "https://www.benbridge.com"
+   }
+  },
+  {
+   "id": "node/11954409401",
+   "lat": 47.611668,
+   "lon": -122.336278,
+   "kind": "amenity/clock",
+   "name": "Ben Bridge Street Clock",
+   "tags": {
+    "name": "Ben Bridge Street Clock",
+    "amenity": "clock"
+   }
+  },
+  {
+   "id": "node/6334106186",
+   "lat": 47.609327,
+   "lon": -122.339171,
+   "kind": "amenity/restaurant",
+   "name": "Ben Paris",
+   "tags": {
+    "name": "Ben Paris",
+    "amenity": "restaurant",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "130",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 07:00-21:00; Fr,Sa 07:00-22:00",
+    "phone": "+1-206-513-7303",
+    "website": "https://benparis.com"
+   }
+  },
+  {
+   "id": "way/69273374",
+   "lat": 47.608117,
+   "lon": -122.337011,
+   "kind": "amenity/theatre",
+   "name": "Benaroya Hall",
+   "tags": {
+    "name": "Benaroya Hall",
+    "amenity": "theatre",
+    "addr:street": "University Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-215-4800",
+    "website": "https://www.seattlesymphony.org/benaroyahall"
+   }
+  },
+  {
+   "id": "node/4639109934",
+   "lat": 47.608139,
+   "lon": -122.337645,
+   "kind": "amenity/parking_entrance",
+   "name": "Benaroya Hall Garage",
+   "tags": {
+    "name": "Benaroya Hall Garage",
+    "amenity": "parking_entrance",
+    "addr:street": "University Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-215-4700",
+    "website": "https://benaroyahall.org/benaroyahall/plan-visit/parking"
+   }
+  },
+  {
+   "id": "node/4812055297",
+   "lat": 47.608427,
+   "lon": -122.336966,
+   "kind": "shop/ticket",
+   "name": "Benaroya Hall Ticket Office",
+   "tags": {
+    "name": "Benaroya Hall Ticket Office",
+    "shop": "ticket",
+    "addr:street": "University Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 13:00-18:00",
+    "phone": "+1-206-215-4800",
+    "website": "https://www.seattlesymphony.org/concerttickets/ticket_office"
+   }
+  },
+  {
+   "id": "way/140676018",
+   "lat": 47.610003,
+   "lon": -122.329267,
+   "kind": "office/research",
+   "name": "Benaroya Research Institute",
+   "tags": {
+    "name": "Benaroya Research Institute",
+    "office": "research",
+    "addr:street": "9th Avenue",
+    "addr:housenumber": "1201",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-206-342-6500",
+    "website": "http://www.benaroyaresearch.org/"
+   }
+  },
+  {
+   "id": "node/3006173065",
+   "lat": 47.602746,
+   "lon": -122.334124,
+   "kind": "tourism/attraction",
+   "name": "Beneath the Streets",
+   "tags": {
+    "name": "Beneath the Streets",
+    "tourism": "attraction",
+    "addr:street": "Cherry Street",
+    "addr:housenumber": "102",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.beneath-the-streets.com/"
+   }
+  },
+  {
+   "id": "node/2159322779",
+   "lat": 47.613751,
+   "lon": -122.327845,
+   "kind": "shop/hairdresser",
+   "name": "Benedetto",
+   "tags": {
+    "name": "Benedetto",
+    "shop": "hairdresser",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "1125",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+1-206-340-9527",
+    "website": "https://benedettosalon.com/"
+   }
+  },
+  {
+   "id": "node/11810500321",
+   "lat": 47.614199,
+   "lon": -122.334851,
+   "kind": "amenity/fast_food",
+   "name": "Bentoful",
+   "tags": {
+    "name": "Bentoful",
+    "amenity": "fast_food",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "720",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:30-14:00",
+    "phone": "+1-206-624-6251"
+   }
+  },
+  {
+   "id": "node/3034330890",
+   "lat": 47.602335,
+   "lon": -122.333779,
+   "kind": "office/lawyer",
+   "name": "Bergman Draper Ladenburg Hart, PLLC",
+   "tags": {
+    "name": "Bergman Draper Ladenburg Hart, PLLC",
+    "office": "lawyer",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "614",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-957-9510",
+    "website": "https://www.bergmanlegal.com/"
+   }
+  },
+  {
+   "id": "node/3996640118",
+   "lat": 47.607253,
+   "lon": -122.33453,
+   "kind": "amenity/restaurant",
+   "name": "Bernard's on Seneca",
+   "tags": {
+    "name": "Bernard's on Seneca",
+    "amenity": "restaurant",
+    "website": "http://www.bernardsonseneca.com"
+   }
+  },
+  {
+   "id": "node/2351726151",
+   "lat": 47.5991,
+   "lon": -122.333328,
+   "kind": "amenity/bar",
+   "name": "Best Day Brewing",
+   "tags": {
+    "name": "Best Day Brewing",
+    "amenity": "bar",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "119",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/1836745861",
+   "lat": 47.601616,
+   "lon": -122.335257,
+   "kind": "tourism/hotel",
+   "name": "Best Western Pioneer Square Hotel",
+   "tags": {
+    "name": "Best Western Pioneer Square Hotel",
+    "tourism": "hotel",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "77",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-340-1234",
+    "website": "https://www.bestwestern.com/en_US/book/seattle/hotel-rooms/best-western-plus-pioneer-square-hotel-downtown/propertyCode.48128.html"
+   }
+  },
+  {
+   "id": "node/3211778889",
+   "lat": 47.607349,
+   "lon": -122.342238,
+   "kind": "tourism/artwork",
+   "name": "Beyond The Reef",
+   "tags": {
+    "name": "Beyond The Reef",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2351712134",
+   "lat": 47.599302,
+   "lon": -122.33066,
+   "kind": "shop/clothes",
+   "name": "Beyond Threads",
+   "tags": {
+    "name": "Beyond Threads",
+    "shop": "clothes",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "214",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Tu,Th 12:00-17:00",
+    "website": "https://beyondthreads.com/"
+   }
+  },
+  {
+   "id": "node/4137555552",
+   "lat": 47.609892,
+   "lon": -122.341217,
+   "kind": "shop/clothes",
+   "name": "Beyond Threads",
+   "tags": {
+    "name": "Beyond Threads",
+    "shop": "clothes",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1603",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Su 11:00-16:00",
+    "phone": "+1-206-250-5557",
+    "website": "https://beyondthreads.com"
+   }
+  },
+  {
+   "id": "node/2159323043",
+   "lat": 47.613977,
+   "lon": -122.324302,
+   "kind": "amenity/restaurant",
+   "name": "Biang Biang Noodles",
+   "tags": {
+    "name": "Biang Biang Noodles",
+    "amenity": "restaurant",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "601",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 11:30-21:00; Fr,Sa 11:30-21:30",
+    "phone": "+1-206-809-8999",
+    "website": "https://biangbiangnoodles.com"
+   }
+  },
+  {
+   "id": "node/14133569799",
+   "lat": 47.613501,
+   "lon": -122.335717,
+   "kind": "shop/outdoor",
+   "name": "Birds Connect",
+   "tags": {
+    "name": "Birds Connect",
+    "shop": "outdoor",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "616",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Sa 10:00-17:00",
+    "phone": "+12065238243",
+    "website": "https://birdsconnectsea.org"
+   }
+  },
+  {
+   "id": "node/6498483085",
+   "lat": 47.601469,
+   "lon": -122.334371,
+   "kind": "amenity/restaurant",
+   "name": "Biryani and Curry King",
+   "tags": {
+    "name": "Biryani and Curry King",
+    "amenity": "restaurant",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "105",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,We-Su 11:00-22:00",
+    "website": "https://www.biryanicurryking.com/"
+   }
+  },
+  {
+   "id": "node/2397461011",
+   "lat": 47.610399,
+   "lon": -122.341792,
+   "kind": "amenity/fast_food",
+   "name": "Biscuit Bitch",
+   "tags": {
+    "name": "Biscuit Bitch",
+    "amenity": "fast_food",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1909",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 07:30-13:00",
+    "phone": "+1-206-441-7999",
+    "website": "https://biscuitbitch.com/"
+   }
+  },
+  {
+   "id": "node/4349277133",
+   "lat": 47.612377,
+   "lon": -122.319721,
+   "kind": "amenity/bar",
+   "name": "Bitter/Raw",
+   "tags": {
+    "name": "Bitter/Raw",
+    "amenity": "bar",
+    "addr:street": "East Seneca Street",
+    "addr:housenumber": "952",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "17:00-23:00",
+    "phone": "+1-206-323-5275"
+   }
+  },
+  {
+   "id": "node/12121436845",
+   "lat": 47.613922,
+   "lon": -122.325943,
+   "kind": "amenity/arts_centre",
+   "name": "Black Arts Love",
+   "tags": {
+    "name": "Black Arts Love",
+    "amenity": "arts_centre",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "417"
+   }
+  },
+  {
+   "id": "node/11817550735",
+   "lat": 47.611002,
+   "lon": -122.321736,
+   "kind": "amenity/social_facility",
+   "name": "Blake House",
+   "tags": {
+    "name": "Blake House",
+    "amenity": "social_facility",
+    "addr:street": "Boylston Avenue",
+    "addr:housenumber": "1014",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-210-0575",
+    "website": "https://plymouthhousing.org/what-we-do/our-buildings/"
+   }
+  },
+  {
+   "id": "node/2351724004",
+   "lat": 47.598673,
+   "lon": -122.334423,
+   "kind": "amenity/events_venue",
+   "name": "Bledsoe Family Winery",
+   "tags": {
+    "name": "Bledsoe Family Winery",
+    "amenity": "events_venue",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "415",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-509-792-3510"
+   }
+  },
+  {
+   "id": "node/4622544390",
+   "lat": 47.607462,
+   "lon": -122.329325,
+   "kind": "shop/optician",
+   "name": "Blink Optical at the Polyclinic",
+   "tags": {
+    "name": "Blink Optical at the Polyclinic",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "way/236757204",
+   "lat": 47.608438,
+   "lon": -122.326556,
+   "kind": "healthcare/blood_donation",
+   "name": "Bloodworks Northwest",
+   "tags": {
+    "name": "Bloodworks Northwest",
+    "healthcare": "blood_donation",
+    "addr:street": "Terry Avenue",
+    "addr:housenumber": "921",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,Fr 07:00-15:00; Tu 11:00-19:00; We,Th 10:00-18:00; Sa 08:00-16:00; Su 09:00-17:00",
+    "phone": "+1-206-292-6500",
+    "website": "https://www.bloodworksnw.org/donate/locations/central-seattle"
+   }
+  },
+  {
+   "id": "node/2158768868",
+   "lat": 47.615053,
+   "lon": -122.326581,
+   "kind": "shop/furniture",
+   "name": "Blu Dot",
+   "tags": {
+    "name": "Blu Dot",
+    "shop": "furniture",
+    "addr:street": "East Pine Street",
+    "addr:housenumber": "401",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+    "phone": "+1-206-858-9309",
+    "website": "https://www.bludot.com/blu-dot-seattle"
+   }
+  },
+  {
+   "id": "node/3211770121",
+   "lat": 47.603726,
+   "lon": -122.330015,
+   "kind": "tourism/artwork",
+   "name": "Blue Glass Passage",
+   "tags": {
+    "name": "Blue Glass Passage",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2404244873",
+   "lat": 47.609842,
+   "lon": -122.333862,
+   "kind": "amenity/fast_food",
+   "name": "Blue Water Taco Grill",
+   "tags": {
+    "name": "Blue Water Taco Grill",
+    "amenity": "fast_food",
+    "addr:street": "Union Street",
+    "addr:housenumber": "515",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00",
+    "phone": "+1-206-588-4755",
+    "website": "https://www.bluewatertacogrill.com/"
+   }
+  },
+  {
+   "id": "node/3664980030",
+   "lat": 47.605446,
+   "lon": -122.335086,
+   "kind": "amenity/fast_food",
+   "name": "Blue Water Taco Grill",
+   "tags": {
+    "name": "Blue Water Taco Grill",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 07:00-15:30",
+    "phone": "+1-206-838-8999",
+    "website": "https://bluewatertacogrill.com/"
+   }
+  },
+  {
+   "id": "node/4027142315",
+   "lat": 47.609667,
+   "lon": -122.332515,
+   "kind": "amenity/fast_food",
+   "name": "Blue Water Taco Grill",
+   "tags": {
+    "name": "Blue Water Taco Grill",
+    "amenity": "fast_food",
+    "addr:street": "University Street",
+    "addr:housenumber": "600",
+    "opening_hours": "Mo-Fr 07:00-15:30",
+    "phone": "+1-206-223-1777",
+    "website": "https://www.bluewatertacogrill.com/"
+   }
+  },
+  {
+   "id": "node/4360887361",
+   "lat": 47.609747,
+   "lon": -122.323339,
+   "kind": "amenity/restaurant",
+   "name": "Blue Water Taco Grill",
+   "tags": {
+    "name": "Blue Water Taco Grill",
+    "amenity": "restaurant",
+    "addr:street": "Madison Street",
+    "addr:housenumber": "1213",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+1-206-838-7398",
+    "website": "https://www.bluewatertacogrill.com/"
+   }
+  },
+  {
+   "id": "node/3629590204",
+   "lat": 47.606215,
+   "lon": -122.336379,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/6065233487",
+   "lat": 47.609823,
+   "lon": -122.341249,
+   "kind": "shop/interior_decoration",
+   "name": "Bobbie Medlin",
+   "tags": {
+    "name": "Bobbie Medlin",
+    "shop": "interior_decoration",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1603",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Sa 11:00-17:00",
+    "phone": "+1-206-728-6564",
+    "website": "https://bobbiemedlin.com/"
+   }
+  },
+  {
+   "id": "node/5269076784",
+   "lat": 47.611461,
+   "lon": -122.335154,
+   "kind": "shop/hairdresser",
+   "name": "Bocz Salon",
+   "tags": {
+    "name": "Bocz Salon",
+    "shop": "hairdresser",
+    "addr:street": "6th Avenue",
+    "addr:housenumber": "1511",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu,Fr 09:00-18:00; We 09:00-20:00; Th 09:00-19:00; Sa 08:00-18:00",
+    "website": "https://www.boczsalon.com/"
+   }
+  },
+  {
+   "id": "node/2351695731",
+   "lat": 47.601612,
+   "lon": -122.334764,
+   "kind": "leisure/fitness_centre",
+   "name": "Bodytonic Pilates",
+   "tags": {
+    "name": "Bodytonic Pilates",
+    "leisure": "fitness_centre",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "89",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "https://www.bodytonicpilates.com/"
+   }
+  },
+  {
+   "id": "way/360439953",
+   "lat": 47.596793,
+   "lon": -122.327452,
+   "kind": "amenity/restaurant",
+   "name": "Boiling Point",
+   "tags": {
+    "name": "Boiling Point",
+    "amenity": "restaurant",
+    "addr:street": "5th Avenue South",
+    "addr:housenumber": "610",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Su-Th 11:00-21:30; Fr-Sa 11:00-22:00",
+    "phone": "+1-206-737-8506",
+    "website": "https://www.bpgroupusa.com/"
+   }
+  },
+  {
+   "id": "node/2351695477",
+   "lat": 47.600999,
+   "lon": -122.333789,
+   "kind": "shop/clothes",
+   "name": "Bon Voyage Vintage Mall",
+   "tags": {
+    "name": "Bon Voyage Vintage Mall",
+    "shop": "clothes",
+    "addr:street": "South Washington Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 12:00-18:00",
+    "website": "https://bonvoyagevintage.com"
+   }
+  },
+  {
+   "id": "node/6736161585",
+   "lat": 47.599925,
+   "lon": -122.326103,
+   "kind": "shop/gift",
+   "name": "Bonfire",
+   "tags": {
+    "name": "Bonfire",
+    "shop": "gift",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "605",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-790-1073"
+   }
+  },
+  {
+   "id": "node/3986999060",
+   "lat": 47.607543,
+   "lon": -122.316576,
+   "kind": "amenity/cafe",
+   "name": "Boon Boona Coffee",
+   "tags": {
+    "name": "Boon Boona Coffee",
+    "amenity": "cafe",
+    "addr:street": "East Cherry Street",
+    "addr:housenumber": "1223",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "phone": "+1-206-328-5829",
+    "website": "https://www.boonboonacoffee.com/"
+   }
+  },
+  {
+   "id": "way/1256939013",
+   "lat": 47.608835,
+   "lon": -122.342651,
+   "kind": "amenity/cafe",
+   "name": "Boon Boona Coffee",
+   "tags": {
+    "name": "Boon Boona Coffee",
+    "amenity": "cafe",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "1515",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+1-206-665-2366",
+    "website": "https://www.boonboonacoffee.com/pages/overlook-walk"
+   }
+  },
+  {
+   "id": "way/50536572",
+   "lat": 47.605078,
+   "lon": -122.321035,
+   "kind": "leisure/park",
+   "name": "Boren Place",
+   "tags": {
+    "name": "Boren Place",
+    "leisure": "park",
+    "addr:street": "Broadway",
+    "addr:housenumber": "321",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 04:00-23:30",
+    "phone": "+1-206-684-4075",
+    "website": "https://seattle.gov/parks/park_detail.asp?id=348"
+   }
+  },
+  {
+   "id": "node/6177018720",
+   "lat": 47.607137,
+   "lon": -122.336055,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "1201",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-206-538-5000",
+    "website": "https://www.bcg.com/offices/seattle"
+   }
+  },
+  {
+   "id": "node/2351695699",
+   "lat": 47.601615,
+   "lon": -122.335352,
+   "kind": "shop/deli",
+   "name": "Bottega Gabriele",
+   "tags": {
+    "name": "Bottega Gabriele",
+    "shop": "deli",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "75",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-16:00",
+    "website": "https://bottega-gabriele.com/"
+   }
+  },
+  {
+   "id": "node/2397493543",
+   "lat": 47.608451,
+   "lon": -122.33989,
+   "kind": "amenity/restaurant",
+   "name": "Bottega Italiana",
+   "tags": {
+    "name": "Bottega Italiana",
+    "amenity": "restaurant",
+    "addr:street": "1st Avenue",
+    "addr:housenumber": "1425",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 11:00-21:00; Fr,Sa 11:00-22:00",
+    "phone": "+1-206-223-6155",
+    "website": "https://www.pikeplacemarket.org/vendor/bottega-italiana/"
+   }
+  },
+  {
+   "id": "node/2158768505",
+   "lat": 47.614388,
+   "lon": -122.324785,
+   "kind": "shop/beauty",
+   "name": "Bowie Salon & Spa",
+   "tags": {
+    "name": "Bowie Salon & Spa",
+    "shop": "beauty",
+    "addr:street": "Belmont Avenue",
+    "addr:housenumber": "1507",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Fr 10:00-19:00; Sa 10:00-18:00",
+    "phone": "+1-206-568-3300",
+    "website": "https://shopbowiesalonandspa.com/"
+   }
+  },
+  {
+   "id": "node/2562166768",
+   "lat": 47.613427,
+   "lon": -122.33176,
+   "kind": "shop/ticket",
+   "name": "Box Office",
+   "tags": {
+    "name": "Box Office",
+    "shop": "ticket",
+    "addr:street": "9th Avenue",
+    "addr:housenumber": "1600",
+    "addr:postcode": "98119",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 10:00-18:00; PH off",
+    "website": "https://www.stgpresents.org/"
+   }
+  },
+  {
+   "id": "way/234053991",
+   "lat": 47.609841,
+   "lon": -122.321065,
+   "kind": "leisure/park",
+   "name": "Boylston Place",
+   "tags": {
+    "name": "Boylston Place",
+    "leisure": "park",
+    "website": "https://www.seattle.gov/parks/allparks/boylston-place"
+   }
+  },
+  {
+   "id": "node/2485617534",
+   "lat": 47.601223,
+   "lon": -122.330404,
+   "kind": "amenity/parking_entrance",
+   "name": "BPC-Frye Garage",
+   "tags": {
+    "name": "BPC-Frye Garage",
+    "amenity": "parking_entrance",
+    "addr:street": "3rd Avenue South",
+    "addr:housenumber": "117",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "website": "https://bpcparking.com/public-parking"
+   }
+  },
+  {
+   "id": "node/4789471178",
+   "lat": 47.608756,
+   "lon": -122.335923,
+   "kind": "office/lawyer",
+   "name": "Bradley Johnson Attorneys",
+   "tags": {
+    "name": "Bradley Johnson Attorneys",
+    "office": "lawyer",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1325",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:30-17:30",
+    "phone": "+1-206-223-1601",
+    "website": "https://www.bjattorneys.com/"
+   }
+  },
+  {
+   "id": "node/3211770145",
+   "lat": 47.606729,
+   "lon": -122.333044,
+   "kind": "tourism/artwork",
+   "name": "Braincast",
+   "tags": {
+    "name": "Braincast",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3211770156",
+   "lat": 47.607333,
+   "lon": -122.342136,
+   "kind": "tourism/artwork",
+   "name": "Breaching Orca",
+   "tags": {
+    "name": "Breaching Orca",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2361017599",
+   "lat": 47.599929,
+   "lon": -122.334392,
+   "kind": "amenity/social_facility",
+   "name": "Bread of Life Mission",
+   "tags": {
+    "name": "Bread of Life Mission",
+    "amenity": "social_facility",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "97",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-682-3579",
+    "website": "https://breadoflifemission.org/"
+   }
+  },
+  {
+   "id": "node/10738843136",
+   "lat": 47.604674,
+   "lon": -122.330851,
+   "kind": "office/lawyer",
+   "name": "Brett McCandlis Brown & Conner PLLC",
+   "tags": {
+    "name": "Brett McCandlis Brown & Conner PLLC",
+    "office": "lawyer",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "701",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo- Fr 08:30 - 17:00",
+    "phone": "+1-206-627-4376",
+    "website": "https://washingtoninjury.com/seattle-personal-injury-lawyer/"
+   }
+  },
+  {
+   "id": "node/2434520627",
+   "lat": 47.599928,
+   "lon": -122.326703,
+   "kind": "shop/gift",
+   "name": "Brian Ohno Gallery",
+   "tags": {
+    "name": "Brian Ohno Gallery",
+    "shop": "gift",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "521",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Sa 12:00-17:00",
+    "website": "https://www.bryanohnogallery.com/"
+   }
+  },
+  {
+   "id": "node/2404244792",
+   "lat": 47.607946,
+   "lon": -122.334339,
+   "kind": "shop/shoes",
+   "name": "Brick + Mortar",
+   "tags": {
+    "name": "Brick + Mortar",
+    "shop": "shoes",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1210",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 10:00-17:00; Su off",
+    "phone": "+1-206-588-2770",
+    "website": "https://www.brickmortarseattle.com/"
+   }
+  },
+  {
+   "id": "node/2159322967",
+   "lat": 47.611933,
+   "lon": -122.321793,
+   "kind": "amenity/kindergarten",
+   "name": "Bright Horizons",
+   "tags": {
+    "name": "Bright Horizons",
+    "amenity": "kindergarten",
+    "addr:street": "Spring Street",
+    "addr:housenumber": "1414",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/6736050187",
+   "lat": 47.601243,
+   "lon": -122.326566,
+   "kind": "amenity/kindergarten",
+   "name": "Bright Horizons",
+   "tags": {
+    "name": "Bright Horizons",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/117996760",
+   "lat": 47.609927,
+   "lon": -122.320334,
+   "kind": "amenity/parking",
+   "name": "Broadway Garage",
+   "tags": {
+    "name": "Broadway Garage",
+    "amenity": "parking",
+    "addr:street": "Broadway",
+    "addr:housenumber": "824",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2159323017",
+   "lat": 47.613911,
+   "lon": -122.327428,
+   "kind": "shop/optician",
+   "name": "Broadway Vision Source",
+   "tags": {
+    "name": "Broadway Vision Source",
+    "shop": "optician",
+    "addr:street": "East Pike Street",
+    "addr:housenumber": "301",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,Th,Fr 09:30-17:30; Tu,We 08:30-19:00",
+    "phone": "+1-206-464-0472",
+    "website": "https://www.broadwayvision.com/"
+   }
+  },
+  {
+   "id": "node/2397460936",
+   "lat": 47.608829,
+   "lon": -122.341386,
+   "kind": "tourism/gallery",
+   "name": "Brooke Westlund Studio and Gallery",
+   "tags": {
+    "name": "Brooke Westlund Studio and Gallery",
+    "tourism": "gallery",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "1514",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 11:00-16:00",
+    "phone": "+1-425-681-6037",
+    "website": "https://www.brookewestlund.com/"
+   }
+  },
+  {
+   "id": "node/2351695722",
+   "lat": 47.602812,
+   "lon": -122.335562,
+   "kind": "office/architect",
+   "name": "Brunner Architects",
+   "tags": {
+    "name": "Brunner Architects",
+    "office": "architect",
+    "addr:street": "Columbia Street",
+    "addr:housenumber": "85",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-371-8216"
+   }
+  },
+  {
+   "id": "node/2158768856",
+   "lat": 47.615096,
+   "lon": -122.327554,
+   "kind": "shop/clothes",
+   "name": "Buck Mason",
+   "tags": {
+    "name": "Buck Mason",
+    "shop": "clothes",
+    "addr:street": "East Pine Street",
+    "addr:housenumber": "313",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
+    "phone": "+1-206-682-1224",
+    "website": "https://www.buckmason.com/pages/buck-mason-seattle-capitol-hill"
+   }
+  },
+  {
+   "id": "node/4661319052",
+   "lat": 47.603136,
+   "lon": -122.333565,
+   "kind": "office/lawyer",
+   "name": "Budge & Heipt PLLC",
+   "tags": {
+    "name": "Budge & Heipt PLLC",
+    "office": "lawyer",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "705",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-624-3060",
+    "website": "https://budgeandheipt.com/"
+   }
+  },
+  {
+   "id": "node/11941144588",
+   "lat": 47.613236,
+   "lon": -122.338722,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental",
+    "addr:street": "5th Avenue",
+    "addr:housenumber": "1919",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-We,Sa 08:00-16:00; Th,Fr 08:00-17:00; Su 08:00-14:00",
+    "phone": "+1-206-448-1700",
+    "website": "https://www.budget.com/en/locations/us/wa/seattle/s5v"
+   }
+  },
+  {
+   "id": "node/4147984990",
+   "lat": 47.604749,
+   "lon": -122.331975,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/2327794611",
+   "lat": 47.613577,
+   "lon": -122.33668,
+   "kind": "shop/clothes",
+   "name": "Buki Pop-Up Shop",
+   "tags": {
+    "name": "Buki Pop-Up Shop",
+    "shop": "clothes",
+    "addr:street": "6th Avenue",
+    "addr:housenumber": "1826",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2434527283",
+   "lat": 47.597853,
+   "lon": -122.323582,
+   "kind": "amenity/restaurant",
+   "name": "Bun",
+   "tags": {
+    "name": "Bun",
+    "amenity": "restaurant",
+    "addr:street": "7th Avenue South",
+    "addr:housenumber": "516",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2744017383",
+   "lat": 47.604852,
+   "lon": -122.339884,
+   "kind": "shop/gift",
+   "name": "Burgundy Viscosi Gallery",
+   "tags": {
+    "name": "Burgundy Viscosi Gallery",
+    "shop": "gift",
+    "addr:street": "Alaskan Way",
+    "addr:housenumber": "1101",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,We,Th 12:00-17:00; Fr-Su 11:00-19:00",
+    "website": "https://www.burgandyviscosi.com/"
+   }
+  },
+  {
+   "id": "node/13874560124",
+   "lat": 47.598496,
+   "lon": -122.322672,
+   "kind": "amenity/karaoke_box",
+   "name": "Bush Garden",
+   "tags": {
+    "name": "Bush Garden",
+    "amenity": "karaoke_box",
+    "addr:street": "South King Street",
+    "addr:housenumber": "714",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo,We-Su 15:00-01:30",
+    "phone": "+1-206-682-6830",
+    "website": "https://www.bushgardenseattle.com/"
+   }
+  },
+  {
+   "id": "way/140345962",
+   "lat": 47.602373,
+   "lon": -122.333052,
+   "kind": "amenity/parking",
+   "name": "Butler Block",
+   "tags": {
+    "name": "Butler Block",
+    "amenity": "parking",
+    "addr:street": "James Street",
+    "addr:housenumber": "114",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "24/7",
+    "website": "https://diamond.permitpoint.com/Location/Detail/7fb62bd6-1c9a-4589-aa87-8cfa79b4ff8f"
+   }
+  },
+  {
+   "id": "node/2375220484",
+   "lat": 47.608942,
+   "lon": -122.316552,
+   "kind": "amenity/cafe",
+   "name": "Byrek + Baguette",
+   "tags": {
+    "name": "Byrek + Baguette",
+    "amenity": "cafe",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "732",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "08:00-22:00",
+    "phone": "+1-206-538-0758",
+    "website": "http://www.byrekandbaguette.com"
+   }
+  },
+  {
+   "id": "way/236757190",
+   "lat": 47.608605,
+   "lon": -122.325268,
+   "kind": "office/physician",
+   "name": "Cabrini Medical Tower",
+   "tags": {
+    "name": "Cabrini Medical Tower",
+    "office": "physician",
+    "addr:street": "Boren Avenue",
+    "addr:housenumber": "901",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "way/663022258",
+   "lat": 47.608996,
+   "lon": -122.325306,
+   "kind": "amenity/social_facility",
+   "name": "Cabrini Senior Housing",
+   "tags": {
+    "name": "Cabrini Senior Housing",
+    "amenity": "social_facility",
+    "addr:street": "Boren Avenue",
+    "addr:housenumber": "909",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-254-0888",
+    "website": "https://www.mothercabrini.org/what-we-do/eldercare/cabrini-senior-housing-seattle-washington/"
+   }
+  },
+  {
+   "id": "node/6399553587",
+   "lat": 47.601937,
+   "lon": -122.321159,
+   "kind": "amenity/cafe",
+   "name": "Café Calaveras",
+   "tags": {
+    "name": "Café Calaveras",
+    "amenity": "cafe",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "860",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 07:00-15:00",
+    "website": "https://www.cafecalaveras.com/"
+   }
+  },
+  {
+   "id": "node/2397485860",
+   "lat": 47.609712,
+   "lon": -122.341529,
+   "kind": "amenity/restaurant",
+   "name": "Café Campagne",
+   "tags": {
+    "name": "Café Campagne",
+    "amenity": "restaurant",
+    "addr:street": "Post Alley",
+    "addr:housenumber": "1600",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 08:00-21:00; Su 08:00-20:00",
+    "phone": "+1-206-728-2233",
+    "website": "https://cafecampagne.com/"
+   }
+  },
+  {
+   "id": "node/5873713131",
+   "lat": 47.607254,
+   "lon": -122.324449,
+   "kind": "amenity/cafe",
+   "name": "Café Frieda",
+   "tags": {
+    "name": "Café Frieda",
+    "amenity": "cafe",
+    "addr:street": "Terry Avenue",
+    "addr:housenumber": "704",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We,Fr-Su 11:00-16:00; Th 11:00-19:30",
+    "phone": "+1-206-432-8210",
+    "website": "https://fryemuseum.org/maripili-cafe-frieda"
+   }
+  },
+  {
+   "id": "node/2351695734",
+   "lat": 47.601616,
+   "lon": -122.334668,
+   "kind": "amenity/cafe",
+   "name": "Café Paloma",
+   "tags": {
+    "name": "Café Paloma",
+    "amenity": "cafe",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "93",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-We 10:30-17:00; Th,Fr 10:30-20:00; Sa 17:00-20:00",
+    "phone": "+1-206-405-1920",
+    "website": "https://cafepaloma.com/"
+   }
+  },
+  {
+   "id": "node/13641561802",
+   "lat": 47.598229,
+   "lon": -122.330076,
+   "kind": "amenity/cafe",
+   "name": "Café Three03",
+   "tags": {
+    "name": "Café Three03",
+    "amenity": "cafe",
+    "addr:street": "South Jackson Street",
+    "addr:housenumber": "303",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa-Su 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/10982888190",
+   "lat": 47.610309,
+   "lon": -122.337985,
+   "kind": "amenity/fast_food",
+   "name": "Cafe Zum Zum",
+   "tags": {
+    "name": "Cafe Zum Zum",
+    "amenity": "fast_food",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1501",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 11:00-15:00",
+    "phone": "+1-206-622-7391"
+   }
+  },
+  {
+   "id": "node/2404316401",
+   "lat": 47.604516,
+   "lon": -122.332741,
+   "kind": "amenity/cafe",
+   "name": "Caffe D'arte",
+   "tags": {
+    "name": "Caffe D'arte",
+    "amenity": "cafe",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "808",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "http://www.caffedarte.com/"
+   }
+  },
+  {
+   "id": "node/4956142069",
+   "lat": 47.601621,
+   "lon": -122.33441,
+   "kind": "amenity/cafe",
+   "name": "Caffé D'Arte",
+   "tags": {
+    "name": "Caffé D'Arte",
+    "amenity": "cafe",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "99",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa,Su 08:00-17:00",
+    "phone": "+1-206-432-9068",
+    "website": "https://www.caffedarte.com/"
+   }
+  },
+  {
+   "id": "node/2562166766",
+   "lat": 47.613044,
+   "lon": -122.332719,
+   "kind": "amenity/cafe",
+   "name": "Caffe Ladro",
+   "tags": {
+    "name": "Caffe Ladro",
+    "amenity": "cafe",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "801",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Su 07:00-13:00",
+    "phone": "+1-206-405-1950",
+    "website": "https://caffeladro.com/"
+   }
+  },
+  {
+   "id": "node/5805097250",
+   "lat": 47.607779,
+   "lon": -122.33475,
+   "kind": "amenity/cafe",
+   "name": "Caffe Migliore",
+   "tags": {
+    "name": "Caffe Migliore",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:00-17:00; Sa,Su off",
+    "website": "http://caffemigliore.com"
+   }
+  },
+  {
+   "id": "way/397023123",
+   "lat": 47.608831,
+   "lon": -122.335772,
+   "kind": "amenity/cafe",
+   "name": "Caffe Migliore",
+   "tags": {
+    "name": "Caffe Migliore",
+    "amenity": "cafe",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "1325",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-16:00",
+    "website": "http://caffemigliore.com"
+   }
+  },
+  {
+   "id": "node/2351712444",
+   "lat": 47.599386,
+   "lon": -122.332689,
+   "kind": "amenity/cafe",
+   "name": "Caffè Umbria",
+   "tags": {
+    "name": "Caffè Umbria",
+    "amenity": "cafe",
+    "addr:street": "Occidental Avenue South",
+    "addr:housenumber": "320",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa 07:00-16:00; Su 08:00-16:00",
+    "phone": "+1-206-624-5847",
+    "website": "https://caffeumbria.com/pages/our-cafes"
+   }
+  },
+  {
+   "id": "node/2351700807",
+   "lat": 47.601841,
+   "lon": -122.331848,
+   "kind": "amenity/cafe",
+   "name": "Caffe Vita",
+   "tags": {
+    "name": "Caffe Vita",
+    "amenity": "cafe",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "506",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa-Su 08:00-15:00",
+    "website": "https://www.smithtower.com/caffe-vita/"
+   }
+  },
+  {
+   "id": "node/2561809363",
+   "lat": 47.613584,
+   "lon": -122.335528,
+   "kind": "amenity/cafe",
+   "name": "CaffeUmbria",
+   "tags": {
+    "name": "CaffeUmbria",
+    "amenity": "cafe",
+    "addr:street": "Olive Way",
+    "addr:housenumber": "622",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa 07:00-13:30; Su 07:00-12:00",
+    "phone": "+1-206-264-7611",
+    "website": "http://www.caffeumbria.com/"
+   }
+  },
+  {
+   "id": "node/6737269592",
+   "lat": 47.597309,
+   "lon": -122.324696,
+   "kind": "office/company",
+   "name": "CAGJ CISPES WFTC",
+   "tags": {
+    "name": "CAGJ CISPES WFTC",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/2434527326",
+   "lat": 47.597633,
+   "lon": -122.325432,
+   "kind": "shop/bakery",
+   "name": "Cake House",
+   "tags": {
+    "name": "Cake House",
+    "shop": "bakery",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "620",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/4031902289",
+   "lat": 47.608406,
+   "lon": -122.317919,
+   "kind": "tourism/information",
+   "name": "Campus Assistance Center",
+   "tags": {
+    "name": "Campus Assistance Center",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/8815044491",
+   "lat": 47.609572,
+   "lon": -122.341177,
+   "kind": "amenity/restaurant",
+   "name": "Can Can Culinary Cabaret",
+   "tags": {
+    "name": "Can Can Culinary Cabaret",
+    "amenity": "restaurant",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "95",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Th,Su 17:00-21:00; Fr-Sa 17:00-24:00",
+    "phone": "+1-206-652-0832",
+    "website": "https://www.cancanseattle.com/"
+   }
+  },
+  {
+   "id": "node/2159322930",
+   "lat": 47.613092,
+   "lon": -122.320555,
+   "kind": "office/association",
+   "name": "Cancer Pathways",
+   "tags": {
+    "name": "Cancer Pathways",
+    "office": "association",
+    "addr:street": "Broadway",
+    "addr:housenumber": "1400",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-206-709-1400",
+    "website": "https://cancerpathways.org/"
+   }
+  },
+  {
+   "id": "node/2873793201",
+   "lat": 47.612425,
+   "lon": -122.340368,
+   "kind": "amenity/arts_centre",
+   "name": "Cannonball Arts",
+   "tags": {
+    "name": "Cannonball Arts",
+    "amenity": "arts_centre",
+    "addr:street": "3rd Avenue",
+    "addr:housenumber": "1930",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Sa 13:00-17:00",
+    "phone": "+1-206-970-0007",
+    "website": "https://cannonballarts.com/"
+   }
+  },
+  {
+   "id": "node/2158768896",
+   "lat": 47.615367,
+   "lon": -122.325769,
+   "kind": "amenity/bar",
+   "name": "Cantina del Sol",
+   "tags": {
+    "name": "Cantina del Sol",
+    "amenity": "bar",
+    "addr:street": "East Pine Street",
+    "addr:housenumber": "422",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 16:00-21:00; Fr-Sa 16:00-24:00",
+    "website": "https://www.cantinadelsol.com/"
+   }
+  },
+  {
+   "id": "node/2434527313",
+   "lat": 47.597633,
+   "lon": -122.325903,
+   "kind": "amenity/restaurant",
+   "name": "Canton Wonton House",
+   "tags": {
+    "name": "Canton Wonton House",
+    "amenity": "restaurant",
+    "addr:street": "South Weller Street",
+    "addr:housenumber": "608",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Tu, Th-Fr 11:00-16:00; Sa-Su 11:00-20:00",
+    "website": "https://www.cantonwontonhouse.com"
+   }
+  },
+  {
+   "id": "node/5750021209",
+   "lat": 47.605694,
+   "lon": -122.33334,
+   "kind": "shop/hairdresser",
+   "name": "Capelli's",
+   "tags": {
+    "name": "Capelli's",
+    "shop": "hairdresser",
+    "addr:street": "4th Avenue",
+    "addr:housenumber": "925",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1-844-636-7288",
+    "website": "https://www.capellis.com/locations/seattle-fourth-and-madison-building"
+   }
+  },
+  {
+   "id": "node/5559459726",
+   "lat": 47.597991,
+   "lon": -122.335187,
+   "kind": "office/company",
+   "name": "CapitalOne",
+   "tags": {
+    "name": "CapitalOne",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/8597648877",
+   "lat": 47.611476,
+   "lon": -122.322815,
+   "kind": "healthcare/alternative",
+   "name": "Capitol Hill Chiropractic",
+   "tags": {
+    "name": "Capitol Hill Chiropractic",
+    "healthcare": "alternative",
+    "addr:street": "Boylston Avenue",
+    "addr:housenumber": "1101",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr 10:00-13:00",
+    "phone": "+1-206-623-5202",
+    "website": "https://www.capitolhillchiro.com/"
+   }
+  },
+  {
+   "id": "node/12996013847",
+   "lat": 47.612834,
+   "lon": -122.319688,
+   "kind": "amenity/dentist",
+   "name": "Capitol Hill Seattle Dentist",
+   "tags": {
+    "name": "Capitol Hill Seattle Dentist",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "East Union Street",
+    "addr:housenumber": "963",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-206-323-7659",
+    "website": "https://seattlewadentristry.com"
+   }
+  },
+  {
+   "id": "node/9760483105",
+   "lat": 47.614645,
+   "lon": -122.326112,
+   "kind": "amenity/library",
+   "name": "Capitol Hill Tool Library",
+   "tags": {
+    "name": "Capitol Hill Tool Library",
+    "amenity": "library",
+    "addr:street": "Crawford Place",
+    "addr:housenumber": "1552",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 18:00-21:00; Sa 09:00-12:00; Su 16:00-19:00",
+    "contact:phone": "+1-206-420-7005",
+    "website": "https://sustainablecapitolhill.org/tool-library/"
+   }
+  },
+  {
+   "id": "node/13874587408",
+   "lat": 47.60281,
+   "lon": -122.316973,
+   "kind": "shop/convenience",
+   "name": "Capitol International Market",
+   "tags": {
+    "name": "Capitol International Market",
+    "shop": "convenience",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "151",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00",
+    "phone": "+1-206-538-3464"
+   }
+  },
+  {
+   "id": "node/13874541871",
+   "lat": 47.602817,
+   "lon": -122.316981,
+   "kind": "shop/convenience",
+   "name": "Capitol International Market Wine & Beer",
+   "tags": {
+    "name": "Capitol International Market Wine & Beer",
+    "shop": "convenience",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "151",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00",
+    "phone": "+1-206-538-3464"
+   }
+  },
+  {
+   "id": "node/2744017402",
+   "lat": 47.604158,
+   "lon": -122.339092,
+   "kind": "amenity/atm",
+   "name": "Cardtronics",
+   "tags": {
+    "name": "Cardtronics",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/2404231188",
+   "lat": 47.610242,
+   "lon": -122.336145,
+   "kind": "shop/clothes",
+   "name": "Carhartt",
+   "tags": {
+    "name": "Carhartt",
+    "shop": "clothes",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "409",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 11:00-17:00",
+    "phone": "+1-206-470-2503",
+    "website": "https://www.carhartt.com/"
+   }
+  },
+  {
+   "id": "node/4238680692",
+   "lat": 47.607687,
+   "lon": -122.316576,
+   "kind": "amenity/fast_food",
+   "name": "Carmelo’s Tacos",
+   "tags": {
+    "name": "Carmelo’s Tacos",
+    "amenity": "fast_food",
+    "addr:street": "East Cherry Street",
+    "addr:housenumber": "1223",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th,Su 10:00-21:30; Fr-Sa 10:00-22:45",
+    "website": "https://carmelostacos.com/"
+   }
+  },
+  {
+   "id": "node/12964704426",
+   "lat": 47.597035,
+   "lon": -122.3262,
+   "kind": "shop/carpet",
+   "name": "Carpet King",
+   "tags": {
+    "name": "Carpet King",
+    "shop": "carpet",
+    "opening_hours": "Mo-Fr 08:00-15:00; Sa 08:00-13:00",
+    "phone": "+1-206-667-9666"
+   }
+  },
+  {
+   "id": "node/12980831074",
+   "lat": 47.611449,
+   "lon": -122.336051,
+   "kind": "shop/jewelry",
+   "name": "Cartier",
+   "tags": {
+    "name": "Cartier",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2351695729",
+   "lat": 47.601854,
+   "lon": -122.334782,
+   "kind": "amenity/restaurant",
+   "name": "Casa Gabriele",
+   "tags": {
+    "name": "Casa Gabriele",
+    "amenity": "restaurant",
+    "addr:street": "Yesler Way",
+    "addr:housenumber": "88",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Su 17:00-21:00",
+    "phone": "+1-206-300-5524",
+    "website": "https://bottega-gabriele.com"
+   }
+  },
+  {
+   "id": "node/12690406154",
+   "lat": 47.609271,
+   "lon": -122.331415,
+   "kind": "tourism/artwork",
+   "name": "Cascade",
+   "tags": {
+    "name": "Cascade",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2375444400",
+   "lat": 47.604882,
+   "lon": -122.320454,
+   "kind": "office/media",
+   "name": "Cascade Public Media",
+   "tags": {
+    "name": "Cascade Public Media",
+    "office": "media",
+    "addr:street": "Broadway",
+    "addr:housenumber": "316",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-800-937-5287",
+    "website": "https://www.cascadepbs.org/"
+   }
+  },
+  {
+   "id": "node/2351726225",
+   "lat": 47.598872,
+   "lon": -122.332461,
+   "kind": "office/consulting",
+   "name": "Cascadia Region Green Building Council",
+   "tags": {
+    "name": "Cascadia Region Green Building Council",
+    "office": "consulting",
+    "addr:street": "Occidental Avenue South",
+    "addr:housenumber": "410",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "phone": "+1-206-223-2028"
+   }
+  },
+  {
+   "id": "node/12021390363",
+   "lat": 47.606107,
+   "lon": -122.338832,
+   "kind": "shop/furniture",
+   "name": "Cassina",
+   "tags": {
+    "name": "Cassina",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/2159322945",
+   "lat": 47.613298,
+   "lon": -122.32357,
+   "kind": "office/advertising_agency",
+   "name": "Catch Design Studio",
+   "tags": {
+    "name": "Catch Design Studio",
+    "office": "advertising_agency",
+    "addr:street": "Boylston Avenue",
+    "addr:housenumber": "1405",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/2434531564",
+   "lat": 47.59634,
+   "lon": -122.325338,
+   "kind": "amenity/bank",
+   "name": "Cathay Bank",
+   "tags": {
+    "name": "Cathay Bank",
+    "amenity": "bank",
+    "addr:street": "South Lane Street",
+    "addr:housenumber": "621",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Th 09:30-17:00;Fr 09:30-18:00;Sa 10:00-14:00",
+    "phone": "+1-206-223-2890",
+    "website": "https://www.cathaybank.com/location/seattle"
+   }
+  },
+  {
+   "id": "node/2159323290",
+   "lat": 47.60794,
+   "lon": -122.326593,
+   "kind": "office/religion",
+   "name": "Catholic Archdiocese of Seattle",
+   "tags": {
+    "name": "Catholic Archdiocese of Seattle",
+    "office": "religion",
+    "addr:street": "Marion Street",
+    "addr:housenumber": "910",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "website": "http://www.seattlearchdiocese.org"
+   }
+  },
+  {
+   "id": "node/11408488370",
+   "lat": 47.599329,
+   "lon": -122.334405,
+   "kind": "shop/art",
+   "name": "Catwin Arts",
+   "tags": {
+    "name": "Catwin Arts",
+    "shop": "art",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "323",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "We-Sa 11:30-18:00",
+    "phone": "+1-206-420-1141",
+    "website": "https://www.chatwinarts.com/"
+   }
+  },
+  {
+   "id": "node/2404269611",
+   "lat": 47.604598,
+   "lon": -122.337919,
+   "kind": "shop/furniture",
+   "name": "CBD Furniture",
+   "tags": {
+    "name": "CBD Furniture",
+    "shop": "furniture",
+    "addr:street": "Western Avenue",
+    "addr:housenumber": "1015",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "node/4539170349",
+   "lat": 47.602516,
+   "lon": -122.332988,
+   "kind": "amenity/events_venue",
+   "name": "CebreazyPaints",
+   "tags": {
+    "name": "CebreazyPaints",
+    "amenity": "events_venue",
+    "addr:street": "2nd Avenue",
+    "addr:housenumber": "611",
+    "website": "https://www.cebreazypaints.com/"
+   }
+  },
+  {
+   "id": "node/6780355244",
+   "lat": 47.604643,
+   "lon": -122.337542,
+   "kind": "office/company",
+   "name": "Center for Architecture and Design",
+   "tags": {
+    "name": "Center for Architecture and Design",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/9161502117",
+   "lat": 47.599044,
+   "lon": -122.318749,
+   "kind": "shop/bicycle",
+   "name": "Center For Bike Repair",
+   "tags": {
+    "name": "Center For Bike Repair",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/2351711889",
+   "lat": 47.601161,
+   "lon": -122.33007,
+   "kind": "shop/art",
+   "name": "Center of Contemporary Art",
+   "tags": {
+    "name": "Center of Contemporary Art",
+    "shop": "art",
+    "addr:street": "3rd Avenue South",
+    "addr:housenumber": "114",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle",
+    "opening_hours": "Th-Sa 10:00-17:00",
+    "phone": "+1-206-728-1980",
+    "website": "https://cocaseattle.org"
+   }
+  },
+  {
+   "id": "node/4469611860",
+   "lat": 47.610035,
+   "lon": -122.337385,
+   "kind": "amenity/parking",
+   "name": "Century Square Garage",
+   "tags": {
+    "name": "Century Square Garage",
+    "amenity": "parking",
+    "addr:street": "Pike Street",
+    "addr:housenumber": "334",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "way/330874561",
+   "lat": 47.606855,
+   "lon": -122.314853,
+   "kind": "leisure/pitch",
+   "name": "Championship Field",
+   "tags": {
+    "name": "Championship Field",
+    "leisure": "pitch",
+    "addr:street": "Su Campus Walk",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "phone": "+1-206-296-6440"
+   }
+  },
+  {
+   "id": "node/10930765134",
+   "lat": 47.613159,
+   "lon": -122.333486,
+   "kind": "amenity/restaurant",
+   "name": "Chan Seattle",
+   "tags": {
+    "name": "Chan Seattle",
+    "amenity": "restaurant",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "724",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "opening_hours": "Tu-Th 16:00-21:00; Fr,Sa 16:00-22:00",
+    "phone": "+1-206-687-3176",
+    "website": "https://chanseattle.com"
+   }
+  },
+  {
+   "id": "node/2397485961",
+   "lat": 47.609886,
+   "lon": -122.341397,
+   "kind": "amenity/restaurant",
+   "name": "Chan Seattle",
+   "tags": {
+    "name": "Chan Seattle",
+    "amenity": "restaurant",
+    "addr:street": "Pine Street",
+    "addr:housenumber": "86",
+    "addr:postcode": "98101",
+    "addr:city": "Seattle",
+    "phone": "+1-206-443-5443",
+    "website": "https://www.chanseattle.com/"
+   }
+  },
+  {
+   "id": "node/1398969694",
+   "lat": 47.600348,
+   "lon": -122.334395,
+   "kind": "amenity/nightclub",
+   "name": "Chapel Lounge",
+   "tags": {
+    "name": "Chapel Lounge",
+    "amenity": "nightclub",
+    "addr:street": "1st Avenue South",
+    "addr:housenumber": "213",
+    "addr:postcode": "98104",
+    "addr:city": "Seattle"
+   }
+  },
+  {
+   "id": "way/117996773",
+   "lat": 47.611337,
+   "lon": -122.317955,
+   "kind": "amenity/place_of_worship",
+   "name": "Chapel of Saint Ignatius",
+   "tags": {
+    "name": "Chapel of Saint Ignatius",
+    "amenity": "place_of_worship",
+    "addr:street": "12th Avenue",
+    "addr:housenumber": "901",
+    "addr:postcode": "98122",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Fr 08:30-16:30; Su 10:00-13:00",
+    "phone": "+1-206-296-6000",
+    "website": "https://www.seattleu.edu/chapel"
+   }
+  },
+  {
+   "id": "node/11408488470",
+   "lat": 47.607864,
+   "lon": -122.338358,
+   "kind": "amenity/charging_station",
+   "name": "ChargePoint",
+   "tags": {
+    "name": "ChargePoint",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/13518633765",
+   "lat": 47.605867,
+   "lon": -122.324404,
+   "kind": "amenity/charging_station",
+   "name": "ChargePoint",
+   "tags": {
+    "name": "ChargePoint",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "way/1275475868",
+   "lat": 47.597201,
+   "lon": -122.330473,
+   "kind": "amenity/charging_station",
+   "name": "ChargePoint",
+   "tags": {
+    "name": "ChargePoint",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "way/1552971763",
+   "lat": 47.609453,
+   "lon": -122.326522,
+   "kind": "amenity/charging_station",
+   "name": "ChargePoint",
+   "tags": {
+    "name": "ChargePoint",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/4037698493",
+   "lat": 47.60996,
+   "lon": -122.334405,
+   "kind": "office/investment",
+   "name": "Charles Schwab",
+   "tags": {
+    "name": "Charles Schwab",
+    "office": "investment"
+   }
+  },
+  {
+   "id": "way/337666939",
+   "lat": 47.599645,
+   "lon": -122.316477,
+   "kind": "office/accountant",
+   "name": "Charlie Dang Income Tax",
+   "tags": {
+    "name": "Charlie Dang Income Tax",
+    "office": "accountant",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "1215",
+    "addr:postcode": "98144",
+    "addr:city": "Seattle",
+    "opening_hours": "Mo-Sa 08:30-17:30; Su 08:30-16:00",
+    "phone": "+1-206-322-4168",
+    "website": "https://www.dangtax.com/"
+   }
+  },
+  {
+   "id": "node/1701242984",
+   "lat": 47.610212,
+   "lon": -122.342936,
+   "kind": "amenity/atm",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/2744017258",
+   "lat": 47.604866,
+   "lon": -122.340145,
+   "kind": "amenity/atm",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "atm",
+    "website": "https://www.chase.com/locator/banking/us/wa/seattle/1301-2nd-ave-ste-100"
+   }
+  }
+ ]
+}

@@ -1,0 +1,883 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "abuja",
+ "point": {
+  "lat": 9.05556,
+  "lon": 7.49139
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T23:04:49.254Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T23:03:50Z",
+ "count": 73,
+ "places": [
+  {
+   "id": "relation/12218103",
+   "lat": 9.04428,
+   "lon": 7.492487,
+   "kind": "amenity/conference_centre",
+   "name": "Abuja International Conference Centre",
+   "tags": {
+    "name": "Abuja International Conference Centre",
+    "amenity": "conference_centre",
+    "website": "http://www.abuja-icc.com/"
+   }
+  },
+  {
+   "id": "way/188837229",
+   "lat": 9.060196,
+   "lon": 7.489794,
+   "kind": "amenity/place_of_worship",
+   "name": "Abuja National Mosque",
+   "tags": {
+    "name": "Abuja National Mosque",
+    "amenity": "place_of_worship",
+    "addr:street": "Central Area",
+    "addr:city": "Abuja"
+   }
+  },
+  {
+   "id": "node/11519217917",
+   "lat": 9.054158,
+   "lon": 7.481383,
+   "kind": "amenity/bank",
+   "name": "Access Bank",
+   "tags": {
+    "name": "Access Bank",
+    "amenity": "bank",
+    "website": "https://www.accessbankplc.com/"
+   }
+  },
+  {
+   "id": "way/1541043120",
+   "lat": 9.053469,
+   "lon": 7.497741,
+   "kind": "office/insurance",
+   "name": "African Reinsurance Corporation",
+   "tags": {
+    "name": "African Reinsurance Corporation",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/8367581319",
+   "lat": 9.054892,
+   "lon": 7.489776,
+   "kind": "shop/clothes",
+   "name": "Audacious",
+   "tags": {
+    "name": "Audacious",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/302294835",
+   "lat": 9.055195,
+   "lon": 7.489782,
+   "kind": "shop/mall",
+   "name": "Ceddi Plaza",
+   "tags": {
+    "name": "Ceddi Plaza",
+    "shop": "mall",
+    "addr:street": "Phase",
+    "addr:housenumber": "1",
+    "addr:city": "Abuja"
+   }
+  },
+  {
+   "id": "way/640533362",
+   "lat": 9.050966,
+   "lon": 7.492938,
+   "kind": "office/government",
+   "name": "Central Bank of Nigeria",
+   "tags": {
+    "name": "Central Bank of Nigeria",
+    "office": "government",
+    "addr:street": "Tafawa Balewa Way",
+    "addr:housenumber": "33",
+    "addr:city": "Abuja",
+    "website": "https://www.cbn.gov.ng/"
+   }
+  },
+  {
+   "id": "way/893779900",
+   "lat": 9.06401,
+   "lon": 7.491185,
+   "kind": "leisure/park",
+   "name": "Central Park",
+   "tags": {
+    "name": "Central Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2636808719",
+   "lat": 9.051972,
+   "lon": 7.482648,
+   "kind": "office/ngo",
+   "name": "Connected Development [CODE]",
+   "tags": {
+    "name": "Connected Development [CODE]",
+    "office": "ngo",
+    "addr:housenumber": "Plot 759",
+    "addr:city": "Abuja",
+    "website": "https://www.connecteddevelopment.org/"
+   }
+  },
+  {
+   "id": "way/1207250011",
+   "lat": 9.054145,
+   "lon": 7.484066,
+   "kind": "amenity/fuel",
+   "name": "CONOIL",
+   "tags": {
+    "name": "CONOIL",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "relation/12186050",
+   "lat": 9.065729,
+   "lon": 7.490135,
+   "kind": "leisure/park",
+   "name": "Durban Street Neighbourhood Park",
+   "tags": {
+    "name": "Durban Street Neighbourhood Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5744469670",
+   "lat": 9.059905,
+   "lon": 7.501047,
+   "kind": "amenity/bank",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/216988034",
+   "lat": 9.054143,
+   "lon": 7.501242,
+   "kind": "office/government",
+   "name": "ECOWAS Secretariat Extension",
+   "tags": {
+    "name": "ECOWAS Secretariat Extension",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/8367186718",
+   "lat": 9.0551,
+   "lon": 7.489988,
+   "kind": "shop/clothes",
+   "name": "Ennzo",
+   "tags": {
+    "name": "Ennzo",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13137902857",
+   "lat": 9.051191,
+   "lon": 7.485756,
+   "kind": "amenity/bank",
+   "name": "FCMB",
+   "tags": {
+    "name": "FCMB",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14297116859",
+   "lat": 9.061888,
+   "lon": 7.497881,
+   "kind": "office/government",
+   "name": "Federal Ministry of Art, Culture, Tourism & the Creative Economy",
+   "tags": {
+    "name": "Federal Ministry of Art, Culture, Tourism & the Creative Economy",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116855",
+   "lat": 9.062059,
+   "lon": 7.497746,
+   "kind": "office/government",
+   "name": "Federal Ministry of Aviation",
+   "tags": {
+    "name": "Federal Ministry of Aviation",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116854",
+   "lat": 9.062019,
+   "lon": 7.497545,
+   "kind": "office/government",
+   "name": "Federal Ministry of Communications, Innovation, and Digital Economy",
+   "tags": {
+    "name": "Federal Ministry of Communications, Innovation, and Digital Economy",
+    "office": "government",
+    "website": "fmcide.gov.ng"
+   }
+  },
+  {
+   "id": "node/14297116991",
+   "lat": 9.055024,
+   "lon": 7.498606,
+   "kind": "office/government",
+   "name": "Federal Ministry of Finance & Economic Development",
+   "tags": {
+    "name": "Federal Ministry of Finance & Economic Development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116861",
+   "lat": 9.061794,
+   "lon": 7.497698,
+   "kind": "office/government",
+   "name": "Federal Ministry of Health & Social Services",
+   "tags": {
+    "name": "Federal Ministry of Health & Social Services",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116867",
+   "lat": 9.062387,
+   "lon": 7.497273,
+   "kind": "office/government",
+   "name": "Federal Ministry of Justice",
+   "tags": {
+    "name": "Federal Ministry of Justice",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116865",
+   "lat": 9.062304,
+   "lon": 7.497465,
+   "kind": "office/government",
+   "name": "Federal Ministry of Labour & Productivity",
+   "tags": {
+    "name": "Federal Ministry of Labour & Productivity",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116853",
+   "lat": 9.06186,
+   "lon": 7.4975,
+   "kind": "office/government",
+   "name": "Federal Ministry of Labour and Employment",
+   "tags": {
+    "name": "Federal Ministry of Labour and Employment",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116858",
+   "lat": 9.054714,
+   "lon": 7.484757,
+   "kind": "office/government",
+   "name": "Federal Ministry of Petroleum Resources",
+   "tags": {
+    "name": "Federal Ministry of Petroleum Resources",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116864",
+   "lat": 9.06217,
+   "lon": 7.497383,
+   "kind": "office/government",
+   "name": "Federal Ministry of Power & Steel",
+   "tags": {
+    "name": "Federal Ministry of Power & Steel",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116866",
+   "lat": 9.062156,
+   "lon": 7.497565,
+   "kind": "office/government",
+   "name": "Federal Ministry of Solid Minerals Development",
+   "tags": {
+    "name": "Federal Ministry of Solid Minerals Development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116993",
+   "lat": 9.059102,
+   "lon": 7.500339,
+   "kind": "office/government",
+   "name": "Federal Ministry of Special Duties & Intergovernmental Affairs",
+   "tags": {
+    "name": "Federal Ministry of Special Duties & Intergovernmental Affairs",
+    "office": "government",
+    "website": "fmsdiga.gov.ng"
+   }
+  },
+  {
+   "id": "node/14297116863",
+   "lat": 9.06153,
+   "lon": 7.497856,
+   "kind": "office/government",
+   "name": "Federal Ministry of Transport",
+   "tags": {
+    "name": "Federal Ministry of Transport",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116862",
+   "lat": 9.061613,
+   "lon": 7.497998,
+   "kind": "office/government",
+   "name": "Federal Ministry of Women Affairs & Social Development",
+   "tags": {
+    "name": "Federal Ministry of Women Affairs & Social Development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116995",
+   "lat": 9.058691,
+   "lon": 7.500422,
+   "kind": "office/government",
+   "name": "Federal Ministry of Youth & Sport",
+   "tags": {
+    "name": "Federal Ministry of Youth & Sport",
+    "office": "government",
+    "website": "fmyd.gov.ng"
+   }
+  },
+  {
+   "id": "way/1207250012",
+   "lat": 9.052224,
+   "lon": 7.486356,
+   "kind": "amenity/bank",
+   "name": "FIRST BANK",
+   "tags": {
+    "name": "FIRST BANK",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7650046386",
+   "lat": 9.064982,
+   "lon": 7.493056,
+   "kind": "office/company",
+   "name": "Galaxy Backbone (NOC)",
+   "tags": {
+    "name": "Galaxy Backbone (NOC)",
+    "office": "company",
+    "addr:street": "Kur Mohammed Ave, Off Ahmadu Bello Way",
+    "addr:housenumber": "1243",
+    "opening_hours": "24/7",
+    "phone": "+2348073990518",
+    "website": "https://www.galaxybackbone.com.ng/"
+   }
+  },
+  {
+   "id": "node/8367237918",
+   "lat": 9.055286,
+   "lon": 7.489924,
+   "kind": "amenity/cinema",
+   "name": "Genesis Cinema",
+   "tags": {
+    "name": "Genesis Cinema",
+    "amenity": "cinema",
+    "addr:street": "Tafawa Balewa Way",
+    "addr:city": "Abuja",
+    "contact:website": "https://genesiscinemas.com/ceddi-plaza-abuja/#/ms-2287/1"
+   }
+  },
+  {
+   "id": "node/9252457269",
+   "lat": 9.052262,
+   "lon": 7.49828,
+   "kind": "amenity/place_of_worship",
+   "name": "Grace & Truth",
+   "tags": {
+    "name": "Grace & Truth",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/999889100",
+   "lat": 9.062257,
+   "lon": 7.49037,
+   "kind": "amenity/restaurant",
+   "name": "Grills 101",
+   "tags": {
+    "name": "Grills 101",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/299304638",
+   "lat": 9.058285,
+   "lon": 7.485779,
+   "kind": "amenity/bank",
+   "name": "GT Bank",
+   "tags": {
+    "name": "GT Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14297116990",
+   "lat": 9.05325,
+   "lon": 7.499202,
+   "kind": "office/government",
+   "name": "Imo Liason Office",
+   "tags": {
+    "name": "Imo Liason Office",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9251127884",
+   "lat": 9.052965,
+   "lon": 7.499731,
+   "kind": "office/consulting",
+   "name": "Integration Consulting Group",
+   "tags": {
+    "name": "Integration Consulting Group",
+    "office": "consulting"
+   }
+  },
+  {
+   "id": "node/14297116989",
+   "lat": 9.052839,
+   "lon": 7.499441,
+   "kind": "tourism/hotel",
+   "name": "Jasmin Hotel",
+   "tags": {
+    "name": "Jasmin Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/11764266609",
+   "lat": 9.053209,
+   "lon": 7.490633,
+   "kind": "amenity/bank",
+   "name": "Keystone Bank",
+   "tags": {
+    "name": "Keystone Bank",
+    "amenity": "bank",
+    "addr:street": "Tafawa Balewa Way",
+    "opening_hours": "Mo-Fr 08:00-15:30"
+   }
+  },
+  {
+   "id": "node/11764098086",
+   "lat": 9.052766,
+   "lon": 7.490797,
+   "kind": "amenity/atm",
+   "name": "Keystone Bank ATM",
+   "tags": {
+    "name": "Keystone Bank ATM",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5438599437",
+   "lat": 9.053402,
+   "lon": 7.499492,
+   "kind": "amenity/community_centre",
+   "name": "Korean Cultural Center Abuja",
+   "tags": {
+    "name": "Korean Cultural Center Abuja",
+    "amenity": "community_centre",
+    "phone": "+234-816-262-6224"
+   }
+  },
+  {
+   "id": "node/4219094792",
+   "lat": 9.052505,
+   "lon": 7.485831,
+   "kind": "tourism/hotel",
+   "name": "L'Eola Suites",
+   "tags": {
+    "name": "L'Eola Suites",
+    "tourism": "hotel",
+    "addr:street": "Herbert Macaulay Way",
+    "addr:housenumber": "1061",
+    "addr:postcode": "223140",
+    "phone": "+23496233314"
+   }
+  },
+  {
+   "id": "node/14297116997",
+   "lat": 9.057882,
+   "lon": 7.498749,
+   "kind": "office/government",
+   "name": "Ministry of Foreign Affairs",
+   "tags": {
+    "name": "Ministry of Foreign Affairs",
+    "office": "government",
+    "website": "www.foreignaffairs.gov.ng"
+   }
+  },
+  {
+   "id": "node/14297116996",
+   "lat": 9.058977,
+   "lon": 7.500087,
+   "kind": "office/government",
+   "name": "Ministry of Science and Technology",
+   "tags": {
+    "name": "Ministry of Science and Technology",
+    "office": "government",
+    "phone": "09-5233397",
+    "website": "scienceandtech.gov.ng"
+   }
+  },
+  {
+   "id": "node/8367237917",
+   "lat": 9.055355,
+   "lon": 7.489798,
+   "kind": "amenity/cafe",
+   "name": "My Coffee",
+   "tags": {
+    "name": "My Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3301988245",
+   "lat": 9.050091,
+   "lon": 7.491354,
+   "kind": "office/government",
+   "name": "National Centre for Women Development",
+   "tags": {
+    "name": "National Centre for Women Development",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6957991585",
+   "lat": 9.048399,
+   "lon": 7.494884,
+   "kind": "amenity/place_of_worship",
+   "name": "National Christian Centre",
+   "tags": {
+    "name": "National Christian Centre",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14297116994",
+   "lat": 9.059566,
+   "lon": 7.501116,
+   "kind": "office/government",
+   "name": "National Commission for Museums and Monuments",
+   "tags": {
+    "name": "National Commission for Museums and Monuments",
+    "office": "government",
+    "website": "museum.ng"
+   }
+  },
+  {
+   "id": "way/421755139",
+   "lat": 9.047469,
+   "lon": 7.487359,
+   "kind": "amenity/college",
+   "name": "National Defence College",
+   "tags": {
+    "name": "National Defence College",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/31384738",
+   "lat": 9.051695,
+   "lon": 7.494533,
+   "kind": "amenity/place_of_worship",
+   "name": "National Ecumenical Centre",
+   "tags": {
+    "name": "National Ecumenical Centre",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/5885752964",
+   "lat": 9.051163,
+   "lon": 7.483271,
+   "kind": "amenity/library",
+   "name": "National Library of Nigeria",
+   "tags": {
+    "name": "National Library of Nigeria",
+    "amenity": "library",
+    "addr:street": "Sanusi Dantata House",
+    "addr:housenumber": "Plot 274",
+    "addr:city": "Abuja"
+   }
+  },
+  {
+   "id": "relation/12218104",
+   "lat": 9.045147,
+   "lon": 7.493609,
+   "kind": "tourism/hotel",
+   "name": "Nicon Luxury",
+   "tags": {
+    "name": "Nicon Luxury",
+    "tourism": "hotel",
+    "website": "https://www.niconluxury.com/"
+   }
+  },
+  {
+   "id": "node/539000064",
+   "lat": 9.045407,
+   "lon": 7.49419,
+   "kind": "tourism/hotel",
+   "name": "Nicon Luxury Abuja",
+   "tags": {
+    "name": "Nicon Luxury Abuja",
+    "tourism": "hotel",
+    "addr:street": "Tafawa Balewa Way",
+    "addr:housenumber": "Plot 903",
+    "addr:city": "Abuja",
+    "phone": "+23494619000",
+    "website": "https://niconluxury.com"
+   }
+  },
+  {
+   "id": "node/14297116988",
+   "lat": 9.053047,
+   "lon": 7.498981,
+   "kind": "office/government",
+   "name": "Nigerian Agricultural Quarantine Service",
+   "tags": {
+    "name": "Nigerian Agricultural Quarantine Service",
+    "office": "government",
+    "website": "naqs.gov.ng"
+   }
+  },
+  {
+   "id": "way/558078250",
+   "lat": 9.048904,
+   "lon": 7.484133,
+   "kind": "office/government",
+   "name": "Nigerian Electricity Regulatory Commission (NERC)",
+   "tags": {
+    "name": "Nigerian Electricity Regulatory Commission (NERC)",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+234 9 462 1400",
+    "website": "https://www.nerc.gov.ng/"
+   }
+  },
+  {
+   "id": "node/8367587117",
+   "lat": 9.05508,
+   "lon": 7.489942,
+   "kind": "amenity/restaurant",
+   "name": "Nkoyo",
+   "tags": {
+    "name": "Nkoyo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8367587318",
+   "lat": 9.055409,
+   "lon": 7.489712,
+   "kind": "amenity/restaurant",
+   "name": "Nomis",
+   "tags": {
+    "name": "Nomis",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14297117165",
+   "lat": 9.062573,
+   "lon": 7.498534,
+   "kind": "office/government",
+   "name": "Office of the Secretary to the Government of the Federation",
+   "tags": {
+    "name": "Office of the Secretary to the Government of the Federation",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14297116992",
+   "lat": 9.059435,
+   "lon": 7.500875,
+   "kind": "office/government",
+   "name": "Office of the Senior Special Assistant to The President on SDGs",
+   "tags": {
+    "name": "Office of the Senior Special Assistant to The President on SDGs",
+    "office": "government",
+    "website": "sdgs.gov.ng"
+   }
+  },
+  {
+   "id": "node/8367581318",
+   "lat": 9.054889,
+   "lon": 7.489822,
+   "kind": "shop/clothes",
+   "name": "Onno",
+   "tags": {
+    "name": "Onno",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4219094797",
+   "lat": 9.052309,
+   "lon": 7.485962,
+   "kind": "amenity/restaurant",
+   "name": "Panache",
+   "tags": {
+    "name": "Panache",
+    "amenity": "restaurant",
+    "addr:street": "Herbert Macaulay Way",
+    "addr:housenumber": "252A",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+23496233313"
+   }
+  },
+  {
+   "id": "node/8367587317",
+   "lat": 9.055044,
+   "lon": 7.489729,
+   "kind": "shop/photo",
+   "name": "Prized",
+   "tags": {
+    "name": "Prized",
+    "shop": "photo"
+   }
+  },
+  {
+   "id": "node/31203225",
+   "lat": 9.049603,
+   "lon": 7.485347,
+   "kind": "tourism/hotel",
+   "name": "Reiz Continental Hotel",
+   "tags": {
+    "name": "Reiz Continental Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/302296256",
+   "lat": 9.052325,
+   "lon": 7.491336,
+   "kind": "shop/department_store",
+   "name": "Sahad Stores",
+   "tags": {
+    "name": "Sahad Stores",
+    "shop": "department_store",
+    "addr:street": "Tafawa Balewa Way",
+    "addr:city": "Abuja",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+234 700 007 2423;+234 815 089 4676",
+    "website": "https://sahadstores.com/"
+   }
+  },
+  {
+   "id": "relation/12194914",
+   "lat": 9.063292,
+   "lon": 7.484071,
+   "kind": "tourism/hotel",
+   "name": "Sheraton Abuja Hotel",
+   "tags": {
+    "name": "Sheraton Abuja Hotel",
+    "tourism": "hotel",
+    "addr:street": "Ladi Kwali Street",
+    "addr:city": "Abuja",
+    "website": "https://www.marriott.com/hotels/travel/abvsi-sheraton-abuja-hotel/"
+   }
+  },
+  {
+   "id": "node/8367220517",
+   "lat": 9.054957,
+   "lon": 7.489774,
+   "kind": "shop/optician",
+   "name": "Sholly Optical",
+   "tags": {
+    "name": "Sholly Optical",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/9310271563",
+   "lat": 9.058082,
+   "lon": 7.486395,
+   "kind": "amenity/restaurant",
+   "name": "Silk Road",
+   "tags": {
+    "name": "Silk Road",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8367587217",
+   "lat": 9.055247,
+   "lon": 7.489865,
+   "kind": "shop/supermarket",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/999889096",
+   "lat": 9.06572,
+   "lon": 7.489638,
+   "kind": "amenity/restaurant",
+   "name": "The Junkyard Grill",
+   "tags": {
+    "name": "The Junkyard Grill",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2215458253",
+   "lat": 9.053482,
+   "lon": 7.484367,
+   "kind": "amenity/fuel",
+   "name": "Total",
+   "tags": {
+    "name": "Total",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/13681533350",
+   "lat": 9.047822,
+   "lon": 7.490531,
+   "kind": "amenity/bank",
+   "name": "UBA",
+   "tags": {
+    "name": "UBA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/778635298",
+   "lat": 9.059538,
+   "lon": 7.487896,
+   "kind": "amenity/bank",
+   "name": "Zenith Bank",
+   "tags": {
+    "name": "Zenith Bank",
+    "amenity": "bank"
+   }
+  }
+ ]
+}

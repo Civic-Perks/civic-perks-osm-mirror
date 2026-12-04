@@ -1,0 +1,3798 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "salvador",
+ "point": {
+  "lat": -12.98306,
+  "lon": -38.49278
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:53:54.377Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/7827717780",
+   "lat": -12.984816,
+   "lon": -38.503696,
+   "kind": "amenity/dentist",
+   "name": "2º UAO - Unidade de Atendimento Odontológico - Dique",
+   "tags": {
+    "name": "2º UAO - Unidade de Atendimento Odontológico - Dique",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Avenida Vasco da Gama",
+    "addr:housenumber": "224",
+    "addr:city": "Salvador",
+    "phone": "+55 71 3611 2969;+55 71 3611 2970"
+   }
+  },
+  {
+   "id": "node/9593916802",
+   "lat": -12.980537,
+   "lon": -38.497417,
+   "kind": "amenity/restaurant",
+   "name": "A Taberna Bar e Restaurante",
+   "tags": {
+    "name": "A Taberna Bar e Restaurante",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Mário Leal Ferreira",
+    "addr:housenumber": "17",
+    "addr:postcode": "40301-155",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su 10:00-23:59",
+    "phone": "+55 71 3381-8545",
+    "website": "https://m.facebook.com/atabernabarerestaurante/"
+   }
+  },
+  {
+   "id": "node/13970287541",
+   "lat": -12.984179,
+   "lon": -38.496616,
+   "kind": "shop/car_parts",
+   "name": "AC Parafusos",
+   "tags": {
+    "name": "AC Parafusos",
+    "shop": "car_parts",
+    "phone": "+557198854-3606"
+   }
+  },
+  {
+   "id": "node/2792726146",
+   "lat": -12.98962,
+   "lon": -38.490741,
+   "kind": "amenity/dancing_school",
+   "name": "Academia de Ballet Ebateca",
+   "tags": {
+    "name": "Academia de Ballet Ebateca",
+    "amenity": "dancing_school",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/6382307221",
+   "lat": -12.987675,
+   "lon": -38.492578,
+   "kind": "leisure/fitness_centre",
+   "name": "Academia Podium",
+   "tags": {
+    "name": "Academia Podium",
+    "leisure": "fitness_centre",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "146",
+    "addr:postcode": "40290-700",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14051232490",
+   "lat": -12.989638,
+   "lon": -38.49301,
+   "kind": "amenity/fast_food",
+   "name": "Açaí Girassol",
+   "tags": {
+    "name": "Açaí Girassol",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1303699860",
+   "lat": -12.972371,
+   "lon": -38.492632,
+   "kind": "amenity/fast_food",
+   "name": "Açaí Pará Brasil",
+   "tags": {
+    "name": "Açaí Pará Brasil",
+    "amenity": "fast_food",
+    "addr:street": "Rua Luiz de Camões"
+   }
+  },
+  {
+   "id": "node/14246439561",
+   "lat": -12.993272,
+   "lon": -38.495979,
+   "kind": "shop/laundry",
+   "name": "Acqua Magic",
+   "tags": {
+    "name": "Acqua Magic",
+    "shop": "laundry",
+    "opening_hours": "Mo-Sa 06:00-22:00; Su, PH 06:00-20:00"
+   }
+  },
+  {
+   "id": "node/14184736185",
+   "lat": -12.982197,
+   "lon": -38.499556,
+   "kind": "shop/laundry",
+   "name": "Acqua Sec",
+   "tags": {
+    "name": "Acqua Sec",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/13990372769",
+   "lat": -12.990124,
+   "lon": -38.493231,
+   "kind": "shop/curtain",
+   "name": "AD Design",
+   "tags": {
+    "name": "AD Design",
+    "shop": "curtain"
+   }
+  },
+  {
+   "id": "node/14169532911",
+   "lat": -12.988048,
+   "lon": -38.492876,
+   "kind": "shop/copyshop",
+   "name": "Adesivos e Camisas",
+   "tags": {
+    "name": "Adesivos e Camisas",
+    "shop": "copyshop",
+    "phone": "+557198834-9009"
+   }
+  },
+  {
+   "id": "node/7267360095",
+   "lat": -12.979222,
+   "lon": -38.500331,
+   "kind": "amenity/language_school",
+   "name": "AEC Idiomas",
+   "tags": {
+    "name": "AEC Idiomas",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/14282903061",
+   "lat": -12.989524,
+   "lon": -38.491277,
+   "kind": "shop/pet",
+   "name": "Agromix",
+   "tags": {
+    "name": "Agromix",
+    "shop": "pet",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00; Su 08:00-14:00",
+    "phone": "+55 71 3035-0481;+55 71 98425-2194"
+   }
+  },
+  {
+   "id": "node/4528696025",
+   "lat": -12.98027,
+   "lon": -38.48987,
+   "kind": "shop/supermarket",
+   "name": "Alimentos ZZ",
+   "tags": {
+    "name": "Alimentos ZZ",
+    "shop": "supermarket",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/1277953408",
+   "lat": -12.98663,
+   "lon": -38.494007,
+   "kind": "leisure/fitness_centre",
+   "name": "Alpha Fitness",
+   "tags": {
+    "name": "Alpha Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "129",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 05:00-22:00; Sa 07:00-15:00; Su,PH 08:00-12:00",
+    "website": "https://www.redealphafitness.com.br/unidades/brotas/index.html"
+   }
+  },
+  {
+   "id": "way/1362062527",
+   "lat": -12.972459,
+   "lon": -38.491217,
+   "kind": "leisure/fitness_centre",
+   "name": "Alpha Fitness - Vila Laura",
+   "tags": {
+    "name": "Alpha Fitness - Vila Laura",
+    "leisure": "fitness_centre",
+    "addr:street": "Rua Professor Alfredo Rocha",
+    "addr:housenumber": "138",
+    "opening_hours": "Mo-Fr 05:00-22:00; Sa 07:00-15:00; Su,PH 08:00-12:00",
+    "website": "https://www.redealphafitness.com.br/unidades/vila-laura/index.html"
+   }
+  },
+  {
+   "id": "node/7194108735",
+   "lat": -12.982483,
+   "lon": -38.49875,
+   "kind": "craft/locksmith",
+   "name": "Altas Horas Chaveiro",
+   "tags": {
+    "name": "Altas Horas Chaveiro",
+    "craft": "locksmith",
+    "phone": "+55713244-3058;+55713451-2888"
+   }
+  },
+  {
+   "id": "node/14137021491",
+   "lat": -12.988846,
+   "lon": -38.492672,
+   "kind": "shop/clothes",
+   "name": "Ana Vesty",
+   "tags": {
+    "name": "Ana Vesty",
+    "shop": "clothes",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador",
+    "phone": "+557199301-9970"
+   }
+  },
+  {
+   "id": "node/7194057416",
+   "lat": -12.982681,
+   "lon": -38.498871,
+   "kind": "healthcare/laboratory",
+   "name": "Analisa",
+   "tags": {
+    "name": "Analisa",
+    "healthcare": "laboratory"
+   }
+  },
+  {
+   "id": "node/13970319952",
+   "lat": -12.984073,
+   "lon": -38.49648,
+   "kind": "shop/car_parts",
+   "name": "Ar Condicionado para Veículos",
+   "tags": {
+    "name": "Ar Condicionado para Veículos",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/1253433451",
+   "lat": -12.983251,
+   "lon": -38.496576,
+   "kind": "craft/electronics_repair",
+   "name": "Assistência Técnica",
+   "tags": {
+    "name": "Assistência Técnica",
+    "craft": "electronics_repair",
+    "addr:street": "Rua Rodolfo Pimentel",
+    "addr:housenumber": "01",
+    "addr:city": "Salvador",
+    "phone": "+55714141-1825;+55714141-8430"
+   }
+  },
+  {
+   "id": "way/103595141",
+   "lat": -12.984241,
+   "lon": -38.493567,
+   "kind": "shop/supermarket",
+   "name": "Atacadão",
+   "tags": {
+    "name": "Atacadão",
+    "shop": "supermarket",
+    "addr:street": "Avenida Mario Leal Ferreira",
+    "addr:housenumber": "500",
+    "addr:postcode": "40285-600",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 07:00-18:00",
+    "phone": "+55 71 3417-0997",
+    "website": "https://www.atacadao.com.br/loja/bonoco"
+   }
+  },
+  {
+   "id": "way/1312422391",
+   "lat": -12.984607,
+   "lon": -38.490121,
+   "kind": "shop/florist",
+   "name": "Atacadão Belas Flores",
+   "tags": {
+    "name": "Atacadão Belas Flores",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/14214299048",
+   "lat": -12.981507,
+   "lon": -38.496181,
+   "kind": "shop/car",
+   "name": "Auto Sena",
+   "tags": {
+    "name": "Auto Sena",
+    "shop": "car",
+    "phone": "+55713036-3590",
+    "website": "https://autosena.com.br"
+   }
+  },
+  {
+   "id": "way/1277878910",
+   "lat": -12.990535,
+   "lon": -38.496128,
+   "kind": "shop/car_parts",
+   "name": "Auto Shop Salvador",
+   "tags": {
+    "name": "Auto Shop Salvador",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/445918122",
+   "lat": -12.98839,
+   "lon": -38.492659,
+   "kind": "amenity/fuel",
+   "name": "B",
+   "tags": {
+    "name": "B",
+    "amenity": "fuel",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/1492745666",
+   "lat": -12.98412,
+   "lon": -38.491048,
+   "kind": "shop/furniture",
+   "name": "Baianão",
+   "tags": {
+    "name": "Baianão",
+    "shop": "furniture",
+    "addr:street": "Rua Machado de Assis",
+    "addr:housenumber": "36E",
+    "addr:postcode": "40285-280"
+   }
+  },
+  {
+   "id": "node/13096281607",
+   "lat": -12.981428,
+   "lon": -38.495037,
+   "kind": "shop/motorcycle",
+   "name": "Bajaj Newvia",
+   "tags": {
+    "name": "Bajaj Newvia",
+    "shop": "motorcycle",
+    "addr:street": "Avenida Mário Leal Ferreira",
+    "addr:housenumber": "637",
+    "addr:postcode": "40252-390",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00; PH off; Su off",
+    "contact:website": "https://bajaj.com.br/"
+   }
+  },
+  {
+   "id": "node/14246379567",
+   "lat": -12.974895,
+   "lon": -38.490624,
+   "kind": "amenity/atm",
+   "name": "Banco 24 horas",
+   "tags": {
+    "name": "Banco 24 horas",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/6382307222",
+   "lat": -12.987089,
+   "lon": -38.492718,
+   "kind": "amenity/bank",
+   "name": "Banco do Brasil",
+   "tags": {
+    "name": "Banco do Brasil",
+    "amenity": "bank",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "156",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+   }
+  },
+  {
+   "id": "way/1362345772",
+   "lat": -12.976078,
+   "lon": -38.495032,
+   "kind": "amenity/bank",
+   "name": "Banco do Brasil",
+   "tags": {
+    "name": "Banco do Brasil",
+    "amenity": "bank",
+    "addr:street": "Rua Barros Falcão",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588503916",
+   "lat": -12.974849,
+   "lon": -38.491123,
+   "kind": "amenity/bar",
+   "name": "Bar Da Lu",
+   "tags": {
+    "name": "Bar Da Lu",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4528696028",
+   "lat": -12.980295,
+   "lon": -38.491154,
+   "kind": "amenity/pub",
+   "name": "Bar Lambe Panela",
+   "tags": {
+    "name": "Bar Lambe Panela",
+    "amenity": "pub",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/4528696017",
+   "lat": -12.980618,
+   "lon": -38.488609,
+   "kind": "amenity/pub",
+   "name": "Bar Santa Luzia",
+   "tags": {
+    "name": "Bar Santa Luzia",
+    "amenity": "pub",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/14137026004",
+   "lat": -12.98888,
+   "lon": -38.492647,
+   "kind": "shop/hairdresser",
+   "name": "Barbearia Dom João",
+   "tags": {
+    "name": "Barbearia Dom João",
+    "shop": "hairdresser",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14137019619",
+   "lat": -12.989992,
+   "lon": -38.492941,
+   "kind": "shop/hairdresser",
+   "name": "Barbearia Gonzaga",
+   "tags": {
+    "name": "Barbearia Gonzaga",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/14232639300",
+   "lat": -12.975815,
+   "lon": -38.500912,
+   "kind": "shop/car_parts",
+   "name": "Baterias Bahiana",
+   "tags": {
+    "name": "Baterias Bahiana",
+    "shop": "car_parts",
+    "website": "https://cral.com.ber"
+   }
+  },
+  {
+   "id": "way/682254891",
+   "lat": -12.982853,
+   "lon": -38.499013,
+   "kind": "leisure/fitness_centre",
+   "name": "Bela Forma Fitness Club",
+   "tags": {
+    "name": "Bela Forma Fitness Club",
+    "leisure": "fitness_centre",
+    "opening_hours": "Mo-Fr 05:30-22:00, Sa 05:30- 13:00"
+   }
+  },
+  {
+   "id": "node/13588488380",
+   "lat": -12.975436,
+   "lon": -38.488371,
+   "kind": "amenity/cafe",
+   "name": "Beto s beer",
+   "tags": {
+    "name": "Beto s beer",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4802588563",
+   "lat": -12.980667,
+   "lon": -38.497103,
+   "kind": "shop/mall",
+   "name": "Bonocô Center",
+   "tags": {
+    "name": "Bonocô Center",
+    "shop": "mall",
+    "addr:street": "Avenida Mario Leal Ferreira",
+    "addr:postcode": "40301-155",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588450014",
+   "lat": -12.973986,
+   "lon": -38.492976,
+   "kind": "shop/butcher",
+   "name": "Bonutt",
+   "tags": {
+    "name": "Bonutt",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/4528696023",
+   "lat": -12.980308,
+   "lon": -38.489758,
+   "kind": "shop/shoes",
+   "name": "Borges Calçados",
+   "tags": {
+    "name": "Borges Calçados",
+    "shop": "shoes",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/3717563971",
+   "lat": -12.980854,
+   "lon": -38.495561,
+   "kind": "amenity/fuel",
+   "name": "BR",
+   "tags": {
+    "name": "BR",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/619006882",
+   "lat": -12.982429,
+   "lon": -38.503576,
+   "kind": "amenity/fuel",
+   "name": "BR",
+   "tags": {
+    "name": "BR",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/1274740058",
+   "lat": -12.983016,
+   "lon": -38.482005,
+   "kind": "amenity/fuel",
+   "name": "BR",
+   "tags": {
+    "name": "BR",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/830785560",
+   "lat": -12.983716,
+   "lon": -38.492769,
+   "kind": "amenity/fuel",
+   "name": "BR",
+   "tags": {
+    "name": "BR",
+    "amenity": "fuel",
+    "addr:street": "Avenida Mário Leal Ferreira",
+    "addr:postcode": "40285-600",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13968087466",
+   "lat": -12.983138,
+   "lon": -38.481808,
+   "kind": "shop/convenience",
+   "name": "BR Mania",
+   "tags": {
+    "name": "BR Mania",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/7194091983",
+   "lat": -12.982796,
+   "lon": -38.498408,
+   "kind": "amenity/bank",
+   "name": "Bradesco",
+   "tags": {
+    "name": "Bradesco",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/14166704042",
+   "lat": -12.989612,
+   "lon": -38.490806,
+   "kind": "amenity/dentist",
+   "name": "Brotas Oral Excellence",
+   "tags": {
+    "name": "Brotas Oral Excellence",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador",
+    "phone": "+55 71 3356-2400"
+   }
+  },
+  {
+   "id": "node/14273443572",
+   "lat": -12.985441,
+   "lon": -38.50236,
+   "kind": "shop/hairdresser",
+   "name": "Brutus Barbearia",
+   "tags": {
+    "name": "Brutus Barbearia",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/14137220090",
+   "lat": -12.974358,
+   "lon": -38.494015,
+   "kind": "amenity/bank",
+   "name": "Caixa",
+   "tags": {
+    "name": "Caixa",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7756886306",
+   "lat": -12.989639,
+   "lon": -38.490461,
+   "kind": "amenity/bank",
+   "name": "Caixa Econômica Federal",
+   "tags": {
+    "name": "Caixa Econômica Federal",
+    "amenity": "bank",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13970285932",
+   "lat": -12.985714,
+   "lon": -38.497092,
+   "kind": "shop/tyres",
+   "name": "Calhambetto",
+   "tags": {
+    "name": "Calhambetto",
+    "shop": "tyres"
+   }
+  },
+  {
+   "id": "way/547125016",
+   "lat": -12.986249,
+   "lon": -38.499999,
+   "kind": "amenity/hospital",
+   "name": "CAPS II - Hospital Aristides Novis Saúde Mental",
+   "tags": {
+    "name": "CAPS II - Hospital Aristides Novis Saúde Mental",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Avenida Laurindo Regis",
+    "addr:postcode": "40240-550",
+    "opening_hours": "Mo, We-Fr 08:00-17:00; Tu 13:00-17:00",
+    "phone": "+55 71 3202 1024",
+    "website": "https://saude.salvador.ba.gov.br"
+   }
+  },
+  {
+   "id": "node/6022813551",
+   "lat": -12.973299,
+   "lon": -38.488679,
+   "kind": "amenity/kindergarten",
+   "name": "Caracol",
+   "tags": {
+    "name": "Caracol",
+    "amenity": "kindergarten",
+    "addr:street": "Rua Professor Alfredo Rocha",
+    "addr:housenumber": "438"
+   }
+  },
+  {
+   "id": "node/7194085513",
+   "lat": -12.982518,
+   "lon": -38.498521,
+   "kind": "shop/butcher",
+   "name": "Carnes e Cia",
+   "tags": {
+    "name": "Carnes e Cia",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/14136926374",
+   "lat": -12.990022,
+   "lon": -38.492892,
+   "kind": "amenity/clinic",
+   "name": "Caroline Dio Podóloga",
+   "tags": {
+    "name": "Caroline Dio Podóloga",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador",
+    "phone": "+557199181-0463"
+   }
+  },
+  {
+   "id": "way/1282031696",
+   "lat": -12.987814,
+   "lon": -38.491305,
+   "kind": "amenity/place_of_worship",
+   "name": "Casa de Oração Bezerra de Menezes",
+   "tags": {
+    "name": "Casa de Oração Bezerra de Menezes",
+    "amenity": "place_of_worship",
+    "addr:street": "Rua Bezerra de Menezes",
+    "addr:housenumber": "90",
+    "addr:postcode": "40283-530",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14281279578",
+   "lat": -12.9822,
+   "lon": -38.482565,
+   "kind": "shop/hardware",
+   "name": "Casa do Alumínio",
+   "tags": {
+    "name": "Casa do Alumínio",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "way/1362345773",
+   "lat": -12.97586,
+   "lon": -38.494983,
+   "kind": "shop/bed",
+   "name": "Casa Do Colcháo",
+   "tags": {
+    "name": "Casa Do Colcháo",
+    "shop": "bed"
+   }
+  },
+  {
+   "id": "node/14166645745",
+   "lat": -12.989584,
+   "lon": -38.490929,
+   "kind": "shop/confectionery",
+   "name": "Casa dos Bolos",
+   "tags": {
+    "name": "Casa dos Bolos",
+    "shop": "confectionery",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "218",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-18:00",
+    "phone": "+55 71 3102-5096",
+    "website": "https://www.casadebolos.com.br/onde-encontrar/?selected=67507939"
+   }
+  },
+  {
+   "id": "way/1278234385",
+   "lat": -12.986021,
+   "lon": -38.494449,
+   "kind": "shop/bed",
+   "name": "Casa dos colchões",
+   "tags": {
+    "name": "Casa dos colchões",
+    "shop": "bed",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador",
+    "phone": "+557199238-1963"
+   }
+  },
+  {
+   "id": "node/1492745663",
+   "lat": -12.983977,
+   "lon": -38.491328,
+   "kind": "shop/hardware",
+   "name": "Casa Eloy",
+   "tags": {
+    "name": "Casa Eloy",
+    "shop": "hardware",
+    "addr:street": "Rua Machado de Assis",
+    "addr:housenumber": "36E",
+    "addr:postcode": "40285-280",
+    "website": "https://casaeloy.com.br/"
+   }
+  },
+  {
+   "id": "way/380337449",
+   "lat": -12.978572,
+   "lon": -38.499819,
+   "kind": "amenity/fuel",
+   "name": "Casa Grande",
+   "tags": {
+    "name": "Casa Grande",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/379805929",
+   "lat": -12.975978,
+   "lon": -38.499229,
+   "kind": "amenity/restaurant",
+   "name": "Casarrara",
+   "tags": {
+    "name": "Casarrara",
+    "amenity": "restaurant",
+    "addr:housenumber": "199"
+   }
+  },
+  {
+   "id": "way/1277946154",
+   "lat": -12.989879,
+   "lon": -38.493733,
+   "kind": "amenity/kindergarten",
+   "name": "Casulo Escola",
+   "tags": {
+    "name": "Casulo Escola",
+    "amenity": "kindergarten",
+    "addr:street": "Rua Nossa Senhora de Guadalupe",
+    "addr:housenumber": "6",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588495088",
+   "lat": -12.973658,
+   "lon": -38.492212,
+   "kind": "amenity/language_school",
+   "name": "CCAA",
+   "tags": {
+    "name": "CCAA",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/4528696021",
+   "lat": -12.9805,
+   "lon": -38.489563,
+   "kind": "shop/beauty",
+   "name": "Central da Beleza",
+   "tags": {
+    "name": "Central da Beleza",
+    "shop": "beauty",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/49240089",
+   "lat": -12.986532,
+   "lon": -38.496409,
+   "kind": "amenity/marketplace",
+   "name": "Central de Abastecimento",
+   "tags": {
+    "name": "Central de Abastecimento",
+    "amenity": "marketplace",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14304351599",
+   "lat": -12.984352,
+   "lon": -38.490589,
+   "kind": "shop/car_repair",
+   "name": "Centro Automotivo Avenida",
+   "tags": {
+    "name": "Centro Automotivo Avenida",
+    "shop": "car_repair",
+    "phone": "+557198176-6610"
+   }
+  },
+  {
+   "id": "way/1310848367",
+   "lat": -12.987392,
+   "lon": -38.482738,
+   "kind": "amenity/kindergarten",
+   "name": "Centro Educacional Crescer e Florescer",
+   "tags": {
+    "name": "Centro Educacional Crescer e Florescer",
+    "amenity": "kindergarten",
+    "addr:street": "Rua Desembargador Antônio Bulcão",
+    "addr:housenumber": "33",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/4528696030",
+   "lat": -12.979462,
+   "lon": -38.490333,
+   "kind": "amenity/school",
+   "name": "Centro Educacional Educar",
+   "tags": {
+    "name": "Centro Educacional Educar",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/379806665",
+   "lat": -12.983011,
+   "lon": -38.503021,
+   "kind": "amenity/place_of_worship",
+   "name": "Centro Espírita Caminho da Luz",
+   "tags": {
+    "name": "Centro Espírita Caminho da Luz",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/13952008458",
+   "lat": -12.982229,
+   "lon": -38.499591,
+   "kind": "shop/lottery",
+   "name": "Centro Lotérico",
+   "tags": {
+    "name": "Centro Lotérico",
+    "shop": "lottery",
+    "addr:street": "Rua Boa Vista de Brotas",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1575175229",
+   "lat": -12.976177,
+   "lon": -38.494713,
+   "kind": "amenity/clinic",
+   "name": "Centro Médico Santa Bárbara",
+   "tags": {
+    "name": "Centro Médico Santa Bárbara",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Rua Barros Falcão",
+    "addr:city": "Salvador",
+    "phone": "+55713233-3315"
+   }
+  },
+  {
+   "id": "node/14265477694",
+   "lat": -12.98371,
+   "lon": -38.487528,
+   "kind": "amenity/kindergarten",
+   "name": "Centro Municipal de Educação Infantil Luís Eduardo Magalhães",
+   "tags": {
+    "name": "Centro Municipal de Educação Infantil Luís Eduardo Magalhães",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/1575175230",
+   "lat": -12.975687,
+   "lon": -38.494505,
+   "kind": "amenity/dentist",
+   "name": "Centro Odontológico Santa Bárbara",
+   "tags": {
+    "name": "Centro Odontológico Santa Bárbara",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "opening_hours": "Mo-Sa 07:00-18:00"
+   }
+  },
+  {
+   "id": "way/445918125",
+   "lat": -12.990344,
+   "lon": -38.493223,
+   "kind": "amenity/restaurant",
+   "name": "China & Pizza",
+   "tags": {
+    "name": "China & Pizza",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13588474392",
+   "lat": -12.974016,
+   "lon": -38.493215,
+   "kind": "amenity/fast_food",
+   "name": "Church's Chicken",
+   "tags": {
+    "name": "Church's Chicken",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/14107363310",
+   "lat": -12.988919,
+   "lon": -38.492582,
+   "kind": "amenity/restaurant",
+   "name": "Churrascaria e Pizzaria Buffallo Grill",
+   "tags": {
+    "name": "Churrascaria e Pizzaria Buffallo Grill",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador",
+    "phone": "+55713013-7639"
+   }
+  },
+  {
+   "id": "way/1278659889",
+   "lat": -12.986656,
+   "lon": -38.493481,
+   "kind": "amenity/clinic",
+   "name": "Clínica do Acupe",
+   "tags": {
+    "name": "Clínica do Acupe",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14228703431",
+   "lat": -12.985074,
+   "lon": -38.496355,
+   "kind": "amenity/clinic",
+   "name": "Clínica Dr Minuto",
+   "tags": {
+    "name": "Clínica Dr Minuto",
+    "amenity": "clinic",
+    "phone": "+557199915-1966"
+   }
+  },
+  {
+   "id": "way/1256730159",
+   "lat": -12.98349,
+   "lon": -38.496747,
+   "kind": "amenity/veterinary",
+   "name": "Clínica Veterinária RenalMed",
+   "tags": {
+    "name": "Clínica Veterinária RenalMed",
+    "amenity": "veterinary",
+    "opening_hours": "24/7",
+    "phone": "+55713233-7835"
+   }
+  },
+  {
+   "id": "node/14249462060",
+   "lat": -12.981978,
+   "lon": -38.499557,
+   "kind": "shop/pet",
+   "name": "Club Pet",
+   "tags": {
+    "name": "Club Pet",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "way/309906725",
+   "lat": -12.986448,
+   "lon": -38.493036,
+   "kind": "amenity/language_school",
+   "name": "CNA",
+   "tags": {
+    "name": "CNA",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "way/1305563283",
+   "lat": -12.989238,
+   "lon": -38.492171,
+   "kind": "amenity/dentist",
+   "name": "COAP - Clínica Odontológica do Acupe",
+   "tags": {
+    "name": "COAP - Clínica Odontológica do Acupe",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "180",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/7194103256",
+   "lat": -12.977774,
+   "lon": -38.500167,
+   "kind": "amenity/school",
+   "name": "Colégio Aliança",
+   "tags": {
+    "name": "Colégio Aliança",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1560522959",
+   "lat": -12.97713,
+   "lon": -38.496453,
+   "kind": "amenity/school",
+   "name": "Colégio Bom Jesus dos Milagres",
+   "tags": {
+    "name": "Colégio Bom Jesus dos Milagres",
+    "amenity": "school",
+    "addr:street": "Rua das Pitangueiras",
+    "addr:postcode": "40255-436",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1445871725",
+   "lat": -12.97413,
+   "lon": -38.49386,
+   "kind": "amenity/school",
+   "name": "Colégio Darcy Ribeiro",
+   "tags": {
+    "name": "Colégio Darcy Ribeiro",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1445871717",
+   "lat": -12.973734,
+   "lon": -38.494154,
+   "kind": "amenity/school",
+   "name": "Colégio Darcyzinho",
+   "tags": {
+    "name": "Colégio Darcyzinho",
+    "amenity": "school",
+    "addr:street": "Rua Santo Agostinho",
+    "addr:postcode": "40255-250",
+    "addr:city": "Salvador",
+    "phone": "+55713381-4045"
+   }
+  },
+  {
+   "id": "node/4528763224",
+   "lat": -12.981147,
+   "lon": -38.489094,
+   "kind": "amenity/school",
+   "name": "Colégio Estadual Cosme de Farias",
+   "tags": {
+    "name": "Colégio Estadual Cosme de Farias",
+    "amenity": "school",
+    "addr:street": "Rua do Campo da Bola"
+   }
+  },
+  {
+   "id": "way/309905636",
+   "lat": -12.98674,
+   "lon": -38.493936,
+   "kind": "amenity/school",
+   "name": "Colégio Estadual Góes Calmom",
+   "tags": {
+    "name": "Colégio Estadual Góes Calmom",
+    "amenity": "school",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1253085409",
+   "lat": -12.982429,
+   "lon": -38.50231,
+   "kind": "amenity/school",
+   "name": "Colégio Estadual Môa do Katendê",
+   "tags": {
+    "name": "Colégio Estadual Môa do Katendê",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1255430290",
+   "lat": -12.985419,
+   "lon": -38.495083,
+   "kind": "amenity/school",
+   "name": "Colégio Nossa Senhora da Conceição",
+   "tags": {
+    "name": "Colégio Nossa Senhora da Conceição",
+    "amenity": "school",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador",
+    "website": "https://cnscsalvador.com.br/"
+   }
+  },
+  {
+   "id": "node/2792713827",
+   "lat": -12.986022,
+   "lon": -38.492972,
+   "kind": "amenity/school",
+   "name": "Colégio O Delta",
+   "tags": {
+    "name": "Colégio O Delta",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1253085842",
+   "lat": -12.980673,
+   "lon": -38.499265,
+   "kind": "amenity/school",
+   "name": "Colégio Resgate",
+   "tags": {
+    "name": "Colégio Resgate",
+    "amenity": "school",
+    "addr:street": "Rua Senador Salgado Filho",
+    "addr:housenumber": "02",
+    "addr:postcode": "40271-100",
+    "addr:city": "Salvador",
+    "phone": "+55 71 2102-4300"
+   }
+  },
+  {
+   "id": "node/2792733322",
+   "lat": -12.986713,
+   "lon": -38.493015,
+   "kind": "shop/doityourself",
+   "name": "Construcão Casa América",
+   "tags": {
+    "name": "Construcão Casa América",
+    "shop": "doityourself"
+   }
+  },
+  {
+   "id": "node/14047650237",
+   "lat": -12.989992,
+   "lon": -38.490877,
+   "kind": "amenity/post_office",
+   "name": "Correios",
+   "tags": {
+    "name": "Correios",
+    "amenity": "post_office",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/14203463013",
+   "lat": -12.977409,
+   "lon": -38.495592,
+   "kind": "amenity/social_facility",
+   "name": "CRAS",
+   "tags": {
+    "name": "CRAS",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "node/14197557902",
+   "lat": -12.979666,
+   "lon": -38.49954,
+   "kind": "amenity/social_facility",
+   "name": "CRAS Divaldo Santos",
+   "tags": {
+    "name": "CRAS Divaldo Santos",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "node/11845617313",
+   "lat": -12.990831,
+   "lon": -38.493115,
+   "kind": "tourism/artwork",
+   "name": "Cristo",
+   "tags": {
+    "name": "Cristo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/14260309153",
+   "lat": -12.982449,
+   "lon": -38.498769,
+   "kind": "shop/pet",
+   "name": "CRT Aquarius",
+   "tags": {
+    "name": "CRT Aquarius",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "way/1303997021",
+   "lat": -12.989644,
+   "lon": -38.484075,
+   "kind": "office/engineer",
+   "name": "CS Construções e Empreendimentos",
+   "tags": {
+    "name": "CS Construções e Empreendimentos",
+    "office": "engineer",
+    "addr:street": "Rua Miguel Gustavo",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1253086078",
+   "lat": -12.980267,
+   "lon": -38.499938,
+   "kind": "office/government",
+   "name": "Defesa Civil",
+   "tags": {
+    "name": "Defesa Civil",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/547125015",
+   "lat": -12.99046,
+   "lon": -38.498492,
+   "kind": "amenity/police",
+   "name": "Delegacia Especializada em Atendimento a Mulher",
+   "tags": {
+    "name": "Delegacia Especializada em Atendimento a Mulher",
+    "amenity": "police",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1278932354",
+   "lat": -12.989804,
+   "lon": -38.491861,
+   "kind": "shop/deli",
+   "name": "Delicatessen Três Irmãos",
+   "tags": {
+    "name": "Delicatessen Três Irmãos",
+    "shop": "deli",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/6382322518",
+   "lat": -12.992257,
+   "lon": -38.492985,
+   "kind": "shop/bakery",
+   "name": "Delícia de Massa",
+   "tags": {
+    "name": "Delícia de Massa",
+    "shop": "bakery",
+    "addr:street": "Ladeira do Acupe",
+    "addr:housenumber": "67",
+    "addr:postcode": "40290-160",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14137088990",
+   "lat": -12.982759,
+   "lon": -38.496926,
+   "kind": "shop/beauty",
+   "name": "Depila Tudo",
+   "tags": {
+    "name": "Depila Tudo",
+    "shop": "beauty",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/14345733507",
+   "lat": -12.982285,
+   "lon": -38.499662,
+   "kind": "shop/variety_store",
+   "name": "Dez é 10",
+   "tags": {
+    "name": "Dez é 10",
+    "shop": "variety_store"
+   }
+  },
+  {
+   "id": "node/14145145407",
+   "lat": -12.973247,
+   "lon": -38.492971,
+   "kind": "craft/photographic_laboratory",
+   "name": "Diagnosom a+",
+   "tags": {
+    "name": "Diagnosom a+",
+    "craft": "photographic_laboratory",
+    "addr:housenumber": "1001"
+   }
+  },
+  {
+   "id": "node/13588494050",
+   "lat": -12.973747,
+   "lon": -38.492374,
+   "kind": "shop/chemist",
+   "name": "Drogaria da Gente",
+   "tags": {
+    "name": "Drogaria da Gente",
+    "shop": "chemist",
+    "phone": "+55713255-0202"
+   }
+  },
+  {
+   "id": "node/14137202220",
+   "lat": -12.973951,
+   "lon": -38.492935,
+   "kind": "amenity/pharmacy",
+   "name": "Drogaria Globo",
+   "tags": {
+    "name": "Drogaria Globo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/1278942070",
+   "lat": -12.989563,
+   "lon": -38.492366,
+   "kind": "amenity/pharmacy",
+   "name": "Drogaria São Paulo",
+   "tags": {
+    "name": "Drogaria São Paulo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "486",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador",
+    "opening_hours": "24/7",
+    "phone": "+55 71 99665-5039"
+   }
+  },
+  {
+   "id": "way/1362064059",
+   "lat": -12.973431,
+   "lon": -38.493255,
+   "kind": "amenity/pharmacy",
+   "name": "Drogaria São Paulo",
+   "tags": {
+    "name": "Drogaria São Paulo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/14159508029",
+   "lat": -12.98271,
+   "lon": -38.498617,
+   "kind": "amenity/pharmacy",
+   "name": "Drogasil",
+   "tags": {
+    "name": "Drogasil",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Frederico Costa",
+    "addr:housenumber": "123",
+    "addr:postcode": "40271-080",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su,PH 06:00-22:00"
+   }
+  },
+  {
+   "id": "way/1281998901",
+   "lat": -12.9914,
+   "lon": -38.485951,
+   "kind": "amenity/pharmacy",
+   "name": "Drogasil",
+   "tags": {
+    "name": "Drogasil",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/1303699863",
+   "lat": -12.973366,
+   "lon": -38.492255,
+   "kind": "amenity/pharmacy",
+   "name": "Drogasil",
+   "tags": {
+    "name": "Drogasil",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Raul Leite",
+    "addr:housenumber": "24",
+    "addr:postcode": "40270-010",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su 06:00-23:00"
+   }
+  },
+  {
+   "id": "way/1362345775",
+   "lat": -12.975667,
+   "lon": -38.494978,
+   "kind": "amenity/pharmacy",
+   "name": "Drogasil",
+   "tags": {
+    "name": "Drogasil",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Barros Falcão",
+    "addr:housenumber": "324",
+    "addr:postcode": "40255-370",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+55 71 3019-0734",
+    "website": "https://www.drogasil.com.br/"
+   }
+  },
+  {
+   "id": "way/445918123",
+   "lat": -12.988712,
+   "lon": -38.492613,
+   "kind": "amenity/pharmacy",
+   "name": "Drogasil",
+   "tags": {
+    "name": "Drogasil",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "166",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su 06:30-22:30",
+    "phone": "+55 71 3022-8823",
+    "website": "https://www.drogasil.com.br/"
+   }
+  },
+  {
+   "id": "node/14145132126",
+   "lat": -12.97355,
+   "lon": -38.492854,
+   "kind": "shop/mall",
+   "name": "Edifício Comercial Matatu",
+   "tags": {
+    "name": "Edifício Comercial Matatu",
+    "shop": "mall",
+    "addr:housenumber": "1021"
+   }
+  },
+  {
+   "id": "node/14169575924",
+   "lat": -12.991291,
+   "lon": -38.485867,
+   "kind": "shop/trade",
+   "name": "Edifício Master Center",
+   "tags": {
+    "name": "Edifício Master Center",
+    "shop": "trade",
+    "addr:housenumber": "323 / 1608"
+   }
+  },
+  {
+   "id": "node/10167938433",
+   "lat": -12.980442,
+   "lon": -38.487552,
+   "kind": "amenity/school",
+   "name": "Educandário Águia Albino",
+   "tags": {
+    "name": "Educandário Águia Albino",
+    "amenity": "school",
+    "addr:street": "Rua Heitor Dias",
+    "addr:housenumber": "10",
+    "addr:postcode": "40253-090",
+    "addr:city": "Salvador",
+    "phone": "+55 71 98163 6390"
+   }
+  },
+  {
+   "id": "node/7272683806",
+   "lat": -12.990111,
+   "lon": -38.50023,
+   "kind": "shop/deli",
+   "name": "Elpan",
+   "tags": {
+    "name": "Elpan",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/14185547261",
+   "lat": -12.991365,
+   "lon": -38.485769,
+   "kind": "amenity/clinic",
+   "name": "Emagrecentro",
+   "tags": {
+    "name": "Emagrecentro",
+    "amenity": "clinic",
+    "addr:housenumber": "325"
+   }
+  },
+  {
+   "id": "way/1265513180",
+   "lat": -12.99077,
+   "lon": -38.48868,
+   "kind": "amenity/college",
+   "name": "Escola Bahiana de Medicina",
+   "tags": {
+    "name": "Escola Bahiana de Medicina",
+    "amenity": "college",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1253447235",
+   "lat": -12.988557,
+   "lon": -38.5007,
+   "kind": "amenity/school",
+   "name": "Escola Estadual Maria Romana Calmo",
+   "tags": {
+    "name": "Escola Estadual Maria Romana Calmo",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/380337494",
+   "lat": -12.977955,
+   "lon": -38.499483,
+   "kind": "amenity/school",
+   "name": "Escola Municipal Maria Quitéria",
+   "tags": {
+    "name": "Escola Municipal Maria Quitéria",
+    "amenity": "school",
+    "addr:street": "Ladeira dos Galés",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14273441377",
+   "lat": -12.98416,
+   "lon": -38.486115,
+   "kind": "amenity/school",
+   "name": "Escola Municipal Olga Figueredo de Andrade",
+   "tags": {
+    "name": "Escola Municipal Olga Figueredo de Andrade",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/14444178004",
+   "lat": -12.976997,
+   "lon": -38.500667,
+   "kind": "amenity/kindergarten",
+   "name": "Escola Municipal Ruy de Lima Maltez",
+   "tags": {
+    "name": "Escola Municipal Ruy de Lima Maltez",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/379968511",
+   "lat": -12.980991,
+   "lon": -38.500737,
+   "kind": "amenity/school",
+   "name": "Escola Municipal Visconde de Cayro",
+   "tags": {
+    "name": "Escola Municipal Visconde de Cayro",
+    "amenity": "school",
+    "addr:street": "Rua Frederico Costa",
+    "addr:housenumber": "73",
+    "addr:postcode": "40271-080",
+    "addr:city": "Salvador",
+    "phone": "+55 71 3202-0035",
+    "website": "https://educacao3.salvador.ba.gov.br/escolas/emviscondebrotas/"
+   }
+  },
+  {
+   "id": "way/377506199",
+   "lat": -12.974721,
+   "lon": -38.499679,
+   "kind": "amenity/school",
+   "name": "Escola Nova Disneylândia",
+   "tags": {
+    "name": "Escola Nova Disneylândia",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/1177437039",
+   "lat": -12.98892,
+   "lon": -38.484106,
+   "kind": "amenity/kindergarten",
+   "name": "Escola Pirlilim",
+   "tags": {
+    "name": "Escola Pirlilim",
+    "amenity": "kindergarten",
+    "addr:street": "Rua Miguel Gustavo",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/8895869281",
+   "lat": -12.983852,
+   "lon": -38.502276,
+   "kind": "amenity/college",
+   "name": "Escola Winnie Mandela",
+   "tags": {
+    "name": "Escola Winnie Mandela",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "way/1277949508",
+   "lat": -12.988724,
+   "lon": -38.493054,
+   "kind": "amenity/pub",
+   "name": "Espetinho",
+   "tags": {
+    "name": "Espetinho",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/6382307224",
+   "lat": -12.99097,
+   "lon": -38.494151,
+   "kind": "amenity/restaurant",
+   "name": "Esquina do Almirante",
+   "tags": {
+    "name": "Esquina do Almirante",
+    "amenity": "restaurant",
+    "addr:street": "Rua Almirante Amynthas Jorge",
+    "addr:housenumber": "8",
+    "addr:postcode": "40290-300",
+    "addr:city": "Salvador",
+    "phone": "+55713276-2616"
+   }
+  },
+  {
+   "id": "way/379943547",
+   "lat": -12.982317,
+   "lon": -38.499758,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Droga Farma Popular",
+   "tags": {
+    "name": "Farmacia Droga Farma Popular",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/14246457365",
+   "lat": -12.977376,
+   "lon": -38.489182,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Guerra",
+   "tags": {
+    "name": "Farmácia Guerra",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/14145153308",
+   "lat": -12.973026,
+   "lon": -38.493176,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Magalhães",
+   "tags": {
+    "name": "Farmácia Magalhães",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4528696024",
+   "lat": -12.980487,
+   "lon": -38.489829,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Magalhães",
+   "tags": {
+    "name": "Farmácia Magalhães",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/4528696020",
+   "lat": -12.980589,
+   "lon": -38.489367,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Sant'Ana",
+   "tags": {
+    "name": "Farmácia Sant'Ana",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4528696018",
+   "lat": -12.980485,
+   "lon": -38.489041,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Ventim",
+   "tags": {
+    "name": "Farmácia Ventim",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/14145141347",
+   "lat": -12.973788,
+   "lon": -38.492301,
+   "kind": "amenity/restaurant",
+   "name": "Farofa de Mainha",
+   "tags": {
+    "name": "Farofa de Mainha",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3717563973",
+   "lat": -12.984162,
+   "lon": -38.483157,
+   "kind": "shop/car",
+   "name": "Fiat",
+   "tags": {
+    "name": "Fiat",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/4732015096",
+   "lat": -12.981732,
+   "lon": -38.50361,
+   "kind": "craft/electrician",
+   "name": "Fifi",
+   "tags": {
+    "name": "Fifi",
+    "craft": "electrician"
+   }
+  },
+  {
+   "id": "node/13588488381",
+   "lat": -12.974925,
+   "lon": -38.490556,
+   "kind": "shop/supermarket",
+   "name": "Fort",
+   "tags": {
+    "name": "Fort",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/445918121",
+   "lat": -12.988083,
+   "lon": -38.492559,
+   "kind": "shop/supermarket",
+   "name": "Fort Supermercados",
+   "tags": {
+    "name": "Fort Supermercados",
+    "shop": "supermarket",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/7632686724",
+   "lat": -12.978373,
+   "lon": -38.499359,
+   "kind": "amenity/arts_centre",
+   "name": "Fórum de Cultura da Bahia",
+   "tags": {
+    "name": "Fórum de Cultura da Bahia",
+    "amenity": "arts_centre",
+    "addr:street": "Rua das Pitangueiras",
+    "addr:housenumber": "272",
+    "addr:postcode": "40255436",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14246360109",
+   "lat": -12.973577,
+   "lon": -38.492439,
+   "kind": "shop/medical_supply",
+   "name": "Fralmed",
+   "tags": {
+    "name": "Fralmed",
+    "shop": "medical_supply",
+    "phone": "+55713066-6781"
+   }
+  },
+  {
+   "id": "way/48880484",
+   "lat": -12.982446,
+   "lon": -38.493029,
+   "kind": "craft/hvac",
+   "name": "Frigelar - Ar Condicionado e Refrigeração",
+   "tags": {
+    "name": "Frigelar - Ar Condicionado e Refrigeração",
+    "craft": "hvac"
+   }
+  },
+  {
+   "id": "node/14166696387",
+   "lat": -12.986211,
+   "lon": -38.493424,
+   "kind": "shop/frozen_food",
+   "name": "Fruit Polpa de Frutas",
+   "tags": {
+    "name": "Fruit Polpa de Frutas",
+    "shop": "frozen_food"
+   }
+  },
+  {
+   "id": "way/1278941952",
+   "lat": -12.989507,
+   "lon": -38.492686,
+   "kind": "shop/greengrocer",
+   "name": "Frutas & Frios",
+   "tags": {
+    "name": "Frutas & Frios",
+    "shop": "greengrocer",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1318145248",
+   "lat": -12.978884,
+   "lon": -38.497316,
+   "kind": "office/foundation",
+   "name": "FUNDAC",
+   "tags": {
+    "name": "FUNDAC",
+    "office": "foundation",
+    "addr:street": "Rua das Pitangueiras",
+    "addr:housenumber": "26",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/2830412402",
+   "lat": -12.980083,
+   "lon": -38.496549,
+   "kind": "amenity/prison",
+   "name": "Fundação da Criança e do Adolescente",
+   "tags": {
+    "name": "Fundação da Criança e do Adolescente",
+    "amenity": "prison",
+    "website": "http://www.fundac.ba.gov.br/"
+   }
+  },
+  {
+   "id": "node/13990391488",
+   "lat": -12.991311,
+   "lon": -38.486258,
+   "kind": "shop/funeral_directors",
+   "name": "Funerária Sacramento",
+   "tags": {
+    "name": "Funerária Sacramento",
+    "shop": "funeral_directors"
+   }
+  },
+  {
+   "id": "node/14192176036",
+   "lat": -12.991036,
+   "lon": -38.493443,
+   "kind": "shop/mall",
+   "name": "Galeria Horizonte",
+   "tags": {
+    "name": "Galeria Horizonte",
+    "shop": "mall",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/14261331644",
+   "lat": -12.984815,
+   "lon": -38.497187,
+   "kind": "shop/car_repair",
+   "name": "Gas Point",
+   "tags": {
+    "name": "Gas Point",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "way/103595130",
+   "lat": -12.982641,
+   "lon": -38.499312,
+   "kind": "shop/supermarket",
+   "name": "GBarbosa",
+   "tags": {
+    "name": "GBarbosa",
+    "shop": "supermarket",
+    "addr:street": "Rua Frederico Costa",
+    "addr:housenumber": "534",
+    "addr:postcode": "40271-080",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 07:00-20:00; Su 07:30-14:00",
+    "website": "https://www.gbarbosa.com.br/"
+   }
+  },
+  {
+   "id": "way/1278933087",
+   "lat": -12.991296,
+   "lon": -38.491711,
+   "kind": "amenity/school",
+   "name": "Geração 10",
+   "tags": {
+    "name": "Geração 10",
+    "amenity": "school",
+    "addr:street": "Rua Otacílio Santos",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1177437047",
+   "lat": -12.989319,
+   "lon": -38.492601,
+   "kind": "shop/supermarket",
+   "name": "GMIX",
+   "tags": {
+    "name": "GMIX",
+    "shop": "supermarket",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14246284483",
+   "lat": -12.97324,
+   "lon": -38.493346,
+   "kind": "amenity/clinic",
+   "name": "Goldclin",
+   "tags": {
+    "name": "Goldclin",
+    "amenity": "clinic",
+    "addr:housenumber": "https://clinicagoldclin.com.br"
+   }
+  },
+  {
+   "id": "node/7194091170",
+   "lat": -12.982728,
+   "lon": -38.49868,
+   "kind": "amenity/restaurant",
+   "name": "Green Kilo",
+   "tags": {
+    "name": "Green Kilo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/379806577",
+   "lat": -12.983041,
+   "lon": -38.503475,
+   "kind": "healthcare/laboratory",
+   "name": "Hapvida Dique",
+   "tags": {
+    "name": "Hapvida Dique",
+    "healthcare": "laboratory",
+    "addr:street": "Avenida Vasco da Gama",
+    "addr:housenumber": "206",
+    "addr:postcode": "40240-090",
+    "addr:city": "Salvador",
+    "phone": "+55 71 4002-3633",
+    "website": "https://www.hapvida.com.br/"
+   }
+  },
+  {
+   "id": "node/7194076468",
+   "lat": -12.982475,
+   "lon": -38.498795,
+   "kind": "shop/tattoo",
+   "name": "Haribol Tattoo & Arte",
+   "tags": {
+    "name": "Haribol Tattoo & Arte",
+    "shop": "tattoo"
+   }
+  },
+  {
+   "id": "node/14228641045",
+   "lat": -12.984936,
+   "lon": -38.496412,
+   "kind": "shop/car_parts",
+   "name": "Heliar Service",
+   "tags": {
+    "name": "Heliar Service",
+    "shop": "car_parts",
+    "phone": "+557199418-4151"
+   }
+  },
+  {
+   "id": "way/1253086841",
+   "lat": -12.979617,
+   "lon": -38.499869,
+   "kind": "shop/garden_centre",
+   "name": "Holambelo",
+   "tags": {
+    "name": "Holambelo",
+    "shop": "garden_centre"
+   }
+  },
+  {
+   "id": "node/3717563972",
+   "lat": -12.984835,
+   "lon": -38.48933,
+   "kind": "shop/car",
+   "name": "Honda Ares Motos",
+   "tags": {
+    "name": "Honda Ares Motos",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "way/296221658",
+   "lat": -12.991071,
+   "lon": -38.493658,
+   "kind": "shop/mall",
+   "name": "Horizonte Empresarial",
+   "tags": {
+    "name": "Horizonte Empresarial",
+    "shop": "mall",
+    "addr:street": "Rua Cruz e Souza"
+   }
+  },
+  {
+   "id": "way/1280736980",
+   "lat": -12.990519,
+   "lon": -38.485968,
+   "kind": "amenity/hospital",
+   "name": "Hospital Aristides Maltez",
+   "tags": {
+    "name": "Hospital Aristides Maltez",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1551517690",
+   "lat": -12.989916,
+   "lon": -38.488607,
+   "kind": "amenity/hospital",
+   "name": "Hospital de Brotas",
+   "tags": {
+    "name": "Hospital de Brotas",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "1291",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador",
+    "website": "https://hospitaldebrotas.com.br/"
+   }
+  },
+  {
+   "id": "way/1253404475",
+   "lat": -12.981693,
+   "lon": -38.49618,
+   "kind": "tourism/hotel",
+   "name": "Hotel Aquarena",
+   "tags": {
+    "name": "Hotel Aquarena",
+    "tourism": "hotel",
+    "addr:street": "Rua Rodolfo Pimentel",
+    "addr:city": "Salvador",
+    "phone": "+55713041-3400"
+   }
+  },
+  {
+   "id": "node/13588480374",
+   "lat": -12.975514,
+   "lon": -38.487726,
+   "kind": "shop/convenience",
+   "name": "Ideal",
+   "tags": {
+    "name": "Ideal",
+    "shop": "convenience",
+    "addr:street": "Rua Luiz Anselmo",
+    "addr:housenumber": "149"
+   }
+  },
+  {
+   "id": "node/7757118246",
+   "lat": -12.991846,
+   "lon": -38.496514,
+   "kind": "leisure/fitness_centre",
+   "name": "Ideal Academia",
+   "tags": {
+    "name": "Ideal Academia",
+    "leisure": "fitness_centre",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:housenumber": "368",
+    "addr:postcode": "40240-325",
+    "addr:city": "Salvador",
+    "website": "https://idealacademia.com.br/"
+   }
+  },
+  {
+   "id": "node/13588471888",
+   "lat": -12.975345,
+   "lon": -38.487063,
+   "kind": "amenity/place_of_worship",
+   "name": "Igrecia Pentecostal Unida do Brasil",
+   "tags": {
+    "name": "Igrecia Pentecostal Unida do Brasil",
+    "amenity": "place_of_worship",
+    "addr:street": "Rua Luiz Anselmo",
+    "addr:housenumber": "138"
+   }
+  },
+  {
+   "id": "way/1254365515",
+   "lat": -12.986091,
+   "lon": -38.502857,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Adventista do Sétimo Dia",
+   "tags": {
+    "name": "Igreja Adventista do Sétimo Dia",
+    "amenity": "place_of_worship",
+    "addr:street": "Rua Almirante Alves Câmara"
+   }
+  },
+  {
+   "id": "way/380187243",
+   "lat": -12.980725,
+   "lon": -38.500268,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Batista de Brotas",
+   "tags": {
+    "name": "Igreja Batista de Brotas",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/379943525",
+   "lat": -12.983249,
+   "lon": -38.500918,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Batista Exodus",
+   "tags": {
+    "name": "Igreja Batista Exodus",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4528696022",
+   "lat": -12.980488,
+   "lon": -38.489645,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Batista Manancial da Vida",
+   "tags": {
+    "name": "Igreja Batista Manancial da Vida",
+    "amenity": "place_of_worship",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/1318142712",
+   "lat": -12.977908,
+   "lon": -38.497309,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Batista Regular de Brotas",
+   "tags": {
+    "name": "Igreja Batista Regular de Brotas",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/381985537",
+   "lat": -12.990148,
+   "lon": -38.488314,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja de Jesus Cristo do Santos do Últimos Dias",
+   "tags": {
+    "name": "Igreja de Jesus Cristo do Santos do Últimos Dias",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14246528132",
+   "lat": -12.977475,
+   "lon": -38.487972,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Universal",
+   "tags": {
+    "name": "Igreja Universal",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/381985030",
+   "lat": -12.990147,
+   "lon": -38.48814,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Universal do Reino de Deus",
+   "tags": {
+    "name": "Igreja Universal do Reino de Deus",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1388631770",
+   "lat": -12.981101,
+   "lon": -38.483298,
+   "kind": "amenity/place_of_worship",
+   "name": "Ilê axé obá kaiodê",
+   "tags": {
+    "name": "Ilê axé obá kaiodê",
+    "amenity": "place_of_worship",
+    "addr:street": "1ª Travessa do Siri-Siri",
+    "addr:housenumber": "27",
+    "addr:postcode": "40250-390",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/865127422",
+   "lat": -12.990405,
+   "lon": -38.492939,
+   "kind": "shop/houseware",
+   "name": "Impacto",
+   "tags": {
+    "name": "Impacto",
+    "shop": "houseware",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14261451294",
+   "lat": -12.985275,
+   "lon": -38.497089,
+   "kind": "shop/car_parts",
+   "name": "Império",
+   "tags": {
+    "name": "Império",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "node/2584871973",
+   "lat": -12.982709,
+   "lon": -38.496634,
+   "kind": "office/government",
+   "name": "Instituto Nacional de Seguridade Social",
+   "tags": {
+    "name": "Instituto Nacional de Seguridade Social",
+    "office": "government",
+    "addr:street": "Avenida Dom João VI",
+    "addr:postcode": "40255-060",
+    "opening_hours": "Mo-Fr 08:00-18:00; PH off"
+   }
+  },
+  {
+   "id": "node/14169532110",
+   "lat": -12.978113,
+   "lon": -38.499822,
+   "kind": "shop/appliance",
+   "name": "JR",
+   "tags": {
+    "name": "JR",
+    "shop": "appliance"
+   }
+  },
+  {
+   "id": "node/14145119923",
+   "lat": -12.973057,
+   "lon": -38.492341,
+   "kind": "shop/confectionery",
+   "name": "Juvan",
+   "tags": {
+    "name": "Juvan",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/14228697555",
+   "lat": -12.985024,
+   "lon": -38.497129,
+   "kind": "shop/car_repair",
+   "name": "Katiza",
+   "tags": {
+    "name": "Katiza",
+    "shop": "car_repair",
+    "phone": "+55713244-2540;+55713037-7996"
+   }
+  },
+  {
+   "id": "node/14051298340",
+   "lat": -12.989566,
+   "lon": -38.492976,
+   "kind": "amenity/school",
+   "name": "Kumon",
+   "tags": {
+    "name": "Kumon",
+    "amenity": "school",
+    "website": "https://www.kumon.com.br/ba/acupe-de-brotas/"
+   }
+  },
+  {
+   "id": "node/13265923871",
+   "lat": -12.973545,
+   "lon": -38.493178,
+   "kind": "healthcare/laboratory",
+   "name": "Labchecap",
+   "tags": {
+    "name": "Labchecap",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Sa 06:00-12:00"
+   }
+  },
+  {
+   "id": "node/14137069905",
+   "lat": -12.98276,
+   "lon": -38.497657,
+   "kind": "healthcare/laboratory",
+   "name": "Labchecap",
+   "tags": {
+    "name": "Labchecap",
+    "healthcare": "laboratory",
+    "addr:street": "Rua Frederico Costa",
+    "addr:housenumber": "686",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 06:00-12:00",
+    "phone": "+55 71 3345-8200",
+    "website": "https://www.labchecap.com.br/unidades/salvador/labchecap-brotas-frederico-costa/index.html"
+   }
+  },
+  {
+   "id": "way/285590006",
+   "lat": -12.977422,
+   "lon": -38.496022,
+   "kind": "leisure/park",
+   "name": "Largo dos Paranhos",
+   "tags": {
+    "name": "Largo dos Paranhos",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13907750879",
+   "lat": -12.983752,
+   "lon": -38.49465,
+   "kind": "shop/laundry",
+   "name": "Lavanderia 60 Minutos",
+   "tags": {
+    "name": "Lavanderia 60 Minutos",
+    "shop": "laundry",
+    "addr:street": "Avenida Mário Leal Ferreira",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1566866628",
+   "lat": -12.984454,
+   "lon": -38.48362,
+   "kind": "amenity/place_of_worship",
+   "name": "LBV",
+   "tags": {
+    "name": "LBV",
+    "amenity": "place_of_worship",
+    "addr:street": "Rua Odilon Dórea",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/1253406214",
+   "lat": -12.982802,
+   "lon": -38.498241,
+   "kind": "healthcare/laboratory",
+   "name": "Leme",
+   "tags": {
+    "name": "Leme",
+    "healthcare": "laboratory",
+    "addr:street": "Rua Frederico Costa",
+    "addr:city": "Salvador",
+    "website": "https://lableme.com.br/"
+   }
+  },
+  {
+   "id": "node/4528696029",
+   "lat": -12.980265,
+   "lon": -38.491106,
+   "kind": "shop/clothes",
+   "name": "Lena Moda Íntima",
+   "tags": {
+    "name": "Lena Moda Íntima",
+    "shop": "clothes",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/1569158238",
+   "lat": -12.984099,
+   "lon": -38.492473,
+   "kind": "amenity/sanitary_dump_station",
+   "name": "Limpcano",
+   "tags": {
+    "name": "Limpcano",
+    "amenity": "sanitary_dump_station",
+    "phone": "+55713356-4555"
+   }
+  },
+  {
+   "id": "node/13973125033",
+   "lat": -12.983223,
+   "lon": -38.481867,
+   "kind": "shop/laundry",
+   "name": "Link",
+   "tags": {
+    "name": "Link",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/14265275785",
+   "lat": -12.981744,
+   "lon": -38.499484,
+   "kind": "shop/variety_store",
+   "name": "Loja Guedes",
+   "tags": {
+    "name": "Loja Guedes",
+    "shop": "variety_store",
+    "addr:housenumber": "1934"
+   }
+  },
+  {
+   "id": "way/1277947274",
+   "lat": -12.989453,
+   "lon": -38.493048,
+   "kind": "amenity/place_of_worship",
+   "name": "Loja Maçônica Filhos de Salomão",
+   "tags": {
+    "name": "Loja Maçônica Filhos de Salomão",
+    "amenity": "place_of_worship",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/865127423",
+   "lat": -12.99033,
+   "lon": -38.492941,
+   "kind": "shop/hardware",
+   "name": "Lojão do Acupe",
+   "tags": {
+    "name": "Lojão do Acupe",
+    "shop": "hardware",
+    "addr:street": "Ladeira do Acupe",
+    "addr:housenumber": "145",
+    "addr:city": "Salvador",
+    "phone": "+557199944-4416"
+   }
+  },
+  {
+   "id": "node/14304080437",
+   "lat": -12.991387,
+   "lon": -38.485867,
+   "kind": "shop/clothes",
+   "name": "Lojão Moda",
+   "tags": {
+    "name": "Lojão Moda",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13907752660",
+   "lat": -12.983594,
+   "lon": -38.495146,
+   "kind": "shop/lottery",
+   "name": "Loteria Caixa",
+   "tags": {
+    "name": "Loteria Caixa",
+    "shop": "lottery"
+   }
+  },
+  {
+   "id": "node/14169546109",
+   "lat": -12.985831,
+   "lon": -38.494318,
+   "kind": "shop/lottery",
+   "name": "Loteria Nota 10",
+   "tags": {
+    "name": "Loteria Nota 10",
+    "shop": "lottery"
+   }
+  },
+  {
+   "id": "node/7194105319",
+   "lat": -12.982423,
+   "lon": -38.4989,
+   "kind": "shop/clothes",
+   "name": "Lyus",
+   "tags": {
+    "name": "Lyus",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/7194101362",
+   "lat": -12.982523,
+   "lon": -38.498606,
+   "kind": "shop/beauty",
+   "name": "M D",
+   "tags": {
+    "name": "M D",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/14304231099",
+   "lat": -12.984747,
+   "lon": -38.496536,
+   "kind": "shop/car_repair",
+   "name": "M7 Cars",
+   "tags": {
+    "name": "M7 Cars",
+    "shop": "car_repair",
+    "phone": "+557198809-9669"
+   }
+  },
+  {
+   "id": "node/14137088996",
+   "lat": -12.975873,
+   "lon": -38.500835,
+   "kind": "shop/motorcycle_repair",
+   "name": "Magayver Moto Center",
+   "tags": {
+    "name": "Magayver Moto Center",
+    "shop": "motorcycle_repair"
+   }
+  },
+  {
+   "id": "node/14265276666",
+   "lat": -12.980528,
+   "lon": -38.500893,
+   "kind": "shop/variety_store",
+   "name": "MaisAV",
+   "tags": {
+    "name": "MaisAV",
+    "shop": "variety_store"
+   }
+  },
+  {
+   "id": "node/626795989",
+   "lat": -12.979382,
+   "lon": -38.499896,
+   "kind": "amenity/pharmacy",
+   "name": "Manu",
+   "tags": {
+    "name": "Manu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/14252204857",
+   "lat": -12.982786,
+   "lon": -38.499119,
+   "kind": "amenity/dentist",
+   "name": "Margareth Macedo",
+   "tags": {
+    "name": "Margareth Macedo",
+    "amenity": "dentist",
+    "addr:housenumber": "+557199715-4321"
+   }
+  },
+  {
+   "id": "node/7194110105",
+   "lat": -12.982738,
+   "lon": -38.497916,
+   "kind": "shop/clothes",
+   "name": "Maria Bella",
+   "tags": {
+    "name": "Maria Bella",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1312421129",
+   "lat": -12.984458,
+   "lon": -38.490325,
+   "kind": "shop/car",
+   "name": "Mario Veículos",
+   "tags": {
+    "name": "Mario Veículos",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/14166659494",
+   "lat": -12.978477,
+   "lon": -38.497751,
+   "kind": "shop/beauty",
+   "name": "Mary Fashion",
+   "tags": {
+    "name": "Mary Fashion",
+    "shop": "beauty",
+    "phone": "+557198552-2629"
+   }
+  },
+  {
+   "id": "node/14070351203",
+   "lat": -12.991323,
+   "lon": -38.486035,
+   "kind": "shop/hardware",
+   "name": "Master",
+   "tags": {
+    "name": "Master",
+    "shop": "hardware",
+    "phone": "+55713356-3982"
+   }
+  },
+  {
+   "id": "node/14433802081",
+   "lat": -12.981341,
+   "lon": -38.482514,
+   "kind": "amenity/fuel",
+   "name": "Menor Preço",
+   "tags": {
+    "name": "Menor Preço",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/865127417",
+   "lat": -12.990482,
+   "lon": -38.492965,
+   "kind": "amenity/marketplace",
+   "name": "Mercado Acupe",
+   "tags": {
+    "name": "Mercado Acupe",
+    "amenity": "marketplace",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588497123",
+   "lat": -12.974767,
+   "lon": -38.494007,
+   "kind": "shop/supermarket",
+   "name": "Mercado Três Irmãos",
+   "tags": {
+    "name": "Mercado Três Irmãos",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/830791292",
+   "lat": -12.992688,
+   "lon": -38.495437,
+   "kind": "shop/supermarket",
+   "name": "Mercantil Atacado",
+   "tags": {
+    "name": "Mercantil Atacado",
+    "shop": "supermarket",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:housenumber": "304",
+    "addr:postcode": "40290-500",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 07:00-15:00",
+    "website": "https://www.mercantilatacado.com.br/lojas"
+   }
+  },
+  {
+   "id": "way/1312419871",
+   "lat": -12.98425,
+   "lon": -38.490819,
+   "kind": "shop/hardware",
+   "name": "MGC",
+   "tags": {
+    "name": "MGC",
+    "shop": "hardware",
+    "phone": "+55713356-5839"
+   }
+  },
+  {
+   "id": "way/1277919628",
+   "lat": -12.991686,
+   "lon": -38.493142,
+   "kind": "amenity/place_of_worship",
+   "name": "Ministério Deus do Amor",
+   "tags": {
+    "name": "Ministério Deus do Amor",
+    "amenity": "place_of_worship",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/9560310598",
+   "lat": -12.984203,
+   "lon": -38.495917,
+   "kind": "shop/florist",
+   "name": "Mirla flores",
+   "tags": {
+    "name": "Mirla flores",
+    "shop": "florist",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "117",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14246511277",
+   "lat": -12.976783,
+   "lon": -38.490238,
+   "kind": "shop/supermarket",
+   "name": "Mix Bahia",
+   "tags": {
+    "name": "Mix Bahia",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/1278942072",
+   "lat": -12.989374,
+   "lon": -38.492524,
+   "kind": "shop/supermarket",
+   "name": "Mix Supermercado",
+   "tags": {
+    "name": "Mix Supermercado",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/14070350497",
+   "lat": -12.990922,
+   "lon": -38.487695,
+   "kind": "shop/estate_agent",
+   "name": "Neiva Imóveis",
+   "tags": {
+    "name": "Neiva Imóveis",
+    "shop": "estate_agent"
+   }
+  },
+  {
+   "id": "node/4528696027",
+   "lat": -12.98037,
+   "lon": -38.491354,
+   "kind": "shop/jewelry",
+   "name": "Nilton Folheados",
+   "tags": {
+    "name": "Nilton Folheados",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "way/1445872518",
+   "lat": -12.973762,
+   "lon": -38.493327,
+   "kind": "amenity/pharmacy",
+   "name": "Nova Farma",
+   "tags": {
+    "name": "Nova Farma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/1282023837",
+   "lat": -12.985681,
+   "lon": -38.494433,
+   "kind": "shop/supermarket",
+   "name": "NSG Mercadinho",
+   "tags": {
+    "name": "NSG Mercadinho",
+    "shop": "supermarket",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14166653276",
+   "lat": -12.986253,
+   "lon": -38.493495,
+   "kind": "amenity/bicycle_repair_station",
+   "name": "Oficina da Bike",
+   "tags": {
+    "name": "Oficina da Bike",
+    "amenity": "bicycle_repair_station"
+   }
+  },
+  {
+   "id": "node/14261191830",
+   "lat": -12.985133,
+   "lon": -38.497102,
+   "kind": "shop/car_repair",
+   "name": "Ogunjá Ar",
+   "tags": {
+    "name": "Ogunjá Ar",
+    "shop": "car_repair",
+    "phone": "+557198838-5958"
+   }
+  },
+  {
+   "id": "node/14260524493",
+   "lat": -12.985199,
+   "lon": -38.49709,
+   "kind": "shop/car_repair",
+   "name": "Ogunjá Auto Center",
+   "tags": {
+    "name": "Ogunjá Auto Center",
+    "shop": "car_repair",
+    "addr:street": "Avenida General Graça Lessa",
+    "phone": "+55713016-5294"
+   }
+  },
+  {
+   "id": "node/13970292488",
+   "lat": -12.984052,
+   "lon": -38.496838,
+   "kind": "shop/tyres",
+   "name": "Ogunjá Pneus e Rodas",
+   "tags": {
+    "name": "Ogunjá Pneus e Rodas",
+    "shop": "tyres"
+   }
+  },
+  {
+   "id": "node/13970453546",
+   "lat": -12.985928,
+   "lon": -38.49708,
+   "kind": "amenity/Centro automotivo",
+   "name": "Ogunjá Radiadores",
+   "tags": {
+    "name": "Ogunjá Radiadores",
+    "amenity": "Centro automotivo",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/14145113083",
+   "lat": -12.973373,
+   "lon": -38.492922,
+   "kind": "shop/bed",
+   "name": "Ortobom",
+   "tags": {
+    "name": "Ortobom",
+    "shop": "bed"
+   }
+  },
+  {
+   "id": "node/14345717459",
+   "lat": -12.977188,
+   "lon": -38.495746,
+   "kind": "craft/optician",
+   "name": "Otica Onyx",
+   "tags": {
+    "name": "Otica Onyx",
+    "craft": "optician"
+   }
+  },
+  {
+   "id": "way/1474284508",
+   "lat": -12.979057,
+   "lon": -38.500311,
+   "kind": "craft/optician",
+   "name": "Oticas Diniz",
+   "tags": {
+    "name": "Oticas Diniz",
+    "craft": "optician",
+    "addr:street": "Rua Álvaro Adorno",
+    "addr:housenumber": "35"
+   }
+  },
+  {
+   "id": "way/1577192846",
+   "lat": -12.989268,
+   "lon": -38.495,
+   "kind": "amenity/bar",
+   "name": "Outbêco",
+   "tags": {
+    "name": "Outbêco",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4528696035",
+   "lat": -12.979348,
+   "lon": -38.490897,
+   "kind": "shop/bakery",
+   "name": "Padaria Andrade",
+   "tags": {
+    "name": "Padaria Andrade",
+    "shop": "bakery",
+    "addr:street": "Av. Murici"
+   }
+  },
+  {
+   "id": "way/1305653843",
+   "lat": -12.988218,
+   "lon": -38.492605,
+   "kind": "amenity/pharmacy",
+   "name": "Pague Menos",
+   "tags": {
+    "name": "Pague Menos",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "158",
+    "addr:postcode": "40285-000",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "way/1445872519",
+   "lat": -12.973735,
+   "lon": -38.493226,
+   "kind": "amenity/pharmacy",
+   "name": "Pague Menos",
+   "tags": {
+    "name": "Pague Menos",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Barros Falcão",
+    "addr:housenumber": "34",
+    "addr:postcode": "40255-370",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 06:00-23:00; Sa, PH 07:00-23:00",
+    "phone": "+55 71 3381-4594",
+    "website": "https://www.paguemenos.com.br/nossas-lojas?selectedAddress=Matatu,%20Salvador%20-%20BA,%20Brasil#172"
+   }
+  },
+  {
+   "id": "way/1571563590",
+   "lat": -12.979864,
+   "lon": -38.500692,
+   "kind": "amenity/pharmacy",
+   "name": "Pague Menos",
+   "tags": {
+    "name": "Pague Menos",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Frederico Costa",
+    "addr:housenumber": "58",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 07:00-22:00",
+    "phone": "+557198702-1788",
+    "website": "https://www.paguemenos.com.br/nossas-lojas?selectedAddress=Salvador,%20BA,%20Brasil#1111"
+   }
+  },
+  {
+   "id": "node/4528696019",
+   "lat": -12.980619,
+   "lon": -38.489312,
+   "kind": "amenity/restaurant",
+   "name": "Pandelli",
+   "tags": {
+    "name": "Pandelli",
+    "amenity": "restaurant",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/865127392",
+   "lat": -12.991139,
+   "lon": -38.492871,
+   "kind": "shop/deli",
+   "name": "Panificadora Riachão",
+   "tags": {
+    "name": "Panificadora Riachão",
+    "shop": "deli",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/815893101",
+   "lat": -12.982907,
+   "lon": -38.498762,
+   "kind": "shop/general",
+   "name": "Panilha Super",
+   "tags": {
+    "name": "Panilha Super",
+    "shop": "general",
+    "addr:street": "Rua Frederico Costa",
+    "addr:postcode": "40271-080",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/7711281488",
+   "lat": -12.980725,
+   "lon": -38.497224,
+   "kind": "amenity/restaurant",
+   "name": "Pão da vovó",
+   "tags": {
+    "name": "Pão da vovó",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1277953407",
+   "lat": -12.986455,
+   "lon": -38.494043,
+   "kind": "shop/bakery",
+   "name": "Pão e Mel Delicatessen",
+   "tags": {
+    "name": "Pão e Mel Delicatessen",
+    "shop": "bakery",
+    "addr:housenumber": "127"
+   }
+  },
+  {
+   "id": "way/1275863564",
+   "lat": -12.990014,
+   "lon": -38.49522,
+   "kind": "amenity/place_of_worship",
+   "name": "Paróquia Nossa Senhora de Fátima",
+   "tags": {
+    "name": "Paróquia Nossa Senhora de Fátima",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/180549438",
+   "lat": -12.985058,
+   "lon": -38.500676,
+   "kind": "leisure/park",
+   "name": "Parque Solar Boa Vista",
+   "tags": {
+    "name": "Parque Solar Boa Vista",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13968100489",
+   "lat": -12.983059,
+   "lon": -38.481775,
+   "kind": "amenity/fast_food",
+   "name": "PastelBurgPizza",
+   "tags": {
+    "name": "PastelBurgPizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13914404487",
+   "lat": -12.98398,
+   "lon": -38.486538,
+   "kind": "amenity/place_of_worship",
+   "name": "Paz e Vida",
+   "tags": {
+    "name": "Paz e Vida",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/13972214756",
+   "lat": -12.991239,
+   "lon": -38.48697,
+   "kind": "shop/seafood",
+   "name": "Peixaria Mar & Rio",
+   "tags": {
+    "name": "Peixaria Mar & Rio",
+    "shop": "seafood",
+    "phone": "+55 71 99990 4907"
+   }
+  },
+  {
+   "id": "node/14231672748",
+   "lat": -12.989537,
+   "lon": -38.491175,
+   "kind": "amenity/veterinary",
+   "name": "Pet Star Vet",
+   "tags": {
+    "name": "Pet Star Vet",
+    "amenity": "veterinary"
+   }
+  },
+  {
+   "id": "way/830785561",
+   "lat": -12.983814,
+   "lon": -38.493937,
+   "kind": "shop/pet",
+   "name": "Petz",
+   "tags": {
+    "name": "Petz",
+    "shop": "pet",
+    "addr:street": "Avenida Mario Leal Ferreira",
+    "addr:housenumber": "500",
+    "addr:postcode": "40285-600",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Su,PH 08:00-22:00",
+    "phone": "+55 71 3506-1390",
+    "website": "https://www.petz.com.br/loja/petz-salvador-bonoco"
+   }
+  },
+  {
+   "id": "way/561873887",
+   "lat": -12.983815,
+   "lon": -38.48237,
+   "kind": "shop/car",
+   "name": "Peugeot",
+   "tags": {
+    "name": "Peugeot",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/12849067702",
+   "lat": -12.978778,
+   "lon": -38.495702,
+   "kind": "leisure/sports_centre",
+   "name": "Piscina Olímpica da Bahia",
+   "tags": {
+    "name": "Piscina Olímpica da Bahia",
+    "leisure": "sports_centre",
+    "website": "https://www.sudesb.ba.gov.br/modules/conteudo/conteudo.php?conteudo=20"
+   }
+  },
+  {
+   "id": "way/1277946156",
+   "lat": -12.989945,
+   "lon": -38.493469,
+   "kind": "office/security",
+   "name": "Pitta Segurança",
+   "tags": {
+    "name": "Pitta Segurança",
+    "office": "security",
+    "addr:street": "Rua Nossa Senhora de Guadalupe",
+    "addr:housenumber": "2",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588478822",
+   "lat": -12.975073,
+   "lon": -38.490524,
+   "kind": "amenity/restaurant",
+   "name": "Pizzeria",
+   "tags": {
+    "name": "Pizzeria",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4528696026",
+   "lat": -12.980134,
+   "lon": -38.490241,
+   "kind": "shop/hardware",
+   "name": "Poli Crim Construção e Saneamento Ltda.",
+   "tags": {
+    "name": "Poli Crim Construção e Saneamento Ltda.",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/14304168996",
+   "lat": -12.982112,
+   "lon": -38.499711,
+   "kind": "amenity/clinic",
+   "name": "Policlínica do Brasil",
+   "tags": {
+    "name": "Policlínica do Brasil",
+    "amenity": "clinic"
+   }
+  },
+  {
+   "id": "way/830803544",
+   "lat": -12.992979,
+   "lon": -38.496117,
+   "kind": "amenity/fuel",
+   "name": "Posto Ipiranga",
+   "tags": {
+    "name": "Posto Ipiranga",
+    "amenity": "fuel",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/830791291",
+   "lat": -12.992102,
+   "lon": -38.495659,
+   "kind": "amenity/fuel",
+   "name": "Posto Mataripe",
+   "tags": {
+    "name": "Posto Mataripe",
+    "amenity": "fuel",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/12849067703",
+   "lat": -12.980287,
+   "lon": -38.497737,
+   "kind": "amenity/fuel",
+   "name": "Posto Menor Preço",
+   "tags": {
+    "name": "Posto Menor Preço",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/380337447",
+   "lat": -12.978259,
+   "lon": -38.499565,
+   "kind": "amenity/fuel",
+   "name": "Posto Menor Preço",
+   "tags": {
+    "name": "Posto Menor Preço",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "way/1255430299",
+   "lat": -12.985061,
+   "lon": -38.496713,
+   "kind": "amenity/fuel",
+   "name": "Posto Zeus",
+   "tags": {
+    "name": "Posto Zeus",
+    "amenity": "fuel",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:housenumber": "1226",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14214286485",
+   "lat": -12.982438,
+   "lon": -38.496033,
+   "kind": "office/graphic_design",
+   "name": "Potisigns",
+   "tags": {
+    "name": "Potisigns",
+    "office": "graphic_design"
+   }
+  },
+  {
+   "id": "node/14011111232",
+   "lat": -12.991462,
+   "lon": -38.486211,
+   "kind": "tourism/apartment",
+   "name": "Pousada Luiza",
+   "tags": {
+    "name": "Pousada Luiza",
+    "tourism": "apartment",
+    "phone": "+557199138-1959"
+   }
+  },
+  {
+   "id": "way/667860900",
+   "lat": -12.988679,
+   "lon": -38.497013,
+   "kind": "leisure/park",
+   "name": "Praça da Bíblia",
+   "tags": {
+    "name": "Praça da Bíblia",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/865127421",
+   "lat": -12.991297,
+   "lon": -38.493176,
+   "kind": "amenity/place_of_worship",
+   "name": "Primeira Igreja Batista Regular da Bahia",
+   "tags": {
+    "name": "Primeira Igreja Batista Regular da Bahia",
+    "amenity": "place_of_worship",
+    "addr:street": "Ladeira do Acupe",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/13588494049",
+   "lat": -12.974232,
+   "lon": -38.491536,
+   "kind": "shop/bakery",
+   "name": "Princesa",
+   "tags": {
+    "name": "Princesa",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4528696015",
+   "lat": -12.974462,
+   "lon": -38.496231,
+   "kind": "leisure/pitch",
+   "name": "Quadra Poliesportiva",
+   "tags": {
+    "name": "Quadra Poliesportiva",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "way/1277949518",
+   "lat": -12.987472,
+   "lon": -38.492891,
+   "kind": "shop/hardware",
+   "name": "Rede Construcerto",
+   "tags": {
+    "name": "Rede Construcerto",
+    "shop": "hardware",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "155",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador",
+    "phone": "+55 71 98839-3046",
+    "website": "https://redeconstrucerto.com.br/imoveis/rede-construcerto-o-joelhao/"
+   }
+  },
+  {
+   "id": "node/7194108995",
+   "lat": -12.982432,
+   "lon": -38.498877,
+   "kind": "shop/beauty",
+   "name": "Refinada Essência",
+   "tags": {
+    "name": "Refinada Essência",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/1580193859",
+   "lat": -12.986308,
+   "lon": -38.492578,
+   "kind": "craft/hvac",
+   "name": "Refrigera Brasil",
+   "tags": {
+    "name": "Refrigera Brasil",
+    "craft": "hvac",
+    "addr:street": "Rua Machado de Assis",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "node/14432756263",
+   "lat": -12.990439,
+   "lon": -38.496233,
+   "kind": "shop/car_repair",
+   "name": "RenovaCar",
+   "tags": {
+    "name": "RenovaCar",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/14011121458",
+   "lat": -12.991301,
+   "lon": -38.486203,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Andres Andres",
+   "tags": {
+    "name": "Restaurante Andres Andres",
+    "amenity": "restaurant",
+    "phone": "+557198251-4321"
+   }
+  },
+  {
+   "id": "way/445918111",
+   "lat": -12.989318,
+   "lon": -38.488736,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Espaço Ecológico",
+   "tags": {
+    "name": "Restaurante Espaço Ecológico",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14304201166",
+   "lat": -12.990029,
+   "lon": -38.49106,
+   "kind": "craft/jeweller",
+   "name": "Rommanel",
+   "tags": {
+    "name": "Rommanel",
+    "craft": "jeweller",
+    "website": "https://www.rommanel.com.br/"
+   }
+  },
+  {
+   "id": "node/14145132308",
+   "lat": -12.973432,
+   "lon": -38.492883,
+   "kind": "shop/clothes",
+   "name": "RoupaGem",
+   "tags": {
+    "name": "RoupaGem",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/7194096166",
+   "lat": -12.982524,
+   "lon": -38.498465,
+   "kind": "shop/deli",
+   "name": "Sabor Baiano",
+   "tags": {
+    "name": "Sabor Baiano",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/14304204389",
+   "lat": -12.985913,
+   "lon": -38.494136,
+   "kind": "shop/beauty",
+   "name": "Salão Bela Márcia",
+   "tags": {
+    "name": "Salão Bela Márcia",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/13776821335",
+   "lat": -12.981076,
+   "lon": -38.493556,
+   "kind": "amenity/place_of_worship",
+   "name": "Salão do Reino das Testemunhas de Jeová",
+   "tags": {
+    "name": "Salão do Reino das Testemunhas de Jeová",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/49240091",
+   "lat": -12.983873,
+   "lon": -38.49503,
+   "kind": "shop/wholesale",
+   "name": "Sam's Club",
+   "tags": {
+    "name": "Sam's Club",
+    "shop": "wholesale",
+    "addr:street": "Avenida Mário Leal Ferreira",
+    "addr:housenumber": "780",
+    "addr:postcode": "40285-600",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su,PH 08:00-20:00",
+    "website": "https://www.samsclub.com.br/"
+   }
+  },
+  {
+   "id": "way/445918113",
+   "lat": -12.990913,
+   "lon": -38.48788,
+   "kind": "amenity/bank",
+   "name": "Santander",
+   "tags": {
+    "name": "Santander",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/13726184058",
+   "lat": -12.98779,
+   "lon": -38.485167,
+   "kind": "office/company",
+   "name": "Sapucaia Representações",
+   "tags": {
+    "name": "Sapucaia Representações",
+    "office": "company",
+    "addr:street": "Rua Miguel Gustavo",
+    "addr:housenumber": "476"
+   }
+  },
+  {
+   "id": "way/1362037493",
+   "lat": -12.974388,
+   "lon": -38.494135,
+   "kind": "leisure/fitness_centre",
+   "name": "Selfit",
+   "tags": {
+    "name": "Selfit",
+    "leisure": "fitness_centre",
+    "addr:street": "Rua Barros Falcão",
+    "addr:housenumber": "21",
+    "addr:postcode": "40255-370",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 05:30-23:00; Sa,PH 08:00-18:00; Su 08:00-14:00",
+    "website": "https://www.selfitacademias.com.br/matricula/matatu"
+   }
+  },
+  {
+   "id": "way/445918127",
+   "lat": -12.991739,
+   "lon": -38.492706,
+   "kind": "amenity/veterinary",
+   "name": "Semeve - Serviço Médico Veterinário",
+   "tags": {
+    "name": "Semeve - Serviço Médico Veterinário",
+    "amenity": "veterinary",
+    "addr:street": "Ladeira do Acupe",
+    "addr:housenumber": "50",
+    "addr:postcode": "40290-160",
+    "addr:city": "Salvador",
+    "opening_hours": "24/7",
+    "phone": "+55713357-9159"
+   }
+  },
+  {
+   "id": "node/2830412401",
+   "lat": -12.983934,
+   "lon": -38.486004,
+   "kind": "office/educational_institution",
+   "name": "Senai BONOCÔ",
+   "tags": {
+    "name": "Senai BONOCÔ",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/14177755704",
+   "lat": -12.989909,
+   "lon": -38.491051,
+   "kind": "amenity/bank",
+   "name": "Sicoob",
+   "tags": {
+    "name": "Sicoob",
+    "amenity": "bank",
+    "addr:street": "Avenida Dom João VI",
+    "addr:city": "Salvador"
+   }
+  },
+  {
+   "id": "way/445918130",
+   "lat": -12.99001,
+   "lon": -38.491703,
+   "kind": "leisure/fitness_centre",
+   "name": "Smart Fit",
+   "tags": {
+    "name": "Smart Fit",
+    "leisure": "fitness_centre",
+    "addr:street": "Avenida Dom João VI",
+    "addr:housenumber": "956",
+    "addr:postcode": "40285-001",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 05:00-23:00; Sa 08:00-17:00; Su, PH 08:00-14:00",
+    "website": "https://www.smartfit.com.br/academias/avenida-dom-joao-vi"
+   }
+  },
+  {
+   "id": "way/88966970",
+   "lat": -12.976949,
+   "lon": -38.494491,
+   "kind": "leisure/fitness_centre",
+   "name": "Smart Fit",
+   "tags": {
+    "name": "Smart Fit",
+    "leisure": "fitness_centre",
+    "addr:street": "Rua Barros Falcão",
+    "addr:housenumber": "453",
+    "addr:postcode": "40255-370",
+    "addr:city": "Salvador",
+    "opening_hours": "Mo-Fr 05:00-23:00; Sa,PH 08:00-17:00; Su 08:00-14:00",
+    "website": "https://www.smartfit.com.br/academias/matatu"
+   }
+  },
+  {
+   "id": "way/1255430300",
+   "lat": -12.98524,
+   "lon": -38.496617,
+   "kind": "amenity/fuel",
+   "name": "Só gás",
+   "tags": {
+    "name": "Só gás",
+    "amenity": "fuel",
+    "addr:street": "Avenida General Graça Lessa",
+    "addr:city": "Salvador",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/14345732749",
+   "lat": -12.977174,
+   "lon": -38.495593,
+   "kind": "shop/stationery",
+   "name": "Somor Papelaria",
+   "tags": {
+    "name": "Somor Papelaria",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/4528696036",
+   "lat": -12.980666,
+   "lon": -38.488376,
+   "kind": "amenity/restaurant",
+   "name": "Soninha do Abará",
+   "tags": {
+    "name": "Soninha do Abará",
+    "amenity": "restaurant",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "way/1277878914",
+   "lat": -12.990166,
+   "lon": -38.496314,
+   "kind": "shop/motorcycle",
+   "name": "Suzuki",
+   "tags": {
+    "name": "Suzuki",
+    "shop": "motorcycle"
+   }
+  },
+  {
+   "id": "way/1277861798",
+   "lat": -12.993528,
+   "lon": -38.495332,
+   "kind": "shop/car_repair",
+   "name": "T Service",
+   "tags": {
+    "name": "T Service",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/4528696037",
+   "lat": -12.980733,
+   "lon": -38.487853,
+   "kind": "amenity/place_of_worship",
+   "name": "Templo Adventista do 7º Dia",
+   "tags": {
+    "name": "Templo Adventista do 7º Dia",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/14192164122",
+   "lat": -12.990987,
+   "lon": -38.493492,
+   "kind": "shop/hairdresser",
+   "name": "Tio Vagner",
+   "tags": {
+    "name": "Tio Vagner",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4528763223",
+   "lat": -12.980754,
+   "lon": -38.489057,
+   "kind": "shop/supermarket",
+   "name": "Todo Dia",
+   "tags": {
+    "name": "Todo Dia",
+    "shop": "supermarket",
+    "addr:street": "R. Cosme de Farias"
+   }
+  },
+  {
+   "id": "node/14246513109",
+   "lat": -12.977563,
+   "lon": -38.487353,
+   "kind": "shop/supermarket",
+   "name": "Total Mix",
+   "tags": {
+    "name": "Total Mix",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/13588503801",
+   "lat": -12.97541,
+   "lon": -38.48823,
+   "kind": "amenity/restaurant",
+   "name": "Tudo Novo",
+   "tags": {
+    "name": "Tudo Novo",
+    "amenity": "restaurant"
+   }
+  }
+ ]
+}

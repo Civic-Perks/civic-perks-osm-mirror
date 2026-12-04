@@ -1,0 +1,2945 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "caracas",
+ "point": {
+  "lat": 10.50611,
+  "lon": -66.91444
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T23:01:11.800Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-07-28T02:16:18Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/2360748613",
+   "lat": 10.505336,
+   "lon": -66.903892,
+   "kind": "amenity/bank",
+   "name": "100% Banco",
+   "tags": {
+    "name": "100% Banco",
+    "amenity": "bank",
+    "addr:street": "Av. Norte 15",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-16:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5785068",
+    "website": "https://100x100banco.com/site/home1.html"
+   }
+  },
+  {
+   "id": "node/2315900655",
+   "lat": 10.504019,
+   "lon": -66.914222,
+   "kind": "amenity/college",
+   "name": "Academia Americana",
+   "tags": {
+    "name": "Academia Americana",
+    "amenity": "college",
+    "addr:street": "Av. Universidad",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811425",
+   "lat": 10.505142,
+   "lon": -66.912328,
+   "kind": "shop/fabric",
+   "name": "Almacénes Toledo",
+   "tags": {
+    "name": "Almacénes Toledo",
+    "shop": "fabric",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925479",
+   "lat": 10.498312,
+   "lon": -66.917124,
+   "kind": "amenity/hospital",
+   "name": "Ambulatorio Monseñor de Castro",
+   "tags": {
+    "name": "Ambulatorio Monseñor de Castro",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Av. Oeste 14",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303243838",
+   "lat": 10.506714,
+   "lon": -66.9195,
+   "kind": "amenity/library",
+   "name": "Archivo Histórico de Miraflores",
+   "tags": {
+    "name": "Archivo Histórico de Miraflores",
+    "amenity": "library",
+    "addr:street": "Av. Sur 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854137",
+   "lat": 10.503177,
+   "lon": -66.905218,
+   "kind": "shop/electronics",
+   "name": "Audio Video Almart",
+   "tags": {
+    "name": "Audio Video Almart",
+    "shop": "electronics",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360748570",
+   "lat": 10.50645,
+   "lon": -66.906631,
+   "kind": "amenity/bank",
+   "name": "Bancaribe",
+   "tags": {
+    "name": "Bancaribe",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5640764",
+    "website": "http://www.bancaribe.com.ve/"
+   }
+  },
+  {
+   "id": "node/2389811421",
+   "lat": 10.504793,
+   "lon": -66.91133,
+   "kind": "amenity/bank",
+   "name": "Bancaribe",
+   "tags": {
+    "name": "Bancaribe",
+    "amenity": "bank",
+    "addr:street": "Avenida Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:00-15:30; Jan 01-Jan 01,Apr 19-Apr 19,May 01-May 01,Jun 24-Jun 24,Jul 05-Jul 05,Jul 24-Jul 24,Oct 12-Oct 12,Dec",
+    "phone": "+58 212 5055030",
+    "website": "http://www.bancaribe.com.ve/"
+   }
+  },
+  {
+   "id": "node/2360748560",
+   "lat": 10.506091,
+   "lon": -66.90393,
+   "kind": "amenity/bank",
+   "name": "Banco Del Sur",
+   "tags": {
+    "name": "Banco Del Sur",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5782566",
+    "website": "https://www.delsur.com.ve/index.php"
+   }
+  },
+  {
+   "id": "node/2258902474",
+   "lat": 10.505257,
+   "lon": -66.913664,
+   "kind": "amenity/bank",
+   "name": "Banco Digital de los Trabajadores",
+   "tags": {
+    "name": "Banco Digital de los Trabajadores",
+    "amenity": "bank",
+    "addr:street": "Avenida Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.bdt.com.ve/"
+   }
+  },
+  {
+   "id": "node/2303243851",
+   "lat": 10.50632,
+   "lon": -66.917912,
+   "kind": "amenity/bank",
+   "name": "Banco Exterior",
+   "tags": {
+    "name": "Banco Exterior",
+    "amenity": "bank",
+    "addr:street": "Av. Oeste 2",
+    "addr:housenumber": "38",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "closed",
+    "phone": "+58 212 4847365",
+    "website": "https://www.bancoexterior.com"
+   }
+  },
+  {
+   "id": "node/2315928697",
+   "lat": 10.505543,
+   "lon": -66.909056,
+   "kind": "amenity/bank",
+   "name": "Banco Exterior",
+   "tags": {
+    "name": "Banco Exterior",
+    "amenity": "bank",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5643212",
+    "website": "https://www.bancoexterior.com"
+   }
+  },
+  {
+   "id": "node/2389811405",
+   "lat": 10.503714,
+   "lon": -66.912666,
+   "kind": "amenity/bank",
+   "name": "Banco Exterior",
+   "tags": {
+    "name": "Banco Exterior",
+    "amenity": "bank",
+    "addr:street": "Avenida Universidad",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01-Jan 01,Apr 19-Apr 19,May 01-May 01,Jun 24-Jun 24,Jul 05-Jul 05,Jul 24-Jul 24,Oct 12-Oct 12,Dec",
+    "phone": "+58 212 5455171",
+    "website": "https://www.bancoexterior.com"
+   }
+  },
+  {
+   "id": "node/2355169891",
+   "lat": 10.50024,
+   "lon": -66.916355,
+   "kind": "amenity/bank",
+   "name": "Banco Fondo Común",
+   "tags": {
+    "name": "Banco Fondo Común",
+    "amenity": "bank",
+    "addr:street": "Av. Sur 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.bfc.com.ve"
+   }
+  },
+  {
+   "id": "node/2303199678",
+   "lat": 10.50362,
+   "lon": -66.919905,
+   "kind": "amenity/bank",
+   "name": "Banco Municipal de Crédito Popular",
+   "tags": {
+    "name": "Banco Municipal de Crédito Popular",
+    "amenity": "bank",
+    "addr:street": "Av. San Martín",
+    "addr:postcode": "1020",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off"
+   }
+  },
+  {
+   "id": "node/2315900671",
+   "lat": 10.503987,
+   "lon": -66.914026,
+   "kind": "amenity/bank",
+   "name": "Banco Nacional de Crédito",
+   "tags": {
+    "name": "Banco Nacional de Crédito",
+    "amenity": "bank",
+    "addr:street": "Avenida Universidad",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01-Jan 01,Apr 19-Apr 19,May 01-May 01,Jun 24-Jun 24,Jul 05-Jul 05,Jul 24-Jul 24,Oct 12-Oct 12,Dec",
+    "phone": "+58 212 7158335"
+   }
+  },
+  {
+   "id": "node/2303199661",
+   "lat": 10.504631,
+   "lon": -66.917518,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Avenida Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2304044917",
+   "lat": 10.511892,
+   "lon": -66.916666,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2304303017",
+   "lat": 10.50721,
+   "lon": -66.916171,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Norte 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2315371005",
+   "lat": 10.508373,
+   "lon": -66.908873,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2315888659",
+   "lat": 10.507603,
+   "lon": -66.912967,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2355169892",
+   "lat": 10.500632,
+   "lon": -66.915611,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2360748595",
+   "lat": 10.505994,
+   "lon": -66.903578,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2360748598",
+   "lat": 10.506189,
+   "lon": -66.90473,
+   "kind": "amenity/bank",
+   "name": "Banesco",
+   "tags": {
+    "name": "Banesco",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "website": "https://www.banesco.com"
+   }
+  },
+  {
+   "id": "node/2315827108",
+   "lat": 10.506825,
+   "lon": -66.908705,
+   "kind": "amenity/bank",
+   "name": "Banmujer",
+   "tags": {
+    "name": "Banmujer",
+    "amenity": "bank",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773148064",
+   "lat": 10.504713,
+   "lon": -66.90378,
+   "kind": "amenity/pub",
+   "name": "Bar La Cita",
+   "tags": {
+    "name": "Bar La Cita",
+    "amenity": "pub",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773148121",
+   "lat": 10.503987,
+   "lon": -66.904088,
+   "kind": "amenity/restaurant",
+   "name": "Bar Restaurant Guernica",
+   "tags": {
+    "name": "Bar Restaurant Guernica",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Sur 15",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773148003",
+   "lat": 10.505748,
+   "lon": -66.905244,
+   "kind": "amenity/bank",
+   "name": "BBVA Provincial",
+   "tags": {
+    "name": "BBVA Provincial",
+    "amenity": "bank",
+    "addr:street": "Av. Norte 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5076511",
+    "website": "https://www.provincial.com/personas.html"
+   }
+  },
+  {
+   "id": "node/2271243036",
+   "lat": 10.501402,
+   "lon": -66.919146,
+   "kind": "amenity/bank",
+   "name": "BBVA Provincial",
+   "tags": {
+    "name": "BBVA Provincial",
+    "amenity": "bank",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-15:30; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 7689111",
+    "website": "https://www.provincial.com/personas.html"
+   }
+  },
+  {
+   "id": "node/2304332796",
+   "lat": 10.501433,
+   "lon": -66.919261,
+   "kind": "office/government",
+   "name": "Cámara Municipal",
+   "tags": {
+    "name": "Cámara Municipal",
+    "office": "government",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673199",
+   "lat": 10.498506,
+   "lon": -66.911247,
+   "kind": "office/telecommunication",
+   "name": "CANTV",
+   "tags": {
+    "name": "CANTV",
+    "office": "telecommunication",
+    "addr:street": "Avenida Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1369223322",
+   "lat": 10.510497,
+   "lon": -66.914492,
+   "kind": "tourism/museum",
+   "name": "Casa Nacional de las Letras \"Andrés Bello\"",
+   "tags": {
+    "name": "Casa Nacional de las Letras \"Andrés Bello\"",
+    "tourism": "museum",
+    "addr:street": "Av. Norte 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2397974341",
+   "lat": 10.498397,
+   "lon": -66.909444,
+   "kind": "shop/tyres",
+   "name": "Cauchera El Cristo",
+   "tags": {
+    "name": "Cauchera El Cristo",
+    "shop": "tyres",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673192",
+   "lat": 10.501223,
+   "lon": -66.914927,
+   "kind": "amenity/cinema",
+   "name": "Cines Cipreses",
+   "tags": {
+    "name": "Cines Cipreses",
+    "amenity": "cinema",
+    "addr:street": "Av. Sur",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303199662",
+   "lat": 10.504515,
+   "lon": -66.917325,
+   "kind": "amenity/cinema",
+   "name": "Cines Unidos",
+   "tags": {
+    "name": "Cines Unidos",
+    "amenity": "cinema",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Su 12:00-19:00",
+    "phone": "+58 212 6207777",
+    "website": "https://www.cinesunidos.com/Inicio/Caracas"
+   }
+  },
+  {
+   "id": "node/2389854147",
+   "lat": 10.503541,
+   "lon": -66.904652,
+   "kind": "amenity/clinic",
+   "name": "Clínica Sthory Ruíz",
+   "tags": {
+    "name": "Clínica Sthory Ruíz",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854094",
+   "lat": 10.504042,
+   "lon": -66.903777,
+   "kind": "amenity/clinic",
+   "name": "Clínica Venezuela",
+   "tags": {
+    "name": "Clínica Venezuela",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida Sur 15",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854035",
+   "lat": 10.502886,
+   "lon": -66.905552,
+   "kind": "amenity/school",
+   "name": "Colegio Luis de Camoes",
+   "tags": {
+    "name": "Colegio Luis de Camoes",
+    "amenity": "school",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673238",
+   "lat": 10.498156,
+   "lon": -66.914463,
+   "kind": "amenity/school",
+   "name": "Colegio Nuestra Señora del Pilar",
+   "tags": {
+    "name": "Colegio Nuestra Señora del Pilar",
+    "amenity": "school",
+    "addr:street": "Av. Sur 1",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2313632161",
+   "lat": 10.510691,
+   "lon": -66.911651,
+   "kind": "amenity/school",
+   "name": "Colegio Santa Teresita del Niño Jesus",
+   "tags": {
+    "name": "Colegio Santa Teresita del Niño Jesus",
+    "amenity": "school",
+    "addr:street": "Av. Este 7",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2393053505",
+   "lat": 10.509533,
+   "lon": -66.908208,
+   "kind": "amenity/restaurant",
+   "name": "Comedor INN",
+   "tags": {
+    "name": "Comedor INN",
+    "amenity": "restaurant",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2396247500",
+   "lat": 10.504558,
+   "lon": -66.917543,
+   "kind": "shop/mobile_phone",
+   "name": "Digitel",
+   "tags": {
+    "name": "Digitel",
+    "shop": "mobile_phone",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332824",
+   "lat": 10.504406,
+   "lon": -66.918052,
+   "kind": "shop/department_store",
+   "name": "Dorsay",
+   "tags": {
+    "name": "Dorsay",
+    "shop": "department_store",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888640",
+   "lat": 10.50751,
+   "lon": -66.91376,
+   "kind": "shop/department_store",
+   "name": "Dorsay",
+   "tags": {
+    "name": "Dorsay",
+    "shop": "department_store",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925511",
+   "lat": 10.500584,
+   "lon": -66.917333,
+   "kind": "amenity/school",
+   "name": "E.B.N. Rita Freire de Gallego",
+   "tags": {
+    "name": "E.B.N. Rita Freire de Gallego",
+    "amenity": "school",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792278",
+   "lat": 10.498764,
+   "lon": -66.907635,
+   "kind": "amenity/fuel",
+   "name": "E/S La 93",
+   "tags": {
+    "name": "E/S La 93",
+    "amenity": "fuel",
+    "shop": "yes",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811420",
+   "lat": 10.504661,
+   "lon": -66.910869,
+   "kind": "shop/clothes",
+   "name": "El Palacio del Blumer",
+   "tags": {
+    "name": "El Palacio del Blumer",
+    "shop": "clothes",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773148010",
+   "lat": 10.504947,
+   "lon": -66.905322,
+   "kind": "amenity/pub",
+   "name": "El Quijote de La Candelaria",
+   "tags": {
+    "name": "El Quijote de La Candelaria",
+    "amenity": "pub",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888689",
+   "lat": 10.50572,
+   "lon": -66.909696,
+   "kind": "shop/department_store",
+   "name": "El Tijerazo",
+   "tags": {
+    "name": "El Tijerazo",
+    "shop": "department_store",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811410",
+   "lat": 10.504562,
+   "lon": -66.909747,
+   "kind": "shop/department_store",
+   "name": "El Tijerazo",
+   "tags": {
+    "name": "El Tijerazo",
+    "shop": "department_store",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811419",
+   "lat": 10.504701,
+   "lon": -66.911081,
+   "kind": "shop/department_store",
+   "name": "El Tijerazo",
+   "tags": {
+    "name": "El Tijerazo",
+    "shop": "department_store",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360748606",
+   "lat": 10.504863,
+   "lon": -66.906022,
+   "kind": "shop/radiotechnics",
+   "name": "Electrónica Telecuba",
+   "tags": {
+    "name": "Electrónica Telecuba",
+    "shop": "radiotechnics",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2163290551",
+   "lat": 10.50514,
+   "lon": -66.920112,
+   "kind": "tourism/attraction",
+   "name": "Escaleras de El Calvario",
+   "tags": {
+    "name": "Escaleras de El Calvario",
+    "tourism": "attraction",
+    "addr:street": "Avenida Oeste 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866465",
+   "lat": 10.497074,
+   "lon": -66.911199,
+   "kind": "amenity/school",
+   "name": "Escuela Fray Luis de León",
+   "tags": {
+    "name": "Escuela Fray Luis de León",
+    "amenity": "school",
+    "addr:street": "Av. Este 14",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303199697",
+   "lat": 10.503776,
+   "lon": -66.920745,
+   "kind": "amenity/school",
+   "name": "Escuela Guzmán Blanco",
+   "tags": {
+    "name": "Escuela Guzmán Blanco",
+    "amenity": "school",
+    "addr:street": "La Amargura",
+    "addr:postcode": "1012",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304243167",
+   "lat": 10.516696,
+   "lon": -66.916137,
+   "kind": "amenity/school",
+   "name": "Escuela José Gil Fontoul",
+   "tags": {
+    "name": "Escuela José Gil Fontoul",
+    "amenity": "school",
+    "addr:street": "Calle 1 Sabana de Blanco",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773147748",
+   "lat": 10.505798,
+   "lon": -66.904928,
+   "kind": "amenity/parking_entrance",
+   "name": "Estacionamiento de Plaza Candelaria",
+   "tags": {
+    "name": "Estacionamiento de Plaza Candelaria",
+    "amenity": "parking_entrance",
+    "addr:street": "Av. Norte 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304044943",
+   "lat": 10.51349,
+   "lon": -66.917714,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Amadores",
+   "tags": {
+    "name": "Farmacia Amadores",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304044930",
+   "lat": 10.512175,
+   "lon": -66.916786,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Hipermed",
+   "tags": {
+    "name": "Farmacia Hipermed",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 7",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792286",
+   "lat": 10.500329,
+   "lon": -66.914289,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia La Botica de Velázquez",
+   "tags": {
+    "name": "Farmacia La Botica de Velázquez",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925495",
+   "lat": 10.496956,
+   "lon": -66.917097,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia La Concordia",
+   "tags": {
+    "name": "Farmacia La Concordia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Sur 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271239129",
+   "lat": 10.501885,
+   "lon": -66.921384,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Los Angelitos",
+   "tags": {
+    "name": "Farmacia Los Angelitos",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. San Martín",
+    "addr:postcode": "1020",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854110",
+   "lat": 10.50508,
+   "lon": -66.908038,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Manduca",
+   "tags": {
+    "name": "Farmacia Manduca",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303243883",
+   "lat": 10.506259,
+   "lon": -66.917638,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Muñóz",
+   "tags": {
+    "name": "Farmacia Muñóz",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925503",
+   "lat": 10.497986,
+   "lon": -66.91813,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Oliva",
+   "tags": {
+    "name": "Farmacia Oliva",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371048",
+   "lat": 10.511651,
+   "lon": -66.908278,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia Razetti",
+   "tags": {
+    "name": "Farmacia Razetti",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866497",
+   "lat": 10.500409,
+   "lon": -66.911766,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia SAAS",
+   "tags": {
+    "name": "Farmacia SAAS",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Sur 5",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "website": "https://www.farmaciasaas.com/"
+   }
+  },
+  {
+   "id": "node/2315272446",
+   "lat": 10.512403,
+   "lon": -66.907708,
+   "kind": "amenity/pharmacy",
+   "name": "Farmacia San Enrique",
+   "tags": {
+    "name": "Farmacia San Enrique",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315272449",
+   "lat": 10.511571,
+   "lon": -66.906815,
+   "kind": "shop/pet",
+   "name": "Farmanimal Pet Shop",
+   "tags": {
+    "name": "Farmanimal Pet Shop",
+    "shop": "pet",
+    "addr:street": "Av. Norte 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673228",
+   "lat": 10.498295,
+   "lon": -66.911816,
+   "kind": "amenity/pharmacy",
+   "name": "Farmanutri",
+   "tags": {
+    "name": "Farmanutri",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792314",
+   "lat": 10.501814,
+   "lon": -66.914137,
+   "kind": "amenity/pharmacy",
+   "name": "Farmanutri",
+   "tags": {
+    "name": "Farmanutri",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303293473",
+   "lat": 10.509283,
+   "lon": -66.915788,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatención",
+   "tags": {
+    "name": "Farmatención",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 3",
+    "addr:housenumber": "35",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854142",
+   "lat": 10.505146,
+   "lon": -66.906628,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatención",
+   "tags": {
+    "name": "Farmatención",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2420112648",
+   "lat": 10.506869,
+   "lon": -66.90923,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "24/7",
+    "phone": "+58 212 5613530"
+   }
+  },
+  {
+   "id": "node/2420112949",
+   "lat": 10.502589,
+   "lon": -66.916376,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Oeste 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:00-17:00; Sa 08:00-14:00; Jan 01-Jan 01,Apr 19-Apr 19,May 01-May 01,Jun 24-Jun 24,Jul 05-Jul 05,Jul",
+    "phone": "+58 212 4842982",
+    "website": "https://www.farmatodo.com.ve/"
+   }
+  },
+  {
+   "id": "node/2420112999",
+   "lat": 10.505953,
+   "lon": -66.91713,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 08:00-19:30; Su 08:00-17:00",
+    "phone": "+58 212 4846513"
+   }
+  },
+  {
+   "id": "node/2420113012",
+   "lat": 10.503307,
+   "lon": -66.910045,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Universidad",
+    "addr:housenumber": "49",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 07:00-20:00; Su 08:00-17:00",
+    "phone": "+58 212 5432346"
+   }
+  },
+  {
+   "id": "node/2420113065",
+   "lat": 10.506552,
+   "lon": -66.90745,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 08:00-20:00;Su 09:00-17:00",
+    "phone": "+58 212 5627468"
+   }
+  },
+  {
+   "id": "node/2420113294",
+   "lat": 10.50449,
+   "lon": -66.917577,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 12:00-20:00; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 12:00-20:00",
+    "phone": "+58 212 4847101"
+   }
+  },
+  {
+   "id": "node/2420113326",
+   "lat": 10.504306,
+   "lon": -66.916917,
+   "kind": "amenity/pharmacy",
+   "name": "Farmatodo",
+   "tags": {
+    "name": "Farmatodo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 08:00-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/2389854211",
+   "lat": 10.504033,
+   "lon": -66.908076,
+   "kind": "shop/hardware",
+   "name": "Ferretería Aladino",
+   "tags": {
+    "name": "Ferretería Aladino",
+    "shop": "hardware",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360748582",
+   "lat": 10.505076,
+   "lon": -66.906211,
+   "kind": "shop/hardware",
+   "name": "Ferretería Godoa",
+   "tags": {
+    "name": "Ferretería Godoa",
+    "shop": "hardware",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371014",
+   "lat": 10.507792,
+   "lon": -66.90776,
+   "kind": "shop/hardware",
+   "name": "Ferretería Iberia",
+   "tags": {
+    "name": "Ferretería Iberia",
+    "shop": "hardware",
+    "addr:street": "Av. Este 3",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811412",
+   "lat": 10.505329,
+   "lon": -66.913195,
+   "kind": "amenity/restaurant",
+   "name": "Galipán Restaurant",
+   "tags": {
+    "name": "Galipán Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792313",
+   "lat": 10.498598,
+   "lon": -66.906859,
+   "kind": "tourism/hotel",
+   "name": "Hotel ABC",
+   "tags": {
+    "name": "Hotel ABC",
+    "tourism": "hotel",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303243878",
+   "lat": 10.50618,
+   "lon": -66.918123,
+   "kind": "tourism/hotel",
+   "name": "Hotel Arbet",
+   "tags": {
+    "name": "Hotel Arbet",
+    "tourism": "hotel",
+    "addr:street": "Av. Oeste 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303199683",
+   "lat": 10.508851,
+   "lon": -66.918173,
+   "kind": "tourism/hotel",
+   "name": "Hotel Ausonia",
+   "tags": {
+    "name": "Hotel Ausonia",
+    "tourism": "hotel",
+    "addr:street": "Av. Norte 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304044937",
+   "lat": 10.511648,
+   "lon": -66.916335,
+   "kind": "tourism/hotel",
+   "name": "Hotel Baralt",
+   "tags": {
+    "name": "Hotel Baralt",
+    "tourism": "hotel",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866472",
+   "lat": 10.497654,
+   "lon": -66.909394,
+   "kind": "tourism/hotel",
+   "name": "Hotel Bella italia",
+   "tags": {
+    "name": "Hotel Bella italia",
+    "tourism": "hotel",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315827111",
+   "lat": 10.507331,
+   "lon": -66.909767,
+   "kind": "tourism/hotel",
+   "name": "Hotel Cervantes",
+   "tags": {
+    "name": "Hotel Cervantes",
+    "tourism": "hotel",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866503",
+   "lat": 10.496787,
+   "lon": -66.9096,
+   "kind": "tourism/hotel",
+   "name": "Hotel D' Angelo",
+   "tags": {
+    "name": "Hotel D' Angelo",
+    "tourism": "hotel",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303243875",
+   "lat": 10.50679,
+   "lon": -66.917564,
+   "kind": "tourism/hotel",
+   "name": "Hotel Edén",
+   "tags": {
+    "name": "Hotel Edén",
+    "tourism": "hotel",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2355169881",
+   "lat": 10.500885,
+   "lon": -66.916803,
+   "kind": "tourism/hotel",
+   "name": "Hotel El Arroyo",
+   "tags": {
+    "name": "Hotel El Arroyo",
+    "tourism": "hotel",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271239132",
+   "lat": 10.500042,
+   "lon": -66.92344,
+   "kind": "tourism/hotel",
+   "name": "Hotel El Oeste",
+   "tags": {
+    "name": "Hotel El Oeste",
+    "tourism": "hotel",
+    "addr:street": "Av. San Martín",
+    "addr:postcode": "1020",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673184",
+   "lat": 10.500226,
+   "lon": -66.915126,
+   "kind": "tourism/hotel",
+   "name": "Hotel Excélsior",
+   "tags": {
+    "name": "Hotel Excélsior",
+    "tourism": "hotel",
+    "addr:street": "Av. Sur",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304044949",
+   "lat": 10.511664,
+   "lon": -66.915703,
+   "kind": "tourism/hotel",
+   "name": "Hotel Grand Galaxy",
+   "tags": {
+    "name": "Hotel Grand Galaxy",
+    "tourism": "hotel",
+    "addr:street": "Av. Oeste 7",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315928668",
+   "lat": 10.50578,
+   "lon": -66.909,
+   "kind": "tourism/hotel",
+   "name": "Hotel Hollywood",
+   "tags": {
+    "name": "Hotel Hollywood",
+    "tourism": "hotel",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792284",
+   "lat": 10.499504,
+   "lon": -66.907204,
+   "kind": "tourism/hotel",
+   "name": "Hotel Horcones",
+   "tags": {
+    "name": "Hotel Horcones",
+    "tourism": "hotel",
+    "addr:street": "Av. Este 8 Bis",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371043",
+   "lat": 10.507621,
+   "lon": -66.90761,
+   "kind": "tourism/hotel",
+   "name": "Hotel Inter",
+   "tags": {
+    "name": "Hotel Inter",
+    "tourism": "hotel",
+    "addr:street": "Av. Este 3",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271252441",
+   "lat": 10.504949,
+   "lon": -66.918593,
+   "kind": "tourism/hotel",
+   "name": "Hotel Junín",
+   "tags": {
+    "name": "Hotel Junín",
+    "tourism": "hotel",
+    "addr:street": "Av. Universidad",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925510",
+   "lat": 10.497813,
+   "lon": -66.916016,
+   "kind": "tourism/hotel",
+   "name": "Hotel La Gheisha",
+   "tags": {
+    "name": "Hotel La Gheisha",
+    "tourism": "hotel",
+    "addr:street": "Av. Oeste 14",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925504",
+   "lat": 10.498709,
+   "lon": -66.91795,
+   "kind": "tourism/hotel",
+   "name": "Hotel La Neve",
+   "tags": {
+    "name": "Hotel La Neve",
+    "tourism": "hotel",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271248551",
+   "lat": 10.497628,
+   "lon": -66.919141,
+   "kind": "tourism/hotel",
+   "name": "Hotel Líder",
+   "tags": {
+    "name": "Hotel Líder",
+    "tourism": "hotel",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925490",
+   "lat": 10.496652,
+   "lon": -66.916635,
+   "kind": "tourism/hotel",
+   "name": "Hotel Manzoni",
+   "tags": {
+    "name": "Hotel Manzoni",
+    "tourism": "hotel",
+    "addr:street": "Av. Oeste 16",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371004",
+   "lat": 10.507457,
+   "lon": -66.908627,
+   "kind": "tourism/hotel",
+   "name": "Hotel Metropol",
+   "tags": {
+    "name": "Hotel Metropol",
+    "tourism": "hotel",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304044953",
+   "lat": 10.511292,
+   "lon": -66.916373,
+   "kind": "tourism/hotel",
+   "name": "Hotel Niteroy",
+   "tags": {
+    "name": "Hotel Niteroy",
+    "tourism": "hotel",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866477",
+   "lat": 10.497056,
+   "lon": -66.909542,
+   "kind": "tourism/hotel",
+   "name": "Hotel Nueva Lucía",
+   "tags": {
+    "name": "Hotel Nueva Lucía",
+    "tourism": "hotel",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673248",
+   "lat": 10.498459,
+   "lon": -66.912795,
+   "kind": "tourism/hotel",
+   "name": "Hotel Ricovigi",
+   "tags": {
+    "name": "Hotel Ricovigi",
+    "tourism": "hotel",
+    "addr:street": "Av. Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371007",
+   "lat": 10.508686,
+   "lon": -66.908417,
+   "kind": "tourism/hotel",
+   "name": "Hotel Terepaima",
+   "tags": {
+    "name": "Hotel Terepaima",
+    "tourism": "hotel",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888601",
+   "lat": 10.506904,
+   "lon": -66.911153,
+   "kind": "tourism/hotel",
+   "name": "Hotel Tiuna",
+   "tags": {
+    "name": "Hotel Tiuna",
+    "tourism": "hotel",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866482",
+   "lat": 10.499722,
+   "lon": -66.911585,
+   "kind": "tourism/hotel",
+   "name": "Hotel Triángulo Dorado",
+   "tags": {
+    "name": "Hotel Triángulo Dorado",
+    "tourism": "hotel",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303138606",
+   "lat": 10.508061,
+   "lon": -66.922051,
+   "kind": "amenity/place_of_worship",
+   "name": "Iglesia del Perpetuo Socorro",
+   "tags": {
+    "name": "Iglesia del Perpetuo Socorro",
+    "amenity": "place_of_worship",
+    "addr:street": "Puente: Unión",
+    "addr:postcode": "1030",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866501",
+   "lat": 10.497203,
+   "lon": -66.910917,
+   "kind": "amenity/place_of_worship",
+   "name": "Iglesia San Agustín",
+   "tags": {
+    "name": "Iglesia San Agustín",
+    "amenity": "place_of_worship",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2355169885",
+   "lat": 10.500268,
+   "lon": -66.9161,
+   "kind": "shop/electronics",
+   "name": "Imgeve",
+   "tags": {
+    "name": "Imgeve",
+    "shop": "electronics",
+    "addr:street": "Av. Sur 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360748575",
+   "lat": 10.505012,
+   "lon": -66.905793,
+   "kind": "office/government",
+   "name": "Instituto Nacional de Desarrollo Rural",
+   "tags": {
+    "name": "Instituto Nacional de Desarrollo Rural",
+    "office": "government",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "phone": "+58 212 5720221",
+    "website": "https://www.inder.gob.ve/"
+   }
+  },
+  {
+   "id": "node/2389811416",
+   "lat": 10.501328,
+   "lon": -66.905979,
+   "kind": "office/yes",
+   "name": "Interpol Caracas",
+   "tags": {
+    "name": "Interpol Caracas",
+    "office": "yes",
+    "addr:street": "Av. Este 6",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332775",
+   "lat": 10.502679,
+   "lon": -66.917669,
+   "kind": "office/government",
+   "name": "IVSS Oficina de Atención al Pensionado",
+   "tags": {
+    "name": "IVSS Oficina de Atención al Pensionado",
+    "office": "government",
+    "addr:street": "Plaza Caracas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:00-16:00; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off"
+   }
+  },
+  {
+   "id": "node/2304302909",
+   "lat": 10.504264,
+   "lon": -66.917773,
+   "kind": "shop/department_store",
+   "name": "Korda Modas",
+   "tags": {
+    "name": "Korda Modas",
+    "shop": "department_store",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271252443",
+   "lat": 10.504695,
+   "lon": -66.919105,
+   "kind": "shop/bag",
+   "name": "La Casa de las Maletas",
+   "tags": {
+    "name": "La Casa de las Maletas",
+    "shop": "bag",
+    "addr:street": "Av. Sur 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854227",
+   "lat": 10.503739,
+   "lon": -66.90659,
+   "kind": "amenity/restaurant",
+   "name": "La Cocina de Franci",
+   "tags": {
+    "name": "La Cocina de Franci",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854123",
+   "lat": 10.505318,
+   "lon": -66.911623,
+   "kind": "shop/department_store",
+   "name": "La Exitosa",
+   "tags": {
+    "name": "La Exitosa",
+    "shop": "department_store",
+    "addr:street": "Av. Sur 3",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792299",
+   "lat": 10.501331,
+   "lon": -66.905604,
+   "kind": "amenity/pub",
+   "name": "La Portela",
+   "tags": {
+    "name": "La Portela",
+    "amenity": "pub",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360614567",
+   "lat": 10.511178,
+   "lon": -66.905966,
+   "kind": "amenity/restaurant",
+   "name": "La Posada del Pollo",
+   "tags": {
+    "name": "La Posada del Pollo",
+    "amenity": "restaurant",
+    "addr:street": "Av. Panteón",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2415410951",
+   "lat": 10.51101,
+   "lon": -66.915457,
+   "kind": "amenity/driving_school",
+   "name": "La Responsable",
+   "tags": {
+    "name": "La Responsable",
+    "amenity": "driving_school",
+    "addr:street": "Av. Norte 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371013",
+   "lat": 10.511155,
+   "lon": -66.907865,
+   "kind": "shop/clothes",
+   "name": "Lee Cooper",
+   "tags": {
+    "name": "Lee Cooper",
+    "shop": "clothes",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315928676",
+   "lat": 10.505458,
+   "lon": -66.908487,
+   "kind": "amenity/school",
+   "name": "Liceo Alcazar",
+   "tags": {
+    "name": "Liceo Alcazar",
+    "amenity": "school",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673243",
+   "lat": 10.49838,
+   "lon": -66.91228,
+   "kind": "amenity/school",
+   "name": "Liceo Independencia",
+   "tags": {
+    "name": "Liceo Independencia",
+    "amenity": "school",
+    "addr:street": "Av. Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854162",
+   "lat": 10.505118,
+   "lon": -66.907605,
+   "kind": "amenity/school",
+   "name": "Liceo José Ángel Álamo",
+   "tags": {
+    "name": "Liceo José Ángel Álamo",
+    "amenity": "school",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854074",
+   "lat": 10.504542,
+   "lon": -66.903852,
+   "kind": "shop/alcohol",
+   "name": "Licorería Alcabala",
+   "tags": {
+    "name": "Licorería Alcabala",
+    "shop": "alcohol",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303243887",
+   "lat": 10.506331,
+   "lon": -66.917376,
+   "kind": "shop/alcohol",
+   "name": "Licorería Baralt",
+   "tags": {
+    "name": "Licorería Baralt",
+    "shop": "alcohol",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854229",
+   "lat": 10.504045,
+   "lon": -66.908022,
+   "kind": "shop/alcohol",
+   "name": "Licorería Celicor",
+   "tags": {
+    "name": "Licorería Celicor",
+    "shop": "alcohol",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2420203214",
+   "lat": 10.505817,
+   "lon": -66.911338,
+   "kind": "amenity/pharmacy",
+   "name": "Locatel",
+   "tags": {
+    "name": "Locatel",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 09:00-18:00",
+    "phone": "+58 212 5644322",
+    "website": "https://www.locatel.com.ve/"
+   }
+  },
+  {
+   "id": "node/2420203215",
+   "lat": 10.506825,
+   "lon": -66.915237,
+   "kind": "amenity/pharmacy",
+   "name": "Locatel",
+   "tags": {
+    "name": "Locatel",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Oeste 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 09:00-18:00; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 8632012",
+    "website": "https://www.locatel.com.ve/"
+   }
+  },
+  {
+   "id": "node/2303293469",
+   "lat": 10.508829,
+   "lon": -66.917191,
+   "kind": "shop/spices",
+   "name": "Manicería Caracas",
+   "tags": {
+    "name": "Manicería Caracas",
+    "shop": "spices",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371003",
+   "lat": 10.513992,
+   "lon": -66.907393,
+   "kind": "amenity/fast_food",
+   "name": "Marcellos",
+   "tags": {
+    "name": "Marcellos",
+    "amenity": "fast_food",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2360748580",
+   "lat": 10.508151,
+   "lon": -66.906014,
+   "kind": "shop/trade",
+   "name": "Materiales Brasil",
+   "tags": {
+    "name": "Materiales Brasil",
+    "shop": "trade",
+    "addr:street": "Av. Norte 11",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 07:30-11:30,13:30-16:30; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5622090",
+    "website": "https://www.materialesbrasil.com/"
+   }
+  },
+  {
+   "id": "node/2177456597",
+   "lat": 10.506989,
+   "lon": -66.911583,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "website": "https://www.mcdonalds.com.ve/"
+   }
+  },
+  {
+   "id": "node/2303243831",
+   "lat": 10.505398,
+   "lon": -66.917518,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "website": "https://www.mcdonalds.com.ve/"
+   }
+  },
+  {
+   "id": "node/2304303074",
+   "lat": 10.50545,
+   "lon": -66.916524,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "website": "https://www.mcdonalds.com.ve/"
+   }
+  },
+  {
+   "id": "node/2304332788",
+   "lat": 10.503457,
+   "lon": -66.917167,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Av. Oeste 6",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "website": "https://www.mcdonalds.com.ve/"
+   }
+  },
+  {
+   "id": "node/2304044939",
+   "lat": 10.511901,
+   "lon": -66.915821,
+   "kind": "shop/convenience",
+   "name": "Mini Market Galicia",
+   "tags": {
+    "name": "Mini Market Galicia",
+    "shop": "convenience",
+    "addr:street": "Av. Oeste 7",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332819",
+   "lat": 10.502455,
+   "lon": -66.916808,
+   "kind": "office/government",
+   "name": "Ministerio de Ecosocialismo, Hábitat y Vivienda",
+   "tags": {
+    "name": "Ministerio de Ecosocialismo, Hábitat y Vivienda",
+    "office": "government",
+    "addr:street": "Av. Oeste 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-16:00; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 4081111",
+    "website": "www.minamb.gob.ve"
+   }
+  },
+  {
+   "id": "node/2304332761",
+   "lat": 10.502544,
+   "lon": -66.917196,
+   "kind": "office/government",
+   "name": "Ministerio de Salud",
+   "tags": {
+    "name": "Ministerio de Salud",
+    "office": "government",
+    "addr:street": "Av. Oeste 8",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:00-16:00; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 4080414; +58 212 4080244",
+    "website": "http://inrm.pasdis.mpps.gob.ve/pasdis"
+   }
+  },
+  {
+   "id": "node/2303243848",
+   "lat": 10.508188,
+   "lon": -66.918825,
+   "kind": "office/government",
+   "name": "Ministerio del Despacho de la Presidencia",
+   "tags": {
+    "name": "Ministerio del Despacho de la Presidencia",
+    "office": "government",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2396247495",
+   "lat": 10.504543,
+   "lon": -66.917205,
+   "kind": "shop/mobile_phone",
+   "name": "Movilnet",
+   "tags": {
+    "name": "Movilnet",
+    "shop": "mobile_phone",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854069",
+   "lat": 10.50366,
+   "lon": -66.908203,
+   "kind": "amenity/post_office",
+   "name": "MRW",
+   "tags": {
+    "name": "MRW",
+    "amenity": "post_office",
+    "addr:street": "Av. Sur 9",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:00-18:00; Jan 01,Apr 19,May 01,Jun 24,Jul 05,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 5785083",
+    "website": "https://www.mrwve.com/"
+   }
+  },
+  {
+   "id": "node/2258881429",
+   "lat": 10.503405,
+   "lon": -66.915736,
+   "kind": "tourism/museum",
+   "name": "Museo Boliviano",
+   "tags": {
+    "name": "Museo Boliviano",
+    "tourism": "museum",
+    "addr:street": "Av. Oeste 6",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303293475",
+   "lat": 10.508256,
+   "lon": -66.917637,
+   "kind": "shop/optician",
+   "name": "Óptica Miraflores",
+   "tags": {
+    "name": "Óptica Miraflores",
+    "shop": "optician",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925485",
+   "lat": 10.497995,
+   "lon": -66.916821,
+   "kind": "shop/bakery",
+   "name": "Panadería Deli Plaza",
+   "tags": {
+    "name": "Panadería Deli Plaza",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/2389854153",
+   "lat": 10.50337,
+   "lon": -66.904805,
+   "kind": "shop/bakery",
+   "name": "Panadería El Faro",
+   "tags": {
+    "name": "Panadería El Faro",
+    "shop": "bakery",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271248570",
+   "lat": 10.499717,
+   "lon": -66.918572,
+   "kind": "shop/bakery",
+   "name": "Panadería El Torbes",
+   "tags": {
+    "name": "Panadería El Torbes",
+    "shop": "bakery",
+    "addr:street": "Av. Oeste 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854167",
+   "lat": 10.50511,
+   "lon": -66.906395,
+   "kind": "shop/bakery",
+   "name": "Panadería Flor de Navideño",
+   "tags": {
+    "name": "Panadería Flor de Navideño",
+    "shop": "bakery",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854193",
+   "lat": 10.503908,
+   "lon": -66.90661,
+   "kind": "shop/bakery",
+   "name": "Panadería Lara",
+   "tags": {
+    "name": "Panadería Lara",
+    "shop": "bakery",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854180",
+   "lat": 10.502676,
+   "lon": -66.906713,
+   "kind": "shop/bakery",
+   "name": "Panadería Laredo Bakery",
+   "tags": {
+    "name": "Panadería Laredo Bakery",
+    "shop": "bakery",
+    "addr:street": "Av. Universidad",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854159",
+   "lat": 10.503145,
+   "lon": -66.905507,
+   "kind": "shop/bakery",
+   "name": "Panadería Pan Royal Port",
+   "tags": {
+    "name": "Panadería Pan Royal Port",
+    "shop": "bakery",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888644",
+   "lat": 10.507081,
+   "lon": -66.910464,
+   "kind": "shop/bakery",
+   "name": "Panadería Picadilly",
+   "tags": {
+    "name": "Panadería Picadilly",
+    "shop": "bakery",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332814",
+   "lat": 10.497536,
+   "lon": -66.919487,
+   "kind": "shop/bakery",
+   "name": "Panadería Puerto Viejo",
+   "tags": {
+    "name": "Panadería Puerto Viejo",
+    "shop": "bakery",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854047",
+   "lat": 10.506908,
+   "lon": -66.909099,
+   "kind": "shop/bakery",
+   "name": "Panadería Punceles",
+   "tags": {
+    "name": "Panadería Punceles",
+    "shop": "bakery",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773147793",
+   "lat": 10.504599,
+   "lon": -66.904321,
+   "kind": "shop/bakery",
+   "name": "Panadería Safari Bakery",
+   "tags": {
+    "name": "Panadería Safari Bakery",
+    "shop": "bakery",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925493",
+   "lat": 10.496526,
+   "lon": -66.918374,
+   "kind": "shop/bakery",
+   "name": "Panadería Santa Teresa",
+   "tags": {
+    "name": "Panadería Santa Teresa",
+    "shop": "bakery",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315272462",
+   "lat": 10.512632,
+   "lon": -66.907921,
+   "kind": "amenity/restaurant",
+   "name": "Pollos Carral",
+   "tags": {
+    "name": "Pollos Carral",
+    "amenity": "restaurant",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315900666",
+   "lat": 10.504852,
+   "lon": -66.912825,
+   "kind": "tourism/artwork",
+   "name": "Reloj de Sol de San Jacinto",
+   "tags": {
+    "name": "Reloj de Sol de San Jacinto",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2389854150",
+   "lat": 10.50323,
+   "lon": -66.904156,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Albaizin",
+   "tags": {
+    "name": "Restaurant Albaizin",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854213",
+   "lat": 10.503375,
+   "lon": -66.903933,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Dene Ona",
+   "tags": {
+    "name": "Restaurant Dene Ona",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304302959",
+   "lat": 10.507592,
+   "lon": -66.915914,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant El Mesón de Caracas",
+   "tags": {
+    "name": "Restaurant El Mesón de Caracas",
+    "amenity": "restaurant",
+    "addr:street": "Av. Norte 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888626",
+   "lat": 10.505059,
+   "lon": -66.916654,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant El Olivo (Vegetariano)",
+   "tags": {
+    "name": "Restaurant El Olivo (Vegetariano)",
+    "amenity": "restaurant",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 07:30-16:00",
+    "phone": "+58 426 4374316"
+   }
+  },
+  {
+   "id": "node/2389930623",
+   "lat": 10.502657,
+   "lon": -66.904264,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant La Castilla",
+   "tags": {
+    "name": "Restaurant La Castilla",
+    "amenity": "restaurant",
+    "addr:street": "Av. Sur 15",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2415410952",
+   "lat": 10.51052,
+   "lon": -66.915529,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant La Orquídea",
+   "tags": {
+    "name": "Restaurant La Orquídea",
+    "amenity": "restaurant",
+    "addr:street": "Av. Norte 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389792319",
+   "lat": 10.498563,
+   "lon": -66.906698,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant La Pentola de Oro",
+   "tags": {
+    "name": "Restaurant La Pentola de Oro",
+    "amenity": "restaurant",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888597",
+   "lat": 10.506857,
+   "lon": -66.910892,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant La Posada de Cervantes",
+   "tags": {
+    "name": "Restaurant La Posada de Cervantes",
+    "amenity": "restaurant",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1773148063",
+   "lat": 10.504828,
+   "lon": -66.903756,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant La Tertulia",
+   "tags": {
+    "name": "Restaurant La Tertulia",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854116",
+   "lat": 10.504024,
+   "lon": -66.907888,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Mesón de Triana",
+   "tags": {
+    "name": "Restaurant Mesón de Triana",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304303000",
+   "lat": 10.506026,
+   "lon": -66.916243,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Mi Linda llanura",
+   "tags": {
+    "name": "Restaurant Mi Linda llanura",
+    "amenity": "restaurant",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854052",
+   "lat": 10.503424,
+   "lon": -66.904158,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Pollo campero",
+   "tags": {
+    "name": "Restaurant Pollo campero",
+    "amenity": "restaurant",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271239131",
+   "lat": 10.501536,
+   "lon": -66.91967,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Puerto Escondido",
+   "tags": {
+    "name": "Restaurant Puerto Escondido",
+    "amenity": "restaurant",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/1369221400",
+   "lat": 10.51004,
+   "lon": -66.914175,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant San Rafael",
+   "tags": {
+    "name": "Restaurant San Rafael",
+    "amenity": "restaurant",
+    "addr:street": "Av. Norte 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2271243041",
+   "lat": 10.50162,
+   "lon": -66.917322,
+   "kind": "amenity/restaurant",
+   "name": "Restaurante Municipal",
+   "tags": {
+    "name": "Restaurante Municipal",
+    "amenity": "restaurant",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304303091",
+   "lat": 10.506899,
+   "lon": -66.916246,
+   "kind": "amenity/fast_food",
+   "name": "Rico Pollo",
+   "tags": {
+    "name": "Rico Pollo",
+    "amenity": "fast_food",
+    "addr:street": "Av. Norte 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332830",
+   "lat": 10.500293,
+   "lon": -66.917659,
+   "kind": "office/government",
+   "name": "SUMAT",
+   "tags": {
+    "name": "SUMAT",
+    "office": "government",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 08:30-12:30,13:30-16:30; Jan 1,Apr 19,May 1,Jun 24,Jul 5,Jul 24,Oct 12,Dec 24,Dec 25,Dec 31 off",
+    "phone": "+58 212 4098697",
+    "website": "http://www.sumat.gob.ve/"
+   }
+  },
+  {
+   "id": "node/2315900669",
+   "lat": 10.506364,
+   "lon": -66.916596,
+   "kind": "amenity/restaurant",
+   "name": "Super Bueno (Vegetariano)",
+   "tags": {
+    "name": "Super Bueno (Vegetariano)",
+    "amenity": "restaurant",
+    "addr:street": "Av. Sur 4",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Fr 11:30-15:30",
+    "phone": "+58 212 8608554"
+   }
+  },
+  {
+   "id": "node/2304303044",
+   "lat": 10.504359,
+   "lon": -66.917746,
+   "kind": "shop/supermarket",
+   "name": "Supermercado Día a Día",
+   "tags": {
+    "name": "Supermercado Día a Día",
+    "shop": "supermarket",
+    "addr:street": "Av. Baralt",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "+58 212 4827194",
+    "website": "https://www.diadia.com.ve/"
+   }
+  },
+  {
+   "id": "node/2389854216",
+   "lat": 10.502373,
+   "lon": -66.904971,
+   "kind": "amenity/pub",
+   "name": "Taberna Barba Negra",
+   "tags": {
+    "name": "Taberna Barba Negra",
+    "amenity": "pub",
+    "addr:street": "Av. México",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854174",
+   "lat": 10.503681,
+   "lon": -66.906288,
+   "kind": "amenity/pub",
+   "name": "Tasca Cerveceria Caracas",
+   "tags": {
+    "name": "Tasca Cerveceria Caracas",
+    "amenity": "pub",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2304332808",
+   "lat": 10.501598,
+   "lon": -66.920048,
+   "kind": "amenity/bar",
+   "name": "Tasca La Cueva",
+   "tags": {
+    "name": "Tasca La Cueva",
+    "amenity": "bar",
+    "addr:street": "Av. Lecuna",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2352866466",
+   "lat": 10.496264,
+   "lon": -66.911092,
+   "kind": "amenity/bus_station",
+   "name": "Terminal Privado de Rutas de América",
+   "tags": {
+    "name": "Terminal Privado de Rutas de América",
+    "amenity": "bus_station",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2258946921",
+   "lat": 10.502603,
+   "lon": -66.914858,
+   "kind": "amenity/bus_station",
+   "name": "Terminal Río Tuy",
+   "tags": {
+    "name": "Terminal Río Tuy",
+    "amenity": "bus_station",
+    "addr:street": "Av. Bolívar",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315827094",
+   "lat": 10.506801,
+   "lon": -66.908319,
+   "kind": "office/government",
+   "name": "Tribunales Laborales",
+   "tags": {
+    "name": "Tribunales Laborales",
+    "office": "government",
+    "addr:street": "Av. Urdaneta",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673211",
+   "lat": 10.498432,
+   "lon": -66.912701,
+   "kind": "amenity/school",
+   "name": "U.E. Batalla del Lago",
+   "tags": {
+    "name": "U.E. Batalla del Lago",
+    "amenity": "school",
+    "addr:street": "Av. Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2388925507",
+   "lat": 10.498891,
+   "lon": -66.916675,
+   "kind": "amenity/school",
+   "name": "U.E. Monseñor de Castro",
+   "tags": {
+    "name": "U.E. Monseñor de Castro",
+    "amenity": "school",
+    "addr:street": "Av. Sur 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315371053",
+   "lat": 10.513425,
+   "lon": -66.906827,
+   "kind": "amenity/school",
+   "name": "U.E. Niño Dios de San José",
+   "tags": {
+    "name": "U.E. Niño Dios de San José",
+    "amenity": "school",
+    "addr:street": "Av. Este 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303199655",
+   "lat": 10.507895,
+   "lon": -66.922116,
+   "kind": "amenity/school",
+   "name": "U.E. San Rafael de Paguita",
+   "tags": {
+    "name": "U.E. San Rafael de Paguita",
+    "amenity": "school",
+    "addr:street": "Puente: Unión",
+    "addr:postcode": "1030",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673188",
+   "lat": 10.497336,
+   "lon": -66.91196,
+   "kind": "amenity/school",
+   "name": "U.E.P. Santa Cecilia",
+   "tags": {
+    "name": "U.E.P. Santa Cecilia",
+    "amenity": "school",
+    "addr:street": "Av. Sur 5",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389673215",
+   "lat": 10.498683,
+   "lon": -66.913946,
+   "kind": "amenity/school",
+   "name": "U.E.P. Santa Rosalia",
+   "tags": {
+    "name": "U.E.P. Santa Rosalia",
+    "amenity": "school",
+    "addr:street": "Av. Este 12",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2303199704",
+   "lat": 10.503623,
+   "lon": -66.919122,
+   "kind": "amenity/cafe",
+   "name": "Un Grito en El Silencio",
+   "tags": {
+    "name": "Un Grito en El Silencio",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2389673219",
+   "lat": 10.500086,
+   "lon": -66.915422,
+   "kind": "amenity/school",
+   "name": "Unidad Educativa Instituto Alcazar Del Centro",
+   "tags": {
+    "name": "Unidad Educativa Instituto Alcazar Del Centro",
+    "amenity": "school",
+    "addr:street": "Avenida Sur 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389811427",
+   "lat": 10.504967,
+   "lon": -66.911483,
+   "kind": "amenity/pharmacy",
+   "name": "Vida Farmacia",
+   "tags": {
+    "name": "Vida Farmacia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Av. Este 2",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854145",
+   "lat": 10.504063,
+   "lon": -66.905389,
+   "kind": "shop/electronics",
+   "name": "Video Centro",
+   "tags": {
+    "name": "Video Centro",
+    "shop": "electronics",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2313632173",
+   "lat": 10.511215,
+   "lon": -66.908331,
+   "kind": "shop/clothes",
+   "name": "Wrangler Jeans",
+   "tags": {
+    "name": "Wrangler Jeans",
+    "shop": "clothes",
+    "addr:street": "Av. Fuerzas Armadas",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2315888603",
+   "lat": 10.505704,
+   "lon": -66.910523,
+   "kind": "shop/clothes",
+   "name": "Wrangler Jeans",
+   "tags": {
+    "name": "Wrangler Jeans",
+    "shop": "clothes",
+    "addr:street": "Av. Este 0",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  },
+  {
+   "id": "node/2389854065",
+   "lat": 10.502639,
+   "lon": -66.90529,
+   "kind": "shop/shoes",
+   "name": "Zapatería Orleans",
+   "tags": {
+    "name": "Zapatería Orleans",
+    "shop": "shoes",
+    "addr:street": "Av. Sur 13",
+    "addr:postcode": "1010",
+    "addr:city": "Caracas"
+   }
+  }
+ ]
+}

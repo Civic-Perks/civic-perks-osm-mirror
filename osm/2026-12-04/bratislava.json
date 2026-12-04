@@ -1,0 +1,3943 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "bratislava",
+ "point": {
+  "lat": 48.1517,
+  "lon": 17.10931
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.731Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/2558207279",
+   "lat": 48.15617,
+   "lon": 17.110315,
+   "kind": "office/it",
+   "name": "0011 s.r.o.",
+   "tags": {
+    "name": "0011 s.r.o.",
+    "office": "it",
+    "addr:street": "Jelenia",
+    "addr:housenumber": "3131/1",
+    "addr:postcode": "81105",
+    "addr:city": "Bratislava",
+    "website": "http://www.0011.sk"
+   }
+  },
+  {
+   "id": "node/432363202",
+   "lat": 48.151833,
+   "lon": 17.119513,
+   "kind": "shop/deli",
+   "name": "1. day",
+   "tags": {
+    "name": "1. day",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 10:00-20:00",
+    "website": "https://www.1day.sk/predajne/bratislava-odborarske-namestie-2"
+   }
+  },
+  {
+   "id": "node/8573307199",
+   "lat": 48.141829,
+   "lon": 17.106476,
+   "kind": "office/estate_agent",
+   "name": "1. realitná a aukčná spoločnosť",
+   "tags": {
+    "name": "1. realitná a aukčná spoločnosť",
+    "office": "estate_agent",
+    "website": "https://www.realitna.sk/"
+   }
+  },
+  {
+   "id": "node/259287081",
+   "lat": 48.148335,
+   "lon": 17.11241,
+   "kind": "amenity/restaurant",
+   "name": "1. Slovenská krčma",
+   "tags": {
+    "name": "1. Slovenská krčma",
+    "amenity": "restaurant",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "62",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava - Staré Mesto",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00",
+    "phone": "+421 2 52926367",
+    "website": "https://www.slovakpub.sk/"
+   }
+  },
+  {
+   "id": "node/8587965902",
+   "lat": 48.144137,
+   "lon": 17.105741,
+   "kind": "shop/souvenir",
+   "name": "1€ Souvenir",
+   "tags": {
+    "name": "1€ Souvenir",
+    "shop": "souvenir"
+   }
+  },
+  {
+   "id": "node/7283447616",
+   "lat": 48.143276,
+   "lon": 17.110844,
+   "kind": "amenity/bar",
+   "name": "10 prstov",
+   "tags": {
+    "name": "10 prstov",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 09:30-23:00"
+   }
+  },
+  {
+   "id": "node/10052219120",
+   "lat": 48.142989,
+   "lon": 17.111957,
+   "kind": "shop/watches",
+   "name": "10:08",
+   "tags": {
+    "name": "10:08",
+    "shop": "watches",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/3265949623",
+   "lat": 48.142348,
+   "lon": 17.112633,
+   "kind": "amenity/pub",
+   "name": "100 pív",
+   "tags": {
+    "name": "100 pív",
+    "amenity": "pub",
+    "addr:street": "Medená",
+    "addr:housenumber": "33",
+    "addr:postcode": "81102",
+    "addr:city": "Bratislava - Staré Mesto",
+    "opening_hours": "Mo-Fr 12:00-22:00; Sa-Su 15:00-22:00",
+    "phone": "+421 948 405 409",
+    "website": "https://www.100piv.sk/"
+   }
+  },
+  {
+   "id": "node/9958050673",
+   "lat": 48.148928,
+   "lon": 17.111106,
+   "kind": "amenity/nightclub",
+   "name": "100Karaoke",
+   "tags": {
+    "name": "100Karaoke",
+    "amenity": "nightclub",
+    "opening_hours": "Mo-Fr 18:00-24:00; Sa,Su 00:00-03:00,18:00-24:00",
+    "phone": "+421 910 133 337"
+   }
+  },
+  {
+   "id": "node/463165510",
+   "lat": 48.141473,
+   "lon": 17.106701,
+   "kind": "amenity/bar",
+   "name": "17's Bar",
+   "tags": {
+    "name": "17's Bar",
+    "amenity": "bar",
+    "addr:street": "Hviezdoslavovo námestie",
+    "addr:housenumber": "17",
+    "addr:postcode": "81102",
+    "addr:city": "Bratislava",
+    "opening_hours": "11:00-24:00",
+    "phone": "+421 908 759 429",
+    "website": "https://www.17bar.sk/"
+   }
+  },
+  {
+   "id": "node/3651396107",
+   "lat": 48.141091,
+   "lon": 17.107294,
+   "kind": "shop/alcohol",
+   "name": "17's Beer",
+   "tags": {
+    "name": "17's Beer",
+    "shop": "alcohol",
+    "contact:website": "https://www.17sbeer.com/"
+   }
+  },
+  {
+   "id": "node/8225963824",
+   "lat": 48.141012,
+   "lon": 17.109471,
+   "kind": "amenity/cafe",
+   "name": "2 Zebras",
+   "tags": {
+    "name": "2 Zebras",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 08:00-19:00; Fr 08:00-21:00; Sa 09:00-21:00; Su 09:00-18:00",
+    "contact:phone": "+421 918 779 405"
+   }
+  },
+  {
+   "id": "node/1470931289",
+   "lat": 48.144678,
+   "lon": 17.116013,
+   "kind": "shop/optician",
+   "name": "21 Očná optika",
+   "tags": {
+    "name": "21 Očná optika",
+    "shop": "optician",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/7900758717",
+   "lat": 48.144369,
+   "lon": 17.112483,
+   "kind": "tourism/apartment",
+   "name": "22nd Uprising square",
+   "tags": {
+    "name": "22nd Uprising square",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/1538289356",
+   "lat": 48.152262,
+   "lon": 17.117458,
+   "kind": "amenity/fast_food",
+   "name": "2Cee",
+   "tags": {
+    "name": "2Cee",
+    "amenity": "fast_food",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 12:00-19:00",
+    "phone": "+421 907 921 670",
+    "website": "https://2cee.sk/"
+   }
+  },
+  {
+   "id": "node/13462001393",
+   "lat": 48.141722,
+   "lon": 17.115381,
+   "kind": "amenity/fast_food",
+   "name": "2cee Bunšik",
+   "tags": {
+    "name": "2cee Bunšik",
+    "amenity": "fast_food",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa,Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/9329573542",
+   "lat": 48.145069,
+   "lon": 17.112674,
+   "kind": "tourism/gallery",
+   "name": "3D LAND",
+   "tags": {
+    "name": "3D LAND",
+    "tourism": "gallery",
+    "opening_hours": "Mo-Th off; Fr-Su 11:00-19:00",
+    "phone": "+421 940 511 639",
+    "website": "http://3dland.sk"
+   }
+  },
+  {
+   "id": "node/3487508514",
+   "lat": 48.147584,
+   "lon": 17.11069,
+   "kind": "amenity/casino",
+   "name": "4 Club",
+   "tags": {
+    "name": "4 Club",
+    "amenity": "casino",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/13109104189",
+   "lat": 48.14134,
+   "lon": 17.112093,
+   "kind": "amenity/cafe",
+   "name": "6:57 a.m.",
+   "tags": {
+    "name": "6:57 a.m.",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:57-17:00; Sa-Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/5561155557",
+   "lat": 48.155252,
+   "lon": 17.103478,
+   "kind": "shop/massage",
+   "name": "7 SPA",
+   "tags": {
+    "name": "7 SPA",
+    "shop": "massage",
+    "addr:street": "Hlboká cesta",
+    "addr:housenumber": "7",
+    "addr:postcode": "81104",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+421 232 186 244",
+    "website": "https://www.7spa.sk/"
+   }
+  },
+  {
+   "id": "node/13482732643",
+   "lat": 48.147964,
+   "lon": 17.106321,
+   "kind": "tourism/guest_house",
+   "name": "7DAYS B&B",
+   "tags": {
+    "name": "7DAYS B&B",
+    "tourism": "guest_house",
+    "phone": "+421 902 072 942",
+    "website": "https://myhotel.sk/sk/7days"
+   }
+  },
+  {
+   "id": "node/3424999526",
+   "lat": 48.144492,
+   "lon": 17.098696,
+   "kind": "craft/hvac",
+   "name": "81 klima",
+   "tags": {
+    "name": "81 klima",
+    "craft": "hvac",
+    "phone": "+421 277 270 030",
+    "website": "https://www.81klima.sk/"
+   }
+  },
+  {
+   "id": "node/14004925515",
+   "lat": 48.152468,
+   "lon": 17.107149,
+   "kind": "healthcare/centre",
+   "name": "A3Clinic",
+   "tags": {
+    "name": "A3Clinic",
+    "healthcare": "centre",
+    "opening_hours": "Mo-Sa \"na objednávku/on appointment\"",
+    "phone": "+421 944 285 883",
+    "website": "https://a3clinic.com/"
+   }
+  },
+  {
+   "id": "node/2064641776",
+   "lat": 48.156816,
+   "lon": 17.113646,
+   "kind": "amenity/arts_centre",
+   "name": "A4 – Priestor súčasnej kultúry",
+   "tags": {
+    "name": "A4 – Priestor súčasnej kultúry",
+    "amenity": "arts_centre",
+    "contact:phone": "+421 910 549 225",
+    "contact:website": "http://www.a4.sk/"
+   }
+  },
+  {
+   "id": "node/13430083225",
+   "lat": 48.153538,
+   "lon": 17.122661,
+   "kind": "office/construction_company",
+   "name": "ab enertex",
+   "tags": {
+    "name": "ab enertex",
+    "office": "construction_company",
+    "phone": "+421 908 719 559",
+    "website": "https://www.abenertex.sk/"
+   }
+  },
+  {
+   "id": "node/11112183989",
+   "lat": 48.15342,
+   "lon": 17.123965,
+   "kind": "office/architect",
+   "name": "abrama architekti",
+   "tags": {
+    "name": "abrama architekti",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/791684893",
+   "lat": 48.148136,
+   "lon": 17.10908,
+   "kind": "tourism/hotel",
+   "name": "AC Hotel Bratislava Old Town",
+   "tags": {
+    "name": "AC Hotel Bratislava Old Town",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/en-us/hotels/btsar-ac-hotel-bratislava-old-town/overview/"
+   }
+  },
+  {
+   "id": "node/1473105785",
+   "lat": 48.142839,
+   "lon": 17.114196,
+   "kind": "shop/books",
+   "name": "ACADEMIA",
+   "tags": {
+    "name": "ACADEMIA",
+    "shop": "books",
+    "addr:street": "Štúrova",
+    "addr:housenumber": "9",
+    "addr:postcode": "811 02",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/3116424704",
+   "lat": 48.148781,
+   "lon": 17.110443,
+   "kind": "shop/alcohol",
+   "name": "ACAN 44",
+   "tags": {
+    "name": "ACAN 44",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 11:00-19:00",
+    "phone": "+421 910 581 277",
+    "website": "https://acan.sk/"
+   }
+  },
+  {
+   "id": "node/13013168524",
+   "lat": 48.145369,
+   "lon": 17.11434,
+   "kind": "shop/houseware",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "houseware",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "website": "https://www.action.com/sk-sk/predajne/bratislava-kamenne-namestie-1/"
+   }
+  },
+  {
+   "id": "node/2532555780",
+   "lat": 48.145443,
+   "lon": 17.118517,
+   "kind": "shop/hairdresser",
+   "name": "Adam",
+   "tags": {
+    "name": "Adam",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr \"na objednávku/on appointment\"",
+    "phone": "+421 2 52 92 52 83"
+   }
+  },
+  {
+   "id": "node/7036473351",
+   "lat": 48.148121,
+   "lon": 17.119545,
+   "kind": "amenity/dentist",
+   "name": "Adam zubný lekár",
+   "tags": {
+    "name": "Adam zubný lekár",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Janáčkova",
+    "addr:housenumber": "1",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-12:00",
+    "phone": "+421 948 789 297",
+    "website": "https://www.adamzubnylekar.sk/"
+   }
+  },
+  {
+   "id": "node/7898829455",
+   "lat": 48.143125,
+   "lon": 17.112819,
+   "kind": "office/company",
+   "name": "Adient Bratislava Business Center",
+   "tags": {
+    "name": "Adient Bratislava Business Center",
+    "office": "company",
+    "website": "https://www.adient.com/about-us/locations/adient-bratislava"
+   }
+  },
+  {
+   "id": "node/1470683892",
+   "lat": 48.143057,
+   "lon": 17.107159,
+   "kind": "shop/books",
+   "name": "Adkabooks",
+   "tags": {
+    "name": "Adkabooks",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:phone": "+421 911 853 366",
+    "website": "https://adkabooks.sk/"
+   }
+  },
+  {
+   "id": "node/12521458692",
+   "lat": 48.156162,
+   "lon": 17.112242,
+   "kind": "office/consulting",
+   "name": "ADT spol. s r.o.",
+   "tags": {
+    "name": "ADT spol. s r.o.",
+    "office": "consulting"
+   }
+  },
+  {
+   "id": "node/9877687720",
+   "lat": 48.141487,
+   "lon": 17.11093,
+   "kind": "office/lawyer",
+   "name": "advocatius s.r.o.",
+   "tags": {
+    "name": "advocatius s.r.o.",
+    "office": "lawyer",
+    "website": "http://www.advocatius.sk/"
+   }
+  },
+  {
+   "id": "node/2693370350",
+   "lat": 48.145574,
+   "lon": 17.112652,
+   "kind": "amenity/cafe",
+   "name": "Advokát",
+   "tags": {
+    "name": "Advokát",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-16:30"
+   }
+  },
+  {
+   "id": "node/10054839207",
+   "lat": 48.150887,
+   "lon": 17.123214,
+   "kind": "shop/hairdresser",
+   "name": "Afrodita",
+   "tags": {
+    "name": "Afrodita",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 07:00-19:00"
+   }
+  },
+  {
+   "id": "node/7899338993",
+   "lat": 48.143177,
+   "lon": 17.111706,
+   "kind": "shop/kitchen",
+   "name": "AGA shop",
+   "tags": {
+    "name": "AGA shop",
+    "shop": "kitchen",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.verix.sk/"
+   }
+  },
+  {
+   "id": "node/7402794488",
+   "lat": 48.15645,
+   "lon": 17.117997,
+   "kind": "office/government",
+   "name": "Agentúra na podporu výskumu a vývoja",
+   "tags": {
+    "name": "Agentúra na podporu výskumu a vývoja",
+    "office": "government",
+    "opening_hours": "Mo-Th 09:30-12:00,13:00-14:30; Fr 09:30-12:00,13:00-14:00",
+    "website": "https://www.apvv.sk/"
+   }
+  },
+  {
+   "id": "node/2496486247",
+   "lat": 48.149524,
+   "lon": 17.110381,
+   "kind": "office/employment_agency",
+   "name": "Agentúra Paloma",
+   "tags": {
+    "name": "Agentúra Paloma",
+    "office": "employment_agency",
+    "addr:street": "Námestie 1. mája",
+    "addr:housenumber": "10",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "website": "https://www.paloma.sk/"
+   }
+  },
+  {
+   "id": "node/11599884116",
+   "lat": 48.154779,
+   "lon": 17.11953,
+   "kind": "office/government",
+   "name": "Agentúra pre riadenie dlhu a likvidity",
+   "tags": {
+    "name": "Agentúra pre riadenie dlhu a likvidity",
+    "office": "government",
+    "phone": "+421 2 57262 503",
+    "website": "https://www.ardal.sk/"
+   }
+  },
+  {
+   "id": "node/4090487153",
+   "lat": 48.146662,
+   "lon": 17.123449,
+   "kind": "amenity/fast_food",
+   "name": "AHA",
+   "tags": {
+    "name": "AHA",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 08:00-14:30"
+   }
+  },
+  {
+   "id": "node/2647450392",
+   "lat": 48.147439,
+   "lon": 17.110403,
+   "kind": "shop/beauty",
+   "name": "Aidyl",
+   "tags": {
+    "name": "Aidyl",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 10:00-18:30",
+    "website": "http://www.aidyltattoo.sk/"
+   }
+  },
+  {
+   "id": "node/6412549989",
+   "lat": 48.143942,
+   "lon": 17.114649,
+   "kind": "shop/vacant",
+   "name": "AirStop",
+   "tags": {
+    "name": "AirStop",
+    "shop": "vacant",
+    "website": "https://www.airstop.sk/"
+   }
+  },
+  {
+   "id": "node/2775952986",
+   "lat": 48.152314,
+   "lon": 17.117535,
+   "kind": "shop/party",
+   "name": "AIRSTUDIO",
+   "tags": {
+    "name": "AIRSTUDIO",
+    "shop": "party",
+    "opening_hours": "Mo 10:00-18:30; Tu-Fr 09:30-18:30; Sa 09:30-14:00; Su \"na objednávku/on appointment\"",
+    "phone": "+421 949 403 411"
+   }
+  },
+  {
+   "id": "node/11599884096",
+   "lat": 48.154391,
+   "lon": 17.120455,
+   "kind": "office/lawyer",
+   "name": "AK JUDr. Danica BIROŠOVÁ",
+   "tags": {
+    "name": "AK JUDr. Danica BIROŠOVÁ",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/11474149374",
+   "lat": 48.151854,
+   "lon": 17.105366,
+   "kind": "amenity/school",
+   "name": "Akadémia LEAF",
+   "tags": {
+    "name": "Akadémia LEAF",
+    "amenity": "school",
+    "phone": "+421 907 933 150",
+    "website": "https://www.leafacademy.eu"
+   }
+  },
+  {
+   "id": "node/12641443479",
+   "lat": 48.146591,
+   "lon": 17.108763,
+   "kind": "amenity/language_school",
+   "name": "Akadémia Ň",
+   "tags": {
+    "name": "Akadémia Ň",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/4369833759",
+   "lat": 48.141872,
+   "lon": 17.107458,
+   "kind": "amenity/library",
+   "name": "Akademická knižnica VŠVU",
+   "tags": {
+    "name": "Akademická knižnica VŠVU",
+    "amenity": "library",
+    "website": "https://www.vsvu.sk/studium/akademicka-kniznica/"
+   }
+  },
+  {
+   "id": "node/417145044",
+   "lat": 48.142553,
+   "lon": 17.107547,
+   "kind": "amenity/restaurant",
+   "name": "Akkon",
+   "tags": {
+    "name": "Akkon",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6137791085",
+   "lat": 48.146761,
+   "lon": 17.121754,
+   "kind": "shop/tattoo",
+   "name": "AKMAL",
+   "tags": {
+    "name": "AKMAL",
+    "shop": "tattoo",
+    "opening_hours": "Mo-Su \"na objednávku/on appointment\"",
+    "website": "https://www.akmal.sk/"
+   }
+  },
+  {
+   "id": "node/10903126073",
+   "lat": 48.1532,
+   "lon": 17.125252,
+   "kind": "office/research",
+   "name": "AKO",
+   "tags": {
+    "name": "AKO",
+    "office": "research",
+    "website": "https://ako.sk/"
+   }
+  },
+  {
+   "id": "node/14001419733",
+   "lat": 48.154546,
+   "lon": 17.106833,
+   "kind": "amenity/parcel_locker",
+   "name": "ALAN",
+   "tags": {
+    "name": "ALAN",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.tamburi.sk/boxy"
+   }
+  },
+  {
+   "id": "node/11771322841",
+   "lat": 48.147701,
+   "lon": 17.099628,
+   "kind": "amenity/dentist",
+   "name": "Alba dental clinic",
+   "tags": {
+    "name": "Alba dental clinic",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "opening_hours": "Mo 10:00-17:30; Tu-Th 08:00-15:30; Fr 08:00-14:00",
+    "phone": "+421918814542",
+    "website": "https://albadental.sk/"
+   }
+  },
+  {
+   "id": "node/3144490911",
+   "lat": 48.147134,
+   "lon": 17.109868,
+   "kind": "shop/gift",
+   "name": "Albi",
+   "tags": {
+    "name": "Albi",
+    "shop": "gift",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/462672777",
+   "lat": 48.144629,
+   "lon": 17.107822,
+   "kind": "amenity/restaurant",
+   "name": "Alchymista u veľkých Františkánov",
+   "tags": {
+    "name": "Alchymista u veľkých Františkánov",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2126060844",
+   "lat": 48.148524,
+   "lon": 17.107726,
+   "kind": "shop/bag",
+   "name": "aleda bags",
+   "tags": {
+    "name": "aleda bags",
+    "shop": "bag",
+    "opening_hours": "Mo 10:00-17:30; Tu-Fr 09:30-17:30"
+   }
+  },
+  {
+   "id": "node/11863319643",
+   "lat": 48.15453,
+   "lon": 17.115747,
+   "kind": "tourism/artwork",
+   "name": "Alegória Medicíny",
+   "tags": {
+    "name": "Alegória Medicíny",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/567385531",
+   "lat": 48.149494,
+   "lon": 17.106241,
+   "kind": "amenity/dentist",
+   "name": "ALFA DENT",
+   "tags": {
+    "name": "ALFA DENT",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Tolstého",
+    "addr:housenumber": "879/3",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-We 08:00-13:00; Th 12:00-16:00; Fr 08:00-12:00",
+    "phone": "+421 948 334 445",
+    "website": "https://www.alfadent.sk/"
+   }
+  },
+  {
+   "id": "node/2869340733",
+   "lat": 48.14567,
+   "lon": 17.117308,
+   "kind": "shop/dry_cleaning",
+   "name": "Alizé",
+   "tags": {
+    "name": "Alizé",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/3116440448",
+   "lat": 48.147611,
+   "lon": 17.11547,
+   "kind": "amenity/bar",
+   "name": "Alligator Crystal",
+   "tags": {
+    "name": "Alligator Crystal",
+    "amenity": "bar",
+    "opening_hours": "We 18:00-01:00; Th-Sa 18:00-04:00"
+   }
+  },
+  {
+   "id": "node/10749542082",
+   "lat": 48.143399,
+   "lon": 17.114014,
+   "kind": "office/lawyer",
+   "name": "ALMOND LEGAL",
+   "tags": {
+    "name": "ALMOND LEGAL",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/14307465892",
+   "lat": 48.154162,
+   "lon": 17.122661,
+   "kind": "shop/bed",
+   "name": "Alpaca Sleep",
+   "tags": {
+    "name": "Alpaca Sleep",
+    "shop": "bed",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+    "website": "https://alpacasleep.sk/"
+   }
+  },
+  {
+   "id": "node/10932198286",
+   "lat": 48.144136,
+   "lon": 17.119265,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-gajova-162542-ps.htm"
+   }
+  },
+  {
+   "id": "node/10996130369",
+   "lat": 48.146838,
+   "lon": 17.110924,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-jedlikova-162934-ps.htm"
+   }
+  },
+  {
+   "id": "node/11137148453",
+   "lat": 48.151189,
+   "lon": 17.11569,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-radlinskeho-(stavebna-fakulta)-153310-ps.htm"
+   }
+  },
+  {
+   "id": "node/11751710531",
+   "lat": 48.156129,
+   "lon": 17.123206,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-(steinerka)-365381-ps.htm"
+   }
+  },
+  {
+   "id": "node/13147748449",
+   "lat": 48.155954,
+   "lon": 17.110909,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-sancova-(parkovisko)-1145681-ps.htm"
+   }
+  },
+  {
+   "id": "node/13281319107",
+   "lat": 48.147553,
+   "lon": 17.120525,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-cintorinska-1113223-ps.htm"
+   }
+  },
+  {
+   "id": "node/14001419735",
+   "lat": 48.154618,
+   "lon": 17.106877,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-leskova-1147334-ps.htm"
+   }
+  },
+  {
+   "id": "node/8407642010",
+   "lat": 48.14518,
+   "lon": 17.115046,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-kamenne-nam.-(tesco)-154226-ps.htm"
+   }
+  },
+  {
+   "id": "node/9445848534",
+   "lat": 48.155736,
+   "lon": 17.112008,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.alza.sk/alzabox-bratislava-stare-mesto-(trhovisko)-155678-ps.htm"
+   }
+  },
+  {
+   "id": "node/4122942418",
+   "lat": 48.149433,
+   "lon": 17.113983,
+   "kind": "amenity/bicycle_parking",
+   "name": "Alžbetka",
+   "tags": {
+    "name": "Alžbetka",
+    "amenity": "bicycle_parking",
+    "website": "https://whitebikes.info/"
+   }
+  },
+  {
+   "id": "node/3651038411",
+   "lat": 48.145813,
+   "lon": 17.113372,
+   "kind": "shop/clothes",
+   "name": "AM Molet",
+   "tags": {
+    "name": "AM Molet",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-13:00"
+   }
+  },
+  {
+   "id": "node/3427451548",
+   "lat": 48.146286,
+   "lon": 17.110002,
+   "kind": "shop/clothes",
+   "name": "Amadeus",
+   "tags": {
+    "name": "Amadeus",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3116452000",
+   "lat": 48.141312,
+   "lon": 17.10971,
+   "kind": "shop/furniture",
+   "name": "Amandari showroom Reduta",
+   "tags": {
+    "name": "Amandari showroom Reduta",
+    "shop": "furniture",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "website": "https://amandari.sk/"
+   }
+  },
+  {
+   "id": "node/4167694495",
+   "lat": 48.1466,
+   "lon": 17.11664,
+   "kind": "amenity/pharmacy",
+   "name": "Amarth",
+   "tags": {
+    "name": "Amarth",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-15:30"
+   }
+  },
+  {
+   "id": "node/4669910113",
+   "lat": 48.146734,
+   "lon": 17.10678,
+   "kind": "tourism/apartment",
+   "name": "Ambiente apartments",
+   "tags": {
+    "name": "Ambiente apartments",
+    "tourism": "apartment",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "website": "https://www.ambiente-apartments.com/"
+   }
+  },
+  {
+   "id": "node/9559335540",
+   "lat": 48.150992,
+   "lon": 17.125268,
+   "kind": "amenity/doctors",
+   "name": "Ambulancia všeobecného lekára pre dospelých",
+   "tags": {
+    "name": "Ambulancia všeobecného lekára pre dospelých",
+    "amenity": "doctors",
+    "opening_hours": "Mo-Fr 08:00-12:00; Tu 12:00-16:00; Th 11:30-17:00"
+   }
+  },
+  {
+   "id": "node/378357483",
+   "lat": 48.15155,
+   "lon": 17.118482,
+   "kind": "amenity/pub",
+   "name": "Americke pub",
+   "tags": {
+    "name": "Americke pub",
+    "amenity": "pub",
+    "opening_hours": "Mo-Th 00:00-01:00,17:00-24:00; Fr-Su 00:00-03:00,17:00-24:00",
+    "phone": "+421 944 118 464",
+    "website": "https://www.facebook.com/americke/"
+   }
+  },
+  {
+   "id": "node/9735973042",
+   "lat": 48.153344,
+   "lon": 17.106605,
+   "kind": "office/ngo",
+   "name": "Amnesty international Slovensko",
+   "tags": {
+    "name": "Amnesty international Slovensko",
+    "office": "ngo",
+    "website": "https://www.amnesty.sk/"
+   }
+  },
+  {
+   "id": "node/1470683887",
+   "lat": 48.142812,
+   "lon": 17.108865,
+   "kind": "shop/jewelry",
+   "name": "Amor",
+   "tags": {
+    "name": "Amor",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/3151184961",
+   "lat": 48.147286,
+   "lon": 17.109744,
+   "kind": "shop/jewelry",
+   "name": "Amor",
+   "tags": {
+    "name": "Amor",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/7967399410",
+   "lat": 48.143829,
+   "lon": 17.113627,
+   "kind": "shop/hairdresser",
+   "name": "ANAIS",
+   "tags": {
+    "name": "ANAIS",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4927251593",
+   "lat": 48.146899,
+   "lon": 17.114645,
+   "kind": "shop/clothes",
+   "name": "Ancora Moda Italiana",
+   "tags": {
+    "name": "Ancora Moda Italiana",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6468723585",
+   "lat": 48.146335,
+   "lon": 17.115668,
+   "kind": "amenity/cafe",
+   "name": "Andersen",
+   "tags": {
+    "name": "Andersen",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 08:00-23:00; Fr 08:00-24:00; Sa 00:00-02:00,13:00-24:00; Su 00:00-02:00,13:00-23:00"
+   }
+  },
+  {
+   "id": "node/2691143848",
+   "lat": 48.155194,
+   "lon": 17.114436,
+   "kind": "shop/pastry",
+   "name": "Andrea Suchá",
+   "tags": {
+    "name": "Andrea Suchá",
+    "shop": "pastry",
+    "addr:street": "Björnsonova",
+    "addr:housenumber": "3044/4",
+    "addr:postcode": "81105",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr \"na objednávku/on appointment\"",
+    "website": "https://www.andreasucha.sk/"
+   }
+  },
+  {
+   "id": "node/6432510601",
+   "lat": 48.145744,
+   "lon": 17.106853,
+   "kind": "amenity/stripclub",
+   "name": "Angel's strip",
+   "tags": {
+    "name": "Angel's strip",
+    "amenity": "stripclub",
+    "website": "https://angelscabaretclub.sk"
+   }
+  },
+  {
+   "id": "node/3407366364",
+   "lat": 48.14772,
+   "lon": 17.103371,
+   "kind": "shop/beauty",
+   "name": "Angels",
+   "tags": {
+    "name": "Angels",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/3429408407",
+   "lat": 48.146595,
+   "lon": 17.119701,
+   "kind": "amenity/kindergarten",
+   "name": "Anglická bilingválna škôlka",
+   "tags": {
+    "name": "Anglická bilingválna škôlka",
+    "amenity": "kindergarten",
+    "website": "https://handprints.sk/"
+   }
+  },
+  {
+   "id": "node/2005529103",
+   "lat": 48.14771,
+   "lon": 17.111034,
+   "kind": "shop/fabric",
+   "name": "Anjel metrový textil",
+   "tags": {
+    "name": "Anjel metrový textil",
+    "shop": "fabric",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "44",
+    "addr:postcode": "81106",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa 10:00-13:00",
+    "phone": "+421 915 843 202",
+    "website": "https://www.metrovytextil.sk/"
+   }
+  },
+  {
+   "id": "node/2873043558",
+   "lat": 48.148733,
+   "lon": 17.113134,
+   "kind": "shop/beauty",
+   "name": "Anna Nails Beauty Salon",
+   "tags": {
+    "name": "Anna Nails Beauty Salon",
+    "shop": "beauty",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "70",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "way/58372261",
+   "lat": 48.150094,
+   "lon": 17.096215,
+   "kind": "tourism/hotel",
+   "name": "Antares",
+   "tags": {
+    "name": "Antares",
+    "tourism": "hotel",
+    "addr:street": "Šulekova",
+    "addr:housenumber": "7071/15A",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava",
+    "phone": "+421 910 785 020",
+    "website": "https://myhotel.sk/sk/hotel-antares"
+   }
+  },
+  {
+   "id": "node/14189280390",
+   "lat": 48.158428,
+   "lon": 17.10549,
+   "kind": "tourism/motel",
+   "name": "Antic Caffé",
+   "tags": {
+    "name": "Antic Caffé",
+    "tourism": "motel",
+    "opening_hours": "Mo-Su 07:00-24:00"
+   }
+  },
+  {
+   "id": "node/6342044324",
+   "lat": 48.148313,
+   "lon": 17.112882,
+   "kind": "amenity/restaurant",
+   "name": "Antica JESOLO",
+   "tags": {
+    "name": "Antica JESOLO",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2046618071",
+   "lat": 48.148601,
+   "lon": 17.112361,
+   "kind": "shop/books",
+   "name": "Antik Libra Libris",
+   "tags": {
+    "name": "Antik Libra Libris",
+    "shop": "books",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "566/53",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-19:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/2469325034",
+   "lat": 48.152202,
+   "lon": 17.124766,
+   "kind": "shop/books",
+   "name": "Antikvariát Pri Justičnom paláci",
+   "tags": {
+    "name": "Antikvariát Pri Justičnom paláci",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-13:00,14:00-18:00"
+   }
+  },
+  {
+   "id": "node/432597965",
+   "lat": 48.143562,
+   "lon": 17.106601,
+   "kind": "shop/books",
+   "name": "Antikvariát Steiner",
+   "tags": {
+    "name": "Antikvariát Steiner",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 13:00-18:00"
+   }
+  },
+  {
+   "id": "node/6058737480",
+   "lat": 48.145828,
+   "lon": 17.122573,
+   "kind": "shop/books",
+   "name": "Antikvariát YS",
+   "tags": {
+    "name": "Antikvariát YS",
+    "shop": "books",
+    "addr:street": "Grosslingova",
+    "addr:housenumber": "71",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 13:00-17:00"
+   }
+  },
+  {
+   "id": "node/1801170746",
+   "lat": 48.145126,
+   "lon": 17.107784,
+   "kind": "tourism/museum",
+   "name": "Antimúzeum JK",
+   "tags": {
+    "name": "Antimúzeum JK",
+    "tourism": "museum",
+    "addr:street": "Zámočnícka",
+    "addr:housenumber": "400/13",
+    "addr:city": "Bratislava",
+    "opening_hours": "Th 13:00-19:00",
+    "phone": "+421 919 327 757",
+    "website": "https://www.antimuzeum.sk/"
+   }
+  },
+  {
+   "id": "node/1470672005",
+   "lat": 48.14302,
+   "lon": 17.106588,
+   "kind": "amenity/bar",
+   "name": "antinori",
+   "tags": {
+    "name": "antinori",
+    "amenity": "bar",
+    "addr:street": "Ventúrska",
+    "addr:housenumber": "14",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Su 16:30-26:00"
+   }
+  },
+  {
+   "id": "node/1961274831",
+   "lat": 48.142975,
+   "lon": 17.108527,
+   "kind": "amenity/bar",
+   "name": "Antique",
+   "tags": {
+    "name": "Antique",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5082584034",
+   "lat": 48.156367,
+   "lon": 17.109456,
+   "kind": "shop/beauty",
+   "name": "AP Cosmetic",
+   "tags": {
+    "name": "AP Cosmetic",
+    "shop": "beauty",
+    "opening_hours": "Tu,Fr 16:30-20:30; Mo,We,Th \"na objednávku/on appointment\""
+   }
+  },
+  {
+   "id": "node/13482732679",
+   "lat": 48.147568,
+   "lon": 17.102224,
+   "kind": "tourism/apartment",
+   "name": "Apart Hotel VIRGO",
+   "tags": {
+    "name": "Apart Hotel VIRGO",
+    "tourism": "apartment",
+    "phone": "+421 948 944 780",
+    "website": "https://myhotel.sk/sk/apart-hotel-virgo"
+   }
+  },
+  {
+   "id": "node/5936528038",
+   "lat": 48.14506,
+   "lon": 17.107377,
+   "kind": "tourism/hostel",
+   "name": "Apart-Hostel ZERO",
+   "tags": {
+    "name": "Apart-Hostel ZERO",
+    "tourism": "hostel",
+    "opening_hours": "Mo-Su 08:00-11:00,14:00-22:00"
+   }
+  },
+  {
+   "id": "node/8587965878",
+   "lat": 48.144125,
+   "lon": 17.107267,
+   "kind": "tourism/apartment",
+   "name": "Apartman Biela",
+   "tags": {
+    "name": "Apartman Biela",
+    "tourism": "apartment",
+    "website": "http://www.apartmentsbiela.sk/"
+   }
+  },
+  {
+   "id": "node/14382131401",
+   "lat": 48.146512,
+   "lon": 17.10823,
+   "kind": "tourism/apartment",
+   "name": "Apartment city center",
+   "tags": {
+    "name": "Apartment city center",
+    "tourism": "apartment",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "544/7"
+   }
+  },
+  {
+   "id": "node/14385265660",
+   "lat": 48.146706,
+   "lon": 17.104582,
+   "kind": "tourism/apartment",
+   "name": "Apartment Maximilian",
+   "tags": {
+    "name": "Apartment Maximilian",
+    "tourism": "apartment",
+    "addr:street": "Staromestská",
+    "addr:housenumber": "596/6D",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava - Staré Mesto",
+    "phone": "+421 911 458 458",
+    "website": "https://hugorecommends.com/apartman-maximilian-slovakia"
+   }
+  },
+  {
+   "id": "node/12606976930",
+   "lat": 48.142125,
+   "lon": 17.108527,
+   "kind": "shop/honey",
+   "name": "Apimed",
+   "tags": {
+    "name": "Apimed",
+    "shop": "honey",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "contact:phone": "+421 905 688 944"
+   }
+  },
+  {
+   "id": "node/463165521",
+   "lat": 48.142909,
+   "lon": 17.107207,
+   "kind": "tourism/hotel",
+   "name": "Aplent City Hotel Perugia",
+   "tags": {
+    "name": "Aplent City Hotel Perugia",
+    "tourism": "hotel",
+    "website": "https://www.aplendcity.com/about-hotel"
+   }
+  },
+  {
+   "id": "node/4523898646",
+   "lat": 48.147826,
+   "lon": 17.104205,
+   "kind": "amenity/nightclub",
+   "name": "Apollon Gay Club",
+   "tags": {
+    "name": "Apollon Gay Club",
+    "amenity": "nightclub",
+    "addr:street": "Panenská",
+    "addr:housenumber": "24",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "way/58372668",
+   "lat": 48.156901,
+   "lon": 17.095511,
+   "kind": "office/diplomatic",
+   "name": "Apoštolská nunciatúra Svätej stolice",
+   "tags": {
+    "name": "Apoštolská nunciatúra Svätej stolice",
+    "office": "diplomatic",
+    "addr:street": "Nekrasovova",
+    "addr:housenumber": "6657/17",
+    "addr:postcode": "81104",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "node/302727289",
+   "lat": 48.142505,
+   "lon": 17.107979,
+   "kind": "amenity/cafe",
+   "name": "Apoteka",
+   "tags": {
+    "name": "Apoteka",
+    "amenity": "cafe",
+    "addr:street": "Panská",
+    "addr:housenumber": "13",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "opening_hours": "09:00-19:00; Th-Sa 09:00-21:00",
+    "website": "https://www.apoteka.io"
+   }
+  },
+  {
+   "id": "node/8343584064",
+   "lat": 48.146864,
+   "lon": 17.123468,
+   "kind": "amenity/restaurant",
+   "name": "AR Thai delicious",
+   "tags": {
+    "name": "AR Thai delicious",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "phone": "+421 940 190 318"
+   }
+  },
+  {
+   "id": "node/919837199",
+   "lat": 48.142759,
+   "lon": 17.11383,
+   "kind": "amenity/restaurant",
+   "name": "Arabeska",
+   "tags": {
+    "name": "Arabeska",
+    "amenity": "restaurant",
+    "opening_hours": "We-Fr 11:00-21:00; Sa,Su 12:00-21:00",
+    "phone": "+421 918 184 111",
+    "website": "https://www.arabeskabistro.sk/"
+   }
+  },
+  {
+   "id": "node/287281648",
+   "lat": 48.145151,
+   "lon": 17.108163,
+   "kind": "tourism/hotel",
+   "name": "ARCADIA Hotel",
+   "tags": {
+    "name": "ARCADIA Hotel",
+    "tourism": "hotel",
+    "addr:street": "Františkánska",
+    "addr:housenumber": "424/3",
+    "addr:city": "Bratislava",
+    "website": "https://www.arcadia-hotel.sk/"
+   }
+  },
+  {
+   "id": "node/463165496",
+   "lat": 48.143799,
+   "lon": 17.110376,
+   "kind": "amenity/restaurant",
+   "name": "Archa",
+   "tags": {
+    "name": "Archa",
+    "amenity": "restaurant",
+    "addr:street": "Uršulínska",
+    "addr:housenumber": "440/6",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "node/11112183988",
+   "lat": 48.153394,
+   "lon": 17.123988,
+   "kind": "office/architect",
+   "name": "ARCHIDEAL",
+   "tags": {
+    "name": "ARCHIDEAL",
+    "office": "architect",
+    "website": "https://archideal.eu/"
+   }
+  },
+  {
+   "id": "relation/18823597",
+   "lat": 48.145589,
+   "lon": 17.113072,
+   "kind": "office/religion",
+   "name": "Arcibiskupský úrad",
+   "tags": {
+    "name": "Arcibiskupský úrad",
+    "office": "religion",
+    "addr:street": "Špitálska",
+    "addr:housenumber": "7",
+    "addr:postcode": "814 92",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-14:00",
+    "phone": "+421 257 200 611",
+    "website": "https://www.abuba.sk/abuba/"
+   }
+  },
+  {
+   "id": "node/12123248148",
+   "lat": 48.143324,
+   "lon": 17.10182,
+   "kind": "tourism/information",
+   "name": "Areál bratislavského hradu",
+   "tags": {
+    "name": "Areál bratislavského hradu",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/9532768949",
+   "lat": 48.158622,
+   "lon": 17.106451,
+   "kind": "amenity/cafe",
+   "name": "Arena",
+   "tags": {
+    "name": "Arena",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa,Su 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/2005529097",
+   "lat": 48.146631,
+   "lon": 17.10884,
+   "kind": "amenity/pharmacy",
+   "name": "Aries Medishop",
+   "tags": {
+    "name": "Aries Medishop",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:00-17:00"
+   }
+  },
+  {
+   "id": "node/3116459624",
+   "lat": 48.149665,
+   "lon": 17.114697,
+   "kind": "shop/hairdresser",
+   "name": "ARISTOKRAT barber SHOP",
+   "tags": {
+    "name": "ARISTOKRAT barber SHOP",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+421 948 787 974"
+   }
+  },
+  {
+   "id": "node/5520503943",
+   "lat": 48.147282,
+   "lon": 17.110107,
+   "kind": "shop/stationery",
+   "name": "Arka",
+   "tags": {
+    "name": "Arka",
+    "shop": "stationery",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "517/28",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/2494255199",
+   "lat": 48.149339,
+   "lon": 17.109485,
+   "kind": "shop/sports",
+   "name": "ARSENAL IN-LINE SHOP",
+   "tags": {
+    "name": "ARSENAL IN-LINE SHOP",
+    "shop": "sports",
+    "addr:street": "Námestie 1. mája",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 13:30-18:30; Sa 10:00-13:00",
+    "website": "https://www.arsenal.sk/"
+   }
+  },
+  {
+   "id": "node/3375486543",
+   "lat": 48.145222,
+   "lon": 17.112174,
+   "kind": "amenity/cafe",
+   "name": "Art Cafe",
+   "tags": {
+    "name": "Art Cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 09:00-22:00; Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/7830713780",
+   "lat": 48.146673,
+   "lon": 17.102615,
+   "kind": "shop/furniture",
+   "name": "Art Decoration",
+   "tags": {
+    "name": "Art Decoration",
+    "shop": "furniture",
+    "opening_hours": "Mo-Th 11:00-19:00; Fr 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/4449879640",
+   "lat": 48.143573,
+   "lon": 17.11091,
+   "kind": "shop/clothes",
+   "name": "Art Fashion",
+   "tags": {
+    "name": "Art Fashion",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-14:00"
+   }
+  },
+  {
+   "id": "way/38507133",
+   "lat": 48.144297,
+   "lon": 17.111657,
+   "kind": "tourism/hotel",
+   "name": "Art Hotel William",
+   "tags": {
+    "name": "Art Hotel William",
+    "tourism": "hotel",
+    "addr:street": "Laurinská",
+    "addr:housenumber": "141/17",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "website": "http://www.art-hotel-william.sk"
+   }
+  },
+  {
+   "id": "node/7969677591",
+   "lat": 48.141672,
+   "lon": 17.114629,
+   "kind": "shop/antiques",
+   "name": "Art Invest",
+   "tags": {
+    "name": "Art Invest",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 12:00-17:00",
+    "website": "https://www.artinvest.sk/"
+   }
+  },
+  {
+   "id": "node/13625797342",
+   "lat": 48.147506,
+   "lon": 17.106167,
+   "kind": "shop/art",
+   "name": "Artattack",
+   "tags": {
+    "name": "Artattack",
+    "shop": "art",
+    "opening_hours": "Mo-Fr 12:00-18:00; Sa 10:00-14:00",
+    "phone": "+421 905 884 480",
+    "website": "https://artattackshop.sk/"
+   }
+  },
+  {
+   "id": "node/7815229373",
+   "lat": 48.150852,
+   "lon": 17.123036,
+   "kind": "amenity/arts_centre",
+   "name": "Arte Atelier",
+   "tags": {
+    "name": "Arte Atelier",
+    "amenity": "arts_centre",
+    "phone": "+421 903 224 624",
+    "website": "https://arteatelier.sk/"
+   }
+  },
+  {
+   "id": "node/2878138439",
+   "lat": 48.144335,
+   "lon": 17.117637,
+   "kind": "amenity/cafe",
+   "name": "Artelier Café",
+   "tags": {
+    "name": "Artelier Café",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 09:00-22:00; Fr-Sa 09:00-24:00; Su 10:00-18:00",
+    "phone": "+421 903 382 772"
+   }
+  },
+  {
+   "id": "node/2674948290",
+   "lat": 48.147276,
+   "lon": 17.101981,
+   "kind": "amenity/bicycle_parking",
+   "name": "Artforum",
+   "tags": {
+    "name": "Artforum",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/560392296",
+   "lat": 48.147241,
+   "lon": 17.102073,
+   "kind": "shop/books",
+   "name": "Artforum",
+   "tags": {
+    "name": "Artforum",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-14:00; Su off",
+    "website": "https://www.artforum.sk/"
+   }
+  },
+  {
+   "id": "node/417146684",
+   "lat": 48.142602,
+   "lon": 17.109235,
+   "kind": "amenity/ice_cream",
+   "name": "Arthur",
+   "tags": {
+    "name": "Arthur",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Su 10:00-24:00"
+   }
+  },
+  {
+   "id": "node/2004150102",
+   "lat": 48.143275,
+   "lon": 17.106604,
+   "kind": "shop/antiques",
+   "name": "ARTISAN",
+   "tags": {
+    "name": "ARTISAN",
+    "shop": "antiques",
+    "opening_hours": "Mo-Fr 10:00-12:00,13:30-18:00"
+   }
+  },
+  {
+   "id": "node/3202373349",
+   "lat": 48.147351,
+   "lon": 17.109862,
+   "kind": "amenity/fast_food",
+   "name": "Arya",
+   "tags": {
+    "name": "Arya",
+    "amenity": "fast_food",
+    "opening_hours": "Tu-Fr 10:00-00:00, 00:00-02:00; Sa, Su 00:00-02:00, 11:00-00:00; Mo 00:00-02:00, 10:00-00:00"
+   }
+  },
+  {
+   "id": "node/2109835015",
+   "lat": 48.147165,
+   "lon": 17.108635,
+   "kind": "amenity/restaurant",
+   "name": "Ashoka",
+   "tags": {
+    "name": "Ashoka",
+    "amenity": "restaurant",
+    "addr:street": "Hodžovo námestie",
+    "addr:housenumber": "2",
+    "addr:postcode": "816 25",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Sa 11:00-22:00; Su 12:00-22:00",
+    "website": "http://www.ashoka.sk"
+   }
+  },
+  {
+   "id": "node/1960548424",
+   "lat": 48.143651,
+   "lon": 17.107919,
+   "kind": "shop/massage",
+   "name": "Asia SPA",
+   "tags": {
+    "name": "Asia SPA",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "node/4167694493",
+   "lat": 48.146722,
+   "lon": 17.116763,
+   "kind": "amenity/doctors",
+   "name": "Assiduo",
+   "tags": {
+    "name": "Assiduo",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Cintorínska",
+    "addr:housenumber": "3B",
+    "addr:postcode": "811 08",
+    "addr:city": "Bratislava",
+    "phone": "+421 2 381 085 11",
+    "website": "https://www.assiduo.sk/"
+   }
+  },
+  {
+   "id": "node/5378611958",
+   "lat": 48.158214,
+   "lon": 17.115217,
+   "kind": "leisure/escape_game",
+   "name": "Asylum",
+   "tags": {
+    "name": "Asylum",
+    "leisure": "escape_game",
+    "website": "https://www.asylum.sk"
+   }
+  },
+  {
+   "id": "node/14095626943",
+   "lat": 48.149618,
+   "lon": 17.122011,
+   "kind": "amenity/arts_centre",
+   "name": "Atelier /",
+   "tags": {
+    "name": "Atelier /",
+    "amenity": "arts_centre",
+    "website": "https://atelierpolak.sk/"
+   }
+  },
+  {
+   "id": "node/3375486540",
+   "lat": 48.145386,
+   "lon": 17.112593,
+   "kind": "amenity/theatre",
+   "name": "Ateliér Babylon",
+   "tags": {
+    "name": "Ateliér Babylon",
+    "amenity": "theatre",
+    "addr:street": "Kolárska",
+    "addr:housenumber": "3",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "website": "https://www.babylonatelier.sk/"
+   }
+  },
+  {
+   "id": "node/1485871148",
+   "lat": 48.145945,
+   "lon": 17.119859,
+   "kind": "craft/photographer",
+   "name": "Ateliér Clay",
+   "tags": {
+    "name": "Ateliér Clay",
+    "craft": "photographer",
+    "opening_hours": "Mo-Su \"na objednávku/on appointment\"",
+    "phone": "+421 950 663 642",
+    "website": "https://www.atelier-clay.com/"
+   }
+  },
+  {
+   "id": "node/7152235676",
+   "lat": 48.143795,
+   "lon": 17.112337,
+   "kind": "shop/clothes",
+   "name": "Ateliér Donát",
+   "tags": {
+    "name": "Ateliér Donát",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3179706770",
+   "lat": 48.15437,
+   "lon": 17.121668,
+   "kind": "shop/florist",
+   "name": "Ateliér Papaver",
+   "tags": {
+    "name": "Ateliér Papaver",
+    "shop": "florist",
+    "opening_hours": "Tu-Fr 12:00-19:00; Sa 09:00-12:00",
+    "phone": "+421 948 604 054",
+    "website": "https://www.atelierpapaver.sk/"
+   }
+  },
+  {
+   "id": "node/1485871154",
+   "lat": 48.146373,
+   "lon": 17.11953,
+   "kind": "amenity/arts_centre",
+   "name": "Ateliér Tvor.Ba",
+   "tags": {
+    "name": "Ateliér Tvor.Ba",
+    "amenity": "arts_centre",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "node/13535409512",
+   "lat": 48.148764,
+   "lon": 17.11365,
+   "kind": "craft/framer",
+   "name": "Ateliér VIKI",
+   "tags": {
+    "name": "Ateliér VIKI",
+    "craft": "framer",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-17:00",
+    "phone": "+421 948 451 560",
+    "website": "https://www.galeriaave.sk/"
+   }
+  },
+  {
+   "id": "node/9348442674",
+   "lat": 48.142278,
+   "lon": 17.108179,
+   "kind": "tourism/gallery",
+   "name": "ATELIER XIII",
+   "tags": {
+    "name": "ATELIER XIII",
+    "tourism": "gallery",
+    "website": "https://www.atelierxiii.com/"
+   }
+  },
+  {
+   "id": "node/2668838546",
+   "lat": 48.152448,
+   "lon": 17.120384,
+   "kind": "shop/vacant",
+   "name": "Ateliér zdravia",
+   "tags": {
+    "name": "Ateliér zdravia",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "node/12971256881",
+   "lat": 48.151605,
+   "lon": 17.112897,
+   "kind": "tourism/artwork",
+   "name": "Atómová energia",
+   "tags": {
+    "name": "Atómová energia",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12630117415",
+   "lat": 48.157639,
+   "lon": 17.11782,
+   "kind": "office/estate_agent",
+   "name": "ATYP INTERIÉR",
+   "tags": {
+    "name": "ATYP INTERIÉR",
+    "office": "estate_agent",
+    "opening_hours": "Mo-Th 08:00-12:00,13:00-16:00; Fr 08:00-12:00,13:00-14:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/4859432448",
+   "lat": 48.147823,
+   "lon": 17.116236,
+   "kind": "amenity/fast_food",
+   "name": "Âu Cơ",
+   "tags": {
+    "name": "Âu Cơ",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-19:00; Su 10:00-17:00",
+    "website": "https://auco.sk/"
+   }
+  },
+  {
+   "id": "node/7116510552",
+   "lat": 48.145889,
+   "lon": 17.116,
+   "kind": "amenity/driving_school",
+   "name": "Autoškola Sheriff",
+   "tags": {
+    "name": "Autoškola Sheriff",
+    "amenity": "driving_school",
+    "website": "http://www.as-sheriff.eu/"
+   }
+  },
+  {
+   "id": "node/417151566",
+   "lat": 48.142013,
+   "lon": 17.11196,
+   "kind": "amenity/restaurant",
+   "name": "Avaani Indian Restaurant",
+   "tags": {
+    "name": "Avaani Indian Restaurant",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:00-21:30; Su 12:00-21:30; Sa off",
+    "phone": "+421949689898"
+   }
+  },
+  {
+   "id": "node/12633374192",
+   "lat": 48.144237,
+   "lon": 17.105601,
+   "kind": "shop/esoteric",
+   "name": "Avalon Magic",
+   "tags": {
+    "name": "Avalon Magic",
+    "shop": "esoteric",
+    "contact:website": "https://www.avalonmagic.sk/"
+   }
+  },
+  {
+   "id": "node/5551480278",
+   "lat": 48.156152,
+   "lon": 17.112048,
+   "kind": "shop/interior_decoration",
+   "name": "Avelia Home",
+   "tags": {
+    "name": "Avelia Home",
+    "shop": "interior_decoration",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 09:00-13:00",
+    "phone": "+421 915 850 938",
+    "website": "https://www.aveliahome.sk/"
+   }
+  },
+  {
+   "id": "node/3144490913",
+   "lat": 48.145746,
+   "lon": 17.106777,
+   "kind": "amenity/bar",
+   "name": "Avenue10",
+   "tags": {
+    "name": "Avenue10",
+    "amenity": "bar",
+    "addr:street": "Hurbanovo námestie",
+    "addr:housenumber": "10",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-We 11:00-01:00, Th-Sa 11:00-04:00",
+    "website": "https://avenue10.sk/"
+   }
+  },
+  {
+   "id": "node/288927587",
+   "lat": 48.152062,
+   "lon": 17.11841,
+   "kind": "amenity/pharmacy",
+   "name": "Avion",
+   "tags": {
+    "name": "Avion",
+    "amenity": "pharmacy",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-12:00",
+    "phone": "+421 2 55 56 29 64",
+    "website": "https://www.soslekaren.sk/bratislavsky-kraj-okres-bratislava-i-lekaren-sos-lekaren-avion-id34"
+   }
+  },
+  {
+   "id": "node/11295443754",
+   "lat": 48.152328,
+   "lon": 17.121373,
+   "kind": "office/property_management",
+   "name": "AVION SPRÁVA, s.r.o.",
+   "tags": {
+    "name": "AVION SPRÁVA, s.r.o.",
+    "office": "property_management"
+   }
+  },
+  {
+   "id": "node/3531065913",
+   "lat": 48.146261,
+   "lon": 17.122321,
+   "kind": "office/advertising_agency",
+   "name": "AVIWEB",
+   "tags": {
+    "name": "AVIWEB",
+    "office": "advertising_agency",
+    "craft": "printmaker",
+    "opening_hours": "Mo-Fr 08:00-16:00 \"na objednávku/on appointment\"",
+    "phone": "+421 941 214 401",
+    "website": "https://www.aviweb.sk/"
+   }
+  },
+  {
+   "id": "node/432363205",
+   "lat": 48.152048,
+   "lon": 17.119245,
+   "kind": "amenity/restaurant",
+   "name": "avocado club",
+   "tags": {
+    "name": "avocado club",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/463165532",
+   "lat": 48.147488,
+   "lon": 17.110095,
+   "kind": "amenity/restaurant",
+   "name": "Avokado",
+   "tags": {
+    "name": "Avokado",
+    "amenity": "restaurant",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "21",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "node/6502562090",
+   "lat": 48.153906,
+   "lon": 17.119322,
+   "kind": "shop/travel_agency",
+   "name": "AWERTOUR",
+   "tags": {
+    "name": "AWERTOUR",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+421 911 285 240",
+    "website": "https://awertour.sk/"
+   }
+  },
+  {
+   "id": "node/2693370341",
+   "lat": 48.145847,
+   "lon": 17.112692,
+   "kind": "office/insurance",
+   "name": "AXA",
+   "tags": {
+    "name": "AXA",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/469725012",
+   "lat": 48.147376,
+   "lon": 17.117504,
+   "kind": "amenity/cafe",
+   "name": "Axioma",
+   "tags": {
+    "name": "Axioma",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6831346645",
+   "lat": 48.148924,
+   "lon": 17.11708,
+   "kind": "shop/computer",
+   "name": "AXIS plus",
+   "tags": {
+    "name": "AXIS plus",
+    "shop": "computer",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "http://www.axisplus.sk/"
+   }
+  },
+  {
+   "id": "node/3487507877",
+   "lat": 48.1485,
+   "lon": 17.112653,
+   "kind": "shop/clothes",
+   "name": "AZ",
+   "tags": {
+    "name": "AZ",
+    "shop": "clothes",
+    "addr:street": "Obchodná",
+    "addr:housenumber": "66",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 10:00-18:30, Sa 09:30-13:00"
+   }
+  },
+  {
+   "id": "node/1000748077",
+   "lat": 48.14772,
+   "lon": 17.102723,
+   "kind": "office/estate_agent",
+   "name": "AZ Property",
+   "tags": {
+    "name": "AZ Property",
+    "office": "estate_agent",
+    "contact:website": "https://www.azproperty.sk/"
+   }
+  },
+  {
+   "id": "node/2692334620",
+   "lat": 48.14476,
+   "lon": 17.101222,
+   "kind": "office/company",
+   "name": "AZ-europe",
+   "tags": {
+    "name": "AZ-europe",
+    "office": "company",
+    "opening_hours": "08:00-16:00",
+    "phone": "+421 52 788 6911",
+    "website": "https://www.az-europe.eu/"
+   }
+  },
+  {
+   "id": "node/322911799",
+   "lat": 48.155904,
+   "lon": 17.108792,
+   "kind": "amenity/fast_food",
+   "name": "Azi bistro",
+   "tags": {
+    "name": "Azi bistro",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00",
+    "phone": "+421 917 494 061",
+    "website": "https://www.azibistro.sk/"
+   }
+  },
+  {
+   "id": "node/2717794703",
+   "lat": 48.144625,
+   "lon": 17.118875,
+   "kind": "amenity/fast_food",
+   "name": "b. Poke",
+   "tags": {
+    "name": "b. Poke",
+    "amenity": "fast_food",
+    "addr:street": "Grösslingová",
+    "addr:housenumber": "30",
+    "opening_hours": "Mo-Fr 11:00-15:30; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/12139294467",
+   "lat": 48.144112,
+   "lon": 17.107524,
+   "kind": "amenity/cafe",
+   "name": "B6bar",
+   "tags": {
+    "name": "B6bar",
+    "amenity": "cafe",
+    "addr:street": "Biela",
+    "addr:housenumber": "6",
+    "addr:postcode": "811",
+    "addr:city": "Bratislava - Staré Mesto",
+    "opening_hours": "Mo-Su 16:00-22:00",
+    "website": "https://biela6.sk"
+   }
+  },
+  {
+   "id": "node/13960958439",
+   "lat": 48.148955,
+   "lon": 17.111437,
+   "kind": "shop/beauty",
+   "name": "BABOR",
+   "tags": {
+    "name": "BABOR",
+    "shop": "beauty",
+    "opening_hours": "Mo 08:00-13:00; Tu-Fr 08:00-12:00",
+    "phone": "+421 905 530 434",
+    "website": "https://www.baborbeautyspa.sk/salon/"
+   }
+  },
+  {
+   "id": "node/1470958218",
+   "lat": 48.144623,
+   "lon": 17.115867,
+   "kind": "shop/clothes",
+   "name": "BABY J",
+   "tags": {
+    "name": "BABY J",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su \"na objedávku/on appointment\"",
+    "phone": "+421 904 072 012",
+    "website": "https://www.babyj.sk/"
+   }
+  },
+  {
+   "id": "node/8418438718",
+   "lat": 48.144403,
+   "lon": 17.116046,
+   "kind": "amenity/fast_food",
+   "name": "Bagetéria Liga pasáž",
+   "tags": {
+    "name": "Bagetéria Liga pasáž",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 07:00-17:00"
+   }
+  },
+  {
+   "id": "node/1470667813",
+   "lat": 48.14415,
+   "lon": 17.10677,
+   "kind": "amenity/fast_food",
+   "name": "Bagetéria pod Michalskou",
+   "tags": {
+    "name": "Bagetéria pod Michalskou",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2472502378",
+   "lat": 48.158005,
+   "lon": 17.119732,
+   "kind": "amenity/fast_food",
+   "name": "Bagetka",
+   "tags": {
+    "name": "Bagetka",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa 08:30-18:00; Su off",
+    "website": "https://www.bagetkanaracku.sk/"
+   }
+  },
+  {
+   "id": "node/868419709",
+   "lat": 48.159063,
+   "lon": 17.114068,
+   "kind": "shop/bicycle",
+   "name": "Bajkula",
+   "tags": {
+    "name": "Bajkula",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa,Su,PH off",
+    "contact:phone": "+421 2 5263 5454",
+    "contact:website": "http://www.bajkula.sk/"
+   }
+  },
+  {
+   "id": "node/1599063499",
+   "lat": 48.150619,
+   "lon": 17.11081,
+   "kind": "amenity/restaurant",
+   "name": "Balans Bistro",
+   "tags": {
+    "name": "Balans Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Jozefská",
+    "addr:housenumber": "2987/19",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo 11:00-15:00; Tu-Fr 11:00-21:00; Sa 12:00-21:00; Su 12:00-18:00",
+    "phone": "+421 948 156 834",
+    "contact:phone": "+421 944 913 520"
+   }
+  },
+  {
+   "id": "node/3744562433",
+   "lat": 48.149035,
+   "lon": 17.106773,
+   "kind": "amenity/community_centre",
+   "name": "Balassiho inštitút",
+   "tags": {
+    "name": "Balassiho inštitút",
+    "amenity": "community_centre",
+    "website": "http://www.pozsony.balassiintezet.hu"
+   }
+  },
+  {
+   "id": "node/3944803802",
+   "lat": 48.147433,
+   "lon": 17.111192,
+   "kind": "shop/travel_agency",
+   "name": "Balcan Travel",
+   "tags": {
+    "name": "Balcan Travel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/8407642011",
+   "lat": 48.145233,
+   "lon": 17.115008,
+   "kind": "amenity/parcel_locker",
+   "name": "BalíkoBOX",
+   "tags": {
+    "name": "BalíkoBOX",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/13608337099",
+   "lat": 48.155775,
+   "lon": 17.110587,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo",
+   "tags": {
+    "name": "balíkovo",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/13307443502",
+   "lat": 48.151371,
+   "lon": 17.112682,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo box",
+   "tags": {
+    "name": "balíkovo box",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.sps-sro.sk/balikovo/SPS-A0206"
+   }
+  },
+  {
+   "id": "node/13894840266",
+   "lat": 48.154162,
+   "lon": 17.118825,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo box",
+   "tags": {
+    "name": "balíkovo box",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.sps-sro.sk/balikovo/SPS-D011274"
+   }
+  },
+  {
+   "id": "node/14001419727",
+   "lat": 48.154385,
+   "lon": 17.106011,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo box",
+   "tags": {
+    "name": "balíkovo box",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.sps-sro.sk/balikovo/SPS-D010326"
+   }
+  },
+  {
+   "id": "node/14001419732",
+   "lat": 48.154485,
+   "lon": 17.10666,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo box",
+   "tags": {
+    "name": "balíkovo box",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "website": "https://www.sps-sro.sk/balikovo/SPS-D010408"
+   }
+  },
+  {
+   "id": "node/14307675075",
+   "lat": 48.144931,
+   "lon": 17.115066,
+   "kind": "amenity/parcel_locker",
+   "name": "balíkovo box",
+   "tags": {
+    "name": "balíkovo box",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/3821490712",
+   "lat": 48.155659,
+   "lon": 17.109513,
+   "kind": "amenity/fast_food",
+   "name": "Bambus vietnamské bistro",
+   "tags": {
+    "name": "Bambus vietnamské bistro",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/12183852801",
+   "lat": 48.146358,
+   "lon": 17.108693,
+   "kind": "amenity/fast_food",
+   "name": "Banchan",
+   "tags": {
+    "name": "Banchan",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/3941692116",
+   "lat": 48.147422,
+   "lon": 17.10865,
+   "kind": "amenity/casino",
+   "name": "Banco Casino",
+   "tags": {
+    "name": "Banco Casino",
+    "amenity": "casino",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/3632037572",
+   "lat": 48.15498,
+   "lon": 17.116275,
+   "kind": "shop/vacant",
+   "name": "BANDITA store Paris",
+   "tags": {
+    "name": "BANDITA store Paris",
+    "shop": "vacant",
+    "website": "https://www.shatle.com/"
+   }
+  },
+  {
+   "id": "node/12923743684",
+   "lat": 48.150944,
+   "lon": 17.111346,
+   "kind": "tourism/artwork",
+   "name": "Baníci",
+   "tags": {
+    "name": "Baníci",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13894840261",
+   "lat": 48.149077,
+   "lon": 17.121096,
+   "kind": "amenity/fast_food",
+   "name": "BAO BROTHERS",
+   "tags": {
+    "name": "BAO BROTHERS",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6468700085",
+   "lat": 48.142662,
+   "lon": 17.107988,
+   "kind": "amenity/bar",
+   "name": "Bar Baudelaire",
+   "tags": {
+    "name": "Bar Baudelaire",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10749542080",
+   "lat": 48.143435,
+   "lon": 17.114116,
+   "kind": "office/lawyer",
+   "name": "Baranik & Co.",
+   "tags": {
+    "name": "Baranik & Co.",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/14391263107",
+   "lat": 48.146292,
+   "lon": 17.119552,
+   "kind": "shop/beauty",
+   "name": "Baranosvka Nail Studio",
+   "tags": {
+    "name": "Baranosvka Nail Studio",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/3058040136",
+   "lat": 48.152271,
+   "lon": 17.118948,
+   "kind": "shop/collector",
+   "name": "Barasa",
+   "tags": {
+    "name": "Barasa",
+    "shop": "collector",
+    "opening_hours": "Mo-Fr 10:00-13:00,13:30-17:00",
+    "phone": "+421 2 55 42 46 47",
+    "website": "https://www.barasa.sk/"
+   }
+  },
+  {
+   "id": "node/1502763872",
+   "lat": 48.145421,
+   "lon": 17.106559,
+   "kind": "shop/alcohol",
+   "name": "Barbakanan",
+   "tags": {
+    "name": "Barbakanan",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/1473253369",
+   "lat": 48.147473,
+   "lon": 17.119175,
+   "kind": "shop/hairdresser",
+   "name": "Barber-family",
+   "tags": {
+    "name": "Barber-family",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su \"na objednávku/on appointment\"",
+    "website": "https://barber-family.sk/"
+   }
+  },
+  {
+   "id": "node/10749551577",
+   "lat": 48.142483,
+   "lon": 17.114777,
+   "kind": "office/lawyer",
+   "name": "Barbuš & Barbušová",
+   "tags": {
+    "name": "Barbuš & Barbušová",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/5757319437",
+   "lat": 48.142498,
+   "lon": 17.114749,
+   "kind": "office/lawyer",
+   "name": "Barbuš & Partners",
+   "tags": {
+    "name": "Barbuš & Partners",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/12318710801",
+   "lat": 48.156195,
+   "lon": 17.116923,
+   "kind": "shop/hairdresser",
+   "name": "Barhair",
+   "tags": {
+    "name": "Barhair",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr \"na objednávku/on appointment\"",
+    "phone": "+421940707191",
+    "website": "https://www.mariokrsak-barhair.sk"
+   }
+  },
+  {
+   "id": "node/1470667824",
+   "lat": 48.1447,
+   "lon": 17.106829,
+   "kind": "shop/vacant",
+   "name": "BARNEBAR",
+   "tags": {
+    "name": "BARNEBAR",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "way/369605107",
+   "lat": 48.143166,
+   "lon": 17.100665,
+   "kind": "leisure/garden",
+   "name": "Baroková záhrada",
+   "tags": {
+    "name": "Baroková záhrada",
+    "leisure": "garden",
+    "opening_hours": "Jan-Feb,Nov-Dec Mo-Su 09:00-16:00; Mar,Oct Mo-Su 09:00-17:00; Apr-Sep Mo-Su 09:00-18:00; May,Aug Mo-Su 09:00-20:00; Jun-"
+   }
+  },
+  {
+   "id": "node/1960954914",
+   "lat": 48.143776,
+   "lon": 17.106929,
+   "kind": "amenity/pub",
+   "name": "BARROCK",
+   "tags": {
+    "name": "BARROCK",
+    "amenity": "pub",
+    "addr:street": "Sedlárska",
+    "addr:housenumber": "366/1",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "opening_hours": "We 18:00-01:00; Th-Sa 18:00-04:00",
+    "phone": "+421 914 346 968",
+    "website": "https://www.barrock.sk/"
+   }
+  },
+  {
+   "id": "node/2663002195",
+   "lat": 48.155237,
+   "lon": 17.116095,
+   "kind": "amenity/cafe",
+   "name": "Baryk",
+   "tags": {
+    "name": "Baryk",
+    "amenity": "cafe",
+    "opening_hours": "Mo-We 07:30-20:00; Th,Fr 07:30-22:00; Sa 08:30-22:00; Su 08:30-20:00",
+    "website": "http://www.baryk.sk"
+   }
+  },
+  {
+   "id": "node/5432304821",
+   "lat": 48.145067,
+   "lon": 17.105584,
+   "kind": "amenity/restaurant",
+   "name": "Basilicò",
+   "tags": {
+    "name": "Basilicò",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 11:00-22:00",
+    "website": "https://basilico-italian-restaurant.business.site/"
+   }
+  },
+  {
+   "id": "node/4712451920",
+   "lat": 48.145137,
+   "lon": 17.112804,
+   "kind": "office/insurance",
+   "name": "Basler",
+   "tags": {
+    "name": "Basler",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/13297094451",
+   "lat": 48.153455,
+   "lon": 17.117182,
+   "kind": "office/insurance",
+   "name": "BASLER",
+   "tags": {
+    "name": "BASLER",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/346667263",
+   "lat": 48.159005,
+   "lon": 17.116183,
+   "kind": "amenity/pub",
+   "name": "Bastion",
+   "tags": {
+    "name": "Bastion",
+    "amenity": "pub",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/2618943524",
+   "lat": 48.144318,
+   "lon": 17.113735,
+   "kind": "amenity/bicycle_parking",
+   "name": "Baťa Dunajská",
+   "tags": {
+    "name": "Baťa Dunajská",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4961185652",
+   "lat": 48.149643,
+   "lon": 17.116508,
+   "kind": "shop/clothes",
+   "name": "BB fashion",
+   "tags": {
+    "name": "BB fashion",
+    "shop": "clothes",
+    "addr:street": "29. augusta",
+    "addr:housenumber": "5A",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/5736509119",
+   "lat": 48.142473,
+   "lon": 17.107883,
+   "kind": "amenity/pub",
+   "name": "Be Unorthodox",
+   "tags": {
+    "name": "Be Unorthodox",
+    "amenity": "pub",
+    "addr:street": "Panská",
+    "addr:housenumber": "13",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava"
+   }
+  },
+  {
+   "id": "node/4090487152",
+   "lat": 48.146673,
+   "lon": 17.123341,
+   "kind": "shop/hairdresser",
+   "name": "BEA",
+   "tags": {
+    "name": "BEA",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Sa \"na objednávku/on appointment\"",
+    "phone": "+421 905 528 003"
+   }
+  },
+  {
+   "id": "node/1470667480",
+   "lat": 48.143684,
+   "lon": 17.103536,
+   "kind": "amenity/cafe",
+   "name": "Beastro",
+   "tags": {
+    "name": "Beastro",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/12142887360",
+   "lat": 48.144521,
+   "lon": 17.102105,
+   "kind": "shop/beauty",
+   "name": "BEAUTY & WOMAN",
+   "tags": {
+    "name": "BEAUTY & WOMAN",
+    "shop": "beauty",
+    "opening_hours": "Mo-Su \"na objednávku/on appointment\"",
+    "phone": "+421 949 307 624"
+   }
+  },
+  {
+   "id": "node/6137790985",
+   "lat": 48.146752,
+   "lon": 17.121746,
+   "kind": "shop/cosmetics",
+   "name": "Beauty Centrum A&B",
+   "tags": {
+    "name": "Beauty Centrum A&B",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su \"na objednávku/on appointment\"",
+    "phone": "+421 903 223 145"
+   }
+  },
+  {
+   "id": "node/12731954283",
+   "lat": 48.150102,
+   "lon": 17.110701,
+   "kind": "shop/beauty",
+   "name": "Beauty House",
+   "tags": {
+    "name": "Beauty House",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/3819731130",
+   "lat": 48.147044,
+   "lon": 17.112489,
+   "kind": "shop/beauty",
+   "name": "beauty studio",
+   "tags": {
+    "name": "beauty studio",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/2311111828",
+   "lat": 48.158003,
+   "lon": 17.12231,
+   "kind": "shop/beauty",
+   "name": "Beauty Therapy by Anička",
+   "tags": {
+    "name": "Beauty Therapy by Anička",
+    "shop": "beauty",
+    "addr:street": "Šancová",
+    "addr:housenumber": "3573/29",
+    "addr:postcode": "83104",
+    "addr:city": "Bratislava",
+    "opening_hours": "\"by appointment\""
+   }
+  },
+  {
+   "id": "node/8584527387",
+   "lat": 48.144389,
+   "lon": 17.103296,
+   "kind": "shop/deli",
+   "name": "Bee-Oli",
+   "tags": {
+    "name": "Bee-Oli",
+    "shop": "deli",
+    "website": "https://www.bee-oli.sk/"
+   }
+  },
+  {
+   "id": "node/1961474433",
+   "lat": 48.142806,
+   "lon": 17.110386,
+   "kind": "amenity/restaurant",
+   "name": "Beer Palace",
+   "tags": {
+    "name": "Beer Palace",
+    "amenity": "restaurant",
+    "addr:street": "Gorkého",
+    "addr:housenumber": "204/5",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Th 11:00-23:00; Fr,Sa 11:00-01:00",
+    "website": "https://www.beerpalace.sk/"
+   }
+  },
+  {
+   "id": "node/8639079384",
+   "lat": 48.141847,
+   "lon": 17.106516,
+   "kind": "tourism/apartment",
+   "name": "Beethoven Apartments",
+   "tags": {
+    "name": "Beethoven Apartments",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/287281639",
+   "lat": 48.144993,
+   "lon": 17.106222,
+   "kind": "tourism/hotel",
+   "name": "BEIGLI",
+   "tags": {
+    "name": "BEIGLI",
+    "tourism": "hotel",
+    "phone": "+421 910 749 242",
+    "website": "https://www.hotelbeigli.sk/"
+   }
+  },
+  {
+   "id": "node/462672745",
+   "lat": 48.144949,
+   "lon": 17.106094,
+   "kind": "amenity/cafe",
+   "name": "Beigli Bar & Garden",
+   "tags": {
+    "name": "Beigli Bar & Garden",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "website": "https://www.hotelbeigli.sk/lobby-bar-kaviaren/"
+   }
+  },
+  {
+   "id": "node/2005529092",
+   "lat": 48.146828,
+   "lon": 17.108806,
+   "kind": "amenity/fast_food",
+   "name": "Bella Napoli",
+   "tags": {
+    "name": "Bella Napoli",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-23:00"
+   }
+  },
+  {
+   "id": "node/3117228047",
+   "lat": 48.146719,
+   "lon": 17.108452,
+   "kind": "amenity/restaurant",
+   "name": "Bella Napoli",
+   "tags": {
+    "name": "Bella Napoli",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 09:00-23:00; Fr 09:00-24:00; Sa 10:00-24:00; Su 10:00-23:00",
+    "phone": "+421 2 544 120 10",
+    "website": "https://www.bellanapoli.sk/"
+   }
+  },
+  {
+   "id": "node/2046756844",
+   "lat": 48.14816,
+   "lon": 17.111509,
+   "kind": "shop/boutique",
+   "name": "Bella Rose",
+   "tags": {
+    "name": "Bella Rose",
+    "shop": "boutique",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 11:00-17:30; Su 12:00-17:00",
+    "website": "https://bellarosefashion.shop/"
+   }
+  },
+  {
+   "id": "node/7158823042",
+   "lat": 48.149298,
+   "lon": 17.112426,
+   "kind": "amenity/restaurant",
+   "name": "Bemba",
+   "tags": {
+    "name": "Bemba",
+    "amenity": "restaurant",
+    "addr:postcode": "81106",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "website": "https://www.bemba.eu/"
+   }
+  },
+  {
+   "id": "node/3429408422",
+   "lat": 48.148929,
+   "lon": 17.119556,
+   "kind": "amenity/doctors",
+   "name": "Benedictus",
+   "tags": {
+    "name": "Benedictus",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-We,Fr 07:00-12:00"
+   }
+  },
+  {
+   "id": "node/1502766296",
+   "lat": 48.145275,
+   "lon": 17.106608,
+   "kind": "shop/jewelry",
+   "name": "Benix",
+   "tags": {
+    "name": "Benix",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/250061903",
+   "lat": 48.144237,
+   "lon": 17.112585,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Námestie SNP",
+    "addr:housenumber": "20",
+    "addr:postcode": "81101",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-14:00",
+    "phone": "+421 2 20634147",
+    "website": "https://www.benulekaren.sk/"
+   }
+  },
+  {
+   "id": "node/5034056717",
+   "lat": 48.151961,
+   "lon": 17.119791,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-20:00; Sa 08:00-19:00",
+    "website": "https://www.benulekaren.sk/benu-lekaren-bratislava-odborarske-namestie"
+   }
+  },
+  {
+   "id": "node/1949236324",
+   "lat": 48.145539,
+   "lon": 17.114522,
+   "kind": "amenity/pharmacy",
+   "name": "BENU",
+   "tags": {
+    "name": "BENU",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/2126060872",
+   "lat": 48.148544,
+   "lon": 17.107145,
+   "kind": "amenity/pharmacy",
+   "name": "BENU",
+   "tags": {
+    "name": "BENU",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "phone": "+421 910 326 682",
+    "website": "https://www.benulekaren.sk/benu-lekaren-bratislava-hodzovo-namestie"
+   }
+  },
+  {
+   "id": "node/3279145342",
+   "lat": 48.148724,
+   "lon": 17.110302,
+   "kind": "amenity/fast_food",
+   "name": "Bếp Việt",
+   "tags": {
+    "name": "Bếp Việt",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/7899338992",
+   "lat": 48.143149,
+   "lon": 17.111637,
+   "kind": "shop/clothes",
+   "name": "BEPON",
+   "tags": {
+    "name": "BEPON",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/12307496683",
+   "lat": 48.14972,
+   "lon": 17.121728,
+   "kind": "amenity/fast_food",
+   "name": "Bergi’s",
+   "tags": {
+    "name": "Bergi’s",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 11:00-21:00; Th-Sa 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/288754167",
+   "lat": 48.147559,
+   "lon": 17.106337,
+   "kind": "amenity/pub",
+   "name": "Bernard pri Lýceu",
+   "tags": {
+    "name": "Bernard pri Lýceu",
+    "amenity": "pub",
+    "addr:street": "Konventná",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Su 08:00-23:59",
+    "contact:phone": "+421 2 207 46 201"
+   }
+  },
+  {
+   "id": "node/3757069494",
+   "lat": 48.147522,
+   "lon": 17.106288,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bernard pri Lýceu",
+   "tags": {
+    "name": "Bernard pri Lýceu",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/3577590475",
+   "lat": 48.153457,
+   "lon": 17.122604,
+   "kind": "craft/cabinet_maker",
+   "name": "BERRIES",
+   "tags": {
+    "name": "BERRIES",
+    "craft": "cabinet_maker",
+    "phone": "+421 911 926 289",
+    "website": "https://stolarstvoberries.sk/"
+   }
+  },
+  {
+   "id": "node/12896917625",
+   "lat": 48.148254,
+   "lon": 17.11444,
+   "kind": "amenity/dentist",
+   "name": "Best Dental Clinic",
+   "tags": {
+    "name": "Best Dental Clinic",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+421 908 767 505",
+    "website": "https://bestdentalclinic.sk/"
+   }
+  },
+  {
+   "id": "node/14007990214",
+   "lat": 48.144105,
+   "lon": 17.113307,
+   "kind": "tourism/apartment",
+   "name": "Best Place Apartments",
+   "tags": {
+    "name": "Best Place Apartments",
+    "tourism": "apartment",
+    "addr:street": "Námestie SNP",
+    "addr:housenumber": "477/18",
+    "phone": "+421 905 111 123",
+    "website": "https://www.bestplace.city/en/"
+   }
+  },
+  {
+   "id": "node/2494255203",
+   "lat": 48.1494,
+   "lon": 17.109589,
+   "kind": "shop/herbalist",
+   "name": "BezChemie",
+   "tags": {
+    "name": "BezChemie",
+    "shop": "herbalist",
+    "website": "http://www.bezchemie.sk/"
+   }
+  },
+  {
+   "id": "node/6342177845",
+   "lat": 48.155524,
+   "lon": 17.123714,
+   "kind": "shop/convenience",
+   "name": "bezobalovo",
+   "tags": {
+    "name": "bezobalovo",
+    "shop": "convenience",
+    "opening_hours": "Mo-Fr 09:00-18:30; Sa 09:00-16:00",
+    "contact:phone": "+421 944 170 820",
+    "website": "https://bezobalovo.sk/"
+   }
+  },
+  {
+   "id": "node/1911270329",
+   "lat": 48.15512,
+   "lon": 17.103676,
+   "kind": "amenity/restaurant",
+   "name": "Bharat & Bakchus",
+   "tags": {
+    "name": "Bharat & Bakchus",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 10:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-21:00",
+    "phone": "+421 905 185 807",
+    "website": "https://bhaba.sk/"
+   }
+  },
+  {
+   "id": "node/4134276196",
+   "lat": 48.152943,
+   "lon": 17.114185,
+   "kind": "tourism/artwork",
+   "name": "Biatec",
+   "tags": {
+    "name": "Biatec",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1967971677",
+   "lat": 48.143485,
+   "lon": 17.110397,
+   "kind": "shop/clothes",
+   "name": "BIBLOS",
+   "tags": {
+    "name": "BIBLOS",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/12461107847",
+   "lat": 48.146187,
+   "lon": 17.110091,
+   "kind": "shop/supermarket",
+   "name": "Billa",
+   "tags": {
+    "name": "Billa",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2053546528",
+   "lat": 48.141358,
+   "lon": 17.109375,
+   "kind": "shop/supermarket",
+   "name": "Billa",
+   "tags": {
+    "name": "Billa",
+    "shop": "supermarket",
+    "addr:street": "Mostová",
+    "addr:housenumber": "2",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-21:00",
+    "phone": "+421 911 697725",
+    "website": "https://www.billa.sk"
+   }
+  },
+  {
+   "id": "node/232253049",
+   "lat": 48.148806,
+   "lon": 17.109449,
+   "kind": "shop/supermarket",
+   "name": "Billa",
+   "tags": {
+    "name": "Billa",
+    "shop": "supermarket",
+    "addr:street": "Hodžovo námestie",
+    "addr:housenumber": "4",
+    "addr:postcode": "81106",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Sa 07:00-22:00; Su 08:00-20:00",
+    "phone": "+421 911 320115",
+    "website": "https://www.billa.sk"
+   }
+  },
+  {
+   "id": "node/4823933752",
+   "lat": 48.156265,
+   "lon": 17.118487,
+   "kind": "shop/supermarket",
+   "name": "Billa",
+   "tags": {
+    "name": "Billa",
+    "shop": "supermarket",
+    "addr:street": "Mýtna",
+    "addr:housenumber": "46",
+    "addr:postcode": "81107",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 08:00-20:00",
+    "phone": "+421 910 836 604",
+    "website": "https://www.billa.sk"
+   }
+  },
+  {
+   "id": "node/3776393729",
+   "lat": 48.144438,
+   "lon": 17.11253,
+   "kind": "leisure/adult_gaming_centre",
+   "name": "Bingo Grand",
+   "tags": {
+    "name": "Bingo Grand",
+    "leisure": "adult_gaming_centre",
+    "opening_hours": "Mo-Su 15:00-02:00"
+   }
+  },
+  {
+   "id": "node/3577590486",
+   "lat": 48.154576,
+   "lon": 17.123196,
+   "kind": "shop/health_food",
+   "name": "Bio-obchodik",
+   "tags": {
+    "name": "Bio-obchodik",
+    "shop": "health_food",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.bio-obchodik.sk/"
+   }
+  },
+  {
+   "id": "node/2126060831",
+   "lat": 48.148531,
+   "lon": 17.107516,
+   "kind": "shop/health_food",
+   "name": "Bioraj",
+   "tags": {
+    "name": "Bioraj",
+    "shop": "health_food",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+421 903 811 966"
+   }
+  },
+  {
+   "id": "node/6473711885",
+   "lat": 48.14387,
+   "lon": 17.112722,
+   "kind": "shop/jewelry",
+   "name": "BISAKU",
+   "tags": {
+    "name": "BISAKU",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-16:00",
+    "website": "https://www.bisaku.sk/snubni-prsteny-bratislava"
+   }
+  },
+  {
+   "id": "node/2745804510",
+   "lat": 48.154178,
+   "lon": 17.106361,
+   "kind": "amenity/fast_food",
+   "name": "Bistro 24",
+   "tags": {
+    "name": "Bistro 24",
+    "amenity": "fast_food",
+    "opening_hours": "We-Su 08:00-14:30",
+    "contact:phone": "+421 949 619 487",
+    "website": "https://bistro24.sk/"
+   }
+  },
+  {
+   "id": "node/1951098621",
+   "lat": 48.147684,
+   "lon": 17.113676,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Lasagne Maestro",
+   "tags": {
+    "name": "Bistro Lasagne Maestro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/358306104",
+   "lat": 48.155138,
+   "lon": 17.107881,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Marathon",
+   "tags": {
+    "name": "Bistro Marathon",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 11:00-14:30",
+    "website": "https://bistromarathon.sk/"
+   }
+  },
+  {
+   "id": "node/13951762809",
+   "lat": 48.150393,
+   "lon": 17.117356,
+   "kind": "amenity/cafe",
+   "name": "Bistro Metropol",
+   "tags": {
+    "name": "Bistro Metropol",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 06:30-18:00 open \"bistro\"; Mo-Su 18:00-22:00 open \"bar\"",
+    "phone": "+421 907 799 447"
+   }
+  },
+  {
+   "id": "node/6610777564",
+   "lat": 48.145237,
+   "lon": 17.113977,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Panda",
+   "tags": {
+    "name": "Bistro Panda",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2657904684",
+   "lat": 48.152764,
+   "lon": 17.121393,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Suvlaki",
+   "tags": {
+    "name": "Bistro Suvlaki",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/2693370358",
+   "lat": 48.144415,
+   "lon": 17.110804,
+   "kind": "amenity/pub",
+   "name": "Bistro Vanesa",
+   "tags": {
+    "name": "Bistro Vanesa",
+    "amenity": "pub",
+    "opening_hours": "Mo-Th 00:00-01:00,08:00-24:00; Fr 00:00-04:00,08:00-24:00; Sa,Su 00:00-04:00,10:00-24:00"
+   }
+  },
+  {
+   "id": "node/6860539885",
+   "lat": 48.155624,
+   "lon": 17.112259,
+   "kind": "amenity/fast_food",
+   "name": "Bistro Žilinská",
+   "tags": {
+    "name": "Bistro Žilinská",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 07:30-20:30; Sa 07:30-15:00"
+   }
+  },
+  {
+   "id": "node/11556958177",
+   "lat": 48.144596,
+   "lon": 17.115968,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM - Shitcoins.club",
+   "tags": {
+    "name": "Bitcoin ATM - Shitcoins.club",
+    "amenity": "atm",
+    "addr:street": "Liga pasáž",
+    "addr:housenumber": "18",
+    "addr:city": "Bratislava - Staré Mesto",
+    "opening_hours": "24/7",
+    "contact:phone": "+48 667 818 257",
+    "website": "https://www.shitcoins.club/bitcoin-bankomaty/bitcoin-atm-bratislava"
+   }
+  },
+  {
+   "id": "node/7993474756",
+   "lat": 48.145235,
+   "lon": 17.114212,
+   "kind": "amenity/atm",
+   "name": "Bitcoinmat",
+   "tags": {
+    "name": "Bitcoinmat",
+    "amenity": "atm",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "website": "https://bitcoinmat.org/bitcoinmat/bratislava-od-my-prior-prizemie-oproti-hlavnemu-vchodu-pred-kvety-z-raja"
+   }
+  },
+  {
+   "id": "node/12987498692",
+   "lat": 48.143962,
+   "lon": 17.112619,
+   "kind": "amenity/atm",
+   "name": "Bitcoinmat.sk",
+   "tags": {
+    "name": "Bitcoinmat.sk",
+    "amenity": "atm",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "website": "https://bitcoinmat.org/bitcoinmat/bratislava-city-gate-vedla-alza-boxu"
+   }
+  },
+  {
+   "id": "node/432595772",
+   "lat": 48.153588,
+   "lon": 17.124579,
+   "kind": "shop/deli",
+   "name": "BITE GLOBE",
+   "tags": {
+    "name": "BITE GLOBE",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 09:00-19:30; Sa,Su 10:00-19:30"
+   }
+  },
+  {
+   "id": "node/6868223485",
+   "lat": 48.143461,
+   "lon": 17.111908,
+   "kind": "amenity/cafe",
+   "name": "Black",
+   "tags": {
+    "name": "Black",
+    "amenity": "cafe",
+    "shop": "pastry",
+    "opening_hours": "Mo-Su 09:00-17:00; Fr,Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/6355629398",
+   "lat": 48.155993,
+   "lon": 17.112629,
+   "kind": "shop/tattoo",
+   "name": "Black diamond",
+   "tags": {
+    "name": "Black diamond",
+    "shop": "tattoo",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa \"na objednávku/on appointment\"",
+    "phone": "+421 948 521 821",
+    "website": "https://www.blackdiamondtattoo.eu/"
+   }
+  },
+  {
+   "id": "node/7898829464",
+   "lat": 48.142129,
+   "lon": 17.111987,
+   "kind": "amenity/theatre",
+   "name": "BlackBox",
+   "tags": {
+    "name": "BlackBox",
+    "amenity": "theatre",
+    "website": "https://www.skolaludus.sk/black-box/"
+   }
+  },
+  {
+   "id": "node/2503620137",
+   "lat": 48.142118,
+   "lon": 17.112835,
+   "kind": "shop/vacant",
+   "name": "Bless x Nu Spirit",
+   "tags": {
+    "name": "Bless x Nu Spirit",
+    "shop": "vacant",
+    "website": "https://www.nuspirit.sk/"
+   }
+  },
+  {
+   "id": "node/12057402343",
+   "lat": 48.142677,
+   "lon": 17.108988,
+   "kind": "shop/bakery",
+   "name": "Bloom Bakery",
+   "tags": {
+    "name": "Bloom Bakery",
+    "shop": "bakery",
+    "opening_hours": "Mo-Th 09:00-19:00; Fr,Sa 09:00-21:00; Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/14323609801",
+   "lat": 48.144663,
+   "lon": 17.114725,
+   "kind": "shop/pastry",
+   "name": "Bloom Bakery",
+   "tags": {
+    "name": "Bloom Bakery",
+    "shop": "pastry",
+    "addr:street": "Dunajská",
+    "addr:housenumber": "2285/3",
+    "addr:postcode": "811 08",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa-Su 08:00-17:00",
+    "phone": "+421 905 701 937",
+    "website": "http://bloombakery.sk"
+   }
+  },
+  {
+   "id": "node/9772165193",
+   "lat": 48.155216,
+   "lon": 17.123189,
+   "kind": "shop/bakery",
+   "name": "BLOOM BAKERY",
+   "tags": {
+    "name": "BLOOM BAKERY",
+    "shop": "bakery",
+    "craft": "bakery",
+    "opening_hours": "Mo-Fr 07:30-19:00; Sa,Su 07:30-17:00",
+    "phone": "+421 907 350 289"
+   }
+  },
+  {
+   "id": "node/2736609383",
+   "lat": 48.147747,
+   "lon": 17.103599,
+   "kind": "craft/caterer",
+   "name": "Blossom & cheese",
+   "tags": {
+    "name": "Blossom & cheese",
+    "craft": "caterer",
+    "addr:street": "Panenská",
+    "addr:housenumber": "664/16",
+    "addr:postcode": "81103",
+    "addr:city": "Bratislava",
+    "contact:website": "https://www.blossomandcheese.sk/"
+   }
+  },
+  {
+   "id": "node/13367668150",
+   "lat": 48.149037,
+   "lon": 17.113034,
+   "kind": "tourism/hostel",
+   "name": "BLUE LOTUS",
+   "tags": {
+    "name": "BLUE LOTUS",
+    "tourism": "hostel",
+    "phone": "+421 948 315 631"
+   }
+  },
+  {
+   "id": "node/7281176011",
+   "lat": 48.149082,
+   "lon": 17.112995,
+   "kind": "tourism/apartment",
+   "name": "BLUE LOTUS",
+   "tags": {
+    "name": "BLUE LOTUS",
+    "tourism": "apartment",
+    "phone": "+421 948 315 631"
+   }
+  },
+  {
+   "id": "node/8140351898",
+   "lat": 48.144561,
+   "lon": 17.115521,
+   "kind": "amenity/cafe",
+   "name": "Blue Mondays",
+   "tags": {
+    "name": "Blue Mondays",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "opening_hours": "Mo-Th 08:00-18:00; Fr 08:00-20:00; Sa,Su 09:00-20:00",
+    "phone": "+421 948 786 760; +421 907 297 950",
+    "website": "https://www.bluemondays.sk/"
+   }
+  },
+  {
+   "id": "node/5976609709",
+   "lat": 48.151302,
+   "lon": 17.118859,
+   "kind": "amenity/bicycle_rental",
+   "name": "Blumentál / Americké nám.",
+   "tags": {
+    "name": "Blumentál / Americké nám.",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12241802444",
+   "lat": 48.155581,
+   "lon": 17.119281,
+   "kind": "office/company",
+   "name": "Boataround",
+   "tags": {
+    "name": "Boataround",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/7283447614",
+   "lat": 48.144297,
+   "lon": 17.110889,
+   "kind": "amenity/cafe",
+   "name": "Bodega",
+   "tags": {
+    "name": "Bodega",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9735973043",
+   "lat": 48.15318,
+   "lon": 17.106642,
+   "kind": "shop/tattoo",
+   "name": "BODY GALLERY",
+   "tags": {
+    "name": "BODY GALLERY",
+    "shop": "tattoo",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.bodygallery.sk/"
+   }
+  },
+  {
+   "id": "node/12204967928",
+   "lat": 48.14503,
+   "lon": 17.114428,
+   "kind": "amenity/bar",
+   "name": "Bohéma Bar",
+   "tags": {
+    "name": "Bohéma Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Fr 16:00-24:00; Sa,Su 00:00-03:00,16:00-24:00",
+    "website": "https://bohema.sk/project/project001/"
+   }
+  },
+  {
+   "id": "node/9724575173",
+   "lat": 48.141973,
+   "lon": 17.110239,
+   "kind": "office/lawyer",
+   "name": "Böhm & partners",
+   "tags": {
+    "name": "Böhm & partners",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/320361995",
+   "lat": 48.153347,
+   "lon": 17.117419,
+   "kind": "shop/vacant",
+   "name": "BOINDL",
+   "tags": {
+    "name": "BOINDL",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "node/2645622069",
+   "lat": 48.144903,
+   "lon": 17.119177,
+   "kind": "office/ngo",
+   "name": "Bol raz jeden človek",
+   "tags": {
+    "name": "Bol raz jeden človek",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/4214500438",
+   "lat": 48.152763,
+   "lon": 17.106414,
+   "kind": "amenity/bar",
+   "name": "Bon Bon Jazz bar",
+   "tags": {
+    "name": "Bon Bon Jazz bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Fr 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/1470667482",
+   "lat": 48.143597,
+   "lon": 17.103563,
+   "kind": "shop/cannabis",
+   "name": "Bonghemia",
+   "tags": {
+    "name": "Bonghemia",
+    "shop": "cannabis",
+    "website": "https://www.bonghemia.cz/"
+   }
+  },
+  {
+   "id": "node/3776393731",
+   "lat": 48.144413,
+   "lon": 17.112555,
+   "kind": "shop/tea",
+   "name": "BONTHÉ",
+   "tags": {
+    "name": "BONTHÉ",
+    "shop": "tea",
+    "website": "https://www.bonthe.sk/"
+   }
+  },
+  {
+   "id": "node/3116440450",
+   "lat": 48.149464,
+   "lon": 17.117003,
+   "kind": "shop/books",
+   "name": "Bookbot",
+   "tags": {
+    "name": "Bookbot",
+    "shop": "books",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "website": "https://bookbot.sk/"
+   }
+  },
+  {
+   "id": "node/3499966011",
+   "lat": 48.145609,
+   "lon": 17.118993,
+   "kind": "shop/clothes",
+   "name": "Borsetta",
+   "tags": {
+    "name": "Borsetta",
+    "shop": "clothes",
+    "addr:city": "Bratislava",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-12:00"
+   }
+  },
+  {
+   "id": "node/322936780",
+   "lat": 48.144986,
+   "lon": 17.106866,
+   "kind": "shop/alcohol",
+   "name": "Bošácka Pálenica",
+   "tags": {
+    "name": "Bošácka Pálenica",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/8743524352",
+   "lat": 48.14096,
+   "lon": 17.109487,
+   "kind": "shop/alcohol",
+   "name": "BOTTLE STORE",
+   "tags": {
+    "name": "BOTTLE STORE",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/1164759561",
+   "lat": 48.141511,
+   "lon": 17.113802,
+   "kind": "shop/alcohol",
+   "name": "Bottleshop sk",
+   "tags": {
+    "name": "Bottleshop sk",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 09:00-22:00; Sa 10:00-22:00; Su off",
+    "website": "https://www.bottleshop.sk/"
+   }
+  },
+  {
+   "id": "node/13507279330",
+   "lat": 48.147208,
+   "lon": 17.121217,
+   "kind": "shop/storage_rental",
+   "name": "BOXYLAND",
+   "tags": {
+    "name": "BOXYLAND",
+    "shop": "storage_rental",
+    "opening_hours": "24/7",
+    "phone": "+421 220 924 370",
+    "website": "https://www.boxyland.com/location/10251"
+   }
+  }
+ ]
+}

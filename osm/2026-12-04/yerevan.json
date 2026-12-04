@@ -1,0 +1,4052 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "yerevan",
+ "point": {
+  "lat": 40.18139,
+  "lon": 44.51444
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:23:43.469Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:22:12Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4245882756",
+   "lat": 40.186117,
+   "lon": 44.513506,
+   "kind": "office/estate_agent",
+   "name": "\"Alex-R\" LLC",
+   "tags": {
+    "name": "\"Alex-R\" LLC",
+    "office": "estate_agent",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "37",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "phone": "+374 10 53 64 64",
+    "website": "https://alex-r.am/"
+   }
+  },
+  {
+   "id": "node/5073246623",
+   "lat": 40.191648,
+   "lon": 44.512297,
+   "kind": "tourism/hostel",
+   "name": "\"Cascade\" Hostel",
+   "tags": {
+    "name": "\"Cascade\" Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/4955652621",
+   "lat": 40.184242,
+   "lon": 44.503964,
+   "kind": "tourism/hostel",
+   "name": "\"Classy&Cozy\" Hostel",
+   "tags": {
+    "name": "\"Classy&Cozy\" Hostel",
+    "tourism": "hostel",
+    "phone": "+374 91 56 02 56"
+   }
+  },
+  {
+   "id": "node/4523196626",
+   "lat": 40.174889,
+   "lon": 44.513611,
+   "kind": "shop/yes",
+   "name": "\"Demini\"",
+   "tags": {
+    "name": "\"Demini\"",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4996700961",
+   "lat": 40.1735,
+   "lon": 44.513464,
+   "kind": "shop/clothes",
+   "name": "\"Elina\"",
+   "tags": {
+    "name": "\"Elina\"",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4258303793",
+   "lat": 40.186829,
+   "lon": 44.518146,
+   "kind": "tourism/hostel",
+   "name": "\"FindArmenia\"",
+   "tags": {
+    "name": "\"FindArmenia\"",
+    "tourism": "hostel",
+    "addr:street": "Բայրոնի փողոց",
+    "addr:housenumber": "10",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+374 77 11 01 15",
+    "website": "https://www.findarmenia.ru/hostel/"
+   }
+  },
+  {
+   "id": "node/5451449480",
+   "lat": 40.180479,
+   "lon": 44.503533,
+   "kind": "shop/electronics",
+   "name": "\"Garmin Armenia\"",
+   "tags": {
+    "name": "\"Garmin Armenia\"",
+    "shop": "electronics",
+    "phone": "+374 60 53 04 41, +374 96 44 55 14",
+    "website": "https://garmin.am/"
+   }
+  },
+  {
+   "id": "node/4996700959",
+   "lat": 40.174176,
+   "lon": 44.513585,
+   "kind": "shop/confectionery",
+   "name": "\"Grand Candy\"",
+   "tags": {
+    "name": "\"Grand Candy\"",
+    "shop": "confectionery",
+    "addr:street": "Տիգրան Մեծի պողոտա",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/4854081915",
+   "lat": 40.176239,
+   "lon": 44.514255,
+   "kind": "office/foundation",
+   "name": "\"H. Hovnanian Family Foundation\"",
+   "tags": {
+    "name": "\"H. Hovnanian Family Foundation\"",
+    "office": "foundation",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:housenumber": "37",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+37410520417",
+    "website": "https://hovnanianfoundation.org/"
+   }
+  },
+  {
+   "id": "node/4258412755",
+   "lat": 40.179217,
+   "lon": 44.516918,
+   "kind": "office/financial",
+   "name": "\"iDram\" HQ",
+   "tags": {
+    "name": "\"iDram\" HQ",
+    "office": "financial",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "48/1",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-14:00; Su off",
+    "phone": "+374 60 70 07 00",
+    "website": "https://www.idram.am"
+   }
+  },
+  {
+   "id": "node/9262642936",
+   "lat": 40.175263,
+   "lon": 44.513551,
+   "kind": "tourism/hostel",
+   "name": "\"Infinity Hostel & Tour\"",
+   "tags": {
+    "name": "\"Infinity Hostel & Tour\"",
+    "tourism": "hostel",
+    "addr:street": "Տիգրան Մեծի պողոտա",
+    "addr:housenumber": "6",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "phone": "+374 55 23 24 03"
+   }
+  },
+  {
+   "id": "node/8783561571",
+   "lat": 40.176354,
+   "lon": 44.52586,
+   "kind": "office/architect",
+   "name": "“ITHAKE 999” LLC",
+   "tags": {
+    "name": "“ITHAKE 999” LLC",
+    "office": "architect",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+374 77 71 19 33",
+    "website": "https://ithakastudio.com"
+   }
+  },
+  {
+   "id": "node/7570358735",
+   "lat": 40.180467,
+   "lon": 44.522278,
+   "kind": "amenity/restaurant",
+   "name": "\"King Arthur\"",
+   "tags": {
+    "name": "\"King Arthur\"",
+    "amenity": "restaurant",
+    "website": "http://kingartur.am/"
+   }
+  },
+  {
+   "id": "node/4736842143",
+   "lat": 40.177957,
+   "lon": 44.522408,
+   "kind": "amenity/bar",
+   "name": "\"Kiss Bar\"",
+   "tags": {
+    "name": "\"Kiss Bar\"",
+    "amenity": "bar",
+    "phone": "+374 10 56 30 94"
+   }
+  },
+  {
+   "id": "node/9654730634",
+   "lat": 40.184425,
+   "lon": 44.512191,
+   "kind": "shop/perfumery",
+   "name": "\"Lifestyle\" perfume",
+   "tags": {
+    "name": "\"Lifestyle\" perfume",
+    "shop": "perfumery",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "40",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+374 44 500 700",
+    "website": "https://lifestyleperfume.am"
+   }
+  },
+  {
+   "id": "node/4897232109",
+   "lat": 40.170822,
+   "lon": 44.517003,
+   "kind": "shop/baby_goods",
+   "name": "\"Mankakan Ashkhar\"",
+   "tags": {
+    "name": "\"Mankakan Ashkhar\"",
+    "shop": "baby_goods",
+    "addr:street": "Երվանդ Քոչարի փողոց",
+    "addr:housenumber": "2/14",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/4897757628",
+   "lat": 40.171064,
+   "lon": 44.517209,
+   "kind": "shop/baby_goods",
+   "name": "\"Mankakan Ashkhar\"",
+   "tags": {
+    "name": "\"Mankakan Ashkhar\"",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/5129283421",
+   "lat": 40.178364,
+   "lon": 44.504072,
+   "kind": "shop/mobile_phone",
+   "name": "\"Mobile Centre\"",
+   "tags": {
+    "name": "\"Mobile Centre\"",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+374 11 54 00 00 ext.111",
+    "website": "https://www.mobilecentre.am"
+   }
+  },
+  {
+   "id": "node/4772289119",
+   "lat": 40.177146,
+   "lon": 44.515672,
+   "kind": "tourism/hotel",
+   "name": "\"Royal Classic House\"",
+   "tags": {
+    "name": "\"Royal Classic House\"",
+    "tourism": "hotel",
+    "phone": "+374 60 53 30 30"
+   }
+  },
+  {
+   "id": "node/2279292549",
+   "lat": 40.177892,
+   "lon": 44.507981,
+   "kind": "shop/laundry",
+   "name": "\"Selena\" service",
+   "tags": {
+    "name": "\"Selena\" service",
+    "shop": "laundry",
+    "opening_hours": "Mo-Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/5976566152",
+   "lat": 40.18679,
+   "lon": 44.52511,
+   "kind": "shop/beauty",
+   "name": "\"Slav Salon\" Hair Salon",
+   "tags": {
+    "name": "\"Slav Salon\" Hair Salon",
+    "shop": "beauty",
+    "phone": "+374 10 52 18 21"
+   }
+  },
+  {
+   "id": "node/5952666585",
+   "lat": 40.179349,
+   "lon": 44.509212,
+   "kind": "amenity/restaurant",
+   "name": "\"Անուշ\"",
+   "tags": {
+    "name": "\"Անուշ\"",
+    "amenity": "restaurant",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "7/1",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "phone": "+374 11 75 75 05"
+   }
+  },
+  {
+   "id": "node/4223398689",
+   "lat": 40.185041,
+   "lon": 44.507137,
+   "kind": "amenity/school",
+   "name": "\"Արեգնազան\" կրթահամալիր (Վալդորֆյան դպրոց)",
+   "tags": {
+    "name": "\"Արեգնազան\" կրթահամալիր (Վալդորֆյան դպրոց)",
+    "amenity": "school",
+    "phone": "+374 10 54 73 43",
+    "website": "http://waldorf.am"
+   }
+  },
+  {
+   "id": "node/5616543848",
+   "lat": 40.189986,
+   "lon": 44.514487,
+   "kind": "amenity/kindergarten",
+   "name": "\"Արևածաղիկ\"",
+   "tags": {
+    "name": "\"Արևածաղիկ\"",
+    "amenity": "kindergarten",
+    "phone": "+374 10 58 32 06,+374 55 96 03 25"
+   }
+  },
+  {
+   "id": "node/7825073489",
+   "lat": 40.18929,
+   "lon": 44.518099,
+   "kind": "shop/travel_agency",
+   "name": "\"Արքայադուստր Մանե\" Տուրօպերատոր",
+   "tags": {
+    "name": "\"Արքայադուստր Մանե\" Տուրօպերատոր",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+374 10 58 24 57,+374 10 58 24 75,+374 91 40 46 97"
+   }
+  },
+  {
+   "id": "node/10308361246",
+   "lat": 40.185246,
+   "lon": 44.520307,
+   "kind": "shop/cosmetics",
+   "name": "\"Բուրմունք\"",
+   "tags": {
+    "name": "\"Բուրմունք\"",
+    "shop": "cosmetics",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "21",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 11:00-21:00; Su 11:00-20:00",
+    "phone": "+374 10 56 10 60"
+   }
+  },
+  {
+   "id": "node/9929919835",
+   "lat": 40.185653,
+   "lon": 44.52373,
+   "kind": "craft/photographer",
+   "name": "\"Դալին\" Ֆոտո-Դիզայն Ստուդիա",
+   "tags": {
+    "name": "\"Դալին\" Ֆոտո-Դիզայն Ստուդիա",
+    "craft": "photographer",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+374 33 56 51 65,+374 94 56 51 65,374 55 56 51 65",
+    "website": "https://dalin.am"
+   }
+  },
+  {
+   "id": "node/4367388489",
+   "lat": 40.17793,
+   "lon": 44.527243,
+   "kind": "shop/electronics",
+   "name": "\"Ինֆոտեխ\" ՍՊԸ",
+   "tags": {
+    "name": "\"Ինֆոտեխ\" ՍՊԸ",
+    "shop": "electronics",
+    "addr:street": "Չարենցի փողոց",
+    "addr:housenumber": "42/32",
+    "addr:postcode": "0025",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "phone": "+374 10 60 04 44",
+    "website": "https://infotech.am"
+   }
+  },
+  {
+   "id": "node/4211862091",
+   "lat": 40.184784,
+   "lon": 44.508145,
+   "kind": "amenity/kindergarten",
+   "name": "\"Ծիր կաթին\" նախադպրոցական ուսումնական կենտրոն",
+   "tags": {
+    "name": "\"Ծիր կաթին\" նախադպրոցական ուսումնական կենտրոն",
+    "amenity": "kindergarten",
+    "addr:street": "Եկմալյան փողոց",
+    "addr:housenumber": "6",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "phone": "+374 50 12 01,+374 91 53 28 72"
+   }
+  },
+  {
+   "id": "node/5908259571",
+   "lat": 40.181432,
+   "lon": 44.521315,
+   "kind": "shop/travel_agency",
+   "name": "\"ԿԱՐԴԻՆԱԼ ԹՐԵՎԵԼ\"",
+   "tags": {
+    "name": "\"ԿԱՐԴԻՆԱԼ ԹՐԵՎԵԼ\"",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+374 10 52 56 00,+374 96 80 75 80"
+   }
+  },
+  {
+   "id": "node/3501439021",
+   "lat": 40.179481,
+   "lon": 44.522843,
+   "kind": "amenity/restaurant",
+   "name": "\"Կովկաս\" Պանդոկ",
+   "tags": {
+    "name": "\"Կովկաս\" Պանդոկ",
+    "amenity": "restaurant",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:housenumber": "82",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+374 10 56 11 77",
+    "website": "https://www.caucasus.am"
+   }
+  },
+  {
+   "id": "node/5126546323",
+   "lat": 40.183735,
+   "lon": 44.512354,
+   "kind": "tourism/hotel",
+   "name": "\"Մաշտոց\"",
+   "tags": {
+    "name": "\"Մաշտոց\"",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8308351604",
+   "lat": 40.178061,
+   "lon": 44.50473,
+   "kind": "shop/butcher",
+   "name": "\"ՆատՖուդ\" մսամթերքի խանութ",
+   "tags": {
+    "name": "\"ՆատՖուդ\" մսամթերքի խանութ",
+    "shop": "butcher",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "8/4",
+    "addr:postcode": "0015",
+    "addr:city": "Երևան",
+    "phone": "+374 10 53 66 02",
+    "website": "https://biella.am/"
+   }
+  },
+  {
+   "id": "node/9286331424",
+   "lat": 40.185877,
+   "lon": 44.518387,
+   "kind": "shop/travel_agency",
+   "name": "\"Շելբի տուր\"",
+   "tags": {
+    "name": "\"Շելբի տուր\"",
+    "shop": "travel_agency",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "54/3",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+374 11 50 84 84,+374 10 50 84 84,+374 99 30 04 84",
+    "website": "https://shelby.am/"
+   }
+  },
+  {
+   "id": "node/5908244503",
+   "lat": 40.181843,
+   "lon": 44.520722,
+   "kind": "shop/travel_agency",
+   "name": "\"ՍԼԱՎ ԹՐԱՎԼ\"",
+   "tags": {
+    "name": "\"ՍԼԱՎ ԹՐԱՎԼ\"",
+    "shop": "travel_agency",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "110",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 11:00-15:00",
+    "phone": "+374 10 56 22 11,+374 11 56 22 11",
+    "website": "http://slavtravel.am/"
+   }
+  },
+  {
+   "id": "node/3218868779",
+   "lat": 40.181421,
+   "lon": 44.517347,
+   "kind": "amenity/bar",
+   "name": "\"Քամի\" Մյուզիք կլաբ",
+   "tags": {
+    "name": "\"Քամի\" Մյուզիք կլաբ",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4258412757",
+   "lat": 40.179447,
+   "lon": 44.523115,
+   "kind": "office/financial",
+   "name": "«ԻԴՐԱՄ» ԻՆՏԵՐՆԵՏ-ՎՃԱՐԱՅԻՆ ՀԱՄԱԿԱՐԳ",
+   "tags": {
+    "name": "«ԻԴՐԱՄ» ԻՆՏԵՐՆԵՏ-ՎՃԱՐԱՅԻՆ ՀԱՄԱԿԱՐԳ",
+    "office": "financial",
+    "opening_hours": "Mo-Sa 9:00-18:00",
+    "phone": "+374 60 70 07 00",
+    "website": "https://www.idram.am"
+   }
+  },
+  {
+   "id": "way/473074133",
+   "lat": 40.175472,
+   "lon": 44.510703,
+   "kind": "office/government",
+   "name": "«ԿԵՆՏՐՈՆ» ՀԱՐԿԱՅԻՆ ՏԵՍՉՈՒԹՅՈՒՆ",
+   "tags": {
+    "name": "«ԿԵՆՏՐՈՆ» ՀԱՐԿԱՅԻՆ ՏԵՍՉՈՒԹՅՈՒՆ",
+    "office": "government",
+    "addr:street": "Դեղատան փողոց",
+    "addr:housenumber": "3",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "phone": "+374 60 54 46 57",
+    "website": "http://www.petekamutner.am"
+   }
+  },
+  {
+   "id": "node/12062592681",
+   "lat": 40.17577,
+   "lon": 44.519517,
+   "kind": "office/coworking",
+   "name": "«ԿԻՆՈՏՈւՆ» Աշխատանքային Գոտի",
+   "tags": {
+    "name": "«ԿԻՆՈՏՈւՆ» Աշխատանքային Գոտի",
+    "office": "coworking",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "phone": "+374 (94) 86 55 77",
+    "website": "https://www.ufpa.am/about-coworkingspace"
+   }
+  },
+  {
+   "id": "node/4665920135",
+   "lat": 40.177094,
+   "lon": 44.526771,
+   "kind": "shop/baby_goods",
+   "name": "«ՄԵԳԱ ԹՈՅՍ»",
+   "tags": {
+    "name": "«ՄԵԳԱ ԹՈՅՍ»",
+    "shop": "baby_goods",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "40",
+    "addr:postcode": "0025",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "+374 11 50 06 00"
+   }
+  },
+  {
+   "id": "way/498264543",
+   "lat": 40.17509,
+   "lon": 44.521195,
+   "kind": "tourism/hotel",
+   "name": "«ՄԵՍՍԻԵՐ 53 ԵՐԵՎԱՆ ՀՅՈՒՐԱՆՈՑ»",
+   "tags": {
+    "name": "«ՄԵՍՍԻԵՐ 53 ԵՐԵՎԱՆ ՀՅՈՒՐԱՆՈՑ»",
+    "tourism": "hotel",
+    "addr:street": "Վարդանանց փողոց",
+    "addr:housenumber": "15/4",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "phone": "+374 11 53 00 53,+374 95 53 00 53",
+    "website": "https://www.messier53.com/"
+   }
+  },
+  {
+   "id": "node/11293462958",
+   "lat": 40.187512,
+   "lon": 44.522854,
+   "kind": "shop/perfumery",
+   "name": "«ՄԵՐԻ»",
+   "tags": {
+    "name": "«ՄԵՐԻ»",
+    "shop": "perfumery",
+    "opening_hours": "Mo-Su 10:30-20:30",
+    "phone": "+374 11 88 80 00",
+    "website": "https://www.maryparfum.am/"
+   }
+  },
+  {
+   "id": "node/11293462960",
+   "lat": 40.181606,
+   "lon": 44.514872,
+   "kind": "shop/perfumery",
+   "name": "«ՄԵՐԻ»",
+   "tags": {
+    "name": "«ՄԵՐԻ»",
+    "shop": "perfumery",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+374 11 88 80 00",
+    "website": "https://www.maryparfum.am/"
+   }
+  },
+  {
+   "id": "node/11293462961",
+   "lat": 40.171737,
+   "lon": 44.513096,
+   "kind": "shop/perfumery",
+   "name": "«ՄԵՐԻ»",
+   "tags": {
+    "name": "«ՄԵՐԻ»",
+    "shop": "perfumery",
+    "opening_hours": "Mo-Su 10:30-20:30",
+    "phone": "+374 11 88 80 00",
+    "website": "https://www.maryparfum.am/"
+   }
+  },
+  {
+   "id": "node/5171563607",
+   "lat": 40.183339,
+   "lon": 44.516433,
+   "kind": "amenity/restaurant",
+   "name": "«ՇԻՐՎԱՆ» ՊԱՐՍԿԱԿԱՆ ԽՈՀԱՆՈՑ",
+   "tags": {
+    "name": "«ՇԻՐՎԱՆ» ՊԱՐՍԿԱԿԱՆ ԽՈՀԱՆՈՑ",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5171522504",
+   "lat": 40.183608,
+   "lon": 44.516059,
+   "kind": "office/yes",
+   "name": "«ՍԻԲԻՐ» ԱՎԻԱԸՆԿԵՐՈՒԹՅՈՒՆ",
+   "tags": {
+    "name": "«ՍԻԲԻՐ» ԱՎԻԱԸՆԿԵՐՈՒԹՅՈՒՆ",
+    "office": "yes",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "34",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/5167490819",
+   "lat": 40.181679,
+   "lon": 44.509181,
+   "kind": "amenity/arts_centre",
+   "name": "«ՎԱԼՄԱՐ» ԱՐՎԵՍՏԻ ՍՐԱՀ",
+   "tags": {
+    "name": "«ՎԱԼՄԱՐ» ԱՐՎԵՍՏԻ ՍՐԱՀ",
+    "amenity": "arts_centre",
+    "addr:street": "Փավստոս Բուզանդի փողոց",
+    "addr:housenumber": "53-55",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/9759537694",
+   "lat": 40.181587,
+   "lon": 44.512835,
+   "kind": "tourism/hotel",
+   "name": "[Á] Hotel Yerevan",
+   "tags": {
+    "name": "[Á] Hotel Yerevan",
+    "tourism": "hotel",
+    "phone": "+374 93 400436;+374 91 591010",
+    "website": "http://ahotelyerevan.com/"
+   }
+  },
+  {
+   "id": "node/6304164555",
+   "lat": 40.185544,
+   "lon": 44.50695,
+   "kind": "amenity/pub",
+   "name": "007",
+   "tags": {
+    "name": "007",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/10248303354",
+   "lat": 40.183359,
+   "lon": 44.51095,
+   "kind": "shop/art",
+   "name": "1+1",
+   "tags": {
+    "name": "1+1",
+    "shop": "art",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "way/1195138160",
+   "lat": 40.182724,
+   "lon": 44.503662,
+   "kind": "amenity/cafe",
+   "name": "100 years",
+   "tags": {
+    "name": "100 years",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 10:00-24:00"
+   }
+  },
+  {
+   "id": "node/10278193560",
+   "lat": 40.181566,
+   "lon": 44.518397,
+   "kind": "shop/doityourself",
+   "name": "1001",
+   "tags": {
+    "name": "1001",
+    "shop": "doityourself",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "15",
+    "opening_hours": "09:30-20:00",
+    "contact:phone": "+374 91 886886"
+   }
+  },
+  {
+   "id": "node/9672199789",
+   "lat": 40.173593,
+   "lon": 44.510889,
+   "kind": "shop/department_store",
+   "name": "1001 items",
+   "tags": {
+    "name": "1001 items",
+    "shop": "department_store",
+    "addr:street": "Մովսես Խորենացու փողոց",
+    "addr:housenumber": "27",
+    "opening_hours": "09:00-21:00"
+   }
+  },
+  {
+   "id": "node/3840334180",
+   "lat": 40.185037,
+   "lon": 44.512247,
+   "kind": "shop/houseware",
+   "name": "1001+",
+   "tags": {
+    "name": "1001+",
+    "shop": "houseware",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "31",
+    "opening_hours": "09:00-21:00",
+    "phone": "+374 91 886886; +374 33 562323"
+   }
+  },
+  {
+   "id": "node/9724346575",
+   "lat": 40.184931,
+   "lon": 44.506661,
+   "kind": "amenity/cafe",
+   "name": "101caffe",
+   "tags": {
+    "name": "101caffe",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "addr:street": "Սարյանի փողոց",
+    "addr:housenumber": "25"
+   }
+  },
+  {
+   "id": "node/11799499585",
+   "lat": 40.18096,
+   "lon": 44.505781,
+   "kind": "amenity/car_wash",
+   "name": "111",
+   "tags": {
+    "name": "111",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/4581659102",
+   "lat": 40.188692,
+   "lon": 44.520955,
+   "kind": "amenity/nightclub",
+   "name": "12 Ակումբ",
+   "tags": {
+    "name": "12 Ակումբ",
+    "amenity": "nightclub",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "91",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 13:00-04:00",
+    "phone": "+374 96 251212",
+    "website": "https://club12.am/"
+   }
+  },
+  {
+   "id": "node/10917546422",
+   "lat": 40.180297,
+   "lon": 44.507462,
+   "kind": "amenity/cafe",
+   "name": "12 Կտոր",
+   "tags": {
+    "name": "12 Կտոր",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3839208076",
+   "lat": 40.186951,
+   "lon": 44.512162,
+   "kind": "amenity/restaurant",
+   "name": "12 Սեղան",
+   "tags": {
+    "name": "12 Սեղան",
+    "amenity": "restaurant",
+    "addr:street": "Ալեքսանդր Սպենդիարյանի փողոց",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/7865887281",
+   "lat": 40.176869,
+   "lon": 44.506116,
+   "kind": "shop/beauty",
+   "name": "13 Beauty by Black Star",
+   "tags": {
+    "name": "13 Beauty by Black Star",
+    "shop": "beauty",
+    "addr:street": "Զաքյան փողոց",
+    "addr:housenumber": "8",
+    "phone": "+374 33 591 313"
+   }
+  },
+  {
+   "id": "node/14159503520",
+   "lat": 40.182935,
+   "lon": 44.524748,
+   "kind": "amenity/bar",
+   "name": "13:20",
+   "tags": {
+    "name": "13:20",
+    "amenity": "bar",
+    "addr:street": "Փավստոս Բուզանդի փողոց",
+    "addr:housenumber": "22",
+    "addr:city": "Երևան",
+    "opening_hours": "Su-Th 18:00-04:00,Fr-Sa 18:00-05:00",
+    "contact:phone": "+37498 780607"
+   }
+  },
+  {
+   "id": "node/3931863686",
+   "lat": 40.180221,
+   "lon": 44.510489,
+   "kind": "tourism/hotel",
+   "name": "14th floor",
+   "tags": {
+    "name": "14th floor",
+    "tourism": "hotel",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "4/6",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "phone": "+374 60 56 00 00,+374 44 50 02 05",
+    "website": "https://www.14hotel.com/"
+   }
+  },
+  {
+   "id": "node/13097270884",
+   "lat": 40.185654,
+   "lon": 44.519364,
+   "kind": "amenity/drinking_water",
+   "name": "16th quarter pulpulak",
+   "tags": {
+    "name": "16th quarter pulpulak",
+    "amenity": "drinking_water"
+   }
+  },
+  {
+   "id": "node/10913634905",
+   "lat": 40.1798,
+   "lon": 44.513193,
+   "kind": "amenity/pub",
+   "name": "1883 Pub",
+   "tags": {
+    "name": "1883 Pub",
+    "amenity": "pub",
+    "addr:street": "Արամի փողոց",
+    "addr:housenumber": "7"
+   }
+  },
+  {
+   "id": "node/10797099313",
+   "lat": 40.187322,
+   "lon": 44.510334,
+   "kind": "amenity/restaurant",
+   "name": "1896",
+   "tags": {
+    "name": "1896",
+    "amenity": "restaurant",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "41",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/13322646526",
+   "lat": 40.1792,
+   "lon": 44.510567,
+   "kind": "shop/clothes",
+   "name": "1st",
+   "tags": {
+    "name": "1st",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1561760933",
+   "lat": 40.18392,
+   "lon": 44.513024,
+   "kind": "leisure/garden",
+   "name": "202 backyard",
+   "tags": {
+    "name": "202 backyard",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/11780570569",
+   "lat": 40.182202,
+   "lon": 44.514493,
+   "kind": "amenity/cafe",
+   "name": "202°F",
+   "tags": {
+    "name": "202°F",
+    "amenity": "cafe",
+    "shop": "coffee",
+    "addr:street": "Հյուսիսային պողոտա",
+    "addr:housenumber": "8/2",
+    "opening_hours": "Mo-Fr 08:30-00:00; Sa-Su 09:30-00:00",
+    "phone": "+374 95 488466"
+   }
+  },
+  {
+   "id": "node/13415184236",
+   "lat": 40.183998,
+   "lon": 44.512906,
+   "kind": "amenity/cafe",
+   "name": "202°F",
+   "tags": {
+    "name": "202°F",
+    "amenity": "cafe",
+    "addr:street": "Հին Երևանցու փողոց",
+    "addr:housenumber": "40Ա/10",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "contact:phone": "+374 95102202"
+   }
+  },
+  {
+   "id": "way/1430212881",
+   "lat": 40.187797,
+   "lon": 44.519196,
+   "kind": "amenity/cafe",
+   "name": "202°F",
+   "tags": {
+    "name": "202°F",
+    "amenity": "cafe",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "6/10",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/9968359431",
+   "lat": 40.182242,
+   "lon": 44.507715,
+   "kind": "amenity/cafe",
+   "name": "2022",
+   "tags": {
+    "name": "2022",
+    "amenity": "cafe",
+    "opening_hours": "Su-Th 13:00-22:00, Fr-Sa 13:00-23:00"
+   }
+  },
+  {
+   "id": "node/12248584301",
+   "lat": 40.187292,
+   "lon": 44.51933,
+   "kind": "amenity/pharmacy",
+   "name": "21 Moskovyan",
+   "tags": {
+    "name": "21 Moskovyan",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "21",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/2278925787",
+   "lat": 40.17798,
+   "lon": 44.502505,
+   "kind": "amenity/school",
+   "name": "24",
+   "tags": {
+    "name": "24",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/3178524443",
+   "lat": 40.185839,
+   "lon": 44.511586,
+   "kind": "amenity/bar",
+   "name": "26 Այրիշ Փաբ",
+   "tags": {
+    "name": "26 Այրիշ Փաբ",
+    "amenity": "bar",
+    "addr:street": "Փարպեցու փողոց",
+    "addr:housenumber": "26",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 18:00-00:00",
+    "phone": "+374 77 82 20 23"
+   }
+  },
+  {
+   "id": "node/6539512609",
+   "lat": 40.189504,
+   "lon": 44.521409,
+   "kind": "shop/gift",
+   "name": "3 Dzuk",
+   "tags": {
+    "name": "3 Dzuk",
+    "shop": "gift",
+    "addr:street": "Կորյունի փողոց",
+    "addr:housenumber": "19",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "phone": "+374 55 54 89 33",
+    "contact:website": "https://3dzuk.com/"
+   }
+  },
+  {
+   "id": "node/9689621917",
+   "lat": 40.186115,
+   "lon": 44.512527,
+   "kind": "amenity/restaurant",
+   "name": "33 Pizzas",
+   "tags": {
+    "name": "33 Pizzas",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 10:00-02:00"
+   }
+  },
+  {
+   "id": "way/1096487931",
+   "lat": 40.186541,
+   "lon": 44.513953,
+   "kind": "amenity/cafe",
+   "name": "33 Պիցցաս",
+   "tags": {
+    "name": "33 Պիցցաս",
+    "amenity": "cafe",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "37/1",
+    "addr:city": "Երևան",
+    "phone": "+374 11 333030"
+   }
+  },
+  {
+   "id": "node/4948534821",
+   "lat": 40.187646,
+   "lon": 44.524333,
+   "kind": "amenity/pharmacy",
+   "name": "36.6",
+   "tags": {
+    "name": "36.6",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "48",
+    "addr:postcode": "0025",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 09:00-00:00, Su 10:00-00:00"
+   }
+  },
+  {
+   "id": "way/351705142",
+   "lat": 40.186168,
+   "lon": 44.522274,
+   "kind": "healthcare/pharmacy",
+   "name": "36.6",
+   "tags": {
+    "name": "36.6",
+    "healthcare": "pharmacy",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "36/2",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+374 11 366366 ext. 226"
+   }
+  },
+  {
+   "id": "node/14395732501",
+   "lat": 40.176351,
+   "lon": 44.504515,
+   "kind": "amenity/restaurant",
+   "name": "365 Shawarma",
+   "tags": {
+    "name": "365 Shawarma",
+    "amenity": "restaurant",
+    "addr:street": "Գրիգոր Լուսավորչի փողոց",
+    "addr:housenumber": "10/1",
+    "opening_hours": "Mo-Su 10:00-23:00"
+   }
+  },
+  {
+   "id": "node/14336457610",
+   "lat": 40.176354,
+   "lon": 44.504509,
+   "kind": "amenity/restaurant",
+   "name": "365 Շաուրմա",
+   "tags": {
+    "name": "365 Շաուրմա",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9654730626",
+   "lat": 40.183616,
+   "lon": 44.511568,
+   "kind": "shop/shoes",
+   "name": "365shoes",
+   "tags": {
+    "name": "365shoes",
+    "shop": "shoes",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "48",
+    "opening_hours": "11:00-22:00"
+   }
+  },
+  {
+   "id": "node/9713739052",
+   "lat": 40.176213,
+   "lon": 44.514545,
+   "kind": "amenity/pub",
+   "name": "379 Torch & Brew",
+   "tags": {
+    "name": "379 Torch & Brew",
+    "amenity": "pub",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:housenumber": "39",
+    "opening_hours": "12:00-24:00",
+    "website": "https://www.379beer.am/"
+   }
+  },
+  {
+   "id": "node/8809319405",
+   "lat": 40.181153,
+   "lon": 44.522334,
+   "kind": "shop/computer",
+   "name": "3D Planet",
+   "tags": {
+    "name": "3D Planet",
+    "shop": "computer",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "31",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/10797243249",
+   "lat": 40.185268,
+   "lon": 44.510885,
+   "kind": "shop/tobacco",
+   "name": "420 Armenia",
+   "tags": {
+    "name": "420 Armenia",
+    "shop": "tobacco",
+    "opening_hours": "12:00-23:00",
+    "phone": "+374 41 301420"
+   }
+  },
+  {
+   "id": "node/10963996543",
+   "lat": 40.180039,
+   "lon": 44.514733,
+   "kind": "amenity/cafe",
+   "name": "44 hookah",
+   "tags": {
+    "name": "44 hookah",
+    "amenity": "cafe",
+    "contact:website": "https://taplink.cc/44lounge"
+   }
+  },
+  {
+   "id": "node/13288308671",
+   "lat": 40.177497,
+   "lon": 44.502899,
+   "kind": "shop/jewelry",
+   "name": "47",
+   "tags": {
+    "name": "47",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/6788851690",
+   "lat": 40.185585,
+   "lon": 44.516953,
+   "kind": "shop/clothes",
+   "name": "5 Concept",
+   "tags": {
+    "name": "5 Concept",
+    "shop": "clothes",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "5",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "+374 012 501501"
+   }
+  },
+  {
+   "id": "node/10697256365",
+   "lat": 40.183437,
+   "lon": 44.514394,
+   "kind": "shop/nutrition_supplements",
+   "name": "5 lb",
+   "tags": {
+    "name": "5 lb",
+    "shop": "nutrition_supplements",
+    "addr:street": "Հյուսիսային պողոտա",
+    "addr:housenumber": "6/2",
+    "addr:city": "Երևան",
+    "phone": "+374 95 050513",
+    "website": "https://www.5lbarmenia.am"
+   }
+  },
+  {
+   "id": "node/10761239556",
+   "lat": 40.18054,
+   "lon": 44.518631,
+   "kind": "shop/clothes",
+   "name": "5.10.15.",
+   "tags": {
+    "name": "5.10.15.",
+    "shop": "clothes",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "node/9759537702",
+   "lat": 40.178768,
+   "lon": 44.51754,
+   "kind": "shop/dry_cleaning",
+   "name": "5àsec",
+   "tags": {
+    "name": "5àsec",
+    "shop": "dry_cleaning",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/10761239587",
+   "lat": 40.179213,
+   "lon": 44.517524,
+   "kind": "leisure/amusement_arcade",
+   "name": "5ever",
+   "tags": {
+    "name": "5ever",
+    "leisure": "amusement_arcade"
+   }
+  },
+  {
+   "id": "node/10761239584",
+   "lat": 40.180307,
+   "lon": 44.520105,
+   "kind": "amenity/bar",
+   "name": "7 cinema",
+   "tags": {
+    "name": "7 cinema",
+    "amenity": "bar",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/12328427357",
+   "lat": 40.189294,
+   "lon": 44.514618,
+   "kind": "amenity/restaurant",
+   "name": "702",
+   "tags": {
+    "name": "702",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/485551782",
+   "lat": 40.176732,
+   "lon": 44.518525,
+   "kind": "shop/supermarket",
+   "name": "88",
+   "tags": {
+    "name": "88",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/11394697777",
+   "lat": 40.17402,
+   "lon": 44.513466,
+   "kind": "shop/copyshop",
+   "name": "A&M Colors",
+   "tags": {
+    "name": "A&M Colors",
+    "shop": "copyshop",
+    "addr:street": "Տիգրան Մեծի պողոտա",
+    "addr:housenumber": "12",
+    "phone": "+37460449383; +374 91 569383"
+   }
+  },
+  {
+   "id": "node/10961492388",
+   "lat": 40.179232,
+   "lon": 44.513378,
+   "kind": "shop/art",
+   "name": "A1 Art Space",
+   "tags": {
+    "name": "A1 Art Space",
+    "shop": "art",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "1/1",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/8309491138",
+   "lat": 40.189844,
+   "lon": 44.522203,
+   "kind": "office/company",
+   "name": "Aarki Armenia",
+   "tags": {
+    "name": "Aarki Armenia",
+    "office": "company",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "105/1",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "website": "https://aarki.com"
+   }
+  },
+  {
+   "id": "node/6816115517",
+   "lat": 40.179566,
+   "lon": 44.515529,
+   "kind": "shop/copyshop",
+   "name": "ABC Print",
+   "tags": {
+    "name": "ABC Print",
+    "shop": "copyshop",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "7/1",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+374 10 70 10 56;+374 99 12 80 07",
+    "website": "https://abcprint.am"
+   }
+  },
+  {
+   "id": "node/12895877079",
+   "lat": 40.191028,
+   "lon": 44.520317,
+   "kind": "amenity/dancing_school",
+   "name": "ABC's of Ballet",
+   "tags": {
+    "name": "ABC's of Ballet",
+    "amenity": "dancing_school",
+    "opening_hours": "Mo-Fr 10:00-21:30; Sa-Su 10:00-18:00",
+    "phone": "+374 43 716332",
+    "website": "https://azbukabaleta.ru/erevan/"
+   }
+  },
+  {
+   "id": "node/10587264426",
+   "lat": 40.18322,
+   "lon": 44.511686,
+   "kind": "amenity/fast_food",
+   "name": "Abu Hagop",
+   "tags": {
+    "name": "Abu Hagop",
+    "amenity": "fast_food",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "33",
+    "opening_hours": "Fr-Su 11:00-03:00; Mo-Th 11:00-01:30",
+    "phone": "+37494532054"
+   }
+  },
+  {
+   "id": "node/9654730619",
+   "lat": 40.183216,
+   "lon": 44.512113,
+   "kind": "amenity/restaurant",
+   "name": "Abu Hagop",
+   "tags": {
+    "name": "Abu Hagop",
+    "amenity": "restaurant",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "44",
+    "opening_hours": "Mo-Su,PH 11:00-23:00"
+   }
+  },
+  {
+   "id": "way/1161383134",
+   "lat": 40.175176,
+   "lon": 44.508652,
+   "kind": "amenity/cafe",
+   "name": "Accent",
+   "tags": {
+    "name": "Accent",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3370911101",
+   "lat": 40.179461,
+   "lon": 44.513669,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+374 10 54 47 07"
+   }
+  },
+  {
+   "id": "node/7350603555",
+   "lat": 40.179296,
+   "lon": 44.522451,
+   "kind": "shop/bookmaker",
+   "name": "Adjarabet",
+   "tags": {
+    "name": "Adjarabet",
+    "shop": "bookmaker",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:housenumber": "78",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+374 12 71 71 71",
+    "website": "https://www.adjarabet.am/"
+   }
+  },
+  {
+   "id": "node/11197983104",
+   "lat": 40.183012,
+   "lon": 44.518555,
+   "kind": "shop/beauty",
+   "name": "Adriana",
+   "tags": {
+    "name": "Adriana",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/11181421306",
+   "lat": 40.178758,
+   "lon": 44.505426,
+   "kind": "shop/travel_agency",
+   "name": "Adventures",
+   "tags": {
+    "name": "Adventures",
+    "shop": "travel_agency",
+    "phone": "+374 98 615004; +374 96 615004"
+   }
+  },
+  {
+   "id": "node/9677700266",
+   "lat": 40.17381,
+   "lon": 44.516605,
+   "kind": "amenity/bureau_de_change",
+   "name": "AES Credit",
+   "tags": {
+    "name": "AES Credit",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Fr 09:30-17:30,09:00-17:00"
+   }
+  },
+  {
+   "id": "node/12779938193",
+   "lat": 40.187277,
+   "lon": 44.509957,
+   "kind": "amenity/bar",
+   "name": "Afro Club",
+   "tags": {
+    "name": "Afro Club",
+    "amenity": "bar",
+    "addr:street": "Սարյանի փողոց",
+    "addr:housenumber": "1Ա",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 20:00-04:00"
+   }
+  },
+  {
+   "id": "node/8889488117",
+   "lat": 40.182647,
+   "lon": 44.512947,
+   "kind": "amenity/cafe",
+   "name": "Afrolab Roastery",
+   "tags": {
+    "name": "Afrolab Roastery",
+    "amenity": "cafe",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "40",
+    "opening_hours": "Mo-Su 08:00-02:00",
+    "website": "https://www.collective.am/afrolab/"
+   }
+  },
+  {
+   "id": "node/7016748235",
+   "lat": 40.190312,
+   "lon": 44.519419,
+   "kind": "shop/copyshop",
+   "name": "AG Print",
+   "tags": {
+    "name": "AG Print",
+    "shop": "copyshop",
+    "addr:street": "Կորյունի փողոց",
+    "addr:housenumber": "25",
+    "addr:city": "Երևան",
+    "phone": "+374-10-54-52-78",
+    "website": "https://www.agprint.am/"
+   }
+  },
+  {
+   "id": "node/7016975762",
+   "lat": 40.184348,
+   "lon": 44.512112,
+   "kind": "shop/copyshop",
+   "name": "AG Print",
+   "tags": {
+    "name": "AG Print",
+    "shop": "copyshop",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "40",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+374 10 537200",
+    "website": "https://www.agprint.am/"
+   }
+  },
+  {
+   "id": "node/7016975763",
+   "lat": 40.18046,
+   "lon": 44.519918,
+   "kind": "shop/copyshop",
+   "name": "AG Print",
+   "tags": {
+    "name": "AG Print",
+    "shop": "copyshop",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "11",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+374 10 52 02 82",
+    "website": "https://www.agprint.am/"
+   }
+  },
+  {
+   "id": "node/9759537712",
+   "lat": 40.176747,
+   "lon": 44.519407,
+   "kind": "shop/beauty",
+   "name": "Aga",
+   "tags": {
+    "name": "Aga",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/9948997734",
+   "lat": 40.185711,
+   "lon": 44.519314,
+   "kind": "tourism/apartment",
+   "name": "Aghayan Apart",
+   "tags": {
+    "name": "Aghayan Apart",
+    "tourism": "apartment",
+    "addr:street": "Աղայան փողոց",
+    "addr:housenumber": "9/5",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "phone": "+37491434378"
+   }
+  },
+  {
+   "id": "node/4405396489",
+   "lat": 40.180868,
+   "lon": 44.505686,
+   "kind": "shop/beauty",
+   "name": "Agnessa",
+   "tags": {
+    "name": "Agnessa",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/10933934774",
+   "lat": 40.178028,
+   "lon": 44.523874,
+   "kind": "amenity/cafe",
+   "name": "Agustin",
+   "tags": {
+    "name": "Agustin",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13969060501",
+   "lat": 40.188175,
+   "lon": 44.513442,
+   "kind": "tourism/gallery",
+   "name": "AHA COLLECTIVE",
+   "tags": {
+    "name": "AHA COLLECTIVE",
+    "tourism": "gallery",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "node/10656778672",
+   "lat": 40.178815,
+   "lon": 44.506695,
+   "kind": "office/company",
+   "name": "Air Arabia",
+   "tags": {
+    "name": "Air Arabia",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4746610860",
+   "lat": 40.182426,
+   "lon": 44.511716,
+   "kind": "amenity/restaurant",
+   "name": "AIRES - Buenos Aires - Restaurant",
+   "tags": {
+    "name": "AIRES - Buenos Aires - Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Եզնիկ Կողբացու փողոց",
+    "addr:housenumber": "53",
+    "addr:city": "Երևան",
+    "opening_hours": "11:00 - 23:45"
+   }
+  },
+  {
+   "id": "node/11536623764",
+   "lat": 40.175397,
+   "lon": 44.514094,
+   "kind": "shop/hairdresser",
+   "name": "Aka 01",
+   "tags": {
+    "name": "Aka 01",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/10974543423",
+   "lat": 40.188428,
+   "lon": 44.510512,
+   "kind": "shop/anime",
+   "name": "Akiba",
+   "tags": {
+    "name": "Akiba",
+    "shop": "anime"
+   }
+  },
+  {
+   "id": "node/6802976385",
+   "lat": 40.187004,
+   "lon": 44.508846,
+   "kind": "amenity/restaurant",
+   "name": "Ako Sushi",
+   "tags": {
+    "name": "Ako Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Սարյանի փողոց",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/11534041692",
+   "lat": 40.186706,
+   "lon": 44.513616,
+   "kind": "shop/anime",
+   "name": "Akuma",
+   "tags": {
+    "name": "Akuma",
+    "shop": "anime"
+   }
+  },
+  {
+   "id": "node/7183681539",
+   "lat": 40.188137,
+   "lon": 44.514028,
+   "kind": "amenity/fast_food",
+   "name": "Al Darwandy Falafel",
+   "tags": {
+    "name": "Al Darwandy Falafel",
+    "amenity": "fast_food",
+    "addr:street": "Մարշալ Բաղրամյան պողոտա",
+    "addr:housenumber": "1/6",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-01:00",
+    "phone": "+374-44-999989"
+   }
+  },
+  {
+   "id": "node/7146009759",
+   "lat": 40.183217,
+   "lon": 44.508734,
+   "kind": "amenity/restaurant",
+   "name": "Alaska by Hans&Franz",
+   "tags": {
+    "name": "Alaska by Hans&Franz",
+    "amenity": "restaurant",
+    "addr:street": "Արամի փողոց",
+    "addr:housenumber": "64",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 12:00-00:00, Su 13:00-00:00",
+    "phone": "+374 41 21 02 11"
+   }
+  },
+  {
+   "id": "node/7277997719",
+   "lat": 40.179009,
+   "lon": 44.510814,
+   "kind": "shop/alcohol",
+   "name": "AlcoHall Wine & Spirits Shop",
+   "tags": {
+    "name": "AlcoHall Wine & Spirits Shop",
+    "shop": "alcohol",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "4/5",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+37411575777"
+   }
+  },
+  {
+   "id": "node/2280775624",
+   "lat": 40.178903,
+   "lon": 44.510996,
+   "kind": "shop/shoes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "shoes",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+374 10 525352",
+    "website": "https://www.aldoshoes.com/"
+   }
+  },
+  {
+   "id": "node/4192567432",
+   "lat": 40.179341,
+   "lon": 44.509751,
+   "kind": "shop/shoes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/6880002804",
+   "lat": 40.18036,
+   "lon": 44.504963,
+   "kind": "shop/beauty",
+   "name": "Aleen ColorLab",
+   "tags": {
+    "name": "Aleen ColorLab",
+    "shop": "beauty",
+    "addr:street": "Սարյանի փողոց",
+    "addr:housenumber": "36/1"
+   }
+  },
+  {
+   "id": "node/12134086999",
+   "lat": 40.178674,
+   "lon": 44.508861,
+   "kind": "shop/tailor",
+   "name": "Alen",
+   "tags": {
+    "name": "Alen",
+    "shop": "tailor"
+   }
+  },
+  {
+   "id": "node/12281372520",
+   "lat": 40.178535,
+   "lon": 44.504379,
+   "kind": "shop/clothes",
+   "name": "Alex",
+   "tags": {
+    "name": "Alex",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12080242859",
+   "lat": 40.185858,
+   "lon": 44.511671,
+   "kind": "shop/hairdresser",
+   "name": "Alex Galkanyan Cut & Haircare",
+   "tags": {
+    "name": "Alex Galkanyan Cut & Haircare",
+    "shop": "hairdresser",
+    "addr:street": "Փարպեցու փողոց",
+    "addr:housenumber": "26",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "contact:website": "https://dikidi.ru/1465662?p=0.pi"
+   }
+  },
+  {
+   "id": "node/5608760220",
+   "lat": 40.180957,
+   "lon": 44.518766,
+   "kind": "tourism/museum",
+   "name": "Alexander Spendiaryan House Museum",
+   "tags": {
+    "name": "Alexander Spendiaryan House Museum",
+    "tourism": "museum",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "21",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "phone": "+374 10 52 12 99,+374 10 58 07 83",
+    "website": "http://www.spendiaryanmuseum.am/"
+   }
+  },
+  {
+   "id": "node/11146580938",
+   "lat": 40.181557,
+   "lon": 44.507061,
+   "kind": "shop/tobacco",
+   "name": "Alfa+",
+   "tags": {
+    "name": "Alfa+",
+    "shop": "tobacco"
+   }
+  },
+  {
+   "id": "node/10700748564",
+   "lat": 40.18379,
+   "lon": 44.515022,
+   "kind": "office/estate_agent",
+   "name": "Alfred and Partners",
+   "tags": {
+    "name": "Alfred and Partners",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/4841033862",
+   "lat": 40.186368,
+   "lon": 44.512222,
+   "kind": "amenity/ice_cream",
+   "name": "Alin 38",
+   "tags": {
+    "name": "Alin 38",
+    "amenity": "ice_cream",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "38",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 8:30-00:00",
+    "phone": "+374 99 01 99 90"
+   }
+  },
+  {
+   "id": "node/14209829940",
+   "lat": 40.184423,
+   "lon": 44.513296,
+   "kind": "tourism/hostel",
+   "name": "ALINA HOSTEL",
+   "tags": {
+    "name": "ALINA HOSTEL",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/10761239557",
+   "lat": 40.180508,
+   "lon": 44.518589,
+   "kind": "shop/clothes",
+   "name": "Alisa Harutyunyan",
+   "tags": {
+    "name": "Alisa Harutyunyan",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12755594722",
+   "lat": 40.178667,
+   "lon": 44.520771,
+   "kind": "amenity/waste_disposal",
+   "name": "All type",
+   "tags": {
+    "name": "All type",
+    "amenity": "waste_disposal"
+   }
+  },
+  {
+   "id": "node/4379335009",
+   "lat": 40.185191,
+   "lon": 44.521599,
+   "kind": "amenity/hospital",
+   "name": "Allergology&Immunology Center",
+   "tags": {
+    "name": "Allergology&Immunology Center",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "34/3",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-13:00",
+    "phone": "+37410544367",
+    "website": "https://cmg.am/"
+   }
+  },
+  {
+   "id": "node/5519125826",
+   "lat": 40.181373,
+   "lon": 44.51153,
+   "kind": "tourism/apartment",
+   "name": "Alley Residence",
+   "tags": {
+    "name": "Alley Residence",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/11724259484",
+   "lat": 40.188592,
+   "lon": 44.52089,
+   "kind": "office/company",
+   "name": "Alliance Française d'Armenie",
+   "tags": {
+    "name": "Alliance Française d'Armenie",
+    "office": "company",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "89/3",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "website": "https://www.alliancefr.am"
+   }
+  },
+  {
+   "id": "node/11617938216",
+   "lat": 40.181214,
+   "lon": 44.511583,
+   "kind": "amenity/restaurant",
+   "name": "Alpenberg",
+   "tags": {
+    "name": "Alpenberg",
+    "amenity": "restaurant",
+    "addr:street": "Արամի փողոց",
+    "addr:housenumber": "48",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/14204820470",
+   "lat": 40.185324,
+   "lon": 44.51217,
+   "kind": "amenity/dancing_school",
+   "name": "Amaras dance studio",
+   "tags": {
+    "name": "Amaras dance studio",
+    "amenity": "dancing_school"
+   }
+  },
+  {
+   "id": "node/11556652866",
+   "lat": 40.185325,
+   "lon": 44.521103,
+   "kind": "shop/fashion_accessories",
+   "name": "Amata",
+   "tags": {
+    "name": "Amata",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11888189969",
+   "lat": 40.178562,
+   "lon": 44.502604,
+   "kind": "amenity/fast_food",
+   "name": "Ambar Gastroshop",
+   "tags": {
+    "name": "Ambar Gastroshop",
+    "amenity": "fast_food",
+    "addr:street": "Հակոբ Պարոնյան փողոց",
+    "addr:housenumber": "6",
+    "addr:city": "Երևան",
+    "phone": "+37441500510",
+    "website": "https://jamon.am/"
+   }
+  },
+  {
+   "id": "node/1342409438",
+   "lat": 40.179229,
+   "lon": 44.516424,
+   "kind": "amenity/bank",
+   "name": "Amio Bank",
+   "tags": {
+    "name": "Amio Bank",
+    "amenity": "bank",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "48",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 9:15-16:45",
+    "phone": "+374 10 592020",
+    "website": "https://amiobank.am/"
+   }
+  },
+  {
+   "id": "node/9634089057",
+   "lat": 40.180332,
+   "lon": 44.509145,
+   "kind": "shop/pet",
+   "name": "AmiryanVet",
+   "tags": {
+    "name": "AmiryanVet",
+    "shop": "pet",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "10",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+374 10 560119;+374 12 560119",
+    "website": "https://amiryanvet.am/"
+   }
+  },
+  {
+   "id": "way/1466612240",
+   "lat": 40.180408,
+   "lon": 44.509251,
+   "kind": "amenity/veterinary",
+   "name": "AmiryanVet",
+   "tags": {
+    "name": "AmiryanVet",
+    "amenity": "veterinary",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "10/2",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+374 10 560119;+374 12 560119",
+    "website": "https://amiryanvet.am/"
+   }
+  },
+  {
+   "id": "node/5171522503",
+   "lat": 40.183689,
+   "lon": 44.515928,
+   "kind": "shop/art",
+   "name": "Amoghlian.Art",
+   "tags": {
+    "name": "Amoghlian.Art",
+    "shop": "art",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "34/1",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/11536821005",
+   "lat": 40.174561,
+   "lon": 44.510179,
+   "kind": "shop/computer",
+   "name": "Amper",
+   "tags": {
+    "name": "Amper",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/10959849764",
+   "lat": 40.182616,
+   "lon": 44.521403,
+   "kind": "shop/massage",
+   "name": "Amsterdam",
+   "tags": {
+    "name": "Amsterdam",
+    "shop": "massage",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "29",
+    "opening_hours": "24/7",
+    "phone": "+37460611515",
+    "contact:website": "https://amsterdam-club.com"
+   }
+  },
+  {
+   "id": "node/6390387826",
+   "lat": 40.17503,
+   "lon": 44.509831,
+   "kind": "shop/ticket",
+   "name": "Amtravel",
+   "tags": {
+    "name": "Amtravel",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/9654730641",
+   "lat": 40.18404,
+   "lon": 44.511,
+   "kind": "shop/beauty",
+   "name": "Anahit Deluxe",
+   "tags": {
+    "name": "Anahit Deluxe",
+    "shop": "beauty",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "27"
+   }
+  },
+  {
+   "id": "node/9654730642",
+   "lat": 40.18412,
+   "lon": 44.510889,
+   "kind": "shop/hairdresser",
+   "name": "Anahit Deluxe",
+   "tags": {
+    "name": "Anahit Deluxe",
+    "shop": "hairdresser",
+    "opening_hours": "09:00-20:00",
+    "phone": "+37410532993;538212"
+   }
+  },
+  {
+   "id": "node/11181382450",
+   "lat": 40.189536,
+   "lon": 44.51458,
+   "kind": "shop/beauty",
+   "name": "Anastasia",
+   "tags": {
+    "name": "Anastasia",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/11773341832",
+   "lat": 40.18365,
+   "lon": 44.506097,
+   "kind": "shop/beauty",
+   "name": "Anastasia",
+   "tags": {
+    "name": "Anastasia",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/9743330441",
+   "lat": 40.181415,
+   "lon": 44.510917,
+   "kind": "amenity/restaurant",
+   "name": "Andrew",
+   "tags": {
+    "name": "Andrew",
+    "amenity": "restaurant",
+    "addr:city": "Երևան",
+    "opening_hours": "PH,Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/6789919901",
+   "lat": 40.190295,
+   "lon": 44.522133,
+   "kind": "office/educational_institution",
+   "name": "ANEL Armenian National Engineering Laboratories",
+   "tags": {
+    "name": "ANEL Armenian National Engineering Laboratories",
+    "office": "educational_institution",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "105/5",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+374 10 56 63 75",
+    "website": "http://anel.am/"
+   }
+  },
+  {
+   "id": "node/10248303353",
+   "lat": 40.183278,
+   "lon": 44.510859,
+   "kind": "shop/clothes",
+   "name": "Angel's dream",
+   "tags": {
+    "name": "Angel's dream",
+    "shop": "clothes",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "node/5328919022",
+   "lat": 40.182675,
+   "lon": 44.50692,
+   "kind": "shop/cosmetics",
+   "name": "Angelina's Beauty Room",
+   "tags": {
+    "name": "Angelina's Beauty Room",
+    "shop": "cosmetics",
+    "phone": "+37495050501"
+   }
+  },
+  {
+   "id": "node/9759550734",
+   "lat": 40.177487,
+   "lon": 44.518469,
+   "kind": "shop/beauty",
+   "name": "Ani Avdalyan image center",
+   "tags": {
+    "name": "Ani Avdalyan image center",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/6787463632",
+   "lat": 40.188382,
+   "lon": 44.521434,
+   "kind": "shop/travel_agency",
+   "name": "Ani Tour",
+   "tags": {
+    "name": "Ani Tour",
+    "shop": "travel_agency",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "68Ա",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "contact:phone": "+374 60270370",
+    "contact:website": "http://anitour.am"
+   }
+  },
+  {
+   "id": "node/11181206973",
+   "lat": 40.187545,
+   "lon": 44.518688,
+   "kind": "shop/travel_agency",
+   "name": "Anie travel",
+   "tags": {
+    "name": "Anie travel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/11081070107",
+   "lat": 40.182493,
+   "lon": 44.504495,
+   "kind": "amenity/animal_boarding",
+   "name": "Animal Care Center",
+   "tags": {
+    "name": "Animal Care Center",
+    "amenity": "animal_boarding",
+    "shop": "pet"
+   }
+  },
+  {
+   "id": "node/11094519441",
+   "lat": 40.186253,
+   "lon": 44.518922,
+   "kind": "shop/pet",
+   "name": "Animal planet",
+   "tags": {
+    "name": "Animal planet",
+    "shop": "pet",
+    "addr:street": "Աղայան փողոց",
+    "addr:housenumber": "19"
+   }
+  },
+  {
+   "id": "node/9631957695",
+   "lat": 40.186882,
+   "lon": 44.512367,
+   "kind": "shop/anime",
+   "name": "Anime otaku",
+   "tags": {
+    "name": "Anime otaku",
+    "shop": "anime",
+    "opening_hours": "Mo-Su 12:00-21:00"
+   }
+  },
+  {
+   "id": "node/9759537701",
+   "lat": 40.178809,
+   "lon": 44.517519,
+   "kind": "amenity/restaurant",
+   "name": "Ankyun",
+   "tags": {
+    "name": "Ankyun",
+    "amenity": "restaurant",
+    "opening_hours": "12:00-23:00"
+   }
+  },
+  {
+   "id": "node/11197841923",
+   "lat": 40.181395,
+   "lon": 44.519172,
+   "kind": "shop/florist",
+   "name": "Anna's garden",
+   "tags": {
+    "name": "Anna's garden",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/9654716410",
+   "lat": 40.182396,
+   "lon": 44.51168,
+   "kind": "shop/confectionery",
+   "name": "Anteb sweets",
+   "tags": {
+    "name": "Anteb sweets",
+    "shop": "confectionery",
+    "addr:street": "Եզնիկ Կողբացու փողոց",
+    "addr:housenumber": "51"
+   }
+  },
+  {
+   "id": "node/11003050270",
+   "lat": 40.180066,
+   "lon": 44.514759,
+   "kind": "shop/carpet",
+   "name": "Antique rugs",
+   "tags": {
+    "name": "Antique rugs",
+    "shop": "carpet"
+   }
+  },
+  {
+   "id": "node/7571962707",
+   "lat": 40.177529,
+   "lon": 44.524895,
+   "kind": "tourism/hotel",
+   "name": "Apart Hotel Alex",
+   "tags": {
+    "name": "Apart Hotel Alex",
+    "tourism": "hotel",
+    "phone": "+374 91 20 55 52"
+   }
+  },
+  {
+   "id": "node/6146846585",
+   "lat": 40.181845,
+   "lon": 44.505108,
+   "kind": "tourism/apartment",
+   "name": "Apartments by NOVVOC",
+   "tags": {
+    "name": "Apartments by NOVVOC",
+    "tourism": "apartment",
+    "opening_hours": "24/7",
+    "phone": "+374 77 51 77 77",
+    "website": "https://www.booking.com/Share-V1IZdk2"
+   }
+  },
+  {
+   "id": "way/533016571",
+   "lat": 40.181604,
+   "lon": 44.511239,
+   "kind": "tourism/apartment",
+   "name": "Apartments Luxe",
+   "tags": {
+    "name": "Apartments Luxe",
+    "tourism": "apartment",
+    "addr:street": "Եզնիկ Կողբացու փողոց",
+    "addr:housenumber": "28",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "phone": "+37498815154",
+    "website": "https://www.instagram.com/apartmentsinyerevan"
+   }
+  },
+  {
+   "id": "node/10893243674",
+   "lat": 40.183875,
+   "lon": 44.51942,
+   "kind": "shop/mobile_phone",
+   "name": "App Store",
+   "tags": {
+    "name": "App Store",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Su 11:00-00:00"
+   }
+  },
+  {
+   "id": "node/11197718355",
+   "lat": 40.180239,
+   "lon": 44.522787,
+   "kind": "shop/mobile_phone",
+   "name": "App Zone",
+   "tags": {
+    "name": "App Zone",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/6000810124",
+   "lat": 40.188878,
+   "lon": 44.512754,
+   "kind": "tourism/hostel",
+   "name": "Apri Hostel",
+   "tags": {
+    "name": "Apri Hostel",
+    "tourism": "hostel",
+    "phone": "+374 55 76 67 33"
+   }
+  },
+  {
+   "id": "node/10974526588",
+   "lat": 40.182495,
+   "lon": 44.52122,
+   "kind": "shop/beauty",
+   "name": "AR style",
+   "tags": {
+    "name": "AR style",
+    "shop": "beauty",
+    "addr:housenumber": "29",
+    "phone": "+37410582094;+37455582094;+37496582094"
+   }
+  },
+  {
+   "id": "node/9759550729",
+   "lat": 40.177367,
+   "lon": 44.517981,
+   "kind": "shop/jewelry",
+   "name": "Ara silver",
+   "tags": {
+    "name": "Ara silver",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/6051500972",
+   "lat": 40.177512,
+   "lon": 44.505809,
+   "kind": "tourism/guest_house",
+   "name": "Ara&Gaya",
+   "tags": {
+    "name": "Ara&Gaya",
+    "tourism": "guest_house",
+    "phone": "+374 55 99 96 70"
+   }
+  },
+  {
+   "id": "node/9759537692",
+   "lat": 40.181605,
+   "lon": 44.512853,
+   "kind": "amenity/bar",
+   "name": "Arabica Hookah House",
+   "tags": {
+    "name": "Arabica Hookah House",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/430091918",
+   "lat": 40.188378,
+   "lon": 44.519295,
+   "kind": "amenity/cafe",
+   "name": "Aragast",
+   "tags": {
+    "name": "Aragast",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9971817598",
+   "lat": 40.187167,
+   "lon": 44.513505,
+   "kind": "amenity/restaurant",
+   "name": "Aragil",
+   "tags": {
+    "name": "Aragil",
+    "amenity": "restaurant",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "31",
+    "opening_hours": "11:00-23:00",
+    "phone": "+374 10 539594",
+    "website": "http://aragilrestaurant.am/"
+   }
+  },
+  {
+   "id": "node/12281372502",
+   "lat": 40.185039,
+   "lon": 44.506134,
+   "kind": "tourism/hotel",
+   "name": "Arami",
+   "tags": {
+    "name": "Arami",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14102996501",
+   "lat": 40.17506,
+   "lon": 44.513651,
+   "kind": "amenity/restaurant",
+   "name": "Arani",
+   "tags": {
+    "name": "Arani",
+    "amenity": "restaurant",
+    "addr:street": "Տիգրան Մեծի պողոտա",
+    "addr:housenumber": "8"
+   }
+  },
+  {
+   "id": "node/6831613626",
+   "lat": 40.184426,
+   "lon": 44.50752,
+   "kind": "office/estate_agent",
+   "name": "Ararat Realty",
+   "tags": {
+    "name": "Ararat Realty",
+    "office": "estate_agent",
+    "website": "https://ararat-realty.com/hy/"
+   }
+  },
+  {
+   "id": "node/10944432047",
+   "lat": 40.184525,
+   "lon": 44.51815,
+   "kind": "amenity/restaurant",
+   "name": "Ararat tavern",
+   "tags": {
+    "name": "Ararat tavern",
+    "amenity": "restaurant",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "15",
+    "opening_hours": "10:00-24:00",
+    "contact:phone": "+374 41 000777",
+    "contact:website": "https://ararattavern.am"
+   }
+  },
+  {
+   "id": "node/10761239592",
+   "lat": 40.180207,
+   "lon": 44.517654,
+   "kind": "shop/travel_agency",
+   "name": "Ararat tour",
+   "tags": {
+    "name": "Ararat tour",
+    "shop": "travel_agency",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/7032903332",
+   "lat": 40.171841,
+   "lon": 44.512949,
+   "kind": "shop/electronics",
+   "name": "Aray",
+   "tags": {
+    "name": "Aray",
+    "shop": "electronics",
+    "addr:street": "Տիգրան Մեծի պողոտա",
+    "addr:housenumber": "16",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "website": "http://www.aray.am"
+   }
+  },
+  {
+   "id": "node/5333621821",
+   "lat": 40.190321,
+   "lon": 44.518402,
+   "kind": "amenity/car_rental",
+   "name": "ArCi Rent Yerevan",
+   "tags": {
+    "name": "ArCi Rent Yerevan",
+    "amenity": "car_rental",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "45",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "contact:phone": "+374 43 313230"
+   }
+  },
+  {
+   "id": "node/6390389147",
+   "lat": 40.172761,
+   "lon": 44.511697,
+   "kind": "shop/clothes",
+   "name": "Ardi shop",
+   "tags": {
+    "name": "Ardi shop",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14186990212",
+   "lat": 40.175027,
+   "lon": 44.51256,
+   "kind": "office/financial",
+   "name": "Ardshinbank",
+   "tags": {
+    "name": "Ardshinbank",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/9634089036",
+   "lat": 40.177732,
+   "lon": 44.503284,
+   "kind": "shop/radiotechnics",
+   "name": "Arduino shop Armenia",
+   "tags": {
+    "name": "Arduino shop Armenia",
+    "shop": "radiotechnics",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-We,Fr-Su 12:00-15:00,16:00-21:00",
+    "phone": "+374 98 078870",
+    "website": "https://arduinoshop.am/"
+   }
+  },
+  {
+   "id": "node/9634089033",
+   "lat": 40.177984,
+   "lon": 44.504581,
+   "kind": "leisure/bowling_alley",
+   "name": "Arena",
+   "tags": {
+    "name": "Arena",
+    "leisure": "bowling_alley"
+   }
+  },
+  {
+   "id": "node/5105830928",
+   "lat": 40.184132,
+   "lon": 44.507579,
+   "kind": "leisure/fitness_centre",
+   "name": "Arev Yoga & Pilates Center",
+   "tags": {
+    "name": "Arev Yoga & Pilates Center",
+    "leisure": "fitness_centre",
+    "addr:street": "Արամի փողոց",
+    "addr:housenumber": "82/84",
+    "addr:city": "Երևան",
+    "website": "https://www.arev.center"
+   }
+  },
+  {
+   "id": "node/9835614187",
+   "lat": 40.185644,
+   "lon": 44.52015,
+   "kind": "shop/bakery",
+   "name": "Arevahats",
+   "tags": {
+    "name": "Arevahats",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/7199696340",
+   "lat": 40.184466,
+   "lon": 44.507407,
+   "kind": "amenity/clinic",
+   "name": "Argine Davtyan aesthetic medical and beauty center",
+   "tags": {
+    "name": "Argine Davtyan aesthetic medical and beauty center",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Եկմալյան փողոց",
+    "addr:housenumber": "1",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-20:00",
+    "contact:phone": "011 588533"
+   }
+  },
+  {
+   "id": "node/8757995517",
+   "lat": 40.175747,
+   "lon": 44.519774,
+   "kind": "amenity/nightclub",
+   "name": "Ari Stand-up Club",
+   "tags": {
+    "name": "Ari Stand-up Club",
+    "amenity": "nightclub",
+    "addr:street": "Վարդանանց փողոց",
+    "addr:housenumber": "18/1",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "website": "https://aristandupclub.am/"
+   }
+  },
+  {
+   "id": "node/13534178399",
+   "lat": 40.180017,
+   "lon": 44.506271,
+   "kind": "amenity/bar",
+   "name": "Aridrink",
+   "tags": {
+    "name": "Aridrink",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7048863487",
+   "lat": 40.176704,
+   "lon": 44.524344,
+   "kind": "amenity/cafe",
+   "name": "Aries modern lunch hall",
+   "tags": {
+    "name": "Aries modern lunch hall",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14178108590",
+   "lat": 40.183021,
+   "lon": 44.514871,
+   "kind": "shop/beauty",
+   "name": "Arinskin",
+   "tags": {
+    "name": "Arinskin",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/4264830691",
+   "lat": 40.177934,
+   "lon": 44.503762,
+   "kind": "shop/shoes",
+   "name": "Arli Shoes, Made in Armenia",
+   "tags": {
+    "name": "Arli Shoes, Made in Armenia",
+    "shop": "shoes",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "3",
+    "addr:city": "Երևան",
+    "opening_hours": "20:00-11:00"
+   }
+  },
+  {
+   "id": "node/4817862860",
+   "lat": 40.184383,
+   "lon": 44.511478,
+   "kind": "tourism/hostel",
+   "name": "Arm",
+   "tags": {
+    "name": "Arm",
+    "tourism": "hostel",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "29 (10/1)",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+374 77 161169"
+   }
+  },
+  {
+   "id": "node/9743330424",
+   "lat": 40.183728,
+   "lon": 44.513942,
+   "kind": "amenity/bar",
+   "name": "Arm Hookah",
+   "tags": {
+    "name": "Arm Hookah",
+    "amenity": "bar",
+    "addr:street": "Հյուսիսային պողոտա",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/9705965517",
+   "lat": 40.177861,
+   "lon": 44.503693,
+   "kind": "shop/shoes",
+   "name": "Arm-Shoes",
+   "tags": {
+    "name": "Arm-Shoes",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/10248303349",
+   "lat": 40.18291,
+   "lon": 44.510404,
+   "kind": "shop/travel_agency",
+   "name": "Armen tour",
+   "tags": {
+    "name": "Armen tour",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/9759537708",
+   "lat": 40.176548,
+   "lon": 44.519164,
+   "kind": "office/insurance",
+   "name": "Armenia insurance",
+   "tags": {
+    "name": "Armenia insurance",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/13276802789",
+   "lat": 40.17924,
+   "lon": 44.509799,
+   "kind": "office/estate_agent",
+   "name": "Armenia realty",
+   "tags": {
+    "name": "Armenia realty",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/11534041694",
+   "lat": 40.186458,
+   "lon": 44.513201,
+   "kind": "shop/travel_agency",
+   "name": "Armenia Tour",
+   "tags": {
+    "name": "Armenia Tour",
+    "shop": "travel_agency",
+    "contact:website": "https://armmaniatour.am"
+   }
+  },
+  {
+   "id": "node/10537528379",
+   "lat": 40.175913,
+   "lon": 44.519276,
+   "kind": "tourism/information",
+   "name": "ARMENIAGuide",
+   "tags": {
+    "name": "ARMENIAGuide",
+    "tourism": "information",
+    "addr:street": "Վարդանանց փողոց",
+    "addr:housenumber": "18/2",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "way/1111006199",
+   "lat": 40.190563,
+   "lon": 44.518927,
+   "kind": "tourism/artwork",
+   "name": "Armenian Alphabet",
+   "tags": {
+    "name": "Armenian Alphabet",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3413163173",
+   "lat": 40.181793,
+   "lon": 44.50673,
+   "kind": "shop/travel_agency",
+   "name": "Armenian Extreem Club",
+   "tags": {
+    "name": "Armenian Extreem Club",
+    "shop": "travel_agency",
+    "tourism": "information",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/1533310401",
+   "lat": 40.181432,
+   "lon": 44.51037,
+   "kind": "leisure/playground",
+   "name": "Armenian Inventors. Science: Inside Out",
+   "tags": {
+    "name": "Armenian Inventors. Science: Inside Out",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/13354420093",
+   "lat": 40.182029,
+   "lon": 44.512431,
+   "kind": "amenity/community_centre",
+   "name": "Armenian national academic choir",
+   "tags": {
+    "name": "Armenian national academic choir",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/5608824879",
+   "lat": 40.181622,
+   "lon": 44.516834,
+   "kind": "tourism/artwork",
+   "name": "Armenian Signs of Zodiac",
+   "tags": {
+    "name": "Armenian Signs of Zodiac",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4101462091",
+   "lat": 40.185074,
+   "lon": 44.526963,
+   "kind": "office/it",
+   "name": "Armenian Software",
+   "tags": {
+    "name": "Armenian Software",
+    "office": "it",
+    "addr:street": "Չարենցի փողոց",
+    "addr:housenumber": "1",
+    "addr:postcode": "0025",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+37410574795",
+    "website": "https://www.armsoft.am/"
+   }
+  },
+  {
+   "id": "node/11155901094",
+   "lat": 40.176214,
+   "lon": 44.514211,
+   "kind": "office/ngo",
+   "name": "Armenian Volunteer Corps",
+   "tags": {
+    "name": "Armenian Volunteer Corps",
+    "office": "ngo",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:housenumber": "37",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+37410540037",
+    "website": "https://armenianvolunteer.org/"
+   }
+  },
+  {
+   "id": "node/11245915613",
+   "lat": 40.186712,
+   "lon": 44.522795,
+   "kind": "shop/shoes",
+   "name": "Armeno",
+   "tags": {
+    "name": "Armeno",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11382149736",
+   "lat": 40.174563,
+   "lon": 44.518869,
+   "kind": "shop/frame",
+   "name": "ArmFrame",
+   "tags": {
+    "name": "ArmFrame",
+    "shop": "frame"
+   }
+  },
+  {
+   "id": "node/11556652861",
+   "lat": 40.185098,
+   "lon": 44.520851,
+   "kind": "shop/clothes",
+   "name": "ArmiMarti Shop",
+   "tags": {
+    "name": "ArmiMarti Shop",
+    "shop": "clothes",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "32",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+37455292833",
+    "website": "https://www.armimarti.com"
+   }
+  },
+  {
+   "id": "node/11132567694",
+   "lat": 40.181547,
+   "lon": 44.514855,
+   "kind": "shop/shoes",
+   "name": "Armos",
+   "tags": {
+    "name": "Armos",
+    "shop": "shoes",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/5922433629",
+   "lat": 40.181173,
+   "lon": 44.507721,
+   "kind": "craft/watchmaker",
+   "name": "ArmWatch",
+   "tags": {
+    "name": "ArmWatch",
+    "craft": "watchmaker",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "11",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-16:00",
+    "phone": "+374 93 453110"
+   }
+  },
+  {
+   "id": "node/9654730648",
+   "lat": 40.184899,
+   "lon": 44.509836,
+   "kind": "amenity/pharmacy",
+   "name": "Arpharmacia Pharmacy LTD",
+   "tags": {
+    "name": "Arpharmacia Pharmacy LTD",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "56",
+    "opening_hours": "09:00-22:00"
+   }
+  },
+  {
+   "id": "node/10235223978",
+   "lat": 40.185822,
+   "lon": 44.513209,
+   "kind": "shop/weapons",
+   "name": "Arsenal",
+   "tags": {
+    "name": "Arsenal",
+    "shop": "weapons",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "35",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+374-10-532928"
+   }
+  },
+  {
+   "id": "node/4639722746",
+   "lat": 40.18153,
+   "lon": 44.51264,
+   "kind": "amenity/pub",
+   "name": "Arshavner Club Cafe & Pub",
+   "tags": {
+    "name": "Arshavner Club Cafe & Pub",
+    "amenity": "pub",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "3",
+    "addr:postcode": "0010",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 12:00-02:00",
+    "phone": "+374 77 20 20 95"
+   }
+  },
+  {
+   "id": "node/9631957676",
+   "lat": 40.188807,
+   "lon": 44.518071,
+   "kind": "shop/craft",
+   "name": "Art by Pen Box",
+   "tags": {
+    "name": "Art by Pen Box",
+    "shop": "craft",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "8",
+    "website": "https://penbox.am/"
+   }
+  },
+  {
+   "id": "node/10974525030",
+   "lat": 40.180234,
+   "lon": 44.516659,
+   "kind": "amenity/cafe",
+   "name": "Art cafe",
+   "tags": {
+    "name": "Art cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 11:00-22:30"
+   }
+  },
+  {
+   "id": "way/1355405143",
+   "lat": 40.191722,
+   "lon": 44.517816,
+   "kind": "tourism/guest_house",
+   "name": "Art Guest House",
+   "tags": {
+    "name": "Art Guest House",
+    "tourism": "guest_house",
+    "addr:street": "Անտառային փողոց",
+    "addr:housenumber": "36",
+    "addr:city": "Երևան",
+    "phone": "+374 91 567466"
+   }
+  },
+  {
+   "id": "node/10701235664",
+   "lat": 40.173784,
+   "lon": 44.5103,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/11427201226",
+   "lat": 40.181017,
+   "lon": 44.507396,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/11663326877",
+   "lat": 40.179343,
+   "lon": 44.52516,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/14098930672",
+   "lat": 40.175505,
+   "lon": 44.516875,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 08:30-19:00"
+   }
+  },
+  {
+   "id": "node/4235346737",
+   "lat": 40.175796,
+   "lon": 44.512843,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 08:30-19:00",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/6856381086",
+   "lat": 40.188769,
+   "lon": 44.523533,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/9822438233",
+   "lat": 40.18071,
+   "lon": 44.518473,
+   "kind": "amenity/fast_food",
+   "name": "Art Lunch",
+   "tags": {
+    "name": "Art Lunch",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 08:00-21:00",
+    "website": "https://artlunch.am/"
+   }
+  },
+  {
+   "id": "node/10781766408",
+   "lat": 40.172358,
+   "lon": 44.510896,
+   "kind": "shop/clothes",
+   "name": "Art men",
+   "tags": {
+    "name": "Art men",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11197718354",
+   "lat": 40.180046,
+   "lon": 44.523036,
+   "kind": "shop/beauty",
+   "name": "Art of beauty",
+   "tags": {
+    "name": "Art of beauty",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/10893406988",
+   "lat": 40.18457,
+   "lon": 44.520208,
+   "kind": "shop/shoes",
+   "name": "Art shoes",
+   "tags": {
+    "name": "Art shoes",
+    "shop": "shoes",
+    "addr:street": "Աբովյան փողոց",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/5520110421",
+   "lat": 40.175539,
+   "lon": 44.513522,
+   "kind": "shop/clothes",
+   "name": "Art style",
+   "tags": {
+    "name": "Art style",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12296483901",
+   "lat": 40.180392,
+   "lon": 44.504938,
+   "kind": "craft/handicraft",
+   "name": "Art supplies",
+   "tags": {
+    "name": "Art supplies",
+    "craft": "handicraft"
+   }
+  },
+  {
+   "id": "node/11197745460",
+   "lat": 40.180664,
+   "lon": 44.521332,
+   "kind": "amenity/dentist",
+   "name": "Arti dent",
+   "tags": {
+    "name": "Arti dent",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "contact:phone": "+374 10 521022"
+   }
+  },
+  {
+   "id": "way/1456106888",
+   "lat": 40.185772,
+   "lon": 44.523678,
+   "kind": "shop/bakery",
+   "name": "Artisan",
+   "tags": {
+    "name": "Artisan",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/11245948949",
+   "lat": 40.182153,
+   "lon": 44.520421,
+   "kind": "shop/bag",
+   "name": "Artls",
+   "tags": {
+    "name": "Artls",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/14178095643",
+   "lat": 40.182858,
+   "lon": 44.514866,
+   "kind": "shop/carpet",
+   "name": "Artsakh Carpet",
+   "tags": {
+    "name": "Artsakh Carpet",
+    "shop": "carpet"
+   }
+  },
+  {
+   "id": "node/11536821007",
+   "lat": 40.174939,
+   "lon": 44.509867,
+   "kind": "shop/beauty",
+   "name": "Arussur",
+   "tags": {
+    "name": "Arussur",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/4221253016",
+   "lat": 40.188778,
+   "lon": 44.51414,
+   "kind": "office/graphic_design",
+   "name": "Arvin Kocharian Productions",
+   "tags": {
+    "name": "Arvin Kocharian Productions",
+    "office": "graphic_design",
+    "phone": "+374 91 417117",
+    "website": "https://www.arvinkocharian.com/"
+   }
+  },
+  {
+   "id": "node/9672199806",
+   "lat": 40.179456,
+   "lon": 44.506297,
+   "kind": "shop/hairdresser",
+   "name": "AS",
+   "tags": {
+    "name": "AS",
+    "shop": "hairdresser",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "16"
+   }
+  },
+  {
+   "id": "node/4623357089",
+   "lat": 40.188904,
+   "lon": 44.519834,
+   "kind": "amenity/restaurant",
+   "name": "Asador",
+   "tags": {
+    "name": "Asador",
+    "amenity": "restaurant",
+    "addr:street": "Ավետիք Իսահակյան փողոց",
+    "addr:housenumber": "28",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 12:00-00:00",
+    "phone": "+374 44 00 22 00"
+   }
+  },
+  {
+   "id": "node/14373666401",
+   "lat": 40.189097,
+   "lon": 44.520431,
+   "kind": "amenity/restaurant",
+   "name": "Asador delivery drop off",
+   "tags": {
+    "name": "Asador delivery drop off",
+    "amenity": "restaurant",
+    "addr:street": "Գևորգ Քոչարի փողոց",
+    "addr:housenumber": "21/7"
+   }
+  },
+  {
+   "id": "node/10761239566",
+   "lat": 40.180166,
+   "lon": 44.517584,
+   "kind": "shop/clothes",
+   "name": "Asantore Dress",
+   "tags": {
+    "name": "Asantore Dress",
+    "shop": "clothes",
+    "addr:street": "Նալբանդյան փողոց",
+    "addr:housenumber": "15",
+    "phone": "+374 98 882028; +374 55 946404"
+   }
+  },
+  {
+   "id": "node/11197841934",
+   "lat": 40.181454,
+   "lon": 44.519282,
+   "kind": "shop/clothes",
+   "name": "Asettoi",
+   "tags": {
+    "name": "Asettoi",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11053373396",
+   "lat": 40.188229,
+   "lon": 44.523596,
+   "kind": "shop/beauty",
+   "name": "Asoyan",
+   "tags": {
+    "name": "Asoyan",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/12949078769",
+   "lat": 40.17765,
+   "lon": 44.52592,
+   "kind": "tourism/hotel",
+   "name": "Aspar Boutique Hotel",
+   "tags": {
+    "name": "Aspar Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "38",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան",
+    "opening_hours": "24/7",
+    "phone": "+37498555185",
+    "website": "https://asparboutiquehotel.am/"
+   }
+  },
+  {
+   "id": "node/13534178400",
+   "lat": 40.179918,
+   "lon": 44.506149,
+   "kind": "shop/travel_agency",
+   "name": "Astera",
+   "tags": {
+    "name": "Astera",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/10761239571",
+   "lat": 40.179843,
+   "lon": 44.52076,
+   "kind": "amenity/pharmacy",
+   "name": "Asteria",
+   "tags": {
+    "name": "Asteria",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Թումանյան փողոց",
+    "addr:housenumber": "9",
+    "opening_hours": "09:00-23:00"
+   }
+  },
+  {
+   "id": "node/3307340768",
+   "lat": 40.182854,
+   "lon": 44.510341,
+   "kind": "amenity/pharmacy",
+   "name": "Asteria",
+   "tags": {
+    "name": "Asteria",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "09:00-23:00"
+   }
+  },
+  {
+   "id": "node/3320263821",
+   "lat": 40.18762,
+   "lon": 44.523769,
+   "kind": "amenity/pharmacy",
+   "name": "Asteria",
+   "tags": {
+    "name": "Asteria",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 08:30-22:00"
+   }
+  },
+  {
+   "id": "node/11181421302",
+   "lat": 40.179114,
+   "lon": 44.505877,
+   "kind": "shop/butcher",
+   "name": "Atenk",
+   "tags": {
+    "name": "Atenk",
+    "shop": "butcher",
+    "opening_hours": "10:00-21:00"
+   }
+  },
+  {
+   "id": "node/7040007106",
+   "lat": 40.181772,
+   "lon": 44.521937,
+   "kind": "shop/travel_agency",
+   "name": "Atlantis Tour",
+   "tags": {
+    "name": "Atlantis Tour",
+    "shop": "travel_agency",
+    "addr:street": "Սայաթ-Նովայի պողոտա",
+    "addr:housenumber": "29",
+    "addr:postcode": "0001",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 11:00 16:00",
+    "phone": "+374 55 54 75 47+374 55 55 50 07",
+    "website": "https://atlantistour.am"
+   }
+  },
+  {
+   "id": "node/10951825702",
+   "lat": 40.184717,
+   "lon": 44.514786,
+   "kind": "amenity/bar",
+   "name": "Atmosphere",
+   "tags": {
+    "name": "Atmosphere",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10917502987",
+   "lat": 40.176056,
+   "lon": 44.511204,
+   "kind": "amenity/cafe",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 08:30-21:00; Su off",
+    "contact:phone": "+374 41 545545"
+   }
+  },
+  {
+   "id": "node/13698728202",
+   "lat": 40.181426,
+   "lon": 44.513414,
+   "kind": "shop/massage",
+   "name": "Aura Wellness",
+   "tags": {
+    "name": "Aura Wellness",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "node/11197730994",
+   "lat": 40.180844,
+   "lon": 44.522076,
+   "kind": "office/company",
+   "name": "Autoroom",
+   "tags": {
+    "name": "Autoroom",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4409166369",
+   "lat": 40.177067,
+   "lon": 44.519178,
+   "kind": "shop/clothes",
+   "name": "AV Brand For Man",
+   "tags": {
+    "name": "AV Brand For Man",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4264844578",
+   "lat": 40.185456,
+   "lon": 44.51789,
+   "kind": "shop/shoes",
+   "name": "AVA SHOES Made in Armenia",
+   "tags": {
+    "name": "AVA SHOES Made in Armenia",
+    "shop": "shoes",
+    "addr:street": "Տերյան փողոց",
+    "addr:housenumber": "52",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/2267982631",
+   "lat": 40.185378,
+   "lon": 44.521983,
+   "kind": "amenity/hospital",
+   "name": "Avagyan Medical Center",
+   "tags": {
+    "name": "Avagyan Medical Center",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "node/10795670721",
+   "lat": 40.180851,
+   "lon": 44.519902,
+   "kind": "shop/computer",
+   "name": "Avard Computers",
+   "tags": {
+    "name": "Avard Computers",
+    "shop": "computer",
+    "phone": "+374 91 222939"
+   }
+  },
+  {
+   "id": "node/10797277682",
+   "lat": 40.182796,
+   "lon": 44.50957,
+   "kind": "shop/clothes",
+   "name": "Ave Maria",
+   "tags": {
+    "name": "Ave Maria",
+    "shop": "clothes",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "node/12914052001",
+   "lat": 40.182658,
+   "lon": 44.520449,
+   "kind": "tourism/hotel",
+   "name": "Avenue 23 Boutique Hotel",
+   "tags": {
+    "name": "Avenue 23 Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Sayat-Nova Avenue",
+    "addr:housenumber": "23"
+   }
+  },
+  {
+   "id": "way/472859563",
+   "lat": 40.182811,
+   "lon": 44.511054,
+   "kind": "tourism/hotel",
+   "name": "Avenue 30",
+   "tags": {
+    "name": "Avenue 30",
+    "tourism": "hotel",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "30/1",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/4994897698",
+   "lat": 40.184198,
+   "lon": 44.510757,
+   "kind": "shop/florist",
+   "name": "Avenue Des Fleurs",
+   "tags": {
+    "name": "Avenue Des Fleurs",
+    "shop": "florist",
+    "addr:street": "Պուշկինի փողոց",
+    "addr:housenumber": "50",
+    "addr:postcode": "0002",
+    "addr:city": "Երևան"
+   }
+  },
+  {
+   "id": "node/11500849365",
+   "lat": 40.177761,
+   "lon": 44.505068,
+   "kind": "office/educational_institution",
+   "name": "Avo's Art School",
+   "tags": {
+    "name": "Avo's Art School",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/9149974915",
+   "lat": 40.187259,
+   "lon": 44.509305,
+   "kind": "amenity/restaurant",
+   "name": "Avocado Queen",
+   "tags": {
+    "name": "Avocado Queen",
+    "amenity": "restaurant",
+    "addr:street": "Սարյանի փողոց",
+    "addr:housenumber": "2/2"
+   }
+  },
+  {
+   "id": "node/14178068921",
+   "lat": 40.183414,
+   "lon": 44.514914,
+   "kind": "shop/clothes",
+   "name": "Avtandil",
+   "tags": {
+    "name": "Avtandil",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4841105723",
+   "lat": 40.186291,
+   "lon": 44.512275,
+   "kind": "shop/clothes",
+   "name": "Avtandil",
+   "tags": {
+    "name": "Avtandil",
+    "shop": "clothes",
+    "phone": "+374 10 53 59 92"
+   }
+  },
+  {
+   "id": "node/4427755263",
+   "lat": 40.181261,
+   "lon": 44.516152,
+   "kind": "shop/watches",
+   "name": "AWI Internationa",
+   "tags": {
+    "name": "AWI Internationa",
+    "shop": "watches",
+    "addr:street": "Աբովյան փողոց",
+    "addr:housenumber": "14/4",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+374 010 54 08 82",
+    "website": "https://awi.am/"
+   }
+  },
+  {
+   "id": "node/11040330557",
+   "lat": 40.183261,
+   "lon": 44.518676,
+   "kind": "shop/optician",
+   "name": "Axis",
+   "tags": {
+    "name": "Axis",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/10995386578",
+   "lat": 40.185096,
+   "lon": 44.504424,
+   "kind": "amenity/bar",
+   "name": "Aygi",
+   "tags": {
+    "name": "Aygi",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11807534849",
+   "lat": 40.172606,
+   "lon": 44.511242,
+   "kind": "shop/shoes",
+   "name": "Azaro",
+   "tags": {
+    "name": "Azaro",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/12867126504",
+   "lat": 40.189241,
+   "lon": 44.520262,
+   "kind": "amenity/restaurant",
+   "name": "Azura Restaurant",
+   "tags": {
+    "name": "Azura Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Գևորգ Քոչարի փողոց",
+    "addr:housenumber": "21/7",
+    "addr:postcode": "0009",
+    "addr:city": "Երևան",
+    "phone": "+37444 000096",
+    "website": "https://mbgroup.am/azura/menu"
+   }
+  },
+  {
+   "id": "node/11769355959",
+   "lat": 40.185055,
+   "lon": 44.513507,
+   "kind": "shop/fashion_accessories",
+   "name": "B. N. Bineoli",
+   "tags": {
+    "name": "B. N. Bineoli",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11248155171",
+   "lat": 40.182247,
+   "lon": 44.514499,
+   "kind": "shop/tea",
+   "name": "Baba tea and much more",
+   "tags": {
+    "name": "Baba tea and much more",
+    "shop": "tea"
+   }
+  },
+  {
+   "id": "node/10948732298",
+   "lat": 40.182926,
+   "lon": 44.507264,
+   "kind": "amenity/restaurant",
+   "name": "Babylon",
+   "tags": {
+    "name": "Babylon",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11197718358",
+   "lat": 40.181912,
+   "lon": 44.521396,
+   "kind": "shop/baby_goods",
+   "name": "babyroom",
+   "tags": {
+    "name": "babyroom",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/13003309761",
+   "lat": 40.184366,
+   "lon": 44.510074,
+   "kind": "shop/clothes",
+   "name": "Background",
+   "tags": {
+    "name": "Background",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9905512074",
+   "lat": 40.187654,
+   "lon": 44.518391,
+   "kind": "shop/bakery",
+   "name": "Bagel Shop",
+   "tags": {
+    "name": "Bagel Shop",
+    "shop": "bakery",
+    "addr:street": "Մոսկովյան փողոց",
+    "addr:housenumber": "27",
+    "addr:city": "Երևան",
+    "phone": "+374-98-703080",
+    "website": "https://www.facebook.com/bagelshopyerevan"
+   }
+  },
+  {
+   "id": "node/14364943976",
+   "lat": 40.180208,
+   "lon": 44.509746,
+   "kind": "amenity/luggage_locker",
+   "name": "BagPoint",
+   "tags": {
+    "name": "BagPoint",
+    "amenity": "luggage_locker",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "contact:phone": "+374 44 80 40 35",
+    "website": "https://bagpoint.am"
+   }
+  },
+  {
+   "id": "node/9885216027",
+   "lat": 40.181732,
+   "lon": 44.517403,
+   "kind": "amenity/pub",
+   "name": "BAK75",
+   "tags": {
+    "name": "BAK75",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/9727499482",
+   "lat": 40.183498,
+   "lon": 44.511286,
+   "kind": "shop/bakery",
+   "name": "Bake",
+   "tags": {
+    "name": "Bake",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "phone": "+374 93 424297"
+   }
+  },
+  {
+   "id": "node/10587264422",
+   "lat": 40.184922,
+   "lon": 44.512124,
+   "kind": "amenity/fast_food",
+   "name": "Bake it",
+   "tags": {
+    "name": "Bake it",
+    "amenity": "fast_food",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "way/1394863933",
+   "lat": 40.177058,
+   "lon": 44.519598,
+   "kind": "shop/bakery",
+   "name": "Bake Yard",
+   "tags": {
+    "name": "Bake Yard",
+    "shop": "bakery",
+    "addr:street": "Հանրապետության փողոց",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-We 11:00-19:00; Th-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/3575334177",
+   "lat": 40.186493,
+   "lon": 44.525402,
+   "kind": "amenity/restaurant",
+   "name": "Bakhus",
+   "tags": {
+    "name": "Bakhus",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4217413596",
+   "lat": 40.18273,
+   "lon": 44.517323,
+   "kind": "shop/shoes",
+   "name": "Baldi",
+   "tags": {
+    "name": "Baldi",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/6357033513",
+   "lat": 40.180447,
+   "lon": 44.507497,
+   "kind": "shop/shoes",
+   "name": "Baldi",
+   "tags": {
+    "name": "Baldi",
+    "shop": "shoes",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "18",
+    "opening_hours": "10:00-22:00"
+   }
+  },
+  {
+   "id": "node/10688595788",
+   "lat": 40.183787,
+   "lon": 44.514672,
+   "kind": "shop/clothes",
+   "name": "Baldinini",
+   "tags": {
+    "name": "Baldinini",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/10248318834",
+   "lat": 40.180158,
+   "lon": 44.509158,
+   "kind": "shop/clothes",
+   "name": "Balli",
+   "tags": {
+    "name": "Balli",
+    "shop": "clothes",
+    "addr:street": "Պապ Թագավորի փողոց",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/13161536509",
+   "lat": 40.182775,
+   "lon": 44.516199,
+   "kind": "amenity/cafe",
+   "name": "Banav Heart",
+   "tags": {
+    "name": "Banav Heart",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/659128669",
+   "lat": 40.174994,
+   "lon": 44.521816,
+   "kind": "amenity/bar",
+   "name": "Banderego",
+   "tags": {
+    "name": "Banderego",
+    "amenity": "bar",
+    "addr:street": "Ալեք Մանուկյանի փողոց",
+    "addr:housenumber": "12/6",
+    "addr:postcode": "0070",
+    "addr:city": "Երևան",
+    "opening_hours": "Tu-Su 18:00-02:00",
+    "website": "https://www.instagram.com/banderego/"
+   }
+  },
+  {
+   "id": "node/7035781818",
+   "lat": 40.178556,
+   "lon": 44.504313,
+   "kind": "shop/clothes",
+   "name": "Bantik",
+   "tags": {
+    "name": "Bantik",
+    "shop": "clothes",
+    "addr:street": "Մեսրոպ Մաշտոցի պողոտա",
+    "addr:housenumber": "5/2",
+    "addr:postcode": "0015",
+    "addr:city": "Երևան",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+374 41 44 15 15"
+   }
+  }
+ ]
+}

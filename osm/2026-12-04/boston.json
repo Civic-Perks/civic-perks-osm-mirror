@@ -1,0 +1,4293 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "boston",
+ "point": {
+  "lat": 42.36028,
+  "lon": -71.05778
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.878Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/366607769",
+   "lat": 42.356545,
+   "lon": -71.055817,
+   "kind": "amenity/fountain",
+   "name": "\"Immanent Circumstance\" Sculpture Fountain",
+   "tags": {
+    "name": "\"Immanent Circumstance\" Sculpture Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/5588825137",
+   "lat": 42.357005,
+   "lon": -71.056099,
+   "kind": "tourism/artwork",
+   "name": "\"The Creature Pond\" Sculpture",
+   "tags": {
+    "name": "\"The Creature Pond\" Sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12969808088",
+   "lat": 42.351328,
+   "lon": -71.061107,
+   "kind": "amenity/restaurant",
+   "name": "163 Vietnamese Sandwich",
+   "tags": {
+    "name": "163 Vietnamese Sandwich",
+    "amenity": "restaurant",
+    "addr:street": "Harrison Avenue",
+    "addr:housenumber": "66",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Tu 07:30-14:00; We-Th 07:30-16:00; Fr-Su 07:30-18:00"
+   }
+  },
+  {
+   "id": "node/3038435739",
+   "lat": 42.358402,
+   "lon": -71.06265,
+   "kind": "amenity/restaurant",
+   "name": "21st Amendment",
+   "tags": {
+    "name": "21st Amendment",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7623522420",
+   "lat": 42.355652,
+   "lon": -71.053996,
+   "kind": "amenity/parking_entrance",
+   "name": "225 Franklin St Parking Garage",
+   "tags": {
+    "name": "225 Franklin St Parking Garage",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/13665638460",
+   "lat": 42.358233,
+   "lon": -71.070335,
+   "kind": "shop/clothes",
+   "name": "25 Willow Boutique",
+   "tags": {
+    "name": "25 Willow Boutique",
+    "shop": "clothes",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "73",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Su-Fr 11:00-17:00; Sa 11:00-18:00",
+    "website": "https://25willow.com/"
+   }
+  },
+  {
+   "id": "node/7609470997",
+   "lat": 42.356651,
+   "lon": -71.057962,
+   "kind": "amenity/post_office",
+   "name": "31 Milk Street Lobby Post Office",
+   "tags": {
+    "name": "31 Milk Street Lobby Post Office",
+    "amenity": "post_office",
+    "addr:street": "Milk Street",
+    "addr:housenumber": "31",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:30-18:00"
+   }
+  },
+  {
+   "id": "node/3214091551",
+   "lat": 42.356229,
+   "lon": -71.061974,
+   "kind": "amenity/cafe",
+   "name": "360 Cafe",
+   "tags": {
+    "name": "360 Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10963944863",
+   "lat": 42.351353,
+   "lon": -71.064663,
+   "kind": "amenity/bar",
+   "name": "4th Wall",
+   "tags": {
+    "name": "4th Wall",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/13226697701",
+   "lat": 42.351433,
+   "lon": -71.060396,
+   "kind": "amenity/restaurant",
+   "name": "5 Spices House 五味七品棲",
+   "tags": {
+    "name": "5 Spices House 五味七品棲",
+    "amenity": "restaurant",
+    "addr:street": "Beach Street",
+    "addr:housenumber": "58"
+   }
+  },
+  {
+   "id": "node/7630089146",
+   "lat": 42.359506,
+   "lon": -71.056046,
+   "kind": "amenity/parking",
+   "name": "60 State Street Parking Garage",
+   "tags": {
+    "name": "60 State Street Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11176906609",
+   "lat": 42.359386,
+   "lon": -71.06004,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Center Plaza",
+    "addr:housenumber": "3",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1 617-263-6878",
+    "website": "https://www.7-eleven.com/locations/ma/boston/3-center-plaza-35659"
+   }
+  },
+  {
+   "id": "node/11276357332",
+   "lat": 42.364879,
+   "lon": -71.053525,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "342",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 07:00-21:30",
+    "phone": "+1 617-248-9718",
+    "website": "https://www.7-eleven.com/locations/ma/boston/342-hanover-st-34418"
+   }
+  },
+  {
+   "id": "node/2708165935",
+   "lat": 42.364784,
+   "lon": -71.062082,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "91-99",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1 617-227-8315",
+    "website": "https://www.7-eleven.com/locations/ma/boston/91-99-causeway-street-32476"
+   }
+  },
+  {
+   "id": "node/2708165993",
+   "lat": 42.361027,
+   "lon": -71.063608,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "122-128",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "06:00-24:00",
+    "phone": "+1 617-570-9127",
+    "website": "https://www.7-eleven.com/locations/ma/boston/122-128-cambridge-st-37371"
+   }
+  },
+  {
+   "id": "node/4074813990",
+   "lat": 42.354613,
+   "lon": -71.059072,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "Summer Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "02110-2124",
+    "addr:city": "Boston",
+    "phone": "+1 617-542-7570",
+    "website": "https://www.7-eleven.com/locations/ma/boston/50-summer-st-nwc-33058",
+    "contact:website": "https://www.7-eleven.com/locations/ma/boston/50-summer-st-33058"
+   }
+  },
+  {
+   "id": "node/9438175168",
+   "lat": 42.35926,
+   "lon": -71.053037,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "addr:street": "State Street",
+    "addr:housenumber": "177",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1 617-720-6036",
+    "website": "https://www.7-eleven.com/locations/ma/boston/177-state-st-37423"
+   }
+  },
+  {
+   "id": "node/7770262705",
+   "lat": 42.356936,
+   "lon": -71.07098,
+   "kind": "amenity/restaurant",
+   "name": "75 Chestnut",
+   "tags": {
+    "name": "75 Chestnut",
+    "amenity": "restaurant",
+    "addr:street": "Chestnut Street",
+    "addr:housenumber": "75",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-227-2175",
+    "website": "https://75chestnut.com/"
+   }
+  },
+  {
+   "id": "node/7623947956",
+   "lat": 42.358817,
+   "lon": -71.055108,
+   "kind": "amenity/parking",
+   "name": "75 State Street Parking Garage",
+   "tags": {
+    "name": "75 State Street Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6641646867",
+   "lat": 42.364193,
+   "lon": -71.055648,
+   "kind": "shop/laundry",
+   "name": "A New Spin Laundry",
+   "tags": {
+    "name": "A New Spin Laundry",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/7828185888",
+   "lat": 42.358178,
+   "lon": -71.07068,
+   "kind": "amenity/cafe",
+   "name": "A Sanctuary Cafe",
+   "tags": {
+    "name": "A Sanctuary Cafe",
+    "amenity": "cafe",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "80",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "We-Fr 09:00-18:00; Sa-Su 09:00-17:00",
+    "phone": "+1-617-604-1580",
+    "website": "https://asanctuarycafe.com/"
+   }
+  },
+  {
+   "id": "node/7819297972",
+   "lat": 42.365948,
+   "lon": -71.059847,
+   "kind": "amenity/restaurant",
+   "name": "A&B Kitchen • Bar",
+   "tags": {
+    "name": "A&B Kitchen • Bar",
+    "amenity": "restaurant",
+    "addr:street": "Beverly Street",
+    "addr:housenumber": "115",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 11:30-23:00; Fr,Sa 11:30-12:00; Su 10:30-22:00",
+    "phone": "+1-857-449-2251",
+    "website": "https://www.anbburgers.com/boston/"
+   }
+  },
+  {
+   "id": "node/12222749457",
+   "lat": 42.364387,
+   "lon": -71.061602,
+   "kind": "office/corporate",
+   "name": "A1 Auto Transport Boston",
+   "tags": {
+    "name": "A1 Auto Transport Boston",
+    "office": "corporate",
+    "addr:street": "Portland Street",
+    "addr:housenumber": "175",
+    "addr:city": "Boston",
+    "phone": "+1 617 286 5909",
+    "website": "https://www.a1autotransport.com/boston/"
+   }
+  },
+  {
+   "id": "node/10766286217",
+   "lat": 42.356019,
+   "lon": -71.056203,
+   "kind": "office/insurance",
+   "name": "AAA Insurance",
+   "tags": {
+    "name": "AAA Insurance",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/9979945946",
+   "lat": 42.356215,
+   "lon": -71.054389,
+   "kind": "tourism/artwork",
+   "name": "Ab Initio",
+   "tags": {
+    "name": "Ab Initio",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7620743972",
+   "lat": 42.3529,
+   "lon": -71.064227,
+   "kind": "office/yes",
+   "name": "ABCD, Inc.",
+   "tags": {
+    "name": "ABCD, Inc.",
+    "office": "yes",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "178",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "website": "https://bostonabcd.org/"
+   }
+  },
+  {
+   "id": "node/3638533372",
+   "lat": 42.359731,
+   "lon": -71.056001,
+   "kind": "shop/clothes",
+   "name": "Abercrombie & Fitch",
+   "tags": {
+    "name": "Abercrombie & Fitch",
+    "shop": "clothes",
+    "addr:street": "Faneuil Hall Marketplace",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Sa 11:00-20:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "way/122410655",
+   "lat": 42.364492,
+   "lon": -71.050188,
+   "kind": "amenity/parking",
+   "name": "ABM Sargent's Wharf Parking",
+   "tags": {
+    "name": "ABM Sargent's Wharf Parking",
+    "amenity": "parking",
+    "addr:street": "Commercial Street",
+    "addr:housenumber": "269",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-617- 482-2487",
+    "website": "https://www.parkwithabm.com/sargents-wharf-parking-lot"
+   }
+  },
+  {
+   "id": "node/11869379384",
+   "lat": 42.355079,
+   "lon": -71.055369,
+   "kind": "amenity/restaurant",
+   "name": "Aceituna Grill",
+   "tags": {
+    "name": "Aceituna Grill",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7617297179",
+   "lat": 42.357532,
+   "lon": -71.069243,
+   "kind": "tourism/attraction",
+   "name": "Acorn Street",
+   "tags": {
+    "name": "Acorn Street",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/13996467901",
+   "lat": 42.358504,
+   "lon": -71.056175,
+   "kind": "office/yes",
+   "name": "Acquia",
+   "tags": {
+    "name": "Acquia",
+    "office": "yes",
+    "addr:street": "State Street",
+    "addr:housenumber": "53"
+   }
+  },
+  {
+   "id": "node/11278250415",
+   "lat": 42.361825,
+   "lon": -71.056849,
+   "kind": "shop/convenience",
+   "name": "Adam's Convenience",
+   "tags": {
+    "name": "Adam's Convenience",
+    "shop": "convenience",
+    "opening_hours": "Mo-Fr 08:30-24:00, Sa 08:30-02:00, Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/14237746419",
+   "lat": 42.355999,
+   "lon": -71.054019,
+   "kind": "healthcare/rehabilitation",
+   "name": "Addiction Rehab Boston",
+   "tags": {
+    "name": "Addiction Rehab Boston",
+    "healthcare": "rehabilitation",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "225",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "phone": "+1-617-749-9236",
+    "website": "http://addictionrehabboston.com/"
+   }
+  },
+  {
+   "id": "node/13686837285",
+   "lat": 42.35872,
+   "lon": -71.070468,
+   "kind": "shop/hairdresser",
+   "name": "Adela's Hair Studio",
+   "tags": {
+    "name": "Adela's Hair Studio",
+    "shop": "hairdresser",
+    "addr:street": "Pinckney Street",
+    "addr:housenumber": "92",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-617-723-2245"
+   }
+  },
+  {
+   "id": "node/257580598",
+   "lat": 42.358215,
+   "lon": -71.071954,
+   "kind": "amenity/school",
+   "name": "Advent School",
+   "tags": {
+    "name": "Advent School",
+    "amenity": "school",
+    "addr:street": "Brimmer Street",
+    "addr:housenumber": "17",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1 617 742 0520"
+   }
+  },
+  {
+   "id": "way/1112835156",
+   "lat": 42.361106,
+   "lon": -71.058241,
+   "kind": "leisure/playground",
+   "name": "Adventure Play Slope",
+   "tags": {
+    "name": "Adventure Play Slope",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/4111761330",
+   "lat": 42.364235,
+   "lon": -71.055462,
+   "kind": "amenity/restaurant",
+   "name": "Al Dente",
+   "tags": {
+    "name": "Al Dente",
+    "amenity": "restaurant",
+    "addr:street": "Salem Street",
+    "addr:housenumber": "109",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "Su-Th 11:30-22:00; Fr-Sa 11:30-23:00",
+    "phone": "+1-617-523-0990",
+    "website": "https://www.aldenteboston.com"
+   }
+  },
+  {
+   "id": "node/14057215501",
+   "lat": 42.357715,
+   "lon": -71.059227,
+   "kind": "amenity/restaurant",
+   "name": "Al's Cafe",
+   "tags": {
+    "name": "Al's Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2129815877",
+   "lat": 42.352008,
+   "lon": -71.057312,
+   "kind": "amenity/fast_food",
+   "name": "Al's South Street Cafe",
+   "tags": {
+    "name": "Al's South Street Cafe",
+    "amenity": "fast_food",
+    "addr:street": "Essex Street",
+    "addr:housenumber": "179",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 10:30-15:00",
+    "phone": "+1 617 330 1002",
+    "website": "https://www.alscafes.com/"
+   }
+  },
+  {
+   "id": "node/13167833438",
+   "lat": 42.359299,
+   "lon": -71.054872,
+   "kind": "amenity/restaurant",
+   "name": "Al's State Street Cafe",
+   "tags": {
+    "name": "Al's State Street Cafe",
+    "amenity": "restaurant",
+    "addr:street": "State Street",
+    "addr:housenumber": "114",
+    "phone": "+1-617-720-5555",
+    "website": "https://alscafes.com"
+   }
+  },
+  {
+   "id": "node/4776886560",
+   "lat": 42.358239,
+   "lon": -71.051024,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental",
+    "addr:street": "Milk Street",
+    "addr:housenumber": "299",
+    "addr:postcode": "02110",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su 09:00-12:00",
+    "phone": "+18888266893"
+   }
+  },
+  {
+   "id": "node/14234447692",
+   "lat": 42.353602,
+   "lon": -71.057348,
+   "kind": "healthcare/rehabilitation",
+   "name": "Alcohol Rehab Boston",
+   "tags": {
+    "name": "Alcohol Rehab Boston",
+    "healthcare": "rehabilitation",
+    "addr:street": "Summer Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "phone": "+1-617-843-3753",
+    "website": "http://alcoholrehabboston.com"
+   }
+  },
+  {
+   "id": "node/7819297973",
+   "lat": 42.367098,
+   "lon": -71.059903,
+   "kind": "amenity/restaurant",
+   "name": "Alcove",
+   "tags": {
+    "name": "Alcove",
+    "amenity": "restaurant",
+    "addr:street": "Lovejoy Wharf",
+    "addr:housenumber": "50",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-617-248-0050",
+    "website": "https://alcoveboston.com/"
+   }
+  },
+  {
+   "id": "node/10963939394",
+   "lat": 42.354467,
+   "lon": -71.055676,
+   "kind": "amenity/pub",
+   "name": "Alewives Taproom",
+   "tags": {
+    "name": "Alewives Taproom",
+    "amenity": "pub",
+    "addr:street": "High Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "Mo 15:00-21:00; Tu,We 11:00-21:00; Th-Sa 11:00-23:00; Su off",
+    "website": "https://www.alewivesboston.com/"
+   }
+  },
+  {
+   "id": "node/367781325",
+   "lat": 42.355587,
+   "lon": -71.055111,
+   "kind": "tourism/museum",
+   "name": "Alexander Graham Bell Room Museum",
+   "tags": {
+    "name": "Alexander Graham Bell Room Museum",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/6570108437",
+   "lat": 42.366341,
+   "lon": -71.052501,
+   "kind": "tourism/attraction",
+   "name": "All Saints Way",
+   "tags": {
+    "name": "All Saints Way",
+    "tourism": "attraction",
+    "addr:street": "Battery Street",
+    "addr:postcode": "02109",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/6638671936",
+   "lat": 42.360863,
+   "lon": -71.0568,
+   "kind": "amenity/restaurant",
+   "name": "Alma Cantina",
+   "tags": {
+    "name": "Alma Cantina",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-02:00"
+   }
+  },
+  {
+   "id": "node/4840220311",
+   "lat": 42.363851,
+   "lon": -71.059591,
+   "kind": "shop/print_shop",
+   "name": "AlphaGraphics",
+   "tags": {
+    "name": "AlphaGraphics",
+    "shop": "print_shop",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "74",
+    "website": "https://www.alphagraphics.com/centers/boston-massachusetts-us541.html"
+   }
+  },
+  {
+   "id": "node/11887180099",
+   "lat": 42.350585,
+   "lon": -71.060686,
+   "kind": "craft/cleaning",
+   "name": "Amazing Maids",
+   "tags": {
+    "name": "Amazing Maids",
+    "craft": "cleaning",
+    "addr:street": "SW Sunshine Ct Ste 100",
+    "addr:housenumber": "9640",
+    "addr:postcode": "97005",
+    "addr:city": "Beaverton",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1 503-925-8103",
+    "website": "https://amazingmaids.com/"
+   }
+  },
+  {
+   "id": "node/12670798760",
+   "lat": 42.365383,
+   "lon": -71.061902,
+   "kind": "amenity/cinema",
+   "name": "AMC Causeway 13",
+   "tags": {
+    "name": "AMC Causeway 13",
+    "amenity": "cinema",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "60"
+   }
+  },
+  {
+   "id": "node/1325838639",
+   "lat": 42.353227,
+   "lon": -71.064088,
+   "kind": "amenity/cinema",
+   "name": "AMC Loews Theatres - Boston Common 19",
+   "tags": {
+    "name": "AMC Loews Theatres - Boston Common 19",
+    "amenity": "cinema",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "175",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "website": "https://www.amctheatres.com/movie-theatres/boston/amc-boston-common-19"
+   }
+  },
+  {
+   "id": "node/2708166026",
+   "lat": 42.361007,
+   "lon": -71.06504,
+   "kind": "shop/dry_cleaning",
+   "name": "American Dry Cleaners",
+   "tags": {
+    "name": "American Dry Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "172",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/7535370983",
+   "lat": 42.356881,
+   "lon": -71.067041,
+   "kind": "office/association",
+   "name": "American Meteorological Society",
+   "tags": {
+    "name": "American Meteorological Society",
+    "office": "association",
+    "addr:street": "Beacon Street",
+    "addr:housenumber": "45",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-227-2425",
+    "website": "https://www.ametsoc.org/"
+   }
+  },
+  {
+   "id": "way/1219107271",
+   "lat": 42.351987,
+   "lon": -71.054641,
+   "kind": "amenity/lounge",
+   "name": "Amtrak Metropolitan Lounge",
+   "tags": {
+    "name": "Amtrak Metropolitan Lounge",
+    "amenity": "lounge"
+   }
+  },
+  {
+   "id": "node/367781413",
+   "lat": 42.360113,
+   "lon": -71.056119,
+   "kind": "tourism/museum",
+   "name": "Ancient and Honorable Artillery Company Museum",
+   "tags": {
+    "name": "Ancient and Honorable Artillery Company Museum",
+    "tourism": "museum",
+    "addr:street": "Faneuil Hall Square",
+    "addr:housenumber": "1",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+1-617-227-1638",
+    "website": "http://www.ahac.us.com/"
+   }
+  },
+  {
+   "id": "way/814773786",
+   "lat": 42.368416,
+   "lon": -71.054608,
+   "kind": "leisure/pitch",
+   "name": "Andrew P. Puopolo Junior Athletic Field",
+   "tags": {
+    "name": "Andrew P. Puopolo Junior Athletic Field",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "way/29818623",
+   "lat": 42.357089,
+   "lon": -71.056074,
+   "kind": "leisure/park",
+   "name": "Angell Memorial Square",
+   "tags": {
+    "name": "Angell Memorial Square",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2700809502",
+   "lat": 42.360994,
+   "lon": -71.067156,
+   "kind": "amenity/fast_food",
+   "name": "Anna's Taqueria",
+   "tags": {
+    "name": "Anna's Taqueria",
+    "amenity": "fast_food",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "242",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "website": "http://www.annastaqueria.com"
+   }
+  },
+  {
+   "id": "node/358276764",
+   "lat": 42.357837,
+   "lon": -71.06435,
+   "kind": "tourism/artwork",
+   "name": "Anne Hutchinson",
+   "tags": {
+    "name": "Anne Hutchinson",
+    "tourism": "artwork",
+    "website": "https://siris-artinventories.si.edu/ipac20/ipac.jsp?&profile=ariall&source=~!siartinventories&uri=full=3100001~!16630~!0#focus"
+   }
+  },
+  {
+   "id": "node/3638533373",
+   "lat": 42.359696,
+   "lon": -71.055588,
+   "kind": "amenity/restaurant",
+   "name": "Anthem",
+   "tags": {
+    "name": "Anthem",
+    "amenity": "restaurant",
+    "website": "http://www.anthem-boston.com/"
+   }
+  },
+  {
+   "id": "node/11013978931",
+   "lat": 42.356338,
+   "lon": -71.057162,
+   "kind": "shop/clothes",
+   "name": "Antoine Rubini",
+   "tags": {
+    "name": "Antoine Rubini",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4650300194",
+   "lat": 42.357286,
+   "lon": -71.069824,
+   "kind": "shop/dry_cleaning",
+   "name": "Anton's Cleaners",
+   "tags": {
+    "name": "Anton's Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "37",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 09:00-16:00",
+    "phone": "+1-617-227-5140",
+    "website": "https://www.antons.com/locations/boston-charles-st/"
+   }
+  },
+  {
+   "id": "node/1735987380",
+   "lat": 42.360991,
+   "lon": -71.068206,
+   "kind": "amenity/restaurant",
+   "name": "Antonio's Cucina Italiana",
+   "tags": {
+    "name": "Antonio's Cucina Italiana",
+    "amenity": "restaurant",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "288",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-22:30; Su off"
+   }
+  },
+  {
+   "id": "node/12857267502",
+   "lat": 42.359359,
+   "lon": -71.054058,
+   "kind": "shop/cannabis",
+   "name": "Apex Noire Cannabis Dispensary",
+   "tags": {
+    "name": "Apex Noire Cannabis Dispensary",
+    "shop": "cannabis",
+    "addr:street": "State Street",
+    "addr:housenumber": "150",
+    "website": "https://apexnoire.com/"
+   }
+  },
+  {
+   "id": "node/2433714920",
+   "lat": 42.358377,
+   "lon": -71.054433,
+   "kind": "office/company",
+   "name": "Applied Geographics, Inc.",
+   "tags": {
+    "name": "Applied Geographics, Inc.",
+    "office": "company",
+    "addr:street": "Broad Street",
+    "addr:housenumber": "33",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "website": "https://www.appgeo.com/"
+   }
+  },
+  {
+   "id": "node/5615401126",
+   "lat": 42.363255,
+   "lon": -71.054099,
+   "kind": "amenity/restaurant",
+   "name": "Aquapazza",
+   "tags": {
+    "name": "Aquapazza",
+    "amenity": "restaurant",
+    "addr:street": "Richmond Street",
+    "addr:housenumber": "135",
+    "addr:postcode": "02109",
+    "opening_hours": "Tu-Th 16:00-22:30; Fr-Sa 16:00-23:00; Su 16:00-21:00",
+    "phone": "+1 857 350 3105",
+    "website": "https://aquapazza-boston.com/"
+   }
+  },
+  {
+   "id": "node/4603324902",
+   "lat": 42.356348,
+   "lon": -71.059906,
+   "kind": "shop/jewelry",
+   "name": "Ara Jewelers Inc",
+   "tags": {
+    "name": "Ara Jewelers Inc",
+    "shop": "jewelry",
+    "addr:street": "Bromfield Street",
+    "addr:housenumber": "387",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-451-2289",
+    "website": "https://arajewelers.com/"
+   }
+  },
+  {
+   "id": "node/10760081828",
+   "lat": 42.355139,
+   "lon": -71.059387,
+   "kind": "amenity/fast_food",
+   "name": "Archie's New York Deli",
+   "tags": {
+    "name": "Archie's New York Deli",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7644699629",
+   "lat": 42.365855,
+   "lon": -71.061369,
+   "kind": "amenity/cinema",
+   "name": "ArcLight Cinema",
+   "tags": {
+    "name": "ArcLight Cinema",
+    "amenity": "cinema",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "60",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-323-615-2550",
+    "website": "https://www.arclightboston.com/"
+   }
+  },
+  {
+   "id": "node/13686945580",
+   "lat": 42.358257,
+   "lon": -71.070706,
+   "kind": "shop/shoe_repair",
+   "name": "Ares Shoe Repair",
+   "tags": {
+    "name": "Ares Shoe Repair",
+    "shop": "shoe_repair",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "84",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Tu-Fr 08:00-17:30; Sa 09:00-15:00",
+    "phone": "+1-617-720-1583"
+   }
+  },
+  {
+   "id": "node/7243054677",
+   "lat": 42.360839,
+   "lon": -71.053354,
+   "kind": "amenity/fountain",
+   "name": "Armenian Genocide Sculture",
+   "tags": {
+    "name": "Armenian Genocide Sculture",
+    "amenity": "fountain",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/776291660",
+   "lat": 42.360927,
+   "lon": -71.053239,
+   "kind": "leisure/park",
+   "name": "Armenian Heritage Park",
+   "tags": {
+    "name": "Armenian Heritage Park",
+    "leisure": "park",
+    "phone": "+1-617-803-8785",
+    "website": "https://www.armenianheritagepark.org/"
+   }
+  },
+  {
+   "id": "node/6448552986",
+   "lat": 42.353165,
+   "lon": -71.063475,
+   "kind": "amenity/restaurant",
+   "name": "Artisan bistro",
+   "tags": {
+    "name": "Artisan bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6505292785",
+   "lat": 42.364132,
+   "lon": -71.053705,
+   "kind": "amenity/restaurant",
+   "name": "Artu'",
+   "tags": {
+    "name": "Artu'",
+    "amenity": "restaurant",
+    "website": "https://artuboston.com/"
+   }
+  },
+  {
+   "id": "way/29831098",
+   "lat": 42.359028,
+   "lon": -71.063256,
+   "kind": "leisure/park",
+   "name": "Ashburton Park",
+   "tags": {
+    "name": "Ashburton Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/12944975674",
+   "lat": 42.351913,
+   "lon": -71.061067,
+   "kind": "amenity/restaurant",
+   "name": "Asian Garden",
+   "tags": {
+    "name": "Asian Garden",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7633047028",
+   "lat": 42.364598,
+   "lon": -71.054308,
+   "kind": "amenity/restaurant",
+   "name": "Assaggio",
+   "tags": {
+    "name": "Assaggio",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5788909955",
+   "lat": 42.361353,
+   "lon": -71.066132,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/10766305921",
+   "lat": 42.35522,
+   "lon": -71.05789,
+   "kind": "healthcare/physiotherapist",
+   "name": "ATI Physical Therapy",
+   "tags": {
+    "name": "ATI Physical Therapy",
+    "healthcare": "physiotherapist"
+   }
+  },
+  {
+   "id": "node/4421257480",
+   "lat": 42.351473,
+   "lon": -71.049823,
+   "kind": "amenity/fast_food",
+   "name": "Au Bon Pain",
+   "tags": {
+    "name": "Au Bon Pain",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10893638001",
+   "lat": 42.351703,
+   "lon": -71.054968,
+   "kind": "amenity/fast_food",
+   "name": "Auntie Anne's",
+   "tags": {
+    "name": "Auntie Anne's",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/1155891177",
+   "lat": 42.351995,
+   "lon": -71.058926,
+   "kind": "leisure/park",
+   "name": "Auntie Kay & Uncle Frank Chin Park",
+   "tags": {
+    "name": "Auntie Kay & Uncle Frank Chin Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/10760088140",
+   "lat": 42.355798,
+   "lon": -71.058487,
+   "kind": "amenity/restaurant",
+   "name": "Avana Sushi",
+   "tags": {
+    "name": "Avana Sushi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3665257625",
+   "lat": 42.351541,
+   "lon": -71.060963,
+   "kind": "amenity/restaurant",
+   "name": "Avana Sushi",
+   "tags": {
+    "name": "Avana Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Beach Street",
+    "addr:housenumber": "42",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+16178187782",
+    "website": "https://www.avanasushi.com/"
+   }
+  },
+  {
+   "id": "node/7845089602",
+   "lat": 42.358946,
+   "lon": -71.060088,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "Center Plaza",
+    "addr:housenumber": "1",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa-Su 07:00-17:00",
+    "phone": "+1-617-534-1420",
+    "website": "https://www.avis.com/en/locations/us/ma/boston/bo2"
+   }
+  },
+  {
+   "id": "node/7753597846",
+   "lat": 42.353279,
+   "lon": -71.048073,
+   "kind": "shop/bag",
+   "name": "Away",
+   "tags": {
+    "name": "Away",
+    "shop": "bag",
+    "addr:street": "Seaport Boulevard",
+    "addr:housenumber": "50",
+    "addr:postcode": "02210",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-18:00",
+    "phone": "+1-617-535-3366",
+    "website": "https://www.awaytravel.com/stores/boston"
+   }
+  },
+  {
+   "id": "node/10766341830",
+   "lat": 42.3539,
+   "lon": -71.058047,
+   "kind": "amenity/fast_food",
+   "name": "B.GOOD",
+   "tags": {
+    "name": "B.GOOD",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13477863064",
+   "lat": 42.354911,
+   "lon": -71.056562,
+   "kind": "leisure/fitness_centre",
+   "name": "B/SPOKE",
+   "tags": {
+    "name": "B/SPOKE",
+    "leisure": "fitness_centre",
+    "addr:street": "Federal Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "Mo 06:45-09:30,16:15-20:00; Tu,Th 05:45-09:00,12:00-13:30,16:15-19:00; We 05:45-08:00,12:00-13:30,16:15-19:00; Fr 06:45-",
+    "phone": "+1-617-951-9900",
+    "website": "https://bspokestudios.com/studios/downtown-boston/"
+   }
+  },
+  {
+   "id": "node/10963939385",
+   "lat": 42.354459,
+   "lon": -71.056162,
+   "kind": "amenity/college",
+   "name": "Babson College - Boston",
+   "tags": {
+    "name": "Babson College - Boston",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/5519369590",
+   "lat": 42.354348,
+   "lon": -71.061823,
+   "kind": "amenity/restaurant",
+   "name": "Back Deck",
+   "tags": {
+    "name": "Back Deck",
+    "amenity": "restaurant",
+    "addr:street": "West Street",
+    "addr:housenumber": "2",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 11:30-16:00 \"lunch\"; Sa 11:30-15:00 \"brunch\"; Su 11:00-15:00 \"brunch\"; Su-Mo 16:00-21:00 \"dinner\"; Tu-We 16:00-22:"
+   }
+  },
+  {
+   "id": "node/4408379864",
+   "lat": 42.354142,
+   "lon": -71.069159,
+   "kind": "amenity/fountain",
+   "name": "Bagheera Fountain",
+   "tags": {
+    "name": "Bagheera Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/11869379385",
+   "lat": 42.355041,
+   "lon": -71.055477,
+   "kind": "amenity/restaurant",
+   "name": "Bailey & Sage",
+   "tags": {
+    "name": "Bailey & Sage",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14092034068",
+   "lat": 42.358872,
+   "lon": -71.055993,
+   "kind": "amenity/restaurant",
+   "name": "Bailey & Sage",
+   "tags": {
+    "name": "Bailey & Sage",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11177390572",
+   "lat": 42.354525,
+   "lon": -71.06345,
+   "kind": "shop/bakery",
+   "name": "Bakey",
+   "tags": {
+    "name": "Bakey",
+    "shop": "bakery",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "151",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "phone": "+1-617-670-0114",
+    "website": "https://www.bakeybabka.com/"
+   }
+  },
+  {
+   "id": "node/6074876793",
+   "lat": 42.351173,
+   "lon": -71.062813,
+   "kind": "amenity/restaurant",
+   "name": "Bánh Mì Huong Que",
+   "tags": {
+    "name": "Bánh Mì Huong Que",
+    "amenity": "restaurant",
+    "addr:street": "Washington Street",
+    "addr:housenumber": "696",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "contact:phone": "+1 415-738-9515",
+    "contact:website": "https://order.snackpass.co/Banh-Mi-Huong-Que-(Boston-Washington-St)-644955ff28dec085aa6971a4"
+   }
+  },
+  {
+   "id": "node/10963819705",
+   "lat": 42.357609,
+   "lon": -71.059594,
+   "kind": "amenity/restaurant",
+   "name": "Banh Mi Ok",
+   "tags": {
+    "name": "Banh Mi Ok",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10766305326",
+   "lat": 42.355242,
+   "lon": -71.058439,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-14413.html"
+   }
+  },
+  {
+   "id": "node/13145150712",
+   "lat": 42.353306,
+   "lon": -71.056573,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1326658659",
+   "lat": 42.355341,
+   "lon": -71.056244,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-14271.html"
+   }
+  },
+  {
+   "id": "node/2708165945",
+   "lat": 42.364649,
+   "lon": -71.062318,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/ma/boston/atm-boston-104316.html"
+   }
+  },
+  {
+   "id": "node/2708166041",
+   "lat": 42.361407,
+   "lon": -71.065398,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "161",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 09:00-16:30; Sa 09:00-12:00; Su off",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-14289.html"
+   }
+  },
+  {
+   "id": "node/3997720741",
+   "lat": 42.355378,
+   "lon": -71.062926,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "addr:street": "Winter Street",
+    "addr:housenumber": "58",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/4074813868",
+   "lat": 42.35408,
+   "lon": -71.058813,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4074813881",
+   "lat": 42.352148,
+   "lon": -71.056078,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/ma/boston/atm-boston-105310.html"
+   }
+  },
+  {
+   "id": "node/5940881012",
+   "lat": 42.35573,
+   "lon": -71.060958,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/6977559485",
+   "lat": 42.359127,
+   "lon": -71.059516,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-14339.html"
+   }
+  },
+  {
+   "id": "node/7613081521",
+   "lat": 42.357084,
+   "lon": -71.05882,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/7620743968",
+   "lat": 42.352192,
+   "lon": -71.062475,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-16802.html"
+   }
+  },
+  {
+   "id": "node/9054778668",
+   "lat": 42.363577,
+   "lon": -71.054896,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "260",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "website": "https://locators.bankofamerica.com/ma/boston/financial-centers-boston-14288.html"
+   }
+  },
+  {
+   "id": "node/7596584795",
+   "lat": 42.365576,
+   "lon": -71.061588,
+   "kind": "amenity/restaurant",
+   "name": "Banners Kitchen & Tap",
+   "tags": {
+    "name": "Banners Kitchen & Tap",
+    "amenity": "restaurant",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "82",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-617-263-8200",
+    "website": "https://www.patinagroup.com/banners/"
+   }
+  },
+  {
+   "id": "node/12792023149",
+   "lat": 42.350808,
+   "lon": -71.061302,
+   "kind": "amenity/restaurant",
+   "name": "Bao Bao Bakery",
+   "tags": {
+    "name": "Bao Bao Bakery",
+    "amenity": "restaurant",
+    "addr:street": "Harrison Avenue",
+    "addr:housenumber": "84",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-We 08:00-21:00; Th-Su 08:00-22:00",
+    "phone": "+1-617-988-8191",
+    "website": "https://baobaobakery.com"
+   }
+  },
+  {
+   "id": "node/10963944865",
+   "lat": 42.350902,
+   "lon": -71.064756,
+   "kind": "amenity/bar",
+   "name": "Bar Moxy",
+   "tags": {
+    "name": "Bar Moxy",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2778694306",
+   "lat": 42.357158,
+   "lon": -71.060781,
+   "kind": "amenity/bar",
+   "name": "Barracuda Tavern",
+   "tags": {
+    "name": "Barracuda Tavern",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7844921971",
+   "lat": 42.366847,
+   "lon": -71.05096,
+   "kind": "tourism/information",
+   "name": "Battery Wharf",
+   "tags": {
+    "name": "Battery Wharf",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/7844921972",
+   "lat": 42.366663,
+   "lon": -71.050429,
+   "kind": "tourism/information",
+   "name": "Battery Wharf",
+   "tags": {
+    "name": "Battery Wharf",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/7844922334",
+   "lat": 42.367114,
+   "lon": -71.050847,
+   "kind": "amenity/restaurant",
+   "name": "Battery Wharf Grille",
+   "tags": {
+    "name": "Battery Wharf Grille",
+    "amenity": "restaurant",
+    "addr:street": "Battery Wharf",
+    "addr:housenumber": "3",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-617-994-9001",
+    "website": "https://www.batterywharfhotelboston.com/dining"
+   }
+  },
+  {
+   "id": "way/99366214",
+   "lat": 42.366979,
+   "lon": -71.050053,
+   "kind": "tourism/hotel",
+   "name": "Battery Wharf Hotel (Great Admiral Building)",
+   "tags": {
+    "name": "Battery Wharf Hotel (Great Admiral Building)",
+    "tourism": "hotel",
+    "addr:street": "Battery Wharf",
+    "addr:housenumber": "4",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-617-994-9000",
+    "website": "https://www.batterywharfhotelboston.com/"
+   }
+  },
+  {
+   "id": "way/99366212",
+   "lat": 42.367366,
+   "lon": -71.050347,
+   "kind": "tourism/hotel",
+   "name": "Battery Wharf Hotel (Sea Cloud Building)",
+   "tags": {
+    "name": "Battery Wharf Hotel (Sea Cloud Building)",
+    "tourism": "hotel",
+    "addr:street": "Battery Wharf",
+    "addr:housenumber": "3",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-617-994-9000",
+    "website": "https://www.batterywharfhotelboston.com/"
+   }
+  },
+  {
+   "id": "node/7844922267",
+   "lat": 42.367353,
+   "lon": -71.050688,
+   "kind": "leisure/marina",
+   "name": "Battery Wharf Marina",
+   "tags": {
+    "name": "Battery Wharf Marina",
+    "leisure": "marina"
+   }
+  },
+  {
+   "id": "node/13346995001",
+   "lat": 42.35223,
+   "lon": -71.064329,
+   "kind": "amenity/restaurant",
+   "name": "bb.q Chicken",
+   "tags": {
+    "name": "bb.q Chicken",
+    "amenity": "restaurant",
+    "addr:street": "Boylston Street",
+    "addr:housenumber": "62",
+    "addr:postcode": "02128",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+16174236888",
+    "website": "https://bbqchicken.com/"
+   }
+  },
+  {
+   "id": "node/4406195909",
+   "lat": 42.364943,
+   "lon": -71.066669,
+   "kind": "shop/beauty",
+   "name": "Bea's Nails",
+   "tags": {
+    "name": "Bea's Nails",
+    "shop": "beauty",
+    "addr:street": "Blossom Court",
+    "addr:housenumber": "75",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "way/815971738",
+   "lat": 42.351692,
+   "lon": -71.061867,
+   "kind": "amenity/parking",
+   "name": "Beach Street Garage",
+   "tags": {
+    "name": "Beach Street Garage",
+    "amenity": "parking",
+    "addr:street": "Beach Street",
+    "addr:housenumber": "14-40",
+    "addr:postcode": "02111",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7686490622",
+   "lat": 42.359265,
+   "lon": -71.065743,
+   "kind": "shop/convenience",
+   "name": "Beacon Capitol Market",
+   "tags": {
+    "name": "Beacon Capitol Market",
+    "shop": "convenience",
+    "addr:street": "Myrtle Street",
+    "addr:housenumber": "32",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7891563039",
+   "lat": 42.364939,
+   "lon": -71.061313,
+   "kind": "leisure/fitness_centre",
+   "name": "Beacon Hill Athletic Club",
+   "tags": {
+    "name": "Beacon Hill Athletic Club",
+    "leisure": "fitness_centre",
+    "addr:street": "Friend Street",
+    "addr:housenumber": "261",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 06:00-22:00; Fr 06:00-21:00; Sa-Su 08:00-16:00",
+    "phone": "+1-617-720-2422",
+    "website": "https://beaconhillathleticclubs.com/fitness-classes/Massachusetts/North-Station/3767"
+   }
+  },
+  {
+   "id": "node/11378587041",
+   "lat": 42.358183,
+   "lon": -71.070318,
+   "kind": "shop/books",
+   "name": "Beacon Hill Books & Cafe",
+   "tags": {
+    "name": "Beacon Hill Books & Cafe",
+    "shop": "books",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "71",
+    "addr:postcode": "02114",
+    "opening_hours": "Mo off; Tu-Sa 09:00-21:00; Su 12:00-17:00",
+    "phone": "+1-617-945-4713",
+    "website": "https://www.bhbooks.com"
+   }
+  },
+  {
+   "id": "node/11378587042",
+   "lat": 42.358199,
+   "lon": -71.070326,
+   "kind": "amenity/cafe",
+   "name": "Beacon Hill Books & Cafe",
+   "tags": {
+    "name": "Beacon Hill Books & Cafe",
+    "amenity": "cafe",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "71",
+    "addr:postcode": "02114",
+    "opening_hours": "Mo off; Tu-Sa 09:00-11:00 open \"Breakfast\", Tu-Sa 11:00-15:30 open \"Lunch\", Tu-Sa 15:30-17:00 open \"Coffee & Drinks (Kit",
+    "phone": "+1-617-945-4713",
+    "website": "https://www.bhbooks.com"
+   }
+  },
+  {
+   "id": "node/13686841851",
+   "lat": 42.35864,
+   "lon": -71.070527,
+   "kind": "shop/chocolate",
+   "name": "Beacon Hill Chocolates",
+   "tags": {
+    "name": "Beacon Hill Chocolates",
+    "shop": "chocolate",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "91",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 11:00-17:30",
+    "phone": "+1-617-725-1900",
+    "website": "https://www.beaconhillchocolates.com/"
+   }
+  },
+  {
+   "id": "node/2708227297",
+   "lat": 42.360519,
+   "lon": -71.070625,
+   "kind": "shop/dry_cleaning",
+   "name": "Beacon Hill Cleaners",
+   "tags": {
+    "name": "Beacon Hill Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "151",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/405911626",
+   "lat": 42.35762,
+   "lon": -71.066425,
+   "kind": "amenity/community_centre",
+   "name": "Beacon Hill Friends House",
+   "tags": {
+    "name": "Beacon Hill Friends House",
+    "amenity": "community_centre",
+    "addr:street": "Chestnut Street",
+    "addr:housenumber": "6",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-227-9118",
+    "website": "https://bhfh.org/"
+   }
+  },
+  {
+   "id": "node/8040648037",
+   "lat": 42.360366,
+   "lon": -71.069911,
+   "kind": "shop/hairdresser",
+   "name": "Beacon Hill Hair",
+   "tags": {
+    "name": "Beacon Hill Hair",
+    "shop": "hairdresser",
+    "addr:street": "West Cedar Street",
+    "addr:housenumber": "81A",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "way/405911515",
+   "lat": 42.356914,
+   "lon": -71.069654,
+   "kind": "tourism/hotel",
+   "name": "Beacon Hill Hotel and Bistro",
+   "tags": {
+    "name": "Beacon Hill Hotel and Bistro",
+    "tourism": "hotel",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "25-29",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7618494480",
+   "lat": 42.358742,
+   "lon": -71.062751,
+   "kind": "shop/shoe_repair",
+   "name": "Beacon Hill Instant Shoe Repair",
+   "tags": {
+    "name": "Beacon Hill Instant Shoe Repair",
+    "shop": "shoe_repair"
+   }
+  },
+  {
+   "id": "node/7610029487",
+   "lat": 42.359222,
+   "lon": -71.067804,
+   "kind": "shop/convenience",
+   "name": "Beacon Hill Market",
+   "tags": {
+    "name": "Beacon Hill Market",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "node/2700809528",
+   "lat": 42.36043,
+   "lon": -71.070636,
+   "kind": "amenity/bar",
+   "name": "Beacon Hill Pub",
+   "tags": {
+    "name": "Beacon Hill Pub",
+    "amenity": "bar",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "149",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/4630786054",
+   "lat": 42.357923,
+   "lon": -71.070198,
+   "kind": "shop/wine",
+   "name": "Beacon Hill Wine & Spirits",
+   "tags": {
+    "name": "Beacon Hill Wine & Spirits",
+    "shop": "wine",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "63",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 09:00-22:00; Fr-Sa 09:00-23:00; Su 12:00-20:00",
+    "phone": "+1-617-742-8571",
+    "website": "https://www.beaconhillwine.com/beacon-hill"
+   }
+  },
+  {
+   "id": "node/13171475885",
+   "lat": 42.358233,
+   "lon": -71.052966,
+   "kind": "amenity/restaurant",
+   "name": "Bean & Leaf Cafe",
+   "tags": {
+    "name": "Bean & Leaf Cafe",
+    "amenity": "restaurant",
+    "addr:street": "20",
+    "addr:housenumber": "Custom House Street"
+   }
+  },
+  {
+   "id": "node/14133704813",
+   "lat": 42.359789,
+   "lon": -71.055174,
+   "kind": "shop/gift",
+   "name": "Beantown Flair",
+   "tags": {
+    "name": "Beantown Flair",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/3038435316",
+   "lat": 42.357277,
+   "lon": -71.061023,
+   "kind": "amenity/restaurant",
+   "name": "Beantown Pub",
+   "tags": {
+    "name": "Beantown Pub",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2430572063",
+   "lat": 42.363976,
+   "lon": -71.054489,
+   "kind": "amenity/restaurant",
+   "name": "Bella Vista",
+   "tags": {
+    "name": "Bella Vista",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2446048048",
+   "lat": 42.358888,
+   "lon": -71.050425,
+   "kind": "amenity/cafe",
+   "name": "Ben & Jerry",
+   "tags": {
+    "name": "Ben & Jerry",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4362109597",
+   "lat": 42.359192,
+   "lon": -71.050562,
+   "kind": "amenity/ice_cream",
+   "name": "Ben & Jerry's",
+   "tags": {
+    "name": "Ben & Jerry's",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/6474458887",
+   "lat": 42.360612,
+   "lon": -71.054068,
+   "kind": "amenity/ice_cream",
+   "name": "Ben & Jerry's",
+   "tags": {
+    "name": "Ben & Jerry's",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/6641659344",
+   "lat": 42.364298,
+   "lon": -71.05546,
+   "kind": "amenity/restaurant",
+   "name": "Benevento's",
+   "tags": {
+    "name": "Benevento's",
+    "amenity": "restaurant",
+    "addr:street": "Salem Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "phone": "+1-617-513-4111",
+    "contact:website": "http://www.beneventosboston.com"
+   }
+  },
+  {
+   "id": "node/11869771244",
+   "lat": 42.356339,
+   "lon": -71.056322,
+   "kind": "amenity/bank",
+   "name": "Berkshire Bank",
+   "tags": {
+    "name": "Berkshire Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4467155690",
+   "lat": 42.360537,
+   "lon": -71.054871,
+   "kind": "shop/clothes",
+   "name": "Best of Boston",
+   "tags": {
+    "name": "Best of Boston",
+    "shop": "clothes",
+    "addr:street": "North Market Street",
+    "addr:housenumber": "354",
+    "phone": "+1-617-227-3962"
+   }
+  },
+  {
+   "id": "node/6439769972",
+   "lat": 42.35462,
+   "lon": -71.054837,
+   "kind": "amenity/fast_food",
+   "name": "Better Bagels",
+   "tags": {
+    "name": "Better Bagels",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 06:30-15:00; Sa,Su 07:30-14:00"
+   }
+  },
+  {
+   "id": "node/7814662846",
+   "lat": 42.357442,
+   "lon": -71.060737,
+   "kind": "amenity/bar",
+   "name": "Better Sorts Social Club",
+   "tags": {
+    "name": "Better Sorts Social Club",
+    "amenity": "bar",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "90",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-772-5834",
+    "website": "https://bettersortsboston.com/"
+   }
+  },
+  {
+   "id": "node/1317749092",
+   "lat": 42.354715,
+   "lon": -71.053669,
+   "kind": "amenity/pub",
+   "name": "Biddy Early's",
+   "tags": {
+    "name": "Biddy Early's",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/9347596609",
+   "lat": 42.351191,
+   "lon": -71.064151,
+   "kind": "amenity/nightclub",
+   "name": "Bijou",
+   "tags": {
+    "name": "Bijou",
+    "amenity": "nightclub",
+    "addr:street": "Stuart Street",
+    "addr:housenumber": "51",
+    "addr:postcode": "02116",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7618802662",
+   "lat": 42.351599,
+   "lon": -71.064563,
+   "kind": "amenity/theatre",
+   "name": "Bill Bordy Auditorium and Theater",
+   "tags": {
+    "name": "Bill Bordy Auditorium and Theater",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/4805742694",
+   "lat": 42.35956,
+   "lon": -71.056018,
+   "kind": "shop/sports",
+   "name": "Bill Rodgers Running Center",
+   "tags": {
+    "name": "Bill Rodgers Running Center",
+    "shop": "sports",
+    "addr:street": "Faneuil Hall Marketplace",
+    "addr:housenumber": "8",
+    "phone": "+1-617-723-5612",
+    "website": "http://www.billrodgersrunningcenter.com/"
+   }
+  },
+  {
+   "id": "node/3937039208",
+   "lat": 42.359628,
+   "lon": -71.057674,
+   "kind": "tourism/artwork",
+   "name": "Bill Russell",
+   "tags": {
+    "name": "Bill Russell",
+    "tourism": "artwork",
+    "website": "https://www.nba.com/celtics/history/legends/bill-russell"
+   }
+  },
+  {
+   "id": "node/7830837825",
+   "lat": 42.359059,
+   "lon": -71.070519,
+   "kind": "shop/variety_store",
+   "name": "Black Ink",
+   "tags": {
+    "name": "Black Ink",
+    "shop": "variety_store",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-18:00",
+    "phone": "+1-617-497-1221",
+    "website": "https://blackinkboston.com/black-ink-boston/"
+   }
+  },
+  {
+   "id": "node/7808903597",
+   "lat": 42.361395,
+   "lon": -71.065678,
+   "kind": "amenity/cafe",
+   "name": "Blackbird Doughnuts",
+   "tags": {
+    "name": "Blackbird Doughnuts",
+    "amenity": "cafe",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "175",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-617-482-9000",
+    "website": "https://www.blackbirddoughnuts.com/beacon-hill"
+   }
+  },
+  {
+   "id": "node/2707992550",
+   "lat": 42.360993,
+   "lon": -71.068128,
+   "kind": "amenity/cafe",
+   "name": "Blank Street Coffee",
+   "tags": {
+    "name": "Blank Street Coffee",
+    "amenity": "cafe",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "282",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "website": "https://www.blankstreet.com/"
+   }
+  },
+  {
+   "id": "node/4378381763",
+   "lat": 42.358901,
+   "lon": -71.070569,
+   "kind": "amenity/cafe",
+   "name": "Blank Street Coffee",
+   "tags": {
+    "name": "Blank Street Coffee",
+    "amenity": "cafe",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "97",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/6638666257",
+   "lat": 42.364745,
+   "lon": -71.05313,
+   "kind": "shop/beauty",
+   "name": "Blessimo",
+   "tags": {
+    "name": "Blessimo",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "way/485210350",
+   "lat": 42.36435,
+   "lon": -71.066681,
+   "kind": "amenity/parking",
+   "name": "Blossom Parking Garage",
+   "tags": {
+    "name": "Blossom Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6911079485",
+   "lat": 42.350738,
+   "lon": -71.060186,
+   "kind": "amenity/restaurant",
+   "name": "BLR",
+   "tags": {
+    "name": "BLR",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2469567948",
+   "lat": 42.353147,
+   "lon": -71.063037,
+   "kind": "amenity/restaurant",
+   "name": "Blu",
+   "tags": {
+    "name": "Blu",
+    "amenity": "restaurant",
+    "addr:street": "Avery Street",
+    "addr:housenumber": "4",
+    "addr:postcode": "02111",
+    "phone": "+1 617 375 8550",
+    "website": "http://www.blurestaurant.com"
+   }
+  },
+  {
+   "id": "node/2501990718",
+   "lat": 42.351347,
+   "lon": -71.05674,
+   "kind": "office/yes",
+   "name": "Blue State Digital - Boston",
+   "tags": {
+    "name": "Blue State Digital - Boston",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/11511973930",
+   "lat": 42.359104,
+   "lon": -71.059656,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/11566340956",
+   "lat": 42.364811,
+   "lon": -71.059368,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/12944815683",
+   "lat": 42.359718,
+   "lon": -71.052596,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/13145139671",
+   "lat": 42.353412,
+   "lon": -71.05651,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/3061420124",
+   "lat": 42.352401,
+   "lon": -71.062881,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Washington Street",
+    "addr:housenumber": "631",
+    "addr:postcode": "02116",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061420131",
+   "lat": 42.35147,
+   "lon": -71.059355,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Beach Street",
+    "addr:housenumber": "75",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061423727",
+   "lat": 42.3613,
+   "lon": -71.065225,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "165",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061423833",
+   "lat": 42.359909,
+   "lon": -71.051443,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Atlantic Avenue",
+    "addr:housenumber": "200",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061424268",
+   "lat": 42.355402,
+   "lon": -71.058087,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/3061424274",
+   "lat": 42.354954,
+   "lon": -71.063375,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "150",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061424938",
+   "lat": 42.362831,
+   "lon": -71.056116,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061427055",
+   "lat": 42.363889,
+   "lon": -71.05088,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Atlantic Avenue",
+    "addr:housenumber": "2",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061427063",
+   "lat": 42.359002,
+   "lon": -71.057553,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "State Street",
+    "addr:housenumber": "28",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061427064",
+   "lat": 42.358508,
+   "lon": -71.052984,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/3061427071",
+   "lat": 42.357139,
+   "lon": -71.050704,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Rowes Wharf",
+    "addr:housenumber": "30",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/3061427074",
+   "lat": 42.352096,
+   "lon": -71.055608,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Atlantic Avenue",
+    "addr:housenumber": "700",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7776393128",
+   "lat": 42.355999,
+   "lon": -71.069807,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7779510079",
+   "lat": 42.360793,
+   "lon": -71.071283,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "David G Mugar Way",
+    "addr:housenumber": "14",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7824938354",
+   "lat": 42.365895,
+   "lon": -71.064408,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Nashua Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7824938355",
+   "lat": 42.365692,
+   "lon": -71.064251,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Nashua Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474891",
+   "lat": 42.362557,
+   "lon": -71.057382,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Hanover STreet",
+    "addr:housenumber": "100",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474892",
+   "lat": 42.360298,
+   "lon": -71.057533,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Congress Street",
+    "addr:housenumber": "8",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474893",
+   "lat": 42.360033,
+   "lon": -71.059762,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "25",
+    "addr:postcode": "02203",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474894",
+   "lat": 42.364344,
+   "lon": -71.069386,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Blossom Street",
+    "addr:housenumber": "175",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474895",
+   "lat": 42.358206,
+   "lon": -71.052226,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "India Street",
+    "addr:housenumber": "51",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474896",
+   "lat": 42.354752,
+   "lon": -71.053178,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Purchase Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474897",
+   "lat": 42.355799,
+   "lon": -71.054542,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Pearl Street",
+    "addr:housenumber": "86",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474898",
+   "lat": 42.356751,
+   "lon": -71.061615,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "110",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474899",
+   "lat": 42.355267,
+   "lon": -71.058283,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Arch Street",
+    "addr:housenumber": "85",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7835474900",
+   "lat": 42.352807,
+   "lon": -71.056779,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Summer Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/7983514091",
+   "lat": 42.352542,
+   "lon": -71.067768,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bluebikes",
+   "tags": {
+    "name": "Bluebikes",
+    "amenity": "bicycle_rental",
+    "addr:street": "Boylston Street",
+    "addr:housenumber": "200",
+    "addr:postcode": "02116",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-855-948-2929",
+    "website": "https://www.bluebikes.com/"
+   }
+  },
+  {
+   "id": "node/6638649331",
+   "lat": 42.358469,
+   "lon": -71.057737,
+   "kind": "shop/convenience",
+   "name": "BNC Market",
+   "tags": {
+    "name": "BNC Market",
+    "shop": "convenience",
+    "addr:street": "Washington Street",
+    "addr:housenumber": "226"
+   }
+  },
+  {
+   "id": "node/5749774111",
+   "lat": 42.358527,
+   "lon": -71.058153,
+   "kind": "office/financial_advisor",
+   "name": "BNY Mellon",
+   "tags": {
+    "name": "BNY Mellon",
+    "office": "financial_advisor",
+    "addr:street": "Washington Street",
+    "addr:housenumber": "201",
+    "addr:city": "Boston",
+    "website": "https://www.bnymellonwealth.com/locations/boston.jsp"
+   }
+  },
+  {
+   "id": "node/7618802655",
+   "lat": 42.3523,
+   "lon": -71.066349,
+   "kind": "leisure/fitness_centre",
+   "name": "Bobbi Brown and Steven Plofker Gym",
+   "tags": {
+    "name": "Bobbi Brown and Steven Plofker Gym",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/12752461441",
+   "lat": 42.355167,
+   "lon": -71.06224,
+   "kind": "amenity/restaurant",
+   "name": "Bogie's Place",
+   "tags": {
+    "name": "Bogie's Place",
+    "amenity": "restaurant",
+    "addr:street": "Temple Place",
+    "addr:housenumber": "25",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 17:00-22:00",
+    "website": "https://www.bogiesplace.com/"
+   }
+  },
+  {
+   "id": "node/9413454938",
+   "lat": 42.357904,
+   "lon": -71.056372,
+   "kind": "amenity/fast_food",
+   "name": "Boloco",
+   "tags": {
+    "name": "Boloco",
+    "amenity": "fast_food",
+    "addr:street": "Congress Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "02109",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/3515347925",
+   "lat": 42.351327,
+   "lon": -71.050208,
+   "kind": "amenity/restaurant",
+   "name": "Bon Me",
+   "tags": {
+    "name": "Bon Me",
+    "amenity": "restaurant",
+    "addr:street": "Congress Street",
+    "addr:housenumber": "313",
+    "addr:postcode": "02210",
+    "addr:city": "Boston",
+    "opening_hours": "10:30-20:00",
+    "phone": "+1 857 350 4035",
+    "website": "https://www.bonmetruck.com/"
+   }
+  },
+  {
+   "id": "node/7594031048",
+   "lat": 42.357758,
+   "lon": -71.062853,
+   "kind": "amenity/cafe",
+   "name": "Bon!",
+   "tags": {
+    "name": "Bon!",
+    "amenity": "cafe",
+    "addr:street": "Beacon Street",
+    "addr:housenumber": "22",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "website": "https://www.bonspecialtycoffee.com/"
+   }
+  },
+  {
+   "id": "node/4840220309",
+   "lat": 42.364253,
+   "lon": -71.059589,
+   "kind": "amenity/cafe",
+   "name": "Bonne Chance Cafè",
+   "tags": {
+    "name": "Bonne Chance Cafè",
+    "amenity": "cafe",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "77",
+    "phone": "+16177423115"
+   }
+  },
+  {
+   "id": "relation/20273266",
+   "lat": 42.358841,
+   "lon": -71.067023,
+   "kind": "leisure/park",
+   "name": "Boston African American National Historic Site",
+   "tags": {
+    "name": "Boston African American National Historic Site",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/405941805",
+   "lat": 42.357931,
+   "lon": -71.062038,
+   "kind": "amenity/library",
+   "name": "Boston Athenaeum",
+   "tags": {
+    "name": "Boston Athenaeum",
+    "amenity": "library",
+    "addr:street": "Beacon Street",
+    "addr:housenumber": "10 1/2",
+    "addr:city": "Boston",
+    "website": "https://www.bostonathenaeum.org"
+   }
+  },
+  {
+   "id": "node/7618494479",
+   "lat": 42.358817,
+   "lon": -71.062775,
+   "kind": "shop/hairdresser",
+   "name": "Boston Barber Co. Beacon Hill",
+   "tags": {
+    "name": "Boston Barber Co. Beacon Hill",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/7838327153",
+   "lat": 42.366114,
+   "lon": -71.051527,
+   "kind": "shop/beverages",
+   "name": "Boston Bottle",
+   "tags": {
+    "name": "Boston Bottle",
+    "shop": "beverages",
+    "addr:street": "Commercial Street",
+    "addr:housenumber": "372",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+1-617-459-2383",
+    "website": "https://boston-bottle.com/"
+   }
+  },
+  {
+   "id": "node/13135200123",
+   "lat": 42.355009,
+   "lon": -71.058066,
+   "kind": "tourism/artwork",
+   "name": "Boston Bricks of Winthrop Lane",
+   "tags": {
+    "name": "Boston Bricks of Winthrop Lane",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12771148981",
+   "lat": 42.366181,
+   "lon": -71.060319,
+   "kind": "tourism/artwork",
+   "name": "Boston Bruins 100th anniversary bear statue",
+   "tags": {
+    "name": "Boston Bruins 100th anniversary bear statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/29660099",
+   "lat": 42.351882,
+   "lon": -71.049613,
+   "kind": "tourism/museum",
+   "name": "Boston Children's Museum",
+   "tags": {
+    "name": "Boston Children's Museum",
+    "tourism": "museum",
+    "addr:street": "Congress Street",
+    "addr:housenumber": "308",
+    "addr:postcode": "02210",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 09:00-16:00; Sa[1] 10:00-16:00",
+    "website": "https://www.bostonchildrensmuseum.org/"
+   }
+  },
+  {
+   "id": "node/358276788",
+   "lat": 42.365375,
+   "lon": -71.067551,
+   "kind": "amenity/school",
+   "name": "Boston Childrens School",
+   "tags": {
+    "name": "Boston Childrens School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/10963807731",
+   "lat": 42.355094,
+   "lon": -71.061603,
+   "kind": "amenity/restaurant",
+   "name": "Boston Chops",
+   "tags": {
+    "name": "Boston Chops",
+    "amenity": "restaurant",
+    "addr:street": "Temple Place",
+    "addr:housenumber": "52",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/5813161153",
+   "lat": 42.360119,
+   "lon": -71.055211,
+   "kind": "amenity/restaurant",
+   "name": "Boston Chowda",
+   "tags": {
+    "name": "Boston Chowda",
+    "amenity": "restaurant",
+    "addr:street": "River Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "01832",
+    "phone": "+1-617-742-4441",
+    "website": "https://bostonchowda.com/"
+   }
+  },
+  {
+   "id": "way/788015166",
+   "lat": 42.360431,
+   "lon": -71.057961,
+   "kind": "amenity/townhall",
+   "name": "Boston City Hall",
+   "tags": {
+    "name": "Boston City Hall",
+    "amenity": "townhall",
+    "addr:street": "City Hall Square",
+    "addr:housenumber": "1",
+    "addr:postcode": "02201",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-617-635-4500",
+    "website": "https://www.cityofboston.gov/"
+   }
+  },
+  {
+   "id": "relation/17995454",
+   "lat": 42.355042,
+   "lon": -71.065655,
+   "kind": "leisure/park",
+   "name": "Boston Common",
+   "tags": {
+    "name": "Boston Common",
+    "leisure": "park",
+    "addr:city": "Boston",
+    "contact:website": "http://www.cityofboston.gov/freedomtrail/bostoncommon.asp"
+   }
+  },
+  {
+   "id": "node/1356510129",
+   "lat": 42.3638,
+   "lon": -71.055658,
+   "kind": "amenity/cafe",
+   "name": "Boston Common Coffee Co.",
+   "tags": {
+    "name": "Boston Common Coffee Co.",
+    "amenity": "cafe",
+    "addr:street": "Salem Street",
+    "addr:housenumber": "97"
+   }
+  },
+  {
+   "id": "node/4840076429",
+   "lat": 42.364867,
+   "lon": -71.060285,
+   "kind": "amenity/cafe",
+   "name": "Boston Common Coffee Co.",
+   "tags": {
+    "name": "Boston Common Coffee Co.",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3220580402",
+   "lat": 42.354241,
+   "lon": -71.06195,
+   "kind": "amenity/cafe",
+   "name": "Boston Common Coffee Company",
+   "tags": {
+    "name": "Boston Common Coffee Company",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12149852602",
+   "lat": 42.354367,
+   "lon": -71.068283,
+   "kind": "amenity/parking_entrance",
+   "name": "Boston Common Garage",
+   "tags": {
+    "name": "Boston Common Garage",
+    "amenity": "parking_entrance",
+    "phone": "+1 617-954-2098",
+    "website": "http://massconvention.com/about-us/boston-common-garage"
+   }
+  },
+  {
+   "id": "node/6176982081",
+   "lat": 42.35869,
+   "lon": -71.056257,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-857-206-8500",
+    "website": "https://www.bcg.com/offices/boston-knowledge-analytics.aspx"
+   }
+  },
+  {
+   "id": "node/10963782561",
+   "lat": 42.356586,
+   "lon": -71.059389,
+   "kind": "shop/jewelry",
+   "name": "Boston Discount Jewelry Exchange",
+   "tags": {
+    "name": "Boston Discount Jewelry Exchange",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/2708165953",
+   "lat": 42.364333,
+   "lon": -71.063007,
+   "kind": "amenity/fast_food",
+   "name": "Boston Döner",
+   "tags": {
+    "name": "Boston Döner",
+    "amenity": "fast_food",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "55",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 10:30-24:00",
+    "phone": "+1-617-523-3000",
+    "website": "https://www.bostondoner.com/"
+   }
+  },
+  {
+   "id": "node/4776889253",
+   "lat": 42.359164,
+   "lon": -71.050496,
+   "kind": "shop/ticket",
+   "name": "Boston Duck Tours Ticket Booth",
+   "tags": {
+    "name": "Boston Duck Tours Ticket Booth",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/257494627",
+   "lat": 42.354968,
+   "lon": -71.052912,
+   "kind": "amenity/fire_station",
+   "name": "Boston Fire Department Engine 10",
+   "tags": {
+    "name": "Boston Fire Department Engine 10",
+    "amenity": "fire_station",
+    "office": "Engine 10",
+    "addr:street": "Purchase Street",
+    "addr:housenumber": "125",
+    "addr:postcode": "02110",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/1735991962",
+   "lat": 42.360897,
+   "lon": -71.065688,
+   "kind": "amenity/fire_station",
+   "name": "Boston Fire Department Engine 4, Ladder 24",
+   "tags": {
+    "name": "Boston Fire Department Engine 4, Ladder 24",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "way/29869475",
+   "lat": 42.365763,
+   "lon": -71.053155,
+   "kind": "amenity/fire_station",
+   "name": "Boston Fire Department Engine 8, Ladder 1",
+   "tags": {
+    "name": "Boston Fire Department Engine 8, Ladder 1",
+    "amenity": "fire_station",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "392",
+    "addr:postcode": "02113",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/257494921",
+   "lat": 42.349574,
+   "lon": -71.05788,
+   "kind": "office/High Pressure Company",
+   "name": "Boston Fire Department High Pressure Company",
+   "tags": {
+    "name": "Boston Fire Department High Pressure Company",
+    "office": "High Pressure Company",
+    "addr:street": "Kneeland Street",
+    "addr:housenumber": "175",
+    "addr:postcode": "02111",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7633046991",
+   "lat": 42.366702,
+   "lon": -71.049326,
+   "kind": "amenity/fire_station",
+   "name": "Boston Fire Department Marine Unit",
+   "tags": {
+    "name": "Boston Fire Department Marine Unit",
+    "amenity": "fire_station",
+    "addr:street": "Battery Street",
+    "addr:housenumber": "50",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-617-343-3550",
+    "website": "https://www.boston.gov/departments/fire-operations"
+   }
+  },
+  {
+   "id": "node/5749774092",
+   "lat": 42.357633,
+   "lon": -71.058886,
+   "kind": "amenity/studio",
+   "name": "Boston Funk",
+   "tags": {
+    "name": "Boston Funk",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/2481218129",
+   "lat": 42.363794,
+   "lon": -71.053623,
+   "kind": "shop/gift",
+   "name": "Boston Gift Shop",
+   "tags": {
+    "name": "Boston Gift Shop",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4454670124",
+   "lat": 42.360558,
+   "lon": -71.049944,
+   "kind": "shop/ticket",
+   "name": "Boston Harbor Cruise",
+   "tags": {
+    "name": "Boston Harbor Cruise",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "way/212122882",
+   "lat": 42.35972,
+   "lon": -71.050654,
+   "kind": "shop/kiosk",
+   "name": "Boston Harbor Cruises",
+   "tags": {
+    "name": "Boston Harbor Cruises",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/12941691853",
+   "lat": 42.356537,
+   "lon": -71.05114,
+   "kind": "amenity/biergarten",
+   "name": "Boston Harbor Distillery at The Greenway",
+   "tags": {
+    "name": "Boston Harbor Distillery at The Greenway",
+    "amenity": "biergarten",
+    "opening_hours": "Jun-Oct: Tu-Fr 15:00-19:00; Jun-Oct: Sa 12:00-19:00; Jun-Oct: Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/1325873780",
+   "lat": 42.35666,
+   "lon": -71.050316,
+   "kind": "tourism/hotel",
+   "name": "Boston Harbor Hotel",
+   "tags": {
+    "name": "Boston Harbor Hotel",
+    "tourism": "hotel",
+    "addr:street": "Rowes Wharf",
+    "addr:housenumber": "70",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "phone": "+1 617 439 7000",
+    "website": "https://www.bostonharborhotel.com/"
+   }
+  },
+  {
+   "id": "way/212123007",
+   "lat": 42.360158,
+   "lon": -71.052389,
+   "kind": "tourism/information",
+   "name": "Boston Harbor Islands Welcome Center",
+   "tags": {
+    "name": "Boston Harbor Islands Welcome Center",
+    "tourism": "information",
+    "addr:street": "Atlantic Avenue",
+    "addr:housenumber": "191W",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+1-617-223-8666",
+    "website": "https://www.bostonharborislands.org/"
+   }
+  },
+  {
+   "id": "node/3998494116",
+   "lat": 42.35738,
+   "lon": -71.055493,
+   "kind": "craft/painter",
+   "name": "Boston House Painters",
+   "tags": {
+    "name": "Boston House Painters",
+    "craft": "painter",
+    "addr:street": "Post Office Square",
+    "addr:housenumber": "10",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "08:00-20:00",
+    "phone": "+1 617 6815000",
+    "website": "https://beaconhillpainters.com/"
+   }
+  },
+  {
+   "id": "node/11872819809",
+   "lat": 42.353704,
+   "lon": -71.059958,
+   "kind": "office/government",
+   "name": "Boston Housing Authority Central Office",
+   "tags": {
+    "name": "Boston Housing Authority Central Office",
+    "office": "government",
+    "addr:street": "Chauncy Street",
+    "addr:housenumber": "52",
+    "addr:postcode": "02111",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/11872819810",
+   "lat": 42.353623,
+   "lon": -71.060052,
+   "kind": "office/government",
+   "name": "Boston Housing Authority Housing Service Center",
+   "tags": {
+    "name": "Boston Housing Authority Housing Service Center",
+    "office": "government",
+    "addr:street": "Chauncy Street",
+    "addr:housenumber": "52",
+    "addr:postcode": "02111",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/5749774091",
+   "lat": 42.357654,
+   "lon": -71.058964,
+   "kind": "shop/jewelry",
+   "name": "Boston Jewels",
+   "tags": {
+    "name": "Boston Jewels",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/2299050788",
+   "lat": 42.351067,
+   "lon": -71.063124,
+   "kind": "amenity/restaurant",
+   "name": "Boston Kitchen Pizza",
+   "tags": {
+    "name": "Boston Kitchen Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Stuart Street",
+    "addr:housenumber": "1",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "phone": "+1 617 482 0085"
+   }
+  },
+  {
+   "id": "node/5325155969",
+   "lat": 42.35806,
+   "lon": -71.055233,
+   "kind": "craft/gardener",
+   "name": "Boston Landscaping Services",
+   "tags": {
+    "name": "Boston Landscaping Services",
+    "craft": "gardener",
+    "addr:street": "Liberty Square",
+    "addr:housenumber": "6",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "phone": "+1-617-506-3448",
+    "website": "https://www.bostonlandscapingcompany.com/"
+   }
+  },
+  {
+   "id": "node/7613081520",
+   "lat": 42.357814,
+   "lon": -71.059689,
+   "kind": "tourism/artwork",
+   "name": "Boston Latin School Site",
+   "tags": {
+    "name": "Boston Latin School Site",
+    "tourism": "artwork",
+    "website": "https://www.thefreedomtrail.org/trail-sites/boston-latin-school-sitebenjamin-franklin-statue"
+   }
+  },
+  {
+   "id": "way/29625335",
+   "lat": 42.360183,
+   "lon": -71.050852,
+   "kind": "tourism/hotel",
+   "name": "Boston Marriott Long Wharf",
+   "tags": {
+    "name": "Boston Marriott Long Wharf",
+    "tourism": "hotel",
+    "addr:street": "State Street",
+    "addr:housenumber": "296",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-617-227-0800",
+    "website": "https://www.marriott.com/hotels/travel/boslw-boston-marriott-long-wharf/"
+   }
+  },
+  {
+   "id": "node/5749774097",
+   "lat": 42.357192,
+   "lon": -71.05839,
+   "kind": "shop/gift",
+   "name": "Boston Memories",
+   "tags": {
+    "name": "Boston Memories",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/358260313",
+   "lat": 42.359962,
+   "lon": -71.056667,
+   "kind": "leisure/park",
+   "name": "Boston National Historical Park",
+   "tags": {
+    "name": "Boston National Historical Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "relation/20268111",
+   "lat": 42.355152,
+   "lon": -71.053626,
+   "kind": "leisure/park",
+   "name": "Boston National Historical Park",
+   "tags": {
+    "name": "Boston National Historical Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/367781359",
+   "lat": 42.358413,
+   "lon": -71.058176,
+   "kind": "tourism/information",
+   "name": "Boston National Park Visitor Center",
+   "tags": {
+    "name": "Boston National Park Visitor Center",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4209170410",
+   "lat": 42.356777,
+   "lon": -71.053804,
+   "kind": "amenity/cafe",
+   "name": "Boston News Cafe",
+   "tags": {
+    "name": "Boston News Cafe",
+    "amenity": "cafe",
+    "addr:street": "Franklin Street",
+    "addr:housenumber": "260",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 06:00-16:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/5282304061",
+   "lat": 42.355083,
+   "lon": -71.058233,
+   "kind": "amenity/restaurant",
+   "name": "Boston News Cafe",
+   "tags": {
+    "name": "Boston News Cafe",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 06:00-17:00"
+   }
+  },
+  {
+   "id": "node/6906434226",
+   "lat": 42.359516,
+   "lon": -71.057655,
+   "kind": "amenity/cafe",
+   "name": "Boston News Cafe",
+   "tags": {
+    "name": "Boston News Cafe",
+    "amenity": "cafe",
+    "addr:street": "State Street",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Fr 06:00-16:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "way/117744697",
+   "lat": 42.354202,
+   "lon": -71.062765,
+   "kind": "amenity/theatre",
+   "name": "Boston Opera House",
+   "tags": {
+    "name": "Boston Opera House",
+    "amenity": "theatre",
+    "website": "https://www.bostonoperahouse.com/"
+   }
+  },
+  {
+   "id": "node/3994800832",
+   "lat": 42.355656,
+   "lon": -71.052184,
+   "kind": "craft/painter",
+   "name": "Boston Painter",
+   "tags": {
+    "name": "Boston Painter",
+    "craft": "painter",
+    "addr:street": "International Place",
+    "addr:housenumber": "1",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "08:00-20:00",
+    "contact:phone": "+1 617 9175000",
+    "contact:website": "http://www.bostonpainter.com"
+   }
+  },
+  {
+   "id": "node/2690330491",
+   "lat": 42.352423,
+   "lon": -71.067085,
+   "kind": "shop/music",
+   "name": "Boston Piano",
+   "tags": {
+    "name": "Boston Piano",
+    "shop": "music"
+   }
+  },
+  {
+   "id": "node/10221571134",
+   "lat": 42.351092,
+   "lon": -71.063047,
+   "kind": "amenity/restaurant",
+   "name": "Boston Pizza",
+   "tags": {
+    "name": "Boston Pizza",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/29802030",
+   "lat": 42.361822,
+   "lon": -71.060292,
+   "kind": "amenity/police",
+   "name": "Boston Police Department Area A-1",
+   "tags": {
+    "name": "Boston Police Department Area A-1",
+    "amenity": "police",
+    "addr:street": "New Sudbury Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "02114",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/7623734364",
+   "lat": 42.357153,
+   "lon": -71.055837,
+   "kind": "office/yes",
+   "name": "Boston Private Bank & Trust Company",
+   "tags": {
+    "name": "Boston Private Bank & Trust Company",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/7821801681",
+   "lat": 42.366009,
+   "lon": -71.061907,
+   "kind": "shop/sports",
+   "name": "Boston ProShop",
+   "tags": {
+    "name": "Boston ProShop",
+    "shop": "sports",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "84",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "phone": "+1-617-624-1500",
+    "website": "https://bostonproshop.com/"
+   }
+  },
+  {
+   "id": "node/7620743964",
+   "lat": 42.352168,
+   "lon": -71.063044,
+   "kind": "amenity/library",
+   "name": "Boston Public Library Chinatown",
+   "tags": {
+    "name": "Boston Public Library Chinatown",
+    "amenity": "library",
+    "website": "https://www.bpl.org/locations/83/"
+   }
+  },
+  {
+   "id": "way/484939937",
+   "lat": 42.358117,
+   "lon": -71.05888,
+   "kind": "amenity/library",
+   "name": "Boston Public Library Kirstein Business Branch",
+   "tags": {
+    "name": "Boston Public Library Kirstein Business Branch",
+    "amenity": "library",
+    "addr:street": "City Hall Avenue",
+    "addr:housenumber": "20",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "website": "https://www.bpl.org/services-central-library/kblic/"
+   }
+  },
+  {
+   "id": "node/367778079",
+   "lat": 42.364013,
+   "lon": -71.054998,
+   "kind": "amenity/library",
+   "name": "Boston Public Library North End Branch",
+   "tags": {
+    "name": "Boston Public Library North End Branch",
+    "amenity": "library",
+    "addr:street": "Parmenter Street",
+    "addr:housenumber": "25"
+   }
+  },
+  {
+   "id": "node/5212542324",
+   "lat": 42.362123,
+   "lon": -71.05754,
+   "kind": "amenity/marketplace",
+   "name": "Boston Public Market",
+   "tags": {
+    "name": "Boston Public Market",
+    "amenity": "marketplace",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "100",
+    "opening_hours": "Su-Tu 08:00-18:00; We-Sa 08:00-20:00",
+    "website": "https://bostonpublicmarket.org"
+   }
+  },
+  {
+   "id": "node/4805742923",
+   "lat": 42.359776,
+   "lon": -71.070609,
+   "kind": "shop/sports",
+   "name": "Boston Running Company",
+   "tags": {
+    "name": "Boston Running Company",
+    "shop": "sports",
+    "addr:street": "Charles Street",
+    "addr:housenumber": "121",
+    "phone": "+16177232786"
+   }
+  },
+  {
+   "id": "node/6003620999",
+   "lat": 42.362458,
+   "lon": -71.050491,
+   "kind": "amenity/restaurant",
+   "name": "Boston Sail Loft",
+   "tags": {
+    "name": "Boston Sail Loft",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/770669403",
+   "lat": 42.363012,
+   "lon": -71.048675,
+   "kind": "leisure/marina",
+   "name": "Boston Sailing Center",
+   "tags": {
+    "name": "Boston Sailing Center",
+    "leisure": "marina",
+    "website": "https://www.bostonsailingcenter.com/index.php"
+   }
+  },
+  {
+   "id": "node/5749774109",
+   "lat": 42.358391,
+   "lon": -71.057732,
+   "kind": "amenity/restaurant",
+   "name": "Boston Shawarma Restaurant",
+   "tags": {
+    "name": "Boston Shawarma Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7838432984",
+   "lat": 42.361536,
+   "lon": -71.061086,
+   "kind": "leisure/fitness_centre",
+   "name": "Boston Sports Club",
+   "tags": {
+    "name": "Boston Sports Club",
+    "leisure": "fitness_centre",
+    "addr:street": "Bulfinch Place",
+    "addr:housenumber": "1",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 06:00-20:00; Fr 06:00-19:00; Sa-Su 08:00-16:00",
+    "phone": "+1-617-624-9600",
+    "website": "https://www.bostonsportsclubs.com/clubs/government-center"
+   }
+  },
+  {
+   "id": "node/2708165904",
+   "lat": 42.364723,
+   "lon": -71.060601,
+   "kind": "amenity/restaurant",
+   "name": "Boston Sports Grille",
+   "tags": {
+    "name": "Boston Sports Grille",
+    "amenity": "restaurant",
+    "addr:street": "Canal Street",
+    "addr:housenumber": "132",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "website": "http://www.sportsgrilleboston.com"
+   }
+  },
+  {
+   "id": "node/7609707456",
+   "lat": 42.361702,
+   "lon": -71.056834,
+   "kind": "tourism/attraction",
+   "name": "Boston Stone",
+   "tags": {
+    "name": "Boston Stone",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/358275870",
+   "lat": 42.352199,
+   "lon": -71.051304,
+   "kind": "tourism/museum",
+   "name": "Boston Tea Party - Ships and Museum",
+   "tags": {
+    "name": "Boston Tea Party - Ships and Museum",
+    "tourism": "museum",
+    "addr:street": "Congress Street",
+    "addr:housenumber": "306",
+    "addr:postcode": "02210",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 10:00-16:00",
+    "phone": "+1-866-955-0667",
+    "website": "https://www.bostonteapartyship.com/"
+   }
+  },
+  {
+   "id": "way/770673907",
+   "lat": 42.360787,
+   "lon": -71.048417,
+   "kind": "leisure/marina",
+   "name": "Boston Waterboat Marina",
+   "tags": {
+    "name": "Boston Waterboat Marina",
+    "leisure": "marina",
+    "website": "https://www.waterboatmarina.com/"
+   }
+  },
+  {
+   "id": "node/13917895043",
+   "lat": 42.359058,
+   "lon": -71.052991,
+   "kind": "office/advertising_agency",
+   "name": "Boston Web Marketing",
+   "tags": {
+    "name": "Boston Web Marketing",
+    "office": "advertising_agency",
+    "addr:street": "McKinley Square",
+    "addr:housenumber": "1",
+    "addr:postcode": "02109",
+    "addr:city": "Boston",
+    "website": "https://www.getfoundquick.com/"
+   }
+  },
+  {
+   "id": "node/11013978924",
+   "lat": 42.35603,
+   "lon": -71.057466,
+   "kind": "shop/wine",
+   "name": "Boston Wine Exchange",
+   "tags": {
+    "name": "Boston Wine Exchange",
+    "shop": "wine",
+    "addr:street": "Devonshire Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "02110",
+    "addr:city": "Boston"
+   }
+  },
+  {
+   "id": "node/13226697502",
+   "lat": 42.35152,
+   "lon": -71.060871,
+   "kind": "shop/mobile_phone",
+   "name": "Boston Wireless 波士頓電訊",
+   "tags": {
+    "name": "Boston Wireless 波士頓電訊",
+    "shop": "mobile_phone",
+    "addr:street": "Harrison Avenue",
+    "addr:housenumber": "40",
+    "phone": "+1-617-481-9240"
+   }
+  },
+  {
+   "id": "way/770511437",
+   "lat": 42.361936,
+   "lon": -71.048885,
+   "kind": "leisure/marina",
+   "name": "Boston Yacht Haven",
+   "tags": {
+    "name": "Boston Yacht Haven",
+    "leisure": "marina",
+    "website": "https://www.thebostonyachthaven.com/"
+   }
+  },
+  {
+   "id": "node/7623947955",
+   "lat": 42.359154,
+   "lon": -71.054467,
+   "kind": "amenity/bar",
+   "name": "Bostonia Public House",
+   "tags": {
+    "name": "Bostonia Public House",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/8984847320",
+   "lat": 42.365195,
+   "lon": -71.055587,
+   "kind": "shop/bakery",
+   "name": "Bova's Bakery",
+   "tags": {
+    "name": "Bova's Bakery",
+    "shop": "bakery",
+    "addr:street": "Salem Street",
+    "addr:housenumber": "134",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "24/7",
+    "phone": "+1-617-523-5601",
+    "website": "https://bovabakeryboston.net/"
+   }
+  },
+  {
+   "id": "node/7055086885",
+   "lat": 42.354679,
+   "lon": -71.062032,
+   "kind": "shop/books",
+   "name": "Brattle Book Shop",
+   "tags": {
+    "name": "Brattle Book Shop",
+    "shop": "books",
+    "addr:postcode": "02111",
+    "opening_hours": "Mo-Sa 09:00-17:30",
+    "phone": "+1-617-542-0210",
+    "website": "https://www.brattlebookshop.com/"
+   }
+  },
+  {
+   "id": "node/358276809",
+   "lat": 42.356202,
+   "lon": -71.063103,
+   "kind": "amenity/fountain",
+   "name": "Brewer Fountain",
+   "tags": {
+    "name": "Brewer Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/2430572064",
+   "lat": 42.363177,
+   "lon": -71.054876,
+   "kind": "amenity/restaurant",
+   "name": "Bricco",
+   "tags": {
+    "name": "Bricco",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7618780583",
+   "lat": 42.353886,
+   "lon": -71.063129,
+   "kind": "amenity/cinema",
+   "name": "Bright Family Screening Room",
+   "tags": {
+    "name": "Bright Family Screening Room",
+    "amenity": "cinema",
+    "addr:street": "Washington Street",
+    "addr:housenumber": "549"
+   }
+  },
+  {
+   "id": "node/7808903599",
+   "lat": 42.360838,
+   "lon": -71.061723,
+   "kind": "amenity/kindergarten",
+   "name": "Bright Horizons",
+   "tags": {
+    "name": "Bright Horizons",
+    "amenity": "kindergarten",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "100",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+1-617-336-4484",
+    "website": "https://child-care-preschool.brighthorizons.com/MA/Boston/beaconhill/"
+   }
+  },
+  {
+   "id": "way/29809064",
+   "lat": 42.356421,
+   "lon": -71.071375,
+   "kind": "amenity/parking",
+   "name": "Brimmer Street Parking Garage",
+   "tags": {
+    "name": "Brimmer Street Parking Garage",
+    "amenity": "parking",
+    "addr:street": "Brimmer Street",
+    "addr:housenumber": "70",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "phone": "+1-617-742-6863",
+    "website": "https://www.brimmerstreetgarage.com/"
+   }
+  },
+  {
+   "id": "way/29830973",
+   "lat": 42.358575,
+   "lon": -71.054642,
+   "kind": "leisure/park",
+   "name": "Broad St. Park",
+   "tags": {
+    "name": "Broad St. Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/9297344919",
+   "lat": 42.357306,
+   "lon": -71.052623,
+   "kind": "amenity/restaurant",
+   "name": "Broadside Tavern",
+   "tags": {
+    "name": "Broadside Tavern",
+    "amenity": "restaurant",
+    "addr:street": "Broad Street",
+    "addr:housenumber": "99",
+    "addr:postcode": "02110",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 11:00-02:00"
+   }
+  },
+  {
+   "id": "node/6638669086",
+   "lat": 42.358718,
+   "lon": -71.05687,
+   "kind": "amenity/bank",
+   "name": "Brookline Bank",
+   "tags": {
+    "name": "Brookline Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/10963939392",
+   "lat": 42.354311,
+   "lon": -71.055616,
+   "kind": "amenity/bar",
+   "name": "Bubble Bath",
+   "tags": {
+    "name": "Bubble Bath",
+    "amenity": "bar",
+    "opening_hours": "Mo-We 15:00-21:00; Th-Sa 11:00-23:00; Su off"
+   }
+  },
+  {
+   "id": "node/6482887978",
+   "lat": 42.360484,
+   "lon": -71.055451,
+   "kind": "shop/toys",
+   "name": "Build-A-Bear Workshop",
+   "tags": {
+    "name": "Build-A-Bear Workshop",
+    "shop": "toys",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/10957745692",
+   "lat": 42.352636,
+   "lon": -71.052122,
+   "kind": "tourism/information",
+   "name": "Building Boom",
+   "tags": {
+    "name": "Building Boom",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/12949760022",
+   "lat": 42.369097,
+   "lon": -71.059824,
+   "kind": "tourism/information",
+   "name": "Bunker Hill Monument",
+   "tags": {
+    "name": "Bunker Hill Monument",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/14014851888",
+   "lat": 42.351745,
+   "lon": -71.064855,
+   "kind": "amenity/restaurant",
+   "name": "Burg & Shaw",
+   "tags": {
+    "name": "Burg & Shaw",
+    "amenity": "restaurant",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "211",
+    "addr:city": "Boston",
+    "opening_hours": "Tu-Th 11:00-22:00; Fr-Sa 11:00-01:00; Su 14:00-22:00",
+    "website": "https://burgshaw.com/"
+   }
+  },
+  {
+   "id": "node/4378381953",
+   "lat": 42.356318,
+   "lon": -71.061912,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Tremont Street",
+    "addr:housenumber": "128",
+    "addr:postcode": "02108-4702",
+    "addr:city": "Boston",
+    "opening_hours": "07:00-23:00",
+    "phone": "+1 617-556-0034",
+    "website": "https://www.bk.com/store-locator/store/restaurant_6855"
+   }
+  },
+  {
+   "id": "node/5398657321",
+   "lat": 42.355427,
+   "lon": -71.062259,
+   "kind": "amenity/cafe",
+   "name": "Cafe 26",
+   "tags": {
+    "name": "Cafe 26",
+    "amenity": "cafe",
+    "addr:street": "Temple Place",
+    "addr:housenumber": "26",
+    "addr:postcode": "02108",
+    "opening_hours": "Mo-Sa 07:00-19:00; Su 07:00-20:00",
+    "phone": "+1 617 292 2626",
+    "website": "http://cafe26boston.com"
+   }
+  },
+  {
+   "id": "node/7844922363",
+   "lat": 42.36657,
+   "lon": -71.051011,
+   "kind": "amenity/cafe",
+   "name": "Café Amalfi",
+   "tags": {
+    "name": "Café Amalfi",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 07:00-17:00",
+    "website": "https://www.batterywharfhotelboston.com/dining/caf-amalfi"
+   }
+  },
+  {
+   "id": "node/9418257967",
+   "lat": 42.364048,
+   "lon": -71.054038,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Amaro",
+   "tags": {
+    "name": "Cafe Amaro",
+    "amenity": "restaurant",
+    "addr:street": "Hanover Street",
+    "addr:housenumber": "319",
+    "addr:postcode": "02113",
+    "addr:city": "Boston",
+    "opening_hours": "Su-Th 12:00-22:30; Fr-Sa 12:00-23:00",
+    "phone": "+1-857-317-2871",
+    "website": "https://www.cafeamaroboston.com/"
+   }
+  },
+  {
+   "id": "node/9382274419",
+   "lat": 42.354928,
+   "lon": -71.061692,
+   "kind": "amenity/cafe",
+   "name": "Café Bonjour",
+   "tags": {
+    "name": "Café Bonjour",
+    "amenity": "cafe",
+    "addr:street": "Temple Place",
+    "addr:housenumber": "55",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Su 07:00-15:00",
+    "phone": "+1-617-779-0062",
+    "website": "https://www.cafebonjourboston.com/"
+   }
+  },
+  {
+   "id": "node/9374596752",
+   "lat": 42.351571,
+   "lon": -71.061575,
+   "kind": "amenity/cafe",
+   "name": "Cafe Darq",
+   "tags": {
+    "name": "Cafe Darq",
+    "amenity": "cafe",
+    "addr:street": "Beach Street",
+    "addr:housenumber": "40",
+    "addr:postcode": "02111",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Th 08:30-21:00; Fr 08:30-22:00; Sa, Su 09:00-22:00",
+    "website": "https://cafedarq.com/"
+   }
+  },
+  {
+   "id": "node/2708166036",
+   "lat": 42.361007,
+   "lon": -71.064936,
+   "kind": "amenity/fast_food",
+   "name": "Cafe Podima",
+   "tags": {
+    "name": "Cafe Podima",
+    "amenity": "fast_food",
+    "addr:street": "Cambridge Street",
+    "addr:housenumber": "168",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "opening_hours": "11:00-22:50"
+   }
+  },
+  {
+   "id": "way/212123377",
+   "lat": 42.359963,
+   "lon": -71.054772,
+   "kind": "amenity/cafe",
+   "name": "Cafe Pulse",
+   "tags": {
+    "name": "Cafe Pulse",
+    "amenity": "cafe",
+    "addr:street": "Faneuil Hall Square",
+    "addr:housenumber": "199A"
+   }
+  },
+  {
+   "id": "node/3577174750",
+   "lat": 42.364306,
+   "lon": -71.054109,
+   "kind": "amenity/cafe",
+   "name": "Caffé dello Sport",
+   "tags": {
+    "name": "Caffé dello Sport",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7838172395",
+   "lat": 42.367086,
+   "lon": -71.058073,
+   "kind": "amenity/cafe",
+   "name": "Caffé Ducali",
+   "tags": {
+    "name": "Caffé Ducali",
+    "amenity": "cafe",
+    "addr:street": "Causeway Street",
+    "addr:housenumber": "287",
+    "addr:postcode": "02114",
+    "addr:city": "Boston",
+    "website": "https://duca.li/"
+   }
+  },
+  {
+   "id": "node/3217389586",
+   "lat": 42.353442,
+   "lon": -71.062312,
+   "kind": "amenity/cafe",
+   "name": "Caffè Nero",
+   "tags": {
+    "name": "Caffè Nero",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5827030423",
+   "lat": 42.355117,
+   "lon": -71.059764,
+   "kind": "amenity/cafe",
+   "name": "Caffè Nero",
+   "tags": {
+    "name": "Caffè Nero",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa,Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/6977540185",
+   "lat": 42.359324,
+   "lon": -71.060039,
+   "kind": "amenity/cafe",
+   "name": "Caffè Nero",
+   "tags": {
+    "name": "Caffè Nero",
+    "amenity": "cafe",
+    "addr:street": "Center Plaza",
+    "addr:housenumber": "1",
+    "addr:postcode": "02108",
+    "addr:city": "Boston",
+    "opening_hours": "Mo-Fr 07:00-17:00",
+    "phone": "+1-617-765-3731",
+    "website": "https://caffenero.com/us/store/center-plaza-11026/"
+   }
+  }
+ ]
+}

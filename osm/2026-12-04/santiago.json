@@ -1,0 +1,3816 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "santiago",
+ "point": {
+  "lat": -33.4375,
+  "lon": -70.65
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:53:54.389Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/345037494",
+   "lat": -33.437735,
+   "lon": -70.642377,
+   "kind": "amenity/courthouse",
+   "name": "1 a 9 Juzgado del Trabajo y 2 Juzgado de Letras",
+   "tags": {
+    "name": "1 a 9 Juzgado del Trabajo y 2 Juzgado de Letras",
+    "amenity": "courthouse",
+    "addr:street": "Merced",
+    "addr:housenumber": "360",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "relation/15542674",
+   "lat": -33.436101,
+   "lon": -70.647545,
+   "kind": "amenity/police",
+   "name": "1 Comisaría Santiago Central",
+   "tags": {
+    "name": "1 Comisaría Santiago Central",
+    "amenity": "police",
+    "addr:street": "Santo Domingo",
+    "addr:housenumber": "714",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/48862946",
+   "lat": -33.439908,
+   "lon": -70.65701,
+   "kind": "amenity/courthouse",
+   "name": "1° al 30° Juzgados Civiles de Santiago",
+   "tags": {
+    "name": "1° al 30° Juzgados Civiles de Santiago",
+    "amenity": "courthouse",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1409",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4881013279",
+   "lat": -33.433139,
+   "lon": -70.658315,
+   "kind": "amenity/courthouse",
+   "name": "1° al 4° Juzgados de Familia de Santiago",
+   "tags": {
+    "name": "1° al 4° Juzgados de Familia de Santiago",
+    "amenity": "courthouse",
+    "addr:street": "General Mackenna",
+    "addr:housenumber": "1477"
+   }
+  },
+  {
+   "id": "node/10967136519",
+   "lat": -33.433002,
+   "lon": -70.657678,
+   "kind": "amenity/courthouse",
+   "name": "1° al 5° Juzgado Policía Local Santiago",
+   "tags": {
+    "name": "1° al 5° Juzgado Policía Local Santiago",
+    "amenity": "courthouse"
+   }
+  },
+  {
+   "id": "node/4881013278",
+   "lat": -33.432738,
+   "lon": -70.659046,
+   "kind": "amenity/courthouse",
+   "name": "1° Juzgado de Letras del Trabajo - Juzgados De Cobranza Laboral y Previsional Santiago",
+   "tags": {
+    "name": "1° Juzgado de Letras del Trabajo - Juzgados De Cobranza Laboral y Previsional Santiago",
+    "amenity": "courthouse",
+    "addr:street": "San Martín",
+    "addr:housenumber": "950"
+   }
+  },
+  {
+   "id": "node/11887996226",
+   "lat": -33.440644,
+   "lon": -70.657349,
+   "kind": "amenity/restaurant",
+   "name": "17/24 Resto & Coffee",
+   "tags": {
+    "name": "17/24 Resto & Coffee",
+    "amenity": "restaurant",
+    "addr:street": "Huérfanos Interior",
+    "addr:housenumber": "1460",
+    "addr:postcode": "17/24 Resto & Coffee",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 09:00-22:00"
+   }
+  },
+  {
+   "id": "way/176184319",
+   "lat": -33.437248,
+   "lon": -70.643144,
+   "kind": "amenity/fire_station",
+   "name": "1ª Compañía del Cuerpo de Bomberos de Santiago",
+   "tags": {
+    "name": "1ª Compañía del Cuerpo de Bomberos de Santiago",
+    "amenity": "fire_station",
+    "addr:street": "José Miguel de la Barra",
+    "addr:housenumber": "411",
+    "addr:postcode": "8320000",
+    "addr:city": "Santiago",
+    "opening_hours": "24/7",
+    "phone": "+56226332033",
+    "website": "https://laprimeracbs.cl",
+    "contact:website": "https://laprimeracbs.cl"
+   }
+  },
+  {
+   "id": "node/5750496866",
+   "lat": -33.439265,
+   "lon": -70.654131,
+   "kind": "amenity/courthouse",
+   "name": "2° Tribunal Ambiental",
+   "tags": {
+    "name": "2° Tribunal Ambiental",
+    "amenity": "courthouse",
+    "addr:street": "Morandé",
+    "addr:housenumber": "360",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/2102183331",
+   "lat": -33.438055,
+   "lon": -70.639241,
+   "kind": "amenity/cafe",
+   "name": "202",
+   "tags": {
+    "name": "202",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13259807321",
+   "lat": -33.437679,
+   "lon": -70.655067,
+   "kind": "office/notary",
+   "name": "23° Notaria de Santiago, Renata Gonzalez",
+   "tags": {
+    "name": "23° Notaria de Santiago, Renata Gonzalez",
+    "office": "notary"
+   }
+  },
+  {
+   "id": "way/1197249693",
+   "lat": -33.432662,
+   "lon": -70.647518,
+   "kind": "amenity/fire_station",
+   "name": "2ª Compañía del Cuerpo de Bomberos de Santiago",
+   "tags": {
+    "name": "2ª Compañía del Cuerpo de Bomberos de Santiago",
+    "amenity": "fire_station",
+    "addr:street": "Avenida Santa María",
+    "addr:housenumber": "499",
+    "addr:postcode": "8420000",
+    "addr:city": "Recoleta",
+    "opening_hours": "24/7",
+    "website": "https://www.segundacbs.cl",
+    "contact:website": "https://www.segundacbs.cl"
+   }
+  },
+  {
+   "id": "node/2186777558",
+   "lat": -33.441896,
+   "lon": -70.658589,
+   "kind": "amenity/police",
+   "name": "3 Comisaría Santiago",
+   "tags": {
+    "name": "3 Comisaría Santiago",
+    "amenity": "police",
+    "addr:street": "Elias Fernandez Albano",
+    "addr:housenumber": "165",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/3700537110",
+   "lat": -33.43669,
+   "lon": -70.653875,
+   "kind": "amenity/police",
+   "name": "32 Comisaría del Tránsito",
+   "tags": {
+    "name": "32 Comisaría del Tránsito",
+    "amenity": "police",
+    "addr:street": "Santo Domingo",
+    "addr:housenumber": "1180",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4028247480",
+   "lat": -33.439077,
+   "lon": -70.641432,
+   "kind": "amenity/cafe",
+   "name": "339",
+   "tags": {
+    "name": "339",
+    "amenity": "cafe",
+    "addr:street": "Padre Luis de Valdivia",
+    "addr:housenumber": "339"
+   }
+  },
+  {
+   "id": "node/11504803113",
+   "lat": -33.438248,
+   "lon": -70.641235,
+   "kind": "amenity/cafe",
+   "name": "3841 Coffee Roasters",
+   "tags": {
+    "name": "3841 Coffee Roasters",
+    "amenity": "cafe",
+    "addr:street": "José Victorino Lastarria",
+    "addr:housenumber": "288",
+    "addr:postcode": "8320126",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/1152472365",
+   "lat": -33.436748,
+   "lon": -70.658207,
+   "kind": "amenity/fire_station",
+   "name": "4ª Compañía del Cuerpo de Bomberos de Santiago",
+   "tags": {
+    "name": "4ª Compañía del Cuerpo de Bomberos de Santiago",
+    "amenity": "fire_station",
+    "addr:street": "Santo Domingo",
+    "addr:housenumber": "1495",
+    "addr:postcode": "8320000",
+    "addr:city": "Santiago",
+    "opening_hours": "24/7",
+    "phone": "+56226931311",
+    "website": "https://www.pompefrancesantiago.cl",
+    "contact:website": "https://www.pompefrancesantiago.cl"
+   }
+  },
+  {
+   "id": "way/520412557",
+   "lat": -33.446194,
+   "lon": -70.654064,
+   "kind": "amenity/fire_station",
+   "name": "5ª Compañía del Cuerpo de Bomberos de Santiago",
+   "tags": {
+    "name": "5ª Compañía del Cuerpo de Bomberos de Santiago",
+    "amenity": "fire_station",
+    "addr:street": "Nataniel Cox",
+    "addr:housenumber": "85",
+    "addr:postcode": "8320000",
+    "addr:city": "Santiago",
+    "opening_hours": "24/7",
+    "phone": "+56226982161",
+    "website": "https://www.quinta.cl",
+    "contact:website": "https://www.quinta.cl"
+   }
+  },
+  {
+   "id": "way/447235946",
+   "lat": -33.432536,
+   "lon": -70.647649,
+   "kind": "amenity/fire_station",
+   "name": "8ª Compañía del Cuerpo de Bomberos de Santiago",
+   "tags": {
+    "name": "8ª Compañía del Cuerpo de Bomberos de Santiago",
+    "amenity": "fire_station",
+    "addr:street": "Bellavista",
+    "addr:housenumber": "594",
+    "addr:postcode": "8420000",
+    "addr:city": "Recoleta",
+    "opening_hours": "24/7",
+    "phone": "+56227374843",
+    "website": "https://octavabomberos.cl/",
+    "contact:website": "https://octavabomberos.cl/"
+   }
+  },
+  {
+   "id": "node/4473657009",
+   "lat": -33.445723,
+   "lon": -70.647013,
+   "kind": "office/company",
+   "name": "A Editorial Antártica",
+   "tags": {
+    "name": "A Editorial Antártica",
+    "office": "company",
+    "addr:street": "San Francisco"
+   }
+  },
+  {
+   "id": "node/10970162395",
+   "lat": -33.439527,
+   "lon": -70.642965,
+   "kind": "tourism/artwork",
+   "name": "A los protestantes, ateos y suicidas",
+   "tags": {
+    "name": "A los protestantes, ateos y suicidas",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2546272554",
+   "lat": -33.43816,
+   "lon": -70.64898,
+   "kind": "amenity/fast_food",
+   "name": "A Tope",
+   "tags": {
+    "name": "A Tope",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4455210090",
+   "lat": -33.441656,
+   "lon": -70.660918,
+   "kind": "shop/convenience",
+   "name": "A.E. Markets Enrique",
+   "tags": {
+    "name": "A.E. Markets Enrique",
+    "shop": "convenience",
+    "addr:street": "Agustinas",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/429509989",
+   "lat": -33.437145,
+   "lon": -70.641562,
+   "kind": "amenity/cafe",
+   "name": "Abarzúa",
+   "tags": {
+    "name": "Abarzúa",
+    "amenity": "cafe",
+    "addr:street": "Merced",
+    "addr:housenumber": "337",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/9554932381",
+   "lat": -33.44363,
+   "lon": -70.643628,
+   "kind": "amenity/driving_school",
+   "name": "ABC",
+   "tags": {
+    "name": "ABC",
+    "amenity": "driving_school",
+    "addr:street": "Marcoleta",
+    "addr:housenumber": "532"
+   }
+  },
+  {
+   "id": "node/1652792006",
+   "lat": -33.44112,
+   "lon": -70.650863,
+   "kind": "shop/department_store",
+   "name": "abc La Polar",
+   "tags": {
+    "name": "abc La Polar",
+    "shop": "department_store",
+    "addr:street": "Ahumada",
+    "addr:housenumber": "178",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4455266010",
+   "lat": -33.442286,
+   "lon": -70.648874,
+   "kind": "shop/department_store",
+   "name": "Abcdin",
+   "tags": {
+    "name": "Abcdin",
+    "shop": "department_store",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/10996442226",
+   "lat": -33.440919,
+   "lon": -70.641328,
+   "kind": "tourism/artwork",
+   "name": "Abdón Cifuentes",
+   "tags": {
+    "name": "Abdón Cifuentes",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4474232713",
+   "lat": -33.445883,
+   "lon": -70.648655,
+   "kind": "amenity/restaurant",
+   "name": "Abo Sultan",
+   "tags": {
+    "name": "Abo Sultan",
+    "amenity": "restaurant",
+    "addr:street": "Alonso de Ovalle"
+   }
+  },
+  {
+   "id": "node/11453340556",
+   "lat": -33.436512,
+   "lon": -70.638749,
+   "kind": "tourism/artwork",
+   "name": "Abraham Lincoln",
+   "tags": {
+    "name": "Abraham Lincoln",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4645854489",
+   "lat": -33.429916,
+   "lon": -70.645247,
+   "kind": "amenity/restaurant",
+   "name": "Abu el Reem",
+   "tags": {
+    "name": "Abu el Reem",
+    "amenity": "restaurant",
+    "addr:street": "Santa Filomena",
+    "addr:housenumber": "462",
+    "opening_hours": "Mo-Sa 09:30-18:00"
+   }
+  },
+  {
+   "id": "way/1149517059",
+   "lat": -33.437147,
+   "lon": -70.645138,
+   "kind": "office/research",
+   "name": "Academia Chilena de Ciencias",
+   "tags": {
+    "name": "Academia Chilena de Ciencias",
+    "office": "research",
+    "addr:street": "Pasaje Almirante Montt",
+    "addr:housenumber": "454",
+    "addr:city": "Santiago",
+    "website": "https://www.academiadeciencias.cl/"
+   }
+  },
+  {
+   "id": "node/10981793609",
+   "lat": -33.437246,
+   "lon": -70.645015,
+   "kind": "office/research",
+   "name": "Academia Chilena de Ciencias Sociales, Políticas y Morales",
+   "tags": {
+    "name": "Academia Chilena de Ciencias Sociales, Políticas y Morales",
+    "office": "research",
+    "addr:street": "Pasaje Almirante Montt",
+    "addr:city": "Santiago",
+    "website": "https://acspm.cl/"
+   }
+  },
+  {
+   "id": "node/10981793610",
+   "lat": -33.437308,
+   "lon": -70.644818,
+   "kind": "office/foundation",
+   "name": "Academia Chilena de la Historia",
+   "tags": {
+    "name": "Academia Chilena de la Historia",
+    "office": "foundation",
+    "addr:street": "Pasaje Almirante Montt",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/10981793608",
+   "lat": -33.437002,
+   "lon": -70.644856,
+   "kind": "office/research",
+   "name": "Academia Chilena de la Lengua",
+   "tags": {
+    "name": "Academia Chilena de la Lengua",
+    "office": "research",
+    "addr:street": "Pasaje Almirante Montt",
+    "addr:housenumber": "453",
+    "addr:city": "Santiago",
+    "website": "https://academiachilenadelalengua.cl/academia/"
+   }
+  },
+  {
+   "id": "node/1280827736",
+   "lat": -33.44215,
+   "lon": -70.651707,
+   "kind": "office/government",
+   "name": "Academia Diplomática de Chile \"Andrés Bello\"",
+   "tags": {
+    "name": "Academia Diplomática de Chile \"Andrés Bello\"",
+    "office": "government",
+    "addr:street": "Moneda",
+    "addr:housenumber": "1096",
+    "addr:city": "Santiago",
+    "phone": "+56 (2) 2 827 4658",
+    "website": "https://academiadiplomatica.cl/"
+   }
+  },
+  {
+   "id": "node/4452573330",
+   "lat": -33.440763,
+   "lon": -70.661575,
+   "kind": "office/educational_institution",
+   "name": "Academia Nacional de Seguridad de Chile",
+   "tags": {
+    "name": "Academia Nacional de Seguridad de Chile",
+    "office": "educational_institution",
+    "addr:street": "Huérfanos"
+   }
+  },
+  {
+   "id": "node/979570629",
+   "lat": -33.446179,
+   "lon": -70.657097,
+   "kind": "leisure/dance",
+   "name": "Academia Salsantiago",
+   "tags": {
+    "name": "Academia Salsantiago",
+    "leisure": "dance",
+    "addr:street": "San Ignacio",
+    "addr:housenumber": "30",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4455705205",
+   "lat": -33.432586,
+   "lon": -70.645633,
+   "kind": "amenity/dojo",
+   "name": "Academia Tiger Yoon",
+   "tags": {
+    "name": "Academia Tiger Yoon",
+    "amenity": "dojo",
+    "addr:street": "Bellavista"
+   }
+  },
+  {
+   "id": "node/4455393094",
+   "lat": -33.440161,
+   "lon": -70.648621,
+   "kind": "amenity/fast_food",
+   "name": "Açaí Concept",
+   "tags": {
+    "name": "Açaí Concept",
+    "amenity": "fast_food",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/12140277541",
+   "lat": -33.440104,
+   "lon": -70.649061,
+   "kind": "shop/tea",
+   "name": "Adagio Teas",
+   "tags": {
+    "name": "Adagio Teas",
+    "shop": "tea"
+   }
+  },
+  {
+   "id": "node/4421532811",
+   "lat": -33.438975,
+   "lon": -70.654258,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Compañía de Jesús",
+    "addr:housenumber": "1214",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/4653099834",
+   "lat": -33.435639,
+   "lon": -70.654004,
+   "kind": "office/union",
+   "name": "Adipgen",
+   "tags": {
+    "name": "Adipgen",
+    "office": "union",
+    "addr:street": "Rosas",
+    "addr:housenumber": "1190",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/12825024916",
+   "lat": -33.437127,
+   "lon": -70.658529,
+   "kind": "office/company",
+   "name": "Administradora de Fondos de Cesantía",
+   "tags": {
+    "name": "Administradora de Fondos de Cesantía",
+    "office": "company",
+    "addr:street": "Santo Domingo",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4454014522",
+   "lat": -33.437331,
+   "lon": -70.652201,
+   "kind": "amenity/bureau_de_change",
+   "name": "Afex",
+   "tags": {
+    "name": "Afex",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/4455364883",
+   "lat": -33.440947,
+   "lon": -70.65169,
+   "kind": "shop/yes",
+   "name": "Afex",
+   "tags": {
+    "name": "Afex",
+    "shop": "yes",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/4454070580",
+   "lat": -33.436176,
+   "lon": -70.657248,
+   "kind": "office/company",
+   "name": "AFP Modelo",
+   "tags": {
+    "name": "AFP Modelo",
+    "office": "company",
+    "addr:street": "Amunátegui",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4530615690",
+   "lat": -33.441161,
+   "lon": -70.64708,
+   "kind": "office/insurance",
+   "name": "AFP Plan Vital",
+   "tags": {
+    "name": "AFP Plan Vital",
+    "office": "insurance",
+    "addr:street": "Tenderini",
+    "addr:housenumber": "127 - 137",
+    "opening_hours": "Mo-Fr 08:45-05:15",
+    "phone": "6005000800"
+   }
+  },
+  {
+   "id": "node/10917526066",
+   "lat": -33.441569,
+   "lon": -70.655051,
+   "kind": "office/government",
+   "name": "Agencia Chilena de Cooperación Internacional para el Desarrollo",
+   "tags": {
+    "name": "Agencia Chilena de Cooperación Internacional para el Desarrollo",
+    "office": "government",
+    "addr:street": "Teatinos",
+    "addr:housenumber": "180",
+    "addr:city": "Santiago",
+    "phone": "+56 2 28275700",
+    "website": "https://www.agci.cl/"
+   }
+  },
+  {
+   "id": "node/4455403635",
+   "lat": -33.443479,
+   "lon": -70.650927,
+   "kind": "office/government",
+   "name": "Agencia Chilena para la Calidad e Inocuidad Alimentaria",
+   "tags": {
+    "name": "Agencia Chilena para la Calidad e Inocuidad Alimentaria",
+    "office": "government",
+    "addr:street": "Nueva York",
+    "addr:housenumber": "17",
+    "addr:city": "Santiago",
+    "website": "https://www.achipia.gob.cl/"
+   }
+  },
+  {
+   "id": "node/14434354860",
+   "lat": -33.445727,
+   "lon": -70.65284,
+   "kind": "office/company",
+   "name": "Agencia de Aduanas Aquiles Pérez",
+   "tags": {
+    "name": "Agencia de Aduanas Aquiles Pérez",
+    "office": "company",
+    "addr:street": "Paseo Bulnes",
+    "addr:housenumber": "80",
+    "addr:postcode": "8330336",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+56 2 3375 9971",
+    "website": "https://agenciaperezg.cl"
+   }
+  },
+  {
+   "id": "node/12064167242",
+   "lat": -33.439171,
+   "lon": -70.654398,
+   "kind": "office/government",
+   "name": "Agencia de Calidad de la Educación",
+   "tags": {
+    "name": "Agencia de Calidad de la Educación",
+    "office": "government",
+    "addr:city": "Santiago",
+    "website": "https://www.agenciaeducacion.cl/"
+   }
+  },
+  {
+   "id": "node/10917526065",
+   "lat": -33.440242,
+   "lon": -70.648761,
+   "kind": "office/government",
+   "name": "Agencia de Sustentabilidad y Cambio Climático",
+   "tags": {
+    "name": "Agencia de Sustentabilidad y Cambio Climático",
+    "office": "government",
+    "addr:street": "Agustinas",
+    "addr:city": "Santiago",
+    "website": "http://www.ascc.cl/"
+   }
+  },
+  {
+   "id": "node/10777132871",
+   "lat": -33.442859,
+   "lon": -70.6547,
+   "kind": "office/government",
+   "name": "Agencia Nacional de Ciberseguridad",
+   "tags": {
+    "name": "Agencia Nacional de Ciberseguridad",
+    "office": "government",
+    "addr:street": "Teatinos",
+    "addr:housenumber": "92",
+    "addr:city": "Santiago",
+    "opening_hours": "24/7",
+    "website": "https://www.csirt.gob.cl/"
+   }
+  },
+  {
+   "id": "node/11005206251",
+   "lat": -33.441422,
+   "lon": -70.647005,
+   "kind": "office/government",
+   "name": "Agencia Nacional de Inteligencia",
+   "tags": {
+    "name": "Agencia Nacional de Inteligencia",
+    "office": "government",
+    "addr:street": "Tenderini",
+    "addr:housenumber": "115",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/827558319",
+   "lat": -33.442125,
+   "lon": -70.655701,
+   "kind": "office/government",
+   "name": "Agencia Nacional de Investigación y Desarrollo",
+   "tags": {
+    "name": "Agencia Nacional de Investigación y Desarrollo",
+    "office": "government",
+    "addr:street": "Moneda",
+    "addr:housenumber": "1375",
+    "addr:city": "Santiago",
+    "phone": "+56 2 23654400",
+    "website": "https://anid.cl/"
+   }
+  },
+  {
+   "id": "way/1150971450",
+   "lat": -33.432682,
+   "lon": -70.65713,
+   "kind": "office/water_utility",
+   "name": "Aguas Andinas",
+   "tags": {
+    "name": "Aguas Andinas",
+    "office": "water_utility"
+   }
+  },
+  {
+   "id": "node/4843741026",
+   "lat": -33.439881,
+   "lon": -70.653316,
+   "kind": "shop/travel_agency",
+   "name": "Aguiastour Chile",
+   "tags": {
+    "name": "Aguiastour Chile",
+    "shop": "travel_agency",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1160"
+   }
+  },
+  {
+   "id": "way/896254167",
+   "lat": -33.440925,
+   "lon": -70.648703,
+   "kind": "amenity/monastery",
+   "name": "Agustinos",
+   "tags": {
+    "name": "Agustinos",
+    "amenity": "monastery",
+    "addr:street": "Paseo Estado",
+    "addr:housenumber": "185",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4452590260",
+   "lat": -33.43918,
+   "lon": -70.648337,
+   "kind": "amenity/cafe",
+   "name": "Aí Tea",
+   "tags": {
+    "name": "Aí Tea",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4453860044",
+   "lat": -33.441339,
+   "lon": -70.658135,
+   "kind": "amenity/restaurant",
+   "name": "Aji Seco",
+   "tags": {
+    "name": "Aji Seco",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/890546955",
+   "lat": -33.436715,
+   "lon": -70.648763,
+   "kind": "amenity/restaurant",
+   "name": "Aji Seco",
+   "tags": {
+    "name": "Aji Seco",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/447311473",
+   "lat": -33.428221,
+   "lon": -70.654752,
+   "kind": "amenity/restaurant",
+   "name": "Ají Seco",
+   "tags": {
+    "name": "Ají Seco",
+    "amenity": "restaurant",
+    "addr:street": "Picarte",
+    "addr:city": "Independencia"
+   }
+  },
+  {
+   "id": "node/4422892745",
+   "lat": -33.432097,
+   "lon": -70.642409,
+   "kind": "amenity/bar",
+   "name": "Akitu",
+   "tags": {
+    "name": "Akitu",
+    "amenity": "bar",
+    "addr:street": "Loreto"
+   }
+  },
+  {
+   "id": "node/4453860043",
+   "lat": -33.441265,
+   "lon": -70.658071,
+   "kind": "amenity/restaurant",
+   "name": "Al Merken 2.0",
+   "tags": {
+    "name": "Al Merken 2.0",
+    "amenity": "restaurant",
+    "addr:street": "San Martín"
+   }
+  },
+  {
+   "id": "node/3726495925",
+   "lat": -33.439965,
+   "lon": -70.656308,
+   "kind": "amenity/restaurant",
+   "name": "Al-Jazeera",
+   "tags": {
+    "name": "Al-Jazeera",
+    "amenity": "restaurant",
+    "phone": "+56226724489"
+   }
+  },
+  {
+   "id": "node/1824712348",
+   "lat": -33.441135,
+   "lon": -70.641698,
+   "kind": "amenity/bicycle_parking",
+   "name": "Alameda UC",
+   "tags": {
+    "name": "Alameda UC",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4466585934",
+   "lat": -33.445466,
+   "lon": -70.64734,
+   "kind": "shop/yes",
+   "name": "Alba Rosa",
+   "tags": {
+    "name": "Alba Rosa",
+    "shop": "yes",
+    "addr:street": "Alonso de Ovalle"
+   }
+  },
+  {
+   "id": "node/2545252872",
+   "lat": -33.439349,
+   "lon": -70.645987,
+   "kind": "amenity/restaurant",
+   "name": "Albedrio",
+   "tags": {
+    "name": "Albedrio",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12377401697",
+   "lat": -33.432137,
+   "lon": -70.653439,
+   "kind": "tourism/artwork",
+   "name": "Alberto Hurtado",
+   "tags": {
+    "name": "Alberto Hurtado",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2538589917",
+   "lat": -33.432716,
+   "lon": -70.642546,
+   "kind": "amenity/restaurant",
+   "name": "Alcobri",
+   "tags": {
+    "name": "Alcobri",
+    "amenity": "restaurant",
+    "addr:street": "Loreto",
+    "addr:housenumber": "100"
+   }
+  },
+  {
+   "id": "node/4453553303",
+   "lat": -33.437916,
+   "lon": -70.657822,
+   "kind": "amenity/restaurant",
+   "name": "Alcusa",
+   "tags": {
+    "name": "Alcusa",
+    "amenity": "restaurant",
+    "addr:street": "Catedral"
+   }
+  },
+  {
+   "id": "node/4446404320",
+   "lat": -33.429063,
+   "lon": -70.653863,
+   "kind": "shop/yes",
+   "name": "Aldecort",
+   "tags": {
+    "name": "Aldecort",
+    "shop": "yes",
+    "addr:street": "Avenida Independencia"
+   }
+  },
+  {
+   "id": "node/4455233217",
+   "lat": -33.439738,
+   "lon": -70.649668,
+   "kind": "shop/yes",
+   "name": "Aldo",
+   "tags": {
+    "name": "Aldo",
+    "shop": "yes",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/4446190513",
+   "lat": -33.428496,
+   "lon": -70.65495,
+   "kind": "amenity/clinic",
+   "name": "Alfamédica",
+   "tags": {
+    "name": "Alfamédica",
+    "amenity": "clinic",
+    "addr:street": "Lastra"
+   }
+  },
+  {
+   "id": "node/13932546586",
+   "lat": -33.447091,
+   "lon": -70.652975,
+   "kind": "tourism/artwork",
+   "name": "Alfredo Santa María",
+   "tags": {
+    "name": "Alfredo Santa María",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4506784289",
+   "lat": -33.439855,
+   "lon": -70.656069,
+   "kind": "shop/confectionery",
+   "name": "Algrano",
+   "tags": {
+    "name": "Algrano",
+    "shop": "confectionery",
+    "phone": "+56996097231"
+   }
+  },
+  {
+   "id": "node/4453957652",
+   "lat": -33.442509,
+   "lon": -70.657617,
+   "kind": "shop/yes",
+   "name": "Alicia Fran",
+   "tags": {
+    "name": "Alicia Fran",
+    "shop": "yes",
+    "addr:street": "San Martín"
+   }
+  },
+  {
+   "id": "node/2622299771",
+   "lat": -33.43682,
+   "lon": -70.647682,
+   "kind": "shop/variety_store",
+   "name": "AliStore",
+   "tags": {
+    "name": "AliStore",
+    "shop": "variety_store",
+    "addr:street": "Monjitas",
+    "addr:housenumber": "739",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 08:30-22:00; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/4455378516",
+   "lat": -33.441969,
+   "lon": -70.649299,
+   "kind": "shop/nutrition_supplements",
+   "name": "All Nutrition",
+   "tags": {
+    "name": "All Nutrition",
+    "shop": "nutrition_supplements",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/5729311065",
+   "lat": -33.445267,
+   "lon": -70.649297,
+   "kind": "shop/yes",
+   "name": "Almacen",
+   "tags": {
+    "name": "Almacen",
+    "shop": "yes",
+    "addr:street": "Serrano",
+    "addr:housenumber": "72"
+   }
+  },
+  {
+   "id": "node/890542968",
+   "lat": -33.437681,
+   "lon": -70.644038,
+   "kind": "shop/convenience",
+   "name": "Almacen",
+   "tags": {
+    "name": "Almacen",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/11034685805",
+   "lat": -33.444194,
+   "lon": -70.648058,
+   "kind": "amenity/cafe",
+   "name": "Almacén Canela y Cilantro",
+   "tags": {
+    "name": "Almacén Canela y Cilantro",
+    "amenity": "cafe",
+    "addr:street": "Londres",
+    "addr:housenumber": "34",
+    "addr:postcode": "8331009",
+    "phone": "+56956953013",
+    "website": "https://instagram.com/canelaycilantro.cl"
+   }
+  },
+  {
+   "id": "node/3748048526",
+   "lat": -33.440797,
+   "lon": -70.640895,
+   "kind": "shop/gift",
+   "name": "Almacén UC",
+   "tags": {
+    "name": "Almacén UC",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4446246633",
+   "lat": -33.442097,
+   "lon": -70.651594,
+   "kind": "shop/clothes",
+   "name": "AlmaMIA",
+   "tags": {
+    "name": "AlmaMIA",
+    "shop": "clothes",
+    "addr:street": "Moneda",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4444774363",
+   "lat": -33.429926,
+   "lon": -70.644027,
+   "kind": "amenity/fast_food",
+   "name": "Almuerzos",
+   "tags": {
+    "name": "Almuerzos",
+    "amenity": "fast_food",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/5729311067",
+   "lat": -33.44605,
+   "lon": -70.649045,
+   "kind": "amenity/pharmacy",
+   "name": "Alquimia",
+   "tags": {
+    "name": "Alquimia",
+    "amenity": "pharmacy",
+    "addr:street": "Serrano",
+    "addr:housenumber": "108"
+   }
+  },
+  {
+   "id": "node/1956929897",
+   "lat": -33.443609,
+   "lon": -70.644488,
+   "kind": "shop/hairdresser",
+   "name": "Alta Peluqueria",
+   "tags": {
+    "name": "Alta Peluqueria",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/10702579775",
+   "lat": -33.445719,
+   "lon": -70.653321,
+   "kind": "tourism/museum",
+   "name": "Altar de la Patria",
+   "tags": {
+    "name": "Altar de la Patria",
+    "tourism": "museum",
+    "addr:street": "Avenida Presidente Bulnes",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/470328561",
+   "lat": -33.437284,
+   "lon": -70.642163,
+   "kind": "amenity/cafe",
+   "name": "Ambrosía",
+   "tags": {
+    "name": "Ambrosía",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7243610986",
+   "lat": -33.438651,
+   "lon": -70.641518,
+   "kind": "tourism/artwork",
+   "name": "Amor",
+   "tags": {
+    "name": "Amor",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4455478825",
+   "lat": -33.439362,
+   "lon": -70.649374,
+   "kind": "shop/clothes",
+   "name": "Amphora",
+   "tags": {
+    "name": "Amphora",
+    "shop": "clothes",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/4444780939",
+   "lat": -33.429694,
+   "lon": -70.645824,
+   "kind": "shop/yes",
+   "name": "Amush",
+   "tags": {
+    "name": "Amush",
+    "shop": "yes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/5123145723",
+   "lat": -33.433934,
+   "lon": -70.653377,
+   "kind": "shop/hairdresser",
+   "name": "Ana Internacional",
+   "tags": {
+    "name": "Ana Internacional",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/470328567",
+   "lat": -33.436784,
+   "lon": -70.644529,
+   "kind": "tourism/hotel",
+   "name": "Andes Hostel",
+   "tags": {
+    "name": "Andes Hostel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4453598130",
+   "lat": -33.439567,
+   "lon": -70.6608,
+   "kind": "shop/convenience",
+   "name": "Andreani Ltda.",
+   "tags": {
+    "name": "Andreani Ltda.",
+    "shop": "convenience",
+    "addr:street": "Guardiamarina Ernesto Riquelme"
+   }
+  },
+  {
+   "id": "node/10683504076",
+   "lat": -33.444228,
+   "lon": -70.651076,
+   "kind": "tourism/artwork",
+   "name": "Andrés Bello",
+   "tags": {
+    "name": "Andrés Bello",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12219860237",
+   "lat": -33.445332,
+   "lon": -70.658747,
+   "kind": "office/union",
+   "name": "ANEF",
+   "tags": {
+    "name": "ANEF",
+    "office": "union",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins",
+    "addr:housenumber": "1603",
+    "addr:city": "Santiago",
+    "website": "https://www.anef.cl/"
+   }
+  },
+  {
+   "id": "node/4453818842",
+   "lat": -33.437069,
+   "lon": -70.647743,
+   "kind": "shop/clothes",
+   "name": "Angel Jeans",
+   "tags": {
+    "name": "Angel Jeans",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4455233203",
+   "lat": -33.440314,
+   "lon": -70.649595,
+   "kind": "shop/shoes",
+   "name": "Ansonia",
+   "tags": {
+    "name": "Ansonia",
+    "shop": "shoes",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "way/447523184",
+   "lat": -33.442263,
+   "lon": -70.651366,
+   "kind": "amenity/place_of_worship",
+   "name": "Antigua Iglesia de Las Agustinas",
+   "tags": {
+    "name": "Antigua Iglesia de Las Agustinas",
+    "amenity": "place_of_worship",
+    "addr:street": "Moneda",
+    "addr:housenumber": "1050",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/470328574",
+   "lat": -33.43737,
+   "lon": -70.644159,
+   "kind": "tourism/hotel",
+   "name": "Apart Hotel Bellas Artes",
+   "tags": {
+    "name": "Apart Hotel Bellas Artes",
+    "tourism": "hotel",
+    "addr:street": "Mosqueto",
+    "addr:housenumber": "403"
+   }
+  },
+  {
+   "id": "node/1841297391",
+   "lat": -33.437691,
+   "lon": -70.644066,
+   "kind": "tourism/hotel",
+   "name": "Apart Hotel Boutique Bellas Artes",
+   "tags": {
+    "name": "Apart Hotel Boutique Bellas Artes",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/1841300602",
+   "lat": -33.439226,
+   "lon": -70.645056,
+   "kind": "tourism/hotel",
+   "name": "Apart Hotel Torre Tagle",
+   "tags": {
+    "name": "Apart Hotel Torre Tagle",
+    "tourism": "hotel",
+    "addr:street": "Huérfanos"
+   }
+  },
+  {
+   "id": "node/7570174548",
+   "lat": -33.437771,
+   "lon": -70.649746,
+   "kind": "tourism/artwork",
+   "name": "Apóstol Santiago",
+   "tags": {
+    "name": "Apóstol Santiago",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4448170682",
+   "lat": -33.436057,
+   "lon": -70.64855,
+   "kind": "office/company",
+   "name": "Apu Linti",
+   "tags": {
+    "name": "Apu Linti",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/444832384",
+   "lat": -33.434057,
+   "lon": -70.64004,
+   "kind": "amenity/fuel",
+   "name": "Aramco",
+   "tags": {
+    "name": "Aramco",
+    "amenity": "fuel",
+    "addr:street": "Bellavista",
+    "addr:housenumber": "135",
+    "addr:city": "Recoleta"
+   }
+  },
+  {
+   "id": "node/12154027319",
+   "lat": -33.445456,
+   "lon": -70.649414,
+   "kind": "shop/travel_agency",
+   "name": "Arcadia Viajes Chile",
+   "tags": {
+    "name": "Arcadia Viajes Chile",
+    "shop": "travel_agency",
+    "addr:street": "Serrano",
+    "addr:housenumber": "Serrano 73, torre Snap, piso 3 oficina 313",
+    "addr:postcode": "8330130",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+56990892278"
+   }
+  },
+  {
+   "id": "node/8505155044",
+   "lat": -33.429287,
+   "lon": -70.653281,
+   "kind": "tourism/artwork",
+   "name": "Arcángel Rafael",
+   "tags": {
+    "name": "Arcángel Rafael",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12116044279",
+   "lat": -33.438523,
+   "lon": -70.649955,
+   "kind": "office/union",
+   "name": "ARCHI Asociación De Radiodifusores De Chile",
+   "tags": {
+    "name": "ARCHI Asociación De Radiodifusores De Chile",
+    "office": "union",
+    "addr:street": "Pasaje Matte",
+    "addr:city": "Santiago",
+    "website": "https://www.archi.cl/"
+   }
+  },
+  {
+   "id": "node/11949131845",
+   "lat": -33.444634,
+   "lon": -70.650561,
+   "kind": "amenity/library",
+   "name": "Archivo Central Andrés Bello",
+   "tags": {
+    "name": "Archivo Central Andrés Bello",
+    "amenity": "library",
+    "addr:street": "Arturo Prat",
+    "addr:housenumber": "23",
+    "addr:city": "Santiago",
+    "website": "https://www.archivobello.uchile.cl/"
+   }
+  },
+  {
+   "id": "node/7556640830",
+   "lat": -33.441229,
+   "lon": -70.648972,
+   "kind": "amenity/library",
+   "name": "Archivo Histórico Agustino",
+   "tags": {
+    "name": "Archivo Histórico Agustino",
+    "amenity": "library",
+    "addr:street": "Obispo Villarroel",
+    "addr:housenumber": "170",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/187712689",
+   "lat": -33.441953,
+   "lon": -70.645282,
+   "kind": "office/government",
+   "name": "Archivo Nacional de Chile",
+   "tags": {
+    "name": "Archivo Nacional de Chile",
+    "office": "government",
+    "addr:street": "Miraflores",
+    "addr:housenumber": "50",
+    "addr:city": "Santiago",
+    "website": "https://www.archivonacional.cl/sitio/"
+   }
+  },
+  {
+   "id": "node/13276425601",
+   "lat": -33.437573,
+   "lon": -70.645579,
+   "kind": "amenity/cafe",
+   "name": "Área Café",
+   "tags": {
+    "name": "Área Café",
+    "amenity": "cafe",
+    "addr:street": "Miraflores",
+    "addr:housenumber": "419",
+    "addr:postcode": "8320109",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 10:00-20:00",
+    "website": "https://area-cafe.com/"
+   }
+  },
+  {
+   "id": "node/4828895822",
+   "lat": -33.431714,
+   "lon": -70.644252,
+   "kind": "shop/supermarket",
+   "name": "AriMarket",
+   "tags": {
+    "name": "AriMarket",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/4455705189",
+   "lat": -33.432767,
+   "lon": -70.645043,
+   "kind": "shop/hairdresser",
+   "name": "Aroca Style",
+   "tags": {
+    "name": "Aroca Style",
+    "shop": "hairdresser",
+    "addr:street": "Patronato"
+   }
+  },
+  {
+   "id": "node/3726493825",
+   "lat": -33.440258,
+   "lon": -70.656075,
+   "kind": "amenity/restaurant",
+   "name": "Aromas",
+   "tags": {
+    "name": "Aromas",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4309774504",
+   "lat": -33.440494,
+   "lon": -70.638946,
+   "kind": "office/architect",
+   "name": "Arquitectura Librería",
+   "tags": {
+    "name": "Arquitectura Librería",
+    "office": "architect",
+    "addr:street": "Avenida Portugal",
+    "addr:housenumber": "28",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 09:00-13:45,14:45-19:00",
+    "website": "https://www.arlib.cl"
+   }
+  },
+  {
+   "id": "node/4455233194",
+   "lat": -33.440581,
+   "lon": -70.649971,
+   "kind": "shop/yes",
+   "name": "Arrow",
+   "tags": {
+    "name": "Arrow",
+    "shop": "yes",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/4444307848",
+   "lat": -33.44365,
+   "lon": -70.643311,
+   "kind": "shop/yes",
+   "name": "Artesanias Yenny Estudio 57",
+   "tags": {
+    "name": "Artesanias Yenny Estudio 57",
+    "shop": "yes",
+    "addr:street": "Carmen"
+   }
+  },
+  {
+   "id": "node/10970162321",
+   "lat": -33.44052,
+   "lon": -70.643687,
+   "kind": "tourism/artwork",
+   "name": "Arzobispo Manuel Vicuña Larraín",
+   "tags": {
+    "name": "Arzobispo Manuel Vicuña Larraín",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1652791883",
+   "lat": -33.438971,
+   "lon": -70.643757,
+   "kind": "tourism/attraction",
+   "name": "Ascensor Santa Lucía (closed)",
+   "tags": {
+    "name": "Ascensor Santa Lucía (closed)",
+    "tourism": "attraction",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "547"
+   }
+  },
+  {
+   "id": "node/2545252290",
+   "lat": -33.439642,
+   "lon": -70.645987,
+   "kind": "amenity/restaurant",
+   "name": "Asiatica",
+   "tags": {
+    "name": "Asiatica",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10979901216",
+   "lat": -33.441891,
+   "lon": -70.65578,
+   "kind": "office/government",
+   "name": "Asociación Chilena de Municipalidades",
+   "tags": {
+    "name": "Asociación Chilena de Municipalidades",
+    "office": "government",
+    "addr:street": "Profesora Amanda Labarca",
+    "addr:housenumber": "124",
+    "addr:city": "Santiago",
+    "website": "https://achm.cl/"
+   }
+  },
+  {
+   "id": "node/11958751005",
+   "lat": -33.445713,
+   "lon": -70.654756,
+   "kind": "office/government",
+   "name": "Asociación Nacional de Oficiales Penitenciarios",
+   "tags": {
+    "name": "Asociación Nacional de Oficiales Penitenciarios",
+    "office": "government",
+    "addr:street": "Lord Cochrane",
+    "addr:housenumber": "30",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/8814894581",
+   "lat": -33.444908,
+   "lon": -70.648282,
+   "kind": "shop/greengrocer",
+   "name": "Astro Maní Spa",
+   "tags": {
+    "name": "Astro Maní Spa",
+    "shop": "greengrocer",
+    "website": "https://www.instagram.com/astromanichile/"
+   }
+  },
+  {
+   "id": "way/448219718",
+   "lat": -33.438841,
+   "lon": -70.66269,
+   "kind": "tourism/motel",
+   "name": "Asturiano Motel",
+   "tags": {
+    "name": "Asturiano Motel",
+    "tourism": "motel",
+    "addr:street": "Catedral"
+   }
+  },
+  {
+   "id": "node/5846609485",
+   "lat": -33.432661,
+   "lon": -70.64281,
+   "kind": "amenity/restaurant",
+   "name": "Atahualpa Restaurant",
+   "tags": {
+    "name": "Atahualpa Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Dardignac",
+    "addr:housenumber": "248"
+   }
+  },
+  {
+   "id": "node/5118024223",
+   "lat": -33.436284,
+   "lon": -70.661836,
+   "kind": "office/company",
+   "name": "Atento Chile",
+   "tags": {
+    "name": "Atento Chile",
+    "office": "company",
+    "addr:street": "Rosas",
+    "addr:housenumber": "1740",
+    "addr:city": "Santiago",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4452197986",
+   "lat": -33.43408,
+   "lon": -70.650874,
+   "kind": "shop/yes",
+   "name": "Augusto",
+   "tags": {
+    "name": "Augusto",
+    "shop": "yes",
+    "addr:street": "San Pablo"
+   }
+  },
+  {
+   "id": "node/4446168941",
+   "lat": -33.441682,
+   "lon": -70.646828,
+   "kind": "shop/yes",
+   "name": "Aurus",
+   "tags": {
+    "name": "Aurus",
+    "shop": "yes",
+    "addr:street": "Moneda",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/1236663793",
+   "lat": -33.432924,
+   "lon": -70.640391,
+   "kind": "shop/car",
+   "name": "Automotora Valp",
+   "tags": {
+    "name": "Automotora Valp",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/4454081815",
+   "lat": -33.432116,
+   "lon": -70.65914,
+   "kind": "shop/yes",
+   "name": "Autonella",
+   "tags": {
+    "name": "Autonella",
+    "shop": "yes",
+    "addr:street": "San Martín"
+   }
+  },
+  {
+   "id": "node/3726471926",
+   "lat": -33.439932,
+   "lon": -70.655963,
+   "kind": "amenity/restaurant",
+   "name": "Avvocato",
+   "tags": {
+    "name": "Avvocato",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5081899792",
+   "lat": -33.440745,
+   "lon": -70.648245,
+   "kind": "office/company",
+   "name": "AyM Consultores",
+   "tags": {
+    "name": "AyM Consultores",
+    "office": "company",
+    "addr:street": "Agustinas",
+    "addr:housenumber": "814",
+    "addr:postcode": "8320263",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "website": "https://consultoresaym.cl/"
+   }
+  },
+  {
+   "id": "node/4452200797",
+   "lat": -33.435409,
+   "lon": -70.650835,
+   "kind": "shop/shoes",
+   "name": "Azaleia",
+   "tags": {
+    "name": "Azaleia",
+    "shop": "shoes",
+    "addr:street": "Puente",
+    "addr:housenumber": "689",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4455233214",
+   "lat": -33.439918,
+   "lon": -70.649636,
+   "kind": "shop/yes",
+   "name": "Azaleia",
+   "tags": {
+    "name": "Azaleia",
+    "shop": "yes",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/6033818785",
+   "lat": -33.431678,
+   "lon": -70.640863,
+   "kind": "amenity/restaurant",
+   "name": "Ba ri won",
+   "tags": {
+    "name": "Ba ri won",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6786351178",
+   "lat": -33.448009,
+   "lon": -70.64972,
+   "kind": "shop/yes",
+   "name": "Bacan Market",
+   "tags": {
+    "name": "Bacan Market",
+    "shop": "yes",
+    "addr:street": "Arturo Prat",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4454014499",
+   "lat": -33.436983,
+   "lon": -70.64922,
+   "kind": "shop/yes",
+   "name": "Bali",
+   "tags": {
+    "name": "Bali",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/447775512",
+   "lat": -33.43684,
+   "lon": -70.659018,
+   "kind": "tourism/motel",
+   "name": "Bambu Motel",
+   "tags": {
+    "name": "Bambu Motel",
+    "tourism": "motel",
+    "addr:street": "Santo Domingo"
+   }
+  },
+  {
+   "id": "node/5622018634",
+   "lat": -33.441179,
+   "lon": -70.653109,
+   "kind": "amenity/bureau_de_change",
+   "name": "Banco Central",
+   "tags": {
+    "name": "Banco Central",
+    "amenity": "bureau_de_change",
+    "addr:street": "Agustinas",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "relation/11317315",
+   "lat": -33.44129,
+   "lon": -70.653015,
+   "kind": "amenity/bank",
+   "name": "Banco Central de Chile",
+   "tags": {
+    "name": "Banco Central de Chile",
+    "amenity": "bank",
+    "addr:street": "Agustinas",
+    "addr:housenumber": "1180",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4455378518",
+   "lat": -33.442191,
+   "lon": -70.649289,
+   "kind": "amenity/bank",
+   "name": "Banco Credi Chile",
+   "tags": {
+    "name": "Banco Credi Chile",
+    "amenity": "bank",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/1721782555",
+   "lat": -33.441251,
+   "lon": -70.651996,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Bandera",
+    "addr:housenumber": "171"
+   }
+  },
+  {
+   "id": "node/2868691569",
+   "lat": -33.43531,
+   "lon": -70.65307,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3005389077",
+   "lat": -33.439616,
+   "lon": -70.64549,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3948850910",
+   "lat": -33.433919,
+   "lon": -70.640705,
+   "kind": "amenity/atm",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4404966491",
+   "lat": -33.440293,
+   "lon": -70.656561,
+   "kind": "amenity/atm",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4406253891",
+   "lat": -33.445188,
+   "lon": -70.654255,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Nataniel Cox",
+    "website": "https://www.bancochile.cl/"
+   }
+  },
+  {
+   "id": "node/4443727189",
+   "lat": -33.441691,
+   "lon": -70.64879,
+   "kind": "amenity/atm",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "atm",
+    "addr:street": "Moneda",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4446303888",
+   "lat": -33.441687,
+   "lon": -70.648736,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:housenumber": "843",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4446593538",
+   "lat": -33.439469,
+   "lon": -70.645568,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Miraflores"
+   }
+  },
+  {
+   "id": "node/4447819581",
+   "lat": -33.440174,
+   "lon": -70.653476,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Morandé",
+    "addr:housenumber": "285",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4452214867",
+   "lat": -33.435354,
+   "lon": -70.653117,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Rosas"
+   }
+  },
+  {
+   "id": "node/4455232082",
+   "lat": -33.440623,
+   "lon": -70.650458,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Agustinas",
+    "addr:housenumber": "975"
+   }
+  },
+  {
+   "id": "node/4455233195",
+   "lat": -33.440575,
+   "lon": -70.64992,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/5164404224",
+   "lat": -33.440015,
+   "lon": -70.649514,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Estado",
+    "addr:housenumber": "260"
+   }
+  },
+  {
+   "id": "node/5164466621",
+   "lat": -33.439584,
+   "lon": -70.64998,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "930"
+   }
+  },
+  {
+   "id": "way/447779494",
+   "lat": -33.431536,
+   "lon": -70.648884,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank",
+    "addr:street": "Artesanos",
+    "addr:housenumber": "657"
+   }
+  },
+  {
+   "id": "way/809238997",
+   "lat": -33.441566,
+   "lon": -70.648173,
+   "kind": "amenity/bank",
+   "name": "Banco de Chile",
+   "tags": {
+    "name": "Banco de Chile",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/830103023",
+   "lat": -33.439986,
+   "lon": -70.652787,
+   "kind": "office/company",
+   "name": "Banco de Crédito e Inversiones",
+   "tags": {
+    "name": "Banco de Crédito e Inversiones",
+    "office": "company",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1134",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/3370395893",
+   "lat": -33.439441,
+   "lon": -70.647348,
+   "kind": "amenity/bank",
+   "name": "Banco Edwards",
+   "tags": {
+    "name": "Banco Edwards",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3370395894",
+   "lat": -33.439429,
+   "lon": -70.647519,
+   "kind": "amenity/atm",
+   "name": "Banco Edwards",
+   "tags": {
+    "name": "Banco Edwards",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4453903059",
+   "lat": -33.441789,
+   "lon": -70.653195,
+   "kind": "amenity/bank",
+   "name": "Banco Edwards",
+   "tags": {
+    "name": "Banco Edwards",
+    "amenity": "bank",
+    "addr:street": "Morandé"
+   }
+  },
+  {
+   "id": "node/12036123197",
+   "lat": -33.442797,
+   "lon": -70.652037,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1652791915",
+   "lat": -33.440269,
+   "lon": -70.653807,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1202",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1754035370",
+   "lat": -33.442041,
+   "lon": -70.650845,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/2592748474",
+   "lat": -33.43201,
+   "lon": -70.64754,
+   "kind": "amenity/atm",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/2868691571",
+   "lat": -33.436197,
+   "lon": -70.650517,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4446202703",
+   "lat": -33.441853,
+   "lon": -70.648629,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:housenumber": "860",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4448170685",
+   "lat": -33.436255,
+   "lon": -70.651073,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4453690089",
+   "lat": -33.442878,
+   "lon": -70.65531,
+   "kind": "amenity/atm",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4454014497",
+   "lat": -33.43701,
+   "lon": -70.649274,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Monjitas",
+    "addr:housenumber": "837",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4455403636",
+   "lat": -33.4437,
+   "lon": -70.651927,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins"
+   }
+  },
+  {
+   "id": "node/4455419313",
+   "lat": -33.443732,
+   "lon": -70.652193,
+   "kind": "amenity/atm",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4491070890",
+   "lat": -33.438957,
+   "lon": -70.654382,
+   "kind": "amenity/atm",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5111094225",
+   "lat": -33.438873,
+   "lon": -70.649776,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5117551021",
+   "lat": -33.43379,
+   "lon": -70.652996,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Bandera",
+    "addr:housenumber": "846",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/5124478623",
+   "lat": -33.442244,
+   "lon": -70.652599,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5124483325",
+   "lat": -33.441751,
+   "lon": -70.647429,
+   "kind": "amenity/atm",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/253346958",
+   "lat": -33.432001,
+   "lon": -70.647414,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:city": "Recoleta"
+   }
+  },
+  {
+   "id": "way/448364762",
+   "lat": -33.43763,
+   "lon": -70.637477,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins",
+    "addr:housenumber": "133",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/589555239",
+   "lat": -33.43742,
+   "lon": -70.659355,
+   "kind": "amenity/bank",
+   "name": "Banco Estado",
+   "tags": {
+    "name": "Banco Estado",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/4446835774",
+   "lat": -33.43862,
+   "lon": -70.655258,
+   "kind": "amenity/bank",
+   "name": "Banco Estado Express",
+   "tags": {
+    "name": "Banco Estado Express",
+    "amenity": "bank",
+    "addr:street": "Teatinos"
+   }
+  },
+  {
+   "id": "way/447310210",
+   "lat": -33.429281,
+   "lon": -70.647187,
+   "kind": "amenity/bank",
+   "name": "Banco Estado Express",
+   "tags": {
+    "name": "Banco Estado Express",
+    "amenity": "bank",
+    "addr:street": "Avenida Recoleta"
+   }
+  },
+  {
+   "id": "node/2864662301",
+   "lat": -33.436717,
+   "lon": -70.651217,
+   "kind": "amenity/bank",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "bank",
+    "addr:street": "Puente",
+    "addr:housenumber": "557",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4453849660",
+   "lat": -33.443113,
+   "lon": -70.648921,
+   "kind": "amenity/bank",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4455249187",
+   "lat": -33.441439,
+   "lon": -70.649146,
+   "kind": "amenity/bank",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4455364993",
+   "lat": -33.440929,
+   "lon": -70.650632,
+   "kind": "amenity/bank",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "bank",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/4515433390",
+   "lat": -33.439928,
+   "lon": -70.654529,
+   "kind": "amenity/atm",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/5111085124",
+   "lat": -33.439559,
+   "lon": -70.651017,
+   "kind": "amenity/bank",
+   "name": "Banco Falabella",
+   "tags": {
+    "name": "Banco Falabella",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4446190776",
+   "lat": -33.441798,
+   "lon": -70.648059,
+   "kind": "amenity/bank",
+   "name": "Banco Internacional",
+   "tags": {
+    "name": "Banco Internacional",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:housenumber": "812",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4446202705",
+   "lat": -33.441874,
+   "lon": -70.648714,
+   "kind": "amenity/bank",
+   "name": "Banco Ripley",
+   "tags": {
+    "name": "Banco Ripley",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:housenumber": "888",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1652792081",
+   "lat": -33.440921,
+   "lon": -70.653663,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1207",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1722083143",
+   "lat": -33.444641,
+   "lon": -70.656533,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1747224689",
+   "lat": -33.440472,
+   "lon": -70.652097,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1755207744",
+   "lat": -33.440796,
+   "lon": -70.649515,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3067581021",
+   "lat": -33.445865,
+   "lon": -70.653639,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Avenida Presidente Bulnes",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4446593528",
+   "lat": -33.440469,
+   "lon": -70.645478,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/4446593540",
+   "lat": -33.439959,
+   "lon": -70.645493,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Miraflores"
+   }
+  },
+  {
+   "id": "node/4446914632",
+   "lat": -33.44188,
+   "lon": -70.65114,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4452214861",
+   "lat": -33.43531,
+   "lon": -70.652702,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Rosas"
+   }
+  },
+  {
+   "id": "node/4453818870",
+   "lat": -33.437285,
+   "lon": -70.649753,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/40223270",
+   "lat": -33.441576,
+   "lon": -70.65231,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/444943523",
+   "lat": -33.429955,
+   "lon": -70.646831,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Avenida Recoleta",
+    "addr:city": "Recoleta"
+   }
+  },
+  {
+   "id": "way/447307730",
+   "lat": -33.430093,
+   "lon": -70.645127,
+   "kind": "amenity/bank",
+   "name": "Banco Santander",
+   "tags": {
+    "name": "Banco Santander",
+    "amenity": "bank",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/4446856249",
+   "lat": -33.440984,
+   "lon": -70.654096,
+   "kind": "amenity/bank",
+   "name": "Banco Security",
+   "tags": {
+    "name": "Banco Security",
+    "amenity": "bank",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "relation/15579673",
+   "lat": -33.444861,
+   "lon": -70.654554,
+   "kind": "leisure/park",
+   "name": "Bandejón Central Alameda Bernardo O'Higgins",
+   "tags": {
+    "name": "Bandejón Central Alameda Bernardo O'Higgins",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2186638675",
+   "lat": -33.444564,
+   "lon": -70.653538,
+   "kind": "tourism/attraction",
+   "name": "Bandera Bicentenario",
+   "tags": {
+    "name": "Bandera Bicentenario",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/2869299598",
+   "lat": -33.438452,
+   "lon": -70.652513,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bandera c/ Compañía",
+   "tags": {
+    "name": "Bandera c/ Compañía",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/4446226613",
+   "lat": -33.441937,
+   "lon": -70.649702,
+   "kind": "amenity/bank",
+   "name": "Banefe",
+   "tags": {
+    "name": "Banefe",
+    "amenity": "bank",
+    "addr:street": "Moneda",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1278650839",
+   "lat": -33.442125,
+   "lon": -70.650533,
+   "kind": "amenity/toilets",
+   "name": "Baños",
+   "tags": {
+    "name": "Baños",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/1278650840",
+   "lat": -33.439978,
+   "lon": -70.653943,
+   "kind": "amenity/toilets",
+   "name": "Baños",
+   "tags": {
+    "name": "Baños",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/1278650841",
+   "lat": -33.441071,
+   "lon": -70.649269,
+   "kind": "amenity/toilets",
+   "name": "Baños",
+   "tags": {
+    "name": "Baños",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "id": "node/4573751515",
+   "lat": -33.444606,
+   "lon": -70.651919,
+   "kind": "amenity/cafe",
+   "name": "Baobab",
+   "tags": {
+    "name": "Baobab",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4453731889",
+   "lat": -33.433739,
+   "lon": -70.654718,
+   "kind": "amenity/bar",
+   "name": "Bar",
+   "tags": {
+    "name": "Bar",
+    "amenity": "bar",
+    "addr:street": "Morandé"
+   }
+  },
+  {
+   "id": "node/6742571885",
+   "lat": -33.432944,
+   "lon": -70.640095,
+   "kind": "amenity/bar",
+   "name": "Bar 105",
+   "tags": {
+    "name": "Bar 105",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1157168083",
+   "lat": -33.437954,
+   "lon": -70.642926,
+   "kind": "amenity/bar",
+   "name": "Bar Don Rodrigo",
+   "tags": {
+    "name": "Bar Don Rodrigo",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1773405113",
+   "lat": -33.438742,
+   "lon": -70.639451,
+   "kind": "amenity/bar",
+   "name": "Bar El Bajo",
+   "tags": {
+    "name": "Bar El Bajo",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3068691307",
+   "lat": -33.446675,
+   "lon": -70.653365,
+   "kind": "amenity/bar",
+   "name": "Bar Florencia Restaurante",
+   "tags": {
+    "name": "Bar Florencia Restaurante",
+    "amenity": "bar",
+    "addr:street": "Avenida Presidente Bulnes",
+    "addr:housenumber": "115",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/979736153",
+   "lat": -33.446073,
+   "lon": -70.65296,
+   "kind": "amenity/bar",
+   "name": "Bar Las Tejas",
+   "tags": {
+    "name": "Bar Las Tejas",
+    "amenity": "bar",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4446915690",
+   "lat": -33.439561,
+   "lon": -70.652237,
+   "kind": "amenity/bar",
+   "name": "Bar Nacional",
+   "tags": {
+    "name": "Bar Nacional",
+    "amenity": "bar",
+    "addr:street": "Bandera",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 09:00-23:00; Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/7206564386",
+   "lat": -33.44231,
+   "lon": -70.649888,
+   "kind": "amenity/restaurant",
+   "name": "Bar Nacional",
+   "tags": {
+    "name": "Bar Nacional",
+    "amenity": "restaurant",
+    "addr:street": "Matías Cousiño",
+    "addr:housenumber": "54",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/5054786229",
+   "lat": -33.443238,
+   "lon": -70.650981,
+   "kind": "amenity/restaurant",
+   "name": "Bar Union",
+   "tags": {
+    "name": "Bar Union",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4452541029",
+   "lat": -33.438234,
+   "lon": -70.658151,
+   "kind": "shop/yes",
+   "name": "Barato Mix",
+   "tags": {
+    "name": "Barato Mix",
+    "shop": "yes",
+    "addr:street": "San Martín"
+   }
+  },
+  {
+   "id": "node/4423994748",
+   "lat": -33.427224,
+   "lon": -70.646212,
+   "kind": "shop/hairdresser",
+   "name": "Barberia",
+   "tags": {
+    "name": "Barberia",
+    "shop": "hairdresser",
+    "addr:street": "Avenida Recoleta"
+   }
+  },
+  {
+   "id": "node/4028170616",
+   "lat": -33.438162,
+   "lon": -70.639694,
+   "kind": "amenity/bar",
+   "name": "Barisino",
+   "tags": {
+    "name": "Barisino",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5760752796",
+   "lat": -33.446116,
+   "lon": -70.643537,
+   "kind": "amenity/restaurant",
+   "name": "Barro Peru",
+   "tags": {
+    "name": "Barro Peru",
+    "amenity": "restaurant",
+    "addr:street": "Curicó"
+   }
+  },
+  {
+   "id": "way/892134657",
+   "lat": -33.438223,
+   "lon": -70.646533,
+   "kind": "amenity/place_of_worship",
+   "name": "Basílica de la Merced",
+   "tags": {
+    "name": "Basílica de la Merced",
+    "amenity": "place_of_worship",
+    "addr:street": "Enrique Mac Iver",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "way/180191510",
+   "lat": -33.44119,
+   "lon": -70.661773,
+   "kind": "amenity/place_of_worship",
+   "name": "Basílica del Salvador",
+   "tags": {
+    "name": "Basílica del Salvador",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/12821589475",
+   "lat": -33.443267,
+   "lon": -70.649697,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/4455249182",
+   "lat": -33.440257,
+   "lon": -70.64928,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/4444780920",
+   "lat": -33.429812,
+   "lon": -70.644944,
+   "kind": "shop/clothes",
+   "name": "Baziani Lingerie",
+   "tags": {
+    "name": "Baziani Lingerie",
+    "shop": "clothes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/2823813942",
+   "lat": -33.441975,
+   "lon": -70.647435,
+   "kind": "shop/books",
+   "name": "Bazinga Comics",
+   "tags": {
+    "name": "Bazinga Comics",
+    "shop": "books",
+    "addr:street": "Moneda",
+    "addr:housenumber": "782",
+    "addr:postcode": "8320328",
+    "addr:city": "Santiago",
+    "opening_hours": "10:30-20:30",
+    "website": "https://www.bazingacomics.cl/"
+   }
+  },
+  {
+   "id": "node/4444780937",
+   "lat": -33.429706,
+   "lon": -70.645749,
+   "kind": "shop/yes",
+   "name": "Bbce",
+   "tags": {
+    "name": "Bbce",
+    "shop": "yes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/4446785031",
+   "lat": -33.438096,
+   "lon": -70.645411,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Miraflores"
+   }
+  },
+  {
+   "id": "node/4452550686",
+   "lat": -33.434723,
+   "lon": -70.648749,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1157169749",
+   "lat": -33.440037,
+   "lon": -70.652421,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Bandera",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1747224693",
+   "lat": -33.441781,
+   "lon": -70.650159,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1755207742",
+   "lat": -33.442463,
+   "lon": -70.649544,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4395328701",
+   "lat": -33.437821,
+   "lon": -70.645486,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4406253890",
+   "lat": -33.445248,
+   "lon": -70.654237,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Nataniel Cox",
+    "website": "http://bci.cl"
+   }
+  },
+  {
+   "id": "node/4424173036",
+   "lat": -33.429746,
+   "lon": -70.647375,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Avenida Recoleta"
+   }
+  },
+  {
+   "id": "node/4447823490",
+   "lat": -33.439617,
+   "lon": -70.653634,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Morandé"
+   }
+  },
+  {
+   "id": "node/4455266012",
+   "lat": -33.442419,
+   "lon": -70.648852,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Estado"
+   }
+  },
+  {
+   "id": "node/4455270525",
+   "lat": -33.441713,
+   "lon": -70.656435,
+   "kind": "amenity/bank",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "bank",
+    "addr:street": "Amunátegui"
+   }
+  },
+  {
+   "id": "node/5813430430",
+   "lat": -33.439712,
+   "lon": -70.650916,
+   "kind": "amenity/atm",
+   "name": "BCI",
+   "tags": {
+    "name": "BCI",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4455364882",
+   "lat": -33.44096,
+   "lon": -70.651919,
+   "kind": "amenity/bank",
+   "name": "Bci Nova",
+   "tags": {
+    "name": "Bci Nova",
+    "amenity": "bank",
+    "addr:street": "Agustinas"
+   }
+  },
+  {
+   "id": "node/12511086801",
+   "lat": -33.438195,
+   "lon": -70.641196,
+   "kind": "shop/bakery",
+   "name": "Be Baker Delifood",
+   "tags": {
+    "name": "Be Baker Delifood",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4446289507",
+   "lat": -33.429285,
+   "lon": -70.651786,
+   "kind": "shop/beauty",
+   "name": "Be Case Spa",
+   "tags": {
+    "name": "Be Case Spa",
+    "shop": "beauty",
+    "addr:street": "Avenida La Paz"
+   }
+  },
+  {
+   "id": "node/4448383939",
+   "lat": -33.43598,
+   "lon": -70.651319,
+   "kind": "shop/yes",
+   "name": "Beba",
+   "tags": {
+    "name": "Beba",
+    "shop": "yes",
+    "addr:street": "Puente"
+   }
+  },
+  {
+   "id": "node/4444725857",
+   "lat": -33.429851,
+   "lon": -70.646055,
+   "kind": "shop/yes",
+   "name": "Bedany",
+   "tags": {
+    "name": "Bedany",
+    "shop": "yes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/4444774352",
+   "lat": -33.43008,
+   "lon": -70.642649,
+   "kind": "amenity/cafe",
+   "name": "Beit Yala",
+   "tags": {
+    "name": "Beit Yala",
+    "amenity": "cafe",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/4452299492",
+   "lat": -33.434378,
+   "lon": -70.652551,
+   "kind": "amenity/pharmacy",
+   "name": "Belen Farmacias",
+   "tags": {
+    "name": "Belen Farmacias",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "San Pablo"
+   }
+  },
+  {
+   "id": "node/11918168262",
+   "lat": -33.437798,
+   "lon": -70.645158,
+   "kind": "amenity/restaurant",
+   "name": "Bellarepa",
+   "tags": {
+    "name": "Bellarepa",
+    "amenity": "restaurant",
+    "addr:street": "Merced",
+    "addr:housenumber": "571",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4808517621",
+   "lat": -33.431817,
+   "lon": -70.642016,
+   "kind": "tourism/guest_house",
+   "name": "Bellas Artes Hostel",
+   "tags": {
+    "name": "Bellas Artes Hostel",
+    "tourism": "guest_house",
+    "addr:street": "Antonia López de Bello",
+    "phone": "+56227169432"
+   }
+  },
+  {
+   "id": "way/485740762",
+   "lat": -33.431883,
+   "lon": -70.642103,
+   "kind": "tourism/hotel",
+   "name": "Bellas Artes Hostel",
+   "tags": {
+    "name": "Bellas Artes Hostel",
+    "tourism": "hotel",
+    "addr:street": "Antonia López de Bello",
+    "addr:city": "Santiago",
+    "phone": "+56227169432"
+   }
+  },
+  {
+   "id": "way/448196925",
+   "lat": -33.436246,
+   "lon": -70.643906,
+   "kind": "tourism/motel",
+   "name": "Bellas Artes Palace",
+   "tags": {
+    "name": "Bellas Artes Palace",
+    "tourism": "motel",
+    "addr:street": "Santo Domingo",
+    "addr:housenumber": "444"
+   }
+  },
+  {
+   "id": "node/1276982855",
+   "lat": -33.436216,
+   "lon": -70.647134,
+   "kind": "tourism/hotel",
+   "name": "Bellas Artes Suites",
+   "tags": {
+    "name": "Bellas Artes Suites",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4452200799",
+   "lat": -33.435181,
+   "lon": -70.651388,
+   "kind": "shop/shoes",
+   "name": "Belsport",
+   "tags": {
+    "name": "Belsport",
+    "shop": "shoes",
+    "addr:street": "Puente",
+    "addr:housenumber": "689",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/12047978213",
+   "lat": -33.44204,
+   "lon": -70.644694,
+   "kind": "tourism/artwork",
+   "name": "Benjamín Vicuña Mackenna",
+   "tags": {
+    "name": "Benjamín Vicuña Mackenna",
+    "tourism": "artwork",
+    "website": "https://www.instagram.com/stories/highlights/18226788400083475/"
+   }
+  },
+  {
+   "id": "node/11120938244",
+   "lat": -33.429576,
+   "lon": -70.646702,
+   "kind": "shop/clothes",
+   "name": "Best West",
+   "tags": {
+    "name": "Best West",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4763435929",
+   "lat": -33.447451,
+   "lon": -70.653244,
+   "kind": "amenity/cafe",
+   "name": "BFresh",
+   "tags": {
+    "name": "BFresh",
+    "amenity": "cafe",
+    "addr:street": "Avenida Presidente Bulnes",
+    "addr:housenumber": "145"
+   }
+  },
+  {
+   "id": "node/1157166574",
+   "lat": -33.438998,
+   "lon": -70.639499,
+   "kind": "amenity/library",
+   "name": "Biblio GAM",
+   "tags": {
+    "name": "Biblio GAM",
+    "amenity": "library",
+    "addr:city": "Santiago",
+    "website": "https://www.libreriadelgam.cl/"
+   }
+  },
+  {
+   "id": "node/12838402478",
+   "lat": -33.437858,
+   "lon": -70.639783,
+   "kind": "amenity/library",
+   "name": "Biblioespacio Mónica Briones Puccio",
+   "tags": {
+    "name": "Biblioespacio Mónica Briones Puccio",
+    "amenity": "library",
+    "addr:street": "Villavicencio",
+    "addr:city": "Santiago",
+    "opening_hours": "Tu-Fr 09:30-17:30",
+    "website": "https://observatorio.msgg.gob.cl/biblioespacio/servicios-y-horarios/"
+   }
+  },
+  {
+   "id": "node/11997885418",
+   "lat": -33.441613,
+   "lon": -70.640562,
+   "kind": "amenity/library",
+   "name": "Biblioteca Biomédica",
+   "tags": {
+    "name": "Biblioteca Biomédica",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/10865853099",
+   "lat": -33.440538,
+   "lon": -70.653739,
+   "kind": "amenity/library",
+   "name": "Biblioteca Científica Adelina Gutiérrez",
+   "tags": {
+    "name": "Biblioteca Científica Adelina Gutiérrez",
+    "amenity": "library",
+    "addr:street": "Morandé",
+    "addr:city": "Santiago",
+    "opening_hours": "Tu-Th 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/8371127067",
+   "lat": -33.440874,
+   "lon": -70.648564,
+   "kind": "amenity/library",
+   "name": "Biblioteca Conventual \"Toma y Lee\"",
+   "tags": {
+    "name": "Biblioteca Conventual \"Toma y Lee\"",
+    "amenity": "library",
+    "addr:street": "Obispo Villarroel",
+    "addr:housenumber": "170",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/11997885419",
+   "lat": -33.441429,
+   "lon": -70.640456,
+   "kind": "amenity/library",
+   "name": "Biblioteca de Derecho y Comunicaciones",
+   "tags": {
+    "name": "Biblioteca de Derecho y Comunicaciones",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/1251193350",
+   "lat": -33.439555,
+   "lon": -70.652442,
+   "kind": "amenity/library",
+   "name": "Biblioteca de la Corte Suprema",
+   "tags": {
+    "name": "Biblioteca de la Corte Suprema",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/11005206260",
+   "lat": -33.436623,
+   "lon": -70.647098,
+   "kind": "amenity/library",
+   "name": "Biblioteca de Salud Dr. Bogoslav Juricic Turina",
+   "tags": {
+    "name": "Biblioteca de Salud Dr. Bogoslav Juricic Turina",
+    "amenity": "library",
+    "addr:street": "Enrique Mac Iver",
+    "addr:housenumber": "523",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1251193349",
+   "lat": -33.438564,
+   "lon": -70.653325,
+   "kind": "amenity/library",
+   "name": "Biblioteca del Congreso Nacional",
+   "tags": {
+    "name": "Biblioteca del Congreso Nacional",
+    "amenity": "library",
+    "addr:street": "Compañia",
+    "addr:housenumber": "1175",
+    "addr:city": "Santiago",
+    "phone": "+5622701700",
+    "website": "https://www.bcn.cl/"
+   }
+  },
+  {
+   "id": "node/10917526070",
+   "lat": -33.437071,
+   "lon": -70.653813,
+   "kind": "amenity/library",
+   "name": "Biblioteca del Ministerio de Relaciones Exteriores",
+   "tags": {
+    "name": "Biblioteca del Ministerio de Relaciones Exteriores",
+    "amenity": "library",
+    "addr:street": "Morandé",
+    "addr:city": "Santiago",
+    "website": "https://academiadiplomatica.cl/biblioteca/"
+   }
+  },
+  {
+   "id": "node/10917526062",
+   "lat": -33.444949,
+   "lon": -70.650553,
+   "kind": "amenity/library",
+   "name": "Biblioteca Don Juan Nepomuceno Espejo",
+   "tags": {
+    "name": "Biblioteca Don Juan Nepomuceno Espejo",
+    "amenity": "library",
+    "addr:street": "Arturo Prat",
+    "addr:housenumber": "33",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/10962883554",
+   "lat": -33.444451,
+   "lon": -70.655201,
+   "kind": "amenity/library",
+   "name": "Biblioteca MINEDUC",
+   "tags": {
+    "name": "Biblioteca MINEDUC",
+    "amenity": "library",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins",
+    "addr:city": "Santiago",
+    "website": "https://biblioteca.mineduc.cl/"
+   }
+  },
+  {
+   "id": "relation/6123552",
+   "lat": -33.442069,
+   "lon": -70.645679,
+   "kind": "amenity/library",
+   "name": "Biblioteca Nacional de Chile",
+   "tags": {
+    "name": "Biblioteca Nacional de Chile",
+    "amenity": "library",
+    "addr:street": "Avenida Libertador Bernardo O'Higgins",
+    "addr:housenumber": "651",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Th 09:15-17:45; Fr 09:15-06:45",
+    "phone": "+56 2 2997 9759",
+    "website": "https://www.bibliotecanacional.gob.cl/"
+   }
+  },
+  {
+   "id": "way/1088547284",
+   "lat": -33.441394,
+   "lon": -70.660903,
+   "kind": "amenity/library",
+   "name": "Biblioteca Nicomedes Guzmán",
+   "tags": {
+    "name": "Biblioteca Nicomedes Guzmán",
+    "amenity": "library",
+    "addr:street": "Guardiamarina Ernesto Riquelme",
+    "addr:housenumber": "226",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 10:00-18:30",
+    "website": "http://www.santiagocultura.cl/bibliotecas/"
+   }
+  },
+  {
+   "id": "node/7501655107",
+   "lat": -33.441006,
+   "lon": -70.649007,
+   "kind": "amenity/library",
+   "name": "Biblioteca P. Alfonso Escudero",
+   "tags": {
+    "name": "Biblioteca P. Alfonso Escudero",
+    "amenity": "library",
+    "addr:street": "Obispo Villarroel",
+    "addr:housenumber": "170",
+    "addr:city": "Santiago",
+    "website": "www.agustino.cl"
+   }
+  },
+  {
+   "id": "node/2418241466",
+   "lat": -33.429334,
+   "lon": -70.648866,
+   "kind": "amenity/library",
+   "name": "Bibliovega El Fruto de los Libros",
+   "tags": {
+    "name": "Bibliovega El Fruto de los Libros",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/14143315458",
+   "lat": -33.443452,
+   "lon": -70.651027,
+   "kind": "office/insurance",
+   "name": "Bice Vida",
+   "tags": {
+    "name": "Bice Vida",
+    "office": "insurance",
+    "addr:street": "Nueva York",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/5258106622",
+   "lat": -33.442396,
+   "lon": -70.654754,
+   "kind": "amenity/restaurant",
+   "name": "Bicentenario",
+   "tags": {
+    "name": "Bicentenario",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5416457645",
+   "lat": -33.435446,
+   "lon": -70.655585,
+   "kind": "shop/bicycle",
+   "name": "BiciBoss",
+   "tags": {
+    "name": "BiciBoss",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "way/579064350",
+   "lat": -33.440555,
+   "lon": -70.639671,
+   "kind": "office/yes",
+   "name": "Bienestar Funcionarios Universidad de Chile",
+   "tags": {
+    "name": "Bienestar Funcionarios Universidad de Chile",
+    "office": "yes",
+    "addr:street": "Avenida Portugal",
+    "addr:housenumber": "24",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/4448383929",
+   "lat": -33.435914,
+   "lon": -70.649894,
+   "kind": "shop/yes",
+   "name": "Big Ben",
+   "tags": {
+    "name": "Big Ben",
+    "shop": "yes",
+    "addr:street": "Santo Domingo"
+   }
+  },
+  {
+   "id": "node/3459497775",
+   "lat": -33.438139,
+   "lon": -70.659151,
+   "kind": "amenity/bicycle_rental",
+   "name": "Bikesantiago",
+   "tags": {
+    "name": "Bikesantiago",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4452550690",
+   "lat": -33.435268,
+   "lon": -70.648723,
+   "kind": "shop/yes",
+   "name": "BioPlastic",
+   "tags": {
+    "name": "BioPlastic",
+    "shop": "yes",
+    "addr:street": "San Antonio"
+   }
+  },
+  {
+   "id": "node/3726523525",
+   "lat": -33.440229,
+   "lon": -70.655852,
+   "kind": "amenity/restaurant",
+   "name": "Blacks",
+   "tags": {
+    "name": "Blacks",
+    "amenity": "restaurant",
+    "addr:street": "Huérfanos",
+    "addr:housenumber": "1350"
+   }
+  },
+  {
+   "id": "node/4444717101",
+   "lat": -33.429938,
+   "lon": -70.645551,
+   "kind": "shop/yes",
+   "name": "Blakar",
+   "tags": {
+    "name": "Blakar",
+    "shop": "yes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/12844429929",
+   "lat": -33.430325,
+   "lon": -70.641737,
+   "kind": "amenity/cafe",
+   "name": "Blend Byemmatiti",
+   "tags": {
+    "name": "Blend Byemmatiti",
+    "amenity": "cafe",
+    "addr:street": "Santa Filomena",
+    "addr:housenumber": "190"
+   }
+  },
+  {
+   "id": "node/4589608891",
+   "lat": -33.437117,
+   "lon": -70.641322,
+   "kind": "amenity/cafe",
+   "name": "Bloom",
+   "tags": {
+    "name": "Bloom",
+    "amenity": "cafe",
+    "addr:street": "Merced",
+    "addr:housenumber": "307",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "phone": "+56965940393",
+    "website": "http://www.bloomcafe.cl"
+   }
+  },
+  {
+   "id": "node/4865422923",
+   "lat": -33.442452,
+   "lon": -70.655411,
+   "kind": "amenity/restaurant",
+   "name": "blue jar",
+   "tags": {
+    "name": "blue jar",
+    "amenity": "restaurant",
+    "addr:street": "Profesora Amanda Labarca",
+    "addr:housenumber": "102"
+   }
+  },
+  {
+   "id": "node/3728172668",
+   "lat": -33.442342,
+   "lon": -70.655691,
+   "kind": "amenity/restaurant",
+   "name": "Blue Jar",
+   "tags": {
+    "name": "Blue Jar",
+    "amenity": "restaurant",
+    "addr:street": "Profesora Amanda Labarca",
+    "addr:housenumber": "102",
+    "addr:city": "Santiago",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "phone": "+56961554650",
+    "website": "https://www.bluejar.cl/"
+   }
+  },
+  {
+   "id": "node/4444780917",
+   "lat": -33.429842,
+   "lon": -70.644725,
+   "kind": "shop/yes",
+   "name": "Blue Paradise",
+   "tags": {
+    "name": "Blue Paradise",
+    "shop": "yes",
+    "addr:street": "Santa Filomena"
+   }
+  },
+  {
+   "id": "node/1276936942",
+   "lat": -33.437375,
+   "lon": -70.643599,
+   "kind": "amenity/cafe",
+   "name": "Bocado Coffee Market",
+   "tags": {
+    "name": "Bocado Coffee Market",
+    "amenity": "cafe",
+    "addr:street": "José Miguel de la Barra",
+    "addr:housenumber": "432",
+    "addr:city": "Santiago"
+   }
+  },
+  {
+   "id": "node/1841276875",
+   "lat": -33.438301,
+   "lon": -70.641178,
+   "kind": "amenity/restaurant",
+   "name": "Bocanariz",
+   "tags": {
+    "name": "Bocanariz",
+    "amenity": "restaurant",
+    "addr:street": "Lastarria"
+   }
+  },
+  {
+   "id": "node/4446404353",
+   "lat": -33.428969,
+   "lon": -70.651336,
+   "kind": "shop/yes",
+   "name": "Bodega El Atajo de Til-Til",
+   "tags": {
+    "name": "Bodega El Atajo de Til-Til",
+    "shop": "yes",
+    "addr:street": "Avenida La Paz"
+   }
+  },
+  {
+   "id": "node/4455403647",
+   "lat": -33.444002,
+   "lon": -70.655863,
+   "kind": "shop/yes",
+   "name": "Body Care",
+   "tags": {
+    "name": "Body Care",
+    "shop": "yes",
+    "addr:street": "Amunátegui"
+   }
+  },
+  {
+   "id": "node/12143313451",
+   "lat": -33.440111,
+   "lon": -70.648505,
+   "kind": "shop/clothes",
+   "name": "Bold",
+   "tags": {
+    "name": "Bold",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4424011457",
+   "lat": -33.428407,
+   "lon": -70.646538,
+   "kind": "shop/yes",
+   "name": "Bolsas Plasticas",
+   "tags": {
+    "name": "Bolsas Plasticas",
+    "shop": "yes",
+    "addr:street": "Avenida Recoleta"
+   }
+  }
+ ]
+}

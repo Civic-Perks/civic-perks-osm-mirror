@@ -1,0 +1,3813 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "harare",
+ "point": {
+  "lat": -17.82917,
+  "lon": 31.05222
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:46:54.282Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:45:36Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/10786807155",
+   "lat": -17.832761,
+   "lon": 31.043672,
+   "kind": "shop/mall",
+   "name": "139 Chinhoyi Street Mall",
+   "tags": {
+    "name": "139 Chinhoyi Street Mall",
+    "shop": "mall",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10786844253",
+   "lat": -17.829487,
+   "lon": 31.043154,
+   "kind": "shop/convenience",
+   "name": "Accessories store",
+   "tags": {
+    "name": "Accessories store",
+    "shop": "convenience",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10786878043",
+   "lat": -17.82881,
+   "lon": 31.044299,
+   "kind": "amenity/clinic",
+   "name": "Adventist Medical Clinic",
+   "tags": {
+    "name": "Adventist Medical Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "24/7",
+    "phone": "+263 77 727 1578; +263 77 605 0533; +263 77 384 7948; +263 24 2752300"
+   }
+  },
+  {
+   "id": "way/25821085",
+   "lat": -17.82932,
+   "lon": 31.052025,
+   "kind": "leisure/park",
+   "name": "Africa Unity Square",
+   "tags": {
+    "name": "Africa Unity Square",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/5397709292",
+   "lat": -17.824799,
+   "lon": 31.048681,
+   "kind": "amenity/cafe",
+   "name": "Afrotopia Café @ The Gallery",
+   "tags": {
+    "name": "Afrotopia Café @ The Gallery",
+    "amenity": "cafe",
+    "addr:street": "Julius Nyerere Way",
+    "addr:housenumber": "20",
+    "addr:city": "Harare, Zimbabwe"
+   }
+  },
+  {
+   "id": "way/442600517",
+   "lat": -17.829874,
+   "lon": 31.044664,
+   "kind": "amenity/bank",
+   "name": "Agribank",
+   "tags": {
+    "name": "Agribank",
+    "amenity": "bank",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/12768475801",
+   "lat": -17.833161,
+   "lon": 31.043193,
+   "kind": "tourism/attraction",
+   "name": "AIRFORCE",
+   "tags": {
+    "name": "AIRFORCE",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/5337223121",
+   "lat": -17.833162,
+   "lon": 31.042274,
+   "kind": "shop/supermarket",
+   "name": "Albion OK Supermarket",
+   "tags": {
+    "name": "Albion OK Supermarket",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/10786819089",
+   "lat": -17.831051,
+   "lon": 31.043221,
+   "kind": "amenity/fixme",
+   "name": "Almond Pharmacy",
+   "tags": {
+    "name": "Almond Pharmacy",
+    "amenity": "fixme",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "phone": "+263 77 588 1422"
+   }
+  },
+  {
+   "id": "way/541684404",
+   "lat": -17.825761,
+   "lon": 31.054171,
+   "kind": "office/government",
+   "name": "Ambassador House",
+   "tags": {
+    "name": "Ambassador House",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11687529869",
+   "lat": -17.832052,
+   "lon": 31.041328,
+   "kind": "shop/photo",
+   "name": "Amg Studio",
+   "tags": {
+    "name": "Amg Studio",
+    "shop": "photo",
+    "addr:street": "Speke Avenue",
+    "opening_hours": "24/7",
+    "phone": "+263719486365"
+   }
+  },
+  {
+   "id": "node/4657125589",
+   "lat": -17.828608,
+   "lon": 31.04746,
+   "kind": "shop/department_store",
+   "name": "ANGWA CITY",
+   "tags": {
+    "name": "ANGWA CITY",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "way/377030862",
+   "lat": -17.828938,
+   "lon": 31.047405,
+   "kind": "shop/department_store",
+   "name": "Angwa City Building",
+   "tags": {
+    "name": "Angwa City Building",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/7273620887",
+   "lat": -17.82978,
+   "lon": 31.042916,
+   "kind": "shop/clothes",
+   "name": "Apparel",
+   "tags": {
+    "name": "Apparel",
+    "shop": "clothes",
+    "addr:street": "Chinhoyi Street",
+    "addr:postcode": "263",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+263784697463"
+   }
+  },
+  {
+   "id": "node/4772977131",
+   "lat": -17.828298,
+   "lon": 31.053019,
+   "kind": "shop/computer",
+   "name": "Appliance Experts",
+   "tags": {
+    "name": "Appliance Experts",
+    "shop": "computer",
+    "addr:street": "Nelson Mandela Avenue"
+   }
+  },
+  {
+   "id": "way/136596867",
+   "lat": -17.829052,
+   "lon": 31.050262,
+   "kind": "office/government",
+   "name": "Apprenticeship Training Authority",
+   "tags": {
+    "name": "Apprenticeship Training Authority",
+    "office": "government",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181713",
+   "lat": -17.828599,
+   "lon": 31.04949,
+   "kind": "shop/clothes",
+   "name": "Arlo Formal Wear",
+   "tags": {
+    "name": "Arlo Formal Wear",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10745187405",
+   "lat": -17.827005,
+   "lon": 31.04906,
+   "kind": "shop/shoes",
+   "name": "Axecure Sneakers",
+   "tags": {
+    "name": "Axecure Sneakers",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5985290085",
+   "lat": -17.822194,
+   "lon": 31.055666,
+   "kind": "amenity/college",
+   "name": "B.I.C Academy",
+   "tags": {
+    "name": "B.I.C Academy",
+    "amenity": "college",
+    "addr:street": "Selous Avenue",
+    "addr:housenumber": "44",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/4657070097",
+   "lat": -17.828611,
+   "lon": 31.046782,
+   "kind": "amenity/fast_food",
+   "name": "Baker's Inn",
+   "tags": {
+    "name": "Baker's Inn",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4269485791",
+   "lat": -17.830522,
+   "lon": 31.050025,
+   "kind": "shop/department_store",
+   "name": "Barbour's Department Store",
+   "tags": {
+    "name": "Barbour's Department Store",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/10745181720",
+   "lat": -17.831084,
+   "lon": 31.04978,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/377030844",
+   "lat": -17.828886,
+   "lon": 31.04902,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/541739926",
+   "lat": -17.831769,
+   "lon": 31.050371,
+   "kind": "shop/clothes",
+   "name": "Bays",
+   "tags": {
+    "name": "Bays",
+    "shop": "clothes",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541739927",
+   "lat": -17.831671,
+   "lon": 31.050618,
+   "kind": "shop/clothes",
+   "name": "Bays",
+   "tags": {
+    "name": "Bays",
+    "shop": "clothes",
+    "addr:street": "Speke Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181723",
+   "lat": -17.831665,
+   "lon": 31.050291,
+   "kind": "shop/clothes",
+   "name": "Bays Children's World",
+   "tags": {
+    "name": "Bays Children's World",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/8148092718",
+   "lat": -17.835897,
+   "lon": 31.044812,
+   "kind": "shop/computer",
+   "name": "Beenix Solutions",
+   "tags": {
+    "name": "Beenix Solutions",
+    "shop": "computer",
+    "addr:street": "Leopold Takawira Street",
+    "addr:housenumber": "60",
+    "addr:postcode": "00263",
+    "opening_hours": "Mo-Sa 09:00-16:30",
+    "phone": "0774392300",
+    "website": "https://beenix-solutions.business.site"
+   }
+  },
+  {
+   "id": "node/9933760347",
+   "lat": -17.828274,
+   "lon": 31.043728,
+   "kind": "amenity/nightclub",
+   "name": "Beer Engine",
+   "tags": {
+    "name": "Beer Engine",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/10745187718",
+   "lat": -17.830417,
+   "lon": 31.049909,
+   "kind": "shop/shoes",
+   "name": "Being Elite",
+   "tags": {
+    "name": "Being Elite",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/10745187710",
+   "lat": -17.82906,
+   "lon": 31.049815,
+   "kind": "shop/florist",
+   "name": "Bells Florist",
+   "tags": {
+    "name": "Bells Florist",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/10745187709",
+   "lat": -17.828758,
+   "lon": 31.049524,
+   "kind": "amenity/pharmacy",
+   "name": "Bestzone Pharmacy",
+   "tags": {
+    "name": "Bestzone Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/9933760931",
+   "lat": -17.83069,
+   "lon": 31.04251,
+   "kind": "amenity/nightclub",
+   "name": "Big Apple",
+   "tags": {
+    "name": "Big Apple",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/8050762486",
+   "lat": -17.830648,
+   "lon": 31.049112,
+   "kind": "shop/mobile_phone",
+   "name": "Bismark iphone’s",
+   "tags": {
+    "name": "Bismark iphone’s",
+    "shop": "mobile_phone",
+    "addr:street": "Jason Moyo Avenue",
+    "addr:housenumber": "2 nkaka parade",
+    "addr:postcode": "00263",
+    "opening_hours": "Mo-Sa 07:00-17:00",
+    "phone": "0775324690",
+    "website": "http://bismarktjeche'siphones.com"
+   }
+  },
+  {
+   "id": "node/7868868671",
+   "lat": -17.828529,
+   "lon": 31.047569,
+   "kind": "shop/clothes",
+   "name": "Blush Children's Shop",
+   "tags": {
+    "name": "Blush Children's Shop",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10745187721",
+   "lat": -17.831286,
+   "lon": 31.05024,
+   "kind": "amenity/pharmacy",
+   "name": "Booties",
+   "tags": {
+    "name": "Booties",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/10864566833",
+   "lat": -17.825545,
+   "lon": 31.049435,
+   "kind": "amenity/bank",
+   "name": "Building 1",
+   "tags": {
+    "name": "Building 1",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4530400593",
+   "lat": -17.835224,
+   "lon": 31.044181,
+   "kind": "craft/tailor",
+   "name": "Bush House",
+   "tags": {
+    "name": "Bush House",
+    "craft": "tailor",
+    "addr:street": "Cameroon Street"
+   }
+  },
+  {
+   "id": "node/5658625821",
+   "lat": -17.83098,
+   "lon": 31.045459,
+   "kind": "amenity/college",
+   "name": "C",
+   "tags": {
+    "name": "C",
+    "amenity": "college",
+    "addr:street": "Leopold Takawira Street",
+    "addr:housenumber": "107",
+    "addr:postcode": "04-263",
+    "opening_hours": "Mo-Fr 08:00-19:15; Sa-Su 08:00-14:00",
+    "phone": "04759156, 04757229",
+    "website": "http://www.cmccollege.com"
+   }
+  },
+  {
+   "id": "node/10743390507",
+   "lat": -17.823507,
+   "lon": 31.050445,
+   "kind": "office/company",
+   "name": "Cablesting Fire Co",
+   "tags": {
+    "name": "Cablesting Fire Co",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/136597201",
+   "lat": -17.829572,
+   "lon": 31.049743,
+   "kind": "amenity/bank",
+   "name": "CABS",
+   "tags": {
+    "name": "CABS",
+    "amenity": "bank",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/4834645722",
+   "lat": -17.829618,
+   "lon": 31.049704,
+   "kind": "amenity/bank",
+   "name": "CABS First Street",
+   "tags": {
+    "name": "CABS First Street",
+    "amenity": "bank",
+    "addr:street": "First Street",
+    "opening_hours": "Mo-Fr 08:30-15:30; Sa-Su 08:00-11:30"
+   }
+  },
+  {
+   "id": "node/10743390606",
+   "lat": -17.823589,
+   "lon": 31.050126,
+   "kind": "shop/clothes",
+   "name": "Calestial Signature",
+   "tags": {
+    "name": "Calestial Signature",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10795036071",
+   "lat": -17.822255,
+   "lon": 31.049648,
+   "kind": "shop/furniture",
+   "name": "Calientas furnishers",
+   "tags": {
+    "name": "Calientas furnishers",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/5701123723",
+   "lat": -17.835824,
+   "lon": 31.04421,
+   "kind": "shop/mobile_phone",
+   "name": "Cameron Mall",
+   "tags": {
+    "name": "Cameron Mall",
+    "shop": "mobile_phone",
+    "addr:housenumber": "69"
+   }
+  },
+  {
+   "id": "node/10745187722",
+   "lat": -17.831873,
+   "lon": 31.050319,
+   "kind": "shop/electronics",
+   "name": "Casburr electrical",
+   "tags": {
+    "name": "Casburr electrical",
+    "shop": "electronics",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/363592914",
+   "lat": -17.820978,
+   "lon": 31.053195,
+   "kind": "amenity/place_of_worship",
+   "name": "Cathedral of the Sacred Heart",
+   "tags": {
+    "name": "Cathedral of the Sacred Heart",
+    "amenity": "place_of_worship",
+    "addr:street": "Fourth Street/ S.V Muzenda",
+    "addr:postcode": "00263",
+    "addr:city": "Harare",
+    "opening_hours": "Su 07:00-07:45, 08:00-09:45, 10:00-11:15, 11:30-13:00,17:30-18:15; Mo-Fr 09:00-09:45, 13:00-13:45, 17:30-18:30; Sa 09:00",
+    "phone": "+263773403539",
+    "website": "https://sacredheartcathedralzw.org/"
+   }
+  },
+  {
+   "id": "way/289667744",
+   "lat": -17.824206,
+   "lon": 31.057699,
+   "kind": "amenity/clinic",
+   "name": "CBD Medical Clinic",
+   "tags": {
+    "name": "CBD Medical Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "158",
+    "addr:city": "Harare",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/4506700790",
+   "lat": -17.827892,
+   "lon": 31.048707,
+   "kind": "amenity/bank",
+   "name": "CBZ",
+   "tags": {
+    "name": "CBZ",
+    "amenity": "bank",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "opening_hours": "Mo-Fr 08:00-03:00; Sa"
+   }
+  },
+  {
+   "id": "relation/7742946",
+   "lat": -17.832111,
+   "lon": 31.049008,
+   "kind": "amenity/bank",
+   "name": "CBZ",
+   "tags": {
+    "name": "CBZ",
+    "amenity": "bank",
+    "addr:street": "Angwa Street",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541604855",
+   "lat": -17.832136,
+   "lon": 31.049012,
+   "kind": "amenity/bank",
+   "name": "CBZ",
+   "tags": {
+    "name": "CBZ",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541739939",
+   "lat": -17.832683,
+   "lon": 31.050178,
+   "kind": "amenity/bank",
+   "name": "CBZ Bank",
+   "tags": {
+    "name": "CBZ Bank",
+    "amenity": "bank",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187406",
+   "lat": -17.832597,
+   "lon": 31.050168,
+   "kind": "amenity/bank",
+   "name": "CBZ Bank and Money Transfer",
+   "tags": {
+    "name": "CBZ Bank and Money Transfer",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "relation/7742386",
+   "lat": -17.824027,
+   "lon": 31.050682,
+   "kind": "amenity/bank",
+   "name": "CBZ SELOUS",
+   "tags": {
+    "name": "CBZ SELOUS",
+    "amenity": "bank",
+    "addr:street": "Selous Avenue",
+    "addr:housenumber": "7",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187714",
+   "lat": -17.829529,
+   "lon": 31.04945,
+   "kind": "shop/electrical",
+   "name": "Cell One Electronics",
+   "tags": {
+    "name": "Cell One Electronics",
+    "shop": "electrical"
+   }
+  },
+  {
+   "id": "relation/7745107",
+   "lat": -17.833545,
+   "lon": 31.050195,
+   "kind": "office/government",
+   "name": "Central Vehicle Registry",
+   "tags": {
+    "name": "Central Vehicle Registry",
+    "office": "government",
+    "addr:street": "Robson Manyika Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6095173385",
+   "lat": -17.818774,
+   "lon": 31.053447,
+   "kind": "amenity/community_centre",
+   "name": "Centre of Hope",
+   "tags": {
+    "name": "Centre of Hope",
+    "amenity": "community_centre",
+    "addr:street": "Fife Avenue",
+    "opening_hours": "Mo-Fr 00:00-24:00"
+   }
+  },
+  {
+   "id": "way/541559878",
+   "lat": -17.834104,
+   "lon": 31.048873,
+   "kind": "amenity/bus_station",
+   "name": "Charge Office Taxi Rank",
+   "tags": {
+    "name": "Charge Office Taxi Rank",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/10795106942",
+   "lat": -17.823394,
+   "lon": 31.049076,
+   "kind": "office/ngo",
+   "name": "Chemplex Corporation Limited",
+   "tags": {
+    "name": "Chemplex Corporation Limited",
+    "office": "ngo",
+    "addr:street": "Park Lane",
+    "addr:housenumber": "93",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/6134552494",
+   "lat": -17.829739,
+   "lon": 31.051138,
+   "kind": "amenity/restaurant",
+   "name": "Chesa Nyama",
+   "tags": {
+    "name": "Chesa Nyama",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10786844254",
+   "lat": -17.829256,
+   "lon": 31.043967,
+   "kind": "amenity/fast_food",
+   "name": "Chicken inn",
+   "tags": {
+    "name": "Chicken inn",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Sa 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/4657070094",
+   "lat": -17.832311,
+   "lon": 31.047859,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn",
+   "tags": {
+    "name": "Chicken Inn",
+    "amenity": "fast_food",
+    "addr:street": "Speke Avenue"
+   }
+  },
+  {
+   "id": "node/5559352121",
+   "lat": -17.833176,
+   "lon": 31.042776,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn",
+   "tags": {
+    "name": "Chicken Inn",
+    "amenity": "fast_food",
+    "addr:street": "Albion Street",
+    "opening_hours": "Mo-Sa 08:00-20:00"
+   }
+  },
+  {
+   "id": "way/289667775",
+   "lat": -17.824569,
+   "lon": 31.055448,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn Pizza Inn Bakers Inn",
+   "tags": {
+    "name": "Chicken Inn Pizza Inn Bakers Inn",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3506600725",
+   "lat": -17.828602,
+   "lon": 31.049118,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn, Bakers Inn, Creamy Inn and Pizza Inn",
+   "tags": {
+    "name": "Chicken Inn, Bakers Inn, Creamy Inn and Pizza Inn",
+    "amenity": "fast_food",
+    "addr:street": "First Street",
+    "addr:city": "Harare",
+    "opening_hours": "08:00-20:00"
+   }
+  },
+  {
+   "id": "node/529848668",
+   "lat": -17.824434,
+   "lon": 31.055265,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Inn, Steers",
+   "tags": {
+    "name": "Chicken Inn, Steers",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4269507191",
+   "lat": -17.830134,
+   "lon": 31.048049,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4269537489",
+   "lat": -17.832196,
+   "lon": 31.042718,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4269537689",
+   "lat": -17.829565,
+   "lon": 31.042828,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5406860223",
+   "lat": -17.824561,
+   "lon": 31.058894,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food",
+    "addr:street": "Seventh Street"
+   }
+  },
+  {
+   "id": "way/1155451889",
+   "lat": -17.830012,
+   "lon": 31.048007,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food",
+    "addr:street": "Angwa Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/289666124",
+   "lat": -17.824822,
+   "lon": 31.058944,
+   "kind": "amenity/fast_food",
+   "name": "Chicken Slice",
+   "tags": {
+    "name": "Chicken Slice",
+    "amenity": "fast_food",
+    "addr:street": "Seventh Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/9751759160",
+   "lat": -17.829421,
+   "lon": 31.050867,
+   "kind": "shop/baby_goods",
+   "name": "Child Republic",
+   "tags": {
+    "name": "Child Republic",
+    "shop": "baby_goods",
+    "addr:street": "George Silundika Drive",
+    "addr:housenumber": "30",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/6771090886",
+   "lat": -17.820274,
+   "lon": 31.054195,
+   "kind": "amenity/restaurant",
+   "name": "Chop Chop",
+   "tags": {
+    "name": "Chop Chop",
+    "amenity": "restaurant",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:city": "Harare",
+    "phone": "08677160879",
+    "website": "https://chopchop.co.zw/"
+   }
+  },
+  {
+   "id": "way/1155595284",
+   "lat": -17.820085,
+   "lon": 31.054186,
+   "kind": "amenity/restaurant",
+   "name": "Chop Chop Grill House",
+   "tags": {
+    "name": "Chop Chop Grill House",
+    "amenity": "restaurant",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6098254385",
+   "lat": -17.834142,
+   "lon": 31.044062,
+   "kind": "shop/supermarket",
+   "name": "Choppies",
+   "tags": {
+    "name": "Choppies",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/541692922",
+   "lat": -17.829558,
+   "lon": 31.04591,
+   "kind": "shop/supermarket",
+   "name": "Choppies Supermarket",
+   "tags": {
+    "name": "Choppies Supermarket",
+    "shop": "supermarket",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/542471198",
+   "lat": -17.834148,
+   "lon": 31.04399,
+   "kind": "shop/supermarket",
+   "name": "Choppies Supermarket",
+   "tags": {
+    "name": "Choppies Supermarket",
+    "shop": "supermarket",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10795065101",
+   "lat": -17.82351,
+   "lon": 31.049377,
+   "kind": "amenity/place_of_worship",
+   "name": "Christian Science Church",
+   "tags": {
+    "name": "Christian Science Church",
+    "amenity": "place_of_worship",
+    "opening_hours": "We,Su 09:30-17:00"
+   }
+  },
+  {
+   "id": "node/10743390605",
+   "lat": -17.823756,
+   "lon": 31.049679,
+   "kind": "amenity/library",
+   "name": "Christian Science Reading Room",
+   "tags": {
+    "name": "Christian Science Reading Room",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/10795071044",
+   "lat": -17.823659,
+   "lon": 31.049512,
+   "kind": "amenity/library",
+   "name": "Christian Science Reading Room",
+   "tags": {
+    "name": "Christian Science Reading Room",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/541739937",
+   "lat": -17.832782,
+   "lon": 31.049817,
+   "kind": "shop/furniture",
+   "name": "Chuckers",
+   "tags": {
+    "name": "Chuckers",
+    "shop": "furniture",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181725",
+   "lat": -17.832686,
+   "lon": 31.049837,
+   "kind": "shop/furniture",
+   "name": "Chuckers Furniture",
+   "tags": {
+    "name": "Chuckers Furniture",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "way/541740053",
+   "lat": -17.826906,
+   "lon": 31.054431,
+   "kind": "amenity/clinic",
+   "name": "CIMAS Clinic",
+   "tags": {
+    "name": "CIMAS Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:housenumber": "111",
+    "addr:city": "Harare",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/297239163",
+   "lat": -17.822756,
+   "lon": 31.050698,
+   "kind": "office/company",
+   "name": "Civil Servants Employees Association",
+   "tags": {
+    "name": "Civil Servants Employees Association",
+    "office": "company",
+    "addr:street": "Livingstone Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10743390307",
+   "lat": -17.823597,
+   "lon": 31.050089,
+   "kind": "shop/clothes",
+   "name": "Classic Fashions",
+   "tags": {
+    "name": "Classic Fashions",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10745181707",
+   "lat": -17.827579,
+   "lon": 31.048987,
+   "kind": "shop/clothes",
+   "name": "Classic Pose",
+   "tags": {
+    "name": "Classic Pose",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/232815871",
+   "lat": -17.832679,
+   "lon": 31.044751,
+   "kind": "office/company",
+   "name": "Cleveland House - City of Harare",
+   "tags": {
+    "name": "Cleveland House - City of Harare",
+    "office": "company",
+    "addr:street": "Cameron Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/232815899",
+   "lat": -17.832859,
+   "lon": 31.044649,
+   "kind": "office/company",
+   "name": "Cleveland House - City of Harare",
+   "tags": {
+    "name": "Cleveland House - City of Harare",
+    "office": "company",
+    "addr:street": "Cameron Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10747284767",
+   "lat": -17.824656,
+   "lon": 31.050407,
+   "kind": "office/lawyer",
+   "name": "Coghlan Welsh & Guest",
+   "tags": {
+    "name": "Coghlan Welsh & Guest",
+    "office": "lawyer",
+    "addr:street": "Central Avenue",
+    "addr:housenumber": "2",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/297170043",
+   "lat": -17.824548,
+   "lon": 31.050341,
+   "kind": "office/lawyer",
+   "name": "Coghlan Welsh & Guest",
+   "tags": {
+    "name": "Coghlan Welsh & Guest",
+    "office": "lawyer",
+    "addr:street": "Central Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/1155594813",
+   "lat": -17.822289,
+   "lon": 31.057603,
+   "kind": "amenity/restaurant",
+   "name": "Coimbra Restaurant",
+   "tags": {
+    "name": "Coimbra Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Selous Avenue",
+    "addr:housenumber": "61",
+    "addr:city": "Harare",
+    "phone": "+263 24 2700237",
+    "website": "https://www.facebook.com/coimbraharare/"
+   }
+  },
+  {
+   "id": "node/5372648233",
+   "lat": -17.829285,
+   "lon": 31.047684,
+   "kind": "office/government",
+   "name": "Company Registry",
+   "tags": {
+    "name": "Company Registry",
+    "office": "government",
+    "addr:street": "Nelson Mandela Avenue"
+   }
+  },
+  {
+   "id": "node/10786878045",
+   "lat": -17.828604,
+   "lon": 31.043782,
+   "kind": "shop/stationery",
+   "name": "Comtek Stationery",
+   "tags": {
+    "name": "Comtek Stationery",
+    "shop": "stationery",
+    "opening_hours": "Mo-Sa 08:00-16:00",
+    "phone": "+263 77 635 1372"
+   }
+  },
+  {
+   "id": "way/376750979",
+   "lat": -17.825562,
+   "lon": 31.05225,
+   "kind": "amenity/courthouse",
+   "name": "Constitutional Court and Supreme Court of Zimbabwe",
+   "tags": {
+    "name": "Constitutional Court and Supreme Court of Zimbabwe",
+    "amenity": "courthouse",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684439",
+   "lat": -17.825611,
+   "lon": 31.054827,
+   "kind": "shop/tyres",
+   "name": "Continental Tyre Fitment Centre",
+   "tags": {
+    "name": "Continental Tyre Fitment Centre",
+    "shop": "tyres",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10745258705",
+   "lat": -17.827676,
+   "lon": 31.049025,
+   "kind": "shop/clothes",
+   "name": "Cream",
+   "tags": {
+    "name": "Cream",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10743390306",
+   "lat": -17.823545,
+   "lon": 31.049858,
+   "kind": "office/insurance",
+   "name": "Credsure",
+   "tags": {
+    "name": "Credsure",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/10795078709",
+   "lat": -17.823313,
+   "lon": 31.049882,
+   "kind": "office/insurance",
+   "name": "CredSure",
+   "tags": {
+    "name": "CredSure",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "way/542311989",
+   "lat": -17.828319,
+   "lon": 31.043649,
+   "kind": "tourism/hotel",
+   "name": "Cresta Jameson",
+   "tags": {
+    "name": "Cresta Jameson",
+    "tourism": "hotel",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684341",
+   "lat": -17.826489,
+   "lon": 31.056571,
+   "kind": "tourism/hotel",
+   "name": "Cresta Oasis",
+   "tags": {
+    "name": "Cresta Oasis",
+    "tourism": "hotel",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/5999952388",
+   "lat": -17.826837,
+   "lon": 31.056722,
+   "kind": "tourism/hotel",
+   "name": "Cresta Oasis Hotel",
+   "tags": {
+    "name": "Cresta Oasis Hotel",
+    "tourism": "hotel",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:housenumber": "124",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684331",
+   "lat": -17.826881,
+   "lon": 31.05668,
+   "kind": "tourism/hotel",
+   "name": "Cresta Oasis Hotel",
+   "tags": {
+    "name": "Cresta Oasis Hotel",
+    "tourism": "hotel",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:housenumber": "124",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10743390506",
+   "lat": -17.823579,
+   "lon": 31.050166,
+   "kind": "shop/clothes",
+   "name": "Curves Galore",
+   "tags": {
+    "name": "Curves Galore",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6302897485",
+   "lat": -17.830383,
+   "lon": 31.047713,
+   "kind": "shop/copyshop",
+   "name": "custom teeszw",
+   "tags": {
+    "name": "custom teeszw",
+    "shop": "copyshop",
+    "addr:street": "Inez Terrace",
+    "addr:housenumber": "Zimpost shop 13",
+    "addr:postcode": "263",
+    "phone": "+263775016572",
+    "website": "http://wigadesigns@onuniverse.com"
+   }
+  },
+  {
+   "id": "node/10745281305",
+   "lat": -17.827675,
+   "lon": 31.049359,
+   "kind": "shop/clothes",
+   "name": "Daniels Pierry",
+   "tags": {
+    "name": "Daniels Pierry",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5372657121",
+   "lat": -17.829319,
+   "lon": 31.047542,
+   "kind": "office/government",
+   "name": "Deeds Registry",
+   "tags": {
+    "name": "Deeds Registry",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/376805526",
+   "lat": -17.826962,
+   "lon": 31.051872,
+   "kind": "office/government",
+   "name": "Defence House",
+   "tags": {
+    "name": "Defence House",
+    "office": "government",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/377030854",
+   "lat": -17.829211,
+   "lon": 31.047639,
+   "kind": "office/government",
+   "name": "Department of Deeds Companies & Intellectual Property",
+   "tags": {
+    "name": "Department of Deeds Companies & Intellectual Property",
+    "office": "government",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:housenumber": "38",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6827165288",
+   "lat": -17.823574,
+   "lon": 31.042728,
+   "kind": "office/government",
+   "name": "Department of Immigration Control",
+   "tags": {
+    "name": "Department of Immigration Control",
+    "office": "government",
+    "opening_hours": "Mo-Fr 09:00-16:30; Sa 09:00-17:00; PH closed",
+    "phone": "+2634791913 / +2634791918",
+    "website": "http://www.zimimmigration.gov.zw/"
+   }
+  },
+  {
+   "id": "node/5236952672",
+   "lat": -17.827571,
+   "lon": 31.046884,
+   "kind": "office/government",
+   "name": "Department of the Surveyor General",
+   "tags": {
+    "name": "Department of the Surveyor General",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541880840",
+   "lat": -17.823554,
+   "lon": 31.042789,
+   "kind": "office/government",
+   "name": "Department on Immigaration Control",
+   "tags": {
+    "name": "Department on Immigaration Control",
+    "office": "government",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/5397709097",
+   "lat": -17.824483,
+   "lon": 31.053801,
+   "kind": "amenity/post_office",
+   "name": "DHL",
+   "tags": {
+    "name": "DHL",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/13745028469",
+   "lat": -17.827431,
+   "lon": 31.054971,
+   "kind": "amenity/hospital",
+   "name": "DNA Hub Africa",
+   "tags": {
+    "name": "DNA Hub Africa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:housenumber": "106",
+    "addr:city": "Harare",
+    "website": "https://www.dnahubafrica.com/paternity-dna-test-zimbabwe"
+   }
+  },
+  {
+   "id": "node/10745187513",
+   "lat": -17.831034,
+   "lon": 31.050131,
+   "kind": "shop/electrical",
+   "name": "Doctor Beds",
+   "tags": {
+    "name": "Doctor Beds",
+    "shop": "electrical"
+   }
+  },
+  {
+   "id": "way/278056868",
+   "lat": -17.819868,
+   "lon": 31.055049,
+   "kind": "amenity/doctors",
+   "name": "Dr. Danso",
+   "tags": {
+    "name": "Dr. Danso",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:housenumber": "266",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/1155802473",
+   "lat": -17.820346,
+   "lon": 31.05084,
+   "kind": "amenity/pharmacy",
+   "name": "Drug Blend Pharmacy",
+   "tags": {
+    "name": "Drug Blend Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Fife Avenue",
+    "addr:housenumber": "115",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/14022235901",
+   "lat": -17.826889,
+   "lon": 31.046415,
+   "kind": "office/company",
+   "name": "DSG",
+   "tags": {
+    "name": "DSG",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10786878044",
+   "lat": -17.828908,
+   "lon": 31.043854,
+   "kind": "shop/catalogue",
+   "name": "DSTV",
+   "tags": {
+    "name": "DSTV",
+    "shop": "catalogue",
+    "phone": "+263 77 364 4599; +263 71 964 4599"
+   }
+  },
+  {
+   "id": "way/136596495",
+   "lat": -17.830932,
+   "lon": 31.05394,
+   "kind": "shop/car",
+   "name": "Dulys",
+   "tags": {
+    "name": "Dulys",
+    "shop": "car",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/12105846895",
+   "lat": -17.827597,
+   "lon": 31.043616,
+   "kind": "office/surveyor",
+   "name": "E. Matavire Land Surveyors",
+   "tags": {
+    "name": "E. Matavire Land Surveyors",
+    "office": "surveyor",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "30",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+263 773 399 951",
+    "website": "https://emataviresurveyors.co.zw/"
+   }
+  },
+  {
+   "id": "node/4269477998",
+   "lat": -17.833945,
+   "lon": 31.051666,
+   "kind": "amenity/fast_food",
+   "name": "Eastgate Fantasy Land",
+   "tags": {
+    "name": "Eastgate Fantasy Land",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/136596487",
+   "lat": -17.831497,
+   "lon": 31.0526,
+   "kind": "shop/mall",
+   "name": "Eastgate Shopping Mall",
+   "tags": {
+    "name": "Eastgate Shopping Mall",
+    "shop": "mall",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187515",
+   "lat": -17.832161,
+   "lon": 31.050406,
+   "kind": "amenity/restaurant",
+   "name": "Eat and Lick",
+   "tags": {
+    "name": "Eat and Lick",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/541684303",
+   "lat": -17.829661,
+   "lon": 31.04773,
+   "kind": "amenity/bank",
+   "name": "Ecobank",
+   "tags": {
+    "name": "Ecobank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/541684355",
+   "lat": -17.825229,
+   "lon": 31.056635,
+   "kind": "amenity/bank",
+   "name": "Ecobank & Western Union",
+   "tags": {
+    "name": "Ecobank & Western Union",
+    "amenity": "bank",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "137",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684354",
+   "lat": -17.825094,
+   "lon": 31.056597,
+   "kind": "amenity/bank",
+   "name": "Ecobank and Western Union",
+   "tags": {
+    "name": "Ecobank and Western Union",
+    "amenity": "bank",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "137",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/4269534090",
+   "lat": -17.829963,
+   "lon": 31.049824,
+   "kind": "office/telecommunication",
+   "name": "Econet Shop",
+   "tags": {
+    "name": "Econet Shop",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/5048285032",
+   "lat": -17.821686,
+   "lon": 31.047877,
+   "kind": "shop/mobile_phone",
+   "name": "Econet Shop",
+   "tags": {
+    "name": "Econet Shop",
+    "shop": "mobile_phone",
+    "addr:street": "Herbert Chitepo Avenue"
+   }
+  },
+  {
+   "id": "way/541684329",
+   "lat": -17.826321,
+   "lon": 31.056921,
+   "kind": "office/property_management",
+   "name": "Eddies Pfugari",
+   "tags": {
+    "name": "Eddies Pfugari",
+    "office": "property_management",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181719",
+   "lat": -17.83087,
+   "lon": 31.050151,
+   "kind": "shop/clothes",
+   "name": "Edgars",
+   "tags": {
+    "name": "Edgars",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10745187705",
+   "lat": -17.828056,
+   "lon": 31.048962,
+   "kind": "shop/clothes",
+   "name": "Edgars",
+   "tags": {
+    "name": "Edgars",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "relation/7742945",
+   "lat": -17.830941,
+   "lon": 31.050373,
+   "kind": "shop/clothes",
+   "name": "Edgars",
+   "tags": {
+    "name": "Edgars",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/533732286",
+   "lat": -17.82762,
+   "lon": 31.046834,
+   "kind": "office/government",
+   "name": "Electra House",
+   "tags": {
+    "name": "Electra House",
+    "office": "government",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "49",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/442468745",
+   "lat": -17.828046,
+   "lon": 31.044252,
+   "kind": "office/government",
+   "name": "Electricity Centre - ZESA Holdings",
+   "tags": {
+    "name": "Electricity Centre - ZESA Holdings",
+    "office": "government",
+    "addr:street": "Park Street",
+    "addr:housenumber": "25"
+   }
+  },
+  {
+   "id": "node/9739277040",
+   "lat": -17.83427,
+   "lon": 31.044349,
+   "kind": "shop/hardware",
+   "name": "Electrosales",
+   "tags": {
+    "name": "Electrosales",
+    "shop": "hardware",
+    "addr:street": "Cameron Street",
+    "addr:housenumber": "85",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-13:00",
+    "phone": "+263-24-2759351/ 2773352-4",
+    "website": "www.electrosales.co.zw"
+   }
+  },
+  {
+   "id": "node/10795050565",
+   "lat": -17.823067,
+   "lon": 31.049062,
+   "kind": "office/diplomatic",
+   "name": "Embassy of the Republic of Kenya",
+   "tags": {
+    "name": "Embassy of the Republic of Kenya",
+    "office": "diplomatic",
+    "addr:street": "Park Lane",
+    "addr:housenumber": "95"
+   }
+  },
+  {
+   "id": "node/5081204322",
+   "lat": -17.834794,
+   "lon": 31.044168,
+   "kind": "shop/clothes",
+   "name": "Embroidery",
+   "tags": {
+    "name": "Embroidery",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/136596493",
+   "lat": -17.830745,
+   "lon": 31.054744,
+   "kind": "amenity/fuel",
+   "name": "Engen",
+   "tags": {
+    "name": "Engen",
+    "amenity": "fuel",
+    "addr:street": "Fourth Street/ S.V Muzenda",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/665618381",
+   "lat": -17.82969,
+   "lon": 31.062486,
+   "kind": "amenity/fuel",
+   "name": "ENGEN",
+   "tags": {
+    "name": "ENGEN",
+    "amenity": "fuel",
+    "addr:street": "Robert Mugabe Road",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/232815898",
+   "lat": -17.833114,
+   "lon": 31.045366,
+   "kind": "amenity/fuel",
+   "name": "Engen City Centre",
+   "tags": {
+    "name": "Engen City Centre",
+    "amenity": "fuel",
+    "addr:street": "Leopold Takawira Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10795065102",
+   "lat": -17.823723,
+   "lon": 31.049152,
+   "kind": "office/educational_institution",
+   "name": "ESBF",
+   "tags": {
+    "name": "ESBF",
+    "office": "educational_institution",
+    "addr:street": "Sam Munjoma",
+    "addr:housenumber": "66",
+    "phone": "+263 77 378 9491; +263 77 895 6315"
+   }
+  },
+  {
+   "id": "relation/7742950",
+   "lat": -17.829704,
+   "lon": 31.049144,
+   "kind": "office/lawyer",
+   "name": "Executive Chambers",
+   "tags": {
+    "name": "Executive Chambers",
+    "office": "lawyer",
+    "addr:street": "George Silundika Drive",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/5330865324",
+   "lat": -17.829377,
+   "lon": 31.044379,
+   "kind": "shop/photo",
+   "name": "Expressions studio",
+   "tags": {
+    "name": "Expressions studio",
+    "shop": "photo",
+    "addr:street": "Park Street",
+    "opening_hours": "Mo-Sa 00:00-24:00"
+   }
+  },
+  {
+   "id": "way/232815876",
+   "lat": -17.833526,
+   "lon": 31.044874,
+   "kind": "shop/optician",
+   "name": "Eye Clinic",
+   "tags": {
+    "name": "Eye Clinic",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/10745187508",
+   "lat": -17.828304,
+   "lon": 31.049413,
+   "kind": "amenity/place_of_worship",
+   "name": "Family Covenant Church",
+   "tags": {
+    "name": "Family Covenant Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/297165395",
+   "lat": -17.83245,
+   "lon": 31.055174,
+   "kind": "shop/yes",
+   "name": "Farm & City",
+   "tags": {
+    "name": "Farm & City",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/10745187707",
+   "lat": -17.828514,
+   "lon": 31.049461,
+   "kind": "shop/electronics",
+   "name": "Fayiye Electronics",
+   "tags": {
+    "name": "Fayiye Electronics",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "relation/7742951",
+   "lat": -17.829488,
+   "lon": 31.048618,
+   "kind": "amenity/bank",
+   "name": "FBC Bank",
+   "tags": {
+    "name": "FBC Bank",
+    "amenity": "bank",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/376750962",
+   "lat": -17.826276,
+   "lon": 31.048966,
+   "kind": "amenity/bank",
+   "name": "FBC Bank",
+   "tags": {
+    "name": "FBC Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541692917",
+   "lat": -17.829378,
+   "lon": 31.046378,
+   "kind": "amenity/bank",
+   "name": "FBC Bank",
+   "tags": {
+    "name": "FBC Bank",
+    "amenity": "bank",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/136598498",
+   "lat": -17.829898,
+   "lon": 31.054588,
+   "kind": "office/insurance",
+   "name": "FBC Insurance",
+   "tags": {
+    "name": "FBC Insurance",
+    "office": "insurance",
+    "addr:street": "Jason Moyo Avenue",
+    "addr:housenumber": "105",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187606",
+   "lat": -17.829178,
+   "lon": 31.049564,
+   "kind": "amenity/pharmacy",
+   "name": "Fhc Pharmacy",
+   "tags": {
+    "name": "Fhc Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/541692918",
+   "lat": -17.829316,
+   "lon": 31.046634,
+   "kind": "office/insurance",
+   "name": "Fidelity Life Assurance",
+   "tags": {
+    "name": "Fidelity Life Assurance",
+    "office": "insurance",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187806",
+   "lat": -17.830482,
+   "lon": 31.049649,
+   "kind": "amenity/bank",
+   "name": "First Capital Bank",
+   "tags": {
+    "name": "First Capital Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "relation/7742949",
+   "lat": -17.830533,
+   "lon": 31.04955,
+   "kind": "amenity/bank",
+   "name": "First Capital Bank",
+   "tags": {
+    "name": "First Capital Bank",
+    "amenity": "bank",
+    "addr:street": "First Street",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541591871",
+   "lat": -17.826978,
+   "lon": 31.048617,
+   "kind": "amenity/bank",
+   "name": "First Capital Bank",
+   "tags": {
+    "name": "First Capital Bank",
+    "amenity": "bank",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684313",
+   "lat": -17.832606,
+   "lon": 31.048477,
+   "kind": "amenity/bank",
+   "name": "First Capital Bank",
+   "tags": {
+    "name": "First Capital Bank",
+    "amenity": "bank",
+    "addr:street": "Angwa Street",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/4530414790",
+   "lat": -17.829141,
+   "lon": 31.047229,
+   "kind": "amenity/cafe",
+   "name": "Fish Inn",
+   "tags": {
+    "name": "Fish Inn",
+    "amenity": "cafe",
+    "addr:street": "Julius Nyerere Way"
+   }
+  },
+  {
+   "id": "node/10745187305",
+   "lat": -17.827071,
+   "lon": 31.049086,
+   "kind": "craft/photographer",
+   "name": "Flosie Gear",
+   "tags": {
+    "name": "Flosie Gear",
+    "craft": "photographer"
+   }
+  },
+  {
+   "id": "node/6091991387",
+   "lat": -17.83274,
+   "lon": 31.042329,
+   "kind": "shop/supermarket",
+   "name": "Food World",
+   "tags": {
+    "name": "Food World",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/6098254485",
+   "lat": -17.832233,
+   "lon": 31.044501,
+   "kind": "shop/supermarket",
+   "name": "Food World",
+   "tags": {
+    "name": "Food World",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/6098254785",
+   "lat": -17.831379,
+   "lon": 31.048162,
+   "kind": "shop/supermarket",
+   "name": "Food World",
+   "tags": {
+    "name": "Food World",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5385078122",
+   "lat": -17.829754,
+   "lon": 31.061911,
+   "kind": "shop/supermarket",
+   "name": "Foodworld",
+   "tags": {
+    "name": "Foodworld",
+    "shop": "supermarket",
+    "addr:street": "Robert Mugabe Road",
+    "opening_hours": "Mo-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "way/442468742",
+   "lat": -17.828708,
+   "lon": 31.044252,
+   "kind": "office/government",
+   "name": "Fountain Court",
+   "tags": {
+    "name": "Fountain Court",
+    "office": "government",
+    "addr:street": "Park Street"
+   }
+  },
+  {
+   "id": "node/10786852947",
+   "lat": -17.829282,
+   "lon": 31.043879,
+   "kind": "amenity/fixme",
+   "name": "Fountain Surgery",
+   "tags": {
+    "name": "Fountain Surgery",
+    "amenity": "fixme"
+   }
+  },
+  {
+   "id": "way/408937258",
+   "lat": -17.830132,
+   "lon": 31.055816,
+   "kind": "amenity/bus_station",
+   "name": "Fourth Street Bus Terminus",
+   "tags": {
+    "name": "Fourth Street Bus Terminus",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/9700281719",
+   "lat": -17.835689,
+   "lon": 31.046954,
+   "kind": "shop/clothes",
+   "name": "Fourth Street Market",
+   "tags": {
+    "name": "Fourth Street Market",
+    "shop": "clothes",
+    "addr:street": "Fourth Street"
+   }
+  },
+  {
+   "id": "node/9751677280",
+   "lat": -17.829357,
+   "lon": 31.050815,
+   "kind": "shop/computer",
+   "name": "Gadgets Plug_Zw",
+   "tags": {
+    "name": "Gadgets Plug_Zw",
+    "shop": "computer",
+    "addr:street": "George Silundika Drive",
+    "addr:housenumber": "30",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+263782286416"
+   }
+  },
+  {
+   "id": "node/9751815917",
+   "lat": -17.829426,
+   "lon": 31.050671,
+   "kind": "shop/computer",
+   "name": "Gadgets PlugZw",
+   "tags": {
+    "name": "Gadgets PlugZw",
+    "shop": "computer",
+    "addr:street": "Corner 2nd Street (Sam Nujoma) and George silundika Street",
+    "addr:housenumber": "30",
+    "addr:postcode": "263",
+    "opening_hours": "Mo-Sa 08:00-17:00",
+    "phone": "+263782286416"
+   }
+  },
+  {
+   "id": "node/10087516118",
+   "lat": -17.827987,
+   "lon": 31.046255,
+   "kind": "tourism/attraction",
+   "name": "Gas",
+   "tags": {
+    "name": "Gas",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/4224849689",
+   "lat": -17.820665,
+   "lon": 31.049252,
+   "kind": "shop/computer",
+   "name": "Geesoft Systems",
+   "tags": {
+    "name": "Geesoft Systems",
+    "shop": "computer",
+    "addr:street": "Fife Avenue"
+   }
+  },
+  {
+   "id": "relation/15626968",
+   "lat": -17.820687,
+   "lon": 31.051543,
+   "kind": "tourism/hostel",
+   "name": "George Fleming House",
+   "tags": {
+    "name": "George Fleming House",
+    "tourism": "hostel",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:housenumber": "232",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/1155829906",
+   "lat": -17.820703,
+   "lon": 31.051847,
+   "kind": "tourism/hostel",
+   "name": "George Fleming House",
+   "tags": {
+    "name": "George Fleming House",
+    "tourism": "hostel",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745189206",
+   "lat": -17.832328,
+   "lon": 31.050126,
+   "kind": "shop/mobile_phone",
+   "name": "Gincom",
+   "tags": {
+    "name": "Gincom",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "way/406078500",
+   "lat": -17.825567,
+   "lon": 31.04245,
+   "kind": "amenity/school",
+   "name": "Girls High School",
+   "tags": {
+    "name": "Girls High School",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/10786819088",
+   "lat": -17.831112,
+   "lon": 31.043209,
+   "kind": "amenity/fixme",
+   "name": "Gonda Surgery",
+   "tags": {
+    "name": "Gonda Surgery",
+    "amenity": "fixme",
+    "opening_hours": "Mo-Fr 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/10745181715",
+   "lat": -17.828643,
+   "lon": 31.049633,
+   "kind": "amenity/place_of_worship",
+   "name": "Grace Faith Ministries",
+   "tags": {
+    "name": "Grace Faith Ministries",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/10786852948",
+   "lat": -17.829293,
+   "lon": 31.043753,
+   "kind": "amenity/pharmacy",
+   "name": "Greenwood pharmacy",
+   "tags": {
+    "name": "Greenwood pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/276338583",
+   "lat": -17.821715,
+   "lon": 31.047139,
+   "kind": "office/estate_agent",
+   "name": "Guest & Tanner",
+   "tags": {
+    "name": "Guest & Tanner",
+    "office": "estate_agent",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:housenumber": "192",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10742890105",
+   "lat": -17.82179,
+   "lon": 31.047173,
+   "kind": "office/company",
+   "name": "Guest and Turner Real estate",
+   "tags": {
+    "name": "Guest and Turner Real estate",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10743390509",
+   "lat": -17.823368,
+   "lon": 31.051046,
+   "kind": "office/company",
+   "name": "Hair World",
+   "tags": {
+    "name": "Hair World",
+    "office": "company"
+   }
+  },
+  {
+   "id": "relation/7742338",
+   "lat": -17.834512,
+   "lon": 31.048174,
+   "kind": "amenity/police",
+   "name": "Harare Central Charge Office",
+   "tags": {
+    "name": "Harare Central Charge Office",
+    "amenity": "police",
+    "addr:street": "Inez Terrace",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/537451112",
+   "lat": -17.834974,
+   "lon": 31.04802,
+   "kind": "amenity/police",
+   "name": "Harare Central Police Station",
+   "tags": {
+    "name": "Harare Central Police Station",
+    "amenity": "police",
+    "addr:street": "Inez Terrace",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10795050564",
+   "lat": -17.822597,
+   "lon": 31.048925,
+   "kind": "amenity/place_of_worship",
+   "name": "Harare City Centre SDA Church, Prayer Shift, Tebernacle",
+   "tags": {
+    "name": "Harare City Centre SDA Church, Prayer Shift, Tebernacle",
+    "amenity": "place_of_worship",
+    "opening_hours": "Sa-Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/5710830424",
+   "lat": -17.826523,
+   "lon": 31.052945,
+   "kind": "office/government",
+   "name": "Harare Civil Court",
+   "tags": {
+    "name": "Harare Civil Court",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/297240453",
+   "lat": -17.826557,
+   "lon": 31.05246,
+   "kind": "amenity/courthouse",
+   "name": "Harare Civil Court",
+   "tags": {
+    "name": "Harare Civil Court",
+    "amenity": "courthouse",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684436",
+   "lat": -17.826087,
+   "lon": 31.0529,
+   "kind": "amenity/courthouse",
+   "name": "Harare Civil Court",
+   "tags": {
+    "name": "Harare Civil Court",
+    "amenity": "courthouse",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541684458",
+   "lat": -17.82652,
+   "lon": 31.05292,
+   "kind": "amenity/courthouse",
+   "name": "Harare Civil Court",
+   "tags": {
+    "name": "Harare Civil Court",
+    "amenity": "courthouse",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10795058908",
+   "lat": -17.824059,
+   "lon": 31.046757,
+   "kind": "leisure/garden",
+   "name": "Harare Gardens",
+   "tags": {
+    "name": "Harare Gardens",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "relation/5612791",
+   "lat": -17.825672,
+   "lon": 31.051237,
+   "kind": "amenity/courthouse",
+   "name": "Harare High Court",
+   "tags": {
+    "name": "Harare High Court",
+    "amenity": "courthouse",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10778373659",
+   "lat": -17.825986,
+   "lon": 31.052716,
+   "kind": "amenity/courthouse",
+   "name": "Harare Magistrates Commercial Court",
+   "tags": {
+    "name": "Harare Magistrates Commercial Court",
+    "amenity": "courthouse",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/136599125",
+   "lat": -17.830547,
+   "lon": 31.04719,
+   "kind": "amenity/post_office",
+   "name": "Harare Main Post Ofiice",
+   "tags": {
+    "name": "Harare Main Post Ofiice",
+    "amenity": "post_office",
+    "addr:street": "Inez Terrace",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "relation/1840647",
+   "lat": -17.831913,
+   "lon": 31.046111,
+   "kind": "amenity/townhall",
+   "name": "Harare Town House",
+   "tags": {
+    "name": "Harare Town House",
+    "amenity": "townhall",
+    "addr:street": "Julius Nyerere Way",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/542479570",
+   "lat": -17.83427,
+   "lon": 31.04451,
+   "kind": "amenity/place_of_worship",
+   "name": "Harvest House International Church Mashonaland",
+   "tags": {
+    "name": "Harvest House International Church Mashonaland",
+    "amenity": "place_of_worship",
+    "addr:street": "Cameron Street",
+    "addr:housenumber": "85",
+    "addr:city": "Harare",
+    "opening_hours": "Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/10786831234",
+   "lat": -17.830789,
+   "lon": 31.043559,
+   "kind": "amenity/pharmacy",
+   "name": "HealthLink Pharmacy",
+   "tags": {
+    "name": "HealthLink Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 08:00-20:00"
+   }
+  },
+  {
+   "id": "way/541604887",
+   "lat": -17.830134,
+   "lon": 31.051217,
+   "kind": "office/newspaper",
+   "name": "Herald",
+   "tags": {
+    "name": "Herald",
+    "office": "newspaper"
+   }
+  },
+  {
+   "id": "node/7837724185",
+   "lat": -17.830056,
+   "lon": 31.05123,
+   "kind": "office/company",
+   "name": "Herald House",
+   "tags": {
+    "name": "Herald House",
+    "office": "company",
+    "addr:street": "Sam Nujoma Street (2nd Street)",
+    "addr:postcode": "00263",
+    "opening_hours": "Mo-Su 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/136597204",
+   "lat": -17.829812,
+   "lon": 31.050874,
+   "kind": "office/newspaper",
+   "name": "Herald Zimpapers",
+   "tags": {
+    "name": "Herald Zimpapers",
+    "office": "newspaper",
+    "addr:street": "Sam Nujoma Street (2nd Street)",
+    "addr:postcode": "263"
+   }
+  },
+  {
+   "id": "node/11943833269",
+   "lat": -17.822503,
+   "lon": 31.054614,
+   "kind": "office/insurance",
+   "name": "Heritage Life Limited",
+   "tags": {
+    "name": "Heritage Life Limited",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "way/541552479",
+   "lat": -17.825751,
+   "lon": 31.056032,
+   "kind": "tourism/hotel",
+   "name": "Holiday Inn Hotel",
+   "tags": {
+    "name": "Holiday Inn Hotel",
+    "tourism": "hotel",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187506",
+   "lat": -17.82642,
+   "lon": 31.048666,
+   "kind": "office/company",
+   "name": "Homelink",
+   "tags": {
+    "name": "Homelink",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10742890106",
+   "lat": -17.821542,
+   "lon": 31.048265,
+   "kind": "office/company",
+   "name": "Honey and Blackenberg",
+   "tags": {
+    "name": "Honey and Blackenberg",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10777988407",
+   "lat": -17.822675,
+   "lon": 31.050335,
+   "kind": "amenity/restaurant",
+   "name": "HOT plate Grill house",
+   "tags": {
+    "name": "HOT plate Grill house",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/541604865",
+   "lat": -17.830597,
+   "lon": 31.052811,
+   "kind": "tourism/hotel",
+   "name": "Hyatt Regency Harare The Meikles",
+   "tags": {
+    "name": "Hyatt Regency Harare The Meikles",
+    "tourism": "hotel",
+    "addr:street": "Third Street",
+    "addr:city": "Harare",
+    "opening_hours": "24/7",
+    "phone": "+263 242701234",
+    "website": "https://www.hyatt.com/hyatt-regency/en-US/hrerh-hyatt-regency-harare-the-meikles"
+   }
+  },
+  {
+   "id": "node/9751815918",
+   "lat": -17.829372,
+   "lon": 31.050684,
+   "kind": "shop/mobile_phone",
+   "name": "impact brands Private limited",
+   "tags": {
+    "name": "impact brands Private limited",
+    "shop": "mobile_phone",
+    "addr:postcode": "263",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9751777932",
+   "lat": -17.829382,
+   "lon": 31.050829,
+   "kind": "shop/mobile_phone",
+   "name": "Impact Brands Private Limited",
+   "tags": {
+    "name": "Impact Brands Private Limited",
+    "shop": "mobile_phone",
+    "addr:street": "George Silundika Drive",
+    "addr:housenumber": "30",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+263775814793"
+   }
+  },
+  {
+   "id": "node/10795106943",
+   "lat": -17.823283,
+   "lon": 31.049048,
+   "kind": "office/government",
+   "name": "Industrial Development Corporation of Zimbabwe Limited",
+   "tags": {
+    "name": "Industrial Development Corporation of Zimbabwe Limited",
+    "office": "government",
+    "addr:street": "Park Lane",
+    "addr:housenumber": "93",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "706971"
+   }
+  },
+  {
+   "id": "node/10743391105",
+   "lat": -17.823447,
+   "lon": 31.050458,
+   "kind": "office/company",
+   "name": "Inteliq Printing and Advertising",
+   "tags": {
+    "name": "Inteliq Printing and Advertising",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5516343621",
+   "lat": -17.830313,
+   "lon": 31.048456,
+   "kind": "shop/mobile_phone",
+   "name": "iphone repair center",
+   "tags": {
+    "name": "iphone repair center",
+    "shop": "mobile_phone",
+    "addr:street": "Angwa Street",
+    "addr:housenumber": "1 nhaka parade",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "0772908598"
+   }
+  },
+  {
+   "id": "way/541597046",
+   "lat": -17.827794,
+   "lon": 31.045295,
+   "kind": "shop/car",
+   "name": "Jaguar Zimbabwe",
+   "tags": {
+    "name": "Jaguar Zimbabwe",
+    "shop": "car",
+    "addr:street": "Leopold Takawira Street",
+    "addr:housenumber": "125",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 07:30-17:00",
+    "phone": "+263 4 749 589"
+   }
+  },
+  {
+   "id": "node/10745181716",
+   "lat": -17.829063,
+   "lon": 31.04986,
+   "kind": "shop/clothes",
+   "name": "JanJam",
+   "tags": {
+    "name": "JanJam",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10745181721",
+   "lat": -17.831009,
+   "lon": 31.050101,
+   "kind": "shop/clothes",
+   "name": "JanJam",
+   "tags": {
+    "name": "JanJam",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/542313914",
+   "lat": -17.82432,
+   "lon": 31.057389,
+   "kind": "shop/tyres",
+   "name": "Jawane's Tyres and Services",
+   "tags": {
+    "name": "Jawane's Tyres and Services",
+    "shop": "tyres",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745189205",
+   "lat": -17.831778,
+   "lon": 31.049995,
+   "kind": "shop/clothes",
+   "name": "Jel's",
+   "tags": {
+    "name": "Jel's",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/541739979",
+   "lat": -17.831906,
+   "lon": 31.049884,
+   "kind": "shop/clothes",
+   "name": "Jet",
+   "tags": {
+    "name": "Jet",
+    "shop": "clothes",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/542479569",
+   "lat": -17.834485,
+   "lon": 31.044506,
+   "kind": "shop/clothes",
+   "name": "Jet",
+   "tags": {
+    "name": "Jet",
+    "shop": "clothes",
+    "addr:street": "Cameron Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745187716",
+   "lat": -17.830106,
+   "lon": 31.049817,
+   "kind": "shop/clothes",
+   "name": "Jet Store",
+   "tags": {
+    "name": "Jet Store",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/4217260892",
+   "lat": -17.831575,
+   "lon": 31.047615,
+   "kind": "shop/mall",
+   "name": "joina City",
+   "tags": {
+    "name": "joina City",
+    "shop": "mall",
+    "addr:street": "Julius Nyerere Way",
+    "addr:postcode": "00263"
+   }
+  },
+  {
+   "id": "node/10786831235",
+   "lat": -17.830605,
+   "lon": 31.043527,
+   "kind": "shop/mall",
+   "name": "JP Shopping Mall",
+   "tags": {
+    "name": "JP Shopping Mall",
+    "shop": "mall",
+    "opening_hours": "Mo-Sa 08:00-20:00"
+   }
+  },
+  {
+   "id": "way/136599128",
+   "lat": -17.830427,
+   "lon": 31.046415,
+   "kind": "amenity/parking",
+   "name": "Julius Nyerere Parkade",
+   "tags": {
+    "name": "Julius Nyerere Parkade",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/376750998",
+   "lat": -17.823639,
+   "lon": 31.054094,
+   "kind": "office/government",
+   "name": "Kaguvi Building",
+   "tags": {
+    "name": "Kaguvi Building",
+    "office": "government",
+    "addr:street": "Central Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541739958",
+   "lat": -17.83347,
+   "lon": 31.050584,
+   "kind": "office/lawyer",
+   "name": "Kanokanga & Partners",
+   "tags": {
+    "name": "Kanokanga & Partners",
+    "office": "lawyer",
+    "addr:street": "Robson Manyika Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10743390308",
+   "lat": -17.823416,
+   "lon": 31.050673,
+   "kind": "office/company",
+   "name": "Kantour and Immerman legal",
+   "tags": {
+    "name": "Kantour and Immerman legal",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10745181724",
+   "lat": -17.832032,
+   "lon": 31.050375,
+   "kind": "shop/kitchen",
+   "name": "Karl's Fashion and Kitchenware",
+   "tags": {
+    "name": "Karl's Fashion and Kitchenware",
+    "shop": "kitchen"
+   }
+  },
+  {
+   "id": "node/10745187510",
+   "lat": -17.830211,
+   "lon": 31.049623,
+   "kind": "shop/electrical",
+   "name": "Karztech",
+   "tags": {
+    "name": "Karztech",
+    "shop": "electrical",
+    "opening_hours": "Mo-Sa 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/6098254387",
+   "lat": -17.831994,
+   "lon": 31.047849,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/658170003",
+   "lat": -17.820858,
+   "lon": 31.048436,
+   "kind": "amenity/place_of_worship",
+   "name": "Kingdom Hall of Jehovah's Witnesses",
+   "tags": {
+    "name": "Kingdom Hall of Jehovah's Witnesses",
+    "amenity": "place_of_worship",
+    "website": "https://www.jw.org/"
+   }
+  },
+  {
+   "id": "node/6361851985",
+   "lat": -17.828575,
+   "lon": 31.045362,
+   "kind": "shop/department_store",
+   "name": "Kingston’s House",
+   "tags": {
+    "name": "Kingston’s House",
+    "shop": "department_store",
+    "addr:street": "Leopold Takawira Street"
+   }
+  },
+  {
+   "id": "node/5878483541",
+   "lat": -17.83195,
+   "lon": 31.050751,
+   "kind": "tourism/artwork",
+   "name": "Krafted Ink",
+   "tags": {
+    "name": "Krafted Ink",
+    "tourism": "artwork",
+    "addr:street": "Robert Mugabe Road",
+    "addr:housenumber": "88",
+    "addr:postcode": "263",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181709",
+   "lat": -17.827389,
+   "lon": 31.049115,
+   "kind": "shop/clothes",
+   "name": "Kurls Fashion for Men",
+   "tags": {
+    "name": "Kurls Fashion for Men",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10765858305",
+   "lat": -17.826273,
+   "lon": 31.054813,
+   "kind": "amenity/bar",
+   "name": "Kwame",
+   "tags": {
+    "name": "Kwame",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/6356962285",
+   "lat": -17.828768,
+   "lon": 31.046421,
+   "kind": "shop/supermarket",
+   "name": "Kwame Mall",
+   "tags": {
+    "name": "Kwame Mall",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/10786819087",
+   "lat": -17.831085,
+   "lon": 31.043751,
+   "kind": "shop/mall",
+   "name": "LAPF Centre",
+   "tags": {
+    "name": "LAPF Centre",
+    "shop": "mall",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "way/353924282",
+   "lat": -17.8255,
+   "lon": 31.046436,
+   "kind": "leisure/swimming_pool",
+   "name": "Les Brown Pool",
+   "tags": {
+    "name": "Les Brown Pool",
+    "leisure": "swimming_pool"
+   }
+  },
+  {
+   "id": "way/353924299",
+   "lat": -17.825788,
+   "lon": 31.0463,
+   "kind": "leisure/swimming_pool",
+   "name": "Les Brown Pool",
+   "tags": {
+    "name": "Les Brown Pool",
+    "leisure": "swimming_pool"
+   }
+  },
+  {
+   "id": "way/1155890881",
+   "lat": -17.825059,
+   "lon": 31.05735,
+   "kind": "shop/furniture",
+   "name": "Lifestyle Centre",
+   "tags": {
+    "name": "Lifestyle Centre",
+    "shop": "furniture",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "141",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/289667536",
+   "lat": -17.825097,
+   "lon": 31.057186,
+   "kind": "shop/furniture",
+   "name": "Lifestyle Centre",
+   "tags": {
+    "name": "Lifestyle Centre",
+    "shop": "furniture",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "141",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/2530366514",
+   "lat": -17.830171,
+   "lon": 31.047305,
+   "kind": "amenity/post_office",
+   "name": "Main Post Office",
+   "tags": {
+    "name": "Main Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "relation/1840615",
+   "lat": -17.830206,
+   "lon": 31.047207,
+   "kind": "amenity/post_office",
+   "name": "Main Post Office",
+   "tags": {
+    "name": "Main Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/8244579517",
+   "lat": -17.830139,
+   "lon": 31.042515,
+   "kind": "shop/tattoo",
+   "name": "Malaika Tattoos Zimbabwe",
+   "tags": {
+    "name": "Malaika Tattoos Zimbabwe",
+    "shop": "tattoo",
+    "addr:street": "Mbuya Nehanda Street",
+    "addr:housenumber": "43",
+    "addr:postcode": "+263",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+263773992562",
+    "website": "https://wa.me/message/WYYJAMX4V6JVG1"
+   }
+  },
+  {
+   "id": "node/8543677217",
+   "lat": -17.830148,
+   "lon": 31.042531,
+   "kind": "shop/tattoo",
+   "name": "Malaika Tattoos Zimbabwe",
+   "tags": {
+    "name": "Malaika Tattoos Zimbabwe",
+    "shop": "tattoo",
+    "addr:street": "Mbuya Nehanda Street",
+    "addr:housenumber": "148",
+    "opening_hours": "24/7",
+    "phone": "+263773992562",
+    "website": "https://wa.me/message/WYYJAMX4V6JVG1"
+   }
+  },
+  {
+   "id": "node/10745187605",
+   "lat": -17.827361,
+   "lon": 31.048938,
+   "kind": "office/company",
+   "name": "Mama Money",
+   "tags": {
+    "name": "Mama Money",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/377030823",
+   "lat": -17.828976,
+   "lon": 31.048132,
+   "kind": "shop/furniture",
+   "name": "Manhattan",
+   "tags": {
+    "name": "Manhattan",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "node/9945566617",
+   "lat": -17.832039,
+   "lon": 31.041362,
+   "kind": "shop/variety_store",
+   "name": "Margolis Plaza",
+   "tags": {
+    "name": "Margolis Plaza",
+    "shop": "variety_store",
+    "opening_hours": "Mo-Sa 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/4269561091",
+   "lat": -17.829964,
+   "lon": 31.043367,
+   "kind": "amenity/bureau_de_change",
+   "name": "Mbichana Mbichana Insurance",
+   "tags": {
+    "name": "Mbichana Mbichana Insurance",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "way/658170004",
+   "lat": -17.820876,
+   "lon": 31.048271,
+   "kind": "amenity/doctors",
+   "name": "Medical Plazer",
+   "tags": {
+    "name": "Medical Plazer",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Fife Avenue",
+    "addr:housenumber": "93"
+   }
+  },
+  {
+   "id": "node/9370656726",
+   "lat": -17.830153,
+   "lon": 31.048966,
+   "kind": "office/company",
+   "name": "Meeky's Online Marketplace Harare Office",
+   "tags": {
+    "name": "Meeky's Online Marketplace Harare Office",
+    "office": "company",
+    "addr:street": "George Silundika Street",
+    "addr:housenumber": "09",
+    "addr:postcode": "00263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "+263778866087",
+    "website": "https://meekystore.com"
+   }
+  },
+  {
+   "id": "way/376751001",
+   "lat": -17.825071,
+   "lon": 31.051365,
+   "kind": "amenity/place_of_worship",
+   "name": "Methodist Church",
+   "tags": {
+    "name": "Methodist Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Third Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10743390510",
+   "lat": -17.823578,
+   "lon": 31.051658,
+   "kind": "office/company",
+   "name": "Methodist Church of Zimbabwe",
+   "tags": {
+    "name": "Methodist Church of Zimbabwe",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/11777579269",
+   "lat": -17.83261,
+   "lon": 31.042835,
+   "kind": "amenity/restaurant",
+   "name": "Metsi’s Restaurant",
+   "tags": {
+    "name": "Metsi’s Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10742890006",
+   "lat": -17.82219,
+   "lon": 31.04952,
+   "kind": "shop/copyshop",
+   "name": "Meztn Enterprise",
+   "tags": {
+    "name": "Meztn Enterprise",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/10745187706",
+   "lat": -17.828162,
+   "lon": 31.048641,
+   "kind": "office/company",
+   "name": "Micro Plan",
+   "tags": {
+    "name": "Micro Plan",
+    "office": "company"
+   }
+  },
+  {
+   "id": "way/541742061",
+   "lat": -17.832467,
+   "lon": 31.051105,
+   "kind": "shop/department_store",
+   "name": "Miekles",
+   "tags": {
+    "name": "Miekles",
+    "shop": "department_store",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/136597457",
+   "lat": -17.830338,
+   "lon": 31.052733,
+   "kind": "tourism/hotel",
+   "name": "Miekles Hotel",
+   "tags": {
+    "name": "Miekles Hotel",
+    "tourism": "hotel",
+    "addr:street": "Jason Moyo Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10747106380",
+   "lat": -17.82674,
+   "lon": 31.05091,
+   "kind": "office/government",
+   "name": "Ministry of Foreign Affairs",
+   "tags": {
+    "name": "Ministry of Foreign Affairs",
+    "office": "government",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/541684480",
+   "lat": -17.8287,
+   "lon": 31.049829,
+   "kind": "office/government",
+   "name": "Ministry of Information and Public Relations",
+   "tags": {
+    "name": "Ministry of Information and Public Relations",
+    "office": "government",
+    "addr:street": "Nelson Mandela Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10779492744",
+   "lat": -17.826286,
+   "lon": 31.049053,
+   "kind": "office/government",
+   "name": "Ministry of Information Communication Technology, Poster and Courier Services",
+   "tags": {
+    "name": "Ministry of Information Communication Technology, Poster and Courier Services",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/376750999",
+   "lat": -17.825388,
+   "lon": 31.052694,
+   "kind": "office/government",
+   "name": "Ministry of Justice, Legal and Parliamentary affairs",
+   "tags": {
+    "name": "Ministry of Justice, Legal and Parliamentary affairs",
+    "office": "government",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/5397707515",
+   "lat": -17.824737,
+   "lon": 31.052784,
+   "kind": "office/government",
+   "name": "Ministry of Justice, Legal and Parliamentary Affairs",
+   "tags": {
+    "name": "Ministry of Justice, Legal and Parliamentary Affairs",
+    "office": "government",
+    "addr:street": "Central Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6684133285",
+   "lat": -17.829076,
+   "lon": 31.044643,
+   "kind": "office/government",
+   "name": "Ministry of Mines and Mining Development (HQ)",
+   "tags": {
+    "name": "Ministry of Mines and Mining Development (HQ)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4445849890",
+   "lat": -17.826765,
+   "lon": 31.05146,
+   "kind": "office/government",
+   "name": "Ministry of Primary and Secondary Education",
+   "tags": {
+    "name": "Ministry of Primary and Secondary Education",
+    "office": "government",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:housenumber": "Corner 2nd",
+    "addr:postcode": "263",
+    "opening_hours": "Mo-Fr 07:45-04:45",
+    "phone": "+263 734051-71"
+   }
+  },
+  {
+   "id": "node/10745181708",
+   "lat": -17.827456,
+   "lon": 31.049135,
+   "kind": "shop/clothes",
+   "name": "Modern Boutique",
+   "tags": {
+    "name": "Modern Boutique",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/297165350",
+   "lat": -17.834328,
+   "lon": 31.050626,
+   "kind": "shop/wholesale",
+   "name": "Mohammad Mussa Wholesalers",
+   "tags": {
+    "name": "Mohammad Mussa Wholesalers",
+    "shop": "wholesale",
+    "addr:street": "South Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6957936690",
+   "lat": -17.834494,
+   "lon": 31.049497,
+   "kind": "shop/computer",
+   "name": "mollusk computers",
+   "tags": {
+    "name": "mollusk computers",
+    "shop": "computer",
+    "addr:street": "South Avenue",
+    "addr:housenumber": "10 Daventry",
+    "addr:postcode": "263",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "263775157668"
+   }
+  },
+  {
+   "id": "way/353919457",
+   "lat": -17.826082,
+   "lon": 31.047107,
+   "kind": "tourism/hotel",
+   "name": "Monomatapa Hotel",
+   "tags": {
+    "name": "Monomatapa Hotel",
+    "tourism": "hotel",
+    "addr:street": "Park Lane",
+    "addr:city": "Zimbabwe",
+    "phone": "+263 24 2704516",
+    "website": "https://www.africansunhotels.com/hotels/6/monomotapa"
+   }
+  },
+  {
+   "id": "relation/5613470",
+   "lat": -17.826559,
+   "lon": 31.051221,
+   "kind": "office/government",
+   "name": "Monomutapa Building",
+   "tags": {
+    "name": "Monomutapa Building",
+    "office": "government",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/9700281917",
+   "lat": -17.827986,
+   "lon": 31.047085,
+   "kind": "amenity/fast_food",
+   "name": "MR BURGER",
+   "tags": {
+    "name": "MR BURGER",
+    "amenity": "fast_food",
+    "addr:street": "Julius Nyerere Way",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10745181718",
+   "lat": -17.83035,
+   "lon": 31.049888,
+   "kind": "shop/electronics",
+   "name": "Mr Laptop",
+   "tags": {
+    "name": "Mr Laptop",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/11618163455",
+   "lat": -17.826251,
+   "lon": 31.048845,
+   "kind": "office/company",
+   "name": "Mukuwe Moyo Holdings Limited",
+   "tags": {
+    "name": "Mukuwe Moyo Holdings Limited",
+    "office": "company",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "51",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+263242133428",
+    "website": "htps://mukuwemoyoengineering.co.za"
+   }
+  },
+  {
+   "id": "way/376750995",
+   "lat": -17.822244,
+   "lon": 31.053708,
+   "kind": "office/government",
+   "name": "Mukwati Building",
+   "tags": {
+    "name": "Mukwati Building",
+    "office": "government",
+    "addr:street": "Livingston Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/7865568988",
+   "lat": -17.826713,
+   "lon": 31.055142,
+   "kind": "office/lawyer",
+   "name": "MURONDA MALINGA Legal Practice",
+   "tags": {
+    "name": "MURONDA MALINGA Legal Practice",
+    "office": "lawyer",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:housenumber": "119",
+    "phone": "+263242792965-6"
+   }
+  },
+  {
+   "id": "node/10745187715",
+   "lat": -17.8301,
+   "lon": 31.04921,
+   "kind": "shop/sports",
+   "name": "MWOS Moors world of sport",
+   "tags": {
+    "name": "MWOS Moors world of sport",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/10758303105",
+   "lat": -17.825026,
+   "lon": 31.054272,
+   "kind": "tourism/hotel",
+   "name": "N1 Hotel",
+   "tags": {
+    "name": "N1 Hotel",
+    "tourism": "hotel",
+    "addr:street": "Samora Machel Avenue",
+    "phone": "0783910310",
+    "website": "https://www.n1hotel.net"
+   }
+  },
+  {
+   "id": "way/541684368",
+   "lat": -17.824966,
+   "lon": 31.054301,
+   "kind": "tourism/hotel",
+   "name": "N1 Hotel",
+   "tags": {
+    "name": "N1 Hotel",
+    "tourism": "hotel",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "126",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/5406860222",
+   "lat": -17.82449,
+   "lon": 31.056601,
+   "kind": "amenity/fast_food",
+   "name": "Nando's",
+   "tags": {
+    "name": "Nando's",
+    "amenity": "fast_food",
+    "addr:street": "Samora Machel Avenue",
+    "opening_hours": "Mo-Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "way/542313921",
+   "lat": -17.824488,
+   "lon": 31.056621,
+   "kind": "amenity/fast_food",
+   "name": "Nandos Samora Machel",
+   "tags": {
+    "name": "Nandos Samora Machel",
+    "amenity": "fast_food",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "142",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10745181505",
+   "lat": -17.827846,
+   "lon": 31.050005,
+   "kind": "shop/furniture",
+   "name": "Nash Furniture",
+   "tags": {
+    "name": "Nash Furniture",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "way/297170048",
+   "lat": -17.824907,
+   "lon": 31.048851,
+   "kind": "tourism/museum",
+   "name": "National Gallery of Zimbabwe",
+   "tags": {
+    "name": "National Gallery of Zimbabwe",
+    "tourism": "museum",
+    "opening_hours": "Tu-Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/6273601585",
+   "lat": -17.832215,
+   "lon": 31.05178,
+   "kind": "shop/hardware",
+   "name": "Nations Hardware",
+   "tags": {
+    "name": "Nations Hardware",
+    "shop": "hardware",
+    "addr:street": "Sam Nujoma Street (2nd Street)",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:30-13:00"
+   }
+  },
+  {
+   "id": "way/541591866",
+   "lat": -17.827185,
+   "lon": 31.04785,
+   "kind": "amenity/bank",
+   "name": "NBS Bank",
+   "tags": {
+    "name": "NBS Bank",
+    "amenity": "bank",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Zimbabwe",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/376805551",
+   "lat": -17.827116,
+   "lon": 31.05144,
+   "kind": "tourism/hotel",
+   "name": "New Ambassador Hotel",
+   "tags": {
+    "name": "New Ambassador Hotel",
+    "tourism": "hotel",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/6361875785",
+   "lat": -17.82837,
+   "lon": 31.046346,
+   "kind": "leisure/fitness_centre",
+   "name": "New Start Centre",
+   "tags": {
+    "name": "New Start Centre",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "way/542311997",
+   "lat": -17.827735,
+   "lon": 31.043228,
+   "kind": "office/insurance",
+   "name": "Nicoz Diamond",
+   "tags": {
+    "name": "Nicoz Diamond",
+    "office": "insurance",
+    "addr:street": "Samora Machel Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/542311998",
+   "lat": -17.827535,
+   "lon": 31.043471,
+   "kind": "office/insurance",
+   "name": "Nicoz Diamond",
+   "tags": {
+    "name": "Nicoz Diamond",
+    "office": "insurance",
+    "addr:street": "Samora Machel Avenue",
+    "addr:housenumber": "30",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/4506713190",
+   "lat": -17.827877,
+   "lon": 31.04885,
+   "kind": "amenity/bank",
+   "name": "NMB",
+   "tags": {
+    "name": "NMB",
+    "amenity": "bank",
+    "addr:street": "Kwame Nkrumah Avenue",
+    "addr:housenumber": "64 unit court"
+   }
+  },
+  {
+   "id": "way/541591873",
+   "lat": -17.827606,
+   "lon": 31.048704,
+   "kind": "amenity/bank",
+   "name": "NMB Bank",
+   "tags": {
+    "name": "NMB Bank",
+    "amenity": "bank",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/10794839505",
+   "lat": -17.822247,
+   "lon": 31.04893,
+   "kind": "amenity/place_of_worship",
+   "name": "NSSA Compliance Divison Harare Survey House",
+   "tags": {
+    "name": "NSSA Compliance Divison Harare Survey House",
+    "amenity": "place_of_worship",
+    "addr:street": "Park Lane",
+    "addr:housenumber": "101 Park Lane"
+   }
+  },
+  {
+   "id": "node/10795050563",
+   "lat": -17.824115,
+   "lon": 31.049642,
+   "kind": "office/government",
+   "name": "NSSA House",
+   "tags": {
+    "name": "NSSA House",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10742890107",
+   "lat": -17.821913,
+   "lon": 31.048815,
+   "kind": "office/government",
+   "name": "Office of the Master of High Court of Zimbabwe",
+   "tags": {
+    "name": "Office of the Master of High Court of Zimbabwe",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/1005704925",
+   "lat": -17.821991,
+   "lon": 31.048934,
+   "kind": "amenity/courthouse",
+   "name": "Office of the Master of High Court of Zimbabwe",
+   "tags": {
+    "name": "Office of the Master of High Court of Zimbabwe",
+    "amenity": "courthouse",
+    "addr:street": "Herbert Chitepo Avenue",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/4657070096",
+   "lat": -17.829203,
+   "lon": 31.049289,
+   "kind": "shop/supermarket",
+   "name": "OK",
+   "tags": {
+    "name": "OK",
+    "shop": "supermarket",
+    "addr:street": "Nelson Mandela Avenue"
+   }
+  },
+  {
+   "id": "node/6356954587",
+   "lat": -17.828828,
+   "lon": 31.046027,
+   "kind": "shop/department_store",
+   "name": "OK Supermarket",
+   "tags": {
+    "name": "OK Supermarket",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "way/136596500",
+   "lat": -17.83131,
+   "lon": 31.05378,
+   "kind": "shop/supermarket",
+   "name": "OK Supermarket",
+   "tags": {
+    "name": "OK Supermarket",
+    "shop": "supermarket",
+    "addr:street": "Robert Mugabe Road",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "way/541604886",
+   "lat": -17.829368,
+   "lon": 31.049151,
+   "kind": "shop/supermarket",
+   "name": "OK Supermarket",
+   "tags": {
+    "name": "OK Supermarket",
+    "shop": "supermarket",
+    "addr:street": "First Street",
+    "addr:city": "Harare"
+   }
+  },
+  {
+   "id": "node/9751635001",
+   "lat": -17.829407,
+   "lon": 31.050807,
+   "kind": "shop/mall",
+   "name": "Orange Mall",
+   "tags": {
+    "name": "Orange Mall",
+    "shop": "mall",
+    "addr:street": "George Silundika Drive",
+    "addr:housenumber": "30",
+    "addr:postcode": "+263",
+    "addr:city": "Harare",
+    "opening_hours": "Mo-Sa 08:00-18:00"
+   }
+  },
+  {
+   "id": "node/10779492743",
+   "lat": -17.826101,
+   "lon": 31.049879,
+   "kind": "office/educational_institution",
+   "name": "Oxford High school",
+   "tags": {
+    "name": "Oxford High school",
+    "office": "educational_institution",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+263 77 362 8140"
+   }
+  },
+  {
+   "id": "node/4552501652",
+   "lat": -17.824587,
+   "lon": 31.058694,
+   "kind": "amenity/restaurant",
+   "name": "Pa Sadza",
+   "tags": {
+    "name": "Pa Sadza",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8050766186",
+   "lat": -17.830828,
+   "lon": 31.048732,
+   "kind": "leisure/fitness_centre",
+   "name": "Pablo’s fitness - Bismark",
+   "tags": {
+    "name": "Pablo’s fitness - Bismark",
+    "leisure": "fitness_centre",
+    "addr:street": "Jason Moyo Avenue",
+    "addr:housenumber": "154",
+    "opening_hours": "Mo-Sa 07:00-19:00",
+    "phone": "0775324690",
+    "website": "http://Bismark/Pablo'sfitness.com"
+   }
+  },
+  {
+   "id": "node/5397709096",
+   "lat": -17.823309,
+   "lon": 31.045963,
+   "kind": "amenity/restaurant",
+   "name": "Parkview",
+   "tags": {
+    "name": "Parkview",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5722413721",
+   "lat": -17.827994,
+   "lon": 31.052147,
+   "kind": "office/government",
+   "name": "Parliament of Zimbabwe",
+   "tags": {
+    "name": "Parliament of Zimbabwe",
+    "office": "government",
+    "addr:city": "Harare",
+    "phone": "+263 4 700 181",
+    "website": "https://parlzim.gov.zw"
+   }
+  }
+ ]
+}

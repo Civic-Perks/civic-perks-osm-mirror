@@ -1,0 +1,4519 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "budapest",
+ "point": {
+  "lat": 47.49833,
+  "lon": 19.04083
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.757Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/736070388",
+   "lat": 47.497878,
+   "lon": 19.040236,
+   "kind": "tourism/artwork",
+   "name": "„0” kilométerkő",
+   "tags": {
+    "name": "„0” kilométerkő",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12459427564",
+   "lat": 47.507158,
+   "lon": 19.032003,
+   "kind": "tourism/artwork",
+   "name": "„Egyszer volt Budán kutyavásár”",
+   "tags": {
+    "name": "„Egyszer volt Budán kutyavásár”",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/12459427565",
+   "lat": 47.507142,
+   "lon": 19.031961,
+   "kind": "tourism/artwork",
+   "name": "„Egyszer volt Budán kutyavásár”",
+   "tags": {
+    "name": "„Egyszer volt Budán kutyavásár”",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/12459427566",
+   "lat": 47.507181,
+   "lon": 19.03185,
+   "kind": "tourism/artwork",
+   "name": "„Egyszer volt Budán kutyavásár”",
+   "tags": {
+    "name": "„Egyszer volt Budán kutyavásár”",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/12459427569",
+   "lat": 47.507154,
+   "lon": 19.031864,
+   "kind": "tourism/artwork",
+   "name": "„Egyszer volt Budán kutyavásár”",
+   "tags": {
+    "name": "„Egyszer volt Budán kutyavásár”",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/14397110274",
+   "lat": 47.501373,
+   "lon": 19.053501,
+   "kind": "amenity/restaurant",
+   "name": "0,75 Bar & Bistro",
+   "tags": {
+    "name": "0,75 Bar & Bistro",
+    "amenity": "restaurant",
+    "contact:phone": "+36703707474",
+    "contact:website": "https://075bistro.hu"
+   }
+  },
+  {
+   "id": "node/3991023266",
+   "lat": 47.499364,
+   "lon": 19.05531,
+   "kind": "amenity/nightclub",
+   "name": "101 Klub",
+   "tags": {
+    "name": "101 Klub",
+    "amenity": "nightclub",
+    "addr:street": "Paulay Ede utca",
+    "addr:housenumber": "2",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "opening_hours": "Fr,Sa 20:00-04:00"
+   }
+  },
+  {
+   "id": "node/2330639436",
+   "lat": 47.504109,
+   "lon": 19.031279,
+   "kind": "amenity/restaurant",
+   "name": "21 Magyar Vendéglő",
+   "tags": {
+    "name": "21 Magyar Vendéglő",
+    "amenity": "restaurant",
+    "addr:street": "Fortuna utca",
+    "addr:housenumber": "21",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "phone": "+36 1 202 2113",
+    "website": "https://www.21restaurant.hu/"
+   }
+  },
+  {
+   "id": "node/9214872097",
+   "lat": 47.495903,
+   "lon": 19.052121,
+   "kind": "tourism/hostel",
+   "name": "2B Hostel & Rooms",
+   "tags": {
+    "name": "2B Hostel & Rooms",
+    "tourism": "hostel",
+    "contact:phone": "+36 30 1515 635",
+    "contact:website": "https://2bhostel.co.hu/"
+   }
+  },
+  {
+   "id": "node/12866287956",
+   "lat": 47.498106,
+   "lon": 19.05646,
+   "kind": "amenity/bureau_de_change",
+   "name": "4intbros",
+   "tags": {
+    "name": "4intbros",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/5998737053",
+   "lat": 47.503437,
+   "lon": 19.030421,
+   "kind": "amenity/cafe",
+   "name": "4minutes cafe",
+   "tags": {
+    "name": "4minutes cafe",
+    "amenity": "cafe",
+    "addr:street": "Országház utca",
+    "addr:housenumber": "15",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo 08:30-16:00; Tu-Fr 08:30-17:00; Sa-Su 09:00-17:00",
+    "contact:website": "https://www.4minutes.hu/"
+   }
+  },
+  {
+   "id": "node/6592945685",
+   "lat": 47.507599,
+   "lon": 19.037972,
+   "kind": "shop/massage",
+   "name": "5 Elements Day Spa",
+   "tags": {
+    "name": "5 Elements Day Spa",
+    "shop": "massage",
+    "addr:street": "Csalogány utca",
+    "addr:housenumber": "4/a",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+36 30 235 3555",
+    "contact:website": "https://5elements-massage-spa.hu/"
+   }
+  },
+  {
+   "id": "node/9031765568",
+   "lat": 47.505248,
+   "lon": 19.047847,
+   "kind": "office/yes",
+   "name": "56-os Szövetség Országos Elnöksége",
+   "tags": {
+    "name": "56-os Szövetség Országos Elnöksége",
+    "office": "yes",
+    "addr:street": "Nádor utca",
+    "addr:housenumber": "36",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/11769129269",
+   "lat": 47.498969,
+   "lon": 19.056463,
+   "kind": "tourism/apartment",
+   "name": "7Seasons Apartments",
+   "tags": {
+    "name": "7Seasons Apartments",
+    "tourism": "apartment",
+    "addr:street": "Király utca",
+    "addr:housenumber": "8",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 20 274 7777;+36 20 275 7777",
+    "contact:website": "https://www.7seasonsapartments.com"
+   }
+  },
+  {
+   "id": "node/11290280510",
+   "lat": 47.495888,
+   "lon": 19.048183,
+   "kind": "tourism/artwork",
+   "name": "a Budai vár makettja Braille írással",
+   "tags": {
+    "name": "a Budai vár makettja Braille írással",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12118573261",
+   "lat": 47.502511,
+   "lon": 19.035208,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/13057055698",
+   "lat": 47.504477,
+   "lon": 19.030745,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/13661241740",
+   "lat": 47.497823,
+   "lon": 19.039987,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/3547379749",
+   "lat": 47.501619,
+   "lon": 19.034622,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/370517137",
+   "lat": 47.50525,
+   "lon": 19.030402,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4256221015",
+   "lat": 47.501058,
+   "lon": 19.034088,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4788930889",
+   "lat": 47.500549,
+   "lon": 19.032116,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4788930901",
+   "lat": 47.499886,
+   "lon": 19.034865,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/5111714432",
+   "lat": 47.49859,
+   "lon": 19.035872,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/5111714433",
+   "lat": 47.497435,
+   "lon": 19.037944,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/5562065912",
+   "lat": 47.50353,
+   "lon": 19.028076,
+   "kind": "tourism/information",
+   "name": "A Budai Várnegyed",
+   "tags": {
+    "name": "A Budai Várnegyed",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/263986072",
+   "lat": 47.502596,
+   "lon": 19.049573,
+   "kind": "amenity/place_of_worship",
+   "name": "A Hazatérés temploma",
+   "tags": {
+    "name": "A Hazatérés temploma",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/264117979",
+   "lat": 47.495364,
+   "lon": 19.052683,
+   "kind": "amenity/cafe",
+   "name": "À la Maison",
+   "tags": {
+    "name": "À la Maison",
+    "amenity": "cafe",
+    "addr:street": "Szervita tér",
+    "addr:housenumber": "3",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-15:00; Sa 07:00-16:00",
+    "contact:phone": "+36 20 618 7580",
+    "contact:website": "https://www.alamaisongrand.com/"
+   }
+  },
+  {
+   "id": "node/14022935856",
+   "lat": 47.499212,
+   "lon": 19.052852,
+   "kind": "amenity/fast_food",
+   "name": "A Lángosos Budapest",
+   "tags": {
+    "name": "A Lángosos Budapest",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10751806445",
+   "lat": 47.489866,
+   "lon": 19.040171,
+   "kind": "tourism/information",
+   "name": "A megbocsájtás ereje",
+   "tags": {
+    "name": "A megbocsájtás ereje",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/738026457",
+   "lat": 47.497368,
+   "lon": 19.032748,
+   "kind": "shop/deli",
+   "name": "A Nagymama Boltja",
+   "tags": {
+    "name": "A Nagymama Boltja",
+    "shop": "deli",
+    "opening_hours": "Tu-Fr 12:00-21:00"
+   }
+  },
+  {
+   "id": "node/3585886926",
+   "lat": 47.503788,
+   "lon": 19.028311,
+   "kind": "amenity/cafe",
+   "name": "a Pavilon",
+   "tags": {
+    "name": "a Pavilon",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14370108778",
+   "lat": 47.494342,
+   "lon": 19.051817,
+   "kind": "tourism/artwork",
+   "name": "A régi postaházhoz",
+   "tags": {
+    "name": "A régi postaházhoz",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9476455368",
+   "lat": 47.505073,
+   "lon": 19.038337,
+   "kind": "shop/beauty",
+   "name": "a Szalon",
+   "tags": {
+    "name": "a Szalon",
+    "shop": "beauty",
+    "addr:street": "Fő utca",
+    "addr:housenumber": "37/c",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/5860645361",
+   "lat": 47.502161,
+   "lon": 19.049539,
+   "kind": "amenity/cafe",
+   "name": "à table!",
+   "tags": {
+    "name": "à table!",
+    "amenity": "cafe",
+    "addr:street": "Arany János utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 08:00-17:00",
+    "contact:phone": "+36 1 331 9596",
+    "contact:website": "https://atable.hu/"
+   }
+  },
+  {
+   "id": "way/250169040",
+   "lat": 47.492896,
+   "lon": 19.034852,
+   "kind": "office/diplomatic",
+   "name": "A Török Köztársaság Nagykövetsége Rezidenciája",
+   "tags": {
+    "name": "A Török Köztársaság Nagykövetsége Rezidenciája",
+    "office": "diplomatic",
+    "addr:street": "Lisznyai utca",
+    "addr:housenumber": "23",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/4685641051",
+   "lat": 47.498413,
+   "lon": 19.054259,
+   "kind": "tourism/artwork",
+   "name": "A Végtelen Érintése",
+   "tags": {
+    "name": "A Végtelen Érintése",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5614804223",
+   "lat": 47.49788,
+   "lon": 19.050673,
+   "kind": "shop/beauty",
+   "name": "A-List Salon & Spa",
+   "tags": {
+    "name": "A-List Salon & Spa",
+    "shop": "beauty",
+    "addr:street": "József nádor tér",
+    "addr:housenumber": "8",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 09:00-20:00; Su 12:00-20:00",
+    "contact:phone": "+36 70 615 1200",
+    "contact:website": "https://www.a-list.hu/"
+   }
+  },
+  {
+   "id": "node/8017001131",
+   "lat": 47.494967,
+   "lon": 19.053169,
+   "kind": "office/estate_agent",
+   "name": "A1 ingaltlan",
+   "tags": {
+    "name": "A1 ingaltlan",
+    "office": "estate_agent",
+    "addr:street": "Petőfi Sándor utca",
+    "addr:housenumber": "20",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-14:00",
+    "contact:phone": "+36 1 221 1000",
+    "contact:website": "https://a1ingatlan.hu/"
+   }
+  },
+  {
+   "id": "node/4141443677",
+   "lat": 47.489477,
+   "lon": 19.032376,
+   "kind": "shop/hairdresser",
+   "name": "A16 Fodrászműhely",
+   "tags": {
+    "name": "A16 Fodrászműhely",
+    "shop": "hairdresser",
+    "addr:street": "Aladár utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 13:00-21:00; Tu,Th 09:00-15:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/10075686970",
+   "lat": 47.493745,
+   "lon": 19.051627,
+   "kind": "tourism/gallery",
+   "name": "Abigail Galéria",
+   "tags": {
+    "name": "Abigail Galéria",
+    "tourism": "gallery",
+    "addr:street": "Piarista utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 10:00-14:00",
+    "contact:phone": "+36 30 933 7503",
+    "contact:website": "https://www.abigail.hu/"
+   }
+  },
+  {
+   "id": "node/3036702332",
+   "lat": 47.500612,
+   "lon": 19.051185,
+   "kind": "amenity/restaurant",
+   "name": "Abigél Bistro",
+   "tags": {
+    "name": "Abigél Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Zrínyi utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th 11:30-23:00; Fr-Su 11:00-23:00",
+    "contact:phone": "+36 70 625 8374",
+    "contact:website": "https://abigel-bistro.hu"
+   }
+  },
+  {
+   "id": "node/9981329231",
+   "lat": 47.494199,
+   "lon": 19.051613,
+   "kind": "amenity/cafe",
+   "name": "Açaí Fever",
+   "tags": {
+    "name": "Açaí Fever",
+    "amenity": "cafe",
+    "addr:street": "Régi posta utca",
+    "addr:housenumber": "7-9",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/3632222159",
+   "lat": 47.499571,
+   "lon": 19.055192,
+   "kind": "tourism/hostel",
+   "name": "Activity Hostel",
+   "tags": {
+    "name": "Activity Hostel",
+    "tourism": "hostel",
+    "addr:street": "Andrássy út",
+    "addr:housenumber": "1",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/9508146616",
+   "lat": 47.500163,
+   "lon": 19.055304,
+   "kind": "tourism/hostel",
+   "name": "Adagio 2.0 Basilica",
+   "tags": {
+    "name": "Adagio 2.0 Basilica",
+    "tourism": "hostel",
+    "addr:street": "Andrássy út",
+    "addr:housenumber": "2",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 950 9674",
+    "contact:website": "https://adagiohostel.com/hostel-basilica/"
+   }
+  },
+  {
+   "id": "node/5062414025",
+   "lat": 47.493852,
+   "lon": 19.052696,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Váci utca",
+    "addr:housenumber": "24",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
+    "contact:phone": "+36 1 266 3671",
+    "contact:website": "https://www.adidas.hu/storefinder#/storeID/HU419446/"
+   }
+  },
+  {
+   "id": "node/3011493590",
+   "lat": 47.496295,
+   "lon": 19.054272,
+   "kind": "office/government",
+   "name": "Adó Ügyfélszolgálati Iroda",
+   "tags": {
+    "name": "Adó Ügyfélszolgálati Iroda",
+    "office": "government",
+    "addr:street": "Bárczy István utca",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,We 08:00-16:30",
+    "contact:phone": "+36 1 411 7000",
+    "contact:website": "https://ssl.budapest.hu/web_hair/info1.do"
+   }
+  },
+  {
+   "id": "node/4340390034",
+   "lat": 47.495661,
+   "lon": 19.05145,
+   "kind": "shop/gift",
+   "name": "Aero Souvenir",
+   "tags": {
+    "name": "Aero Souvenir",
+    "shop": "gift",
+    "addr:street": "Váci utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/11629799247",
+   "lat": 47.502754,
+   "lon": 19.05179,
+   "kind": "amenity/clinic",
+   "name": "Affidea",
+   "tags": {
+    "name": "Affidea",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "phone": "+36 1 803 6464;+36 1 870 0400;+36 30 755 4464",
+    "website": "https://www.affidea.hu/"
+   }
+  },
+  {
+   "id": "node/11629799252",
+   "lat": 47.50147,
+   "lon": 19.054309,
+   "kind": "amenity/clinic",
+   "name": "Affidea",
+   "tags": {
+    "name": "Affidea",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "We,Fr 08:00-16:00",
+    "phone": "+36 1 803 6464",
+    "website": "https://www.affidea.hu/"
+   }
+  },
+  {
+   "id": "node/10858837308",
+   "lat": 47.496234,
+   "lon": 19.030554,
+   "kind": "shop/clothes",
+   "name": "Ági Turi",
+   "tags": {
+    "name": "Ági Turi",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 07:30-17:00"
+   }
+  },
+  {
+   "id": "node/6623331999",
+   "lat": 47.500361,
+   "lon": 19.056451,
+   "kind": "shop/clothes",
+   "name": "Agnes Silka",
+   "tags": {
+    "name": "Agnes Silka",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13147816800",
+   "lat": 47.496751,
+   "lon": 19.04129,
+   "kind": "shop/bag",
+   "name": "AGNESTOTH",
+   "tags": {
+    "name": "AGNESTOTH",
+    "shop": "bag",
+    "opening_hours": "Th-Su 10:00-17:00",
+    "contact:website": "https://agnestoth.com"
+   }
+  },
+  {
+   "id": "node/12828364726",
+   "lat": 47.503277,
+   "lon": 19.037665,
+   "kind": "office/government",
+   "name": "Agrárminisztérium",
+   "tags": {
+    "name": "Agrárminisztérium",
+    "office": "government"
+   }
+  },
+  {
+   "id": "relation/18185",
+   "lat": 47.495409,
+   "lon": 19.050031,
+   "kind": "office/government",
+   "name": "Agrárminisztérium",
+   "tags": {
+    "name": "Agrárminisztérium",
+    "office": "government",
+    "addr:street": "Apáczai Csere János utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "relation/7700814",
+   "lat": 47.5065,
+   "lon": 19.048533,
+   "kind": "office/government",
+   "name": "Agrárminisztérium",
+   "tags": {
+    "name": "Agrárminisztérium",
+    "office": "government",
+    "addr:street": "Kossuth Lajos tér",
+    "addr:housenumber": "11",
+    "addr:postcode": "1055",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/6808038570",
+   "lat": 47.495,
+   "lon": 19.040384,
+   "kind": "tourism/attraction",
+   "name": "Ágyúgolyók",
+   "tags": {
+    "name": "Ágyúgolyók",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/3788272439",
+   "lat": 47.500517,
+   "lon": 19.045485,
+   "kind": "amenity/ferry_terminal",
+   "name": "Akadémia 1. ponton",
+   "tags": {
+    "name": "Akadémia 1. ponton",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/3788272443",
+   "lat": 47.501698,
+   "lon": 19.045051,
+   "kind": "amenity/ferry_terminal",
+   "name": "Akadémia 3. ponton",
+   "tags": {
+    "name": "Akadémia 3. ponton",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/10040002650",
+   "lat": 47.501339,
+   "lon": 19.053069,
+   "kind": "amenity/restaurant",
+   "name": "Akademia Italia",
+   "tags": {
+    "name": "Akademia Italia",
+    "amenity": "restaurant",
+    "addr:street": "Szent István tér",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-We 11:00-23:00; Th-Su 10:00-23:00",
+    "contact:website": "https://www.akademiaitalia.hu/"
+   }
+  },
+  {
+   "id": "node/9771284553",
+   "lat": 47.507611,
+   "lon": 19.037302,
+   "kind": "shop/car_parts",
+   "name": "Akcio-shop",
+   "tags": {
+    "name": "Akcio-shop",
+    "shop": "car_parts",
+    "addr:street": "Csalogány utca",
+    "addr:housenumber": "4/c",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa 10:00-13:00",
+    "contact:phone": "+36 30 155 9917",
+    "contact:website": "https://akcio-shop.hu/"
+   }
+  },
+  {
+   "id": "node/3988608199",
+   "lat": 47.498675,
+   "lon": 19.054162,
+   "kind": "amenity/nightclub",
+   "name": "Akvárium Klub",
+   "tags": {
+    "name": "Akvárium Klub",
+    "amenity": "nightclub",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,Tu 15:00-02:00, We,Th,Su 15:00-04:00; Fr,Sa 15:00-06:00",
+    "contact:phone": "+36 30 860 3368",
+    "contact:website": "https://akvariumklub.hu/"
+   }
+  },
+  {
+   "id": "node/3988505194",
+   "lat": 47.498576,
+   "lon": 19.054001,
+   "kind": "amenity/bar",
+   "name": "Akvárium Lokál",
+   "tags": {
+    "name": "Akvárium Lokál",
+    "amenity": "bar",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 30 860 3368",
+    "contact:website": "https://akvariumklub.hu/"
+   }
+  },
+  {
+   "id": "node/3992951124",
+   "lat": 47.498484,
+   "lon": 19.054203,
+   "kind": "amenity/bar",
+   "name": "Akvárium Terasz",
+   "tags": {
+    "name": "Akvárium Terasz",
+    "amenity": "bar",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,Tu 15:00-02:00, We,Th,Su 15:00-04:00; Fr,Sa 15:00-06:00",
+    "contact:phone": "+36 30 860 3368",
+    "contact:website": "https://akvariumklub.hu/"
+   }
+  },
+  {
+   "id": "way/24051069",
+   "lat": 47.497298,
+   "lon": 19.053292,
+   "kind": "tourism/hotel",
+   "name": "Al Habtoor Palace, Budapest",
+   "tags": {
+    "name": "Al Habtoor Palace, Budapest",
+    "tourism": "hotel",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "9-10",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 429 5500",
+    "contact:website": "https://alhabtoorpalacebudapest.com"
+   }
+  },
+  {
+   "id": "node/9214872093",
+   "lat": 47.494819,
+   "lon": 19.053309,
+   "kind": "amenity/restaurant",
+   "name": "Al-Amir",
+   "tags": {
+    "name": "Al-Amir",
+    "amenity": "restaurant",
+    "addr:street": "Petőfi Sándor utca",
+    "addr:housenumber": "18",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 11:00-22:00; Su 11:00-21:00",
+    "contact:phone": "+36 30 306 0639",
+    "contact:website": "http://www.al-amirbudapest.com/"
+   }
+  },
+  {
+   "id": "node/2330652994",
+   "lat": 47.501693,
+   "lon": 19.032819,
+   "kind": "amenity/cafe",
+   "name": "Alabárdos",
+   "tags": {
+    "name": "Alabárdos",
+    "amenity": "cafe",
+    "addr:street": "Országház utca",
+    "addr:housenumber": "2",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "10:00-18:00",
+    "phone": "+36 70 611 9345"
+   }
+  },
+  {
+   "id": "node/735462396",
+   "lat": 47.498174,
+   "lon": 19.039496,
+   "kind": "tourism/viewpoint",
+   "name": "Alagút, keleti bejárat",
+   "tags": {
+    "name": "Alagút, keleti bejárat",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/7814696334",
+   "lat": 47.505478,
+   "lon": 19.047776,
+   "kind": "office/government",
+   "name": "Alapvető Jogok Biztosának Hivatala",
+   "tags": {
+    "name": "Alapvető Jogok Biztosának Hivatala",
+    "office": "government",
+    "addr:street": "Vértanúk tere",
+    "addr:housenumber": "1",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+36 1 798 3638",
+    "website": "https://www.ajbh.hu/"
+   }
+  },
+  {
+   "id": "node/2703989478",
+   "lat": 47.506144,
+   "lon": 19.050176,
+   "kind": "shop/supermarket",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "shop": "supermarket",
+    "addr:street": "Báthory utca",
+    "addr:housenumber": "8",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 06:30-21:00; Su 07:00-19:00; PH off",
+    "contact:phone": "+36 80 088 264",
+    "contact:website": "https://www.aldi.hu/uzletkereso/l/budapest/b-thory-utca-8/j063"
+   }
+  },
+  {
+   "id": "way/250161421",
+   "lat": 47.491878,
+   "lon": 19.030747,
+   "kind": "amenity/parking",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/250161424",
+   "lat": 47.491374,
+   "lon": 19.0311,
+   "kind": "shop/supermarket",
+   "name": "Aldi",
+   "tags": {
+    "name": "Aldi",
+    "shop": "supermarket",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "56/A",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 06:30-21:00; Su 07:00-19:00; PH off",
+    "contact:phone": "+36 80 088 264",
+    "contact:website": "https://www.aldi.hu/uzletkereso/l/budapest/m-sz-ros-utca-56-a/j179"
+   }
+  },
+  {
+   "id": "node/7164852913",
+   "lat": 47.496955,
+   "lon": 19.049071,
+   "kind": "amenity/restaurant",
+   "name": "Alelí",
+   "tags": {
+    "name": "Alelí",
+    "amenity": "restaurant",
+    "addr:street": "Wekerle Sándor utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36304941144",
+    "contact:website": "https://aleli.hu"
+   }
+  },
+  {
+   "id": "way/26469311",
+   "lat": 47.492258,
+   "lon": 19.043881,
+   "kind": "amenity/place_of_worship",
+   "name": "Alexandriai Szent Katalin-templom",
+   "tags": {
+    "name": "Alexandriai Szent Katalin-templom",
+    "amenity": "place_of_worship",
+    "addr:street": "Attila út",
+    "addr:housenumber": "11",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/12518872546",
+   "lat": 47.495314,
+   "lon": 19.028811,
+   "kind": "amenity/fast_food",
+   "name": "Alexis étterem",
+   "tags": {
+    "name": "Alexis étterem",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/243687958",
+   "lat": 47.503839,
+   "lon": 19.036861,
+   "kind": "amenity/courthouse",
+   "name": "Alkotmánybíróság",
+   "tags": {
+    "name": "Alkotmánybíróság",
+    "amenity": "courthouse",
+    "addr:street": "Donáti utca",
+    "addr:housenumber": "35-45",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/7995040369",
+   "lat": 47.494723,
+   "lon": 19.05499,
+   "kind": "shop/craft",
+   "name": "All Caps",
+   "tags": {
+    "name": "All Caps",
+    "shop": "craft",
+    "addr:street": "Párizsi utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/5137515934",
+   "lat": 47.507891,
+   "lon": 19.035732,
+   "kind": "office/government",
+   "name": "Államadósság Kezelő Központ",
+   "tags": {
+    "name": "Államadósság Kezelő Központ",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/6789202150",
+   "lat": 47.496516,
+   "lon": 19.048562,
+   "kind": "office/government",
+   "name": "Állami Számvevőszék",
+   "tags": {
+    "name": "Állami Számvevőszék",
+    "office": "government",
+    "addr:street": "Apáczai Csere János utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 484 9100",
+    "contact:website": "https://asz.hu/"
+   }
+  },
+  {
+   "id": "node/13340095682",
+   "lat": 47.497822,
+   "lon": 19.055952,
+   "kind": "office/insurance",
+   "name": "Allianz Partner",
+   "tags": {
+    "name": "Allianz Partner",
+    "office": "insurance",
+    "addr:street": "Király utca",
+    "addr:housenumber": "1b",
+    "addr:postcode": "1075",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu-Th 07:30-18:00",
+    "contact:phone": "+36 20 922 93 26",
+    "contact:website": "https://www.allianz.hu/hu_HU/salesrep/1H50602_grbe_judit_mnika.html"
+   }
+  },
+  {
+   "id": "node/11350896173",
+   "lat": 47.506242,
+   "lon": 19.037822,
+   "kind": "shop/pet",
+   "name": "AlphaZoo",
+   "tags": {
+    "name": "AlphaZoo",
+    "shop": "pet",
+    "addr:street": "Batthyány tér",
+    "addr:housenumber": "5-6",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/10001189307",
+   "lat": 47.498904,
+   "lon": 19.055966,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7",
+    "contact:phone": "+36 1 701 1111",
+    "contact:website": "https://alza.hu"
+   }
+  },
+  {
+   "id": "way/1214344427",
+   "lat": 47.504345,
+   "lon": 19.051622,
+   "kind": "office/diplomatic",
+   "name": "Amerikai Egyesült Államok Nagykövetsége",
+   "tags": {
+    "name": "Amerikai Egyesült Államok Nagykövetsége",
+    "office": "diplomatic",
+    "addr:street": "Szabadság tér",
+    "addr:housenumber": "12",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 475 4400",
+    "contact:website": "https://hu.usembassy.gov/hu/"
+   }
+  },
+  {
+   "id": "node/4426721528",
+   "lat": 47.504758,
+   "lon": 19.046415,
+   "kind": "tourism/hotel",
+   "name": "Anabelle B&B",
+   "tags": {
+    "name": "Anabelle B&B",
+    "tourism": "hotel",
+    "contact:phone": "+36 70 608 0154",
+    "contact:website": "https://www.bedandbreakfast.hu"
+   }
+  },
+  {
+   "id": "node/4573023878",
+   "lat": 47.495542,
+   "lon": 19.029213,
+   "kind": "shop/laundry",
+   "name": "Andi-Sári tiszta ruha és javítás",
+   "tags": {
+    "name": "Andi-Sári tiszta ruha és javítás",
+    "shop": "laundry",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "contact:website": "http://www.ruhajavitas.hu/"
+   }
+  },
+  {
+   "id": "node/2782836125",
+   "lat": 47.497924,
+   "lon": 19.056437,
+   "kind": "amenity/fast_food",
+   "name": "Andrea Ét-trendi ételbár",
+   "tags": {
+    "name": "Andrea Ét-trendi ételbár",
+    "amenity": "fast_food",
+    "addr:street": "Asbóth utca",
+    "addr:housenumber": "19",
+    "addr:postcode": "1075",
+    "addr:city": "Budapest",
+    "opening_hours": "10:00-16:00",
+    "contact:phone": "+36 1 266 3316"
+   }
+  },
+  {
+   "id": "node/8463986492",
+   "lat": 47.501931,
+   "lon": 19.045864,
+   "kind": "office/lawyer",
+   "name": "Andrékó Kinstellar",
+   "tags": {
+    "name": "Andrékó Kinstellar",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/735737712",
+   "lat": 47.505598,
+   "lon": 19.038819,
+   "kind": "amenity/restaurant",
+   "name": "Angelika étterem és kávéház",
+   "tags": {
+    "name": "Angelika étterem és kávéház",
+    "amenity": "restaurant",
+    "addr:street": "Batthyány tér",
+    "addr:housenumber": "7",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "opening_hours": "09:00-23:00",
+    "contact:phone": "+36 1 225 1653",
+    "contact:website": "http://www.angelikacafe.hu/"
+   }
+  },
+  {
+   "id": "node/9077644813",
+   "lat": 47.500307,
+   "lon": 19.034359,
+   "kind": "shop/gift",
+   "name": "Anikó Ajándékbolt",
+   "tags": {
+    "name": "Anikó Ajándékbolt",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/4511043538",
+   "lat": 47.499936,
+   "lon": 19.052339,
+   "kind": "amenity/ice_cream",
+   "name": "Anjuna Ice Pops",
+   "tags": {
+    "name": "Anjuna Ice Pops",
+    "amenity": "ice_cream",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "7",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "contact:phone": "+36 70 425 6969",
+    "contact:website": "https://anjunapops.com/"
+   }
+  },
+  {
+   "id": "node/5077384922",
+   "lat": 47.4974,
+   "lon": 19.056739,
+   "kind": "amenity/ice_cream",
+   "name": "Anjuna Ice Pops",
+   "tags": {
+    "name": "Anjuna Ice Pops",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/2305181907",
+   "lat": 47.495507,
+   "lon": 19.051349,
+   "kind": "amenity/cafe",
+   "name": "Anna Café",
+   "tags": {
+    "name": "Anna Café",
+    "amenity": "cafe",
+    "addr:street": "Váci utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "08:30-23:00",
+    "contact:phone": "+36 1 266 9080",
+    "contact:website": "https://www.annacafe.hu/vaci-utca/"
+   }
+  },
+  {
+   "id": "node/838127248",
+   "lat": 47.500363,
+   "lon": 19.05239,
+   "kind": "amenity/cafe",
+   "name": "Anna Café",
+   "tags": {
+    "name": "Anna Café",
+    "amenity": "cafe",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "11",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "08:00-24:00",
+    "contact:phone": "+36 20 227 8441",
+    "contact:website": "https://www.annacafe.hu/bazilika/"
+   }
+  },
+  {
+   "id": "node/13161460054",
+   "lat": 47.506425,
+   "lon": 19.038099,
+   "kind": "shop/antiques",
+   "name": "Antik Tér",
+   "tags": {
+    "name": "Antik Tér",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/9084818348",
+   "lat": 47.499411,
+   "lon": 19.054257,
+   "kind": "shop/travel_agency",
+   "name": "Anubis Travel",
+   "tags": {
+    "name": "Anubis Travel",
+    "shop": "travel_agency",
+    "addr:street": "Bajcsy-Zsilinszky út",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+36 1 213 9693",
+    "website": "https://www.anubistravel.com/"
+   }
+  },
+  {
+   "id": "node/12106745371",
+   "lat": 47.493242,
+   "lon": 19.042889,
+   "kind": "tourism/artwork",
+   "name": "Anyaság - Semmelweis Ignác síremléke",
+   "tags": {
+    "name": "Anyaság - Semmelweis Ignác síremléke",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2409187148",
+   "lat": 47.503878,
+   "lon": 19.050481,
+   "kind": "amenity/pub",
+   "name": "Aperitivo",
+   "tags": {
+    "name": "Aperitivo",
+    "amenity": "pub",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "contact:phone": "+36 30 427 7345"
+   }
+  },
+  {
+   "id": "node/11710947348",
+   "lat": 47.499114,
+   "lon": 19.032132,
+   "kind": "shop/beauty",
+   "name": "Aphrodite Beauty",
+   "tags": {
+    "name": "Aphrodite Beauty",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "contact:phone": "+36 70 355 72 86",
+    "contact:website": "https://aphroditebeauty.hu"
+   }
+  },
+  {
+   "id": "node/272854680",
+   "lat": 47.493129,
+   "lon": 19.05409,
+   "kind": "amenity/restaurant",
+   "name": "Apostolok Étterem",
+   "tags": {
+    "name": "Apostolok Étterem",
+    "amenity": "restaurant",
+    "addr:street": "Kígyó utca",
+    "addr:housenumber": "4-6",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 17:00-23:00",
+    "contact:phone": "+36 30 473 7163",
+    "contact:website": "https://apostolokbudapest.com/"
+   }
+  },
+  {
+   "id": "node/735238814",
+   "lat": 47.500537,
+   "lon": 19.034105,
+   "kind": "amenity/restaurant",
+   "name": "Arany Hordó",
+   "tags": {
+    "name": "Arany Hordó",
+    "amenity": "restaurant",
+    "addr:street": "Tárnok utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "phone": "+36 1 356 1367",
+    "website": "https://www.aranyhordovendeglo.hu/"
+   }
+  },
+  {
+   "id": "node/527016465",
+   "lat": 47.500645,
+   "lon": 19.033954,
+   "kind": "tourism/museum",
+   "name": "Arany Sas Patikamúzeum",
+   "tags": {
+    "name": "Arany Sas Patikamúzeum",
+    "tourism": "museum",
+    "addr:street": "Tárnok utca",
+    "addr:housenumber": "18",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mar 01-Oct 30 Tu-Fr 10:00-18:00; Nov 01-Feb 29 Tu-Fr 10:00-16:00; Sa-Su 10:00-18:00; PH off",
+    "phone": "+36 1 375 9772",
+    "website": "https://semmelweismuseum.hu/arany-sas-patikamuzeum/"
+   }
+  },
+  {
+   "id": "node/9248396917",
+   "lat": 47.4999,
+   "lon": 19.036693,
+   "kind": "amenity/restaurant",
+   "name": "Aranybástya",
+   "tags": {
+    "name": "Aranybástya",
+    "amenity": "restaurant",
+    "addr:street": "Csónak utca",
+    "addr:housenumber": "1",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "phone": "+36 30 956 1342",
+    "website": "https://aranybastya.com/"
+   }
+  },
+  {
+   "id": "node/11972216835",
+   "lat": 47.499827,
+   "lon": 19.036995,
+   "kind": "leisure/outdoor_seating",
+   "name": "Aranybástya Függőkert",
+   "tags": {
+    "name": "Aranybástya Függőkert",
+    "leisure": "outdoor_seating",
+    "addr:street": "Csónak utca",
+    "addr:housenumber": "1",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "contact:phone": "+36 30 956 1342",
+    "website": "https://www.aranybastya.com/fuggokert"
+   }
+  },
+  {
+   "id": "node/10225140164",
+   "lat": 47.499658,
+   "lon": 19.036888,
+   "kind": "amenity/events_venue",
+   "name": "Aranybástya szalon és rendezvényterem",
+   "tags": {
+    "name": "Aranybástya szalon és rendezvényterem",
+    "amenity": "events_venue",
+    "addr:street": "Csónak utca",
+    "addr:housenumber": "1",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 30 956 1342",
+    "website": "https://www.aranybastya.com/rendezvenyterem"
+   }
+  },
+  {
+   "id": "node/10061655974",
+   "lat": 47.494677,
+   "lon": 19.05143,
+   "kind": "shop/clothes",
+   "name": "Aranykéz Divatáru",
+   "tags": {
+    "name": "Aranykéz Divatáru",
+    "shop": "clothes",
+    "addr:street": "Aranykéz utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 11:00-17:00",
+    "contact:phone": "+36 1 318 5447",
+    "contact:website": "https://aranykezdivataru.hu/"
+   }
+  },
+  {
+   "id": "node/4679349994",
+   "lat": 47.494754,
+   "lon": 19.050831,
+   "kind": "amenity/parking",
+   "name": "Aranykéz Parkolóház",
+   "tags": {
+    "name": "Aranykéz Parkolóház",
+    "amenity": "parking",
+    "addr:street": "Aranykéz utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/735169449",
+   "lat": 47.492701,
+   "lon": 19.042645,
+   "kind": "amenity/restaurant",
+   "name": "Aranyszarvas",
+   "tags": {
+    "name": "Aranyszarvas",
+    "amenity": "restaurant",
+    "addr:street": "Szarvas tér",
+    "addr:housenumber": "1",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "relation/3251841",
+   "lat": 47.502104,
+   "lon": 19.048133,
+   "kind": "amenity/community_centre",
+   "name": "Aranytíz Kultúrház",
+   "tags": {
+    "name": "Aranytíz Kultúrház",
+    "amenity": "community_centre",
+    "tourism": "gallery",
+    "addr:street": "Arany János utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "contact:phone": "+36 1 354 3400",
+    "contact:website": "https://aranytiz.hu/"
+   }
+  },
+  {
+   "id": "node/10829598847",
+   "lat": 47.489012,
+   "lon": 19.033055,
+   "kind": "shop/beauty",
+   "name": "Archinail",
+   "tags": {
+    "name": "Archinail",
+    "shop": "beauty",
+    "contact:phone": "+36 20 416 4512",
+    "contact:website": "https://anstudio.hu/"
+   }
+  },
+  {
+   "id": "node/13247897152",
+   "lat": 47.504825,
+   "lon": 19.051264,
+   "kind": "shop/kitchen",
+   "name": "Arclinea",
+   "tags": {
+    "name": "Arclinea",
+    "shop": "kitchen",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13958694839",
+   "lat": 47.498783,
+   "lon": 19.050655,
+   "kind": "shop/hairdresser",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "shop": "hairdresser",
+    "opening_hours": "Tu-Fr 09:00-19:00",
+    "contact:phone": "+36204480777",
+    "contact:website": "https://arcosalon.hu/"
+   }
+  },
+  {
+   "id": "node/4630192432",
+   "lat": 47.499853,
+   "lon": 19.053589,
+   "kind": "tourism/hotel",
+   "name": "Aria Hotel Budapest",
+   "tags": {
+    "name": "Aria Hotel Budapest",
+    "tourism": "hotel",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 445 4055",
+    "contact:website": "https://www.ariahotelbudapest.com/"
+   }
+  },
+  {
+   "id": "relation/3360093",
+   "lat": 47.502161,
+   "lon": 19.038539,
+   "kind": "amenity/place_of_worship",
+   "name": "Árpád-házi Szent Erzsébet-templom",
+   "tags": {
+    "name": "Árpád-házi Szent Erzsébet-templom",
+    "amenity": "place_of_worship",
+    "addr:street": "Fő utca",
+    "addr:housenumber": "32",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 621 6248",
+    "contact:website": "http://alsovizivaros.plebania.hu/"
+   }
+  },
+  {
+   "id": "node/5181132624",
+   "lat": 47.493304,
+   "lon": 19.043817,
+   "kind": "tourism/hostel",
+   "name": "Art Hostel Gallery",
+   "tags": {
+    "name": "Art Hostel Gallery",
+    "tourism": "hostel",
+    "addr:street": "Döbrentei utca",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "opening_hours": "24/7",
+    "contact:website": "https://artgallery.insta-hostel.com"
+   }
+  },
+  {
+   "id": "node/5811000339",
+   "lat": 47.5036,
+   "lon": 19.028853,
+   "kind": "amenity/drinking_water",
+   "name": "Artemisz-kút",
+   "tags": {
+    "name": "Artemisz-kút",
+    "amenity": "drinking_water",
+    "tourism": "artwork",
+    "opening_hours": "sunrise-sunset"
+   }
+  },
+  {
+   "id": "node/9077644809",
+   "lat": 47.500005,
+   "lon": 19.034686,
+   "kind": "shop/gift",
+   "name": "Artikon Ajándékbolt",
+   "tags": {
+    "name": "Artikon Ajándékbolt",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/2418856685",
+   "lat": 47.494863,
+   "lon": 19.028197,
+   "kind": "office/publisher",
+   "name": "Artisjus",
+   "tags": {
+    "name": "Artisjus",
+    "office": "publisher",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "15-17",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/4933366521",
+   "lat": 47.503752,
+   "lon": 19.05289,
+   "kind": "amenity/cafe",
+   "name": "Artizán",
+   "tags": {
+    "name": "Artizán",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Hold utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 07:30-13:30",
+    "contact:phone": "+36 30 856 5122",
+    "contact:website": "https://artizan.hu/"
+   }
+  },
+  {
+   "id": "node/7884992014",
+   "lat": 47.506906,
+   "lon": 19.033612,
+   "kind": "shop/jewelry",
+   "name": "Artucci Upcycle",
+   "tags": {
+    "name": "Artucci Upcycle",
+    "shop": "jewelry",
+    "opening_hours": "Tu,Th 11:00-19:00",
+    "contact:phone": "+36705799222",
+    "contact:website": "https://www.artucci.com"
+   }
+  },
+  {
+   "id": "node/10012321183",
+   "lat": 47.506558,
+   "lon": 19.050399,
+   "kind": "shop/hairdresser",
+   "name": "Artur's Hair Studio",
+   "tags": {
+    "name": "Artur's Hair Studio",
+    "shop": "hairdresser",
+    "addr:street": "Kálmán Imre utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "contact:phone": "+36 70 633 6092",
+    "contact:website": "https://arturfodrasz.hu/"
+   }
+  },
+  {
+   "id": "node/9239623654",
+   "lat": 47.497195,
+   "lon": 19.047701,
+   "kind": "amenity/restaurant",
+   "name": "Arz Lebanese Restaurant",
+   "tags": {
+    "name": "Arz Lebanese Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Apáczai Csere János utca",
+    "addr:housenumber": "12-14",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "contact:phone": "+36 1 327 6392",
+    "contact:website": "https://arzrestaurant.hu/"
+   }
+  },
+  {
+   "id": "node/14434767951",
+   "lat": 47.493648,
+   "lon": 19.039432,
+   "kind": "shop/beauty",
+   "name": "Ashanti",
+   "tags": {
+    "name": "Ashanti",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/10014253319",
+   "lat": 47.505316,
+   "lon": 19.051408,
+   "kind": "shop/kitchen",
+   "name": "Aspire Home",
+   "tags": {
+    "name": "Aspire Home",
+    "shop": "kitchen",
+    "addr:street": "Aulich utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:phone": "+36 70 311 7731",
+    "contact:website": "https://www.aspirehome.hu/"
+   }
+  },
+  {
+   "id": "node/3185968098",
+   "lat": 47.492195,
+   "lon": 19.044192,
+   "kind": "shop/pastry",
+   "name": "Asztalka cukrászda",
+   "tags": {
+    "name": "Asztalka cukrászda",
+    "shop": "pastry",
+    "addr:street": "Döbrentei utca",
+    "addr:housenumber": "15",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "opening_hours": "We-Fr 11:00-18:00, Sa-Su 11:00-19:00",
+    "contact:phone": "+36 20 581 3399",
+    "contact:website": "https://www.asztalkacukraszda.hu"
+   }
+  },
+  {
+   "id": "node/6391267486",
+   "lat": 47.499531,
+   "lon": 19.052186,
+   "kind": "amenity/restaurant",
+   "name": "Aszú",
+   "tags": {
+    "name": "Aszú",
+    "amenity": "restaurant",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "We-Mo 17:00-24:00",
+    "contact:phone": "+36 1 328 0360",
+    "contact:website": "http://www.aszuetterem.hu/mobile.php"
+   }
+  },
+  {
+   "id": "node/2679085073",
+   "lat": 47.497986,
+   "lon": 19.0559,
+   "kind": "shop/books",
+   "name": "Atlantisz",
+   "tags": {
+    "name": "Atlantisz",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/4034527578",
+   "lat": 47.497901,
+   "lon": 19.056486,
+   "kind": "shop/books",
+   "name": "Atticus Antikvárium",
+   "tags": {
+    "name": "Atticus Antikvárium",
+    "shop": "books",
+    "addr:street": "Asbóth utca",
+    "addr:housenumber": "19",
+    "addr:postcode": "1075",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:phone": "+36 1 351 7361",
+    "contact:website": "https://www.atticus-antikvarium.hu"
+   }
+  },
+  {
+   "id": "node/10076471014",
+   "lat": 47.495197,
+   "lon": 19.052336,
+   "kind": "shop/shoes",
+   "name": "Attila Cipő",
+   "tags": {
+    "name": "Attila Cipő",
+    "shop": "shoes",
+    "addr:street": "Váci utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu-Fr 12:00-18:00; Sa 10:00-16:00",
+    "contact:phone": "+36 20 397 6611",
+    "contact:website": "https://attilashoes.com/"
+   }
+  },
+  {
+   "id": "node/8812724172",
+   "lat": 47.497909,
+   "lon": 19.031381,
+   "kind": "shop/florist",
+   "name": "Attila Németh Florist",
+   "tags": {
+    "name": "Attila Németh Florist",
+    "shop": "florist",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-15:00",
+    "contact:phone": "+36 30 412 2241",
+    "contact:website": "https://attilanemethflorist.com/"
+   }
+  },
+  {
+   "id": "node/3352546118",
+   "lat": 47.489668,
+   "lon": 19.046408,
+   "kind": "amenity/drinking_water",
+   "name": "Attila, Juventus, Hungária",
+   "tags": {
+    "name": "Attila, Juventus, Hungária",
+    "amenity": "drinking_water",
+    "healthcare": "laboratory",
+    "opening_hours": "Tu,Th 10:00-14:00",
+    "contact:website": "http://gellerthegyonline.network.hu/blog/gellerthegy_online_klub_hirei/kincset-ero-gellerthegyi-forrasviz-egyben-elerheto-gyogyito-ivokura-a-rudas-ivocsarnokban"
+   }
+  },
+  {
+   "id": "node/13430787196",
+   "lat": 47.507876,
+   "lon": 19.038036,
+   "kind": "amenity/parcel_locker",
+   "name": "Auchan COOLBOX",
+   "tags": {
+    "name": "Auchan COOLBOX",
+    "amenity": "parcel_locker",
+    "addr:street": "Fő utca",
+    "addr:housenumber": "62-64",
+    "addr:postcode": "1027",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/9476455363",
+   "lat": 47.504898,
+   "lon": 19.038373,
+   "kind": "shop/hearing_aids",
+   "name": "Audika",
+   "tags": {
+    "name": "Audika",
+    "shop": "hearing_aids",
+    "addr:street": "Fő utca",
+    "addr:housenumber": "37/a",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,We 08:30-16:30; Tu 09:00-18:00; Th 09:00-17:30; Fr 08:30-15:30"
+   }
+  },
+  {
+   "id": "node/13735380270",
+   "lat": 47.501508,
+   "lon": 19.038811,
+   "kind": "shop/perfumery",
+   "name": "Aura Perfume",
+   "tags": {
+    "name": "Aura Perfume",
+    "shop": "perfumery",
+    "opening_hours": "Tu-Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "way/1317453263",
+   "lat": 47.503818,
+   "lon": 19.046511,
+   "kind": "tourism/hotel",
+   "name": "Áurea Ana Palace Hotel",
+   "tags": {
+    "name": "Áurea Ana Palace Hotel",
+    "tourism": "hotel",
+    "addr:street": "Akadémia utca",
+    "addr:housenumber": "15-17",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 20 254 0279",
+    "contact:website": "https://www.aureaanapalacehotel.com"
+   }
+  },
+  {
+   "id": "node/10026692593",
+   "lat": 47.498315,
+   "lon": 19.048716,
+   "kind": "shop/antiques",
+   "name": "Aurora",
+   "tags": {
+    "name": "Aurora",
+    "shop": "antiques",
+    "addr:street": "Dorottya utca",
+    "addr:housenumber": "11",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:00-17:00",
+    "contact:phone": "+36 70 389 1513",
+    "contact:website": "http://www.auroragaleria.hu/"
+   }
+  },
+  {
+   "id": "node/9289823117",
+   "lat": 47.502168,
+   "lon": 19.049611,
+   "kind": "amenity/pub",
+   "name": "Avamdgard Cocktail Bar",
+   "tags": {
+    "name": "Avamdgard Cocktail Bar",
+    "amenity": "pub",
+    "addr:street": "Arany János utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/12776651615",
+   "lat": 47.495548,
+   "lon": 19.034473,
+   "kind": "office/architect",
+   "name": "Avant-Garde Építész Studio Kft.",
+   "tags": {
+    "name": "Avant-Garde Építész Studio Kft.",
+    "office": "architect",
+    "addr:street": "Krisztina körút",
+    "addr:housenumber": "91",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 212 6206",
+    "website": "https://avant-garde-studio.eu/"
+   }
+  },
+  {
+   "id": "node/12520178157",
+   "lat": 47.502459,
+   "lon": 19.052458,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/6543008489",
+   "lat": 47.50443,
+   "lon": 19.033097,
+   "kind": "tourism/attraction",
+   "name": "Az első bástya",
+   "tags": {
+    "name": "Az első bástya",
+    "tourism": "attraction",
+    "addr:street": "Táncsics Mihály utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/6589713125",
+   "lat": 47.502995,
+   "lon": 19.052061,
+   "kind": "tourism/artwork",
+   "name": "Az Erő Nyomai",
+   "tags": {
+    "name": "Az Erő Nyomai",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10045175567",
+   "lat": 47.498407,
+   "lon": 19.055159,
+   "kind": "tourism/hostel",
+   "name": "B3 Hostel",
+   "tags": {
+    "name": "B3 Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/7069395586",
+   "lat": 47.492687,
+   "lon": 19.052216,
+   "kind": "amenity/restaurant",
+   "name": "Babel",
+   "tags": {
+    "name": "Babel",
+    "amenity": "restaurant",
+    "addr:street": "Piarista köz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu-Sa 18:00-00:00",
+    "contact:phone": "+36 70 600 0800",
+    "contact:website": "https://babel-budapest.hu/"
+   }
+  },
+  {
+   "id": "node/12122678420",
+   "lat": 47.496076,
+   "lon": 19.053044,
+   "kind": "amenity/restaurant",
+   "name": "BadBurger and More",
+   "tags": {
+    "name": "BadBurger and More",
+    "amenity": "restaurant",
+    "addr:street": "Fehér Hajó utca",
+    "addr:housenumber": "8-10",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "contact:website": "https://badburgerandmore.hu"
+   }
+  },
+  {
+   "id": "way/1242498462",
+   "lat": 47.500087,
+   "lon": 19.055039,
+   "kind": "shop/florist",
+   "name": "Bajcsy Virag",
+   "tags": {
+    "name": "Bajcsy Virag",
+    "shop": "florist",
+    "opening_hours": "Tu-Sa 10:00-18:00; Mo 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/7894013485",
+   "lat": 47.505038,
+   "lon": 19.050018,
+   "kind": "tourism/artwork",
+   "name": "Balta",
+   "tags": {
+    "name": "Balta",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/3976919459",
+   "lat": 47.504626,
+   "lon": 19.029038,
+   "kind": "tourism/hotel",
+   "name": "Baltazár",
+   "tags": {
+    "name": "Baltazár",
+    "tourism": "hotel",
+    "addr:street": "Országház utca",
+    "addr:housenumber": "31",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "phone": "+36 1 300 7051"
+   }
+  },
+  {
+   "id": "node/3976919460",
+   "lat": 47.504585,
+   "lon": 19.029075,
+   "kind": "amenity/restaurant",
+   "name": "Baltazár",
+   "tags": {
+    "name": "Baltazár",
+    "amenity": "restaurant",
+    "addr:street": "Országház utca",
+    "addr:housenumber": "31",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "phone": "+36 1 300 7050"
+   }
+  },
+  {
+   "id": "node/5640390233",
+   "lat": 47.497028,
+   "lon": 19.053895,
+   "kind": "amenity/fast_food",
+   "name": "Bamba Marha",
+   "tags": {
+    "name": "Bamba Marha",
+    "amenity": "fast_food",
+    "addr:street": "Deák Ferenc tér",
+    "addr:housenumber": "3",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "contact:phone": "+36 1 952 2323",
+    "contact:website": "https://bambamarha.hu/"
+   }
+  },
+  {
+   "id": "node/5825875753",
+   "lat": 47.493373,
+   "lon": 19.053171,
+   "kind": "amenity/fast_food",
+   "name": "Bamba Marha",
+   "tags": {
+    "name": "Bamba Marha",
+    "amenity": "fast_food",
+    "addr:street": "Haris köz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "contact:phone": "+36 1 952 2323",
+    "contact:website": "https://www.bambamarha.hu/"
+   }
+  },
+  {
+   "id": "node/264128605",
+   "lat": 47.500058,
+   "lon": 19.051026,
+   "kind": "amenity/fast_food",
+   "name": "Bamba Marha Burger Bar",
+   "tags": {
+    "name": "Bamba Marha Burger Bar",
+    "amenity": "fast_food",
+    "addr:street": "Október 6. utca",
+    "addr:housenumber": "6",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "contact:phone": "+36 1 952 2323",
+    "contact:website": "https://www.bambamarha.hu/"
+   }
+  },
+  {
+   "id": "node/6125652110",
+   "lat": 47.502412,
+   "lon": 19.051835,
+   "kind": "amenity/parking",
+   "name": "Bank Center Mélygarázs Budapest",
+   "tags": {
+    "name": "Bank Center Mélygarázs Budapest",
+    "amenity": "parking",
+    "addr:street": "Szabadság tér",
+    "addr:housenumber": "7",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/4335974392",
+   "lat": 47.503293,
+   "lon": 19.053177,
+   "kind": "amenity/restaurant",
+   "name": "Bank3",
+   "tags": {
+    "name": "Bank3",
+    "amenity": "restaurant",
+    "addr:street": "Bank utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "contact:phone": "+36 1 788 2775",
+    "contact:website": "https://www.bank3.hu/"
+   }
+  },
+  {
+   "id": "node/4700376021",
+   "lat": 47.492499,
+   "lon": 19.051172,
+   "kind": "tourism/artwork",
+   "name": "Barbárok harca a rómaiakkal",
+   "tags": {
+    "name": "Barbárok harca a rómaiakkal",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8909821084",
+   "lat": 47.502327,
+   "lon": 19.048832,
+   "kind": "shop/hairdresser",
+   "name": "Barber Classic Style",
+   "tags": {
+    "name": "Barber Classic Style",
+    "shop": "hairdresser",
+    "addr:street": "Nádor utca",
+    "addr:housenumber": "20",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/2679085074",
+   "lat": 47.498223,
+   "lon": 19.05634,
+   "kind": "shop/hairdresser",
+   "name": "Barber Shop",
+   "tags": {
+    "name": "Barber Shop",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/5191843821",
+   "lat": 47.494172,
+   "lon": 19.042994,
+   "kind": "amenity/cafe",
+   "name": "Bárkert",
+   "tags": {
+    "name": "Bárkert",
+    "amenity": "cafe",
+    "addr:street": "Ybl Miklós tér",
+    "addr:housenumber": "2",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "contact:website": "https://barkert.hu/"
+   }
+  },
+  {
+   "id": "node/10058474554",
+   "lat": 47.496961,
+   "lon": 19.054689,
+   "kind": "shop/jewelry",
+   "name": "Barta Ékszer",
+   "tags": {
+    "name": "Barta Ékszer",
+    "shop": "jewelry",
+    "addr:street": "Bárczy István utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/10054279733",
+   "lat": 47.496487,
+   "lon": 19.053611,
+   "kind": "shop/hairdresser",
+   "name": "Bartal Szépségszalon",
+   "tags": {
+    "name": "Bartal Szépségszalon",
+    "shop": "hairdresser",
+    "addr:street": "Sütő utca",
+    "addr:housenumber": "2",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "contact:phone": "+36 30 971 3907"
+   }
+  },
+  {
+   "id": "node/4801664700",
+   "lat": 47.5056,
+   "lon": 19.051279,
+   "kind": "shop/furniture",
+   "name": "basic collection",
+   "tags": {
+    "name": "basic collection",
+    "shop": "furniture",
+    "addr:street": "Aulich utca",
+    "addr:housenumber": "4-6",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 600 3333",
+    "contact:website": "https://basiccollection.com/"
+   }
+  },
+  {
+   "id": "node/4138568503",
+   "lat": 47.501073,
+   "lon": 19.055406,
+   "kind": "amenity/cafe",
+   "name": "Basil Ica Salátabár és Palacsintázó",
+   "tags": {
+    "name": "Basil Ica Salátabár és Palacsintázó",
+    "amenity": "cafe",
+    "addr:street": "Révay köz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1065",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th 07:30-17:00; Fr 07:30-15:00; Sa,Su,PH off",
+    "contact:phone": "+36 20 623 8491"
+   }
+  },
+  {
+   "id": "node/4131920889",
+   "lat": 47.4976,
+   "lon": 19.055714,
+   "kind": "tourism/hotel",
+   "name": "Basilica Friends Apartment",
+   "tags": {
+    "name": "Basilica Friends Apartment",
+    "tourism": "hotel",
+    "addr:street": "Károly körút",
+    "addr:housenumber": "25",
+    "addr:postcode": "1075",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "way/24350598",
+   "lat": 47.500875,
+   "lon": 19.05169,
+   "kind": "tourism/hotel",
+   "name": "BasiliQ Hotel",
+   "tags": {
+    "name": "BasiliQ Hotel",
+    "tourism": "hotel",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "10-12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+3617766730",
+    "contact:website": "https://basiliqhotel.hu/"
+   }
+  },
+  {
+   "id": "node/1546186046",
+   "lat": 47.505999,
+   "lon": 19.037504,
+   "kind": "amenity/pharmacy",
+   "name": "Batthyány Gyógyszertár",
+   "tags": {
+    "name": "Batthyány Gyógyszertár",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Batthyány tér",
+    "addr:housenumber": "5",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-14:00",
+    "contact:phone": "+36 1 225 1365"
+   }
+  },
+  {
+   "id": "way/249925543",
+   "lat": 47.506628,
+   "lon": 19.035753,
+   "kind": "amenity/school",
+   "name": "Batthyány Lajos Általános Iskola",
+   "tags": {
+    "name": "Batthyány Lajos Általános Iskola",
+    "amenity": "school",
+    "addr:street": "Batthyány utca",
+    "addr:housenumber": "8",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "website": "https://www.batyi.hu/"
+   }
+  },
+  {
+   "id": "node/1837957059",
+   "lat": 47.504676,
+   "lon": 19.040117,
+   "kind": "amenity/ferry_terminal",
+   "name": "Batthyány tér M+H",
+   "tags": {
+    "name": "Batthyány tér M+H",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "way/50880840",
+   "lat": 47.506102,
+   "lon": 19.03762,
+   "kind": "shop/mall",
+   "name": "Batthyány téri Vásárcsarnok",
+   "tags": {
+    "name": "Batthyány téri Vásárcsarnok",
+    "shop": "mall",
+    "addr:street": "Batthyány tér",
+    "addr:housenumber": "5-6",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/9214872086",
+   "lat": 47.495837,
+   "lon": 19.052425,
+   "kind": "shop/antiques",
+   "name": "BÁV ART Galéria",
+   "tags": {
+    "name": "BÁV ART Galéria",
+    "shop": "antiques",
+    "addr:street": "Bécsi utca",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+    "contact:phone": "+36 1 429 3020",
+    "contact:website": "https://bav-art.hu/galeria-es-zalogfiok-kereso/bav-art-galeria/"
+   }
+  },
+  {
+   "id": "node/5802177948",
+   "lat": 47.495751,
+   "lon": 19.036078,
+   "kind": "shop/pawnbroker",
+   "name": "BÁV Zálogfiók",
+   "tags": {
+    "name": "BÁV Zálogfiók",
+    "shop": "pawnbroker",
+    "addr:street": "Attila út",
+    "addr:housenumber": "41",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo 07:00-15:00; Tu-Th 08:00-16:00; Fr 07:00-15:00"
+   }
+  },
+  {
+   "id": "node/4933381521",
+   "lat": 47.500915,
+   "lon": 19.055153,
+   "kind": "amenity/restaurant",
+   "name": "Bazilika étterem",
+   "tags": {
+    "name": "Bazilika étterem",
+    "amenity": "restaurant",
+    "addr:street": "Bajcsy-Zsilinszky út",
+    "addr:housenumber": "15/B",
+    "addr:postcode": "1065",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "relation/19378946",
+   "lat": 47.500628,
+   "lon": 19.052344,
+   "kind": "amenity/parking",
+   "name": "Bazilika Garázs",
+   "tags": {
+    "name": "Bazilika Garázs",
+    "amenity": "parking",
+    "opening_hours": "24/7",
+    "contact:phone": "+36 1 794 50 71",
+    "contact:website": "https://bazilikagarazs.hu"
+   }
+  },
+  {
+   "id": "node/7236750403",
+   "lat": 47.500036,
+   "lon": 19.053095,
+   "kind": "shop/gift",
+   "name": "Bazilika Souvenir",
+   "tags": {
+    "name": "Bazilika Souvenir",
+    "shop": "gift",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "8",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "way/306002212",
+   "lat": 47.505032,
+   "lon": 19.0306,
+   "kind": "tourism/attraction",
+   "name": "Bécsi kapu",
+   "tags": {
+    "name": "Bécsi kapu",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/37135055",
+   "lat": 47.504595,
+   "lon": 19.030418,
+   "kind": "leisure/park",
+   "name": "Bécsi kapu tér",
+   "tags": {
+    "name": "Bécsi kapu tér",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2471418062",
+   "lat": 47.496369,
+   "lon": 19.031636,
+   "kind": "amenity/pub",
+   "name": "Bed and Beers Appartman and Pub",
+   "tags": {
+    "name": "Bed and Beers Appartman and Pub",
+    "amenity": "pub",
+    "addr:street": "Gellérthegy utca",
+    "addr:housenumber": "1",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 30 964 9155;+36 30 982 9695",
+    "contact:website": "http://www.bedandbeers.hu/"
+   }
+  },
+  {
+   "id": "node/12866302594",
+   "lat": 47.498269,
+   "lon": 19.055268,
+   "kind": "office/coworking",
+   "name": "bee@work Anker",
+   "tags": {
+    "name": "bee@work Anker",
+    "office": "coworking",
+    "opening_hours": "Mo-Su 00:00-00:00"
+   }
+  },
+  {
+   "id": "node/2464066432",
+   "lat": 47.49527,
+   "lon": 19.02925,
+   "kind": "shop/confectionery",
+   "name": "Béla bácsi cukrászdája",
+   "tags": {
+    "name": "Béla bácsi cukrászdája",
+    "shop": "confectionery",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "14",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,Sa 10:00-15:00; Tu-Fr 10:00-18:00; Su 10:00-14:00",
+    "contact:phone": "+36 1 213 8097",
+    "contact:website": "https://www.belabacsicukraszdaja.hu/"
+   }
+  },
+  {
+   "id": "way/249925535",
+   "lat": 47.505229,
+   "lon": 19.035263,
+   "kind": "office/diplomatic",
+   "name": "Belga Királyság Nagykövetsége és Konzulátusa",
+   "tags": {
+    "name": "Belga Királyság Nagykövetsége és Konzulátusa",
+    "office": "diplomatic",
+    "addr:street": "Toldy Ferenc utca",
+    "addr:housenumber": "13",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:30-13:00; Mo-Th 14:00-16:30; Fr 14:00-16:00",
+    "contact:phone": "+36 1 457 9960",
+    "website": "https://hungary.diplomatie.belgium.be/"
+   }
+  },
+  {
+   "id": "node/7889717303",
+   "lat": 47.502193,
+   "lon": 19.039394,
+   "kind": "office/company",
+   "name": "BELGACO Kft.",
+   "tags": {
+    "name": "BELGACO Kft.",
+    "office": "company",
+    "addr:street": "Halász utca",
+    "addr:housenumber": "1",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "contact:website": "https://belgaco.hu/"
+   }
+  },
+  {
+   "id": "node/891426556",
+   "lat": 47.501672,
+   "lon": 19.039756,
+   "kind": "amenity/pub",
+   "name": "Belgian Brasserie Henri",
+   "tags": {
+    "name": "Belgian Brasserie Henri",
+    "amenity": "pub",
+    "addr:street": "Bem rakpart",
+    "addr:housenumber": "12",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "opening_hours": "12:00-24:00",
+    "contact:phone": "+36 1 201 5082",
+    "contact:website": "http://www.belgasorozo.com/"
+   }
+  },
+  {
+   "id": "node/3824430693",
+   "lat": 47.490971,
+   "lon": 19.05241,
+   "kind": "amenity/social_facility",
+   "name": "Belgrád rakparti Idősek Klubja",
+   "tags": {
+    "name": "Belgrád rakparti Idősek Klubja",
+    "amenity": "social_facility",
+    "addr:street": "Belgrád rakpart",
+    "addr:housenumber": "27",
+    "addr:postcode": "1056",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa-Su,PH 08:00-16:00",
+    "website": "https://www.belvaros-szocialis.hu/telephelyek-vagy-szervezeti-egysegek/belgrad-rakpart-idosek-klubja/"
+   }
+  },
+  {
+   "id": "node/10693156423",
+   "lat": 47.50491,
+   "lon": 19.047688,
+   "kind": "shop/beauty",
+   "name": "Bellazza",
+   "tags": {
+    "name": "Bellazza",
+    "shop": "beauty",
+    "addr:street": "Garibaldi utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/6778119025",
+   "lat": 47.502455,
+   "lon": 19.054128,
+   "kind": "shop/florist",
+   "name": "Bellis Virág",
+   "tags": {
+    "name": "Bellis Virág",
+    "shop": "florist",
+    "addr:street": "Arany János utca",
+    "addr:housenumber": "33",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su 09:00-15:00",
+    "contact:phone": "+36 70 424 3594"
+   }
+  },
+  {
+   "id": "node/10074663410",
+   "lat": 47.494694,
+   "lon": 19.053,
+   "kind": "shop/perfumery",
+   "name": "Belodore",
+   "tags": {
+    "name": "Belodore",
+    "shop": "perfumery",
+    "addr:street": "Régi posta utca",
+    "addr:housenumber": "19",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+    "contact:phone": "+36 70 626 7452",
+    "contact:website": "https://belodore.rs/en/about/budapest"
+   }
+  },
+  {
+   "id": "node/12864097907",
+   "lat": 47.501884,
+   "lon": 19.032968,
+   "kind": "office/government",
+   "name": "Belügyminisztérium",
+   "tags": {
+    "name": "Belügyminisztérium",
+    "office": "government"
+   }
+  },
+  {
+   "id": "relation/11898",
+   "lat": 47.499116,
+   "lon": 19.048839,
+   "kind": "office/government",
+   "name": "Belügyminisztérium",
+   "tags": {
+    "name": "Belügyminisztérium",
+    "office": "government",
+    "addr:street": "József Attila utca",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 441 1000",
+    "contact:website": "https://kormany.hu/belugyminiszterium"
+   }
+  },
+  {
+   "id": "node/9031765569",
+   "lat": 47.505246,
+   "lon": 19.047847,
+   "kind": "office/company",
+   "name": "Belváros Lipótváros Vagyonkezelő Zrt.",
+   "tags": {
+    "name": "Belváros Lipótváros Vagyonkezelő Zrt.",
+    "office": "company",
+    "addr:street": "Nádor utca",
+    "addr:housenumber": "36",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "way/60242252",
+   "lat": 47.49809,
+   "lon": 19.051344,
+   "kind": "amenity/townhall",
+   "name": "Belváros-Lipótváros Önkormányzata",
+   "tags": {
+    "name": "Belváros-Lipótváros Önkormányzata",
+    "amenity": "townhall",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "4",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/3007242542",
+   "lat": 47.495074,
+   "lon": 19.053032,
+   "kind": "amenity/pharmacy",
+   "name": "Belvárosi Gyógyszertár",
+   "tags": {
+    "name": "Belvárosi Gyógyszertár",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Szervita tér",
+    "addr:housenumber": "5",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 09:00-20:00; Su 09:00-18:00",
+    "contact:phone": "+36 1 318 2986",
+    "contact:website": "https://www.belvarosigyogyszertar.hu/"
+   }
+  },
+  {
+   "id": "node/10026600280",
+   "lat": 47.499532,
+   "lon": 19.050285,
+   "kind": "amenity/community_centre",
+   "name": "Belvárosi Közösségi Tér",
+   "tags": {
+    "name": "Belvárosi Közösségi Tér",
+    "amenity": "community_centre",
+    "addr:street": "Mérleg utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "contact:phone": "+36 1 791 3637",
+    "contact:website": "https://belvarosikozossegiter.hu/"
+   }
+  },
+  {
+   "id": "node/264143237",
+   "lat": 47.500831,
+   "lon": 19.055156,
+   "kind": "amenity/restaurant",
+   "name": "Belvárosi Lugas Etterem",
+   "tags": {
+    "name": "Belvárosi Lugas Etterem",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+36 1 302 5393"
+   }
+  },
+  {
+   "id": "way/24321885",
+   "lat": 47.492233,
+   "lon": 19.052294,
+   "kind": "amenity/place_of_worship",
+   "name": "Belvárosi Nagyboldogasszony-templom",
+   "tags": {
+    "name": "Belvárosi Nagyboldogasszony-templom",
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 08:30-19:00",
+    "contact:phone": "+36 1 318 3108",
+    "contact:website": "https://www.belvarosiplebania.hu/"
+   }
+  },
+  {
+   "id": "node/5295926873",
+   "lat": 47.502522,
+   "lon": 19.039538,
+   "kind": "healthcare/psychotherapist",
+   "name": "BEM15",
+   "tags": {
+    "name": "BEM15",
+    "healthcare": "psychotherapist",
+    "addr:street": "Bem rakpart",
+    "addr:housenumber": "15",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/13597496007",
+   "lat": 47.50757,
+   "lon": 19.03665,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/5336855758",
+   "lat": 47.498494,
+   "lon": 19.048568,
+   "kind": "amenity/pharmacy",
+   "name": "Benu",
+   "tags": {
+    "name": "Benu",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Dorottya utca",
+    "addr:housenumber": "13",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/10069238508",
+   "lat": 47.494112,
+   "lon": 19.051625,
+   "kind": "shop/clothes",
+   "name": "Bereka",
+   "tags": {
+    "name": "Bereka",
+    "shop": "clothes",
+    "addr:street": "Régi posta utca",
+    "addr:housenumber": "7-9",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/2093923059",
+   "lat": 47.496403,
+   "lon": 19.051288,
+   "kind": "shop/clothes",
+   "name": "Bershka",
+   "tags": {
+    "name": "Bershka",
+    "shop": "clothes",
+    "addr:street": "Vörösmarty tér",
+    "addr:housenumber": "3",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 10:00-21:00; Su 11:00-20:00",
+    "contact:phone": "+36 1 411 1802",
+    "contact:website": "https://www.bershka.com/hu/"
+   }
+  },
+  {
+   "id": "node/9090744048",
+   "lat": 47.500627,
+   "lon": 19.051305,
+   "kind": "amenity/fast_food",
+   "name": "Best Bagel",
+   "tags": {
+    "name": "Best Bagel",
+    "amenity": "fast_food",
+    "addr:street": "Zrínyi utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th,Su 08:30-19:00; Fr,Sa 08:30-20:00",
+    "contact:phone": "+36 30 779 4492",
+    "contact:website": "https://bestbagel.hu/"
+   }
+  },
+  {
+   "id": "node/6915368417",
+   "lat": 47.500073,
+   "lon": 19.039288,
+   "kind": "leisure/fitness_centre",
+   "name": "BestFit CrossBox Funkcionális Edzőterem",
+   "tags": {
+    "name": "BestFit CrossBox Funkcionális Edzőterem",
+    "leisure": "fitness_centre",
+    "contact:phone": "+36 30 470 7741",
+    "contact:website": "http://www.bestfitstudio.eu/index.php"
+   }
+  },
+  {
+   "id": "node/260892267",
+   "lat": 47.501029,
+   "lon": 19.052869,
+   "kind": "amenity/restaurant",
+   "name": "Bestia",
+   "tags": {
+    "name": "Bestia",
+    "amenity": "restaurant",
+    "addr:street": "Szent István tér",
+    "addr:housenumber": "9-11",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "contact:phone": "+36 70 333 2163",
+    "contact:website": "https://www.bestia.hu/"
+   }
+  },
+  {
+   "id": "node/9290577818",
+   "lat": 47.500983,
+   "lon": 19.051062,
+   "kind": "shop/books",
+   "name": "Bestsellers",
+   "tags": {
+    "name": "Bestsellers",
+    "shop": "books",
+    "addr:street": "Október 6. utca",
+    "addr:housenumber": "11",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo,Tu,Th,Fr 10:00-18:30; We 10:00-19:00; Sa 11:00-18:00; Su 12:00-18:00",
+    "contact:phone": "+36 1 312 1295",
+    "contact:website": "https://www.bestsellers.hu/"
+   }
+  },
+  {
+   "id": "node/5346681350",
+   "lat": 47.495159,
+   "lon": 19.034431,
+   "kind": "office/government",
+   "name": "Bethlen Gábor Alapkezelő Zrt.",
+   "tags": {
+    "name": "Bethlen Gábor Alapkezelő Zrt.",
+    "office": "government",
+    "website": "https://bgazrt.hu/"
+   }
+  },
+  {
+   "id": "way/24126810",
+   "lat": 47.506958,
+   "lon": 19.050289,
+   "kind": "amenity/university",
+   "name": "BGE-KVIK",
+   "tags": {
+    "name": "BGE-KVIK",
+    "amenity": "university",
+    "contact:website": "https://uni-bge.hu/kvik"
+   }
+  },
+  {
+   "id": "node/6403982685",
+   "lat": 47.502231,
+   "lon": 19.051931,
+   "kind": "shop/convenience",
+   "name": "Bian Market",
+   "tags": {
+    "name": "Bian Market",
+    "shop": "convenience",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "25",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/9900211369",
+   "lat": 47.497792,
+   "lon": 19.056711,
+   "kind": "shop/variety_store",
+   "name": "Bian Market",
+   "tags": {
+    "name": "Bian Market",
+    "shop": "variety_store",
+    "opening_hours": "Mo-We 08:00-22:00; Th-Sa 08:00-23:00; Su 09:00-22:00; PH off"
+   }
+  },
+  {
+   "id": "node/13333751000",
+   "lat": 47.496463,
+   "lon": 19.04898,
+   "kind": "amenity/restaurant",
+   "name": "BIBO",
+   "tags": {
+    "name": "BIBO",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13801069852",
+   "lat": 47.501375,
+   "lon": 19.055179,
+   "kind": "tourism/information",
+   "name": "Big Bus Tours",
+   "tags": {
+    "name": "Big Bus Tours",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4340410836",
+   "lat": 47.495002,
+   "lon": 19.052046,
+   "kind": "shop/jewelry",
+   "name": "Bijou Brigitte",
+   "tags": {
+    "name": "Bijou Brigitte",
+    "shop": "jewelry",
+    "addr:street": "Váci utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-17:00",
+    "contact:website": "https://www.bijou-brigitte.com/"
+   }
+  },
+  {
+   "id": "node/3417219821",
+   "lat": 47.497934,
+   "lon": 19.030112,
+   "kind": "shop/bicycle",
+   "name": "Bikestyle",
+   "tags": {
+    "name": "Bikestyle",
+    "shop": "bicycle",
+    "addr:street": "Krisztina körút",
+    "addr:housenumber": "26",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu-Fr 11:00-20:00; Sa 09:00-14:00",
+    "website": "https://www.labicicletta.hu/"
+   }
+  },
+  {
+   "id": "node/276308891",
+   "lat": 47.499677,
+   "lon": 19.050098,
+   "kind": "amenity/restaurant",
+   "name": "Bilanx",
+   "tags": {
+    "name": "Bilanx",
+    "amenity": "restaurant",
+    "addr:street": "Mérleg utca",
+    "addr:housenumber": "10",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu,We 18:00-23:00; Th-Sa 12:00-15:00,18:30-23:00",
+    "contact:phone": "+36 70 701 0462",
+    "contact:website": "https://bilanxbudapest.hu"
+   }
+  },
+  {
+   "id": "node/10067093062",
+   "lat": 47.494053,
+   "lon": 19.054634,
+   "kind": "shop/hairdresser",
+   "name": "Biohair Szalon",
+   "tags": {
+    "name": "Biohair Szalon",
+    "shop": "hairdresser",
+    "addr:street": "Petőfi Sándor utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "contact:website": "https://petofi.biohair.hu/"
+   }
+  },
+  {
+   "id": "node/10073600212",
+   "lat": 47.494081,
+   "lon": 19.053607,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes",
+    "addr:street": "Párizsi utca",
+    "addr:housenumber": "6/a-b",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-17:00",
+    "contact:phone": "+36 30 207 3538",
+    "contact:website": "https://komfortlabbeli.hu/"
+   }
+  },
+  {
+   "id": "node/9077644807",
+   "lat": 47.498888,
+   "lon": 19.035792,
+   "kind": "craft/leather",
+   "name": "Bíró Éva bőrdíszmű",
+   "tags": {
+    "name": "Bíró Éva bőrdíszmű",
+    "craft": "leather"
+   }
+  },
+  {
+   "id": "node/10061057321",
+   "lat": 47.494917,
+   "lon": 19.050013,
+   "kind": "amenity/restaurant",
+   "name": "Bistro DiVin",
+   "tags": {
+    "name": "Bistro DiVin",
+    "amenity": "restaurant",
+    "addr:street": "Apáczai Csere János utca",
+    "addr:housenumber": "7",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 12:00-23:00; Sa 18:00-23:00",
+    "contact:phone": "+36 30 665 1004",
+    "contact:website": "https://divinporcello.hu/"
+   }
+  },
+  {
+   "id": "node/736076026",
+   "lat": 47.497747,
+   "lon": 19.039867,
+   "kind": "tourism/artwork",
+   "name": "Bizalom címer",
+   "tags": {
+    "name": "Bizalom címer",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10553961509",
+   "lat": 47.496765,
+   "lon": 19.05042,
+   "kind": "shop/ticket",
+   "name": "BKK",
+   "tags": {
+    "name": "BKK",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/4838513686",
+   "lat": 47.497666,
+   "lon": 19.054927,
+   "kind": "shop/ticket",
+   "name": "BKK Ügyfélközpont",
+   "tags": {
+    "name": "BKK Ügyfélközpont",
+    "shop": "ticket",
+    "opening_hours": "Mo-Su 07:00-19:00"
+   }
+  },
+  {
+   "id": "node/2291206594",
+   "lat": 47.502435,
+   "lon": 19.052272,
+   "kind": "amenity/cafe",
+   "name": "BlackStart",
+   "tags": {
+    "name": "BlackStart",
+    "amenity": "cafe",
+    "addr:street": "Arany János utca",
+    "addr:housenumber": "26-28",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th 08:00-15:00; Fr 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/9084818346",
+   "lat": 47.499617,
+   "lon": 19.053201,
+   "kind": "amenity/fast_food",
+   "name": "Blue Agori",
+   "tags": {
+    "name": "Blue Agori",
+    "amenity": "fast_food",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Sa,Su 12:00-22:00; Mo-Fr 11:30-22:00",
+    "contact:phone": "+36 70 670 0765",
+    "contact:website": "https://blueagori.com/hu/blue-agori-bazilika"
+   }
+  },
+  {
+   "id": "node/6146139085",
+   "lat": 47.497371,
+   "lon": 19.052431,
+   "kind": "amenity/bar",
+   "name": "Blue Fox",
+   "tags": {
+    "name": "Blue Fox",
+    "amenity": "bar",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "7-8",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 17:30-01:00",
+    "contact:phone": "+36 1 429 4499",
+    "contact:website": "https://bluefoxthebar.com/"
+   }
+  },
+  {
+   "id": "node/5599339388",
+   "lat": 47.502494,
+   "lon": 19.052867,
+   "kind": "amenity/cafe",
+   "name": "Blueberry Brunch",
+   "tags": {
+    "name": "Blueberry Brunch",
+    "amenity": "cafe",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "17",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa,Su 09:00-17:00",
+    "contact:website": "https://www.blueberrybrunch.com/"
+   }
+  },
+  {
+   "id": "way/553113141",
+   "lat": 47.499013,
+   "lon": 19.048095,
+   "kind": "amenity/parking",
+   "name": "BM",
+   "tags": {
+    "name": "BM",
+    "amenity": "parking",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/25367031",
+   "lat": 47.49593,
+   "lon": 19.047449,
+   "kind": "amenity/bar",
+   "name": "Boatanic Terrace & Bar",
+   "tags": {
+    "name": "Boatanic Terrace & Bar",
+    "amenity": "bar",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "contact:phone": "+36 1 266 9013",
+    "contact:website": "https://www.boatanic.hu"
+   }
+  },
+  {
+   "id": "node/3991023264",
+   "lat": 47.50058,
+   "lon": 19.047494,
+   "kind": "amenity/bar",
+   "name": "BOB",
+   "tags": {
+    "name": "BOB",
+    "amenity": "bar",
+    "addr:street": "Széchenyi István tér",
+    "addr:housenumber": "7-8",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "We-Sa 20:00-05:00",
+    "contact:phone": "+36 70 333 2161",
+    "contact:website": "https://www.bobbudapest.hu/"
+   }
+  },
+  {
+   "id": "node/8063994588",
+   "lat": 47.497314,
+   "lon": 19.053541,
+   "kind": "shop/cosmetics",
+   "name": "Bobbi Brown",
+   "tags": {
+    "name": "Bobbi Brown",
+    "shop": "cosmetics",
+    "addr:street": "Erzsébet tér",
+    "addr:housenumber": "9-10",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+    "contact:phone": "+36 30 485 4266",
+    "contact:website": "https://www.bobbibrowncosmetics.com/"
+   }
+  },
+  {
+   "id": "node/6141316782",
+   "lat": 47.497535,
+   "lon": 19.050751,
+   "kind": "amenity/bank",
+   "name": "BOC",
+   "tags": {
+    "name": "BOC",
+    "amenity": "bank",
+    "addr:street": "József nádor tér",
+    "addr:housenumber": "7",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/4149395500",
+   "lat": 47.499696,
+   "lon": 19.054146,
+   "kind": "amenity/restaurant",
+   "name": "Bodza Bistro",
+   "tags": {
+    "name": "Bodza Bistro",
+    "amenity": "restaurant",
+    "addr:street": "Bajcsy-Zsilinszky út",
+    "addr:housenumber": "12",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "contact:phone": "+36 30 515 5234",
+    "contact:website": "http://bodzabistro.hu/"
+   }
+  },
+  {
+   "id": "way/413948408",
+   "lat": 47.496482,
+   "lon": 19.030582,
+   "kind": "shop/florist",
+   "name": "Boglár Virág",
+   "tags": {
+    "name": "Boglár Virág",
+    "shop": "florist",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-18:00; Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/8622309332",
+   "lat": 47.494986,
+   "lon": 19.034419,
+   "kind": "shop/beauty",
+   "name": "Bogyó kozmetika",
+   "tags": {
+    "name": "Bogyó kozmetika",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 09:00-20:00",
+    "contact:phone": "+36 20 347 4831"
+   }
+  },
+  {
+   "id": "node/2314597967",
+   "lat": 47.49971,
+   "lon": 19.055935,
+   "kind": "amenity/restaurant",
+   "name": "Bohémtanya",
+   "tags": {
+    "name": "Bohémtanya",
+    "amenity": "restaurant",
+    "opening_hours": "Oct-Apr: 12:00-22:00; May-Sep: 12:00-23:00"
+   }
+  },
+  {
+   "id": "node/8064033510",
+   "lat": 47.503826,
+   "lon": 19.052868,
+   "kind": "shop/jewelry",
+   "name": "Bojti Ékszermanufaktúra",
+   "tags": {
+    "name": "Bojti Ékszermanufaktúra",
+    "shop": "jewelry",
+    "addr:street": "Hold utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-14:00",
+    "contact:phone": "+36 30 237 6575",
+    "contact:website": "https://www.bojtiekszer.hu/"
+   }
+  },
+  {
+   "id": "node/3720696373",
+   "lat": 47.501119,
+   "lon": 19.053048,
+   "kind": "amenity/fountain",
+   "name": "Boldog Gizella királyné kút",
+   "tags": {
+    "name": "Boldog Gizella királyné kút",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/10030238899",
+   "lat": 47.501554,
+   "lon": 19.050949,
+   "kind": "amenity/restaurant",
+   "name": "Bombay",
+   "tags": {
+    "name": "Bombay",
+    "amenity": "restaurant",
+    "addr:street": "Október 6. utca",
+    "addr:housenumber": "17",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 11:30-24:00",
+    "contact:phone": "+36 20 413 0484",
+    "contact:website": "https://www.bombay.hu/"
+   }
+  },
+  {
+   "id": "node/6817893685",
+   "lat": 47.494841,
+   "lon": 19.052871,
+   "kind": "shop/gift",
+   "name": "Bomo Art",
+   "tags": {
+    "name": "Bomo Art",
+    "shop": "gift",
+    "addr:street": "Régi posta utca",
+    "addr:housenumber": "14",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-18:00",
+    "contact:phone": "+36 20 594 2223",
+    "contact:website": "https://www.bomoart.hu/"
+   }
+  },
+  {
+   "id": "node/6817893785",
+   "lat": 47.493474,
+   "lon": 19.043122,
+   "kind": "shop/gift",
+   "name": "Bomo Art Buda",
+   "tags": {
+    "name": "Bomo Art Buda",
+    "shop": "gift",
+    "addr:postcode": "1013"
+   }
+  },
+  {
+   "id": "node/11350850569",
+   "lat": 47.490377,
+   "lon": 19.030787,
+   "kind": "shop/travel_agency",
+   "name": "Bonafini",
+   "tags": {
+    "name": "Bonafini",
+    "shop": "travel_agency",
+    "contact:phone": "+36 1 214 0845",
+    "contact:website": "https://www.bonafini.hu/"
+   }
+  },
+  {
+   "id": "node/13163049077",
+   "lat": 47.503337,
+   "lon": 19.053711,
+   "kind": "tourism/hostel",
+   "name": "Boomerang Hostel",
+   "tags": {
+    "name": "Boomerang Hostel",
+    "tourism": "hostel",
+    "addr:street": "Bank utca",
+    "addr:housenumber": "7",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "website": "https://boomeranghostel.com"
+   }
+  },
+  {
+   "id": "node/1742842111",
+   "lat": 47.499498,
+   "lon": 19.052438,
+   "kind": "amenity/restaurant",
+   "name": "Borkonyha",
+   "tags": {
+    "name": "Borkonyha",
+    "amenity": "restaurant",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 18:00-24:00, Sa 12:00-24:00",
+    "contact:phone": "+36 1 266 0835",
+    "contact:website": "https://borkonyha.hu/"
+   }
+  },
+  {
+   "id": "node/3841233357",
+   "lat": 47.497043,
+   "lon": 19.034216,
+   "kind": "shop/wine",
+   "name": "Borock Borszaküzlet",
+   "tags": {
+    "name": "Borock Borszaküzlet",
+    "shop": "wine",
+    "addr:street": "Attila út",
+    "addr:housenumber": "55",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/3457014616",
+   "lat": 47.499617,
+   "lon": 19.033872,
+   "kind": "tourism/museum",
+   "name": "Borsos Miklós Emléklakás",
+   "tags": {
+    "name": "Borsos Miklós Emléklakás",
+    "tourism": "museum",
+    "addr:street": "Úri utca",
+    "addr:housenumber": "6",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Tu off; We 10:00-18:00; Th off; Fr 10:00-16:00; Sa-Su off || \"by appointment\"",
+    "phone": "+36 70 379 8680",
+    "website": "https://maraikult.hu/kulturalis-tereink/borsos-miklos-emleklakas/"
+   }
+  },
+  {
+   "id": "node/5949587386",
+   "lat": 47.505647,
+   "lon": 19.048839,
+   "kind": "shop/wine",
+   "name": "Bortársaság",
+   "tags": {
+    "name": "Bortársaság",
+    "shop": "wine",
+    "addr:street": "Vécsey utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00",
+    "contact:phone": "+36 1 269 3286",
+    "contact:website": "https://www.bortarsasag.hu/hu/boltok/kossuth-ter"
+   }
+  },
+  {
+   "id": "node/5949636186",
+   "lat": 47.497405,
+   "lon": 19.04075,
+   "kind": "shop/wine",
+   "name": "Bortársaság",
+   "tags": {
+    "name": "Bortársaság",
+    "shop": "wine",
+    "addr:street": "Lánchíd utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "website": "https://www.bortarsasag.hu/"
+   }
+  },
+  {
+   "id": "node/4846582392",
+   "lat": 47.49276,
+   "lon": 19.052156,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "Piarista köz",
+    "addr:housenumber": "2",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-20:00; PH off",
+    "phone": "+36 1 235 9000",
+    "website": "https://www.bcg.com/about/offices/budapest.aspx"
+   }
+  },
+  {
+   "id": "node/12194523063",
+   "lat": 47.501499,
+   "lon": 19.038757,
+   "kind": "craft/photographer",
+   "name": "Boudo Art",
+   "tags": {
+    "name": "Boudo Art",
+    "craft": "photographer",
+    "contact:phone": "+36 30 950 6306",
+    "contact:website": "https://boudoart.hu"
+   }
+  },
+  {
+   "id": "node/9290583917",
+   "lat": 47.499497,
+   "lon": 19.056053,
+   "kind": "amenity/bar",
+   "name": "Boutiq'Bar",
+   "tags": {
+    "name": "Boutiq'Bar",
+    "amenity": "bar",
+    "addr:street": "Paulay Ede utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "opening_hours": "We 18:00-24:00, Th 18:00-01:00, Fr,Sa 18:00-02:00",
+    "phone": "+36 30 554 2323",
+    "website": "https://www.boutiqbar.com/"
+   }
+  },
+  {
+   "id": "node/7889717311",
+   "lat": 47.501547,
+   "lon": 19.039772,
+   "kind": "tourism/hotel",
+   "name": "Boutique Hotel Victoria Budapest ****",
+   "tags": {
+    "name": "Boutique Hotel Victoria Budapest ****",
+    "tourism": "hotel",
+    "addr:street": "Bem rakpart",
+    "addr:housenumber": "11",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 457 8080",
+    "contact:website": "https://www.victoria.hu/"
+   }
+  },
+  {
+   "id": "node/12735385804",
+   "lat": 47.501776,
+   "lon": 19.053017,
+   "kind": "tourism/hotel",
+   "name": "Boutique Residence",
+   "tags": {
+    "name": "Boutique Residence",
+    "tourism": "hotel",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "11",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "phone": "+36 30 663 6625",
+    "website": "https://www.hotelsone.com/budapest-hotels-hu/boutique-residence-budapest.html"
+   }
+  },
+  {
+   "id": "node/10061469715",
+   "lat": 47.495202,
+   "lon": 19.050794,
+   "kind": "shop/hifi",
+   "name": "Bowers & Wilkins Center",
+   "tags": {
+    "name": "Bowers & Wilkins Center",
+    "shop": "hifi",
+    "addr:street": "Aranykéz utca",
+    "addr:housenumber": "4-6",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+    "contact:phone": "+36 30 274 1717",
+    "contact:website": "https://aymara.hu/"
+   }
+  },
+  {
+   "id": "node/3481740964",
+   "lat": 47.502702,
+   "lon": 19.052037,
+   "kind": "office/diplomatic",
+   "name": "Brazil Nagykövetség",
+   "tags": {
+    "name": "Brazil Nagykövetség",
+    "office": "diplomatic",
+    "addr:street": "Szabadság tér",
+    "addr:housenumber": "7",
+    "addr:postcode": "1054",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Tu,Th-Fr 09:00-12:30; We 09:00-12:30,15:00-16:30",
+    "phone": "+36 1 351 0060",
+    "website": "http://budapeste.itamaraty.gov.br/"
+   }
+  },
+  {
+   "id": "node/6761017413",
+   "lat": 47.503881,
+   "lon": 19.05015,
+   "kind": "tourism/artwork",
+   "name": "Breki",
+   "tags": {
+    "name": "Breki",
+    "tourism": "artwork",
+    "contact:website": "https://kolodkoart.com/"
+   }
+  },
+  {
+   "id": "node/13700005188",
+   "lat": 47.502056,
+   "lon": 19.050414,
+   "kind": "craft/shoemaker",
+   "name": "Breuer és Lányai Cipészműhely",
+   "tags": {
+    "name": "Breuer és Lányai Cipészműhely",
+    "craft": "shoemaker",
+    "opening_hours": "Mo-Th 08:00-14:00,14:30-17:00; Fr 08:00-14:00",
+    "contact:phone": "+36 20 9856844"
+   }
+  },
+  {
+   "id": "node/6445088763",
+   "lat": 47.502193,
+   "lon": 19.055234,
+   "kind": "amenity/restaurant",
+   "name": "Brunch Bistro Budapest",
+   "tags": {
+    "name": "Brunch Bistro Budapest",
+    "amenity": "restaurant",
+    "addr:street": "Bajcsy-Zsilinszky út",
+    "addr:housenumber": "19/b",
+    "addr:postcode": "1065",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "contact:phone": "+36 1 466 8024",
+    "contact:website": "https://www.brunchbistrobudapest.com"
+   }
+  },
+  {
+   "id": "way/1234865416",
+   "lat": 47.493149,
+   "lon": 19.03064,
+   "kind": "amenity/kindergarten",
+   "name": "Brunszvik Teréz Budavári Óvoda",
+   "tags": {
+    "name": "Brunszvik Teréz Budavári Óvoda",
+    "amenity": "kindergarten",
+    "addr:street": "Nyárs utca",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 225 1444"
+   }
+  },
+  {
+   "id": "node/735244274",
+   "lat": 47.500124,
+   "lon": 19.032324,
+   "kind": "amenity/kindergarten",
+   "name": "Brunszvik Teréz Budavári Óvodák",
+   "tags": {
+    "name": "Brunszvik Teréz Budavári Óvodák",
+    "amenity": "kindergarten",
+    "addr:street": "Lovas út",
+    "addr:housenumber": "3",
+    "addr:postcode": "1012",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/738028020",
+   "lat": 47.499466,
+   "lon": 19.036055,
+   "kind": "amenity/kindergarten",
+   "name": "Brunszvik Teréz Budavári Óvodák",
+   "tags": {
+    "name": "Brunszvik Teréz Budavári Óvodák",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/4349454789",
+   "lat": 47.498937,
+   "lon": 19.05591,
+   "kind": "shop/laundry",
+   "name": "Bubbles",
+   "tags": {
+    "name": "Bubbles",
+    "shop": "laundry",
+    "addr:street": "Paulay Ede utca",
+    "addr:housenumber": "3",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "opening_hours": "24/7",
+    "website": "https://www.bubbles.hu/"
+   }
+  },
+  {
+   "id": "node/4008618296",
+   "lat": 47.493735,
+   "lon": 19.054738,
+   "kind": "amenity/cafe",
+   "name": "Bubu Bubble Tea",
+   "tags": {
+    "name": "Bubu Bubble Tea",
+    "amenity": "cafe",
+    "addr:street": "Petőfi Sándor utca",
+    "addr:housenumber": "6",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa,Su 11:00-20:00",
+    "contact:phone": "+36 70 630 8429",
+    "contact:website": "https://www.bubutea.hu/"
+   }
+  },
+  {
+   "id": "way/250070591",
+   "lat": 47.502052,
+   "lon": 19.031184,
+   "kind": "tourism/hotel",
+   "name": "Buda Castle Fashion Hotel",
+   "tags": {
+    "name": "Buda Castle Fashion Hotel",
+    "tourism": "hotel",
+    "addr:street": "Úri utca",
+    "addr:housenumber": "39",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/6128599986",
+   "lat": 47.489826,
+   "lon": 19.038777,
+   "kind": "tourism/artwork",
+   "name": "Buda királyfi és Pest királykisasszony",
+   "tags": {
+    "name": "Buda királyfi és Pest királykisasszony",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13413139969",
+   "lat": 47.493814,
+   "lon": 19.054153,
+   "kind": "shop/vacant",
+   "name": "Buda Pesh",
+   "tags": {
+    "name": "Buda Pesh",
+    "shop": "vacant"
+   }
+  },
+  {
+   "id": "way/415547018",
+   "lat": 47.494791,
+   "lon": 19.027238,
+   "kind": "shop/tyres",
+   "name": "Budagumi",
+   "tags": {
+    "name": "Budagumi",
+    "shop": "tyres",
+    "addr:street": "Mészáros utca",
+    "addr:housenumber": "19",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th 07:00-17:00",
+    "contact:phone": "+36 70 380 7612",
+    "contact:website": "https://budagumi.hu"
+   }
+  },
+  {
+   "id": "node/13513486587",
+   "lat": 47.503057,
+   "lon": 19.033117,
+   "kind": "shop/chemist",
+   "name": "Budai Arany Sas Parapharmacia & Drogéria",
+   "tags": {
+    "name": "Budai Arany Sas Parapharmacia & Drogéria",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/9077644808",
+   "lat": 47.499006,
+   "lon": 19.035982,
+   "kind": "amenity/pharmacy",
+   "name": "Budai Arany-Sas Gyógyszertár",
+   "tags": {
+    "name": "Budai Arany-Sas Gyógyszertár",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa,Su 10:00-16:00",
+    "contact:website": "http://budaiaranysasbudapest.novodata.hu"
+   }
+  },
+  {
+   "id": "node/6956101509",
+   "lat": 47.502523,
+   "lon": 19.038935,
+   "kind": "amenity/doctors",
+   "name": "Budai Corvin Rendelő",
+   "tags": {
+    "name": "Budai Corvin Rendelő",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Corvin tér",
+    "addr:housenumber": "2",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "contact:website": "http://www.corvinorvosirendelo.hu/"
+   }
+  },
+  {
+   "id": "node/11427483509",
+   "lat": 47.499203,
+   "lon": 19.040319,
+   "kind": "amenity/music_school",
+   "name": "Budai Gitáriskola",
+   "tags": {
+    "name": "Budai Gitáriskola",
+    "amenity": "music_school",
+    "contact:phone": "+36 70 609 6918;+36 70 258 6938;+36 30 297 4177",
+    "contact:website": "https://www.budaigitariskola.hu/"
+   }
+  },
+  {
+   "id": "node/735177291",
+   "lat": 47.49894,
+   "lon": 19.031098,
+   "kind": "amenity/pharmacy",
+   "name": "Budai Mérleg Gyógyszertár",
+   "tags": {
+    "name": "Budai Mérleg Gyógyszertár",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Attila út",
+    "addr:housenumber": "22-24",
+    "addr:postcode": "1013",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 08:00-19:00; PH off"
+   }
+  },
+  {
+   "id": "node/11427483495",
+   "lat": 47.501539,
+   "lon": 19.039057,
+   "kind": "amenity/community_centre",
+   "name": "Budai Polgári Szalon",
+   "tags": {
+    "name": "Budai Polgári Szalon",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "node/9586324738",
+   "lat": 47.494805,
+   "lon": 19.029121,
+   "kind": "amenity/doctors",
+   "name": "Budai Pszichológus Központ",
+   "tags": {
+    "name": "Budai Pszichológus Központ",
+    "amenity": "doctors",
+    "healthcare": "psychotherapist",
+    "contact:phone": "+36 30 961 1364",
+    "contact:website": "https://budaipszichologus.hu/"
+   }
+  },
+  {
+   "id": "node/2760193410",
+   "lat": 47.500673,
+   "lon": 19.03347,
+   "kind": "amenity/cafe",
+   "name": "Budai Rétesvár",
+   "tags": {
+    "name": "Budai Rétesvár",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Balta köz",
+    "addr:housenumber": "4",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+36 70 314 2559",
+    "website": "http://www.budavariretesvar.hu/"
+   }
+  },
+  {
+   "id": "node/12194523093",
+   "lat": 47.501316,
+   "lon": 19.037943,
+   "kind": "amenity/driving_school",
+   "name": "Budai Ring",
+   "tags": {
+    "name": "Budai Ring",
+    "amenity": "driving_school",
+    "contact:website": "https://www.budairing.hu"
+   }
+  },
+  {
+   "id": "node/3302791818",
+   "lat": 47.500115,
+   "lon": 19.034104,
+   "kind": "tourism/attraction",
+   "name": "Budai Vár-barlang",
+   "tags": {
+    "name": "Budai Vár-barlang",
+    "tourism": "attraction",
+    "addr:street": "Úri utca",
+    "addr:housenumber": "9",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 09:30-19:30",
+    "phone": "+36 70 212 0287",
+    "website": "https://budacastlebudapest.com/labyrinth-under-the-castle-hill/"
+   }
+  },
+  {
+   "id": "node/272574647",
+   "lat": 47.496838,
+   "lon": 19.055534,
+   "kind": "tourism/information",
+   "name": "Budapest Card Centre",
+   "tags": {
+    "name": "Budapest Card Centre",
+    "tourism": "information",
+    "opening_hours": "Mo-Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/10650767841",
+   "lat": 47.497286,
+   "lon": 19.032505,
+   "kind": "office/government",
+   "name": "Budapest Főváros Kormányhivatal, Hatósági és Gyáműgyi Osztály",
+   "tags": {
+    "name": "Budapest Főváros Kormányhivatal, Hatósági és Gyáműgyi Osztály",
+    "office": "government",
+    "opening_hours": "Mo 13:00-18:00; We 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/11101513234",
+   "lat": 47.496194,
+   "lon": 19.054102,
+   "kind": "amenity/community_centre",
+   "name": "Budapest Helps!",
+   "tags": {
+    "name": "Budapest Helps!",
+    "amenity": "community_centre",
+    "contact:website": "https://help.budapest.hu/"
+   }
+  },
+  {
+   "id": "node/6374468446",
+   "lat": 47.494057,
+   "lon": 19.051524,
+   "kind": "amenity/locker",
+   "name": "Budapest Luggage Storage",
+   "tags": {
+    "name": "Budapest Luggage Storage",
+    "amenity": "locker",
+    "addr:street": "Régi posta utca",
+    "addr:housenumber": "7-9",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "contact:phone": "+36 30 722 2794",
+    "contact:website": "https://budapestluggagestorage.com/"
+   }
+  },
+  {
+   "id": "way/386319234",
+   "lat": 47.498186,
+   "lon": 19.052,
+   "kind": "tourism/attraction",
+   "name": "Budapest Óriáskereke",
+   "tags": {
+    "name": "Budapest Óriáskereke",
+    "tourism": "attraction",
+    "phone": "+36 70 636 0629",
+    "website": "http://oriaskerek.com/home/"
+   }
+  },
+  {
+   "id": "node/11807213001",
+   "lat": 47.499805,
+   "lon": 19.051014,
+   "kind": "tourism/museum",
+   "name": "Budapest Retro Museum",
+   "tags": {
+    "name": "Budapest Retro Museum",
+    "tourism": "museum",
+    "addr:street": "Október 6. utca",
+    "addr:housenumber": "4",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+36 70 429-9544",
+    "website": "https://www.bpretro.com"
+   }
+  },
+  {
+   "id": "node/12812076052",
+   "lat": 47.500393,
+   "lon": 19.055782,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir",
+   "tags": {
+    "name": "Budapest Souvenir",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/13801069854",
+   "lat": 47.498782,
+   "lon": 19.05507,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir",
+   "tags": {
+    "name": "Budapest Souvenir",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/9214872103",
+   "lat": 47.495678,
+   "lon": 19.051616,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir",
+   "tags": {
+    "name": "Budapest Souvenir",
+    "shop": "gift",
+    "addr:street": "Kristóf tér",
+    "addr:housenumber": "7-8",
+    "addr:postcode": "1052",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/10034754903",
+   "lat": 47.499109,
+   "lon": 19.05176,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir and Delicatess",
+   "tags": {
+    "name": "Budapest Souvenir and Delicatess",
+    "shop": "gift",
+    "addr:street": "József Attila utca",
+    "addr:housenumber": "16",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/6779075329",
+   "lat": 47.498082,
+   "lon": 19.055088,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir Outlet",
+   "tags": {
+    "name": "Budapest Souvenir Outlet",
+    "shop": "gift",
+    "addr:street": "Anker köz",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "1061",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/7903344745",
+   "lat": 47.499347,
+   "lon": 19.05326,
+   "kind": "shop/gift",
+   "name": "Budapest Souvenir Outlet",
+   "tags": {
+    "name": "Budapest Souvenir Outlet",
+    "shop": "gift",
+    "addr:street": "Hercegprímás utca",
+    "addr:housenumber": "2",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/735275827",
+   "lat": 47.497306,
+   "lon": 19.038945,
+   "kind": "amenity/pub",
+   "name": "Budapest Terrace",
+   "tags": {
+    "name": "Budapest Terrace",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/262387121",
+   "lat": 47.504068,
+   "lon": 19.034405,
+   "kind": "amenity/school",
+   "name": "Budapesti Egyetemi Katolikus Gimnázium",
+   "tags": {
+    "name": "Budapesti Egyetemi Katolikus Gimnázium",
+    "amenity": "school",
+    "addr:street": "Szabó Ilonka utca",
+    "addr:housenumber": "2-4",
+    "addr:postcode": "1015",
+    "addr:city": "Budapest"
+   }
+  },
+  {
+   "id": "node/9559052829",
+   "lat": 47.497402,
+   "lon": 19.028888,
+   "kind": "office/financial",
+   "name": "Budapesti Értéktőzsde",
+   "tags": {
+    "name": "Budapesti Értéktőzsde",
+    "office": "financial",
+    "contact:website": "https://bet.hu"
+   }
+  },
+  {
+   "id": "node/8016526611",
+   "lat": 47.502111,
+   "lon": 19.051939,
+   "kind": "amenity/school",
+   "name": "Budapesti Innovatív Gimnázium, Szakgimnázium és Szakközépiskola",
+   "tags": {
+    "name": "Budapesti Innovatív Gimnázium, Szakgimnázium és Szakközépiskola",
+    "amenity": "school",
+    "addr:street": "Sas utca",
+    "addr:housenumber": "25",
+    "addr:postcode": "1051",
+    "addr:city": "Budapest",
+    "contact:website": "https://www.bigsuli.hu/"
+   }
+  },
+  {
+   "id": "node/5810515722",
+   "lat": 47.495218,
+   "lon": 19.035111,
+   "kind": "office/ngo",
+   "name": "Budapesti Kereskedelmi és Iparkamara",
+   "tags": {
+    "name": "Budapesti Kereskedelmi és Iparkamara",
+    "office": "ngo",
+    "addr:street": "Krisztina körút",
+    "addr:housenumber": "99",
+    "addr:postcode": "1016",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Th 09:00-15:00; Fr 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/735191228",
+   "lat": 47.495458,
+   "lon": 19.040499,
+   "kind": "tourism/museum",
+   "name": "Budapesti Történeti Múzeum",
+   "tags": {
+    "name": "Budapesti Történeti Múzeum",
+    "tourism": "museum",
+    "addr:street": "Szent György tér",
+    "addr:housenumber": "2",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "contact:phone": "+36 1 487 8800",
+    "website": "https://www.varmuzeum.hu/"
+   }
+  },
+  {
+   "id": "node/11737914120",
+   "lat": 47.492164,
+   "lon": 19.033328,
+   "kind": "office/religion",
+   "name": "BudaSzíve Baptista Gyülekezet",
+   "tags": {
+    "name": "BudaSzíve Baptista Gyülekezet",
+    "office": "religion",
+    "contact:phone": "+36 20 490 6663"
+   }
+  },
+  {
+   "id": "node/1648766605",
+   "lat": 47.500259,
+   "lon": 19.055317,
+   "kind": "shop/travel_agency",
+   "name": "Budatours",
+   "tags": {
+    "name": "Budatours",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/2958581110",
+   "lat": 47.49889,
+   "lon": 19.026721,
+   "kind": "amenity/restaurant",
+   "name": "Budavár Restaurant",
+   "tags": {
+    "name": "Budavár Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7756715450",
+   "lat": 47.506248,
+   "lon": 19.037585,
+   "kind": "shop/travel_agency",
+   "name": "Budavár Tours Utazási Iroda",
+   "tags": {
+    "name": "Budavár Tours Utazási Iroda",
+    "shop": "travel_agency",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "contact:phone": "+36 1 356 5656",
+    "contact:website": "https://budavartours.hu"
+   }
+  },
+  {
+   "id": "way/312453552",
+   "lat": 47.500796,
+   "lon": 19.034664,
+   "kind": "amenity/school",
+   "name": "Budavári Általános Iskola",
+   "tags": {
+    "name": "Budavári Általános Iskola",
+    "amenity": "school",
+    "addr:street": "Tárnok utca",
+    "addr:housenumber": "9-11",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 375 1884",
+    "contact:website": "https://www.budavarisuli.hu"
+   }
+  },
+  {
+   "id": "way/37135068",
+   "lat": 47.504548,
+   "lon": 19.030855,
+   "kind": "amenity/place_of_worship",
+   "name": "Budavári evangélikus templom",
+   "tags": {
+    "name": "Budavári evangélikus templom",
+    "amenity": "place_of_worship",
+    "addr:street": "Táncsics Mihály utca",
+    "addr:housenumber": "28",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "phone": "+36 1 356 9736",
+    "website": "https://budavar.lutheran.hu/"
+   }
+  },
+  {
+   "id": "way/216230142",
+   "lat": 47.496592,
+   "lon": 19.029048,
+   "kind": "amenity/fire_station",
+   "name": "Budavári Katasztrófavédelmi Őrs",
+   "tags": {
+    "name": "Budavári Katasztrófavédelmi Őrs",
+    "amenity": "fire_station",
+    "addr:street": "Kosciuszkó Tádé utca",
+    "addr:housenumber": "5",
+    "addr:postcode": "1012",
+    "addr:city": "Budapest",
+    "contact:phone": "+36 1 459 2302",
+    "contact:website": "https://www.katasztrofavedelem.hu"
+   }
+  },
+  {
+   "id": "node/12809330275",
+   "lat": 47.5024,
+   "lon": 19.026896,
+   "kind": "amenity/veterinary",
+   "name": "Budavári Kisállatrendelő",
+   "tags": {
+    "name": "Budavári Kisállatrendelő",
+    "amenity": "veterinary",
+    "addr:street": "Attila út",
+    "addr:housenumber": "117",
+    "addr:postcode": "1012",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 16:00-19:30",
+    "phone": "+36 1 214 1840"
+   }
+  },
+  {
+   "id": "node/2797816799",
+   "lat": 47.502525,
+   "lon": 19.027834,
+   "kind": "amenity/veterinary",
+   "name": "Budavári Kisállatrendelő",
+   "tags": {
+    "name": "Budavári Kisállatrendelő",
+    "amenity": "veterinary",
+    "addr:street": "Logodi utca",
+    "addr:housenumber": "51",
+    "addr:postcode": "1012",
+    "addr:city": "Budapest",
+    "phone": "+36 1 214 1840"
+   }
+  },
+  {
+   "id": "way/323479220",
+   "lat": 47.500135,
+   "lon": 19.034135,
+   "kind": "tourism/museum",
+   "name": "Budavári Labirintus",
+   "tags": {
+    "name": "Budavári Labirintus",
+    "tourism": "museum",
+    "opening_hours": "Mo-Su,PH 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/4356708647",
+   "lat": 47.502151,
+   "lon": 19.034244,
+   "kind": "tourism/museum",
+   "name": "Budavári Mátyás-templom Egyházművészeti Gyűjteménye",
+   "tags": {
+    "name": "Budavári Mátyás-templom Egyházművészeti Gyűjteménye",
+    "tourism": "museum",
+    "addr:street": "Szentháromság tér",
+    "addr:housenumber": "2",
+    "addr:postcode": "1014",
+    "addr:city": "Budapest",
+    "opening_hours": "Mo-Fr 09:00-17:00, Sa 09:00-12:00, Su 13:00-17:00",
+    "phone": "+36 1 488 7716",
+    "website": "https://www.matyas-templom.hu/"
+   }
+  },
+  {
+   "id": "node/4825406431",
+   "lat": 47.500605,
+   "lon": 19.040132,
+   "kind": "amenity/community_centre",
+   "name": "Budavári Művelődési Ház",
+   "tags": {
+    "name": "Budavári Művelődési Ház",
+    "amenity": "community_centre",
+    "addr:street": "Bem rakpart",
+    "addr:housenumber": "6",
+    "addr:postcode": "1011",
+    "addr:city": "Budapest",
+    "phone": "+36 1 201 0324",
+    "website": "https://bem6.hu/"
+   }
+  }
+ ]
+}

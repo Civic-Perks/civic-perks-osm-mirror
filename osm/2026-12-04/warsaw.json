@@ -1,0 +1,4348 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "warsaw",
+ "point": {
+  "lat": 52.23,
+  "lon": 21.01111
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:17:41.137Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:16:06Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/10827707115",
+   "lat": 52.225322,
+   "lon": 21.010506,
+   "kind": "amenity/ice_cream",
+   "name": "-14",
+   "tags": {
+    "name": "-14",
+    "amenity": "ice_cream",
+    "addr:street": "Hoża",
+    "addr:housenumber": "43/49",
+    "addr:city": "Warszawa",
+    "opening_hours": "12:30-18:30"
+   }
+  },
+  {
+   "id": "node/7185315558",
+   "lat": 52.226893,
+   "lon": 20.996573,
+   "kind": "office/company",
+   "name": "\"WARS\" S.A. - Centrala Spółki",
+   "tags": {
+    "name": "\"WARS\" S.A. - Centrala Spółki",
+    "office": "company",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "56C",
+    "addr:postcode": "00-803",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+48 22 610 48 94",
+    "website": "https://wars.pl/"
+   }
+  },
+  {
+   "id": "node/4709081765",
+   "lat": 52.232304,
+   "lon": 21.00269,
+   "kind": "amenity/bar",
+   "name": "+One Bar",
+   "tags": {
+    "name": "+One Bar",
+    "amenity": "bar",
+    "website": "https://warszawa.intercontinental.com/one-bar/"
+   }
+  },
+  {
+   "id": "node/10311427293",
+   "lat": 52.227484,
+   "lon": 21.004454,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "65/79",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/9874857445",
+   "lat": 52.235181,
+   "lon": 21.007725,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "way/289091549",
+   "lat": 52.228817,
+   "lon": 21.003973,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa-Su 06:00-20:00"
+   }
+  },
+  {
+   "id": "way/289091640",
+   "lat": 52.228418,
+   "lon": 21.003669,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "way/289091808",
+   "lat": 52.228666,
+   "lon": 21.002618,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa,Su 06:00-21:00"
+   }
+  },
+  {
+   "id": "way/563863012",
+   "lat": 52.228972,
+   "lon": 21.002875,
+   "kind": "shop/kiosk",
+   "name": "1 Minute",
+   "tags": {
+    "name": "1 Minute",
+    "shop": "kiosk",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "54"
+   }
+  },
+  {
+   "id": "node/8344221543",
+   "lat": 52.229861,
+   "lon": 20.998248,
+   "kind": "shop/hairdresser",
+   "name": "18 Barber Shop",
+   "tags": {
+    "name": "18 Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "Złota",
+    "addr:housenumber": "65"
+   }
+  },
+  {
+   "id": "node/11055281446",
+   "lat": 52.226504,
+   "lon": 21.014897,
+   "kind": "shop/hairdresser",
+   "name": "1909",
+   "tags": {
+    "name": "1909",
+    "shop": "hairdresser",
+    "addr:street": "Hoża",
+    "addr:housenumber": "42"
+   }
+  },
+  {
+   "id": "node/10311427287",
+   "lat": 52.227233,
+   "lon": 21.003747,
+   "kind": "amenity/bureau_de_change",
+   "name": "1913",
+   "tags": {
+    "name": "1913",
+    "amenity": "bureau_de_change",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "65/79",
+    "opening_hours": "09:00-21:00"
+   }
+  },
+  {
+   "id": "node/9171367431",
+   "lat": 52.228528,
+   "lon": 20.999246,
+   "kind": "amenity/bureau_de_change",
+   "name": "1913",
+   "tags": {
+    "name": "1913",
+    "amenity": "bureau_de_change",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "71",
+    "opening_hours": "09:00-21:00"
+   }
+  },
+  {
+   "id": "node/8880739222",
+   "lat": 52.226481,
+   "lon": 21.013248,
+   "kind": "shop/hairdresser",
+   "name": "1second Cut",
+   "tags": {
+    "name": "1second Cut",
+    "shop": "hairdresser",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "85"
+   }
+  },
+  {
+   "id": "way/393667918",
+   "lat": 52.219439,
+   "lon": 21.014428,
+   "kind": "amenity/school",
+   "name": "2 Społeczne Liceum Ogólnokształcące STO imienia Pawła Jasienicy",
+   "tags": {
+    "name": "2 Społeczne Liceum Ogólnokształcące STO imienia Pawła Jasienicy",
+    "amenity": "school",
+    "addr:street": "Nowowiejska",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-643",
+    "addr:city": "Warszawa",
+    "website": "https://2slo.pl/"
+   }
+  },
+  {
+   "id": "node/11634361273",
+   "lat": 52.23767,
+   "lon": 21.02209,
+   "kind": "shop/tailor",
+   "name": "21 i 1",
+   "tags": {
+    "name": "21 i 1",
+    "shop": "tailor",
+    "craft": "tailor",
+    "addr:street": "Juliana Bartoszewicza",
+    "addr:housenumber": "1",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/10311427299",
+   "lat": 52.227759,
+   "lon": 21.004271,
+   "kind": "amenity/bureau_de_change",
+   "name": "22",
+   "tags": {
+    "name": "22",
+    "amenity": "bureau_de_change",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "65/79",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/13422005486",
+   "lat": 52.232326,
+   "lon": 21.010406,
+   "kind": "amenity/luggage_locker",
+   "name": "24h Luggage Storage",
+   "tags": {
+    "name": "24h Luggage Storage",
+    "amenity": "luggage_locker",
+    "opening_hours": "24/7",
+    "website": "https://luggage24.pl/lokalizacje/przechowalnia-bagazu-warszawa/"
+   }
+  },
+  {
+   "id": "node/9864503524",
+   "lat": 52.222181,
+   "lon": 21.019745,
+   "kind": "shop/clothes",
+   "name": "303 Avenue",
+   "tags": {
+    "name": "303 Avenue",
+    "shop": "clothes",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "28",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/13272709593",
+   "lat": 52.236594,
+   "lon": 21.016768,
+   "kind": "shop/beauty",
+   "name": "365 Laser",
+   "tags": {
+    "name": "365 Laser",
+    "shop": "beauty",
+    "addr:street": "Warecka",
+    "addr:housenumber": "4/6",
+    "opening_hours": "Mo-Sa 09:00-14:00,15:00-20:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4936174310",
+   "lat": 52.233225,
+   "lon": 21.018608,
+   "kind": "shop/optician",
+   "name": "4 Eyes",
+   "tags": {
+    "name": "4 Eyes",
+    "shop": "optician",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-020",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-15:00",
+    "phone": "+48 22 828 80 78",
+    "website": "https://4eyes.pl"
+   }
+  },
+  {
+   "id": "node/10075368443",
+   "lat": 52.223572,
+   "lon": 21.012515,
+   "kind": "shop/beauty",
+   "name": "4 Hands",
+   "tags": {
+    "name": "4 Hands",
+    "shop": "beauty",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "3",
+    "opening_hours": "09:00-21:00"
+   }
+  },
+  {
+   "id": "node/10899734737",
+   "lat": 52.227855,
+   "lon": 20.995282,
+   "kind": "shop/beauty",
+   "name": "4 Hands",
+   "tags": {
+    "name": "4 Hands",
+    "shop": "beauty",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "73B"
+   }
+  },
+  {
+   "id": "node/1501208333",
+   "lat": 52.228319,
+   "lon": 21.026037,
+   "kind": "shop/outdoor",
+   "name": "4 Żywioły",
+   "tags": {
+    "name": "4 Żywioły",
+    "shop": "outdoor",
+    "addr:street": "Marii Konopnickiej",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-14:00; Su off",
+    "phone": "+48 22 339 06 75",
+    "website": "https://skladnica.4zywioly.pl/"
+   }
+  },
+  {
+   "id": "node/3980635994",
+   "lat": 52.230366,
+   "lon": 21.003136,
+   "kind": "shop/sports",
+   "name": "4F",
+   "tags": {
+    "name": "4F",
+    "shop": "sports",
+    "opening_hours": "Mo-Sa 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/10827506994",
+   "lat": 52.226107,
+   "lon": 21.00906,
+   "kind": "shop/clothes",
+   "name": "4Gentleman",
+   "tags": {
+    "name": "4Gentleman",
+    "shop": "clothes",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "63B"
+   }
+  },
+  {
+   "id": "way/917606711",
+   "lat": 52.22763,
+   "lon": 21.002471,
+   "kind": "shop/mobile_phone",
+   "name": "4tel",
+   "tags": {
+    "name": "4tel",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Sa 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/10311260672",
+   "lat": 52.228744,
+   "lon": 21.00571,
+   "kind": "shop/yes",
+   "name": "5 Minut",
+   "tags": {
+    "name": "5 Minut",
+    "shop": "yes",
+    "opening_hours": "Mo-Th 09:30-17:00; Fr 09:30-16:00"
+   }
+  },
+  {
+   "id": "node/10873287767",
+   "lat": 52.222233,
+   "lon": 21.015281,
+   "kind": "shop/perfumery",
+   "name": "7 Senses",
+   "tags": {
+    "name": "7 Senses",
+    "shop": "perfumery",
+    "addr:street": "Plac Konstytucji",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/14356843183",
+   "lat": 52.226861,
+   "lon": 21.006411,
+   "kind": "tourism/information",
+   "name": "77. Rocznica Powstania Warszawskiego",
+   "tags": {
+    "name": "77. Rocznica Powstania Warszawskiego",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/8917359785",
+   "lat": 52.226047,
+   "lon": 21.014496,
+   "kind": "shop/shoes",
+   "name": "7Mil",
+   "tags": {
+    "name": "7Mil",
+    "shop": "shoes",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "74"
+   }
+  },
+  {
+   "id": "node/3696801854",
+   "lat": 52.22962,
+   "lon": 21.011391,
+   "kind": "amenity/fast_food",
+   "name": "a-Petit",
+   "tags": {
+    "name": "a-Petit",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4559637974",
+   "lat": 52.236047,
+   "lon": 21.001354,
+   "kind": "shop/deli",
+   "name": "A.Szyc & J. Lipka",
+   "tags": {
+    "name": "A.Szyc & J. Lipka",
+    "shop": "deli",
+    "addr:street": "Twarda",
+    "addr:housenumber": "6",
+    "addr:postcode": "00-105",
+    "addr:city": "Warszawa",
+    "opening_hours": "Su 10:00-16:00; Mo-Th 10:00-18:00; Fr 10:00-14:30",
+    "phone": "+48 602 466 554",
+    "website": "http://kosher.com.pl/"
+   }
+  },
+  {
+   "id": "way/295437447",
+   "lat": 52.223518,
+   "lon": 21.020193,
+   "kind": "amenity/fast_food",
+   "name": "Aayat Kebab",
+   "tags": {
+    "name": "Aayat Kebab",
+    "amenity": "fast_food",
+    "addr:street": "Piękna",
+    "addr:housenumber": "9A",
+    "addr:postcode": "00-549",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/11090163317",
+   "lat": 52.232825,
+   "lon": 21.023547,
+   "kind": "office/insurance",
+   "name": "ABC",
+   "tags": {
+    "name": "ABC",
+    "office": "insurance",
+    "addr:street": "Smolna",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/8944568126",
+   "lat": 52.236945,
+   "lon": 21.00802,
+   "kind": "shop/books",
+   "name": "ABC",
+   "tags": {
+    "name": "ABC",
+    "shop": "books",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "140"
+   }
+  },
+  {
+   "id": "node/7708123260",
+   "lat": 52.236698,
+   "lon": 21.018232,
+   "kind": "amenity/cafe",
+   "name": "About Mátcha",
+   "tags": {
+    "name": "About Mátcha",
+    "amenity": "cafe",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "66",
+    "addr:postcode": "00-356",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th,Su 09:00-22:00; Fr-Sa 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/14142506801",
+   "lat": 52.23163,
+   "lon": 20.998792,
+   "kind": "leisure/dance",
+   "name": "Abra",
+   "tags": {
+    "name": "Abra",
+    "leisure": "dance",
+    "addr:street": "Aleja Jana Pawła II",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/8761605200",
+   "lat": 52.228556,
+   "lon": 21.007305,
+   "kind": "amenity/language_school",
+   "name": "Academia Polonica",
+   "tags": {
+    "name": "Academia Polonica",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/10837675730",
+   "lat": 52.219432,
+   "lon": 21.013234,
+   "kind": "shop/electrical",
+   "name": "Accu",
+   "tags": {
+    "name": "Accu",
+    "shop": "electrical",
+    "addr:street": "Polna",
+    "addr:housenumber": "52",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/9864412344",
+   "lat": 52.224815,
+   "lon": 21.021489,
+   "kind": "shop/clothes",
+   "name": "Ace",
+   "tags": {
+    "name": "Ace",
+    "shop": "clothes",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "46A",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 12:00-17:00; Su 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/10721807263",
+   "lat": 52.222332,
+   "lon": 21.010877,
+   "kind": "shop/jewelry",
+   "name": "Aclari",
+   "tags": {
+    "name": "Aclari",
+    "shop": "jewelry",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "63",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/7731009027",
+   "lat": 52.221022,
+   "lon": 21.01458,
+   "kind": "craft/shoemaker",
+   "name": "Adam Janusz",
+   "tags": {
+    "name": "Adam Janusz",
+    "craft": "shoemaker",
+    "addr:street": "Jana i Jędrzeja Śniadeckich",
+    "addr:housenumber": "1/15",
+    "opening_hours": "Mo,We,Fr 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/9995498158",
+   "lat": 52.227064,
+   "lon": 21.01275,
+   "kind": "shop/collector",
+   "name": "Adam Jaszczak",
+   "tags": {
+    "name": "Adam Jaszczak",
+    "shop": "collector",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "87",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa 11:00-13:00"
+   }
+  },
+  {
+   "id": "node/8826255894",
+   "lat": 52.231794,
+   "lon": 21.00703,
+   "kind": "tourism/artwork",
+   "name": "Adam Mickiewicz",
+   "tags": {
+    "name": "Adam Mickiewicz",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7947787209",
+   "lat": 52.229304,
+   "lon": 21.000143,
+   "kind": "shop/hairdresser",
+   "name": "AddVoCut",
+   "tags": {
+    "name": "AddVoCut",
+    "shop": "hairdresser",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "98",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/10884281985",
+   "lat": 52.23458,
+   "lon": 20.997045,
+   "kind": "office/employment_agency",
+   "name": "Adecco",
+   "tags": {
+    "name": "Adecco",
+    "office": "employment_agency",
+    "addr:street": "Aleja Jana Pawła II",
+    "addr:housenumber": "19",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/2203276441",
+   "lat": 52.22934,
+   "lon": 21.000289,
+   "kind": "amenity/fast_food",
+   "name": "Aden",
+   "tags": {
+    "name": "Aden",
+    "amenity": "fast_food",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "98",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2390051913",
+   "lat": 52.231778,
+   "lon": 21.01107,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "104/122",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00 \"tylko niedziele handlowe\"",
+    "website": "https://www.adidas.pl"
+   }
+  },
+  {
+   "id": "node/6680614264",
+   "lat": 52.235026,
+   "lon": 21.019297,
+   "kind": "office/property_management",
+   "name": "ADM",
+   "tags": {
+    "name": "ADM",
+    "office": "property_management",
+    "addr:street": "Konstantego Ildefonsa Gałczyńskiego",
+    "addr:housenumber": "7",
+    "addr:postcode": "00-362",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 828 67 66",
+    "website": "http://www.admwarszawa.pl/"
+   }
+  },
+  {
+   "id": "node/11090307073",
+   "lat": 52.235138,
+   "lon": 21.019725,
+   "kind": "office/property_management",
+   "name": "Administracja Domów Komunalnych Nr 5",
+   "tags": {
+    "name": "Administracja Domów Komunalnych Nr 5",
+    "office": "property_management",
+    "addr:street": "Konstantego Ildefonsa Gałczyńskiego",
+    "addr:housenumber": "12",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/2025182917",
+   "lat": 52.235286,
+   "lon": 21.019995,
+   "kind": "office/property_management",
+   "name": "Administracja Domów Komunalnych Nr 5",
+   "tags": {
+    "name": "Administracja Domów Komunalnych Nr 5",
+    "office": "property_management",
+    "addr:street": "Konstantego Ildefonsa Gałczyńskiego",
+    "addr:housenumber": "12A",
+    "addr:postcode": "00-362",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+48 22 660 01 00",
+    "website": "http://www.zgn.waw.pl/"
+   }
+  },
+  {
+   "id": "node/9793167398",
+   "lat": 52.235822,
+   "lon": 21.018021,
+   "kind": "tourism/hostel",
+   "name": "Ąę",
+   "tags": {
+    "name": "Ąę",
+    "tourism": "hostel",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "53",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/11194033068",
+   "lat": 52.236426,
+   "lon": 21.021519,
+   "kind": "shop/clothes",
+   "name": "Aeter Concept",
+   "tags": {
+    "name": "Aeter Concept",
+    "shop": "clothes",
+    "addr:street": "Tamka",
+    "addr:housenumber": "45B",
+    "addr:city": "Warszawa",
+    "opening_hours": "Tu-Fr 12:00-19:00; Sa 12:00-16:00"
+   }
+  },
+  {
+   "id": "node/7782366091",
+   "lat": 52.232876,
+   "lon": 21.014761,
+   "kind": "amenity/bar",
+   "name": "Afera",
+   "tags": {
+    "name": "Afera",
+    "amenity": "bar",
+    "addr:street": "Szpitalna",
+    "addr:housenumber": "3",
+    "addr:postcode": "00-031",
+    "addr:city": "Warszawa",
+    "phone": "+48 503 755 174"
+   }
+  },
+  {
+   "id": "node/3983135026",
+   "lat": 52.230052,
+   "lon": 21.021791,
+   "kind": "shop/clothes",
+   "name": "Affair",
+   "tags": {
+    "name": "Affair",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/3542063714",
+   "lat": 52.225374,
+   "lon": 21.017388,
+   "kind": "amenity/bar",
+   "name": "Aficionado Room",
+   "tags": {
+    "name": "Aficionado Room",
+    "amenity": "bar",
+    "shop": "tobacco",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "26",
+    "opening_hours": "Mo-Su 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/5216819534",
+   "lat": 52.227941,
+   "lon": 21.005854,
+   "kind": "shop/art",
+   "name": "African Art",
+   "tags": {
+    "name": "African Art",
+    "shop": "art",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "30",
+    "addr:postcode": "00-698",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/11177403683",
+   "lat": 52.225727,
+   "lon": 21.020245,
+   "kind": "shop/clothes",
+   "name": "Agata Wojtkiewicz",
+   "tags": {
+    "name": "Agata Wojtkiewicz",
+    "shop": "clothes",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "11",
+    "addr:city": "Warszawa",
+    "opening_hours": "\"on appointment\""
+   }
+  },
+  {
+   "id": "node/8944568132",
+   "lat": 52.236781,
+   "lon": 21.008166,
+   "kind": "amenity/dentist",
+   "name": "Agathos",
+   "tags": {
+    "name": "Agathos",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "node/9841202803",
+   "lat": 52.230496,
+   "lon": 21.020858,
+   "kind": "shop/shoes",
+   "name": "Agazi",
+   "tags": {
+    "name": "Agazi",
+    "shop": "shoes",
+    "addr:street": "Mysia",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Sa 10:00-20:00, Su 12:00-18:00; PH off"
+   }
+  },
+  {
+   "id": "node/10119366713",
+   "lat": 52.240323,
+   "lon": 21.015351,
+   "kind": "office/government",
+   "name": "Agencja Uzbrojenia",
+   "tags": {
+    "name": "Agencja Uzbrojenia",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9083655349",
+   "lat": 52.231791,
+   "lon": 20.995826,
+   "kind": "shop/clothes",
+   "name": "Agor",
+   "tags": {
+    "name": "Agor",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/10830133910",
+   "lat": 52.223628,
+   "lon": 21.010254,
+   "kind": "office/company",
+   "name": "Agra-Art",
+   "tags": {
+    "name": "Agra-Art",
+    "office": "company",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "55/63",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/8893575187",
+   "lat": 52.223383,
+   "lon": 21.00807,
+   "kind": "shop/auction_house",
+   "name": "Agra-Art",
+   "tags": {
+    "name": "Agra-Art",
+    "shop": "auction_house",
+    "office": "company",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "70",
+    "addr:postcode": "00-670",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-18:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/314590527",
+   "lat": 52.236166,
+   "lon": 21.011963,
+   "kind": "amenity/restaurant",
+   "name": "Aioli",
+   "tags": {
+    "name": "Aioli",
+    "amenity": "restaurant",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "18",
+    "addr:postcode": "00-052",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th,Su 09:00-24:00; Fr-Sa 09:00-01:00",
+    "phone": "+48 518 819 302",
+    "website": "http://aioli.com.pl/"
+   }
+  },
+  {
+   "id": "node/3406838435",
+   "lat": 52.232245,
+   "lon": 21.013721,
+   "kind": "amenity/restaurant",
+   "name": "Aioli",
+   "tags": {
+    "name": "Aioli",
+    "amenity": "restaurant",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "26",
+    "addr:postcode": "00-020",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th,Su 09:00-24:00; Fr-Sa 09:00-01:00",
+    "phone": "+48 575 737 760",
+    "website": "http://aioli.com.pl/"
+   }
+  },
+  {
+   "id": "node/14094468055",
+   "lat": 52.231935,
+   "lon": 21.005713,
+   "kind": "amenity/training",
+   "name": "Akademia Fotografii",
+   "tags": {
+    "name": "Akademia Fotografii",
+    "amenity": "training",
+    "website": "https://www.akademiafotografii.pl/"
+   }
+  },
+  {
+   "id": "node/8935907053",
+   "lat": 52.238212,
+   "lon": 21.020247,
+   "kind": "amenity/dojo",
+   "name": "Akademia Gorila",
+   "tags": {
+    "name": "Akademia Gorila",
+    "amenity": "dojo",
+    "addr:street": "Mikołaja Kopernika",
+    "addr:housenumber": "36/40",
+    "addr:postcode": "00-924",
+    "addr:city": "Warszawa",
+    "phone": "+48 532 555 500",
+    "website": "https://gorila.pl/"
+   }
+  },
+  {
+   "id": "node/4439856988",
+   "lat": 52.234704,
+   "lon": 21.004138,
+   "kind": "shop/hairdresser",
+   "name": "Akademia Perfect Hair",
+   "tags": {
+    "name": "Akademia Perfect Hair",
+    "shop": "hairdresser",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "32",
+    "addr:postcode": "00-116",
+    "addr:city": "Warszawa",
+    "website": "https://aph1.pl/"
+   }
+  },
+  {
+   "id": "way/23555921",
+   "lat": 52.239496,
+   "lon": 21.015681,
+   "kind": "amenity/university",
+   "name": "Akademia Sztuk Pięknych",
+   "tags": {
+    "name": "Akademia Sztuk Pięknych",
+    "amenity": "university",
+    "addr:street": "Krakowskie Przedmieście",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-068",
+    "addr:city": "Warszawa",
+    "website": "https://www.asp.waw.pl/"
+   }
+  },
+  {
+   "id": "node/13149377799",
+   "lat": 52.231883,
+   "lon": 21.006041,
+   "kind": "amenity/university",
+   "name": "Akademia WSB w Warszawie",
+   "tags": {
+    "name": "Akademia WSB w Warszawie",
+    "amenity": "university",
+    "addr:housenumber": "1",
+    "addr:postcode": "00-901",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 656 62 56",
+    "website": "https://wsb.edu.pl/warszawa"
+   }
+  },
+  {
+   "id": "node/1855695374",
+   "lat": 52.221925,
+   "lon": 21.009578,
+   "kind": "amenity/library",
+   "name": "Akademicka",
+   "tags": {
+    "name": "Akademicka",
+    "amenity": "library",
+    "addr:street": "Stanisława Noakowskiego",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/4538290790",
+   "lat": 52.231524,
+   "lon": 21.002018,
+   "kind": "amenity/restaurant",
+   "name": "Akashia",
+   "tags": {
+    "name": "Akashia",
+    "amenity": "restaurant",
+    "addr:street": "Sienna",
+    "addr:housenumber": "39",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00"
+   }
+  },
+  {
+   "id": "node/4161764258",
+   "lat": 52.220374,
+   "lon": 21.013127,
+   "kind": "shop/medical_supply",
+   "name": "Akson",
+   "tags": {
+    "name": "Akson",
+    "shop": "medical_supply",
+    "addr:street": "Jana i Jędrzeja Śniadeckich",
+    "addr:housenumber": "21",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "way/506574888",
+   "lat": 52.235688,
+   "lon": 20.996553,
+   "kind": "amenity/bicycle_rental",
+   "name": "al. Jana Pawła II - Grzybowska",
+   "tags": {
+    "name": "al. Jana Pawła II - Grzybowska",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9586758345",
+   "lat": 52.230186,
+   "lon": 20.999489,
+   "kind": "amenity/bicycle_rental",
+   "name": "al. Jana Pawła II - Złota",
+   "tags": {
+    "name": "al. Jana Pawła II - Złota",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1372029194",
+   "lat": 52.23109,
+   "lon": 21.016895,
+   "kind": "amenity/bicycle_rental",
+   "name": "Al. Jerozolimskie - Krucza",
+   "tags": {
+    "name": "Al. Jerozolimskie - Krucza",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1372039975",
+   "lat": 52.226118,
+   "lon": 20.996196,
+   "kind": "amenity/bicycle_rental",
+   "name": "al. Jerozolimskie - Lindleya",
+   "tags": {
+    "name": "al. Jerozolimskie - Lindleya",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/1372039963",
+   "lat": 52.220658,
+   "lon": 21.004567,
+   "kind": "amenity/bicycle_rental",
+   "name": "al. Niepodległości - Nowowiejska",
+   "tags": {
+    "name": "al. Niepodległości - Nowowiejska",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/13853805064",
+   "lat": 52.225875,
+   "lon": 21.012009,
+   "kind": "healthcare/sample_collection",
+   "name": "Alab",
+   "tags": {
+    "name": "Alab",
+    "healthcare": "sample_collection",
+    "addr:street": "Hoża",
+    "addr:housenumber": "56",
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa-Su 08:00-13:00"
+   }
+  },
+  {
+   "id": "node/3742631271",
+   "lat": 52.225913,
+   "lon": 21.013569,
+   "kind": "healthcare/sample_collection",
+   "name": "Alab",
+   "tags": {
+    "name": "Alab",
+    "healthcare": "sample_collection",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "83",
+    "opening_hours": "Mo-Fr 06:00-14:30; Sa 08:00-13:00"
+   }
+  },
+  {
+   "id": "node/10846611026",
+   "lat": 52.23397,
+   "lon": 21.0159,
+   "kind": "healthcare/sample_collection",
+   "name": "ALAB",
+   "tags": {
+    "name": "ALAB",
+    "healthcare": "sample_collection",
+    "addr:street": "Wojciecha Górskiego",
+    "addr:housenumber": "6",
+    "opening_hours": "Mo,Th-Fr 07:30-14:00; Tu-We 07:30-14:00,15:00-18:15"
+   }
+  },
+  {
+   "id": "node/7708202577",
+   "lat": 52.232825,
+   "lon": 21.022423,
+   "kind": "amenity/doctors",
+   "name": "Alan Dąbrowski",
+   "tags": {
+    "name": "Alan Dąbrowski",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Smolna",
+    "addr:housenumber": "34",
+    "addr:postcode": "00-375",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/10799276673",
+   "lat": 52.239197,
+   "lon": 21.014918,
+   "kind": "amenity/restaurant",
+   "name": "Ale Sztuka",
+   "tags": {
+    "name": "Ale Sztuka",
+    "amenity": "restaurant",
+    "addr:street": "Krakowskie Przedmieście",
+    "addr:housenumber": "5",
+    "addr:city": "Warszawa",
+    "phone": "+48 797 042 424",
+    "website": "https://restauracjaalesztuka.pl/"
+   }
+  },
+  {
+   "id": "node/778266828",
+   "lat": 52.227691,
+   "lon": 21.022728,
+   "kind": "amenity/restaurant",
+   "name": "AleGloria",
+   "tags": {
+    "name": "AleGloria",
+    "amenity": "restaurant",
+    "addr:street": "Plac Trzech Krzyży",
+    "addr:housenumber": "3",
+    "addr:postcode": "00-535",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Sa 12:00-23:00; Su 12:00-21:00",
+    "phone": "+48 22 584 70 80",
+    "website": "https://alegloria.pl/"
+   }
+  },
+  {
+   "id": "node/6445370651",
+   "lat": 52.221632,
+   "lon": 21.021559,
+   "kind": "tourism/information",
+   "name": "Aleja Róż",
+   "tags": {
+    "name": "Aleja Róż",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11446035156",
+   "lat": 52.23169,
+   "lon": 21.019535,
+   "kind": "tourism/information",
+   "name": "Aleje Jerozolimskie",
+   "tags": {
+    "name": "Aleje Jerozolimskie",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/8761625207",
+   "lat": 52.228432,
+   "lon": 21.006195,
+   "kind": "tourism/information",
+   "name": "Aleje Jerozolimskie",
+   "tags": {
+    "name": "Aleje Jerozolimskie",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11446011291",
+   "lat": 52.227366,
+   "lon": 21.023462,
+   "kind": "tourism/information",
+   "name": "Aleje Ujazdowskie",
+   "tags": {
+    "name": "Aleje Ujazdowskie",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11405092965",
+   "lat": 52.23466,
+   "lon": 21.022004,
+   "kind": "tourism/information",
+   "name": "Aleksander Krywult",
+   "tags": {
+    "name": "Aleksander Krywult",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11194033059",
+   "lat": 52.236461,
+   "lon": 21.022147,
+   "kind": "shop/hairdresser",
+   "name": "Aleksandra Płużyńska",
+   "tags": {
+    "name": "Aleksandra Płużyńska",
+    "shop": "hairdresser",
+    "addr:street": "Tamka",
+    "addr:housenumber": "45",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/9980221376",
+   "lat": 52.238448,
+   "lon": 21.010935,
+   "kind": "craft/jeweller",
+   "name": "Aleksy Kacprzak",
+   "tags": {
+    "name": "Aleksy Kacprzak",
+    "craft": "jeweller",
+    "addr:street": "Kredytowa",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-Fr 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/9885172948",
+   "lat": 52.225217,
+   "lon": 21.022054,
+   "kind": "amenity/restaurant",
+   "name": "Alewino",
+   "tags": {
+    "name": "Alewino",
+    "amenity": "restaurant",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "48"
+   }
+  },
+  {
+   "id": "node/4781937699",
+   "lat": 52.23691,
+   "lon": 21.003026,
+   "kind": "amenity/bureau_de_change",
+   "name": "Alex",
+   "tags": {
+    "name": "Alex",
+    "amenity": "bureau_de_change",
+    "addr:street": "Plac Grzybowski",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/7695793727",
+   "lat": 52.235599,
+   "lon": 21.018673,
+   "kind": "amenity/clinic",
+   "name": "Alfa-Lek",
+   "tags": {
+    "name": "Alfa-Lek",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Ordynacka",
+    "addr:housenumber": "15",
+    "addr:postcode": "00-363",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00; Su off",
+    "phone": "+48 22 826 45 02;+48 22 826 23 10;+48 606 516 080",
+    "website": "https://alfa-lek.pl/"
+   }
+  },
+  {
+   "id": "node/3461444285",
+   "lat": 52.225578,
+   "lon": 21.013755,
+   "kind": "amenity/fast_food",
+   "name": "Alibaba",
+   "tags": {
+    "name": "Alibaba",
+    "amenity": "fast_food",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "83"
+   }
+  },
+  {
+   "id": "node/4046831853",
+   "lat": 52.235742,
+   "lon": 21.008744,
+   "kind": "amenity/fast_food",
+   "name": "Alibaba Kebab",
+   "tags": {
+    "name": "Alibaba Kebab",
+    "amenity": "fast_food",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "138"
+   }
+  },
+  {
+   "id": "node/11089454387",
+   "lat": 52.230502,
+   "lon": 21.017599,
+   "kind": "shop/tattoo",
+   "name": "Aliceink",
+   "tags": {
+    "name": "Aliceink",
+    "shop": "tattoo",
+    "opening_hours": "Tu-Sa 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/2546501930",
+   "lat": 52.233217,
+   "lon": 20.999877,
+   "kind": "craft/photographer",
+   "name": "Alicja Media.pl",
+   "tags": {
+    "name": "Alicja Media.pl",
+    "craft": "photographer",
+    "addr:street": "Rondo ONZ",
+    "addr:housenumber": "1",
+    "addr:postcode": "00-124",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-18:30; Sa 09:00-14:00"
+   }
+  },
+  {
+   "id": "node/13238828803",
+   "lat": 52.239153,
+   "lon": 21.011671,
+   "kind": "amenity/restaurant",
+   "name": "Alina",
+   "tags": {
+    "name": "Alina",
+    "amenity": "restaurant",
+    "addr:street": "Plac Stanisława Małachowskiego",
+    "addr:housenumber": "3",
+    "opening_hours": "Su, Tu-Th 12:00-22:00; Fr-Sa 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/10846634853",
+   "lat": 52.233396,
+   "lon": 21.014242,
+   "kind": "amenity/bank",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "bank",
+    "addr:street": "Przeskok",
+    "addr:housenumber": "2",
+    "opening_hours": "Mo-We,Fr 09:00-17:00; Th 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/13888891612",
+   "lat": 52.228714,
+   "lon": 20.999195,
+   "kind": "amenity/bank",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-We,Fr 09:00-17:00; Th 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/339072743",
+   "lat": 52.226239,
+   "lon": 21.013386,
+   "kind": "amenity/bank",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "bank",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "85",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-We,Fr 09:00-17:00; Th 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/5140300130",
+   "lat": 52.229348,
+   "lon": 21.015439,
+   "kind": "amenity/bank",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "bank",
+    "addr:street": "Nowogrodzka",
+    "addr:housenumber": "21",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-We,Fr 09:00-17:00; Th 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/6851590288",
+   "lat": 52.233045,
+   "lon": 20.999451,
+   "kind": "amenity/bank",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "bank",
+    "addr:street": "Rondo ONZ",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-We,Fr 09:00-17:00; Th 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/9806896168",
+   "lat": 52.229935,
+   "lon": 20.994764,
+   "kind": "amenity/atm",
+   "name": "Alior Bank",
+   "tags": {
+    "name": "Alior Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/8957963008",
+   "lat": 52.231315,
+   "lon": 21.01411,
+   "kind": "shop/alcohol",
+   "name": "Alkohole Non-Stop",
+   "tags": {
+    "name": "Alkohole Non-Stop",
+    "shop": "alcohol",
+    "addr:street": "Widok",
+    "addr:housenumber": "16",
+    "opening_hours": "12:00-22:00"
+   }
+  },
+  {
+   "id": "node/9368609371",
+   "lat": 52.227107,
+   "lon": 21.005758,
+   "kind": "tourism/artwork",
+   "name": "All The Things",
+   "tags": {
+    "name": "All The Things",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11281794308",
+   "lat": 52.225339,
+   "lon": 21.018385,
+   "kind": "amenity/restaurant",
+   "name": "Allora",
+   "tags": {
+    "name": "Allora",
+    "amenity": "restaurant",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "19",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo 17:00-22:00; Tu-We,Su 12:00-22:00; Th-Sa 12:00-23:00"
+   }
+  },
+  {
+   "id": "node/8333677076",
+   "lat": 52.229644,
+   "lon": 20.997268,
+   "kind": "shop/copyshop",
+   "name": "AllPrint",
+   "tags": {
+    "name": "AllPrint",
+    "shop": "copyshop",
+    "addr:street": "Złota",
+    "addr:housenumber": "69",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-14:00",
+    "contact:phone": "+48 22 624 25 94",
+    "contact:website": "http://www.allprint.com.pl/"
+   }
+  },
+  {
+   "id": "node/746513238",
+   "lat": 52.23625,
+   "lon": 21.02026,
+   "kind": "shop/travel_agency",
+   "name": "Almatur",
+   "tags": {
+    "name": "Almatur",
+    "shop": "travel_agency",
+    "office": "travel_agent",
+    "addr:street": "Mikołaja Kopernika",
+    "addr:housenumber": "23",
+    "addr:postcode": "00-359",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+48 22 826 26 39;+48 22 826 35 12",
+    "website": "https://www.almatur.pl/"
+   }
+  },
+  {
+   "id": "node/7762655651",
+   "lat": 52.238481,
+   "lon": 21.018888,
+   "kind": "shop/antiques",
+   "name": "Altamira",
+   "tags": {
+    "name": "Altamira",
+    "shop": "antiques",
+    "addr:street": "Oboźna",
+    "addr:housenumber": "11",
+    "addr:postcode": "00-332",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 12:00-18:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/10004769293",
+   "lat": 52.226669,
+   "lon": 21.011719,
+   "kind": "shop/hairdresser",
+   "name": "Altin Art",
+   "tags": {
+    "name": "Altin Art",
+    "shop": "hairdresser",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "51",
+    "opening_hours": "10:00-20:00"
+   }
+  },
+  {
+   "id": "node/9995498164",
+   "lat": 52.226905,
+   "lon": 21.01187,
+   "kind": "shop/deli",
+   "name": "Alwady",
+   "tags": {
+    "name": "Alwady",
+    "shop": "deli",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "52/54",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/7775132290",
+   "lat": 52.235114,
+   "lon": 21.011544,
+   "kind": "office/company",
+   "name": "ALX",
+   "tags": {
+    "name": "ALX",
+    "office": "company",
+    "addr:street": "Jasna",
+    "addr:housenumber": "14/16A",
+    "addr:postcode": "00-041",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 63 64 164",
+    "website": "https://www.alx.pl"
+   }
+  },
+  {
+   "id": "node/7707025091",
+   "lat": 52.235765,
+   "lon": 21.018618,
+   "kind": "shop/clothes",
+   "name": "AM:PM",
+   "tags": {
+    "name": "AM:PM",
+    "shop": "clothes",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "60",
+    "addr:postcode": "00-357",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 12:00-19:00; Sa 12:00-16:30"
+   }
+  },
+  {
+   "id": "way/1148031513",
+   "lat": 52.227549,
+   "lon": 21.002636,
+   "kind": "shop/jewelry",
+   "name": "Amadeuss",
+   "tags": {
+    "name": "Amadeuss",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00 \"w co drugą sobotę\""
+   }
+  },
+  {
+   "id": "node/11089454397",
+   "lat": 52.230428,
+   "lon": 21.017647,
+   "kind": "healthcare/alternative",
+   "name": "Amamed",
+   "tags": {
+    "name": "Amamed",
+    "healthcare": "alternative",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/378232958",
+   "lat": 52.229201,
+   "lon": 21.018601,
+   "kind": "amenity/restaurant",
+   "name": "Amanti",
+   "tags": {
+    "name": "Amanti",
+    "amenity": "restaurant",
+    "addr:street": "Żurawia",
+    "addr:housenumber": "6/12",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-22:00",
+    "phone": "+48 696 270 539",
+    "website": "https://www.amanti.com.pl/"
+   }
+  },
+  {
+   "id": "node/7706967098",
+   "lat": 52.233579,
+   "lon": 21.020706,
+   "kind": "amenity/cafe",
+   "name": "Amatorska",
+   "tags": {
+    "name": "Amatorska",
+    "amenity": "cafe",
+    "addr:street": "Foksal",
+    "addr:housenumber": "17",
+    "addr:postcode": "00-372",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 826 75 00"
+   }
+  },
+  {
+   "id": "node/11803360927",
+   "lat": 52.23271,
+   "lon": 20.999569,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Australii",
+   "tags": {
+    "name": "Ambasada Australii",
+    "office": "diplomatic",
+    "addr:street": "Rondo ONZ",
+    "addr:housenumber": "1",
+    "addr:postcode": "00-124",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 521 34 44",
+    "website": "https://poland.embassy.gov.au/"
+   }
+  },
+  {
+   "id": "node/11777561530",
+   "lat": 52.225068,
+   "lon": 21.023144,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Bułgarii",
+   "tags": {
+    "name": "Ambasada Bułgarii",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "33/35",
+    "addr:postcode": "00-540",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-12:30,13:00-16:30",
+    "phone": "+48 22 629 40 71",
+    "website": "https://www.mfa.bg/en/embassies/poland"
+   }
+  },
+  {
+   "id": "node/3838109941",
+   "lat": 52.226136,
+   "lon": 21.023228,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Czarnogóry",
+   "tags": {
+    "name": "Ambasada Czarnogóry",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "41",
+    "addr:postcode": "00-540",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+48 22 375 97 45"
+   }
+  },
+  {
+   "id": "way/30861534",
+   "lat": 52.22188,
+   "lon": 21.020732,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Czech",
+   "tags": {
+    "name": "Ambasada Czech",
+    "office": "diplomatic",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "18",
+    "addr:postcode": "00-555",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "contact:phone": "+48 22 525 18 50",
+    "website": "https://mzv.gov.cz/warsaw"
+   }
+  },
+  {
+   "id": "node/3835170197",
+   "lat": 52.238143,
+   "lon": 21.007533,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Danii",
+   "tags": {
+    "name": "Ambasada Danii",
+    "office": "diplomatic",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "142",
+    "addr:postcode": "00-061",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-15:00",
+    "phone": "+48 22 565 29 00",
+    "website": "https://polen.um.dk/pl"
+   }
+  },
+  {
+   "id": "node/9202994790",
+   "lat": 52.223074,
+   "lon": 21.0227,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Finlandii",
+   "tags": {
+    "name": "Ambasada Finlandii",
+    "office": "diplomatic",
+    "addr:street": "Fryderyka Chopina",
+    "addr:housenumber": "4/8",
+    "addr:postcode": "00-559",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:00-16:00",
+    "phone": "+48 22 598 95 00",
+    "website": "https://finlandabroad.fi/web/pol/frontpage"
+   }
+  },
+  {
+   "id": "node/11860902456",
+   "lat": 52.233584,
+   "lon": 21.001804,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Gwatemali",
+   "tags": {
+    "name": "Ambasada Gwatemali",
+    "office": "diplomatic",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "53",
+    "addr:postcode": "00-113",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+48 22 375 98 70"
+   }
+  },
+  {
+   "id": "node/3836567161",
+   "lat": 52.230233,
+   "lon": 21.020088,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Irlandii",
+   "tags": {
+    "name": "Ambasada Irlandii",
+    "office": "diplomatic",
+    "addr:street": "Mysia",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-496",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-13:00, 14:00-17:00",
+    "contact:phone": "+48 225642200",
+    "website": "https://www.dfa.ie/irish-embassy/poland/",
+    "contact:website": "http://www.irlandia.pl"
+   }
+  },
+  {
+   "id": "way/462251191",
+   "lat": 52.22435,
+   "lon": 21.025765,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kanady",
+   "tags": {
+    "name": "Ambasada Kanady",
+    "office": "diplomatic",
+    "addr:street": "Jana Matejki",
+    "addr:housenumber": "1/5",
+    "addr:postcode": "00-481",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "phone": "+48 22 584 31 00",
+    "website": "https://www.international.gc.ca/country-pays/poland-pologne/index.aspx?lang=eng"
+   }
+  },
+  {
+   "id": "node/3838913962",
+   "lat": 52.229494,
+   "lon": 21.025155,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kataru",
+   "tags": {
+    "name": "Ambasada Kataru",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+48 22 622 22 88;+48 22 622 88 88"
+   }
+  },
+  {
+   "id": "node/599353883",
+   "lat": 52.225743,
+   "lon": 21.023974,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Litwy",
+   "tags": {
+    "name": "Ambasada Litwy",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "14",
+    "addr:postcode": "00-478",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+48 22 625 34 10;+48 22 625 33 68",
+    "website": "https://pl.mfa.lt/"
+   }
+  },
+  {
+   "id": "node/3838146524",
+   "lat": 52.227478,
+   "lon": 21.022868,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Nowej Zelandii",
+   "tags": {
+    "name": "Ambasada Nowej Zelandii",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "51",
+    "addr:postcode": "00-536",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:30-16:00",
+    "contact:phone": "+48 22 5210500",
+    "contact:website": "https://www.mfat.govt.nz/en/countries-and-regions/europe/poland/new-zealand-embassy/"
+   }
+  },
+  {
+   "id": "node/3839073374",
+   "lat": 52.223249,
+   "lon": 21.01312,
+   "kind": "office/diplomatic",
+   "name": "Ambasada RPA",
+   "tags": {
+    "name": "Ambasada RPA",
+    "office": "diplomatic",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "54",
+    "addr:postcode": "00-675",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th 08:30-13:00,13:30-17:00; Fr 08:30-15:15",
+    "phone": "+48 22 622 10 31",
+    "website": "https://dirco1.azurewebsites.net/warsaw/"
+   }
+  },
+  {
+   "id": "node/9202994783",
+   "lat": 52.222948,
+   "lon": 21.02193,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Rumunii",
+   "tags": {
+    "name": "Ambasada Rumunii",
+    "office": "diplomatic",
+    "addr:street": "Fryderyka Chopina",
+    "addr:housenumber": "10",
+    "addr:postcode": "00-559",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "phone": "+48 22 621 59 83",
+    "website": "https://varsovia.mae.ro/en"
+   }
+  },
+  {
+   "id": "way/437153219",
+   "lat": 52.22408,
+   "lon": 21.023391,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Szwajcarii",
+   "tags": {
+    "name": "Ambasada Szwajcarii",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "27",
+    "opening_hours": "Mo-Fr 09:00-12:00",
+    "phone": "+48 22 628 04 81",
+    "website": "https://www.eda.admin.ch/warsaw"
+   }
+  },
+  {
+   "id": "node/11177403682",
+   "lat": 52.225746,
+   "lon": 21.020335,
+   "kind": "shop/beauty",
+   "name": "Ambasada Urody",
+   "tags": {
+    "name": "Ambasada Urody",
+    "shop": "beauty",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "9A",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "way/437153220",
+   "lat": 52.224291,
+   "lon": 21.02265,
+   "kind": "office/diplomatic",
+   "name": "Ambasada USA",
+   "tags": {
+    "name": "Ambasada USA",
+    "office": "diplomatic",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "29/31",
+    "addr:postcode": "00-540",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "+48 22 504 20 00",
+    "website": "https://pl.usembassy.gov/pl/"
+   }
+  },
+  {
+   "id": "node/9203055348",
+   "lat": 52.224428,
+   "lon": 21.022557,
+   "kind": "office/diplomatic",
+   "name": "Ambasada USA - Wydział Konsularny",
+   "tags": {
+    "name": "Ambasada USA - Wydział Konsularny",
+    "office": "diplomatic",
+    "addr:street": "Piękna",
+    "addr:housenumber": "12",
+    "addr:postcode": "00-539",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:30-17:00",
+    "phone": "+48 22 504 20 00",
+    "website": "https://pl.usembassy.gov/pl/"
+   }
+  },
+  {
+   "id": "way/29092778",
+   "lat": 52.223072,
+   "lon": 21.02371,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Węgier",
+   "tags": {
+    "name": "Ambasada Węgier",
+    "office": "diplomatic",
+    "addr:street": "Fryderyka Chopina",
+    "addr:housenumber": "2",
+    "addr:postcode": "00-559",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th 08:00-16:30; Fr 08:00-14:00",
+    "phone": "+48226284451",
+    "website": "https://varso.mfa.gov.hu/pol"
+   }
+  },
+  {
+   "id": "relation/3262190",
+   "lat": 52.237285,
+   "lon": 21.010191,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Włoch",
+   "tags": {
+    "name": "Ambasada Włoch",
+    "office": "diplomatic",
+    "addr:street": "Plac Jana Henryka Dąbrowskiego",
+    "addr:housenumber": "6",
+    "addr:postcode": "00-055",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-12:00",
+    "phone": "+48 22 826 34 71;+48 22 826 34 72",
+    "website": "https://ambvarsavia.esteri.it/"
+   }
+  },
+  {
+   "id": "node/3841172328",
+   "lat": 52.230244,
+   "lon": 21.003914,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Zjednoczonych Emiratów Arabskich",
+   "tags": {
+    "name": "Ambasada Zjednoczonych Emiratów Arabskich",
+    "office": "diplomatic",
+    "addr:street": "Złota",
+    "addr:housenumber": "59",
+    "addr:postcode": "00-120",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+48 22 222 20 20",
+    "website": "https://www.mofa.gov.ae/en/Missions/Warsaw"
+   }
+  },
+  {
+   "id": "node/11047081448",
+   "lat": 52.227499,
+   "lon": 21.016249,
+   "kind": "shop/funeral_directors",
+   "name": "Amber",
+   "tags": {
+    "name": "Amber",
+    "shop": "funeral_directors",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "27A",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/9615014215",
+   "lat": 52.228432,
+   "lon": 21.007764,
+   "kind": "shop/health_food",
+   "name": "Ambic",
+   "tags": {
+    "name": "Ambic",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "node/5791066439",
+   "lat": 52.231662,
+   "lon": 21.011961,
+   "kind": "tourism/apartment",
+   "name": "Amica Apartment",
+   "tags": {
+    "name": "Amica Apartment",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/9980221374",
+   "lat": 52.238625,
+   "lon": 21.010775,
+   "kind": "office/architect",
+   "name": "Amiri Architekci",
+   "tags": {
+    "name": "Amiri Architekci",
+    "office": "architect",
+    "addr:street": "Kredytowa",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/11033300072",
+   "lat": 52.228653,
+   "lon": 21.01597,
+   "kind": "amenity/cafe",
+   "name": "Amondo",
+   "tags": {
+    "name": "Amondo",
+    "amenity": "cafe",
+    "addr:street": "Żurawia",
+    "addr:housenumber": "18"
+   }
+  },
+  {
+   "id": "node/4462150290",
+   "lat": 52.228678,
+   "lon": 21.015847,
+   "kind": "amenity/cinema",
+   "name": "Amondo",
+   "tags": {
+    "name": "Amondo",
+    "amenity": "cinema",
+    "addr:street": "Żurawia",
+    "addr:housenumber": "20",
+    "addr:postcode": "00-515",
+    "addr:city": "Warszawa",
+    "website": "https://kinoamondo.pl/"
+   }
+  },
+  {
+   "id": "node/7761840589",
+   "lat": 52.234838,
+   "lon": 21.01598,
+   "kind": "shop/hearing_aids",
+   "name": "Amplifon",
+   "tags": {
+    "name": "Amplifon",
+    "shop": "hearing_aids",
+    "addr:street": "Warecka",
+    "addr:housenumber": "9",
+    "addr:postcode": "00-034",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/5806824055",
+   "lat": 52.221678,
+   "lon": 21.017539,
+   "kind": "amenity/restaurant",
+   "name": "Anatolia",
+   "tags": {
+    "name": "Anatolia",
+    "amenity": "restaurant",
+    "addr:street": "Plac Konstytucji",
+    "addr:housenumber": "2",
+    "addr:postcode": "00-552",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th 10:00-01:00, Fr,Sa 10:00-02:00",
+    "phone": "+48 883 444 441",
+    "website": "https://anatolia-waw.pl"
+   }
+  },
+  {
+   "id": "node/13007090375",
+   "lat": 52.227061,
+   "lon": 21.022568,
+   "kind": "shop/clothes",
+   "name": "André Grand",
+   "tags": {
+    "name": "André Grand",
+    "shop": "clothes",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "62"
+   }
+  },
+  {
+   "id": "node/10004769305",
+   "lat": 52.225968,
+   "lon": 21.012301,
+   "kind": "shop/nutrition_supplements",
+   "name": "Andromeda",
+   "tags": {
+    "name": "Andromeda",
+    "shop": "nutrition_supplements",
+    "addr:street": "Hoża",
+    "addr:housenumber": "54",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/9904754365",
+   "lat": 52.226054,
+   "lon": 21.021814,
+   "kind": "shop/hairdresser",
+   "name": "Andrzej Frania",
+   "tags": {
+    "name": "Andrzej Frania",
+    "shop": "hairdresser",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "61",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/9964301584",
+   "lat": 52.226662,
+   "lon": 21.013151,
+   "kind": "shop/travel_agency",
+   "name": "Anex",
+   "tags": {
+    "name": "Anex",
+    "shop": "travel_agency",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "85",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/10912104602",
+   "lat": 52.229082,
+   "lon": 21.017991,
+   "kind": "amenity/bar",
+   "name": "Angel's",
+   "tags": {
+    "name": "Angel's",
+    "amenity": "bar",
+    "addr:street": "Żurawia",
+    "addr:housenumber": "6/12",
+    "addr:postcode": "00-503",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/9864412334",
+   "lat": 52.224626,
+   "lon": 21.021362,
+   "kind": "shop/jewelry",
+   "name": "Ania Kruk",
+   "tags": {
+    "name": "Ania Kruk",
+    "shop": "jewelry",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "46",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00; Su 11:00-16:00 \"tylko niedziele handlowe\""
+   }
+  },
+  {
+   "id": "node/13007111352",
+   "lat": 52.225229,
+   "lon": 21.021763,
+   "kind": "shop/clothes",
+   "name": "Ania Krzyżanowska",
+   "tags": {
+    "name": "Ania Krzyżanowska",
+    "shop": "clothes",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "48"
+   }
+  },
+  {
+   "id": "node/8691354014",
+   "lat": 52.231746,
+   "lon": 20.994957,
+   "kind": "shop/hardware",
+   "name": "Ankor",
+   "tags": {
+    "name": "Ankor",
+    "shop": "hardware",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/4195378192",
+   "lat": 52.232824,
+   "lon": 20.994976,
+   "kind": "shop/beauty",
+   "name": "Anna",
+   "tags": {
+    "name": "Anna",
+    "shop": "beauty",
+    "addr:street": "Prosta",
+    "addr:housenumber": "2/14",
+    "addr:postcode": "00-850",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-20:00;Sa \"on appointment\""
+   }
+  },
+  {
+   "id": "node/8936301211",
+   "lat": 52.235182,
+   "lon": 21.009813,
+   "kind": "shop/clothes",
+   "name": "Anna",
+   "tags": {
+    "name": "Anna",
+    "shop": "clothes",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "35",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/6035202784",
+   "lat": 52.23086,
+   "lon": 20.998307,
+   "kind": "office/lawyer",
+   "name": "Anna Bergiel",
+   "tags": {
+    "name": "Anna Bergiel",
+    "office": "lawyer",
+    "addr:street": "Sienna",
+    "addr:housenumber": "57A",
+    "addr:postcode": "00-820",
+    "addr:city": "Warszawa",
+    "contact:phone": "+48 502 157 832",
+    "contact:website": "http://kancelaria-bergiel.pl/"
+   }
+  },
+  {
+   "id": "node/9995498173",
+   "lat": 52.226869,
+   "lon": 21.011153,
+   "kind": "shop/hairdresser",
+   "name": "Anna Kubiak",
+   "tags": {
+    "name": "Anna Kubiak",
+    "shop": "hairdresser",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "54A",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/10004769297",
+   "lat": 52.226449,
+   "lon": 21.011375,
+   "kind": "craft/bronzesmith",
+   "name": "Anna Łopieńska-Lipczyk",
+   "tags": {
+    "name": "Anna Łopieńska-Lipczyk",
+    "craft": "bronzesmith",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/9864412332",
+   "lat": 52.224339,
+   "lon": 21.021179,
+   "kind": "shop/cosmetics",
+   "name": "Annabelle Minerals",
+   "tags": {
+    "name": "Annabelle Minerals",
+    "shop": "cosmetics",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "42/44",
+    "opening_hours": "11:00-19:00"
+   }
+  },
+  {
+   "id": "node/10802082219",
+   "lat": 52.225286,
+   "lon": 21.007008,
+   "kind": "shop/collector",
+   "name": "Annum",
+   "tags": {
+    "name": "Annum",
+    "shop": "collector",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "25",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/10075368428",
+   "lat": 52.224681,
+   "lon": 21.011928,
+   "kind": "shop/art",
+   "name": "Antique",
+   "tags": {
+    "name": "Antique",
+    "shop": "art",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "11",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 14:00-20:00"
+   }
+  },
+  {
+   "id": "node/11405148501",
+   "lat": 52.226893,
+   "lon": 21.015743,
+   "kind": "tourism/information",
+   "name": "Antoni Grabowski",
+   "tags": {
+    "name": "Antoni Grabowski",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/10878185206",
+   "lat": 52.236419,
+   "lon": 21.021411,
+   "kind": "shop/books",
+   "name": "Antykwariat na Tamce",
+   "tags": {
+    "name": "Antykwariat na Tamce",
+    "shop": "books",
+    "addr:street": "Tamka",
+    "addr:housenumber": "45B",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 13:00-19:00; Sa 11:00-14:00"
+   }
+  },
+  {
+   "id": "node/11253140782",
+   "lat": 52.228603,
+   "lon": 21.007482,
+   "kind": "shop/books",
+   "name": "Antykwariat Warszawski",
+   "tags": {
+    "name": "Antykwariat Warszawski",
+    "shop": "books",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "55",
+    "opening_hours": "Mo-Fr 11:00-14:00,14:30-18:00"
+   }
+  },
+  {
+   "id": "node/11055281439",
+   "lat": 52.226398,
+   "lon": 21.015432,
+   "kind": "shop/books",
+   "name": "Antykwarnia",
+   "tags": {
+    "name": "Antykwarnia",
+    "shop": "books",
+    "addr:street": "Hoża",
+    "addr:housenumber": "27A",
+    "opening_hours": "\"on appointment\""
+   }
+  },
+  {
+   "id": "node/715911378",
+   "lat": 52.230162,
+   "lon": 21.014417,
+   "kind": "shop/jewelry",
+   "name": "Apart",
+   "tags": {
+    "name": "Apart",
+    "shop": "jewelry",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "33",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/13383823677",
+   "lat": 52.234257,
+   "lon": 21.015953,
+   "kind": "office/architect",
+   "name": "APMD",
+   "tags": {
+    "name": "APMD",
+    "office": "architect",
+    "addr:street": "Wojciecha Górskiego",
+    "addr:housenumber": "6"
+   }
+  },
+  {
+   "id": "node/4395500047",
+   "lat": 52.234589,
+   "lon": 21.004118,
+   "kind": "shop/repair",
+   "name": "Apple Fresh",
+   "tags": {
+    "name": "Apple Fresh",
+    "shop": "repair",
+    "craft": "electronics_repair",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "32",
+    "addr:postcode": "00-116",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/8977727441",
+   "lat": 52.232141,
+   "lon": 21.014791,
+   "kind": "tourism/guest_house",
+   "name": "Apple Inn",
+   "tags": {
+    "name": "Apple Inn",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/11177403678",
+   "lat": 52.226122,
+   "lon": 21.021166,
+   "kind": "shop/mobile_phone_accessories",
+   "name": "Apptrade",
+   "tags": {
+    "name": "Apptrade",
+    "shop": "mobile_phone_accessories",
+    "craft": "electronics_repair",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "8",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/3033983705",
+   "lat": 52.230548,
+   "lon": 21.016216,
+   "kind": "amenity/pharmacy",
+   "name": "Aptekarz Warszawski",
+   "tags": {
+    "name": "Aptekarz Warszawski",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "21",
+    "addr:postcode": "00-508",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/346403160",
+   "lat": 52.234626,
+   "lon": 21.004185,
+   "kind": "amenity/pharmacy",
+   "name": "Aptekarz Warszawski",
+   "tags": {
+    "name": "Aptekarz Warszawski",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "32",
+    "addr:postcode": "00-116",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/408995137",
+   "lat": 52.219791,
+   "lon": 21.014953,
+   "kind": "amenity/pharmacy",
+   "name": "Aptekarz Warszawski",
+   "tags": {
+    "name": "Aptekarz Warszawski",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Nowowiejska",
+    "addr:housenumber": "5",
+    "addr:postcode": "00-643",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-15:00",
+    "phone": "+48 22 825 22 42",
+    "website": "https://www.aptekarzwarszawski.pl/"
+   }
+  },
+  {
+   "id": "node/7143313488",
+   "lat": 52.230273,
+   "lon": 21.018616,
+   "kind": "shop/interior_decoration",
+   "name": "Archidzieło",
+   "tags": {
+    "name": "Archidzieło",
+    "shop": "interior_decoration",
+    "addr:street": "Bracka",
+    "addr:housenumber": "11/13",
+    "addr:postcode": "00-501",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4936905279",
+   "lat": 52.230798,
+   "lon": 21.01498,
+   "kind": "shop/jewelry",
+   "name": "Aren",
+   "tags": {
+    "name": "Aren",
+    "shop": "jewelry",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "42",
+    "addr:postcode": "00-024",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00",
+    "contact:phone": "+48 22 827 35 33"
+   }
+  },
+  {
+   "id": "node/4934955870",
+   "lat": 52.231632,
+   "lon": 20.994602,
+   "kind": "amenity/pub",
+   "name": "Arena",
+   "tags": {
+    "name": "Arena",
+    "amenity": "pub",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/8939431221",
+   "lat": 52.230589,
+   "lon": 21.014003,
+   "kind": "shop/jewelry",
+   "name": "Arenart",
+   "tags": {
+    "name": "Arenart",
+    "shop": "jewelry",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "42",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-19:00 \"tylko niedziele handlowe\""
+   }
+  },
+  {
+   "id": "node/10830145332",
+   "lat": 52.223132,
+   "lon": 21.01238,
+   "kind": "amenity/restaurant",
+   "name": "Arigator",
+   "tags": {
+    "name": "Arigator",
+    "amenity": "restaurant",
+    "addr:street": "Piękna",
+    "addr:housenumber": "54",
+    "opening_hours": "12:00-20:00"
+   }
+  },
+  {
+   "id": "node/5999971487",
+   "lat": 52.22311,
+   "lon": 21.012066,
+   "kind": "amenity/restaurant",
+   "name": "Arigator",
+   "tags": {
+    "name": "Arigator",
+    "amenity": "restaurant",
+    "addr:street": "Piękna",
+    "addr:housenumber": "56",
+    "opening_hours": "12:00-22:00"
+   }
+  },
+  {
+   "id": "node/4718399095",
+   "lat": 52.223121,
+   "lon": 21.012211,
+   "kind": "amenity/restaurant",
+   "name": "Arigatorii",
+   "tags": {
+    "name": "Arigatorii",
+    "amenity": "restaurant",
+    "addr:street": "Piękna",
+    "addr:housenumber": "54",
+    "opening_hours": "12:00-22:00"
+   }
+  },
+  {
+   "id": "node/4878937179",
+   "lat": 52.228577,
+   "lon": 21.010808,
+   "kind": "amenity/restaurant",
+   "name": "Arirang",
+   "tags": {
+    "name": "Arirang",
+    "amenity": "restaurant",
+    "addr:street": "Nowogrodzka",
+    "addr:housenumber": "38",
+    "opening_hours": "Tu off",
+    "contact:phone": "+48 22 881 78 51"
+   }
+  },
+  {
+   "id": "node/10827707127",
+   "lat": 52.224698,
+   "lon": 21.010273,
+   "kind": "amenity/fast_food",
+   "name": "Arizona Burger",
+   "tags": {
+    "name": "Arizona Burger",
+    "amenity": "fast_food",
+    "addr:street": "Hoża",
+    "addr:housenumber": "51"
+   }
+  },
+  {
+   "id": "node/10077990175",
+   "lat": 52.237006,
+   "lon": 21.005914,
+   "kind": "shop/antiques",
+   "name": "Arlo",
+   "tags": {
+    "name": "Arlo",
+    "shop": "antiques",
+    "addr:street": "Zielna",
+    "addr:housenumber": "45",
+    "opening_hours": "Mo-Fr 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/9671665733",
+   "lat": 52.227354,
+   "lon": 21.015426,
+   "kind": "amenity/cafe",
+   "name": "Armand",
+   "tags": {
+    "name": "Armand",
+    "amenity": "cafe",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "29/33"
+   }
+  },
+  {
+   "id": "node/11405173688",
+   "lat": 52.222846,
+   "lon": 21.021328,
+   "kind": "tourism/information",
+   "name": "Armand Călinescu",
+   "tags": {
+    "name": "Armand Călinescu",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/3980723894",
+   "lat": 52.230914,
+   "lon": 21.018588,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11385323616",
+   "lat": 52.238604,
+   "lon": 21.019491,
+   "kind": "tourism/information",
+   "name": "Arnold Szyfman",
+   "tags": {
+    "name": "Arnold Szyfman",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/7132965987",
+   "lat": 52.22267,
+   "lon": 21.014268,
+   "kind": "shop/bakery",
+   "name": "Aromat",
+   "tags": {
+    "name": "Aromat",
+    "shop": "bakery",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "53",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/7134202387",
+   "lat": 52.231899,
+   "lon": 21.001998,
+   "kind": "shop/bakery",
+   "name": "Aromat",
+   "tags": {
+    "name": "Aromat",
+    "shop": "bakery",
+    "addr:street": "Sienna",
+    "addr:housenumber": "39",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/7134282485",
+   "lat": 52.226462,
+   "lon": 21.01471,
+   "kind": "amenity/cafe",
+   "name": "Aromat",
+   "tags": {
+    "name": "Aromat",
+    "amenity": "cafe",
+    "shop": "bakery",
+    "addr:street": "Hoża",
+    "addr:housenumber": "42",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-18:00; Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/9980221378",
+   "lat": 52.23685,
+   "lon": 21.013043,
+   "kind": "shop/craft",
+   "name": "Art Barbara",
+   "tags": {
+    "name": "Art Barbara",
+    "shop": "craft",
+    "addr:street": "Mazowiecka",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo-Fr 09:30-17:30; Sa 10:00-15:00",
+    "contact:phone": "+48 228267430"
+   }
+  },
+  {
+   "id": "node/8262552919",
+   "lat": 52.230728,
+   "lon": 21.018324,
+   "kind": "amenity/dentist",
+   "name": "Art Dental",
+   "tags": {
+    "name": "Art Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Bracka",
+    "addr:housenumber": "11/13",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-15:00",
+    "phone": "+48 22 626 84 40"
+   }
+  },
+  {
+   "id": "node/9904834307",
+   "lat": 52.222682,
+   "lon": 21.01968,
+   "kind": "shop/household_linen",
+   "name": "Art Manus",
+   "tags": {
+    "name": "Art Manus",
+    "shop": "household_linen",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "41",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/12488710903",
+   "lat": 52.235116,
+   "lon": 21.018926,
+   "kind": "shop/art",
+   "name": "Art of Eye",
+   "tags": {
+    "name": "Art of Eye",
+    "shop": "art",
+    "craft": "photographer",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "52"
+   }
+  },
+  {
+   "id": "node/8147559533",
+   "lat": 52.226854,
+   "lon": 20.995905,
+   "kind": "amenity/dentist",
+   "name": "Art Oral",
+   "tags": {
+    "name": "Art Oral",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "56C",
+    "opening_hours": "Mo-Fr 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/12422551583",
+   "lat": 52.23763,
+   "lon": 21.001127,
+   "kind": "shop/beauty",
+   "name": "Art Space",
+   "tags": {
+    "name": "Art Space",
+    "shop": "beauty",
+    "addr:street": "Grzybowska",
+    "addr:housenumber": "4",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/4834770520",
+   "lat": 52.227716,
+   "lon": 21.006799,
+   "kind": "amenity/restaurant",
+   "name": "Art Sushi",
+   "tags": {
+    "name": "Art Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Nowogrodzka",
+    "addr:housenumber": "56",
+    "addr:postcode": "00-695",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Sa 12:00-23:00; Su 13:00-22:00",
+    "phone": "+48 512 724 818",
+    "website": "https://artsushi.pl/"
+   }
+  },
+  {
+   "id": "node/4161753959",
+   "lat": 52.220847,
+   "lon": 21.01354,
+   "kind": "shop/paint",
+   "name": "Art. budowlane, malarskie, hydrauliczne, elektryczne",
+   "tags": {
+    "name": "Art. budowlane, malarskie, hydrauliczne, elektryczne",
+    "shop": "paint",
+    "addr:street": "Jana i Jędrzeja Śniadeckich",
+    "addr:housenumber": "12/16",
+    "addr:postcode": "00-656",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/10830133919",
+   "lat": 52.223572,
+   "lon": 21.009999,
+   "kind": "shop/art",
+   "name": "Artessia",
+   "tags": {
+    "name": "Artessia",
+    "shop": "art",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "55/63",
+    "opening_hours": "Mo-Fr 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/10827749220",
+   "lat": 52.224082,
+   "lon": 21.008652,
+   "kind": "leisure/dance",
+   "name": "Arthur Murray Dance Center",
+   "tags": {
+    "name": "Arthur Murray Dance Center",
+    "leisure": "dance",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "10",
+    "opening_hours": "Tu-Th 14:00-22:00; Fr 13:00-21:00; Sa 12:00-20:00"
+   }
+  },
+  {
+   "id": "node/10827506988",
+   "lat": 52.225738,
+   "lon": 21.007481,
+   "kind": "shop/hairdresser",
+   "name": "Artisan Dima",
+   "tags": {
+    "name": "Artisan Dima",
+    "shop": "hairdresser",
+    "addr:street": "Wspólna",
+    "addr:housenumber": "71",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/8344208907",
+   "lat": 52.229609,
+   "lon": 20.997108,
+   "kind": "shop/perfumery",
+   "name": "Artparfume",
+   "tags": {
+    "name": "Artparfume",
+    "shop": "perfumery",
+    "addr:street": "Złota",
+    "addr:housenumber": "71"
+   }
+  },
+  {
+   "id": "node/14125639724",
+   "lat": 52.231011,
+   "lon": 20.997882,
+   "kind": "amenity/driving_school",
+   "name": "Arwis",
+   "tags": {
+    "name": "Arwis",
+    "amenity": "driving_school",
+    "opening_hours": "Mo-Fr 14:00-18:00"
+   }
+  },
+  {
+   "id": "node/1175768533",
+   "lat": 52.238006,
+   "lon": 21.010532,
+   "kind": "amenity/restaurant",
+   "name": "Asado",
+   "tags": {
+    "name": "Asado",
+    "amenity": "restaurant",
+    "addr:street": "Kredytowa",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-062",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/4012826954",
+   "lat": 52.22154,
+   "lon": 21.015323,
+   "kind": "amenity/fast_food",
+   "name": "Asahi Onigiri",
+   "tags": {
+    "name": "Asahi Onigiri",
+    "amenity": "fast_food",
+    "addr:street": "Plac Konstytucji",
+    "addr:housenumber": "3",
+    "addr:postcode": "00-647",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 10:30-21:00; Su 11:00-20:30"
+   }
+  },
+  {
+   "id": "node/9841202800",
+   "lat": 52.230496,
+   "lon": 21.020551,
+   "kind": "shop/music",
+   "name": "Asfalt Shop",
+   "tags": {
+    "name": "Asfalt Shop",
+    "shop": "music",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 12:00-18:00; PH off",
+    "website": "https://asfaltshop.pl/"
+   }
+  },
+  {
+   "id": "node/11055300991",
+   "lat": 52.224799,
+   "lon": 21.015837,
+   "kind": "amenity/fast_food",
+   "name": "Asia Anh",
+   "tags": {
+    "name": "Asia Anh",
+    "amenity": "fast_food",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "31",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/10075368420",
+   "lat": 52.223385,
+   "lon": 21.012575,
+   "kind": "shop/grocery",
+   "name": "Asian House",
+   "tags": {
+    "name": "Asian House",
+    "shop": "grocery",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/9171367433",
+   "lat": 52.228564,
+   "lon": 20.999563,
+   "kind": "amenity/restaurant",
+   "name": "Ask For Alonzo",
+   "tags": {
+    "name": "Ask For Alonzo",
+    "amenity": "restaurant",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "71",
+    "opening_hours": "Mo-Fr 11:30-22:00; Sa-Su,PH 11:00-22:00"
+   }
+  },
+  {
+   "id": "node/9045174933",
+   "lat": 52.239781,
+   "lon": 21.016594,
+   "kind": "shop/art",
+   "name": "ASP Showroom",
+   "tags": {
+    "name": "ASP Showroom",
+    "shop": "art",
+    "addr:street": "Krakowskie Przedmieście",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/4909795448",
+   "lat": 52.225914,
+   "lon": 21.023857,
+   "kind": "tourism/gallery",
+   "name": "Aspekty",
+   "tags": {
+    "name": "Aspekty",
+    "tourism": "gallery",
+    "addr:street": "Aleje Ujazdowskie",
+    "addr:housenumber": "18",
+    "addr:postcode": "00-478",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/9904754352",
+   "lat": 52.224734,
+   "lon": 21.021035,
+   "kind": "shop/convenience",
+   "name": "Aspen spa",
+   "tags": {
+    "name": "Aspen spa",
+    "shop": "convenience",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "51/53",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/7756230251",
+   "lat": 52.228265,
+   "lon": 21.007862,
+   "kind": "office/company",
+   "name": "Asper Brothers",
+   "tags": {
+    "name": "Asper Brothers",
+    "office": "company",
+    "addr:street": "Jana Pankiewicza",
+    "addr:housenumber": "1/6",
+    "addr:postcode": "00-696",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "website": "https://asperbrothers.com/"
+   }
+  },
+  {
+   "id": "node/11253140789",
+   "lat": 52.228487,
+   "lon": 21.006637,
+   "kind": "amenity/doctors",
+   "name": "aSpot Clinics",
+   "tags": {
+    "name": "aSpot Clinics",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "59"
+   }
+  },
+  {
+   "id": "node/9032878123",
+   "lat": 52.228458,
+   "lon": 21.006495,
+   "kind": "amenity/doctors",
+   "name": "aSpot Clinics",
+   "tags": {
+    "name": "aSpot Clinics",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "59"
+   }
+  },
+  {
+   "id": "node/11037332405",
+   "lat": 52.23316,
+   "lon": 21.019746,
+   "kind": "amenity/fast_food",
+   "name": "Astana Kebab",
+   "tags": {
+    "name": "Astana Kebab",
+    "amenity": "fast_food",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "28",
+    "addr:postcode": "00-373",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Su 10:00-03:00",
+    "phone": "+48 665 602 004"
+   }
+  },
+  {
+   "id": "node/11486617587",
+   "lat": 52.233969,
+   "lon": 21.020389,
+   "kind": "leisure/fitness_centre",
+   "name": "Astanga",
+   "tags": {
+    "name": "Astanga",
+    "leisure": "fitness_centre",
+    "addr:street": "Konstantego Ildefonsa Gałczyńskiego",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-362",
+    "addr:city": "Warszawa",
+    "phone": "+48 509 441 628",
+    "website": "https://www.astanga.pl/"
+   }
+  },
+  {
+   "id": "node/314590529",
+   "lat": 52.235865,
+   "lon": 21.010431,
+   "kind": "amenity/dentist",
+   "name": "Astra Dent",
+   "tags": {
+    "name": "Astra Dent",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa-Su 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/3344103131",
+   "lat": 52.240591,
+   "lon": 21.009317,
+   "kind": "tourism/artwork",
+   "name": "Astronomia",
+   "tags": {
+    "name": "Astronomia",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9864216520",
+   "lat": 52.230607,
+   "lon": 21.017401,
+   "kind": "shop/computer",
+   "name": "AT Outlet",
+   "tags": {
+    "name": "AT Outlet",
+    "shop": "computer",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "11/19",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/10868058520",
+   "lat": 52.230965,
+   "lon": 20.994573,
+   "kind": "amenity/doctors",
+   "name": "ATAmed",
+   "tags": {
+    "name": "ATAmed",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Sienna",
+    "addr:housenumber": "72A",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/13618453701",
+   "lat": 52.220533,
+   "lon": 21.011612,
+   "kind": "shop/travel_agency",
+   "name": "Atas",
+   "tags": {
+    "name": "Atas",
+    "shop": "travel_agency",
+    "addr:street": "Stanisława Noakowskiego",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/9051468466",
+   "lat": 52.228339,
+   "lon": 21.009678,
+   "kind": "shop/beauty",
+   "name": "Atelier",
+   "tags": {
+    "name": "Atelier",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/11787517207",
+   "lat": 52.235773,
+   "lon": 20.999131,
+   "kind": "shop/beauty",
+   "name": "Atelier Beaute",
+   "tags": {
+    "name": "Atelier Beaute",
+    "shop": "beauty",
+    "addr:street": "Grzybowska",
+    "addr:housenumber": "9",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/9904754364",
+   "lat": 52.224874,
+   "lon": 21.021127,
+   "kind": "shop/clothes",
+   "name": "Atelier Mokotowska",
+   "tags": {
+    "name": "Atelier Mokotowska",
+    "shop": "clothes",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "51/53",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/248197976",
+   "lat": 52.231583,
+   "lon": 21.012532,
+   "kind": "amenity/cinema",
+   "name": "Atlantic",
+   "tags": {
+    "name": "Atlantic",
+    "amenity": "cinema",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "33",
+    "addr:postcode": "00-021",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 828 93 03",
+    "website": "https://www.novekino.pl/kina/atlantic/"
+   }
+  },
+  {
+   "id": "node/2611814018",
+   "lat": 52.23894,
+   "lon": 21.017687,
+   "kind": "shop/books",
+   "name": "Atticus",
+   "tags": {
+    "name": "Atticus",
+    "shop": "books",
+    "addr:street": "Krakowskie Przedmieście",
+    "addr:housenumber": "12",
+    "addr:postcode": "00-325",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 12:00-19:00",
+    "phone": "+48 22 826 73 23",
+    "website": "https://www.atticus.pl/"
+   }
+  },
+  {
+   "id": "way/983625557",
+   "lat": 52.232059,
+   "lon": 21.001044,
+   "kind": "amenity/clinic",
+   "name": "Attis",
+   "tags": {
+    "name": "Attis",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Śliska",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "website": "https://attis.com.pl/"
+   }
+  },
+  {
+   "id": "node/10029849930",
+   "lat": 52.223026,
+   "lon": 21.014516,
+   "kind": "shop/convenience",
+   "name": "Auchan",
+   "tags": {
+    "name": "Auchan",
+    "shop": "convenience",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "34/50",
+    "opening_hours": "Mo-Sa 06:00-22:00; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/7775717037",
+   "lat": 52.229091,
+   "lon": 21.023116,
+   "kind": "shop/car",
+   "name": "Audi City Warszawa",
+   "tags": {
+    "name": "Audi City Warszawa",
+    "shop": "car",
+    "addr:street": "Plac Trzech Krzyży",
+    "addr:housenumber": "10/14",
+    "addr:postcode": "00-499",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-16:00",
+    "phone": "+48 22 223 15 90",
+    "website": "https://audicitywarszawa.pl/"
+   }
+  },
+  {
+   "id": "node/8301209231",
+   "lat": 52.230359,
+   "lon": 21.015328,
+   "kind": "shop/hearing_aids",
+   "name": "Audika",
+   "tags": {
+    "name": "Audika",
+    "shop": "hearing_aids",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/9964421580",
+   "lat": 52.219827,
+   "lon": 21.013498,
+   "kind": "shop/hearing_aids",
+   "name": "Audika",
+   "tags": {
+    "name": "Audika",
+    "shop": "hearing_aids",
+    "addr:street": "Nowowiejska",
+    "addr:housenumber": "7",
+    "opening_hours": "Mo,We-Th 08:00-16:00; Tu 08:00-18:00; Fr 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/10004769298",
+   "lat": 52.226333,
+   "lon": 21.011433,
+   "kind": "shop/hifi",
+   "name": "Audio Forum",
+   "tags": {
+    "name": "Audio Forum",
+    "shop": "hifi",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/5347515254",
+   "lat": 52.230156,
+   "lon": 21.017003,
+   "kind": "shop/hearing_aids",
+   "name": "Audiofon",
+   "tags": {
+    "name": "Audiofon",
+    "shop": "hearing_aids",
+    "addr:street": "Krucza",
+    "addr:housenumber": "46",
+    "addr:postcode": "00-509",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/9806896164",
+   "lat": 52.229887,
+   "lon": 20.997144,
+   "kind": "shop/hifi",
+   "name": "audiomagic.pl",
+   "tags": {
+    "name": "audiomagic.pl",
+    "shop": "hifi",
+    "addr:street": "Złota",
+    "addr:housenumber": "70",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/11055281467",
+   "lat": 52.226518,
+   "lon": 21.015959,
+   "kind": "amenity/bar",
+   "name": "Aura",
+   "tags": {
+    "name": "Aura",
+    "amenity": "bar",
+    "addr:street": "Hoża",
+    "addr:housenumber": "27"
+   }
+  },
+  {
+   "id": "node/11958852135",
+   "lat": 52.225746,
+   "lon": 21.012451,
+   "kind": "shop/beauty",
+   "name": "Aura",
+   "tags": {
+    "name": "Aura",
+    "shop": "beauty",
+    "addr:street": "Hoża",
+    "addr:housenumber": "39",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/11994902710",
+   "lat": 52.223494,
+   "lon": 21.008651,
+   "kind": "shop/florist",
+   "name": "Aura",
+   "tags": {
+    "name": "Aura",
+    "shop": "florist",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "66/68"
+   }
+  },
+  {
+   "id": "node/8951859647",
+   "lat": 52.23216,
+   "lon": 21.011487,
+   "kind": "amenity/cafe",
+   "name": "Aura Milk Tea",
+   "tags": {
+    "name": "Aura Milk Tea",
+    "amenity": "cafe",
+    "addr:street": "Złota",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/4781937701",
+   "lat": 52.237001,
+   "lon": 21.00305,
+   "kind": "shop/optician",
+   "name": "Aurum",
+   "tags": {
+    "name": "Aurum",
+    "shop": "optician",
+    "addr:street": "Plac Grzybowski",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4909777773",
+   "lat": 52.229652,
+   "lon": 21.020458,
+   "kind": "shop/optician",
+   "name": "Aurum",
+   "tags": {
+    "name": "Aurum",
+    "shop": "optician",
+    "addr:street": "Bracka",
+    "addr:housenumber": "1",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00",
+    "website": "https://aurum-optics.pl/salon-plac-trzech-krzyzy-warszawa"
+   }
+  },
+  {
+   "id": "node/6861445539",
+   "lat": 52.236363,
+   "lon": 21.005044,
+   "kind": "amenity/arts_centre",
+   "name": "Austriackie Forum Kultury",
+   "tags": {
+    "name": "Austriackie Forum Kultury",
+    "amenity": "arts_centre",
+    "addr:street": "Próżna",
+    "addr:housenumber": "7",
+    "addr:postcode": "00-107",
+    "website": "https://austria.org.pl/"
+   }
+  },
+  {
+   "id": "node/13015861218",
+   "lat": 52.226292,
+   "lon": 20.996331,
+   "kind": "shop/car",
+   "name": "AutoBidMaster",
+   "tags": {
+    "name": "AutoBidMaster",
+    "shop": "car",
+    "addr:street": "Williama Heerleina Lindleya",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Fr 10:00-19:00"
+   }
+  },
+  {
+   "id": "way/28092636",
+   "lat": 52.237915,
+   "lon": 21.017007,
+   "kind": "leisure/park",
+   "name": "Autonomia",
+   "tags": {
+    "name": "Autonomia",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/7017995054",
+   "lat": 52.236965,
+   "lon": 21.014735,
+   "kind": "amenity/restaurant",
+   "name": "Avangarda",
+   "tags": {
+    "name": "Avangarda",
+    "amenity": "restaurant",
+    "addr:street": "Tadeusza Czackiego",
+    "addr:housenumber": "3/5",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+48 22 336 12 13; +48 660 774 266",
+    "website": "https://restauracja-avangarda-warszawa.pl/"
+   }
+  },
+  {
+   "id": "node/10075368423",
+   "lat": 52.224914,
+   "lon": 21.011711,
+   "kind": "shop/tattoo",
+   "name": "Azazel",
+   "tags": {
+    "name": "Azazel",
+    "shop": "tattoo",
+    "addr:street": "Poznańska",
+    "addr:housenumber": "13",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/9904834297",
+   "lat": 52.221239,
+   "lon": 21.018691,
+   "kind": "shop/grocery",
+   "name": "Azjatka",
+   "tags": {
+    "name": "Azjatka",
+    "shop": "grocery",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "27",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Sa 10:00-20:30; Su 11:00-20:30"
+   }
+  },
+  {
+   "id": "node/10721759614",
+   "lat": 52.222189,
+   "lon": 21.010794,
+   "kind": "shop/travel_agency",
+   "name": "Azul Holiday",
+   "tags": {
+    "name": "Azul Holiday",
+    "shop": "travel_agency",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "63"
+   }
+  },
+  {
+   "id": "node/549651031",
+   "lat": 52.229407,
+   "lon": 21.014701,
+   "kind": "amenity/bar",
+   "name": "Azyl",
+   "tags": {
+    "name": "Azyl",
+    "amenity": "bar",
+    "addr:street": "Nowogrodzka",
+    "addr:housenumber": "20",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Th,Su 16:00-24:00; Fr-Sa 16:00-02:00"
+   }
+  },
+  {
+   "id": "node/5058363823",
+   "lat": 52.23267,
+   "lon": 21.016673,
+   "kind": "amenity/fast_food",
+   "name": "Azza Pizza",
+   "tags": {
+    "name": "Azza Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Chmielna",
+    "addr:housenumber": "13",
+    "addr:postcode": "00-021",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/10853097188",
+   "lat": 52.224266,
+   "lon": 21.019903,
+   "kind": "shop/furniture",
+   "name": "B&B Italia",
+   "tags": {
+    "name": "B&B Italia",
+    "shop": "furniture",
+    "addr:street": "Mokotowska",
+    "addr:housenumber": "49",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-15:00"
+   }
+  },
+  {
+   "id": "node/7707985592",
+   "lat": 52.233119,
+   "lon": 21.020305,
+   "kind": "amenity/bar",
+   "name": "Babajaga",
+   "tags": {
+    "name": "Babajaga",
+    "amenity": "bar",
+    "addr:street": "Nowy Świat",
+    "addr:housenumber": "22/28",
+    "addr:postcode": "00-373",
+    "addr:city": "Warszawa",
+    "website": "https://pawilonynowyswiat.pl/pawilon/babajaga"
+   }
+  },
+  {
+   "id": "node/10029627824",
+   "lat": 52.221948,
+   "lon": 21.014685,
+   "kind": "shop/beauty",
+   "name": "Babski Concept",
+   "tags": {
+    "name": "Babski Concept",
+    "shop": "beauty",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "47",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/10753856739",
+   "lat": 52.232333,
+   "lon": 21.001954,
+   "kind": "amenity/pub",
+   "name": "Back2Rock",
+   "tags": {
+    "name": "Back2Rock",
+    "amenity": "pub",
+    "addr:street": "Śliska",
+    "addr:housenumber": "3",
+    "addr:city": "Warszawa",
+    "opening_hours": "Th-Sa 17:00-02:00; Mo-We 17:00-01:00",
+    "phone": "+48574168597"
+   }
+  },
+  {
+   "id": "node/9028264713",
+   "lat": 52.221922,
+   "lon": 21.014254,
+   "kind": "amenity/bar",
+   "name": "BackRoom Bar",
+   "tags": {
+    "name": "BackRoom Bar",
+    "amenity": "bar",
+    "addr:street": "Koszykowa",
+    "addr:housenumber": "49A",
+    "opening_hours": "Mo-Th 19:00-00:00; Fr, Sa 19:00-02:00",
+    "phone": "+48 794 495 659",
+    "website": "https://backroom.bar"
+   }
+  },
+  {
+   "id": "node/11869573277",
+   "lat": 52.230649,
+   "lon": 21.017167,
+   "kind": "amenity/doctors",
+   "name": "Badania Kierowców",
+   "tags": {
+    "name": "Badania Kierowców",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "11/19",
+    "addr:city": "Warszawa",
+    "website": "https://www.badania-kierowcow.warszawa.pl/"
+   }
+  },
+  {
+   "id": "node/7858634776",
+   "lat": 52.223336,
+   "lon": 21.00892,
+   "kind": "amenity/cafe",
+   "name": "Badi",
+   "tags": {
+    "name": "Badi",
+    "amenity": "cafe",
+    "addr:street": "Wilcza",
+    "addr:housenumber": "69",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "way/289091682",
+   "lat": 52.229269,
+   "lon": 21.002732,
+   "kind": "shop/luggage_storage",
+   "name": "Bag Storage",
+   "tags": {
+    "name": "Bag Storage",
+    "shop": "luggage_storage",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/6567789553",
+   "lat": 52.230961,
+   "lon": 20.997645,
+   "kind": "amenity/cafe",
+   "name": "Bagl",
+   "tags": {
+    "name": "Bagl",
+    "amenity": "cafe",
+    "addr:street": "Sienna",
+    "addr:housenumber": "61",
+    "addr:postcode": "00-820",
+    "addr:city": "Warszawa",
+    "opening_hours": "08:30-18:00"
+   }
+  },
+  {
+   "id": "node/4418162797",
+   "lat": 52.231431,
+   "lon": 20.998787,
+   "kind": "amenity/fast_food",
+   "name": "Baguette Mi",
+   "tags": {
+    "name": "Baguette Mi",
+    "amenity": "fast_food",
+    "addr:street": "Aleja Jana Pawła II",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Sa 10:30-21:30"
+   }
+  },
+  {
+   "id": "node/10912104601",
+   "lat": 52.229044,
+   "lon": 21.017807,
+   "kind": "shop/bakery",
+   "name": "Baken",
+   "tags": {
+    "name": "Baken",
+    "shop": "bakery",
+    "addr:street": "Żurawia",
+    "addr:housenumber": "6/12",
+    "addr:postcode": "00-503",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+48 602 157 120",
+    "website": "https://www.baken.pl/"
+   }
+  },
+  {
+   "id": "node/3469440154",
+   "lat": 52.225833,
+   "lon": 21.013606,
+   "kind": "shop/deli",
+   "name": "Baklava",
+   "tags": {
+    "name": "Baklava",
+    "shop": "deli",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "83",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 10:00-18:00; Su off"
+   }
+  },
+  {
+   "id": "node/3185290675",
+   "lat": 52.228197,
+   "lon": 21.013457,
+   "kind": "shop/hairdresser",
+   "name": "Baku City",
+   "tags": {
+    "name": "Baku City",
+    "shop": "hairdresser",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "84/92",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Sa 09:00-21:00; Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/9841202804",
+   "lat": 52.230542,
+   "lon": 21.020647,
+   "kind": "shop/shoes",
+   "name": "Balagan",
+   "tags": {
+    "name": "Balagan",
+    "shop": "shoes",
+    "addr:street": "Mysia",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Sa 10:00-20:00, Su 12:00-18:00; PH off",
+    "website": "https://balaganstudio.com/"
+   }
+  },
+  {
+   "id": "node/10241276317",
+   "lat": 52.220444,
+   "lon": 21.012383,
+   "kind": "shop/hairdresser",
+   "name": "Balance",
+   "tags": {
+    "name": "Balance",
+    "shop": "hairdresser",
+    "addr:street": "Lwowska",
+    "addr:housenumber": "2A",
+    "opening_hours": "Mo-Sa 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/12075573659",
+   "lat": 52.226161,
+   "lon": 21.025331,
+   "kind": "shop/clothes",
+   "name": "Balanonte",
+   "tags": {
+    "name": "Balanonte",
+    "shop": "clothes",
+    "addr:street": "Wiejska",
+    "addr:housenumber": "11",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4395500045",
+   "lat": 52.234463,
+   "lon": 21.003478,
+   "kind": "shop/clothes",
+   "name": "Balladine",
+   "tags": {
+    "name": "Balladine",
+    "shop": "clothes",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "32",
+    "addr:postcode": "00-116",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/9793279087",
+   "lat": 52.229345,
+   "lon": 21.022934,
+   "kind": "shop/hifi",
+   "name": "Bang & Olufsen",
+   "tags": {
+    "name": "Bang & Olufsen",
+    "shop": "hifi",
+    "addr:street": "Plac Trzech Krzyży",
+    "addr:housenumber": "10/14",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa 11:00-16:00"
+   }
+  },
+  {
+   "id": "node/10827749217",
+   "lat": 52.224498,
+   "lon": 21.00807,
+   "kind": "amenity/restaurant",
+   "name": "Bang Bang",
+   "tags": {
+    "name": "Bang Bang",
+    "amenity": "restaurant",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "14"
+   }
+  },
+  {
+   "id": "node/2859884304",
+   "lat": 52.236153,
+   "lon": 21.009612,
+   "kind": "amenity/restaurant",
+   "name": "Banjaluka",
+   "tags": {
+    "name": "Banjaluka",
+    "amenity": "restaurant",
+    "addr:street": "Szkolna",
+    "addr:housenumber": "2/4",
+    "opening_hours": "Mo-Sa 12:00-24:00; Su 12:00-22:00",
+    "contact:phone": "+48 228281060",
+    "contact:website": "http://www.banjaluka.pl"
+   }
+  },
+  {
+   "id": "node/4227971275",
+   "lat": 52.238096,
+   "lon": 21.013069,
+   "kind": "amenity/nightclub",
+   "name": "Bank Club",
+   "tags": {
+    "name": "Bank Club",
+    "amenity": "nightclub",
+    "addr:street": "Mazowiecka",
+    "addr:housenumber": "14",
+    "addr:postcode": "00-048",
+    "addr:city": "Warszawa",
+    "phone": "+48 696 701 293",
+    "website": "https://bankclub.pl/"
+   }
+  },
+  {
+   "id": "node/5291506942",
+   "lat": 52.231311,
+   "lon": 21.020171,
+   "kind": "amenity/bank",
+   "name": "Bank Gospodarstwa Krajowego",
+   "tags": {
+    "name": "Bank Gospodarstwa Krajowego",
+    "amenity": "bank",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "7",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/369976582",
+   "lat": 52.231796,
+   "lon": 20.999814,
+   "kind": "amenity/bank",
+   "name": "Bank Ochrony Środowiska",
+   "tags": {
+    "name": "Bank Ochrony Środowiska",
+    "amenity": "bank",
+    "addr:street": "Aleja Jana Pawła II",
+    "addr:housenumber": "12",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:30-17:00"
+   }
+  },
+  {
+   "id": "node/10011830793",
+   "lat": 52.238154,
+   "lon": 21.014499,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Tadeusza Czackiego",
+    "addr:housenumber": "21/23",
+    "addr:postcode": "00-043",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 10:00-17:30"
+   }
+  },
+  {
+   "id": "node/10011896831",
+   "lat": 52.240007,
+   "lon": 21.013626,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/10311427298",
+   "lat": 52.227845,
+   "lon": 21.004455,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/10704942658",
+   "lat": 52.221747,
+   "lon": 21.009839,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Stanisława Noakowskiego",
+    "addr:housenumber": "18",
+    "opening_hours": "Mo-Fr 08:00-15:30"
+   }
+  },
+  {
+   "id": "node/3381781422",
+   "lat": 52.238613,
+   "lon": 21.005314,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "111",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 09:30-17:00",
+    "website": "https://www.pekao.com.pl"
+   }
+  },
+  {
+   "id": "node/4327708726",
+   "lat": 52.227681,
+   "lon": 21.003562,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "65/79",
+    "opening_hours": "Mo,We-Fr 09:30-17:00; Tu 10:30-17:00"
+   }
+  },
+  {
+   "id": "node/4663428437",
+   "lat": 52.233475,
+   "lon": 21.001134,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:30-17:00",
+    "website": "https://www.pekao.com.pl"
+   }
+  },
+  {
+   "id": "node/5076966962",
+   "lat": 52.238367,
+   "lon": 21.017385,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Krakowskie Przedmieście",
+    "addr:housenumber": "1",
+    "opening_hours": "Mo-Fr 09:30-17:00",
+    "website": "https://www.pekao.com.pl"
+   }
+  },
+  {
+   "id": "node/5076967452",
+   "lat": 52.238329,
+   "lon": 21.017393,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/8793108067",
+   "lat": 52.230409,
+   "lon": 21.010728,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/8935219851",
+   "lat": 52.231193,
+   "lon": 21.017046,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Krucza",
+    "addr:housenumber": "50",
+    "opening_hours": "Mo-Fr 10:00-17:30"
+   }
+  },
+  {
+   "id": "node/8935219852",
+   "lat": 52.231249,
+   "lon": 21.017172,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9964301577",
+   "lat": 52.228179,
+   "lon": 21.012189,
+   "kind": "amenity/bank",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "bank",
+    "addr:street": "Marszałkowska",
+    "addr:housenumber": "89",
+    "opening_hours": "Mo-Fr 09:30-17:00"
+   }
+  },
+  {
+   "id": "node/9964301578",
+   "lat": 52.22812,
+   "lon": 21.012238,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9964301579",
+   "lat": 52.228112,
+   "lon": 21.01221,
+   "kind": "amenity/atm",
+   "name": "Bank Pekao",
+   "tags": {
+    "name": "Bank Pekao",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/8944696595",
+   "lat": 52.235416,
+   "lon": 21.010636,
+   "kind": "amenity/bank",
+   "name": "Bank Pocztowy",
+   "tags": {
+    "name": "Bank Pocztowy",
+    "amenity": "bank",
+    "addr:street": "Świętokrzyska",
+    "addr:housenumber": "31/33",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/2100136843",
+   "lat": 52.227249,
+   "lon": 21.000702,
+   "kind": "amenity/bank",
+   "name": "Bank Spółdzielczy w Białej Rawskiej",
+   "tags": {
+    "name": "Bank Spółdzielczy w Białej Rawskiej",
+    "amenity": "bank",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "85",
+    "addr:postcode": "02-001",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo 10:00-17:45; Tu-Fr 09:00-16:45"
+   }
+  },
+  {
+   "id": "node/11860902457",
+   "lat": 52.233399,
+   "lon": 21.001314,
+   "kind": "office/international_organization",
+   "name": "Bank Światowy",
+   "tags": {
+    "name": "Bank Światowy",
+    "office": "international_organization",
+    "addr:street": "Emilii Plater",
+    "addr:housenumber": "53",
+    "addr:postcode": "00-113",
+    "addr:city": "Warszawa",
+    "phone": "+48 22 520 80 00",
+    "website": "https://www.worldbank.org/pl/country/poland"
+   }
+  },
+  {
+   "id": "node/10011830785",
+   "lat": 52.23694,
+   "lon": 21.014871,
+   "kind": "amenity/bureau_de_change",
+   "name": "BanknoT",
+   "tags": {
+    "name": "BanknoT",
+    "amenity": "bureau_de_change",
+    "addr:street": "Tadeusza Czackiego",
+    "addr:housenumber": "3/5",
+    "opening_hours": "Mo-Fr 10:00-16:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/935801302",
+   "lat": 52.228438,
+   "lon": 21.00259,
+   "kind": "amenity/atm",
+   "name": "Bankomat BZ WBK",
+   "tags": {
+    "name": "Bankomat BZ WBK",
+    "amenity": "atm",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "54",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "node/935789766",
+   "lat": 52.228442,
+   "lon": 21.002606,
+   "kind": "amenity/atm",
+   "name": "Bankomat Cash4You",
+   "tags": {
+    "name": "Bankomat Cash4You",
+    "amenity": "atm",
+    "addr:street": "Aleje Jerozolimskie",
+    "addr:housenumber": "54",
+    "addr:city": "Warszawa"
+   }
+  },
+  {
+   "id": "way/32125678",
+   "lat": 52.225457,
+   "lon": 21.015717,
+   "kind": "office/government",
+   "name": "Bankowy Fundusz Gwarancyjny",
+   "tags": {
+    "name": "Bankowy Fundusz Gwarancyjny",
+    "office": "government",
+    "addr:street": "Księdza Ignacego Skorupki",
+    "addr:housenumber": "4",
+    "addr:postcode": "00-546",
+    "addr:city": "Warszawa",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "website": "https://www.bfg.pl/"
+   }
+  }
+ ]
+}

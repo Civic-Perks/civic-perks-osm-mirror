@@ -1,0 +1,4229 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "prague",
+ "point": {
+  "lat": 50.0875,
+  "lon": 14.42139
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:13:34.695Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:12:02Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/11018367965",
+   "lat": 50.088181,
+   "lon": 14.41875,
+   "kind": "amenity/restaurant",
+   "name": "'W' Restaurant",
+   "tags": {
+    "name": "'W' Restaurant",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:30-23:30"
+   }
+  },
+  {
+   "id": "node/12783994685",
+   "lat": 50.079436,
+   "lon": 14.428645,
+   "kind": "shop/cosmetics",
+   "name": "001shop",
+   "tags": {
+    "name": "001shop",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su off"
+   }
+  },
+  {
+   "id": "node/4597892360",
+   "lat": 50.082995,
+   "lon": 14.421342,
+   "kind": "shop/weapons",
+   "name": "1. Národní nožířství",
+   "tags": {
+    "name": "1. Národní nožířství",
+    "shop": "weapons",
+    "addr:street": "Národní",
+    "addr:housenumber": "365/43",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Sa 09:00-19:00; Su 10:00-17:00",
+    "phone": "+420 224 212 469",
+    "website": "https://www.nuz.cz/"
+   }
+  },
+  {
+   "id": "node/2795822838",
+   "lat": 50.087141,
+   "lon": 14.433632,
+   "kind": "shop/books",
+   "name": "1. Podzemní antikvariát",
+   "tags": {
+    "name": "1. Podzemní antikvariát",
+    "shop": "books",
+    "addr:street": "Hybernská",
+    "addr:housenumber": "1008/22",
+    "addr:postcode": "110 00",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "phone": "+420 222 222 226; +420 737 878 957",
+    "website": "https://www.podzemni-antikvariat.cz"
+   }
+  },
+  {
+   "id": "node/3196599842",
+   "lat": 50.080747,
+   "lon": 14.417344,
+   "kind": "amenity/library",
+   "name": "1. prezidentská knihovna",
+   "tags": {
+    "name": "1. prezidentská knihovna",
+    "amenity": "library",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "website": "http://www.vaclavhavel-library.org/"
+   }
+  },
+  {
+   "id": "way/1006302288",
+   "lat": 50.089588,
+   "lon": 14.424434,
+   "kind": "amenity/school",
+   "name": "1. Slovanské gymnázium",
+   "tags": {
+    "name": "1. Slovanské gymnázium",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/11065024432",
+   "lat": 50.077992,
+   "lon": 14.423293,
+   "kind": "office/estate_agent",
+   "name": "100 klíčů",
+   "tags": {
+    "name": "100 klíčů",
+    "office": "estate_agent",
+    "addr:street": "Řeznická",
+    "addr:housenumber": "1374/12",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Th 09:00-16:00; Fr 09:00-15:00",
+    "phone": "+420 601 100 999",
+    "website": "https://www.100klicu.cz/"
+   }
+  },
+  {
+   "id": "node/9555741317",
+   "lat": 50.086867,
+   "lon": 14.418372,
+   "kind": "amenity/cafe",
+   "name": "11 Cafe",
+   "tags": {
+    "name": "11 Cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/13369702649",
+   "lat": 50.093374,
+   "lon": 14.423025,
+   "kind": "amenity/ferry_terminal",
+   "name": "14",
+   "tags": {
+    "name": "14",
+    "amenity": "ferry_terminal",
+    "addr:street": "Staroměstská náplavka"
+   }
+  },
+  {
+   "id": "node/14221967156",
+   "lat": 50.092286,
+   "lon": 14.433147,
+   "kind": "tourism/hostel",
+   "name": "1St Prague Capsule Hostel Old Town",
+   "tags": {
+    "name": "1St Prague Capsule Hostel Old Town",
+    "tourism": "hostel",
+    "addr:street": "Samcova",
+    "addr:housenumber": "5",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "phone": "+420 608 223 139",
+    "website": "https://www.spiritaccommodation.com/capsule-hostel-old-town/"
+   }
+  },
+  {
+   "id": "node/296624120",
+   "lat": 50.08733,
+   "lon": 14.431444,
+   "kind": "amenity/restaurant",
+   "name": "2002 Beer & Kitchen",
+   "tags": {
+    "name": "2002 Beer & Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Hybernská",
+    "addr:housenumber": "1033/7",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Sa 10:30-23:30; Su 12:00-23:30",
+    "phone": "+420 777 344 005",
+    "website": "https://www.hybernia.cz/"
+   }
+  },
+  {
+   "id": "node/11562098771",
+   "lat": 50.089909,
+   "lon": 14.433269,
+   "kind": "shop/storage_rental",
+   "name": "24SAFE",
+   "tags": {
+    "name": "24SAFE",
+    "shop": "storage_rental",
+    "addr:street": "Na Poříčí",
+    "addr:housenumber": "17",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1",
+    "opening_hours": "24/7",
+    "phone": "+420222866866",
+    "website": "https://24safe.cz/"
+   }
+  },
+  {
+   "id": "node/9561493507",
+   "lat": 50.077905,
+   "lon": 14.427348,
+   "kind": "office/company",
+   "name": "2K czech",
+   "tags": {
+    "name": "2K czech",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/3154299218",
+   "lat": 50.085414,
+   "lon": 14.413274,
+   "kind": "amenity/restaurant",
+   "name": "³Gracie",
+   "tags": {
+    "name": "³Gracie",
+    "amenity": "restaurant",
+    "addr:street": "Novotného lávka",
+    "addr:housenumber": "5",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/1257356285",
+   "lat": 50.080594,
+   "lon": 14.416934,
+   "kind": "shop/second_hand",
+   "name": "3some vintage store",
+   "tags": {
+    "name": "3some vintage store",
+    "shop": "second_hand",
+    "opening_hours": "Mo-Su 12:00-19:00"
+   }
+  },
+  {
+   "id": "node/6919368186",
+   "lat": 50.086696,
+   "lon": 14.420863,
+   "kind": "amenity/restaurant",
+   "name": "420",
+   "tags": {
+    "name": "420",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10098201817",
+   "lat": 50.086616,
+   "lon": 14.42293,
+   "kind": "shop/hairdresser",
+   "name": "5th Avenue",
+   "tags": {
+    "name": "5th Avenue",
+    "shop": "hairdresser",
+    "opening_hours": "Mo 12:00-18:00; Tu-Th 10:00-13:00,16:00-20:00; Fr 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/4787464009",
+   "lat": 50.092586,
+   "lon": 14.41784,
+   "kind": "shop/ticket",
+   "name": "6",
+   "tags": {
+    "name": "6",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/13594080429",
+   "lat": 50.092196,
+   "lon": 14.427222,
+   "kind": "shop/hairdresser",
+   "name": "66",
+   "tags": {
+    "name": "66",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/1569812138",
+   "lat": 50.085939,
+   "lon": 14.433976,
+   "kind": "tourism/hotel",
+   "name": "987 Hotel",
+   "tags": {
+    "name": "987 Hotel",
+    "tourism": "hotel",
+    "addr:street": "Senovážné náměstí",
+    "addr:housenumber": "987/15",
+    "addr:postcode": "11000",
+    "phone": "+420 255 737 200",
+    "website": "https://www.987praguehotel.com/"
+   }
+  },
+  {
+   "id": "node/4318456019",
+   "lat": 50.090079,
+   "lon": 14.437204,
+   "kind": "amenity/restaurant",
+   "name": "A Plus",
+   "tags": {
+    "name": "A Plus",
+    "amenity": "restaurant",
+    "addr:street": "Na Florenci",
+    "addr:housenumber": "33",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:00-24:00",
+    "phone": "+420 602 727 922",
+    "website": "https://www.restauraceaplus.cz/"
+   }
+  },
+  {
+   "id": "node/4197705958",
+   "lat": 50.083574,
+   "lon": 14.426846,
+   "kind": "tourism/hostel",
+   "name": "A Plus Hostel",
+   "tags": {
+    "name": "A Plus Hostel",
+    "tourism": "hostel",
+    "opening_hours": "24/7",
+    "phone": "+420222314272;+420602727992",
+    "website": "https://www.aplus-hostel.cz/"
+   }
+  },
+  {
+   "id": "node/4318456020",
+   "lat": 50.090121,
+   "lon": 14.437062,
+   "kind": "tourism/hostel",
+   "name": "A Plus Hostel",
+   "tags": {
+    "name": "A Plus Hostel",
+    "tourism": "hostel",
+    "addr:street": "Na Florenci",
+    "addr:housenumber": "33",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 210 321 203",
+    "website": "https://www.aplus-hostel.cz/"
+   }
+  },
+  {
+   "id": "node/3374919242",
+   "lat": 50.081912,
+   "lon": 14.430312,
+   "kind": "amenity/restaurant",
+   "name": "A. Dvořák",
+   "tags": {
+    "name": "A. Dvořák",
+    "amenity": "restaurant",
+    "addr:street": "Opletalova",
+    "addr:housenumber": "916/11",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "node/9721278059",
+   "lat": 50.085806,
+   "lon": 14.426399,
+   "kind": "shop/clothes",
+   "name": "A.M.J. Košile",
+   "tags": {
+    "name": "A.M.J. Košile",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/3617855087",
+   "lat": 50.081626,
+   "lon": 14.426433,
+   "kind": "shop/sports",
+   "name": "A3 SPORT",
+   "tags": {
+    "name": "A3 SPORT",
+    "shop": "sports",
+    "opening_hours": "Mo-Fr 09:30-20:00; Sa-Su 10:00-20:00",
+    "phone": "+420 222 240 690",
+    "website": "https://www.a3sport.cz/"
+   }
+  },
+  {
+   "id": "node/9758369222",
+   "lat": 50.079441,
+   "lon": 14.42087,
+   "kind": "craft/tailor",
+   "name": "AbiTotre",
+   "tags": {
+    "name": "AbiTotre",
+    "craft": "tailor",
+    "phone": "+420 777 009 003",
+    "website": "https://www.abitotre.cz"
+   }
+  },
+  {
+   "id": "node/9629322795",
+   "lat": 50.081494,
+   "lon": 14.426621,
+   "kind": "shop/beverages",
+   "name": "Absinth Market",
+   "tags": {
+    "name": "Absinth Market",
+    "shop": "beverages",
+    "opening_hours": "Mo-Su 07:00-02:00"
+   }
+  },
+  {
+   "id": "node/4197743789",
+   "lat": 50.084383,
+   "lon": 14.428773,
+   "kind": "shop/convenience",
+   "name": "Absinth Mini Market",
+   "tags": {
+    "name": "Absinth Mini Market",
+    "shop": "convenience",
+    "opening_hours": "Su-Th 09:00-02:00, Fr,Sa 09:00-04:00"
+   }
+  },
+  {
+   "id": "node/1257356292",
+   "lat": 50.080255,
+   "lon": 14.417076,
+   "kind": "shop/alcohol",
+   "name": "Absinth Shop",
+   "tags": {
+    "name": "Absinth Shop",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Su 10:00-23:59"
+   }
+  },
+  {
+   "id": "node/295484385",
+   "lat": 50.083529,
+   "lon": 14.418302,
+   "kind": "shop/glaziery",
+   "name": "Absinth Shop",
+   "tags": {
+    "name": "Absinth Shop",
+    "shop": "glaziery"
+   }
+  },
+  {
+   "id": "node/9621161563",
+   "lat": 50.086038,
+   "lon": 14.417729,
+   "kind": "shop/gift",
+   "name": "Absinth Shop",
+   "tags": {
+    "name": "Absinth Shop",
+    "shop": "gift",
+    "opening_hours": "Mo-Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/5264485761",
+   "lat": 50.078239,
+   "lon": 14.414447,
+   "kind": "amenity/cafe",
+   "name": "Absinthe Cafe Čechov",
+   "tags": {
+    "name": "Absinthe Cafe Čechov",
+    "amenity": "cafe",
+    "addr:street": "Masarykovo nábřeží",
+    "addr:housenumber": "20",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 776 521 897"
+   }
+  },
+  {
+   "id": "node/434518184",
+   "lat": 50.078332,
+   "lon": 14.417346,
+   "kind": "amenity/bar",
+   "name": "Absinthe Time",
+   "tags": {
+    "name": "Absinthe Time",
+    "amenity": "bar",
+    "addr:street": "Křemencova",
+    "addr:housenumber": "5",
+    "opening_hours": "Mo-Su 17:00-00:00",
+    "website": "http://www.absinthe-time.cz/"
+   }
+  },
+  {
+   "id": "node/296679665",
+   "lat": 50.087435,
+   "lon": 14.419348,
+   "kind": "amenity/bar",
+   "name": "Absintherie Franz Kafka",
+   "tags": {
+    "name": "Absintherie Franz Kafka",
+    "amenity": "bar",
+    "addr:street": "U Radnice",
+    "addr:housenumber": "13/8",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 12:00-24:00",
+    "phone": "+420 273 132 612",
+    "website": "https://www.absintherie.cz/en/absintherie-franz"
+   }
+  },
+  {
+   "id": "node/4364714093",
+   "lat": 50.085282,
+   "lon": 14.418962,
+   "kind": "amenity/bar",
+   "name": "Absintherie Jilská",
+   "tags": {
+    "name": "Absintherie Jilská",
+    "amenity": "bar",
+    "addr:street": "Jilská",
+    "addr:housenumber": "235/7",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Th 15:00-24:00, Fr,Sa 13:00-01:00, Su 13:00-24:00",
+    "phone": "+420 774 229 172",
+    "website": "https://www.absintherie.cz/en/absintherie-jilska"
+   }
+  },
+  {
+   "id": "node/282971182",
+   "lat": 50.08197,
+   "lon": 14.425954,
+   "kind": "shop/books",
+   "name": "Academia",
+   "tags": {
+    "name": "Academia",
+    "shop": "books",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "34",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:30-19:00; Su 09:30-18:00",
+    "phone": "+420 221 403 840",
+    "website": "https://www.academia.cz/"
+   }
+  },
+  {
+   "id": "node/306360429",
+   "lat": 50.081608,
+   "lon": 14.415313,
+   "kind": "shop/books",
+   "name": "Academia",
+   "tags": {
+    "name": "Academia",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+420 221 403 856",
+    "website": "https://www.academia.cz/"
+   }
+  },
+  {
+   "id": "node/3680499840",
+   "lat": 50.088751,
+   "lon": 14.433697,
+   "kind": "shop/books",
+   "name": "Academia",
+   "tags": {
+    "name": "Academia",
+    "shop": "books",
+    "addr:street": "Na Florenci",
+    "addr:housenumber": "1420/3",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 08:30-18:30",
+    "phone": "+420 224 814 621",
+    "website": "https://www.academia.cz/"
+   }
+  },
+  {
+   "id": "node/6010542290",
+   "lat": 50.090256,
+   "lon": 14.426033,
+   "kind": "office/tax_advisor",
+   "name": "Accountant Consulting Prague s.r.o.",
+   "tags": {
+    "name": "Accountant Consulting Prague s.r.o.",
+    "office": "tax_advisor",
+    "addr:street": "Rybná",
+    "addr:housenumber": "716/24",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1 - Staré Město",
+    "phone": "+420776775214",
+    "website": "https://www.acprague.cz/"
+   }
+  },
+  {
+   "id": "node/9561493514",
+   "lat": 50.077884,
+   "lon": 14.427597,
+   "kind": "office/company",
+   "name": "ACREA CR",
+   "tags": {
+    "name": "ACREA CR",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+420 234 721 400",
+    "website": "https://acrea.cz/"
+   }
+  },
+  {
+   "id": "node/4751474611",
+   "lat": 50.084345,
+   "lon": 14.429326,
+   "kind": "office/it",
+   "name": "Acrobits",
+   "tags": {
+    "name": "Acrobits",
+    "office": "it",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+420 212 245 697",
+    "website": "https://www.acrobits.net/"
+   }
+  },
+  {
+   "id": "node/366277847",
+   "lat": 50.083517,
+   "lon": 14.424011,
+   "kind": "amenity/pharmacy",
+   "name": "Adamova lékárna",
+   "tags": {
+    "name": "Adamova lékárna",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Wenceslas Square",
+    "addr:housenumber": "8",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa,Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/11304164257",
+   "lat": 50.08048,
+   "lon": 14.424912,
+   "kind": "amenity/casino",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "amenity": "casino",
+    "leisure": "adult_gaming_centre"
+   }
+  },
+  {
+   "id": "node/3470883147",
+   "lat": 50.082653,
+   "lon": 14.425105,
+   "kind": "tourism/hotel",
+   "name": "Adria",
+   "tags": {
+    "name": "Adria",
+    "tourism": "hotel",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "784/26",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 221 081 200",
+    "website": "https://www.adria-hotel.cz/en/"
+   }
+  },
+  {
+   "id": "node/9561515617",
+   "lat": 50.077905,
+   "lon": 14.427658,
+   "kind": "office/company",
+   "name": "ADVANTAGE AUSTRIA Praha",
+   "tags": {
+    "name": "ADVANTAGE AUSTRIA Praha",
+    "office": "company",
+    "opening_hours": "Mo-Th 08:00-17:00; Fr 08:00-14:30",
+    "phone": "+420 222 210 255",
+    "website": "https://www.advantageaustria.org/cz/"
+   }
+  },
+  {
+   "id": "node/11200678438",
+   "lat": 50.085577,
+   "lon": 14.428157,
+   "kind": "amenity/bar",
+   "name": "Advivum",
+   "tags": {
+    "name": "Advivum",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/296627252",
+   "lat": 50.090382,
+   "lon": 14.425603,
+   "kind": "office/lawyer",
+   "name": "ADVOKÁTNÍ KANCELÁŘ MARTIN DOUBRAVA",
+   "tags": {
+    "name": "ADVOKÁTNÍ KANCELÁŘ MARTIN DOUBRAVA",
+    "office": "lawyer",
+    "addr:street": "Dlouhá",
+    "addr:housenumber": "714/36",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 09:00-15:00",
+    "phone": "+420 602 235 245",
+    "website": "https://www.martindoubrava.cz/"
+   }
+  },
+  {
+   "id": "node/12741191182",
+   "lat": 50.090117,
+   "lon": 14.419783,
+   "kind": "amenity/doctors",
+   "name": "Aesthetology",
+   "tags": {
+    "name": "Aesthetology",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+420 606 605 655",
+    "website": "https://www.aesthetology.cz/"
+   }
+  },
+  {
+   "id": "node/3722734869",
+   "lat": 50.089225,
+   "lon": 14.423284,
+   "kind": "amenity/restaurant",
+   "name": "Agave",
+   "tags": {
+    "name": "Agave",
+    "amenity": "restaurant",
+    "addr:street": "Masná",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "website": "https://agaverestaurant.cz/"
+   }
+  },
+  {
+   "id": "node/12390637186",
+   "lat": 50.081301,
+   "lon": 14.415285,
+   "kind": "shop/deli",
+   "name": "Aggeo",
+   "tags": {
+    "name": "Aggeo",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 07:00-19:00"
+   }
+  },
+  {
+   "id": "node/1229052820",
+   "lat": 50.086367,
+   "lon": 14.422073,
+   "kind": "amenity/nightclub",
+   "name": "AghaRTA Jazz Centrum",
+   "tags": {
+    "name": "AghaRTA Jazz Centrum",
+    "amenity": "nightclub",
+    "addr:street": "Železná",
+    "addr:housenumber": "491/16",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 00:00-01:00,19:00-24:00",
+    "phone": "+420 222 211 275",
+    "website": "https://www.agharta.cz/"
+   }
+  },
+  {
+   "id": "node/9721279871",
+   "lat": 50.085655,
+   "lon": 14.426156,
+   "kind": "shop/confectionery",
+   "name": "Ahoy! Captain Candy Prague",
+   "tags": {
+    "name": "Ahoy! Captain Candy Prague",
+    "shop": "confectionery",
+    "opening_hours": "Mo-Su 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/4281070240",
+   "lat": 50.083294,
+   "lon": 14.418863,
+   "kind": "tourism/hostel",
+   "name": "Ahoy! Hostel",
+   "tags": {
+    "name": "Ahoy! Hostel",
+    "tourism": "hostel",
+    "addr:street": "Na Perštýně",
+    "addr:housenumber": "357/10",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 773 004 003",
+    "website": "https://www.ahoyhostel.com/"
+   }
+  },
+  {
+   "id": "node/6461391959",
+   "lat": 50.07964,
+   "lon": 14.417649,
+   "kind": "tourism/apartment",
+   "name": "Ai Quattro Angeli",
+   "tags": {
+    "name": "Ai Quattro Angeli",
+    "tourism": "apartment",
+    "addr:street": "Opatovická",
+    "addr:housenumber": "163/11",
+    "addr:postcode": "11000",
+    "website": "https://www.aiquattroangeli.com"
+   }
+  },
+  {
+   "id": "node/296542787",
+   "lat": 50.080023,
+   "lon": 14.424943,
+   "kind": "amenity/restaurant",
+   "name": "Aichi Sushi",
+   "tags": {
+    "name": "Aichi Sushi",
+    "amenity": "restaurant",
+    "addr:street": "V Jámě",
+    "addr:housenumber": "1371/8",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "node/13798988005",
+   "lat": 50.090798,
+   "lon": 14.420255,
+   "kind": "shop/wallpaper",
+   "name": "Aida Home",
+   "tags": {
+    "name": "Aida Home",
+    "shop": "wallpaper",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-16:00",
+    "phone": "+420 702 015 617",
+    "website": "https://www.aidahome.cz/"
+   }
+  },
+  {
+   "id": "node/3104085027",
+   "lat": 50.080088,
+   "lon": 14.423632,
+   "kind": "amenity/bank",
+   "name": "Air Bank",
+   "tags": {
+    "name": "Air Bank",
+    "amenity": "bank",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "24",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "website": "https://www.airbank.cz/mapa-pobocek-a-bankomatu/praha-1-vodickova-24/"
+   }
+  },
+  {
+   "id": "node/13541645440",
+   "lat": 50.082075,
+   "lon": 14.419714,
+   "kind": "shop/hairdresser",
+   "name": "AK barbers",
+   "tags": {
+    "name": "AK barbers",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/3813119919",
+   "lat": 50.078482,
+   "lon": 14.425505,
+   "kind": "amenity/school",
+   "name": "Akademické gymnázium",
+   "tags": {
+    "name": "Akademické gymnázium",
+    "amenity": "school",
+    "phone": "+420221421933",
+    "website": "https://www.agstepanska.cz/"
+   }
+  },
+  {
+   "id": "node/5061054760",
+   "lat": 50.077269,
+   "lon": 14.421398,
+   "kind": "shop/butcher",
+   "name": "Al Baron",
+   "tags": {
+    "name": "Al Baron",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/4377340695",
+   "lat": 50.082419,
+   "lon": 14.415899,
+   "kind": "amenity/bar",
+   "name": "Al Capone's",
+   "tags": {
+    "name": "Al Capone's",
+    "amenity": "bar",
+    "addr:street": "Bartolomějská",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Th 18:00-02:00, Fr,Sa 18:00-03:30, Su 18:00-24:00"
+   }
+  },
+  {
+   "id": "node/3620445225",
+   "lat": 50.086731,
+   "lon": 14.41999,
+   "kind": "amenity/restaurant",
+   "name": "Al Minuto",
+   "tags": {
+    "name": "Al Minuto",
+    "amenity": "restaurant",
+    "addr:street": "Staroměstské náměstí",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/14020642601",
+   "lat": 50.086832,
+   "lon": 14.40732,
+   "kind": "amenity/restaurant",
+   "name": "Al Ponte Prague",
+   "tags": {
+    "name": "Al Ponte Prague",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8022111034",
+   "lat": 50.084702,
+   "lon": 14.436408,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "way/75322318",
+   "lat": 50.093618,
+   "lon": 14.42959,
+   "kind": "amenity/restaurant",
+   "name": "Albatros",
+   "tags": {
+    "name": "Albatros",
+    "amenity": "restaurant",
+    "opening_hours": "24/7",
+    "website": "https://www.botelalbatros.cz/"
+   }
+  },
+  {
+   "id": "node/12243660905",
+   "lat": 50.083746,
+   "lon": 14.435759,
+   "kind": "shop/supermarket",
+   "name": "Albert",
+   "tags": {
+    "name": "Albert",
+    "shop": "supermarket",
+    "addr:street": "Wilsonova",
+    "addr:housenumber": "80",
+    "addr:postcode": "12000",
+    "addr:city": "Praha 2",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "phone": "800 402 402",
+    "website": "https://www.albert.cz/"
+   }
+  },
+  {
+   "id": "node/4009046134",
+   "lat": 50.089299,
+   "lon": 14.434565,
+   "kind": "shop/supermarket",
+   "name": "Albert",
+   "tags": {
+    "name": "Albert",
+    "shop": "supermarket",
+    "addr:street": "Na Florenci",
+    "addr:housenumber": "15",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 08:00-21:00"
+   }
+  },
+  {
+   "id": "node/5033643722",
+   "lat": 50.089886,
+   "lon": 14.430337,
+   "kind": "shop/supermarket",
+   "name": "Albert",
+   "tags": {
+    "name": "Albert",
+    "shop": "supermarket",
+    "addr:street": "náměstí Republiky",
+    "addr:housenumber": "1078/1",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+420 800 402 402",
+    "website": "https://www.albert.cz/"
+   }
+  },
+  {
+   "id": "node/7164413311",
+   "lat": 50.082515,
+   "lon": 14.426649,
+   "kind": "shop/supermarket",
+   "name": "Albert",
+   "tags": {
+    "name": "Albert",
+    "shop": "supermarket",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "21/831",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+420 800 402 402",
+    "website": "https://www.albert.cz/"
+   }
+  },
+  {
+   "id": "node/3618398188",
+   "lat": 50.081461,
+   "lon": 14.419794,
+   "kind": "shop/toys",
+   "name": "Albi",
+   "tags": {
+    "name": "Albi",
+    "shop": "toys",
+    "phone": "+420 739 531 337",
+    "website": "https://www.albi.cz/"
+   }
+  },
+  {
+   "id": "node/3899572135",
+   "lat": 50.080077,
+   "lon": 14.426401,
+   "kind": "tourism/hotel",
+   "name": "Alcron Hotel",
+   "tags": {
+    "name": "Alcron Hotel",
+    "tourism": "hotel",
+    "addr:street": "Štěpánská",
+    "addr:housenumber": "40",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 222 820 000",
+    "website": "https://www.alcron.cz/"
+   }
+  },
+  {
+   "id": "node/13165849093",
+   "lat": 50.086421,
+   "lon": 14.405907,
+   "kind": "tourism/gallery",
+   "name": "AleAle",
+   "tags": {
+    "name": "AleAle",
+    "tourism": "gallery",
+    "addr:street": "Lázeňská",
+    "addr:housenumber": "2",
+    "addr:postcode": "118 00",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:00-18:00",
+    "phone": "+420 604 556 142",
+    "website": "https://aleale.cz"
+   }
+  },
+  {
+   "id": "node/4417604749",
+   "lat": 50.088654,
+   "lon": 14.409647,
+   "kind": "amenity/restaurant",
+   "name": "Alebrijes",
+   "tags": {
+    "name": "Alebrijes",
+    "amenity": "restaurant",
+    "addr:street": "U Lužického semináře",
+    "addr:housenumber": "109/38",
+    "addr:city": "Praha",
+    "phone": "+420 771 148 554",
+    "website": "https://www.alebrijescocinamexicana.com/"
+   }
+  },
+  {
+   "id": "node/9822597108",
+   "lat": 50.083059,
+   "lon": 14.431869,
+   "kind": "shop/deli",
+   "name": "Alenka",
+   "tags": {
+    "name": "Alenka",
+    "shop": "deli",
+    "addr:street": "Opletalova",
+    "addr:housenumber": "23",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/9621130227",
+   "lat": 50.080949,
+   "lon": 14.418618,
+   "kind": "shop/hairdresser",
+   "name": "Alex",
+   "tags": {
+    "name": "Alex",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "phone": "+420 777 259 274"
+   }
+  },
+  {
+   "id": "node/9721282327",
+   "lat": 50.085842,
+   "lon": 14.426439,
+   "kind": "amenity/bureau_de_change",
+   "name": "Alfa",
+   "tags": {
+    "name": "Alfa",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/4796981143",
+   "lat": 50.089201,
+   "lon": 14.428633,
+   "kind": "amenity/bureau_de_change",
+   "name": "Alfa Prague",
+   "tags": {
+    "name": "Alfa Prague",
+    "amenity": "bureau_de_change",
+    "addr:street": "náměstí Republiky",
+    "addr:housenumber": "1078/1",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+420 224 815 449",
+    "website": "http://www.alfaprague.cz/web2/?site=1"
+   }
+  },
+  {
+   "id": "node/13996652498",
+   "lat": 50.082161,
+   "lon": 14.424831,
+   "kind": "shop/collector",
+   "name": "Alfafila",
+   "tags": {
+    "name": "Alfafila",
+    "shop": "collector",
+    "opening_hours": "Tu-Fr 11:00-18:00; Sa 11:00-16:00",
+    "phone": "+420 224 235 457",
+    "website": "https://www.alfafila.cz/"
+   }
+  },
+  {
+   "id": "node/2475659290",
+   "lat": 50.088879,
+   "lon": 14.417542,
+   "kind": "amenity/restaurant",
+   "name": "Alforno",
+   "tags": {
+    "name": "Alforno",
+    "amenity": "restaurant",
+    "addr:street": "Široká",
+    "addr:housenumber": "6",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/2015148540",
+   "lat": 50.091328,
+   "lon": 14.432398,
+   "kind": "amenity/restaurant",
+   "name": "Alforno Trattoria Italiana",
+   "tags": {
+    "name": "Alforno Trattoria Italiana",
+    "amenity": "restaurant",
+    "addr:street": "Petrské náměstí",
+    "addr:housenumber": "4",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa 09:00-23:00; Su 10:00-23:00",
+    "phone": "+420 222 316 011",
+    "website": "https://alforno.cz"
+   }
+  },
+  {
+   "id": "node/4460823913",
+   "lat": 50.084373,
+   "lon": 14.420196,
+   "kind": "amenity/cafe",
+   "name": "Alfredo Caffe",
+   "tags": {
+    "name": "Alfredo Caffe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 09:30-18:00"
+   }
+  },
+  {
+   "id": "node/5598631089",
+   "lat": 50.089666,
+   "lon": 14.432049,
+   "kind": "amenity/fast_food",
+   "name": "Ali Baba Kebab",
+   "tags": {
+    "name": "Ali Baba Kebab",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/9629338628",
+   "lat": 50.082991,
+   "lon": 14.419398,
+   "kind": "shop/craft",
+   "name": "Aliamira",
+   "tags": {
+    "name": "Aliamira",
+    "shop": "craft",
+    "opening_hours": "Sa 10:00-17:00; Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/3813719132",
+   "lat": 50.091529,
+   "lon": 14.432348,
+   "kind": "shop/florist",
+   "name": "Alkor",
+   "tags": {
+    "name": "Alkor",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/1240244383",
+   "lat": 50.085546,
+   "lon": 14.42286,
+   "kind": "amenity/theatre",
+   "name": "All Colours Theatre",
+   "tags": {
+    "name": "All Colours Theatre",
+    "amenity": "theatre",
+    "addr:city": "Praha",
+    "website": "https://www.blacktheatre.cz/"
+   }
+  },
+  {
+   "id": "node/10732467816",
+   "lat": 50.085625,
+   "lon": 14.405179,
+   "kind": "shop/second_hand",
+   "name": "Almo Vintage Prague",
+   "tags": {
+    "name": "Almo Vintage Prague",
+    "shop": "second_hand",
+    "addr:street": "Maltézské náměstí",
+    "addr:housenumber": "474/3",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.almovintage.cz"
+   }
+  },
+  {
+   "id": "node/11438397069",
+   "lat": 50.088602,
+   "lon": 14.419677,
+   "kind": "shop/jewelry",
+   "name": "Alo Diamond",
+   "tags": {
+    "name": "Alo Diamond",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/1229057545",
+   "lat": 50.090516,
+   "lon": 14.420273,
+   "kind": "amenity/nightclub",
+   "name": "Aloha Wave Lounge",
+   "tags": {
+    "name": "Aloha Wave Lounge",
+    "amenity": "nightclub",
+    "addr:city": "Praha",
+    "phone": "+420 602 251 392",
+    "website": "https://www.alohapraha.cz/"
+   }
+  },
+  {
+   "id": "node/4023588946",
+   "lat": 50.090248,
+   "lon": 14.437077,
+   "kind": "shop/outdoor",
+   "name": "Alpsport",
+   "tags": {
+    "name": "Alpsport",
+    "shop": "outdoor",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00",
+    "contact:website": "http://www.alpsport.cz"
+   }
+  },
+  {
+   "id": "node/3621828331",
+   "lat": 50.08396,
+   "lon": 14.416942,
+   "kind": "amenity/restaurant",
+   "name": "Alriso Risotteria Italiana",
+   "tags": {
+    "name": "Alriso Risotteria Italiana",
+    "amenity": "restaurant",
+    "addr:street": "Betlémské náměstí",
+    "addr:housenumber": "259/11",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+420 222 233 341",
+    "website": "https://www.al-riso.cz/"
+   }
+  },
+  {
+   "id": "node/1185904833",
+   "lat": 50.084208,
+   "lon": 14.407137,
+   "kind": "amenity/restaurant",
+   "name": "Altány Kampa",
+   "tags": {
+    "name": "Altány Kampa",
+    "amenity": "restaurant",
+    "addr:postcode": "11800",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Sa 11:30-23:00; Su 11:30-22:00",
+    "phone": "+420 257 007 681",
+    "website": "https://www.altanykampa.cz/"
+   }
+  },
+  {
+   "id": "node/10293591472",
+   "lat": 50.08733,
+   "lon": 14.43152,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/11930289469",
+   "lat": 50.097296,
+   "lon": 14.422358,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/13522578702",
+   "lat": 50.084497,
+   "lon": 14.406427,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/9708740518",
+   "lat": 50.089176,
+   "lon": 14.434593,
+   "kind": "amenity/parcel_locker",
+   "name": "AlzaBox",
+   "tags": {
+    "name": "AlzaBox",
+    "amenity": "parcel_locker",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/12051429039",
+   "lat": 50.087633,
+   "lon": 14.404937,
+   "kind": "shop/art",
+   "name": "Amadea",
+   "tags": {
+    "name": "Amadea",
+    "shop": "art",
+    "opening_hours": "Su-Th 09:00-20:30; Fr,Sa 09:00-21:30"
+   }
+  },
+  {
+   "id": "node/9721282824",
+   "lat": 50.086611,
+   "lon": 14.42179,
+   "kind": "shop/gift",
+   "name": "Amadea",
+   "tags": {
+    "name": "Amadea",
+    "shop": "gift",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/6895060987",
+   "lat": 50.083531,
+   "lon": 14.419933,
+   "kind": "tourism/apartment",
+   "name": "Amadeus",
+   "tags": {
+    "name": "Amadeus",
+    "tourism": "apartment",
+    "addr:street": "Uhelný trh",
+    "addr:housenumber": "1",
+    "addr:postcode": "11000",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6175298787",
+   "lat": 50.079987,
+   "lon": 14.423717,
+   "kind": "shop/tea",
+   "name": "Amana",
+   "tags": {
+    "name": "Amana",
+    "shop": "tea",
+    "addr:street": "Školská",
+    "addr:housenumber": "38",
+    "opening_hours": "Mo-Sa 09:00-19:00; Su 13:00-19:00",
+    "website": "https://www.caj.cz/"
+   }
+  },
+  {
+   "id": "node/9714371909",
+   "lat": 50.090362,
+   "lon": 14.436752,
+   "kind": "amenity/restaurant",
+   "name": "Amano",
+   "tags": {
+    "name": "Amano",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "website": "https://amano.lacollezione.cz"
+   }
+  },
+  {
+   "id": "node/1332744793",
+   "lat": 50.078054,
+   "lon": 14.425263,
+   "kind": "tourism/hotel",
+   "name": "Amarilis Hotel",
+   "tags": {
+    "name": "Amarilis Hotel",
+    "tourism": "hotel",
+    "phone": "+420 222 748 111-2",
+    "website": "http://www.hotelamarilisjerome.com/prague-hotel/hotel-amarilis-prague-contact.html"
+   }
+  },
+  {
+   "id": "node/3311586821",
+   "lat": 50.078378,
+   "lon": 14.421706,
+   "kind": "amenity/ice_cream",
+   "name": "Amato",
+   "tags": {
+    "name": "Amato",
+    "amenity": "ice_cream",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "673/4",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa,Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/3469009756",
+   "lat": 50.083665,
+   "lon": 14.424815,
+   "kind": "amenity/restaurant",
+   "name": "Ambassador Zlatá Husa",
+   "tags": {
+    "name": "Ambassador Zlatá Husa",
+    "amenity": "restaurant",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "7",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/12741191871",
+   "lat": 50.090229,
+   "lon": 14.419738,
+   "kind": "shop/beauty",
+   "name": "Amberis",
+   "tags": {
+    "name": "Amberis",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa,Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/3620445223",
+   "lat": 50.087464,
+   "lon": 14.419413,
+   "kind": "amenity/restaurant",
+   "name": "Ambiente Brasileiro",
+   "tags": {
+    "name": "Ambiente Brasileiro",
+    "amenity": "restaurant",
+    "addr:street": "U Radnice",
+    "addr:housenumber": "8",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+420 224 234 474",
+    "website": "http://brasileiro-uradnice.ambi.cz/"
+   }
+  },
+  {
+   "id": "node/3722751369",
+   "lat": 50.089491,
+   "lon": 14.426467,
+   "kind": "amenity/restaurant",
+   "name": "Ambroisie",
+   "tags": {
+    "name": "Ambroisie",
+    "amenity": "restaurant",
+    "addr:street": "Rybná",
+    "addr:housenumber": "14",
+    "addr:postcode": "11005",
+    "addr:city": "Praha 1"
+   }
+  },
+  {
+   "id": "node/13060092038",
+   "lat": 50.090733,
+   "lon": 14.422444,
+   "kind": "amenity/cafe",
+   "name": "âme du cycliste",
+   "tags": {
+    "name": "âme du cycliste",
+    "amenity": "cafe",
+    "contact:website": "https://ame-gkp.cz/kavarna"
+   }
+  },
+  {
+   "id": "node/13995512702",
+   "lat": 50.082476,
+   "lon": 14.425084,
+   "kind": "craft/watchmaker",
+   "name": "Amer",
+   "tags": {
+    "name": "Amer",
+    "craft": "watchmaker"
+   }
+  },
+  {
+   "id": "node/3695883459",
+   "lat": 50.087536,
+   "lon": 14.428079,
+   "kind": "amenity/bar",
+   "name": "Americký bar",
+   "tags": {
+    "name": "Americký bar",
+    "amenity": "bar",
+    "addr:street": "náměstí Republiky",
+    "addr:housenumber": "1090/5",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+420 222 002 786",
+    "website": "http://www.americkybar.cz/"
+   }
+  },
+  {
+   "id": "node/1948155686",
+   "lat": 50.087924,
+   "lon": 14.419274,
+   "kind": "amenity/ice_cream",
+   "name": "Amorino",
+   "tags": {
+    "name": "Amorino",
+    "amenity": "ice_cream",
+    "shop": "pastry",
+    "addr:street": "náměstí Franze Kafky",
+    "addr:housenumber": "24/3",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Su-Th 10:00-20:00; Fr,Sa 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/3722751364",
+   "lat": 50.089727,
+   "lon": 14.425011,
+   "kind": "amenity/restaurant",
+   "name": "Amos",
+   "tags": {
+    "name": "Amos",
+    "amenity": "restaurant",
+    "addr:street": "Masná",
+    "addr:housenumber": "17",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1"
+   }
+  },
+  {
+   "id": "node/8335887335",
+   "lat": 50.081186,
+   "lon": 14.425547,
+   "kind": "amenity/restaurant",
+   "name": "Amritsar Mail",
+   "tags": {
+    "name": "Amritsar Mail",
+    "amenity": "restaurant",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "34",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 11:00-23:00; Sa-Su 12:00-23:00",
+    "phone": "+420 773 677 273",
+    "website": "https://amritsarmail.cz"
+   }
+  },
+  {
+   "id": "node/4757725408",
+   "lat": 50.082277,
+   "lon": 14.420716,
+   "kind": "shop/art",
+   "name": "Anar Persian Art",
+   "tags": {
+    "name": "Anar Persian Art",
+    "shop": "art",
+    "opening_hours": "Mo-Fr 11:00-18:30; Sa 11:00-15:00",
+    "phone": "+420 776 875 040"
+   }
+  },
+  {
+   "id": "node/9714390040",
+   "lat": 50.089932,
+   "lon": 14.435359,
+   "kind": "shop/convenience",
+   "name": "Anatolia",
+   "tags": {
+    "name": "Anatolia",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/1977833997",
+   "lat": 50.084275,
+   "lon": 14.41689,
+   "kind": "amenity/cafe",
+   "name": "Andalous Shisha Lounge",
+   "tags": {
+    "name": "Andalous Shisha Lounge",
+    "amenity": "cafe",
+    "addr:street": "Betlémské náměstí",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/296583511",
+   "lat": 50.08551,
+   "lon": 14.43023,
+   "kind": "amenity/restaurant",
+   "name": "Andaz",
+   "tags": {
+    "name": "Andaz",
+    "amenity": "restaurant",
+    "addr:street": "Senovážné náměstí",
+    "addr:housenumber": "976/31",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "relation/7351688",
+   "lat": 50.085517,
+   "lon": 14.430656,
+   "kind": "tourism/hotel",
+   "name": "Andaz Prague, by Hyatt",
+   "tags": {
+    "name": "Andaz Prague, by Hyatt",
+    "tourism": "hotel",
+    "addr:street": "Senovážné náměstí",
+    "addr:housenumber": "976/31",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "opening_hours": "24/7",
+    "phone": "+42 0227341234",
+    "website": "https://www.hyatt.com/andaz/en-US/prgaz-andaz-prague"
+   }
+  },
+  {
+   "id": "node/13061039813",
+   "lat": 50.092142,
+   "lon": 14.423893,
+   "kind": "amenity/cafe",
+   "name": "Anežka",
+   "tags": {
+    "name": "Anežka",
+    "amenity": "cafe",
+    "contact:website": "https://anezkapraha.cz"
+   }
+  },
+  {
+   "id": "relation/2390824",
+   "lat": 50.092444,
+   "lon": 14.423833,
+   "kind": "amenity/monastery",
+   "name": "Anežský klášter",
+   "tags": {
+    "name": "Anežský klášter",
+    "amenity": "monastery"
+   }
+  },
+  {
+   "id": "node/5944711726",
+   "lat": 50.081574,
+   "lon": 14.42855,
+   "kind": "amenity/bureau_de_change",
+   "name": "Anfal",
+   "tags": {
+    "name": "Anfal",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Su 09:30-19:00"
+   }
+  },
+  {
+   "id": "node/3620482766",
+   "lat": 50.084807,
+   "lon": 14.421823,
+   "kind": "amenity/ice_cream",
+   "name": "Angelato Café",
+   "tags": {
+    "name": "Angelato Café",
+    "amenity": "ice_cream",
+    "addr:street": "Rytířská",
+    "addr:housenumber": "962/27",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mar-Apr,Sep-Oct 11:00-21:00; May-Jun,Jul-Aug 11:00-22:00; Nov-Dec 11:00-20:00; Jan-Feb Off",
+    "phone": "+420 224 235 123",
+    "website": "https://angelato.eu/"
+   }
+  },
+  {
+   "id": "node/361213682",
+   "lat": 50.089946,
+   "lon": 14.408845,
+   "kind": "amenity/kindergarten",
+   "name": "Angelo American University",
+   "tags": {
+    "name": "Angelo American University",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/1016910665",
+   "lat": 50.089742,
+   "lon": 14.408832,
+   "kind": "amenity/university",
+   "name": "Anglo-americká vysoká škola",
+   "tags": {
+    "name": "Anglo-americká vysoká škola",
+    "amenity": "university",
+    "addr:street": "Letenská",
+    "addr:housenumber": "5",
+    "addr:postcode": "11800",
+    "addr:city": "Praha 1",
+    "website": "https://www.aauni.edu/"
+   }
+  },
+  {
+   "id": "node/13541645443",
+   "lat": 50.082001,
+   "lon": 14.419747,
+   "kind": "shop/cosmetics",
+   "name": "Angry Beards",
+   "tags": {
+    "name": "Angry Beards",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/10733045085",
+   "lat": 50.089959,
+   "lon": 14.419879,
+   "kind": "shop/clothes",
+   "name": "Anima Tua",
+   "tags": {
+    "name": "Anima Tua",
+    "shop": "clothes",
+    "opening_hours": "Mo,We,Fr 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/9621153503",
+   "lat": 50.086074,
+   "lon": 14.416047,
+   "kind": "shop/fashion_accessories",
+   "name": "Anjuna",
+   "tags": {
+    "name": "Anjuna",
+    "shop": "fashion_accessories",
+    "opening_hours": "Mo-Su 10:30-20:00"
+   }
+  },
+  {
+   "id": "node/4460955048",
+   "lat": 50.089016,
+   "lon": 14.423916,
+   "kind": "shop/clothes",
+   "name": "Anne Fontaine",
+   "tags": {
+    "name": "Anne Fontaine",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14231303801",
+   "lat": 50.086596,
+   "lon": 14.41924,
+   "kind": "amenity/bar",
+   "name": "Annie’s",
+   "tags": {
+    "name": "Annie’s",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7102061558",
+   "lat": 50.085349,
+   "lon": 14.420289,
+   "kind": "amenity/bar",
+   "name": "AnonymouS",
+   "tags": {
+    "name": "AnonymouS",
+    "amenity": "bar",
+    "addr:street": "Michalská",
+    "addr:housenumber": "12",
+    "addr:postcode": "11000",
+    "contact:phone": "+420 608 280 069"
+   }
+  },
+  {
+   "id": "node/3899572131",
+   "lat": 50.085198,
+   "lon": 14.420037,
+   "kind": "amenity/bar",
+   "name": "AnonymouS Bar",
+   "tags": {
+    "name": "AnonymouS Bar",
+    "amenity": "bar",
+    "addr:street": "Michalská",
+    "addr:housenumber": "12",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Th 17:00-02:00; Fr-Sa 17:00-03:00; Su 17:00-02:00",
+    "phone": "+420 608 280 069",
+    "website": "https://www.anonymousbar.cz/"
+   }
+  },
+  {
+   "id": "node/9561493512",
+   "lat": 50.077914,
+   "lon": 14.427512,
+   "kind": "office/company",
+   "name": "Anritsu",
+   "tags": {
+    "name": "Anritsu",
+    "office": "company",
+    "phone": "+420 228 885 091"
+   }
+  },
+  {
+   "id": "node/1258869790",
+   "lat": 50.084114,
+   "lon": 14.417953,
+   "kind": "shop/antiques",
+   "name": "Antik 101",
+   "tags": {
+    "name": "Antik 101",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/1517942471",
+   "lat": 50.089819,
+   "lon": 14.424012,
+   "kind": "tourism/hotel",
+   "name": "Antik Hotel",
+   "tags": {
+    "name": "Antik Hotel",
+    "tourism": "hotel",
+    "addr:street": "Dlouhá",
+    "addr:housenumber": "22",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "contact:phone": "+420 222 322 288",
+    "website": "https://www.hotelantik.cz/"
+   }
+  },
+  {
+   "id": "node/1258869797",
+   "lat": 50.080133,
+   "lon": 14.414013,
+   "kind": "shop/antiques",
+   "name": "Antikvariát",
+   "tags": {
+    "name": "Antikvariát",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/3680499842",
+   "lat": 50.081845,
+   "lon": 14.419174,
+   "kind": "shop/books",
+   "name": "Antikvariát",
+   "tags": {
+    "name": "Antikvariát",
+    "shop": "books",
+    "addr:street": "Spálená",
+    "addr:housenumber": "110/53",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 08:30-18:30; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/13453394307",
+   "lat": 50.086866,
+   "lon": 14.43205,
+   "kind": "shop/books",
+   "name": "Antikvariát Dlážděná",
+   "tags": {
+    "name": "Antikvariát Dlážděná",
+    "shop": "books",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "website": "https://www.adplus.cz/"
+   }
+  },
+  {
+   "id": "node/4248784449",
+   "lat": 50.077407,
+   "lon": 14.416026,
+   "kind": "shop/books",
+   "name": "Antikvariát Eva Kozáková",
+   "tags": {
+    "name": "Antikvariát Eva Kozáková",
+    "shop": "books",
+    "addr:street": "Myslíkova",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/7054477585",
+   "lat": 50.080321,
+   "lon": 14.418321,
+   "kind": "shop/books",
+   "name": "Antikvariát Kant",
+   "tags": {
+    "name": "Antikvariát Kant",
+    "shop": "books",
+    "opening_hours": "Tu-Fr 10:00-18:00",
+    "phone": "+420 224934219",
+    "website": "http://www.antik-kant.cz/"
+   }
+  },
+  {
+   "id": "node/13659170202",
+   "lat": 50.084261,
+   "lon": 14.420936,
+   "kind": "shop/jewelry",
+   "name": "Antiperle",
+   "tags": {
+    "name": "Antiperle",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/3391079727",
+   "lat": 50.088167,
+   "lon": 14.419013,
+   "kind": "shop/antiques",
+   "name": "Antique",
+   "tags": {
+    "name": "Antique",
+    "shop": "antiques",
+    "addr:street": "Maiselova",
+    "addr:housenumber": "4",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 10:30-19:00"
+   }
+  },
+  {
+   "id": "node/11930375091",
+   "lat": 50.087984,
+   "lon": 14.416359,
+   "kind": "shop/antiques",
+   "name": "Antique Alma",
+   "tags": {
+    "name": "Antique Alma",
+    "shop": "antiques",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+420 224 813 991",
+    "website": "https://www.almaantique.cz/"
+   }
+  },
+  {
+   "id": "node/3391079729",
+   "lat": 50.088848,
+   "lon": 14.418322,
+   "kind": "shop/antiques",
+   "name": "Antique Cinolter",
+   "tags": {
+    "name": "Antique Cinolter",
+    "shop": "antiques",
+    "addr:street": "Maiselova",
+    "addr:housenumber": "9",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/1324027413",
+   "lat": 50.090879,
+   "lon": 14.426598,
+   "kind": "shop/music",
+   "name": "Antonius Music Store",
+   "tags": {
+    "name": "Antonius Music Store",
+    "shop": "music"
+   }
+  },
+  {
+   "id": "node/13116181401",
+   "lat": 50.090876,
+   "lon": 14.417139,
+   "kind": "amenity/restaurant",
+   "name": "Antricote",
+   "tags": {
+    "name": "Antricote",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3621809582",
+   "lat": 50.082244,
+   "lon": 14.4145,
+   "kind": "tourism/guest_house",
+   "name": "Apartmán Krocínova",
+   "tags": {
+    "name": "Apartmán Krocínova",
+    "tourism": "guest_house",
+    "addr:street": "Krocínova",
+    "addr:housenumber": "5",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3154280211",
+   "lat": 50.087698,
+   "lon": 14.409157,
+   "kind": "tourism/hotel",
+   "name": "Apartmány Karlův most",
+   "tags": {
+    "name": "Apartmány Karlův most",
+    "tourism": "hotel",
+    "addr:street": "U Lužického semináře",
+    "addr:housenumber": "18",
+    "addr:postcode": "11800",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3393577329",
+   "lat": 50.087413,
+   "lon": 14.406453,
+   "kind": "tourism/hotel",
+   "name": "Apartmány Karlův Most",
+   "tags": {
+    "name": "Apartmány Karlův Most",
+    "tourism": "hotel",
+    "addr:street": "Mostecká",
+    "addr:housenumber": "6",
+    "addr:postcode": "11800",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/5774054325",
+   "lat": 50.090273,
+   "lon": 14.426093,
+   "kind": "tourism/apartment",
+   "name": "Apartment Aida",
+   "tags": {
+    "name": "Apartment Aida",
+    "tourism": "apartment",
+    "addr:street": "Rybná",
+    "addr:housenumber": "24",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "node/3617209532",
+   "lat": 50.087912,
+   "lon": 14.409628,
+   "kind": "tourism/hotel",
+   "name": "Apartment Charles Bridge - View",
+   "tags": {
+    "name": "Apartment Charles Bridge - View",
+    "tourism": "hotel",
+    "addr:street": "U Lužického semináře",
+    "addr:housenumber": "26",
+    "addr:postcode": "11800",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3621809577",
+   "lat": 50.085537,
+   "lon": 14.41527,
+   "kind": "tourism/guest_house",
+   "name": "Apartment house Anenská",
+   "tags": {
+    "name": "Apartment house Anenská",
+    "tourism": "guest_house",
+    "addr:street": "Anenská",
+    "addr:housenumber": "7",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/14045711067",
+   "lat": 50.083625,
+   "lon": 14.416668,
+   "kind": "tourism/apartment",
+   "name": "Apartment Konvikt",
+   "tags": {
+    "name": "Apartment Konvikt",
+    "tourism": "apartment",
+    "addr:street": "Konviktská",
+    "addr:housenumber": "997/13",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "phone": "+420 775 716 605"
+   }
+  },
+  {
+   "id": "node/5774054326",
+   "lat": 50.090242,
+   "lon": 14.426026,
+   "kind": "tourism/apartment",
+   "name": "Apartment Rybná 24",
+   "tags": {
+    "name": "Apartment Rybná 24",
+    "tourism": "apartment",
+    "addr:street": "Rybná",
+    "addr:housenumber": "716/24",
+    "addr:postcode": "11000",
+    "phone": "+420 737 615 631"
+   }
+  },
+  {
+   "id": "node/3112948757",
+   "lat": 50.08408,
+   "lon": 14.432399,
+   "kind": "tourism/hostel",
+   "name": "Apartments Jeruzalemská",
+   "tags": {
+    "name": "Apartments Jeruzalemská",
+    "tourism": "hostel",
+    "addr:street": "Jeruzalémská",
+    "addr:housenumber": "10",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "website": "http://www.accommodation-dasha.cz/"
+   }
+  },
+  {
+   "id": "node/3470883156",
+   "lat": 50.081688,
+   "lon": 14.426001,
+   "kind": "tourism/guest_house",
+   "name": "Apartments Jizera",
+   "tags": {
+    "name": "Apartments Jizera",
+    "tourism": "guest_house",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "36",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3470917442",
+   "lat": 50.080657,
+   "lon": 14.427681,
+   "kind": "tourism/hotel",
+   "name": "Apartments Jizera",
+   "tags": {
+    "name": "Apartments Jizera",
+    "tourism": "hotel",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "48",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4003737333",
+   "lat": 50.088147,
+   "lon": 14.418636,
+   "kind": "tourism/hotel",
+   "name": "Apartments Kaprova",
+   "tags": {
+    "name": "Apartments Kaprova",
+    "tourism": "hotel",
+    "addr:street": "Kaprova 14/13",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1"
+   }
+  },
+  {
+   "id": "node/3470944142",
+   "lat": 50.080744,
+   "lon": 14.424784,
+   "kind": "amenity/restaurant",
+   "name": "Apetit",
+   "tags": {
+    "name": "Apetit",
+    "amenity": "restaurant",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "30",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4223445634",
+   "lat": 50.090451,
+   "lon": 14.428079,
+   "kind": "amenity/cafe",
+   "name": "Apetit",
+   "tags": {
+    "name": "Apetit",
+    "amenity": "cafe",
+    "addr:street": "Revoluční",
+    "addr:housenumber": "12",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 07:00-19:00; Su 10:00-18:00; Sa 10:00-19:00",
+    "phone": "+420 222 329 865",
+    "website": "https://www.apetitpraha.cz/"
+   }
+  },
+  {
+   "id": "node/3531586091",
+   "lat": 50.09027,
+   "lon": 14.424535,
+   "kind": "amenity/restaurant",
+   "name": "Apetit Restaurant",
+   "tags": {
+    "name": "Apetit Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Dlouhá",
+    "addr:housenumber": "23",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 09:00-18:30; Sa-Su 10:00-18:00",
+    "phone": "+420 222 329 853",
+    "website": "https://www.apetitpraha.cz/pobocky/apetit-gastrokomplex-dlouha/"
+   }
+  },
+  {
+   "id": "node/11544180169",
+   "lat": 50.081369,
+   "lon": 14.425371,
+   "kind": "office/company",
+   "name": "Apify Technologies s.r.o.",
+   "tags": {
+    "name": "Apify Technologies s.r.o.",
+    "office": "company",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "704/36",
+    "addr:postcode": "11000",
+    "website": "https://apify.com"
+   }
+  },
+  {
+   "id": "node/14107378201",
+   "lat": 50.086272,
+   "lon": 14.426418,
+   "kind": "office/company",
+   "name": "Apify Technologies s.r.o.",
+   "tags": {
+    "name": "Apify Technologies s.r.o.",
+    "office": "company",
+    "addr:street": "Na Příkopě",
+    "addr:housenumber": "959/27",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://apify.com"
+   }
+  },
+  {
+   "id": "node/9621181235",
+   "lat": 50.087223,
+   "lon": 14.422572,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/5624028473",
+   "lat": 50.081104,
+   "lon": 14.416816,
+   "kind": "office/diplomatic",
+   "name": "Apoštolská nunciatura Vatikánského městského státu",
+   "tags": {
+    "name": "Apoštolská nunciatura Vatikánského městského státu",
+    "office": "diplomatic",
+    "phone": "+420 224 999 811"
+   }
+  },
+  {
+   "id": "node/2598483241",
+   "lat": 50.08597,
+   "lon": 14.421356,
+   "kind": "tourism/guest_house",
+   "name": "Arcadia Residence",
+   "tags": {
+    "name": "Arcadia Residence",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "id": "node/6190895689",
+   "lat": 50.084409,
+   "lon": 14.415795,
+   "kind": "amenity/cafe",
+   "name": "Archa U Prokůpků",
+   "tags": {
+    "name": "Archa U Prokůpků",
+    "amenity": "cafe",
+    "addr:street": "naprstkova 7"
+   }
+  },
+  {
+   "id": "node/6190999086",
+   "lat": 50.084429,
+   "lon": 14.415745,
+   "kind": "amenity/cafe",
+   "name": "Archa U Prokůpků",
+   "tags": {
+    "name": "Archa U Prokůpků",
+    "amenity": "cafe",
+    "addr:street": "Náprstkova",
+    "addr:housenumber": "214/7",
+    "opening_hours": "Mo-Su 09:30-23:30",
+    "phone": "+420 222221243"
+   }
+  },
+  {
+   "id": "node/354692388",
+   "lat": 50.089508,
+   "lon": 14.434176,
+   "kind": "amenity/theatre",
+   "name": "ARCHA+",
+   "tags": {
+    "name": "ARCHA+",
+    "amenity": "theatre",
+    "addr:street": "Na Poříčí",
+    "addr:housenumber": "1047/26",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "website": "https://www.archa-plus.cz/cz/"
+   }
+  },
+  {
+   "id": "node/334363026",
+   "lat": 50.090119,
+   "lon": 14.409047,
+   "kind": "office/research",
+   "name": "Archeologický ústav",
+   "tags": {
+    "name": "Archeologický ústav",
+    "office": "research",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+420 257 014 300",
+    "website": "https://www.arup.cas.cz/"
+   }
+  },
+  {
+   "id": "node/3617209519",
+   "lat": 50.085928,
+   "lon": 14.408697,
+   "kind": "tourism/hotel",
+   "name": "Archibald at the Charles Bridge",
+   "tags": {
+    "name": "Archibald at the Charles Bridge",
+    "tourism": "hotel",
+    "addr:street": "Na Kampě",
+    "addr:housenumber": "15",
+    "addr:postcode": "11800",
+    "addr:city": "Praha 1"
+   }
+  },
+  {
+   "id": "node/3421166130",
+   "lat": 50.07738,
+   "lon": 14.426865,
+   "kind": "tourism/hotel",
+   "name": "Archibald City",
+   "tags": {
+    "name": "Archibald City",
+    "tourism": "hotel",
+    "addr:street": "Žitná",
+    "addr:housenumber": "1319/33",
+    "addr:postcode": "110 00",
+    "phone": "+420 234 652 800",
+    "website": "http://www.archibald.cz"
+   }
+  },
+  {
+   "id": "node/2249429523",
+   "lat": 50.084205,
+   "lon": 14.432279,
+   "kind": "shop/antiques",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "shop": "antiques",
+    "addr:street": "Jeruzalémská",
+    "addr:housenumber": "10",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/4830447589",
+   "lat": 50.086582,
+   "lon": 14.432254,
+   "kind": "shop/antiques",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "shop": "antiques",
+    "addr:street": "Dlážděná",
+    "addr:housenumber": "4",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/1948155787",
+   "lat": 50.090218,
+   "lon": 14.435263,
+   "kind": "shop/bakery",
+   "name": "Arctic Bakehouse",
+   "tags": {
+    "name": "Arctic Bakehouse",
+    "shop": "bakery",
+    "addr:street": "Na Poříčí",
+    "addr:housenumber": "1064/31",
+    "opening_hours": "07:00-19:30",
+    "phone": "+420 771 140 048",
+    "website": "https://www.articbakehouse.cz/"
+   }
+  },
+  {
+   "id": "node/2821728420",
+   "lat": 50.077311,
+   "lon": 14.422078,
+   "kind": "amenity/brothel",
+   "name": "Ariadne",
+   "tags": {
+    "name": "Ariadne",
+    "amenity": "brothel"
+   }
+  },
+  {
+   "id": "node/3620123121",
+   "lat": 50.086379,
+   "lon": 14.418853,
+   "kind": "amenity/cafe",
+   "name": "Arieta",
+   "tags": {
+    "name": "Arieta",
+    "amenity": "cafe",
+    "addr:street": "Karlova",
+    "addr:housenumber": "25",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/5174846781",
+   "lat": 50.084608,
+   "lon": 14.424452,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "opening_hours": "Su-Th 10:00-20:00; Fr,Sa 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/14398882658",
+   "lat": 50.084587,
+   "lon": 14.424456,
+   "kind": "amenity/cafe",
+   "name": "Arket Café",
+   "tags": {
+    "name": "Arket Café",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/14286489820",
+   "lat": 50.085726,
+   "lon": 14.425273,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3530775054",
+   "lat": 50.081658,
+   "lon": 14.42055,
+   "kind": "amenity/restaurant",
+   "name": "Aroma",
+   "tags": {
+    "name": "Aroma",
+    "amenity": "restaurant",
+    "addr:street": "Vladislavova",
+    "addr:housenumber": "21",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Sa 10:00-23:00; Su 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/5431191022",
+   "lat": 50.086587,
+   "lon": 14.427989,
+   "kind": "amenity/cafe",
+   "name": "Art & Coffee",
+   "tags": {
+    "name": "Art & Coffee",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su 10:00-18:00",
+    "website": "https://art-n-coffee.cz/"
+   }
+  },
+  {
+   "id": "node/9726213651",
+   "lat": 50.080946,
+   "lon": 14.422558,
+   "kind": "shop/gift",
+   "name": "Art & Heart",
+   "tags": {
+    "name": "Art & Heart",
+    "shop": "gift",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/3620123109",
+   "lat": 50.085957,
+   "lon": 14.4145,
+   "kind": "amenity/cafe",
+   "name": "Art Cafe",
+   "tags": {
+    "name": "Art Cafe",
+    "amenity": "cafe",
+    "addr:street": "Karlova",
+    "addr:housenumber": "2",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 776 143 432"
+   }
+  },
+  {
+   "id": "node/6644519816",
+   "lat": 50.085601,
+   "lon": 14.414495,
+   "kind": "amenity/restaurant",
+   "name": "Art Café",
+   "tags": {
+    "name": "Art Café",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2504036068",
+   "lat": 50.082487,
+   "lon": 14.418012,
+   "kind": "amenity/bar",
+   "name": "Art Cafe - IMAGE Theatre Bar",
+   "tags": {
+    "name": "Art Cafe - IMAGE Theatre Bar",
+    "amenity": "bar",
+    "addr:street": "Národní",
+    "addr:housenumber": "25",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "17:00-01:00"
+   }
+  },
+  {
+   "id": "node/5627396015",
+   "lat": 50.085697,
+   "lon": 14.41903,
+   "kind": "shop/art",
+   "name": "Art Drama galery",
+   "tags": {
+    "name": "Art Drama galery",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/10098185619",
+   "lat": 50.087927,
+   "lon": 14.423123,
+   "kind": "shop/gift",
+   "name": "Art Gallery Exclusive Gifts",
+   "tags": {
+    "name": "Art Gallery Exclusive Gifts",
+    "shop": "gift",
+    "opening_hours": "10:00-20:00"
+   }
+  },
+  {
+   "id": "node/12298283801",
+   "lat": 50.08817,
+   "lon": 14.415707,
+   "kind": "tourism/apartment",
+   "name": "Art House Apartments by Adrez",
+   "tags": {
+    "name": "Art House Apartments by Adrez",
+    "tourism": "apartment",
+    "addr:street": "Křižovnická",
+    "addr:housenumber": "12",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "node/1412851103",
+   "lat": 50.087807,
+   "lon": 14.428201,
+   "kind": "amenity/restaurant",
+   "name": "Art Nouveau",
+   "tags": {
+    "name": "Art Nouveau",
+    "amenity": "restaurant",
+    "addr:street": "náměstí Republiky",
+    "addr:housenumber": "1090/5",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 12:00-23:00",
+    "phone": "+420 222 002 770",
+    "website": "https://www.francouzskarestaurace.cz/"
+   }
+  },
+  {
+   "id": "node/361241028",
+   "lat": 50.083924,
+   "lon": 14.427699,
+   "kind": "tourism/hotel",
+   "name": "Art Nouveau Palace Hotel",
+   "tags": {
+    "name": "Art Nouveau Palace Hotel",
+    "tourism": "hotel",
+    "addr:street": "Panská",
+    "addr:housenumber": "12",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha",
+    "phone": "+420 224 093 111"
+   }
+  },
+  {
+   "id": "node/12297621401",
+   "lat": 50.087649,
+   "lon": 14.406342,
+   "kind": "amenity/cafe",
+   "name": "Art Residence Prague",
+   "tags": {
+    "name": "Art Residence Prague",
+    "amenity": "cafe",
+    "addr:street": "Mostecká",
+    "addr:housenumber": "14",
+    "phone": "+420777713315",
+    "website": "https://www.artresidenceprague.com/"
+   }
+  },
+  {
+   "id": "node/6644552456",
+   "lat": 50.087274,
+   "lon": 14.407884,
+   "kind": "shop/gift",
+   "name": "Artěl design shop",
+   "tags": {
+    "name": "Artěl design shop",
+    "shop": "gift",
+    "opening_hours": "We-Mo 10:00-18:00; Tu off"
+   }
+  },
+  {
+   "id": "node/10553924719",
+   "lat": 50.077817,
+   "lon": 14.416432,
+   "kind": "shop/confectionery",
+   "name": "Artic bakehous",
+   "tags": {
+    "name": "Artic bakehous",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/9898501377",
+   "lat": 50.077709,
+   "lon": 14.416617,
+   "kind": "shop/bakery",
+   "name": "Artic Bakehouse",
+   "tags": {
+    "name": "Artic Bakehouse",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 07:00-19:30"
+   }
+  },
+  {
+   "id": "node/5564112123",
+   "lat": 50.084454,
+   "lon": 14.41889,
+   "kind": "amenity/cafe",
+   "name": "Artisan Cafe",
+   "tags": {
+    "name": "Artisan Cafe",
+    "amenity": "cafe",
+    "addr:street": "Vejvodova",
+    "addr:housenumber": "445/1",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Th 09:00-19:00; Fr 09:00-20:00; Sa 09:00-20:00; Su 09:00-19:00",
+    "phone": "+420 602 727 734",
+    "website": "https://artisancafe.choiceqr.com"
+   }
+  },
+  {
+   "id": "node/9501541068",
+   "lat": 50.086325,
+   "lon": 14.406493,
+   "kind": "shop/art",
+   "name": "Artisème",
+   "tags": {
+    "name": "Artisème",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/9621162226",
+   "lat": 50.081516,
+   "lon": 14.418041,
+   "kind": "shop/art",
+   "name": "Artkabinet Zíka",
+   "tags": {
+    "name": "Artkabinet Zíka",
+    "shop": "art",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13058563593",
+   "lat": 50.079158,
+   "lon": 14.415345,
+   "kind": "shop/books",
+   "name": "ArtMap",
+   "tags": {
+    "name": "ArtMap",
+    "shop": "books",
+    "contact:website": "https://www.artmap.cz"
+   }
+  },
+  {
+   "id": "node/12655897963",
+   "lat": 50.088846,
+   "lon": 14.417855,
+   "kind": "amenity/doctors",
+   "name": "Artmedica Clinic",
+   "tags": {
+    "name": "Artmedica Clinic",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "opening_hours": "Mo-Sa 09:00 - 16:00",
+    "phone": "+420 722 655 007",
+    "website": "https://artmedica.cz/"
+   }
+  },
+  {
+   "id": "node/4852064964",
+   "lat": 50.095806,
+   "lon": 14.428102,
+   "kind": "tourism/museum",
+   "name": "Artwall Gallery",
+   "tags": {
+    "name": "Artwall Gallery",
+    "tourism": "museum",
+    "addr:street": "nábřeží Kapitána Jaroše",
+    "addr:city": "Praha",
+    "opening_hours": "24/7",
+    "website": "https://www.artwallgallery.cz/"
+   }
+  },
+  {
+   "id": "node/14183082947",
+   "lat": 50.091136,
+   "lon": 14.429774,
+   "kind": "tourism/gallery",
+   "name": "ArtyLeo",
+   "tags": {
+    "name": "ArtyLeo",
+    "tourism": "gallery",
+    "addr:street": "Soukenická",
+    "addr:housenumber": "13",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1-Petrská čtvrť",
+    "website": "https://artyleo.com"
+   }
+  },
+  {
+   "id": "node/4158081889",
+   "lat": 50.091236,
+   "lon": 14.420972,
+   "kind": "amenity/restaurant",
+   "name": "Asian temple",
+   "tags": {
+    "name": "Asian temple",
+    "amenity": "restaurant",
+    "addr:street": "Bílkova",
+    "addr:housenumber": "13",
+    "opening_hours": "Th-Sa 12:00-01:00, Su-We 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/4184471422",
+   "lat": 50.078743,
+   "lon": 14.424518,
+   "kind": "amenity/restaurant",
+   "name": "Asmera",
+   "tags": {
+    "name": "Asmera",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3414032175",
+   "lat": 50.089706,
+   "lon": 14.419836,
+   "kind": "shop/bicycle",
+   "name": "Asoss",
+   "tags": {
+    "name": "Asoss",
+    "shop": "bicycle",
+    "addr:street": "Široká",
+    "addr:housenumber": "15",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 10:00-12:00,13:00-18:30; Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/3458892157",
+   "lat": 50.077451,
+   "lon": 14.424105,
+   "kind": "amenity/fast_food",
+   "name": "Aspendos",
+   "tags": {
+    "name": "Aspendos",
+    "amenity": "fast_food",
+    "opening_hours": "10:00-06:00"
+   }
+  },
+  {
+   "id": "node/3343392546",
+   "lat": 50.088077,
+   "lon": 14.419907,
+   "kind": "tourism/hotel",
+   "name": "Asten Hotels",
+   "tags": {
+    "name": "Asten Hotels",
+    "tourism": "hotel",
+    "addr:street": "Pařížská",
+    "addr:housenumber": "1",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4460856131",
+   "lat": 50.088868,
+   "lon": 14.426172,
+   "kind": "amenity/restaurant",
+   "name": "Astoria",
+   "tags": {
+    "name": "Astoria",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1977821253",
+   "lat": 50.087738,
+   "lon": 14.421907,
+   "kind": "amenity/cafe",
+   "name": "At the Bell",
+   "tags": {
+    "name": "At the Bell",
+    "amenity": "cafe",
+    "addr:street": "Staroměstské náměstí",
+    "addr:housenumber": "13",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3722785859",
+   "lat": 50.089557,
+   "lon": 14.426194,
+   "kind": "amenity/bar",
+   "name": "Atelier club",
+   "tags": {
+    "name": "Atelier club",
+    "amenity": "bar",
+    "addr:street": "Rybná",
+    "addr:housenumber": "16",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su,PH 00:00-00:00"
+   }
+  },
+  {
+   "id": "node/9621169418",
+   "lat": 50.079949,
+   "lon": 14.419591,
+   "kind": "shop/clothes",
+   "name": "Ateliér Donát",
+   "tags": {
+    "name": "Ateliér Donát",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:30-19:00; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/3391074373",
+   "lat": 50.084699,
+   "lon": 14.414058,
+   "kind": "amenity/restaurant",
+   "name": "Atelier Kalina",
+   "tags": {
+    "name": "Atelier Kalina",
+    "amenity": "restaurant",
+    "addr:street": "Karoliny Světlé",
+    "addr:housenumber": "34",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/13995512602",
+   "lat": 50.082228,
+   "lon": 14.424938,
+   "kind": "shop/clothes",
+   "name": "Ateliér Nelly",
+   "tags": {
+    "name": "Ateliér Nelly",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12750018858",
+   "lat": 50.08088,
+   "lon": 14.422565,
+   "kind": "amenity/bar",
+   "name": "Atlas",
+   "tags": {
+    "name": "Atlas",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/296606004",
+   "lat": 50.078544,
+   "lon": 14.426796,
+   "kind": "tourism/hostel",
+   "name": "Atlas Hostel",
+   "tags": {
+    "name": "Atlas Hostel",
+    "tourism": "hostel",
+    "addr:street": "Ve Smečkách",
+    "addr:housenumber": "603/13",
+    "addr:postcode": "11000"
+   }
+  },
+  {
+   "id": "node/3700612004",
+   "lat": 50.081506,
+   "lon": 14.419364,
+   "kind": "amenity/bureau_de_change",
+   "name": "ATM Point",
+   "tags": {
+    "name": "ATM Point",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Fr 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/9561493506",
+   "lat": 50.077905,
+   "lon": 14.427284,
+   "kind": "office/company",
+   "name": "Atmedia",
+   "tags": {
+    "name": "Atmedia",
+    "office": "company",
+    "phone": "+420 222 998 724",
+    "website": "https://www.atmedia.cz/"
+   }
+  },
+  {
+   "id": "node/4460856127",
+   "lat": 50.088361,
+   "lon": 14.426457,
+   "kind": "amenity/cafe",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3620035645",
+   "lat": 50.084045,
+   "lon": 14.413661,
+   "kind": "tourism/hotel",
+   "name": "Attractive",
+   "tags": {
+    "name": "Attractive",
+    "tourism": "hotel",
+    "addr:street": "Smetanovo nábřeží",
+    "addr:housenumber": "14",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3722751363",
+   "lat": 50.089087,
+   "lon": 14.422337,
+   "kind": "amenity/cafe",
+   "name": "Au Gourmand",
+   "tags": {
+    "name": "Au Gourmand",
+    "amenity": "cafe",
+    "addr:street": "Dlouhá",
+    "addr:housenumber": "614/10",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:30-20:00; Su 08:30-19:00",
+    "phone": "+420602305181",
+    "website": "https://augourmand.cz/"
+   }
+  },
+  {
+   "id": "node/1268311862",
+   "lat": 50.077964,
+   "lon": 14.419287,
+   "kind": "shop/jewelry",
+   "name": "Au Portal",
+   "tags": {
+    "name": "Au Portal",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-13:00, 13:30-17:00",
+    "phone": "+420 227 044 000"
+   }
+  },
+  {
+   "id": "node/3413996978",
+   "lat": 50.088398,
+   "lon": 14.419797,
+   "kind": "shop/watches",
+   "name": "Audemars Piguet",
+   "tags": {
+    "name": "Audemars Piguet",
+    "shop": "watches",
+    "addr:street": "Pařížská",
+    "addr:housenumber": "5",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-18:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/10732474685",
+   "lat": 50.088761,
+   "lon": 14.406276,
+   "kind": "tourism/hotel",
+   "name": "Augistine Hotel",
+   "tags": {
+    "name": "Augistine Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2532288331",
+   "lat": 50.089119,
+   "lon": 14.406718,
+   "kind": "tourism/hotel",
+   "name": "Augustine",
+   "tags": {
+    "name": "Augustine",
+    "tourism": "hotel",
+    "addr:street": "Letenská",
+    "addr:housenumber": "33/12",
+    "addr:postcode": "11800",
+    "addr:city": "Praha",
+    "phone": "+420 266 112 233",
+    "website": "www.augustinehotel.com/"
+   }
+  },
+  {
+   "id": "node/4583839512",
+   "lat": 50.085676,
+   "lon": 14.405164,
+   "kind": "tourism/gallery",
+   "name": "Aukce aukci",
+   "tags": {
+    "name": "Aukce aukci",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/10732467817",
+   "lat": 50.085681,
+   "lon": 14.405157,
+   "kind": "shop/art",
+   "name": "Aukce aukcí",
+   "tags": {
+    "name": "Aukce aukcí",
+    "shop": "art",
+    "opening_hours": "Mo-Fr 09:00-12:00, Mo-Th 13:00-17:00, Fr 13:00-15:00",
+    "website": "https://www.aukceaukci.cz"
+   }
+  },
+  {
+   "id": "node/6510505247",
+   "lat": 50.086144,
+   "lon": 14.431741,
+   "kind": "shop/yes",
+   "name": "Aukční síň",
+   "tags": {
+    "name": "Aukční síň",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4770253649",
+   "lat": 50.085011,
+   "lon": 14.429523,
+   "kind": "shop/optician",
+   "name": "Aura",
+   "tags": {
+    "name": "Aura",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/13504301541",
+   "lat": 50.085962,
+   "lon": 14.433604,
+   "kind": "shop/optician",
+   "name": "Aura oční optika",
+   "tags": {
+    "name": "Aura oční optika",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/5063209822",
+   "lat": 50.089561,
+   "lon": 14.420102,
+   "kind": "amenity/bureau_de_change",
+   "name": "Auraaktiv.cz",
+   "tags": {
+    "name": "Auraaktiv.cz",
+    "amenity": "bureau_de_change",
+    "addr:street": "Široká",
+    "addr:housenumber": "22",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa,Su 10:00-19:00",
+    "website": "http://auraaktiv.cz/"
+   }
+  },
+  {
+   "id": "node/13722856950",
+   "lat": 50.087483,
+   "lon": 14.427613,
+   "kind": "shop/collector",
+   "name": "Aurum Bohemica",
+   "tags": {
+    "name": "Aurum Bohemica",
+    "shop": "collector",
+    "opening_hours": "Mo-Fr 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/3278391835",
+   "lat": 50.085426,
+   "lon": 14.417586,
+   "kind": "amenity/bar",
+   "name": "Autentista",
+   "tags": {
+    "name": "Autentista",
+    "amenity": "bar",
+    "addr:street": "Řetězová",
+    "addr:housenumber": "244/10",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4197633725",
+   "lat": 50.08358,
+   "lon": 14.432321,
+   "kind": "amenity/restaurant",
+   "name": "Autoklub",
+   "tags": {
+    "name": "Autoklub",
+    "amenity": "restaurant",
+    "addr:street": "Opletalova",
+    "addr:housenumber": "29",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/3219844239",
+   "lat": 50.087127,
+   "lon": 14.434218,
+   "kind": "amenity/restaurant",
+   "name": "Automat Hybernská",
+   "tags": {
+    "name": "Automat Hybernská",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5616961024",
+   "lat": 50.082463,
+   "lon": 14.429602,
+   "kind": "amenity/car_rental",
+   "name": "Autopůjčovna Carlove",
+   "tags": {
+    "name": "Autopůjčovna Carlove",
+    "amenity": "car_rental",
+    "addr:street": "Politických vězňů",
+    "addr:housenumber": "912/10",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Su 08:00-18:00",
+    "phone": "+420608131151",
+    "website": "https://www.carlove.cz/"
+   }
+  },
+  {
+   "id": "node/4223445629",
+   "lat": 50.090175,
+   "lon": 14.428171,
+   "kind": "shop/bakery",
+   "name": "Aux Merveilleux",
+   "tags": {
+    "name": "Aux Merveilleux",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa,Su 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/3475476023",
+   "lat": 50.088099,
+   "lon": 14.432305,
+   "kind": "amenity/pharmacy",
+   "name": "Ave",
+   "tags": {
+    "name": "Ave",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "contact:phone": "+420 601 201 489",
+    "contact:website": "http://www.lekarnaave.cz"
+   }
+  },
+  {
+   "id": "node/9406664869",
+   "lat": 50.083223,
+   "lon": 14.422606,
+   "kind": "amenity/pharmacy",
+   "name": "Ave",
+   "tags": {
+    "name": "Ave",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa,Su 09:00-19:00",
+    "contact:phone": "+420 601 201 485",
+    "contact:website": "https://www.lekarnaave.cz/"
+   }
+  },
+  {
+   "id": "node/9629368996",
+   "lat": 50.083347,
+   "lon": 14.422375,
+   "kind": "amenity/pharmacy",
+   "name": "AVE",
+   "tags": {
+    "name": "AVE",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa,Su 09:00-19:00",
+    "website": "https://www.lekarnaave.cz/"
+   }
+  },
+  {
+   "id": "node/4412236192",
+   "lat": 50.092319,
+   "lon": 14.43363,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/10289407018",
+   "lat": 50.084698,
+   "lon": 14.426686,
+   "kind": "amenity/bureau_de_change",
+   "name": "AZUL PRAHA s.r.o",
+   "tags": {
+    "name": "AZUL PRAHA s.r.o",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/4771268088",
+   "lat": 50.081435,
+   "lon": 14.42945,
+   "kind": "shop/hairdresser",
+   "name": "B&B",
+   "tags": {
+    "name": "B&B",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 10:00-21:00",
+    "phone": "+420 224235517"
+   }
+  },
+  {
+   "id": "node/10918042809",
+   "lat": 50.090084,
+   "lon": 14.418263,
+   "kind": "amenity/bureau_de_change",
+   "name": "B2Cash",
+   "tags": {
+    "name": "B2Cash",
+    "amenity": "bureau_de_change",
+    "addr:street": "Maiselova",
+    "addr:housenumber": "19",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-17:00",
+    "phone": "+420 602 375 977",
+    "website": "https://b2.cash/"
+   }
+  },
+  {
+   "id": "node/1324754016",
+   "lat": 50.091211,
+   "lon": 14.42583,
+   "kind": "amenity/restaurant",
+   "name": "B4 Cafe pub",
+   "tags": {
+    "name": "B4 Cafe pub",
+    "amenity": "restaurant",
+    "addr:street": "Haštalská",
+    "addr:housenumber": "20",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/5043419221",
+   "lat": 50.080053,
+   "lon": 14.416611,
+   "kind": "shop/gift",
+   "name": "BackYard",
+   "tags": {
+    "name": "BackYard",
+    "shop": "gift",
+    "addr:street": "V Jirchářích",
+    "addr:housenumber": "150/8",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Fr 13:00-19:00",
+    "phone": "+420 605128501",
+    "website": "https://www.back-yard.cz/"
+   }
+  },
+  {
+   "id": "node/9629386112",
+   "lat": 50.083397,
+   "lon": 14.422451,
+   "kind": "shop/bag",
+   "name": "Bag & Bag",
+   "tags": {
+    "name": "Bag & Bag",
+    "shop": "bag",
+    "opening_hours": "Su 10:00-20:00; Mo-Sa 09:30-21:00"
+   }
+  },
+  {
+   "id": "node/4460651226",
+   "lat": 50.089854,
+   "lon": 14.409924,
+   "kind": "amenity/restaurant",
+   "name": "Bagel Lounge Malostranska",
+   "tags": {
+    "name": "Bagel Lounge Malostranska",
+    "amenity": "restaurant",
+    "opening_hours": "\"there is a sign, but no hours/times given\"",
+    "contact:phone": "+420 775 290 255",
+    "contact:website": "https://malostranska.bagellounge.cz/"
+   }
+  },
+  {
+   "id": "node/12123917422",
+   "lat": 50.089754,
+   "lon": 14.430006,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa-Su 09:00-22:00",
+    "phone": "+420 731 212 311",
+    "website": "https://www.bb.cz/pobocky/palladium"
+   }
+  },
+  {
+   "id": "node/2256049932",
+   "lat": 50.082361,
+   "lon": 14.418606,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "addr:street": "Národní",
+    "addr:housenumber": "27",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Fr 07:00-01:00, Sa 08:00-01:00, Su 08:00-23:00, Mo-Th 07:00-24:00",
+    "phone": "+420 724 647 833",
+    "website": "https://www.bb.cz/"
+   }
+  },
+  {
+   "id": "node/3104085229",
+   "lat": 50.080584,
+   "lon": 14.423782,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "addr:street": "Vodičkova",
+    "addr:housenumber": "21",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+420 724 218 466",
+    "website": "https://www.bb.cz/"
+   }
+  },
+  {
+   "id": "node/3154098669",
+   "lat": 50.090167,
+   "lon": 14.436125,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "addr:street": "Na Poříčí",
+    "addr:housenumber": "42",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 07:00-23:00; Sa,Su 08:00-23:00",
+    "phone": "+420 773 747 906",
+    "website": "https://www.bb.cz/"
+   }
+  },
+  {
+   "id": "node/3334816110",
+   "lat": 50.088534,
+   "lon": 14.416855,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "addr:street": "Kaprova",
+    "addr:housenumber": "20/3",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su 08:00-22:00",
+    "phone": "+420 734 683 749",
+    "website": "https://www.bb.cz/pobocky/kaprova"
+   }
+  },
+  {
+   "id": "node/3540689264",
+   "lat": 50.080301,
+   "lon": 14.428371,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "opening_hours": "Mo,Tu 07:30-02:00, We-Fr 07:30-03:00, Sa 08:00-03:00, Su 08:00-02:00"
+   }
+  },
+  {
+   "id": "node/4416320890",
+   "lat": 50.083723,
+   "lon": 14.422576,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "addr:street": "28. října",
+    "opening_hours": "Mo-Su 07:00-23:00"
+   }
+  },
+  {
+   "id": "node/6200901640",
+   "lat": 50.083097,
+   "lon": 14.433511,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "node/6760245786",
+   "lat": 50.085953,
+   "lon": 14.416841,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Th, Su 08:00-23:00; Fr, Sa 08:00-00:00"
+   }
+  },
+  {
+   "id": "node/9721258335",
+   "lat": 50.086287,
+   "lon": 14.422616,
+   "kind": "amenity/fast_food",
+   "name": "Bageterie Boulevard",
+   "tags": {
+    "name": "Bageterie Boulevard",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 08:00-23:00; Sa,Su 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/296651091",
+   "lat": 50.087837,
+   "lon": 14.409363,
+   "kind": "shop/bakery",
+   "name": "Bakeshop",
+   "tags": {
+    "name": "Bakeshop",
+    "shop": "bakery",
+    "addr:street": "U Lužického semináře",
+    "addr:housenumber": "99/22",
+    "addr:postcode": "11800",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "website": "https://bakeshop.cz/"
+   }
+  },
+  {
+   "id": "node/989045390",
+   "lat": 50.089693,
+   "lon": 14.422312,
+   "kind": "amenity/food_court",
+   "name": "Bakeshop",
+   "tags": {
+    "name": "Bakeshop",
+    "amenity": "food_court",
+    "shop": "bakery",
+    "addr:street": "Kozí",
+    "addr:housenumber": "1",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "phone": "+420 222 316 823",
+    "website": "https://www.bakeshop.cz/"
+   }
+  },
+  {
+   "id": "node/3722785865",
+   "lat": 50.090071,
+   "lon": 14.424824,
+   "kind": "amenity/fast_food",
+   "name": "Baku Fast Food",
+   "tags": {
+    "name": "Baku Fast Food",
+    "amenity": "fast_food",
+    "addr:street": "Dlouhá",
+    "addr:housenumber": "30",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1"
+   }
+  },
+  {
+   "id": "node/9621153064",
+   "lat": 50.081347,
+   "lon": 14.418166,
+   "kind": "amenity/bar",
+   "name": "Balbi",
+   "tags": {
+    "name": "Balbi",
+    "amenity": "bar",
+    "opening_hours": "Tu-Sa 16:00-02:00"
+   }
+  },
+  {
+   "id": "node/7231312686",
+   "lat": 50.083315,
+   "lon": 14.423124,
+   "kind": "shop/cosmetics",
+   "name": "Balcony Bar",
+   "tags": {
+    "name": "Balcony Bar",
+    "shop": "cosmetics",
+    "addr:street": "Jungmannovo náměstí",
+    "addr:housenumber": "17",
+    "addr:postcode": "110 00",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/9726197553",
+   "lat": 50.083193,
+   "lon": 14.423178,
+   "kind": "amenity/bar",
+   "name": "Balcony Bar",
+   "tags": {
+    "name": "Balcony Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Sa 17:00-01:00"
+   }
+  },
+  {
+   "id": "node/9726222774",
+   "lat": 50.085607,
+   "lon": 14.424137,
+   "kind": "shop/clothes",
+   "name": "Baldinini",
+   "tags": {
+    "name": "Baldinini",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 22:00-19:00, Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/12813865153",
+   "lat": 50.089157,
+   "lon": 14.419346,
+   "kind": "shop/clothes",
+   "name": "Balenciaga",
+   "tags": {
+    "name": "Balenciaga",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/9714387390",
+   "lat": 50.090092,
+   "lon": 14.435938,
+   "kind": "amenity/casino",
+   "name": "Banco",
+   "tags": {
+    "name": "Banco",
+    "amenity": "casino",
+    "opening_hours": "Mo-Su 16:00-02:00"
+   }
+  },
+  {
+   "id": "node/12578962100",
+   "lat": 50.085921,
+   "lon": 14.426574,
+   "kind": "amenity/casino",
+   "name": "BANCO CASINO",
+   "tags": {
+    "name": "BANCO CASINO",
+    "amenity": "casino",
+    "addr:street": "Na Příkopě",
+    "addr:housenumber": "857/18",
+    "addr:postcode": "11000",
+    "opening_hours": "24/7",
+    "phone": "+420734720833",
+    "website": "https://banco-casino.cz/"
+   }
+  },
+  {
+   "id": "node/11144449088",
+   "lat": 50.091164,
+   "lon": 14.426997,
+   "kind": "amenity/fast_food",
+   "name": "Banh Mi Makers",
+   "tags": {
+    "name": "Banh Mi Makers",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:30-21:00; Sa,Su,PH 11:00-21:00"
+   }
+  },
+  {
+   "id": "node/3722734861",
+   "lat": 50.090429,
+   "lon": 14.42604,
+   "kind": "amenity/restaurant",
+   "name": "banh-mi-ba",
+   "tags": {
+    "name": "banh-mi-ba",
+    "amenity": "restaurant",
+    "addr:street": "Rybná",
+    "addr:housenumber": "26",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo 11:00-21:00; Tu-Su 11:00-23:00",
+    "phone": "+420 739634953"
+   }
+  },
+  {
+   "id": "way/431095589",
+   "lat": 50.084009,
+   "lon": 14.434646,
+   "kind": "amenity/restaurant",
+   "name": "banh-mi-ba",
+   "tags": {
+    "name": "banh-mi-ba",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 10:00-21:00; Fr-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/5253474134",
+   "lat": 50.083944,
+   "lon": 14.428083,
+   "kind": "amenity/restaurant",
+   "name": "Banh-mi-ba",
+   "tags": {
+    "name": "Banh-mi-ba",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/11030408669",
+   "lat": 50.089961,
+   "lon": 14.426887,
+   "kind": "amenity/cafe",
+   "name": "Banhadacafe",
+   "tags": {
+    "name": "Banhadacafe",
+    "amenity": "cafe",
+    "addr:street": "Benediktská",
+    "addr:housenumber": "7",
+    "addr:postcode": "110 00",
+    "addr:city": "Staré Město"
+   }
+  },
+  {
+   "id": "node/9758369224",
+   "lat": 50.079014,
+   "lon": 14.42053,
+   "kind": "amenity/bank",
+   "name": "Banka Creditas",
+   "tags": {
+    "name": "Banka Creditas",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-12:00,12:30-17:00; We 09:00-12:00,12:30-18:00"
+   }
+  },
+  {
+   "id": "node/12294141101",
+   "lat": 50.086148,
+   "lon": 14.420213,
+   "kind": "tourism/gallery",
+   "name": "Banksy Museum",
+   "tags": {
+    "name": "Banksy Museum",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/6833174229",
+   "lat": 50.080164,
+   "lon": 14.42097,
+   "kind": "amenity/restaurant",
+   "name": "BaoBao",
+   "tags": {
+    "name": "BaoBao",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3530690947",
+   "lat": 50.079875,
+   "lon": 14.416324,
+   "kind": "amenity/pub",
+   "name": "Bar 23",
+   "tags": {
+    "name": "Bar 23",
+    "amenity": "pub",
+    "addr:street": "Křemencova",
+    "addr:housenumber": "23",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/9168967619",
+   "lat": 50.078666,
+   "lon": 14.422775,
+   "kind": "amenity/bar",
+   "name": "Bar 69",
+   "tags": {
+    "name": "Bar 69",
+    "amenity": "bar",
+    "addr:street": "Navrátilova",
+    "addr:housenumber": "666/7",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 736 780 795"
+   }
+  },
+  {
+   "id": "node/2560046107",
+   "lat": 50.07966,
+   "lon": 14.414957,
+   "kind": "amenity/bar",
+   "name": "Bar No. 7",
+   "tags": {
+    "name": "Bar No. 7",
+    "amenity": "bar",
+    "addr:street": "Na Struze",
+    "addr:housenumber": "7",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "contact:phone": "+420 720 659 586"
+   }
+  },
+  {
+   "id": "node/4197633728",
+   "lat": 50.082289,
+   "lon": 14.431418,
+   "kind": "amenity/bar",
+   "name": "Bar Pohoda",
+   "tags": {
+    "name": "Bar Pohoda",
+    "amenity": "bar",
+    "addr:street": "Opletalova",
+    "addr:housenumber": "28",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4460955049",
+   "lat": 50.088707,
+   "lon": 14.42359,
+   "kind": "amenity/bar",
+   "name": "Bar&Books",
+   "tags": {
+    "name": "Bar&Books",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3467465883",
+   "lat": 50.082197,
+   "lon": 14.431326,
+   "kind": "amenity/restaurant",
+   "name": "Barakat",
+   "tags": {
+    "name": "Barakat",
+    "amenity": "restaurant",
+    "addr:street": "Opletalova",
+    "addr:housenumber": "28",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/12066658769",
+   "lat": 50.090254,
+   "lon": 14.422508,
+   "kind": "amenity/restaurant",
+   "name": "Baraqa",
+   "tags": {
+    "name": "Baraqa",
+    "amenity": "restaurant",
+    "addr:street": "Kozí",
+    "addr:housenumber": "915/7",
+    "addr:postcode": "110 00"
+   }
+  },
+  {
+   "id": "node/11235878437",
+   "lat": 50.090494,
+   "lon": 14.422402,
+   "kind": "amenity/restaurant",
+   "name": "Baraqa Georgian cuisine",
+   "tags": {
+    "name": "Baraqa Georgian cuisine",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3617592235",
+   "lat": 50.079342,
+   "lon": 14.428592,
+   "kind": "shop/hairdresser",
+   "name": "Barberland",
+   "tags": {
+    "name": "Barberland",
+    "shop": "hairdresser",
+    "addr:street": "Krakovská",
+    "addr:housenumber": "1307/22",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/2904071149",
+   "lat": 50.087437,
+   "lon": 14.426092,
+   "kind": "tourism/hotel",
+   "name": "Barceló Old Town Praha",
+   "tags": {
+    "name": "Barceló Old Town Praha",
+    "tourism": "hotel",
+    "addr:street": "Celetná",
+    "addr:housenumber": "29",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "phone": "+420 222 337 111",
+    "website": "https://www.barcelo.com/"
+   }
+  },
+  {
+   "id": "node/7836478785",
+   "lat": 50.084249,
+   "lon": 14.427622,
+   "kind": "shop/shoes",
+   "name": "Barefoot",
+   "tags": {
+    "name": "Barefoot",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/4318215339",
+   "lat": 50.089644,
+   "lon": 14.433757,
+   "kind": "amenity/cafe",
+   "name": "Barista",
+   "tags": {
+    "name": "Barista",
+    "amenity": "cafe",
+    "addr:street": "Na Poříčí",
+    "addr:housenumber": "24",
+    "addr:postcode": "11000",
+    "addr:city": "Praha 1",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+420 727 963 540"
+   }
+  },
+  {
+   "id": "node/3902942536",
+   "lat": 50.086799,
+   "lon": 14.416515,
+   "kind": "tourism/attraction",
+   "name": "Barokní knihovní sál",
+   "tags": {
+    "name": "Barokní knihovní sál",
+    "tourism": "attraction",
+    "website": "https://www.klementinum.com/"
+   }
+  },
+  {
+   "id": "node/4590640591",
+   "lat": 50.0899,
+   "lon": 14.423531,
+   "kind": "amenity/bar",
+   "name": "Bars",
+   "tags": {
+    "name": "Bars",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/9621132522",
+   "lat": 50.082079,
+   "lon": 14.41754,
+   "kind": "amenity/fast_food",
+   "name": "Basak",
+   "tags": {
+    "name": "Basak",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 11:30-21:00"
+   }
+  },
+  {
+   "id": "node/12741183681",
+   "lat": 50.089185,
+   "lon": 14.420139,
+   "kind": "amenity/fast_food",
+   "name": "Basak Hotdog",
+   "tags": {
+    "name": "Basak Hotdog",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 11:30-20:00"
+   }
+  },
+  {
+   "id": "node/12894853796",
+   "lat": 50.08981,
+   "lon": 14.429683,
+   "kind": "amenity/cafe",
+   "name": "Basics coffee",
+   "tags": {
+    "name": "Basics coffee",
+    "amenity": "cafe",
+    "addr:street": "náměstí Republiky",
+    "addr:housenumber": "1078/1",
+    "addr:postcode": "11000",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00",
+    "phone": "+420 222 220 777",
+    "website": "https://basicscoffee.cz/"
+   }
+  },
+  {
+   "id": "node/3726736985",
+   "lat": 50.077931,
+   "lon": 14.416468,
+   "kind": "amenity/bar",
+   "name": "Bassotto",
+   "tags": {
+    "name": "Bassotto",
+    "amenity": "bar",
+    "addr:street": "Pštrossova",
+    "addr:housenumber": "4",
+    "addr:postcode": "11000",
+    "addr:city": "Praha"
+   }
+  },
+  {
+   "id": "node/4714988550",
+   "lat": 50.085857,
+   "lon": 14.427672,
+   "kind": "amenity/restaurant",
+   "name": "Basu",
+   "tags": {
+    "name": "Basu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/366277849",
+   "lat": 50.083631,
+   "lon": 14.42384,
+   "kind": "shop/shoes",
+   "name": "Baťa",
+   "tags": {
+    "name": "Baťa",
+    "shop": "shoes",
+    "addr:street": "Václavské náměstí",
+    "addr:housenumber": "6",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "website": "https://www.bata.cz/"
+   }
+  },
+  {
+   "id": "node/3722785868",
+   "lat": 50.089599,
+   "lon": 14.425795,
+   "kind": "amenity/fast_food",
+   "name": "Bauman Burger & Pizza",
+   "tags": {
+    "name": "Bauman Burger & Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Masná",
+    "addr:housenumber": "686/20",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo,Su 10:00-22:00; Tu-Sa 10:00-24:00",
+    "website": "http://www.baumanbakery.cz/"
+   }
+  },
+  {
+   "id": "node/3722785863",
+   "lat": 50.089593,
+   "lon": 14.42566,
+   "kind": "amenity/bar",
+   "name": "Bauman Café - Bar",
+   "tags": {
+    "name": "Bauman Café - Bar",
+    "amenity": "bar",
+    "addr:street": "Masná",
+    "addr:housenumber": "686/20",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "website": "http://www.baumanbakery.cz/"
+   }
+  },
+  {
+   "id": "node/3104085028",
+   "lat": 50.079933,
+   "lon": 14.423756,
+   "kind": "shop/music",
+   "name": "Bazar CD",
+   "tags": {
+    "name": "Bazar CD",
+    "shop": "music",
+    "addr:street": "Školská",
+    "addr:housenumber": "36",
+    "addr:postcode": "11000",
+    "addr:city": "Praha",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-14:00",
+    "website": "https://www.bazar-cd.cz/"
+   }
+  },
+  {
+   "id": "node/4318215345",
+   "lat": 50.089764,
+   "lon": 14.43578,
+   "kind": "leisure/swimming_pool",
+   "name": "Bazén AXA",
+   "tags": {
+    "name": "Bazén AXA",
+    "leisure": "swimming_pool"
+   }
+  },
+  {
+   "id": "node/6435068585",
+   "lat": 50.086144,
+   "lon": 14.417046,
+   "kind": "shop/bakery",
+   "name": "bb gelato",
+   "tags": {
+    "name": "bb gelato",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13198446687",
+   "lat": 50.081913,
+   "lon": 14.419481,
+   "kind": "amenity/cafe",
+   "name": "be cafe",
+   "tags": {
+    "name": "be cafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa,Su 08:00-21:00"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4226 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "washington-d-c",
+ "point": {
+  "lat": 38.895,
+  "lon": -77.03667
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:56:27.504Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:54:43Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4349652336",
+   "lat": 38.896315,
+   "lon": -77.026385,
+   "kind": "amenity/fast_food",
+   "name": "&pizza",
+   "tags": {
+    "name": "&pizza",
+    "amenity": "fast_food",
+    "addr:street": "E street northwest",
+    "addr:housenumber": "1005",
+    "addr:postcode": "20004",
+    "addr:city": "Washington DC",
+    "phone": "+1-202-558-7549",
+    "website": "https://andpizza.com/"
+   }
+  },
+  {
+   "id": "node/4675755558",
+   "lat": 38.897189,
+   "lon": -77.049573,
+   "kind": "amenity/fast_food",
+   "name": "&pizza",
+   "tags": {
+    "name": "&pizza",
+    "amenity": "fast_food",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "2224",
+    "addr:postcode": "20037",
+    "addr:city": "Washington",
+    "phone": "+1 202-849-8497"
+   }
+  },
+  {
+   "id": "node/13194697650",
+   "lat": 38.895575,
+   "lon": -77.026127,
+   "kind": "amenity/parking_entrance",
+   "name": "1001 Pennsylvania Avenue Parking",
+   "tags": {
+    "name": "1001 Pennsylvania Avenue Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2276095855",
+   "lat": 38.895914,
+   "lon": -77.026064,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th and E St NW",
+   "tags": {
+    "name": "10th and E St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398610",
+   "lat": 38.898251,
+   "lon": -77.026237,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th and G St NW",
+   "tags": {
+    "name": "10th and G St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095566",
+   "lat": 38.893028,
+   "lon": -77.026013,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th St and Constitution Ave NW",
+   "tags": {
+    "name": "10th St and Constitution Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/13194611444",
+   "lat": 38.895744,
+   "lon": -77.027302,
+   "kind": "amenity/parking_entrance",
+   "name": "1111 Pennsylvania Avenue Parking",
+   "tags": {
+    "name": "1111 Pennsylvania Avenue Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/2276095430",
+   "lat": 38.897857,
+   "lon": -77.026912,
+   "kind": "amenity/bicycle_rental",
+   "name": "11th and F St NW",
+   "tags": {
+    "name": "11th and F St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10943841519",
+   "lat": 38.90111,
+   "lon": -77.028062,
+   "kind": "amenity/bicycle_rental",
+   "name": "12th St & New York Ave NW",
+   "tags": {
+    "name": "12th St & New York Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095138",
+   "lat": 38.900266,
+   "lon": -77.029978,
+   "kind": "amenity/bicycle_rental",
+   "name": "13th St and New York Ave NW",
+   "tags": {
+    "name": "13th St and New York Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/1837939283",
+   "lat": 38.894523,
+   "lon": -77.031637,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & D St NW / Ronald Reagan Building",
+   "tags": {
+    "name": "14th & D St NW / Ronald Reagan Building",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095564",
+   "lat": 38.898069,
+   "lon": -77.031823,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th and G St NW",
+   "tags": {
+    "name": "14th and G St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/4152373923",
+   "lat": 38.903613,
+   "lon": -77.031744,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th and L",
+   "tags": {
+    "name": "14th and L",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/8048214263",
+   "lat": 38.902036,
+   "lon": -77.035061,
+   "kind": "office/yes",
+   "name": "1500 K Street",
+   "tags": {
+    "name": "1500 K Street",
+    "office": "yes",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1500",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/3357099864",
+   "lat": 38.904021,
+   "lon": -77.034648,
+   "kind": "amenity/bicycle_rental",
+   "name": "15th & L St. NW",
+   "tags": {
+    "name": "15th & L St. NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095114",
+   "lat": 38.902,
+   "lon": -77.03353,
+   "kind": "amenity/bicycle_rental",
+   "name": "15th and K St NW",
+   "tags": {
+    "name": "15th and K St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398424",
+   "lat": 38.905432,
+   "lon": -77.034676,
+   "kind": "amenity/bicycle_rental",
+   "name": "15th and M St NW",
+   "tags": {
+    "name": "15th and M St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398420",
+   "lat": 38.892252,
+   "lon": -77.033236,
+   "kind": "amenity/bicycle_rental",
+   "name": "15th St and Constitution Ave NW",
+   "tags": {
+    "name": "15th St and Constitution Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398445",
+   "lat": 38.896484,
+   "lon": -77.033336,
+   "kind": "amenity/bicycle_rental",
+   "name": "15th St and Pennsylvania Ave NW",
+   "tags": {
+    "name": "15th St and Pennsylvania Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/13438400789",
+   "lat": 38.902677,
+   "lon": -77.035866,
+   "kind": "amenity/bicycle_rental",
+   "name": "16th & K St NW/BLM Plaza",
+   "tags": {
+    "name": "16th & K St NW/BLM Plaza",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/4436161152",
+   "lat": 38.903868,
+   "lon": -77.039332,
+   "kind": "amenity/parking_entrance",
+   "name": "1707 L Parking",
+   "tags": {
+    "name": "1707 L Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/4064370444",
+   "lat": 38.89841,
+   "lon": -77.039869,
+   "kind": "amenity/bicycle_rental",
+   "name": "17th & G St NW",
+   "tags": {
+    "name": "17th & G St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094954",
+   "lat": 38.902755,
+   "lon": -77.038638,
+   "kind": "amenity/bicycle_rental",
+   "name": "17th and K St NW",
+   "tags": {
+    "name": "17th and K St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094928",
+   "lat": 38.902061,
+   "lon": -77.038322,
+   "kind": "amenity/bicycle_rental",
+   "name": "17th and K St NW / Farragut Square",
+   "tags": {
+    "name": "17th and K St NW / Farragut Square",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/5529547492",
+   "lat": 38.888131,
+   "lon": -77.038404,
+   "kind": "amenity/bicycle_rental",
+   "name": "17th St & Independence Ave SW",
+   "tags": {
+    "name": "17th St & Independence Ave SW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10943825352",
+   "lat": 38.896611,
+   "lon": -77.039784,
+   "kind": "amenity/bicycle_rental",
+   "name": "17th St & New York Ave NW",
+   "tags": {
+    "name": "17th St & New York Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10943825364",
+   "lat": 38.903822,
+   "lon": -77.042424,
+   "kind": "amenity/bicycle_rental",
+   "name": "18th & L St NW",
+   "tags": {
+    "name": "18th & L St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398206",
+   "lat": 38.893508,
+   "lon": -77.041527,
+   "kind": "amenity/bicycle_rental",
+   "name": "18th and C St NW",
+   "tags": {
+    "name": "18th and C St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095842",
+   "lat": 38.899656,
+   "lon": -77.041452,
+   "kind": "amenity/bicycle_rental",
+   "name": "18th St and Pennsylvania Ave NW",
+   "tags": {
+    "name": "18th St and Pennsylvania Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095366",
+   "lat": 38.8952,
+   "lon": -77.0436,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th & E Street NW",
+   "tags": {
+    "name": "19th & E Street NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/4064368993",
+   "lat": 38.89839,
+   "lon": -77.043196,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th & G St NW",
+   "tags": {
+    "name": "19th & G St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10943825370",
+   "lat": 38.901577,
+   "lon": -77.043361,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th & I St NW",
+   "tags": {
+    "name": "19th & I St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094977",
+   "lat": 38.903308,
+   "lon": -77.043819,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th and L St NW",
+   "tags": {
+    "name": "19th and L St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095520",
+   "lat": 38.8923,
+   "lon": -77.0436,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th St & Constitution Ave NW",
+   "tags": {
+    "name": "19th St & Constitution Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095482",
+   "lat": 38.9003,
+   "lon": -77.0429,
+   "kind": "amenity/bicycle_rental",
+   "name": "19th St and Pennsylvania Ave NW",
+   "tags": {
+    "name": "19th St and Pennsylvania Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/12528246338",
+   "lat": 38.90185,
+   "lon": -77.044745,
+   "kind": "amenity/parking_entrance",
+   "name": "2000 K Street Parking",
+   "tags": {
+    "name": "2000 K Street Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/13438425319",
+   "lat": 38.90155,
+   "lon": -77.045021,
+   "kind": "amenity/bicycle_rental",
+   "name": "20th & I St NW",
+   "tags": {
+    "name": "20th & I St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094904",
+   "lat": 38.896321,
+   "lon": -77.045018,
+   "kind": "amenity/bicycle_rental",
+   "name": "20th and E St NW",
+   "tags": {
+    "name": "20th and E St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094868",
+   "lat": 38.903584,
+   "lon": -77.044789,
+   "kind": "amenity/bicycle_rental",
+   "name": "20th and L St NW",
+   "tags": {
+    "name": "20th and L St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095381",
+   "lat": 38.894722,
+   "lon": -77.045128,
+   "kind": "amenity/bicycle_rental",
+   "name": "20th St & Virginia Ave NW",
+   "tags": {
+    "name": "20th St & Virginia Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10943841514",
+   "lat": 38.900717,
+   "lon": -77.04645,
+   "kind": "amenity/bicycle_rental",
+   "name": "21st & I St NW",
+   "tags": {
+    "name": "21st & I St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/9749571308",
+   "lat": 38.898313,
+   "lon": -77.046897,
+   "kind": "amenity/bicycle_rental",
+   "name": "21st St & G st NW",
+   "tags": {
+    "name": "21st St & G st NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276094985",
+   "lat": 38.901539,
+   "lon": -77.046564,
+   "kind": "amenity/bicycle_rental",
+   "name": "21st St and Pennsylvania Ave NW",
+   "tags": {
+    "name": "21st St and Pennsylvania Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/6285398419",
+   "lat": 38.899112,
+   "lon": -77.048948,
+   "kind": "amenity/bicycle_rental",
+   "name": "22nd and H St NW",
+   "tags": {
+    "name": "22nd and H St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/4731354435",
+   "lat": 38.892448,
+   "lon": -77.048949,
+   "kind": "amenity/bicycle_rental",
+   "name": "22nd St & Constitution Ave NW",
+   "tags": {
+    "name": "22nd St & Constitution Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/2276095948",
+   "lat": 38.896121,
+   "lon": -77.049748,
+   "kind": "amenity/bicycle_rental",
+   "name": "23rd and E St NW",
+   "tags": {
+    "name": "23rd and E St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/5393032922",
+   "lat": 38.897304,
+   "lon": -77.023191,
+   "kind": "tourism/information",
+   "name": "5",
+   "tags": {
+    "name": "5",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/11074574097",
+   "lat": 38.895946,
+   "lon": -77.028485,
+   "kind": "amenity/restaurant",
+   "name": "54 Restaurant",
+   "tags": {
+    "name": "54 Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "+1 202-843-3189",
+    "website": "https://54restaurantdc.net/"
+   }
+  },
+  {
+   "id": "node/5384513522",
+   "lat": 38.894324,
+   "lon": -77.031746,
+   "kind": "tourism/information",
+   "name": "8",
+   "tags": {
+    "name": "8",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/6285398248",
+   "lat": 38.894859,
+   "lon": -77.023242,
+   "kind": "amenity/bicycle_rental",
+   "name": "8th and D St NW",
+   "tags": {
+    "name": "8th and D St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/13762141347",
+   "lat": 38.901802,
+   "lon": -77.041537,
+   "kind": "amenity/parking_entrance",
+   "name": "919 18th Street Parking",
+   "tags": {
+    "name": "919 18th Street Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/10607117914",
+   "lat": 38.898114,
+   "lon": -77.02393,
+   "kind": "amenity/bicycle_rental",
+   "name": "9th & G St NW",
+   "tags": {
+    "name": "9th & G St NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/10607117588",
+   "lat": 38.89421,
+   "lon": -77.023926,
+   "kind": "amenity/bicycle_rental",
+   "name": "9th St & Pennsylvania Ave NW",
+   "tags": {
+    "name": "9th St & Pennsylvania Ave NW",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.capitalbikeshare.com/"
+   }
+  },
+  {
+   "id": "node/13764747560",
+   "lat": 38.890096,
+   "lon": -77.040324,
+   "kind": "tourism/information",
+   "name": "A Gift From Mexico",
+   "tags": {
+    "name": "A Gift From Mexico",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/1337616376",
+   "lat": 38.895992,
+   "lon": -77.033109,
+   "kind": "tourism/artwork",
+   "name": "A Soldier's Journey",
+   "tags": {
+    "name": "A Soldier's Journey",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/738195027",
+   "lat": 38.902142,
+   "lon": -77.032811,
+   "kind": "shop/alcohol",
+   "name": "A-1 Wine & Liquors",
+   "tags": {
+    "name": "A-1 Wine & Liquors",
+    "shop": "alcohol",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1420",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 10:00-22:00; Su 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/3726141316",
+   "lat": 38.899962,
+   "lon": -77.04017,
+   "kind": "amenity/bar",
+   "name": "a.lounge",
+   "tags": {
+    "name": "a.lounge",
+    "amenity": "bar",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1710",
+    "addr:postcode": "20006",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/11216057094",
+   "lat": 38.898459,
+   "lon": -77.032552,
+   "kind": "office/insurance",
+   "name": "AAA Insurance",
+   "tags": {
+    "name": "AAA Insurance",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/909013410",
+   "lat": 38.900276,
+   "lon": -77.028325,
+   "kind": "tourism/artwork",
+   "name": "AAAS Art Gallery (public)",
+   "tags": {
+    "name": "AAAS Art Gallery (public)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11363089854",
+   "lat": 38.899357,
+   "lon": -77.029397,
+   "kind": "shop/gift",
+   "name": "Abe's Gifts",
+   "tags": {
+    "name": "Abe's Gifts",
+    "shop": "gift",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "733",
+    "opening_hours": "08:00-20:00"
+   }
+  },
+  {
+   "id": "node/4796772334",
+   "lat": 38.903588,
+   "lon": -77.044303,
+   "kind": "amenity/restaurant",
+   "name": "Abunai Poke",
+   "tags": {
+    "name": "Abunai Poke",
+    "amenity": "restaurant",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1920",
+    "addr:postcode": "20036-5000",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 10:30-20:00; Sa-Su 11:00-18:00",
+    "phone": "+1-202-838-9718",
+    "website": "https://www.abunaipoke.com/"
+   }
+  },
+  {
+   "id": "node/739528154",
+   "lat": 38.904289,
+   "lon": -77.043715,
+   "kind": "amenity/bar",
+   "name": "AC Lounge",
+   "tags": {
+    "name": "AC Lounge",
+    "amenity": "bar",
+    "addr:street": "19th Street Northwest",
+    "addr:housenumber": "1112"
+   }
+  },
+  {
+   "id": "node/804650787",
+   "lat": 38.901881,
+   "lon": -77.039923,
+   "kind": "shop/bookmaker",
+   "name": "Ace Press",
+   "tags": {
+    "name": "Ace Press",
+    "shop": "bookmaker",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "910",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/750762252",
+   "lat": 38.904641,
+   "lon": -77.041129,
+   "kind": "amenity/bank",
+   "name": "Adams Bank",
+   "tags": {
+    "name": "Adams Bank",
+    "amenity": "bank",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1130"
+   }
+  },
+  {
+   "id": "node/14234287332",
+   "lat": 38.904078,
+   "lon": -77.041054,
+   "kind": "healthcare/rehabilitation",
+   "name": "Addiction Rehab Washington",
+   "tags": {
+    "name": "Addiction Rehab Washington",
+    "healthcare": "rehabilitation",
+    "addr:street": "K St NW, Ste 900",
+    "addr:housenumber": "1717",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1-301-287-5478",
+    "website": "http://addictionrehabwashington.com/"
+   }
+  },
+  {
+   "id": "way/792739245",
+   "lat": 38.901943,
+   "lon": -77.038962,
+   "kind": "tourism/artwork",
+   "name": "Admiral David G Farragut",
+   "tags": {
+    "name": "Admiral David G Farragut",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5471176723",
+   "lat": 38.900365,
+   "lon": -77.033117,
+   "kind": "shop/jewelry",
+   "name": "Afram Jewelers",
+   "tags": {
+    "name": "Afram Jewelers",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/6381973783",
+   "lat": 38.902281,
+   "lon": -77.046033,
+   "kind": "amenity/cafe",
+   "name": "Ahra Cafe",
+   "tags": {
+    "name": "Ahra Cafe",
+    "amenity": "cafe",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "2020",
+    "addr:postcode": "20006-1802",
+    "addr:city": "Washington",
+    "phone": "+1 202-775-2472",
+    "website": "http://www.ahracafedc.com/"
+   }
+  },
+  {
+   "id": "node/11363089851",
+   "lat": 38.895801,
+   "lon": -77.029376,
+   "kind": "office/company",
+   "name": "Airlines For America",
+   "tags": {
+    "name": "Airlines For America",
+    "office": "company",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1275"
+   }
+  },
+  {
+   "id": "way/66420126",
+   "lat": 38.899927,
+   "lon": -77.040355,
+   "kind": "tourism/hotel",
+   "name": "AKA White House",
+   "tags": {
+    "name": "AKA White House",
+    "tourism": "hotel",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1710",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1-202-904-2500",
+    "website": "https://www.stayaka.com/locations/washington-dc"
+   }
+  },
+  {
+   "id": "node/13465129397",
+   "lat": 38.901025,
+   "lon": -77.025242,
+   "kind": "shop/fashion_accessories",
+   "name": "Akris",
+   "tags": {
+    "name": "Akris",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/358959416",
+   "lat": 38.892397,
+   "lon": -77.048445,
+   "kind": "tourism/artwork",
+   "name": "Albert Einstein Memorial",
+   "tags": {
+    "name": "Albert Einstein Memorial",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "relation/12080485",
+   "lat": 38.898437,
+   "lon": -77.034308,
+   "kind": "tourism/artwork",
+   "name": "Albert Gallatin Statue",
+   "tags": {
+    "name": "Albert Gallatin Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/1563754121",
+   "lat": 38.898806,
+   "lon": -77.028439,
+   "kind": "healthcare/rehabilitation",
+   "name": "Alcohol Rehab Washington",
+   "tags": {
+    "name": "Alcohol Rehab Washington",
+    "healthcare": "rehabilitation",
+    "addr:street": "G St NW, Ste 800,",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "phone": "+1-240-203-7623",
+    "website": "http://alcoholrehabwashington.com/"
+   }
+  },
+  {
+   "id": "way/887792305",
+   "lat": 38.896662,
+   "lon": -77.034298,
+   "kind": "tourism/artwork",
+   "name": "Alexander Hamilton Statue",
+   "tags": {
+    "name": "Alexander Hamilton Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4954917964",
+   "lat": 38.899763,
+   "lon": -77.048634,
+   "kind": "tourism/artwork",
+   "name": "Alexander Pushkin",
+   "tags": {
+    "name": "Alexander Pushkin",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/358958181",
+   "lat": 38.895273,
+   "lon": -77.031637,
+   "kind": "tourism/artwork",
+   "name": "Alexander Robey Shepherd Statue",
+   "tags": {
+    "name": "Alexander Robey Shepherd Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6372830486",
+   "lat": 38.902788,
+   "lon": -77.028531,
+   "kind": "amenity/bar",
+   "name": "Allegory",
+   "tags": {
+    "name": "Allegory",
+    "amenity": "bar",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 17:00-23:30; Fr-Sa 17:00-01:30",
+    "phone": "+1 202-289-7600",
+    "website": "https://www.allegory-dc.com/"
+   }
+  },
+  {
+   "id": "node/13648360386",
+   "lat": 38.90322,
+   "lon": -77.039386,
+   "kind": "shop/shoes",
+   "name": "Allen Edmonds",
+   "tags": {
+    "name": "Allen Edmonds",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5471171623",
+   "lat": 38.899971,
+   "lon": -77.026673,
+   "kind": "shop/shoes",
+   "name": "Allen Edmonds",
+   "tags": {
+    "name": "Allen Edmonds",
+    "shop": "shoes",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1071",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
+    "phone": "+1 202-572-1877",
+    "website": "https://www.allenedmonds.com/stores/dc/washington/20001/city-center-39065"
+   }
+  },
+  {
+   "id": "node/358959871",
+   "lat": 38.902775,
+   "lon": -77.03132,
+   "kind": "amenity/community_centre",
+   "name": "Almas Temple",
+   "tags": {
+    "name": "Almas Temple",
+    "amenity": "community_centre",
+    "tourism": "attraction",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1315",
+    "website": "https://en.wikipedia.org/wiki/Almas_Temple"
+   }
+  },
+  {
+   "id": "node/6376578778",
+   "lat": 38.898141,
+   "lon": -77.049872,
+   "kind": "amenity/student_accommodation",
+   "name": "Alpha Delta Pi",
+   "tags": {
+    "name": "Alpha Delta Pi",
+    "amenity": "student_accommodation",
+    "addr:street": "23rd Street Northwest",
+    "addr:housenumber": "607H",
+    "addr:postcode": "20052",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/1492843069",
+   "lat": 38.897568,
+   "lon": -77.0477,
+   "kind": "amenity/student_accommodation",
+   "name": "Alpha Epsilon Phi",
+   "tags": {
+    "name": "Alpha Epsilon Phi",
+    "amenity": "student_accommodation",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "2121",
+    "addr:postcode": "20052",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/3749533499",
+   "lat": 38.897629,
+   "lon": -77.049868,
+   "kind": "amenity/student_accommodation",
+   "name": "Alpha Phi",
+   "tags": {
+    "name": "Alpha Phi",
+    "amenity": "student_accommodation",
+    "addr:street": "23rd Street Northwest",
+    "addr:housenumber": "607B",
+    "addr:postcode": "20052",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/750762281",
+   "lat": 38.902862,
+   "lon": -77.042434,
+   "kind": "amenity/bank",
+   "name": "Amalgamated Bank",
+   "tags": {
+    "name": "Amalgamated Bank",
+    "amenity": "bank",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1825"
+   }
+  },
+  {
+   "id": "node/909026696",
+   "lat": 38.900025,
+   "lon": -77.02832,
+   "kind": "office/association",
+   "name": "American Association for the Advancement of Science",
+   "tags": {
+    "name": "American Association for the Advancement of Science",
+    "office": "association",
+    "addr:street": "New York Avenue Northwest",
+    "addr:housenumber": "1200",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "website": "https://www.aaas.org/"
+   }
+  },
+  {
+   "id": "node/367141315",
+   "lat": 38.904,
+   "lon": -77.037,
+   "kind": "office/association",
+   "name": "American Association of Collegiate Registrars and Admissions Officers",
+   "tags": {
+    "name": "American Association of Collegiate Registrars and Admissions Officers",
+    "office": "association",
+    "addr:street": "16th Street Northwest",
+    "addr:housenumber": "1108",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/751881395",
+   "lat": 38.902802,
+   "lon": -77.031102,
+   "kind": "amenity/bank",
+   "name": "American Bank",
+   "tags": {
+    "name": "American Bank",
+    "amenity": "bank",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1301"
+   }
+  },
+  {
+   "id": "node/8048214261",
+   "lat": 38.900863,
+   "lon": -77.036091,
+   "kind": "office/union",
+   "name": "American Federation of Labor-Congress of Industrial Organizations",
+   "tags": {
+    "name": "American Federation of Labor-Congress of Industrial Organizations",
+    "office": "union",
+    "addr:street": "16th Street Northwest",
+    "addr:housenumber": "815",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "website": "https://aflcio.org"
+   }
+  },
+  {
+   "id": "node/4085425831",
+   "lat": 38.903539,
+   "lon": -77.029038,
+   "kind": "office/ngo",
+   "name": "American Forests",
+   "tags": {
+    "name": "American Forests",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/11216187326",
+   "lat": 38.898448,
+   "lon": -77.031268,
+   "kind": "office/company",
+   "name": "American Immigration Lawyer Association",
+   "tags": {
+    "name": "American Immigration Lawyer Association",
+    "office": "company",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1331"
+   }
+  },
+  {
+   "id": "way/65780678",
+   "lat": 38.896635,
+   "lon": -77.041153,
+   "kind": "office/ngo",
+   "name": "American Institute of Architects",
+   "tags": {
+    "name": "American Institute of Architects",
+    "office": "ngo",
+    "addr:street": "New York Avenue Northwest",
+    "addr:housenumber": "1735"
+   }
+  },
+  {
+   "id": "node/4085394490",
+   "lat": 38.902223,
+   "lon": -77.037492,
+   "kind": "office/association",
+   "name": "American Legion",
+   "tags": {
+    "name": "American Legion",
+    "office": "association"
+   }
+  },
+  {
+   "id": "way/66420093",
+   "lat": 38.899684,
+   "lon": -77.038218,
+   "kind": "office/government",
+   "name": "American Peace Society House",
+   "tags": {
+    "name": "American Peace Society House",
+    "office": "government",
+    "addr:street": "Jackson Place Northwest",
+    "addr:housenumber": "734",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/66418980",
+   "lat": 38.893055,
+   "lon": -77.04947,
+   "kind": "office/ngo",
+   "name": "American Pharmacists Association",
+   "tags": {
+    "name": "American Pharmacists Association",
+    "office": "ngo",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "2200",
+    "addr:city": "Washington",
+    "website": "https://www.pharmacist.com/"
+   }
+  },
+  {
+   "id": "way/65780813",
+   "lat": 38.895138,
+   "lon": -77.040778,
+   "kind": "office/ngo",
+   "name": "American Red Cross",
+   "tags": {
+    "name": "American Red Cross",
+    "office": "ngo",
+    "addr:street": "E Street Northwest",
+    "addr:housenumber": "1730",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/65780859",
+   "lat": 38.89487,
+   "lon": -77.041399,
+   "kind": "office/ngo",
+   "name": "American Red Cross",
+   "tags": {
+    "name": "American Red Cross",
+    "office": "ngo",
+    "addr:street": "18th Street Northwest",
+    "addr:housenumber": "431",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/65780635",
+   "lat": 38.894861,
+   "lon": -77.040184,
+   "kind": "office/ngo",
+   "name": "American Red Cross National Headquarters",
+   "tags": {
+    "name": "American Red Cross National Headquarters",
+    "office": "ngo",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "430",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/6372830487",
+   "lat": 38.902788,
+   "lon": -77.028606,
+   "kind": "amenity/restaurant",
+   "name": "American Son",
+   "tags": {
+    "name": "American Son",
+    "amenity": "restaurant",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "phone": "+1 202-900-8416",
+    "website": "https://www.americanson1978.com/"
+   }
+  },
+  {
+   "id": "node/2997990205",
+   "lat": 38.898161,
+   "lon": -77.042996,
+   "kind": "amenity/cafe",
+   "name": "An Uncommon Cafe",
+   "tags": {
+    "name": "An Uncommon Cafe",
+    "amenity": "cafe",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1800",
+    "addr:postcode": "20006-4408",
+    "addr:city": "Washington",
+    "phone": "+1 202-408-2671",
+    "website": "https://www.chamberofcommerce.com/washington-dc/23491161-uncommon-cafe"
+   }
+  },
+  {
+   "id": "node/13568409396",
+   "lat": 38.9005,
+   "lon": -77.03986,
+   "kind": "office/yes",
+   "name": "Andreessen Horowitz",
+   "tags": {
+    "name": "Andreessen Horowitz",
+    "office": "yes",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "800",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "website": "https://a16z.com"
+   }
+  },
+  {
+   "id": "way/792739243",
+   "lat": 38.899518,
+   "lon": -77.03654,
+   "kind": "tourism/artwork",
+   "name": "Andrew Jackson",
+   "tags": {
+    "name": "Andrew Jackson",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/367142896",
+   "lat": 38.892443,
+   "lon": -77.03003,
+   "kind": "amenity/theatre",
+   "name": "Andrew W Mellon Auditorium",
+   "tags": {
+    "name": "Andrew W Mellon Auditorium",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/13143024023",
+   "lat": 38.90052,
+   "lon": -77.045586,
+   "kind": "amenity/restaurant",
+   "name": "Andy's Pizza",
+   "tags": {
+    "name": "Andy's Pizza",
+    "amenity": "restaurant",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "2000",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "11:00-22:00",
+    "phone": "+1 202-742-9809",
+    "website": "https://www.eatandyspizza.com/location/foggy-bottom/"
+   }
+  },
+  {
+   "id": "node/11216187329",
+   "lat": 38.89806,
+   "lon": -77.029832,
+   "kind": "shop/clothes",
+   "name": "Ann Taylor",
+   "tags": {
+    "name": "Ann Taylor",
+    "shop": "clothes",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 11:00-18:00; Su 12:00-17:00"
+   }
+  },
+  {
+   "id": "node/5471176821",
+   "lat": 38.899972,
+   "lon": -77.026782,
+   "kind": "shop/clothes",
+   "name": "Arc'teryx",
+   "tags": {
+    "name": "Arc'teryx",
+    "shop": "clothes",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1099",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
+    "phone": "+1 202-589-0462",
+    "website": "https://stores.arcteryx.com/washingtondc"
+   }
+  },
+  {
+   "id": "node/739262814",
+   "lat": 38.902281,
+   "lon": -77.035595,
+   "kind": "amenity/stripclub",
+   "name": "Archibald's Gentlemen's Club",
+   "tags": {
+    "name": "Archibald's Gentlemen's Club",
+    "amenity": "stripclub",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1520",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Su-Mo off; Tu-Th 18:00-02:00; Fr-Sa 18:00-03:00",
+    "phone": "+1-202-638-5112",
+    "website": "https://www.archibalds.com/"
+   }
+  },
+  {
+   "id": "node/9192070672",
+   "lat": 38.904234,
+   "lon": -77.031722,
+   "kind": "amenity/restaurant",
+   "name": "Arepa Zone",
+   "tags": {
+    "name": "Arepa Zone",
+    "amenity": "restaurant",
+    "addr:street": "14th Street Northwest",
+    "addr:housenumber": "1121",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-22:00; Sa 08:00-22:00; Su 08:00-20:00",
+    "phone": "+1 202-900-2261",
+    "website": "https://www.arepazone.com/"
+   }
+  },
+  {
+   "id": "node/5267989974",
+   "lat": 38.895172,
+   "lon": -77.040003,
+   "kind": "tourism/artwork",
+   "name": "Armenian Earthquake",
+   "tags": {
+    "name": "Armenian Earthquake",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/367143366",
+   "lat": 38.8967,
+   "lon": -77.0276,
+   "kind": "amenity/childcare",
+   "name": "Arnold & Porter Children's Center",
+   "tags": {
+    "name": "Arnold & Porter Children's Center",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/13620825097",
+   "lat": 38.89753,
+   "lon": -77.043242,
+   "kind": "amenity/cafe",
+   "name": "Aroma Express",
+   "tags": {
+    "name": "Aroma Express",
+    "amenity": "cafe",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "1889",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+12025078273",
+    "website": "https://aroma-holdings.com/"
+   }
+  },
+  {
+   "id": "node/5752049016",
+   "lat": 38.899487,
+   "lon": -77.043307,
+   "kind": "tourism/artwork",
+   "name": "Around the Void, 1969",
+   "tags": {
+    "name": "Around the Void, 1969",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/65780890",
+   "lat": 38.892853,
+   "lon": -77.041485,
+   "kind": "tourism/museum",
+   "name": "Art Museum of the Americas",
+   "tags": {
+    "name": "Art Museum of the Americas",
+    "tourism": "museum",
+    "addr:street": "18th Street Northwest",
+    "addr:housenumber": "201",
+    "addr:city": "Washington",
+    "opening_hours": "Tu-Su 10:00-17:00; PH off; easter off"
+   }
+  },
+  {
+   "id": "node/358958878",
+   "lat": 38.902238,
+   "lon": -77.027288,
+   "kind": "amenity/place_of_worship",
+   "name": "Asbury Methodist Church",
+   "tags": {
+    "name": "Asbury Methodist Church",
+    "amenity": "place_of_worship",
+    "addr:street": "11th Street Northwest",
+    "addr:housenumber": "926",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "website": "https://www.asburyumcdc.org/"
+   }
+  },
+  {
+   "id": "node/738194950",
+   "lat": 38.896359,
+   "lon": -77.025065,
+   "kind": "amenity/bar",
+   "name": "Asia Nine Bar and Lounge",
+   "tags": {
+    "name": "Asia Nine Bar and Lounge",
+    "amenity": "bar",
+    "addr:street": "E Street Northwest",
+    "addr:housenumber": "915",
+    "addr:postcode": "20004-2002",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 16:00-22:00",
+    "phone": "+1 202-629-4355",
+    "website": "https://asianine.com/index.html"
+   }
+  },
+  {
+   "id": "node/10899635705",
+   "lat": 38.903875,
+   "lon": -77.031355,
+   "kind": "amenity/arts_centre",
+   "name": "Asian Fusion Gallery",
+   "tags": {
+    "name": "Asian Fusion Gallery",
+    "amenity": "arts_centre",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1343",
+    "phone": "+1 202-393-1906",
+    "website": "https://asian-fusion-gallery-venue-rental.business.site"
+   }
+  },
+  {
+   "id": "node/9779948327",
+   "lat": 38.896439,
+   "lon": -77.031157,
+   "kind": "office/association",
+   "name": "Association of Universities for Research in Astronomy",
+   "tags": {
+    "name": "Association of Universities for Research in Astronomy",
+    "office": "association",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1331",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "phone": "+1 202-483-2101",
+    "website": "https://www.aura-astronomy.org"
+   }
+  },
+  {
+   "id": "node/11766302017",
+   "lat": 38.898144,
+   "lon": -77.030287,
+   "kind": "amenity/restaurant",
+   "name": "Astro Beer Hall",
+   "tags": {
+    "name": "Astro Beer Hall",
+    "amenity": "restaurant",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1306",
+    "addr:postcode": "20005",
+    "opening_hours": "Tu-Th 11:30-22:00; Fr-Sa 11:30-24:00; Su 11:30-18:00",
+    "phone": "+1-202-450-1790",
+    "website": "https://www.astrobeerhall.com/"
+   }
+  },
+  {
+   "id": "node/2419110705",
+   "lat": 38.898145,
+   "lon": -77.03036,
+   "kind": "amenity/fast_food",
+   "name": "Astro Doughnuts & Fried Chicken",
+   "tags": {
+    "name": "Astro Doughnuts & Fried Chicken",
+    "amenity": "fast_food",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1308",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 09:00-17:00; Su 09:00-15:00",
+    "phone": "+1 202-809-5565",
+    "website": "https://astrodoughnuts.com/"
+   }
+  },
+  {
+   "id": "node/11363089853",
+   "lat": 38.899185,
+   "lon": -77.029389,
+   "kind": "office/telecommunication",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "office": "telecommunication",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "725"
+   }
+  },
+  {
+   "id": "node/6938304701",
+   "lat": 38.897553,
+   "lon": -77.028348,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/767557464",
+   "lat": 38.903532,
+   "lon": -77.040358,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1050",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/13645651902",
+   "lat": 38.903452,
+   "lon": -77.032363,
+   "kind": "office/yes",
+   "name": "Atlantic Council",
+   "tags": {
+    "name": "Atlantic Council",
+    "office": "yes",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1400",
+    "addr:postcode": "20005"
+   }
+  },
+  {
+   "id": "way/574904167",
+   "lat": 38.889895,
+   "lon": -77.040529,
+   "kind": "tourism/artwork",
+   "name": "Atlantic Pavilion",
+   "tags": {
+    "name": "Atlantic Pavilion",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1427151077",
+   "lat": 38.899381,
+   "lon": -77.024255,
+   "kind": "amenity/fast_food",
+   "name": "Atrium Cafe",
+   "tags": {
+    "name": "Atrium Cafe",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/7259771993",
+   "lat": 38.901573,
+   "lon": -77.02874,
+   "kind": "amenity/fast_food",
+   "name": "Atrium Cafe",
+   "tags": {
+    "name": "Atrium Cafe",
+    "amenity": "fast_food",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20005-5905",
+    "addr:city": "Washington",
+    "phone": "+1 202-842-5858",
+    "website": "https://www.atriumcafeonist.com/"
+   }
+  },
+  {
+   "id": "node/2806227481",
+   "lat": 38.89408,
+   "lon": -77.031088,
+   "kind": "amenity/fast_food",
+   "name": "Au Bon Pain",
+   "tags": {
+    "name": "Au Bon Pain",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2989655143",
+   "lat": 38.896488,
+   "lon": -77.028275,
+   "kind": "amenity/fast_food",
+   "name": "Au Bon Pain",
+   "tags": {
+    "name": "Au Bon Pain",
+    "amenity": "fast_food",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1299",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "phone": "+1 202-783-9601"
+   }
+  },
+  {
+   "id": "node/6381975191",
+   "lat": 38.902275,
+   "lon": -77.044571,
+   "kind": "office/ngo",
+   "name": "Autism Speaks",
+   "tags": {
+    "name": "Autism Speaks",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/9671350587",
+   "lat": 38.903944,
+   "lon": -77.037763,
+   "kind": "office/consulting",
+   "name": "Avascent",
+   "tags": {
+    "name": "Avascent",
+    "office": "consulting",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1615",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+1 202-452-6990",
+    "website": "https://www.avascent.com/contact-us/avascent-washington-dc/"
+   }
+  },
+  {
+   "id": "node/734259644",
+   "lat": 38.896337,
+   "lon": -77.031162,
+   "kind": "amenity/restaurant",
+   "name": "Avenue Grill",
+   "tags": {
+    "name": "Avenue Grill",
+    "amenity": "restaurant",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1331",
+    "opening_hours": "Mo-Fr 06:30-10:30,11:00-14:00; Sa-Su 07:00-11:00,11:30-14:00",
+    "phone": "+1 202-626-6970",
+    "website": "https://www.marriott.com/en-us/hotels/wasjw-jw-marriott-washington-dc/dining/"
+   }
+  },
+  {
+   "id": "node/4470477790",
+   "lat": 38.903603,
+   "lon": -77.044015,
+   "kind": "amenity/car_rental",
+   "name": "Avis/Budget Car Rental",
+   "tags": {
+    "name": "Avis/Budget Car Rental",
+    "amenity": "car_rental",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1908",
+    "addr:postcode": "20036",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-17:00; Su 07:00-19:00"
+   }
+  },
+  {
+   "id": "way/66680983",
+   "lat": 38.90159,
+   "lon": -77.044262,
+   "kind": "amenity/restaurant",
+   "name": "Axion Food",
+   "tags": {
+    "name": "Axion Food",
+    "amenity": "restaurant",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1915",
+    "opening_hours": "Mo-Fr 11:30-14:00,18:00-22:00"
+   }
+  },
+  {
+   "id": "node/11255171908",
+   "lat": 38.900892,
+   "lon": -77.04197,
+   "kind": "shop/copyshop",
+   "name": "B&B Digital Print",
+   "tags": {
+    "name": "B&B Digital Print",
+    "shop": "copyshop",
+    "addr:street": "18th Street Northwest",
+    "addr:housenumber": "818",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su off",
+    "phone": "+1 202-293-1252",
+    "website": "https://www.bbdigitalprint.com/"
+   }
+  },
+  {
+   "id": "node/10186669003",
+   "lat": 38.899955,
+   "lon": -77.047671,
+   "kind": "amenity/fast_food",
+   "name": "Baba's Pizza",
+   "tags": {
+    "name": "Baba's Pizza",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 08:00-10:00,11:00-22:00; Sa-Su 08:00-20:00",
+    "website": "https://dineoncampus.com/gw/district-house"
+   }
+  },
+  {
+   "id": "node/721035640",
+   "lat": 38.901482,
+   "lon": -77.044723,
+   "kind": "amenity/fast_food",
+   "name": "Baja Fresh",
+   "tags": {
+    "name": "Baja Fresh",
+    "amenity": "fast_food",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1990",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1 202-525-2967",
+    "website": "https://www.bajafresh.com/stores/mexican-food-washington-dc-i-street/30474"
+   }
+  },
+  {
+   "id": "node/6372830488",
+   "lat": 38.902786,
+   "lon": -77.028303,
+   "kind": "shop/bakery",
+   "name": "Baker's Daughter",
+   "tags": {
+    "name": "Baker's Daughter",
+    "shop": "bakery",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Su 07:00-20:00",
+    "phone": "+1 202-758-0827",
+    "website": "https://www.bakersdaughterdc.com/downtown"
+   }
+  },
+  {
+   "id": "node/4316479296",
+   "lat": 38.896328,
+   "lon": -77.030236,
+   "kind": "shop/bookmaker",
+   "name": "Baldwin Printing",
+   "tags": {
+    "name": "Baldwin Printing",
+    "shop": "bookmaker",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1301",
+    "opening_hours": "Mo-Fr 08:30-17:30"
+   }
+  },
+  {
+   "id": "node/738195006",
+   "lat": 38.902901,
+   "lon": -77.032563,
+   "kind": "amenity/restaurant",
+   "name": "Bangkok One/China Cafe",
+   "tags": {
+    "name": "Bangkok One/China Cafe",
+    "amenity": "restaurant",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1411",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/2914594708",
+   "lat": 38.900209,
+   "lon": -77.048251,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "website": "https://locators.bankofamerica.com/dc/washington/atm-washington-102706.html"
+   }
+  },
+  {
+   "id": "node/4085394889",
+   "lat": 38.902324,
+   "lon": -77.037466,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/610993882",
+   "lat": 38.896269,
+   "lon": -77.026265,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "website": "https://locators.bankofamerica.com/dc/washington/atm-washington-107890.html"
+   }
+  },
+  {
+   "id": "node/690828480",
+   "lat": 38.903494,
+   "lon": -77.042107,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/750762241",
+   "lat": 38.901127,
+   "lon": -77.03972,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "888"
+   }
+  },
+  {
+   "id": "node/750762266",
+   "lat": 38.902206,
+   "lon": -77.042087,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1801"
+   }
+  },
+  {
+   "id": "node/751881204",
+   "lat": 38.903476,
+   "lon": -77.033643,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Vermont Avenue Northwest",
+    "addr:housenumber": "1090",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "phone": "+1 202-624-5012",
+    "website": "https://locators.bankofamerica.com/dc/washington/financial-centers-washington-11780.html"
+   }
+  },
+  {
+   "id": "node/751881448",
+   "lat": 38.895014,
+   "lon": -77.026493,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1001",
+    "website": "https://locators.bankofamerica.com/dc/washington/financial-centers-washington-11505.html"
+   }
+  },
+  {
+   "id": "node/751881451",
+   "lat": 38.898637,
+   "lon": -77.029935,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "700",
+    "website": "https://locators.bankofamerica.com/dc/washington/financial-centers-washington-9294.html"
+   }
+  },
+  {
+   "id": "node/804638488",
+   "lat": 38.894593,
+   "lon": -77.047379,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "2201"
+   }
+  },
+  {
+   "id": "node/751881216",
+   "lat": 38.904032,
+   "lon": -77.039735,
+   "kind": "amenity/bank",
+   "name": "Bank of Georgetown",
+   "tags": {
+    "name": "Bank of Georgetown",
+    "amenity": "bank",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1101"
+   }
+  },
+  {
+   "id": "node/751881436",
+   "lat": 38.895958,
+   "lon": -77.023183,
+   "kind": "amenity/bank",
+   "name": "Bank of Georgetown",
+   "tags": {
+    "name": "Bank of Georgetown",
+    "amenity": "bank",
+    "addr:street": "E Street Northwest",
+    "addr:housenumber": "822"
+   }
+  },
+  {
+   "id": "node/3346642237",
+   "lat": 38.899138,
+   "lon": -77.042503,
+   "kind": "amenity/bank",
+   "name": "Bank-Fund Staff Federal Credit Union",
+   "tags": {
+    "name": "Bank-Fund Staff Federal Credit Union",
+    "amenity": "bank",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1818",
+    "addr:postcode": "20433",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off",
+    "phone": "+1-202-212-6400",
+    "website": "https://bfsfcu.org/"
+   }
+  },
+  {
+   "id": "node/3346642236",
+   "lat": 38.899755,
+   "lon": -77.044257,
+   "kind": "amenity/bank",
+   "name": "Bank-Fund Staff Federal Credit Union (BFSFCU)",
+   "tags": {
+    "name": "Bank-Fund Staff Federal Credit Union (BFSFCU)",
+    "amenity": "bank",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1900",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 08:30-16:00; PH off"
+   }
+  },
+  {
+   "id": "node/14240666288",
+   "lat": 38.897507,
+   "lon": -77.02738,
+   "kind": "shop/hairdresser",
+   "name": "Barbers of St. James London",
+   "tags": {
+    "name": "Barbers of St. James London",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/739528072",
+   "lat": 38.902271,
+   "lon": -77.040265,
+   "kind": "amenity/restaurant",
+   "name": "Barbouzard",
+   "tags": {
+    "name": "Barbouzard",
+    "amenity": "restaurant",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1700",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "Su-Mo off; Tu-Th 17:00-24:00; Fr-Sa 17:00-01:00",
+    "phone": "+1 202-998-2009",
+    "website": "https://barbouzard.com/"
+   }
+  },
+  {
+   "id": "node/739528150",
+   "lat": 38.903583,
+   "lon": -77.044117,
+   "kind": "shop/alcohol",
+   "name": "Barmy Wine and Liquors",
+   "tags": {
+    "name": "Barmy Wine and Liquors",
+    "shop": "alcohol",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1912",
+    "opening_hours": "Mo-We 09:00-23:00; Th-Sa 09:00-23:45; Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/14240666289",
+   "lat": 38.897535,
+   "lon": -77.026364,
+   "kind": "shop/books",
+   "name": "Barnes & Noble",
+   "tags": {
+    "name": "Barnes & Noble",
+    "shop": "books",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "website": "https://bn.com"
+   }
+  },
+  {
+   "id": "node/5355165911",
+   "lat": 38.899638,
+   "lon": -77.036719,
+   "kind": "amenity/bench",
+   "name": "Baruch Bench of Inspiration",
+   "tags": {
+    "name": "Baruch Bench of Inspiration",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "node/5339811452",
+   "lat": 38.893679,
+   "lon": -77.029935,
+   "kind": "tourism/artwork",
+   "name": "Bearing Witness",
+   "tags": {
+    "name": "Bearing Witness",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/734353614",
+   "lat": 38.898768,
+   "lon": -77.03224,
+   "kind": "shop/gift",
+   "name": "Beharry Jewelers",
+   "tags": {
+    "name": "Beharry Jewelers",
+    "shop": "gift",
+    "addr:street": "14th Street Northwest",
+    "addr:housenumber": "710"
+   }
+  },
+  {
+   "id": "node/358961537",
+   "lat": 38.8948,
+   "lon": -77.0289,
+   "kind": "amenity/post_office",
+   "name": "Benjamin Franklin Post Office",
+   "tags": {
+    "name": "Benjamin Franklin Post Office",
+    "amenity": "post_office",
+    "website": "https://tools.usps.com/locations/details/1354646"
+   }
+  },
+  {
+   "id": "node/358958231",
+   "lat": 38.894669,
+   "lon": -77.027846,
+   "kind": "tourism/artwork",
+   "name": "Benjamin Franklin Statue",
+   "tags": {
+    "name": "Benjamin Franklin Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/358955217",
+   "lat": 38.895687,
+   "lon": -77.048565,
+   "kind": "tourism/artwork",
+   "name": "Bernardo de Galvez",
+   "tags": {
+    "name": "Bernardo de Galvez",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/739528076",
+   "lat": 38.8993,
+   "lon": -77.046912,
+   "kind": "shop/convenience",
+   "name": "Best Vending II",
+   "tags": {
+    "name": "Best Vending II",
+    "shop": "convenience",
+    "addr:street": "21st Street Northwest",
+    "addr:housenumber": "730"
+   }
+  },
+  {
+   "id": "node/3749533500",
+   "lat": 38.897721,
+   "lon": -77.049869,
+   "kind": "amenity/student_accommodation",
+   "name": "Beta Theta Pi",
+   "tags": {
+    "name": "Beta Theta Pi",
+    "amenity": "student_accommodation",
+    "addr:street": "23rd Street Northwest",
+    "addr:housenumber": "607C",
+    "addr:postcode": "20052",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/13902119801",
+   "lat": 38.89341,
+   "lon": -77.029939,
+   "kind": "shop/dry_cleaning",
+   "name": "Betty Brite Cleaners",
+   "tags": {
+    "name": "Betty Brite Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1300",
+    "addr:postcode": "20004"
+   }
+  },
+  {
+   "id": "way/792756372",
+   "lat": 38.896191,
+   "lon": -77.033296,
+   "kind": "tourism/artwork",
+   "name": "Bex Eagle Statue",
+   "tags": {
+    "name": "Bex Eagle Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/238257271",
+   "lat": 38.895704,
+   "lon": -77.038702,
+   "kind": "leisure/garden",
+   "name": "Big Red One",
+   "tags": {
+    "name": "Big Red One",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/5879115485",
+   "lat": 38.900513,
+   "lon": -77.045159,
+   "kind": "amenity/restaurant",
+   "name": "Bindaas",
+   "tags": {
+    "name": "Bindaas",
+    "amenity": "restaurant",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "2000",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 11:00-20:30; Sa-Su 11:30-20:30",
+    "phone": "+1-202-516-4326",
+    "website": "https://www.bindaasdc.com/foggybottom"
+   }
+  },
+  {
+   "id": "node/738194940",
+   "lat": 38.901192,
+   "lon": -77.037668,
+   "kind": "amenity/restaurant",
+   "name": "Blackfinn",
+   "tags": {
+    "name": "Blackfinn",
+    "amenity": "restaurant",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1620",
+    "opening_hours": "Mo-Su 11:00-00:00",
+    "phone": "+1-202-429-4350",
+    "website": "https://www.blackfinndc.com/"
+   }
+  },
+  {
+   "id": "node/2316445819",
+   "lat": 38.900873,
+   "lon": -77.029315,
+   "kind": "shop/hobby",
+   "name": "Blick Art Materials",
+   "tags": {
+    "name": "Blick Art Materials",
+    "shop": "hobby",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1250",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-17:00",
+    "phone": "+1 202-898-0555",
+    "website": "https://www.dickblick.com/stores/district-of-columbia/washington/"
+   }
+  },
+  {
+   "id": "node/751881505",
+   "lat": 38.901144,
+   "lon": -77.030062,
+   "kind": "office/tax_advisor",
+   "name": "Block Advisors",
+   "tags": {
+    "name": "Block Advisors",
+    "office": "tax_advisor",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1300",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-17:00",
+    "phone": "+1-202-628-7734",
+    "website": "https://www.blockadvisors.com/local-tax-offices/district-of-columbia/washington/1300-i-st-nw-frnt-2/8140/"
+   }
+  },
+  {
+   "id": "node/6463565101",
+   "lat": 38.90433,
+   "lon": -77.035094,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe",
+    "addr:street": "15th Street Northwest",
+    "addr:housenumber": "1100",
+    "addr:postcode": "20005",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/14366058654",
+   "lat": 38.897091,
+   "lon": -77.024896,
+   "kind": "amenity/cafe",
+   "name": "Blue's Coffee & Tea Co.",
+   "tags": {
+    "name": "Blue's Coffee & Tea Co.",
+    "amenity": "cafe",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "918",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa 08:00-16:30; Su 09:00-15:00",
+    "website": "https://www.bluescoffeeandteaco.com/"
+   }
+  },
+  {
+   "id": "node/11216187328",
+   "lat": 38.898109,
+   "lon": -77.029883,
+   "kind": "amenity/cafe",
+   "name": "Bluestone Lane",
+   "tags": {
+    "name": "Bluestone Lane",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13113942233",
+   "lat": 38.903913,
+   "lon": -77.039234,
+   "kind": "office/lawyer",
+   "name": "BMB Intelligence Inc.",
+   "tags": {
+    "name": "BMB Intelligence Inc.",
+    "office": "lawyer",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1707",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "24/7",
+    "phone": "+16094030752",
+    "website": "https://bnbintel.com"
+   }
+  },
+  {
+   "id": "node/739262811",
+   "lat": 38.900929,
+   "lon": -77.028282,
+   "kind": "amenity/restaurant",
+   "name": "Bobby Van's Grill",
+   "tags": {
+    "name": "Bobby Van's Grill",
+    "amenity": "restaurant",
+    "addr:street": "New York Avenue Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20005-0002",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 11:30-21:00; Sa 17:00-21:00",
+    "phone": "+1 202-589-1504",
+    "website": "https://bobbyvansnyave.com/"
+   }
+  },
+  {
+   "id": "node/738195000",
+   "lat": 38.900575,
+   "lon": -77.033389,
+   "kind": "amenity/restaurant",
+   "name": "Bobby Van's Steakhouse",
+   "tags": {
+    "name": "Bobby Van's Steakhouse",
+    "amenity": "restaurant",
+    "addr:street": "15th Street Northwest",
+    "addr:housenumber": "809",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 11:30-21:00; Sa 17:00-21:00",
+    "phone": "+1 202-589-0060",
+    "website": "https://bobbyvans15thdc.com/"
+   }
+  },
+  {
+   "id": "node/13667287061",
+   "lat": 38.900807,
+   "lon": -77.047318,
+   "kind": "amenity/restaurant",
+   "name": "Bodega",
+   "tags": {
+    "name": "Bodega",
+    "amenity": "restaurant",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "2127"
+   }
+  },
+  {
+   "id": "way/398801563",
+   "lat": 38.893147,
+   "lon": -77.042421,
+   "kind": "leisure/park",
+   "name": "Bolivar Park",
+   "tags": {
+    "name": "Bolivar Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/804598606",
+   "lat": 38.900072,
+   "lon": -77.043804,
+   "kind": "shop/stationery",
+   "name": "Book Arts",
+   "tags": {
+    "name": "Book Arts",
+    "shop": "stationery",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1902",
+    "phone": "+1 202-776-0006"
+   }
+  },
+  {
+   "id": "node/5418898700",
+   "lat": 38.903577,
+   "lon": -77.039577,
+   "kind": "shop/jewelry",
+   "name": "Boone & Sons",
+   "tags": {
+    "name": "Boone & Sons",
+    "shop": "jewelry",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1125",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "opening_hours": "Tu-Sa 10:00-17:00",
+    "phone": "+1 202-785-4653",
+    "website": "https://www.booneandsons.com/"
+   }
+  },
+  {
+   "id": "node/5470145522",
+   "lat": 38.901601,
+   "lon": -77.033304,
+   "kind": "office/company",
+   "name": "Booz Allen Hamilton",
+   "tags": {
+    "name": "Booz Allen Hamilton",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/804598730",
+   "lat": 38.896179,
+   "lon": -77.047697,
+   "kind": "shop/alcohol",
+   "name": "Bourbon & More Liquors",
+   "tags": {
+    "name": "Bourbon & More Liquors",
+    "shop": "alcohol",
+    "addr:street": "E Street Northwest",
+    "addr:housenumber": "2123",
+    "addr:postcode": "20037",
+    "addr:city": "Washington",
+    "phone": "+12025775043"
+   }
+  },
+  {
+   "id": "node/4841760527",
+   "lat": 38.903402,
+   "lon": -77.03295,
+   "kind": "amenity/restaurant",
+   "name": "Bozzelli's",
+   "tags": {
+    "name": "Bozzelli's",
+    "amenity": "restaurant",
+    "addr:street": "Vermont Avenue Northwest",
+    "addr:housenumber": "1025",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 08:30-21:00; Sa 09:00-22:00; Fr 08:30-22:00; Su 10:00-20:00",
+    "phone": "+1-202-347-6810",
+    "website": "https://bozzellideli.com/"
+   }
+  },
+  {
+   "id": "node/5200760659",
+   "lat": 38.902919,
+   "lon": -77.039233,
+   "kind": "amenity/bar",
+   "name": "Bravo Bravo",
+   "tags": {
+    "name": "Bravo Bravo",
+    "amenity": "bar",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1001",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 11:00-21:00, Fr-Sa 22:00-04:00",
+    "phone": "+1-202-223-5330",
+    "website": "https://www.bravobravo.club/"
+   }
+  },
+  {
+   "id": "node/9083161763",
+   "lat": 38.900268,
+   "lon": -77.025643,
+   "kind": "shop/watches",
+   "name": "Breitling",
+   "tags": {
+    "name": "Breitling",
+    "shop": "watches",
+    "addr:street": "Palmer Alley Northwest",
+    "addr:postcode": "20001",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/3663386125",
+   "lat": 38.896322,
+   "lon": -77.028837,
+   "kind": "amenity/fast_food",
+   "name": "Brick Iron Pizza",
+   "tags": {
+    "name": "Brick Iron Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1299",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "website": "http://blackironpizza.com"
+   }
+  },
+  {
+   "id": "way/899927527",
+   "lat": 38.895899,
+   "lon": -77.029957,
+   "kind": "tourism/artwork",
+   "name": "Brigadier General Count Casimir Pulaski",
+   "tags": {
+    "name": "Brigadier General Count Casimir Pulaski",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/257934461",
+   "lat": 38.900021,
+   "lon": -77.035371,
+   "kind": "tourism/artwork",
+   "name": "Brigadier General Kosciuszko",
+   "tags": {
+    "name": "Brigadier General Kosciuszko",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11155051073",
+   "lat": 38.899942,
+   "lon": -77.024585,
+   "kind": "shop/clothes",
+   "name": "Brioni",
+   "tags": {
+    "name": "Brioni",
+    "shop": "clothes",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "929",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-17:00"
+   }
+  },
+  {
+   "id": "node/13194697664",
+   "lat": 38.901021,
+   "lon": -77.025663,
+   "kind": "shop/clothes",
+   "name": "Brunello Cucinelli",
+   "tags": {
+    "name": "Brunello Cucinelli",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3232166952",
+   "lat": 38.902269,
+   "lon": -77.046305,
+   "kind": "shop/hairdresser",
+   "name": "Bubbles Saloon",
+   "tags": {
+    "name": "Bubbles Saloon",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13667287063",
+   "lat": 38.900504,
+   "lon": -77.045662,
+   "kind": "amenity/fast_food",
+   "name": "Bullfrog Bagels",
+   "tags": {
+    "name": "Bullfrog Bagels",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 07:00-15:00; Sa-Su 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/6978108451",
+   "lat": 38.900736,
+   "lon": -77.025203,
+   "kind": "shop/clothes",
+   "name": "Burberry",
+   "tags": {
+    "name": "Burberry",
+    "shop": "clothes",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "970",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-18:00",
+    "website": "https://stores.burberry.com/en/us/dc/washington/970-i-street-northwest"
+   }
+  },
+  {
+   "id": "node/7945524478",
+   "lat": 38.894318,
+   "lon": -77.042941,
+   "kind": "office/government",
+   "name": "Bureau of Indian Affairs",
+   "tags": {
+    "name": "Bureau of Indian Affairs",
+    "office": "government",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "1849",
+    "addr:postcode": "20240",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/7945524479",
+   "lat": 38.894048,
+   "lon": -77.042929,
+   "kind": "office/government",
+   "name": "Bureau of Indian Education",
+   "tags": {
+    "name": "Bureau of Indian Education",
+    "office": "government",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "1849",
+    "addr:postcode": "20240",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/7945524475",
+   "lat": 38.894734,
+   "lon": -77.042614,
+   "kind": "office/government",
+   "name": "Bureau of Land Management",
+   "tags": {
+    "name": "Bureau of Land Management",
+    "office": "government",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "1849",
+    "addr:postcode": "20240",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/7945524474",
+   "lat": 38.894202,
+   "lon": -77.042632,
+   "kind": "office/government",
+   "name": "Bureau of Reclamation",
+   "tags": {
+    "name": "Bureau of Reclamation",
+    "office": "government",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "1849",
+    "addr:postcode": "20240",
+    "addr:city": "Washington",
+    "website": "https://www.usbr.gov/"
+   }
+  },
+  {
+   "id": "node/7945524477",
+   "lat": 38.894865,
+   "lon": -77.042933,
+   "kind": "office/government",
+   "name": "Bureau of Safety and Environmental Enforcement",
+   "tags": {
+    "name": "Bureau of Safety and Environmental Enforcement",
+    "office": "government",
+    "addr:street": "C Street Northwest",
+    "addr:housenumber": "1849",
+    "addr:postcode": "20240",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/4288683516",
+   "lat": 38.9009,
+   "lon": -77.031696,
+   "kind": "amenity/fast_food",
+   "name": "Buredo",
+   "tags": {
+    "name": "Buredo",
+    "amenity": "fast_food",
+    "addr:street": "14th Street Northwest",
+    "addr:housenumber": "825",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 11:00-20:00, Sa 12:00-17:00, Su closed",
+    "phone": "+1 202-670-6770",
+    "website": "http://www.eatburedo.com"
+   }
+  },
+  {
+   "id": "way/1551354718",
+   "lat": 38.895276,
+   "lon": -77.037448,
+   "kind": "amenity/fountain",
+   "name": "Butt-Millet Memorial Fountain",
+   "tags": {
+    "name": "Butt-Millet Memorial Fountain",
+    "amenity": "fountain",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/6978108450",
+   "lat": 38.90073,
+   "lon": -77.025058,
+   "kind": "shop/fashion_accessories",
+   "name": "Bvlgari",
+   "tags": {
+    "name": "Bvlgari",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/14373915468",
+   "lat": 38.899475,
+   "lon": -77.047936,
+   "kind": "amenity/recycling",
+   "name": "C.O.L.I.N.",
+   "tags": {
+    "name": "C.O.L.I.N.",
+    "amenity": "recycling"
+   }
+  },
+  {
+   "id": "node/804599169",
+   "lat": 38.897517,
+   "lon": -77.043879,
+   "kind": "amenity/cafe",
+   "name": "Cafe Aria",
+   "tags": {
+    "name": "Cafe Aria",
+    "amenity": "cafe",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "1917",
+    "addr:postcode": "20006",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/4578523132",
+   "lat": 38.896593,
+   "lon": -77.032675,
+   "kind": "amenity/cafe",
+   "name": "Cafe du Parc",
+   "tags": {
+    "name": "Cafe du Parc",
+    "amenity": "cafe",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1401",
+    "addr:postcode": "20004",
+    "phone": "+1 202-942-7000",
+    "website": "https://cafeduparc.com/"
+   }
+  },
+  {
+   "id": "node/12710826828",
+   "lat": 38.897053,
+   "lon": -77.024184,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Riggs",
+   "tags": {
+    "name": "Cafe Riggs",
+    "amenity": "restaurant",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "900",
+    "addr:postcode": "20004-1404",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th,Su 07:00-23:00; Fr-Sa 07:00-00:00",
+    "phone": "+1 202-788-2800",
+    "website": "https://www.riggsdc.com/eat-drink/cafe-riggs/"
+   }
+  },
+  {
+   "id": "node/739528038",
+   "lat": 38.901066,
+   "lon": -77.039228,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Soleil",
+   "tags": {
+    "name": "Cafe Soleil",
+    "amenity": "restaurant",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "839",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1 202-974-4260",
+    "website": "http://www.cafesoleildc.com"
+   }
+  },
+  {
+   "id": "node/3372389884",
+   "lat": 38.90054,
+   "lon": -77.048122,
+   "kind": "amenity/police",
+   "name": "Campus Police",
+   "tags": {
+    "name": "Campus Police",
+    "amenity": "police",
+    "addr:street": "22nd Street Northwest",
+    "addr:housenumber": "801",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/358960363",
+   "lat": 38.895893,
+   "lon": -77.039613,
+   "kind": "tourism/artwork",
+   "name": "Canova Lions",
+   "tags": {
+    "name": "Canova Lions",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/734232647",
+   "lat": 38.89456,
+   "lon": -77.02969,
+   "kind": "shop/greengrocer",
+   "name": "Capital Harvest",
+   "tags": {
+    "name": "Capital Harvest",
+    "shop": "greengrocer",
+    "opening_hours": "12:00-17:00"
+   }
+  },
+  {
+   "id": "way/48077348",
+   "lat": 38.903172,
+   "lon": -77.035975,
+   "kind": "tourism/hotel",
+   "name": "Capital Hilton",
+   "tags": {
+    "name": "Capital Hilton",
+    "tourism": "hotel",
+    "addr:street": "16th Street Northwest",
+    "addr:housenumber": "1001",
+    "addr:postcode": "20036-5701",
+    "addr:city": "Washington",
+    "phone": "+1 202-543-6000",
+    "website": "http://capitalhilton.com"
+   }
+  },
+  {
+   "id": "node/6377143133",
+   "lat": 38.900385,
+   "lon": -77.046327,
+   "kind": "amenity/bank",
+   "name": "Capital One",
+   "tags": {
+    "name": "Capital One",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/750762329",
+   "lat": 38.902266,
+   "lon": -77.039723,
+   "kind": "amenity/bank",
+   "name": "Capital One",
+   "tags": {
+    "name": "Capital One",
+    "amenity": "bank",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1700",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "phone": "+1-202-296-7601",
+    "website": "https://locations.capitalone.com/bank/dc/17th%20&%20K%20NW-branch-61369"
+   }
+  },
+  {
+   "id": "node/4786841222",
+   "lat": 38.90088,
+   "lon": -77.038726,
+   "kind": "office/guide",
+   "name": "Capital Segway Inc.",
+   "tags": {
+    "name": "Capital Segway Inc.",
+    "office": "guide",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "818",
+    "addr:postcode": "20006",
+    "opening_hours": "Mo-Su 09:30-20:00",
+    "phone": "+1 202-682-1980",
+    "website": "https://www.capitalsegway.com/"
+   }
+  },
+  {
+   "id": "node/4119398797",
+   "lat": 38.903008,
+   "lon": -77.038745,
+   "kind": "amenity/cafe",
+   "name": "Capitol Grounds Cafe",
+   "tags": {
+    "name": "Capitol Grounds Cafe",
+    "amenity": "cafe",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "1010",
+    "phone": "+1 202-887-8231",
+    "website": "https://capitolgroundscafedc.com/"
+   }
+  },
+  {
+   "id": "node/9505975339",
+   "lat": 38.900552,
+   "lon": -77.046364,
+   "kind": "amenity/ice_cream",
+   "name": "Captain Cookie",
+   "tags": {
+    "name": "Captain Cookie",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Th 10:00-22:00; Fr 10:00-00:00; Sa 11:00-00:00; Su 11:00-22:00",
+    "phone": "+1-202-795-9184",
+    "website": "https://www.captaincookiedc.com/"
+   }
+  },
+  {
+   "id": "node/358957441",
+   "lat": 38.892354,
+   "lon": -77.024674,
+   "kind": "tourism/artwork",
+   "name": "Captain Nathan Hale Sculpture",
+   "tags": {
+    "name": "Captain Nathan Hale Sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9169556773",
+   "lat": 38.895503,
+   "lon": -77.026487,
+   "kind": "office/financial",
+   "name": "Carlyle Group",
+   "tags": {
+    "name": "Carlyle Group",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/11152939005",
+   "lat": 38.899964,
+   "lon": -77.02577,
+   "kind": "shop/clothes",
+   "name": "Carolina Herrera",
+   "tags": {
+    "name": "Carolina Herrera",
+    "shop": "clothes",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "995",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 12:00-18:00",
+    "website": "https://www.carolinaherrera.com/"
+   }
+  },
+  {
+   "id": "node/13514587806",
+   "lat": 38.901241,
+   "lon": -77.031296,
+   "kind": "shop/books",
+   "name": "Carpe Librum",
+   "tags": {
+    "name": "Carpe Librum",
+    "shop": "books",
+    "addr:street": "I St NW",
+    "addr:housenumber": "1350",
+    "opening_hours": "Mo-Fr 11:30-18:00",
+    "website": "https://turningthepage.org/what-we-do/carpe-librum-bookstores/"
+   }
+  },
+  {
+   "id": "node/4503850383",
+   "lat": 38.9029,
+   "lon": -77.040559,
+   "kind": "office/company",
+   "name": "Carr Workplace",
+   "tags": {
+    "name": "Carr Workplace",
+    "office": "company",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1717",
+    "addr:postcode": "20006-5346",
+    "addr:city": "Washington",
+    "phone": "+1 202-835-4600",
+    "website": "https://www.bain.com/offices/washingtondc/en_us/index.aspx"
+   }
+  },
+  {
+   "id": "node/610812874",
+   "lat": 38.897716,
+   "lon": -77.025861,
+   "kind": "amenity/parking_entrance",
+   "name": "Carroll Square Parking",
+   "tags": {
+    "name": "Carroll Square Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/577428664",
+   "lat": 38.897537,
+   "lon": -77.045499,
+   "kind": "amenity/fast_food",
+   "name": "Carvings",
+   "tags": {
+    "name": "Carvings",
+    "amenity": "fast_food",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "2021",
+    "addr:postcode": "20052-0044",
+    "addr:city": "Washington",
+    "phone": "+1 202-997-4553",
+    "website": "https://www.carvingsdc.com/"
+   }
+  },
+  {
+   "id": "node/14227134626",
+   "lat": 38.89805,
+   "lon": -77.025104,
+   "kind": "office/charity",
+   "name": "Catholic Charities",
+   "tags": {
+    "name": "Catholic Charities",
+    "office": "charity"
+   }
+  },
+  {
+   "id": "node/738194988",
+   "lat": 38.898544,
+   "lon": -77.031616,
+   "kind": "amenity/restaurant",
+   "name": "Ceiba Restaurant & Lounge",
+   "tags": {
+    "name": "Ceiba Restaurant & Lounge",
+    "amenity": "restaurant",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1341"
+   }
+  },
+  {
+   "id": "node/10737318422",
+   "lat": 38.9028,
+   "lon": -77.032308,
+   "kind": "office/ngo",
+   "name": "Center for Democracy & Technology",
+   "tags": {
+    "name": "Center for Democracy & Technology",
+    "office": "ngo",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1401",
+    "phone": "+1 202-637-9800",
+    "website": "https://cdt.org/"
+   }
+  },
+  {
+   "id": "way/268943421",
+   "lat": 38.901044,
+   "lon": -77.02649,
+   "kind": "leisure/park",
+   "name": "CenterCityDC NW Park",
+   "tags": {
+    "name": "CenterCityDC NW Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/358959941",
+   "lat": 38.900945,
+   "lon": -77.031643,
+   "kind": "amenity/post_office",
+   "name": "Central Post Office",
+   "tags": {
+    "name": "Central Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/738194959",
+   "lat": 38.895039,
+   "lon": -77.026659,
+   "kind": "amenity/restaurant",
+   "name": "Central-Michel Richard",
+   "tags": {
+    "name": "Central-Michel Richard",
+    "amenity": "restaurant",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1001",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Sa 11:30-19:30",
+    "phone": "+1 202-626-0015",
+    "website": "https://www.centralmichelrichard.com/"
+   }
+  },
+  {
+   "id": "node/6300463094",
+   "lat": 38.900283,
+   "lon": -77.025388,
+   "kind": "amenity/restaurant",
+   "name": "Centrolina",
+   "tags": {
+    "name": "Centrolina",
+    "amenity": "restaurant",
+    "addr:street": "Palmer Alley Northwest",
+    "addr:housenumber": "974",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 17:00-21:00; Fr-Sa 17:00-21:30; Su off",
+    "phone": "+1-202-898-2426",
+    "website": "https://www.centrolinadc.com/"
+   }
+  },
+  {
+   "id": "node/12318775346",
+   "lat": 38.899795,
+   "lon": -77.047414,
+   "kind": "amenity/restaurant",
+   "name": "Chaat House",
+   "tags": {
+    "name": "Chaat House",
+    "amenity": "restaurant",
+    "website": "https://dining.gwu.edu/chaat-house"
+   }
+  },
+  {
+   "id": "node/3000621453",
+   "lat": 38.90115,
+   "lon": -77.044121,
+   "kind": "amenity/restaurant",
+   "name": "Chalin's Restaurant",
+   "tags": {
+    "name": "Chalin's Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1912",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1 202-293-6000",
+    "website": "http://chalins.com"
+   }
+  },
+  {
+   "id": "way/66409288",
+   "lat": 38.897841,
+   "lon": -77.049353,
+   "kind": "leisure/sports_centre",
+   "name": "Charles E. Smith Center",
+   "tags": {
+    "name": "Charles E. Smith Center",
+    "leisure": "sports_centre",
+    "addr:street": "22nd Street Northwest",
+    "addr:housenumber": "600",
+    "addr:city": "Washington",
+    "website": "https://gwsports.com/sports/2018/7/23/facilities-gewa-baskbl-facility-html.aspx"
+   }
+  },
+  {
+   "id": "node/751881466",
+   "lat": 38.899637,
+   "lon": -77.027224,
+   "kind": "amenity/bank",
+   "name": "Charles Schwab",
+   "tags": {
+    "name": "Charles Schwab",
+    "amenity": "bank",
+    "office": "financial_advisor",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1100",
+    "opening_hours": "Mo-Fr 08:30-17:00; Sa-Su off"
+   }
+  },
+  {
+   "id": "node/11057053105",
+   "lat": 38.897181,
+   "lon": -77.032191,
+   "kind": "shop/jewelry",
+   "name": "Charles Schwarz & Sons",
+   "tags": {
+    "name": "Charles Schwarz & Sons",
+    "shop": "jewelry",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "1400",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "phone": "+1 202-737-4757",
+    "website": "https://www.charlesschwartz.com/"
+   }
+  },
+  {
+   "id": "node/4073816491",
+   "lat": 38.902901,
+   "lon": -77.039855,
+   "kind": "shop/clothes",
+   "name": "Charles Tyrwhitt",
+   "tags": {
+    "name": "Charles Tyrwhitt",
+    "shop": "clothes",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1000",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa-Su 12:00-19:00",
+    "phone": "+1 202-594-3529",
+    "website": "https://www.charlestyrwhitt.com/us/stores?StoreID=washington"
+   }
+  },
+  {
+   "id": "node/11216057091",
+   "lat": 38.899583,
+   "lon": -77.032196,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "addr:street": "New York Avenue Northwest",
+    "addr:housenumber": "1401",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://locator.chase.com/dc/washington/1401-new-york-ave-nw"
+   }
+  },
+  {
+   "id": "node/6938304704",
+   "lat": 38.898126,
+   "lon": -77.027842,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su closed",
+    "phone": "+1 202-729-4400",
+    "website": "https://locator.chase.com/dc/washington/1120-g-st-nw"
+   }
+  },
+  {
+   "id": "node/9379788939",
+   "lat": 38.902777,
+   "lon": -77.038155,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1667",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su closed",
+    "phone": "+1 202-920-5054",
+    "website": "https://locator.chase.com/dc/washington/1667-k-st-nw"
+   }
+  },
+  {
+   "id": "node/751881491",
+   "lat": 38.904048,
+   "lon": -77.038809,
+   "kind": "amenity/bank",
+   "name": "Chevy Chase Bank",
+   "tags": {
+    "name": "Chevy Chase Bank",
+    "amenity": "bank",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "1100"
+   }
+  },
+  {
+   "id": "node/3749533498",
+   "lat": 38.89756,
+   "lon": -77.049867,
+   "kind": "amenity/student_accommodation",
+   "name": "Chi Omega",
+   "tags": {
+    "name": "Chi Omega",
+    "amenity": "student_accommodation",
+    "addr:street": "23rd Street Northwest",
+    "addr:housenumber": "607A",
+    "addr:postcode": "20052",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/13785480741",
+   "lat": 38.896495,
+   "lon": -77.04372,
+   "kind": "amenity/fast_food",
+   "name": "Chick-fil-A",
+   "tags": {
+    "name": "Chick-fil-A",
+    "amenity": "fast_food",
+    "addr:street": "19th Street Northwest",
+    "addr:housenumber": "514",
+    "addr:postcode": "20052",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 07:30-22:00, Sa 09:00-22:00",
+    "website": "https://www.chick-fil-a.com/locations/dc/george-washington-university-mitchell-hall"
+   }
+  },
+  {
+   "id": "way/1444727698",
+   "lat": 38.896259,
+   "lon": -77.037435,
+   "kind": "leisure/garden",
+   "name": "Children's Garden",
+   "tags": {
+    "name": "Children's Garden",
+    "leisure": "garden",
+    "website": "https://www.nps.gov/whho/learn/historyculture/children-s-garden.htm"
+   }
+  },
+  {
+   "id": "node/11182392261",
+   "lat": 38.895976,
+   "lon": -77.026222,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1001",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "10:45-22:00",
+    "phone": "+1 202-925-5791",
+    "website": "https://locations.chipotle.com/dc/washington/1001-pennsylvania-ave-nw"
+   }
+  },
+  {
+   "id": "node/11446243010",
+   "lat": 38.900534,
+   "lon": -77.045258,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "2000",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1 202-706-6761",
+    "website": "https://locations.chipotle.com/dc/washington/2000-pennsylvania-ave-nw"
+   }
+  },
+  {
+   "id": "node/2776290923",
+   "lat": 38.900177,
+   "lon": -77.045735,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "contact:website": "https://chipotle.com"
+   }
+  },
+  {
+   "id": "node/4897562736",
+   "lat": 38.903003,
+   "lon": -77.033812,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "Vermont Avenue Northwest",
+    "addr:housenumber": "1010",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Su 10:45-22:00",
+    "phone": "+1 202-637-3205",
+    "website": "https://locations.chipotle.com/dc/washington/1010-vermont-ave-nw"
+   }
+  },
+  {
+   "id": "node/6635492885",
+   "lat": 38.904756,
+   "lon": -77.040939,
+   "kind": "shop/confectionery",
+   "name": "Chocolate Chocolate",
+   "tags": {
+    "name": "Chocolate Chocolate",
+    "shop": "confectionery",
+    "addr:street": "Connecticut Avenue Northwest",
+    "addr:housenumber": "1130",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "phone": "+1 202-466-2190",
+    "website": "https://www.chocolatedc.com/"
+   }
+  },
+  {
+   "id": "node/767555834",
+   "lat": 38.903886,
+   "lon": -77.040937,
+   "kind": "shop/confectionery",
+   "name": "Chocolate Moose",
+   "tags": {
+    "name": "Chocolate Moose",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/2419194168",
+   "lat": 38.897983,
+   "lon": -77.028285,
+   "kind": "amenity/fast_food",
+   "name": "Chopt",
+   "tags": {
+    "name": "Chopt",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:30-20:00; Sa-Su 11:00-20:00"
+   }
+  },
+  {
+   "id": "node/4158541989",
+   "lat": 38.894274,
+   "lon": -77.023369,
+   "kind": "amenity/fast_food",
+   "name": "Chopt",
+   "tags": {
+    "name": "Chopt",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6381044717",
+   "lat": 38.898905,
+   "lon": -77.040419,
+   "kind": "amenity/fast_food",
+   "name": "Chopt",
+   "tags": {
+    "name": "Chopt",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 10:30-20:00"
+   }
+  },
+  {
+   "id": "node/804649915",
+   "lat": 38.903985,
+   "lon": -77.043227,
+   "kind": "amenity/fast_food",
+   "name": "Chopt",
+   "tags": {
+    "name": "Chopt",
+    "amenity": "fast_food",
+    "addr:street": "19th Street Northwest",
+    "addr:housenumber": "1105"
+   }
+  },
+  {
+   "id": "node/13194697655",
+   "lat": 38.9007,
+   "lon": -77.025583,
+   "kind": "shop/clothes",
+   "name": "Christian Louboutin",
+   "tags": {
+    "name": "Christian Louboutin",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/358958281",
+   "lat": 38.901923,
+   "lon": -77.036841,
+   "kind": "amenity/place_of_worship",
+   "name": "Christian Science Reading Room",
+   "tags": {
+    "name": "Christian Science Reading Room",
+    "amenity": "place_of_worship",
+    "addr:street": "16th St, Northwest",
+    "addr:housenumber": "910",
+    "addr:postcode": "20006",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/48041437",
+   "lat": 38.898688,
+   "lon": -77.030488,
+   "kind": "amenity/place_of_worship",
+   "name": "Church of the Epiphany",
+   "tags": {
+    "name": "Church of the Epiphany",
+    "amenity": "place_of_worship",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1317",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "contact:phone": "+1 202 347-2635",
+    "website": "https://epiphanydc.org/",
+    "contact:website": "https://epiphanydc.org"
+   }
+  },
+  {
+   "id": "node/3992873478",
+   "lat": 38.902815,
+   "lon": -77.039835,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank",
+    "opening_hours": "Tu-Th 09:00-16:00; Mo,Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/751881288",
+   "lat": 38.898069,
+   "lon": -77.032276,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1400"
+   }
+  },
+  {
+   "id": "node/751881472",
+   "lat": 38.902797,
+   "lon": -77.033963,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank",
+    "addr:street": "Vermont Avenue Northwest",
+    "addr:housenumber": "1000"
+   }
+  },
+  {
+   "id": "way/66420125",
+   "lat": 38.899869,
+   "lon": -77.041347,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1775",
+    "addr:city": "Washington",
+    "opening_hours": "Mo 09:00-17:00; Tu-Th 09:00-16:00; Fr 09:00-17:00; 24/7",
+    "phone": "+1 202-857-6840"
+   }
+  },
+  {
+   "id": "node/738195015",
+   "lat": 38.896997,
+   "lon": -77.029354,
+   "kind": "amenity/restaurant",
+   "name": "City Club of Washington",
+   "tags": {
+    "name": "City Club of Washington",
+    "amenity": "restaurant",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "555"
+   }
+  },
+  {
+   "id": "node/739262805",
+   "lat": 38.901086,
+   "lon": -77.030413,
+   "kind": "amenity/restaurant",
+   "name": "City Club of Washington at Franklin Square",
+   "tags": {
+    "name": "City Club of Washington at Franklin Square",
+    "amenity": "restaurant",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1300"
+   }
+  },
+  {
+   "id": "node/2944631896",
+   "lat": 38.904242,
+   "lon": -77.038226,
+   "kind": "amenity/cafe",
+   "name": "City Place Cafe",
+   "tags": {
+    "name": "City Place Cafe",
+    "amenity": "cafe",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "1101",
+    "addr:postcode": "20036-4794",
+    "addr:city": "Washington",
+    "phone": "+1-202-466-4665",
+    "website": "https://cityplacecafedc.com/"
+   }
+  },
+  {
+   "id": "node/12253907886",
+   "lat": 38.894819,
+   "lon": -77.026067,
+   "kind": "tourism/information",
+   "name": "Civil War to Civil Rights",
+   "tags": {
+    "name": "Civil War to Civil Rights",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4898435028",
+   "lat": 38.903004,
+   "lon": -77.034834,
+   "kind": "amenity/restaurant",
+   "name": "Claudia's",
+   "tags": {
+    "name": "Claudia's",
+    "amenity": "restaurant",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1501",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 11:30-22:30; Fr 11:30-24:00; Sa 17:30-24:00; Su 17:30-22:00",
+    "phone": "+1-202-783-8212",
+    "website": "https://www.claudiassteakhouse.com/"
+   }
+  },
+  {
+   "id": "node/4960921125",
+   "lat": 38.905401,
+   "lon": -77.036106,
+   "kind": "tourism/information",
+   "name": "Clifford and Kathryn Hach Building",
+   "tags": {
+    "name": "Clifford and Kathryn Hach Building",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/759570192",
+   "lat": 38.901076,
+   "lon": -77.039165,
+   "kind": "tourism/hotel",
+   "name": "Club Quarters",
+   "tags": {
+    "name": "Club Quarters",
+    "tourism": "hotel",
+    "addr:street": "17th Street Northwest",
+    "addr:housenumber": "839",
+    "phone": "+1 202-463-6400",
+    "website": "http://www.clubquarters.com/"
+   }
+  },
+  {
+   "id": "node/11182392256",
+   "lat": 38.89848,
+   "lon": -77.026177,
+   "kind": "office/company",
+   "name": "CNH Industrial",
+   "tags": {
+    "name": "CNH Industrial",
+    "office": "company",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1001",
+    "addr:city": "Washington",
+    "website": "https://www.cnhindustrial.com"
+   }
+  },
+  {
+   "id": "node/11216187330",
+   "lat": 38.897971,
+   "lon": -77.029389,
+   "kind": "amenity/cafe",
+   "name": "Coffee Republic",
+   "tags": {
+    "name": "Coffee Republic",
+    "amenity": "cafe",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "601",
+    "addr:postcode": "20005-3800",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 07:00-18:00; Fr 07:00-19:00; Sa,Su 08:00-19:00",
+    "phone": "+1 202-290-1188",
+    "website": "https://locations.peets.com/ll/US/DC/Washington/601-13th-St-NW"
+   }
+  },
+  {
+   "id": "node/13762141342",
+   "lat": 38.903937,
+   "lon": -77.040854,
+   "kind": "amenity/parking",
+   "name": "Colonial Parking",
+   "tags": {
+    "name": "Colonial Parking",
+    "amenity": "parking",
+    "opening_hours": "Mo-Fr 06:00-19:00"
+   }
+  },
+  {
+   "id": "node/13194680481",
+   "lat": 38.896836,
+   "lon": -77.028232,
+   "kind": "amenity/parking_entrance",
+   "name": "Columbia Square Parking",
+   "tags": {
+    "name": "Columbia Square Parking",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/7581001531",
+   "lat": 38.901097,
+   "lon": -77.032793,
+   "kind": "office/ngo",
+   "name": "Commercial Spaceflight Federation",
+   "tags": {
+    "name": "Commercial Spaceflight Federation",
+    "office": "ngo",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1444",
+    "website": "https://www.commercialspaceflight.org/"
+   }
+  },
+  {
+   "id": "node/358958185",
+   "lat": 38.901923,
+   "lon": -77.031675,
+   "kind": "tourism/artwork",
+   "name": "Commodore John Barry Statue",
+   "tags": {
+    "name": "Commodore John Barry Statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8869418782",
+   "lat": 38.900677,
+   "lon": -77.033242,
+   "kind": "office/association",
+   "name": "Common Cause",
+   "tags": {
+    "name": "Common Cause",
+    "office": "association",
+    "addr:street": "Fifteenth Street Northwest",
+    "addr:housenumber": "805",
+    "website": "https://commoncause.org"
+   }
+  },
+  {
+   "id": "node/13283504922",
+   "lat": 38.897026,
+   "lon": -77.028941,
+   "kind": "amenity/cafe",
+   "name": "Compass Coffee",
+   "tags": {
+    "name": "Compass Coffee",
+    "amenity": "cafe",
+    "addr:street": "13th Street Northwest",
+    "addr:housenumber": "555",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 06:00-18:00",
+    "website": "https://www.compasscoffee.com/"
+   }
+  },
+  {
+   "id": "node/13283529633",
+   "lat": 38.902963,
+   "lon": -77.030573,
+   "kind": "amenity/cafe",
+   "name": "Compass Coffee",
+   "tags": {
+    "name": "Compass Coffee",
+    "amenity": "cafe",
+    "addr:street": "K Street Northwest",
+    "addr:housenumber": "1301",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 07:00-17:00",
+    "phone": "+1 202-838-3193",
+    "website": "https://www.compasscoffee.com/"
+   }
+  },
+  {
+   "id": "node/13283639067",
+   "lat": 38.9015,
+   "lon": -77.032261,
+   "kind": "amenity/cafe",
+   "name": "Compass Coffee",
+   "tags": {
+    "name": "Compass Coffee",
+    "amenity": "cafe",
+    "addr:street": "I Street Northwest",
+    "addr:housenumber": "1401",
+    "addr:postcode": "20005",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 06:30-17:00; Sa-Su 08:00-14:00",
+    "phone": "+1 202-746-5510",
+    "website": "https://www.compasscoffee.com/"
+   }
+  },
+  {
+   "id": "node/751881400",
+   "lat": 38.895965,
+   "lon": -77.026777,
+   "kind": "amenity/cafe",
+   "name": "Compass Coffee",
+   "tags": {
+    "name": "Compass Coffee",
+    "amenity": "cafe",
+    "addr:street": "11th Street Northwest",
+    "addr:housenumber": "435",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 06:30-17:00; Sa-Su 08:00-16:00",
+    "phone": "+1 202-746-5510",
+    "website": "https://www.compasscoffee.com/"
+   }
+  },
+  {
+   "id": "node/804650692",
+   "lat": 38.900379,
+   "lon": -77.03989,
+   "kind": "amenity/cafe",
+   "name": "Compass Coffee",
+   "tags": {
+    "name": "Compass Coffee",
+    "amenity": "cafe",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1703",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Th 07:00-17:00; Fr 07:00-16:00",
+    "phone": "+1 202-838-3193",
+    "website": "https://www.compasscoffee.com/"
+   }
+  },
+  {
+   "id": "relation/9457285",
+   "lat": 38.898056,
+   "lon": -77.04461,
+   "kind": "amenity/place_of_worship",
+   "name": "Concordia United Church of Christ and Rectory",
+   "tags": {
+    "name": "Concordia United Church of Christ and Rectory",
+    "amenity": "place_of_worship",
+    "addr:street": "G Street Northwest",
+    "addr:housenumber": "1920",
+    "addr:city": "Washington",
+    "phone": "+1 202-331-1495"
+   }
+  },
+  {
+   "id": "node/6369513620",
+   "lat": 38.895632,
+   "lon": -77.026271,
+   "kind": "office/lawyer",
+   "name": "Constantine Cannon LLP",
+   "tags": {
+    "name": "Constantine Cannon LLP",
+    "office": "lawyer",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1001",
+    "addr:postcode": "20004",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1 202-204-3500",
+    "website": "https://constantinecannon.com/practice/whistleblower/contact/washington-dc"
+   }
+  },
+  {
+   "id": "relation/21050367",
+   "lat": 38.89091,
+   "lon": -77.044375,
+   "kind": "leisure/park",
+   "name": "Constitution Gardens",
+   "tags": {
+    "name": "Constitution Gardens",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13764650856",
+   "lat": 38.900081,
+   "lon": -77.03654,
+   "kind": "tourism/information",
+   "name": "Construction of the White House",
+   "tags": {
+    "name": "Construction of the White House",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/4597148502",
+   "lat": 38.90357,
+   "lon": -77.034971,
+   "kind": "office/diplomatic",
+   "name": "Consulate General of Brazil",
+   "tags": {
+    "name": "Consulate General of Brazil",
+    "office": "diplomatic",
+    "addr:street": "15th Street NW",
+    "addr:housenumber": "1030",
+    "addr:postcode": "20005",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "way/65780712",
+   "lat": 38.897847,
+   "lon": -77.040304,
+   "kind": "office/government",
+   "name": "Consumer Finance Protection Bureau",
+   "tags": {
+    "name": "Consumer Finance Protection Bureau",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/14138421847",
+   "lat": 38.903898,
+   "lon": -77.033426,
+   "kind": "shop/alcohol",
+   "name": "Continental Wine & Liquor",
+   "tags": {
+    "name": "Continental Wine & Liquor",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/9902678366",
+   "lat": 38.897769,
+   "lon": -77.032446,
+   "kind": "amenity/conference_centre",
+   "name": "Convene",
+   "tags": {
+    "name": "Convene",
+    "amenity": "conference_centre"
+   }
+  },
+  {
+   "id": "node/734278762",
+   "lat": 38.897143,
+   "lon": -77.031678,
+   "kind": "amenity/cafe",
+   "name": "Corner Bakery",
+   "tags": {
+    "name": "Corner Bakery",
+    "amenity": "cafe",
+    "addr:street": "14th Street Northwest",
+    "addr:housenumber": "529",
+    "addr:postcode": "20045",
+    "addr:city": "Washington",
+    "opening_hours": "06:00-17:00",
+    "phone": "+1 202-662-7400",
+    "website": "https://cornerbakerycafe.com/location/national-press"
+   }
+  },
+  {
+   "id": "node/4089935022",
+   "lat": 38.9042,
+   "lon": -77.038856,
+   "kind": "office/association",
+   "name": "Council on Library and Information Resources",
+   "tags": {
+    "name": "Council on Library and Information Resources",
+    "office": "association",
+    "addr:street": "L Street Northwest",
+    "addr:housenumber": "1707",
+    "addr:postcode": "20036",
+    "addr:city": "Washington",
+    "phone": "+1 202-939-4750",
+    "website": "https://www.clir.org/"
+   }
+  },
+  {
+   "id": "node/754896254",
+   "lat": 38.897137,
+   "lon": -77.024348,
+   "kind": "tourism/hotel",
+   "name": "Courtyard",
+   "tags": {
+    "name": "Courtyard",
+    "tourism": "hotel",
+    "addr:street": "F Street Northwest",
+    "addr:housenumber": "900",
+    "phone": "+1 202-638-4600"
+   }
+  },
+  {
+   "id": "way/203599061",
+   "lat": 38.896544,
+   "lon": -77.044525,
+   "kind": "tourism/hotel",
+   "name": "Courtyard Marriott - Foggy Bottom",
+   "tags": {
+    "name": "Courtyard Marriott - Foggy Bottom",
+    "tourism": "hotel",
+    "addr:street": "20th Street Northwest",
+    "addr:housenumber": "515",
+    "addr:postcode": "20006",
+    "addr:city": "Washington",
+    "phone": "+1 202-296-5700",
+    "website": "https://www.marriott.com/wasfb"
+   }
+  },
+  {
+   "id": "node/9939379421",
+   "lat": 38.895852,
+   "lon": -77.028651,
+   "kind": "office/newspaper",
+   "name": "CQ Roll Call",
+   "tags": {
+    "name": "CQ Roll Call",
+    "office": "newspaper",
+    "addr:street": "Pennsylvania Avenue Northwest",
+    "addr:housenumber": "1201",
+    "addr:postcode": "20004",
+    "addr:city": "Washington"
+   }
+  },
+  {
+   "id": "node/9083181124",
+   "lat": 38.899254,
+   "lon": -77.024256,
+   "kind": "amenity/restaurant",
+   "name": "Cranes",
+   "tags": {
+    "name": "Cranes",
+    "amenity": "restaurant",
+    "addr:street": "9th Street Northwest",
+    "addr:housenumber": "724",
+    "addr:postcode": "20001",
+    "addr:city": "Washington",
+    "phone": "+1 202-525-4900",
+    "website": "https://cranes-dc.com/"
+   }
+  },
+  {
+   "id": "node/5355153215",
+   "lat": 38.899076,
+   "lon": -77.03672,
+   "kind": "tourism/artwork",
+   "name": "Cup",
+   "tags": {
+    "name": "Cup",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5355153216",
+   "lat": 38.899079,
+   "lon": -77.036377,
+   "kind": "tourism/artwork",
+   "name": "Cup",
+   "tags": {
+    "name": "Cup",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/585825416",
+   "lat": 38.89962,
+   "lon": -77.02627,
+   "kind": "amenity/restaurant",
+   "name": "Cure Bar and Bistro",
+   "tags": {
+    "name": "Cure Bar and Bistro",
+    "amenity": "restaurant",
+    "addr:street": "H Street Northwest",
+    "addr:housenumber": "1000",
+    "addr:postcode": "20001-4520",
+    "addr:city": "Washington",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+1-202-672-3138",
+    "website": "https://www.hyatt.com/en-US/hotel/washington-dc/grand-hyatt-washington/wasgh/dining"
+   }
+  },
+  {
+   "id": "node/13628867952",
+   "lat": 38.904596,
+   "lon": -77.032228,
+   "kind": "shop/chemist",
+   "name": "CVS Pharmacy",
+   "tags": {
+    "name": "CVS Pharmacy",
+    "shop": "chemist"
+   }
+  },
+  {
+   "id": "node/577435479",
+   "lat": 38.900342,
+   "lon": -77.046429,
+   "kind": "amenity/pharmacy",
+   "name": "CVS Pharmacy",
+   "tags": {
+    "name": "CVS Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7",
+    "website": "https://www.cvs.com/store-locator/washington-dc-pharmacies/2000-pennsylvania-ave-nw-washington-dc-20006/storeid=2847"
+   }
+  },
+  {
+   "id": "node/6376387701",
+   "lat": 38.898179,
+   "lon": -77.040689,
+   "kind": "amenity/pharmacy",
+   "name": "CVS Pharmacy",
+   "tags": {
+    "name": "CVS Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  }
+ ]
+}

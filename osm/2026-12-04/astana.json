@@ -1,0 +1,3860 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "astana",
+ "point": {
+  "lat": 51.13333,
+  "lon": 71.43333
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:27:34.720Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:26:18Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "way/230358850",
+   "lat": 51.128328,
+   "lon": 71.422128,
+   "kind": "amenity/parking",
+   "name": "\"Северное Cияние\" ТҮК",
+   "tags": {
+    "name": "\"Северное Cияние\" ТҮК",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6125275186",
+   "lat": 51.129525,
+   "lon": 71.427701,
+   "kind": "office/company",
+   "name": "«Әdilet» партиясының орталық аппараты",
+   "tags": {
+    "name": "«Әdilet» партиясының орталық аппараты",
+    "office": "company",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "12/1",
+    "addr:postcode": "010000",
+    "addr:city": "Астана",
+    "website": "http://nurotan.kz"
+   }
+  },
+  {
+   "id": "way/243301736",
+   "lat": 51.136091,
+   "lon": 71.431448,
+   "kind": "office/yes",
+   "name": "1 Hub",
+   "tags": {
+    "name": "1 Hub",
+    "office": "yes",
+    "addr:street": "Родниковая көшесі",
+    "addr:housenumber": "1/1",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/4533856790",
+   "lat": 51.135497,
+   "lon": 71.424764,
+   "kind": "amenity/bank",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00;Sa 10:00-14:00",
+    "contact:phone": "+7 717 255 8255",
+    "contact:website": "https://www.jusan.kz"
+   }
+  },
+  {
+   "id": "node/8944227501",
+   "lat": 51.129461,
+   "lon": 71.418048,
+   "kind": "amenity/bank",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 717 255 8255"
+   }
+  },
+  {
+   "id": "node/8944235423",
+   "lat": 51.127985,
+   "lon": 71.425193,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Su 10:00-02:00",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/8944235426",
+   "lat": 51.126152,
+   "lon": 71.425703,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/8944235437",
+   "lat": 51.135908,
+   "lon": 71.424278,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/8944235442",
+   "lat": 51.135662,
+   "lon": 71.424738,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/8944235446",
+   "lat": 51.126145,
+   "lon": 71.425681,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/8944235465",
+   "lat": 51.136144,
+   "lon": 71.431335,
+   "kind": "amenity/atm",
+   "name": "Alatau City Bank",
+   "tags": {
+    "name": "Alatau City Bank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "contact:phone": "+7 717 258 7711"
+   }
+  },
+  {
+   "id": "node/13533633413",
+   "lat": 51.129905,
+   "lon": 71.424491,
+   "kind": "amenity/restaurant",
+   "name": "Asai Restaurant Astana",
+   "tags": {
+    "name": "Asai Restaurant Astana",
+    "amenity": "restaurant",
+    "addr:street": "Динмухамед Конаев",
+    "addr:housenumber": "8/1",
+    "addr:postcode": "010000",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "7 771 439 9199",
+    "website": "https://www.instagram.com/asai.restaurant/"
+   }
+  },
+  {
+   "id": "node/10211659286",
+   "lat": 51.128851,
+   "lon": 71.420031,
+   "kind": "shop/bed",
+   "name": "Askona",
+   "tags": {
+    "name": "Askona",
+    "shop": "bed",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 771 504 5593",
+    "contact:website": "https://askona.kz"
+   }
+  },
+  {
+   "id": "node/4928939564",
+   "lat": 51.132855,
+   "lon": 71.41794,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939567",
+   "lat": 51.134524,
+   "lon": 71.429463,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939568",
+   "lat": 51.131818,
+   "lon": 71.42493,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939569",
+   "lat": 51.130803,
+   "lon": 71.429281,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939570",
+   "lat": 51.130445,
+   "lon": 71.431366,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939571",
+   "lat": 51.12998,
+   "lon": 71.434441,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939572",
+   "lat": 51.124534,
+   "lon": 71.43788,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939573",
+   "lat": 51.12765,
+   "lon": 71.437901,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939574",
+   "lat": 51.12894,
+   "lon": 71.441249,
+   "kind": "amenity/bicycle_rental",
+   "name": "Astana Bike",
+   "tags": {
+    "name": "Astana Bike",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4929123080",
+   "lat": 51.139344,
+   "lon": 71.446994,
+   "kind": "tourism/hotel",
+   "name": "Astana ONE",
+   "tags": {
+    "name": "Astana ONE",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/8521085805",
+   "lat": 51.127978,
+   "lon": 71.424986,
+   "kind": "shop/clothes",
+   "name": "Avrora Fashion Gallery",
+   "tags": {
+    "name": "Avrora Fashion Gallery",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 701 879 8330;+7 717 279 5293",
+    "contact:website": "https://avrora.kz/"
+   }
+  },
+  {
+   "id": "node/8521085806",
+   "lat": 51.12831,
+   "lon": 71.424865,
+   "kind": "shop/clothes",
+   "name": "Avrora Fashion Gallery",
+   "tags": {
+    "name": "Avrora Fashion Gallery",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 701 879 8329;+7 717 279 5292",
+    "contact:website": "https://avrora.kz/"
+   }
+  },
+  {
+   "id": "node/4199896989",
+   "lat": 51.128084,
+   "lon": 71.43654,
+   "kind": "amenity/bar",
+   "name": "Avtor",
+   "tags": {
+    "name": "Avtor",
+    "amenity": "bar",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5936655588",
+   "lat": 51.132319,
+   "lon": 71.434624,
+   "kind": "shop/toys",
+   "name": "Baby room",
+   "tags": {
+    "name": "Baby room",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/12165542146",
+   "lat": 51.134306,
+   "lon": 71.432644,
+   "kind": "amenity/bank",
+   "name": "Bank RBK",
+   "tags": {
+    "name": "Bank RBK",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 727 330 9030;+7 800 0801888;7222;7888",
+    "contact:website": "https://bankrbk.kz/"
+   }
+  },
+  {
+   "id": "node/2692388777",
+   "lat": 51.127648,
+   "lon": 71.422302,
+   "kind": "amenity/bank",
+   "name": "Bank RBK",
+   "tags": {
+    "name": "Bank RBK",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/10760471810",
+   "lat": 51.132648,
+   "lon": 71.4362,
+   "kind": "tourism/hotel",
+   "name": "Bed and Breakfast Good Hotel",
+   "tags": {
+    "name": "Bed and Breakfast Good Hotel",
+    "tourism": "hotel",
+    "addr:street": "улица Сарайшык",
+    "addr:housenumber": "38",
+    "addr:postcode": "020000",
+    "addr:city": "Астана",
+    "phone": "+77075877127"
+   }
+  },
+  {
+   "id": "way/230403277",
+   "lat": 51.123432,
+   "lon": 71.432887,
+   "kind": "tourism/hotel",
+   "name": "Beijing Palace Soluxe Hotel Astana",
+   "tags": {
+    "name": "Beijing Palace Soluxe Hotel Astana",
+    "tourism": "hotel",
+    "addr:street": "Сығанақ көшесі",
+    "addr:housenumber": "45",
+    "opening_hours": "24/7",
+    "phone": "+77172701515",
+    "website": "http://soluxe-astana.kz/"
+   }
+  },
+  {
+   "id": "node/13467930243",
+   "lat": 51.12665,
+   "lon": 71.435596,
+   "kind": "tourism/hotel",
+   "name": "Belon lux hotel",
+   "tags": {
+    "name": "Belon lux hotel",
+    "tourism": "hotel",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "13",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/9433748374",
+   "lat": 51.12464,
+   "lon": 71.435919,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 717 268 9200;+7 727 250 3020;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/9433748380",
+   "lat": 51.135076,
+   "lon": 71.427494,
+   "kind": "amenity/bank",
+   "name": "Bereke Bank",
+   "tags": {
+    "name": "Bereke Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "contact:phone": "+7 717 223 5070;+7 727 250 3020;5030",
+    "contact:website": "https://berekebank.kz"
+   }
+  },
+  {
+   "id": "node/7953975545",
+   "lat": 51.1352,
+   "lon": 71.431772,
+   "kind": "amenity/clinic",
+   "name": "bestdoctor.kz медицинский медиа центр",
+   "tags": {
+    "name": "bestdoctor.kz медицинский медиа центр",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "улица Сарайшык",
+    "addr:housenumber": "11/1",
+    "addr:postcode": "01000",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+777800001557",
+    "website": "https://bestdoctor.kz/"
+   }
+  },
+  {
+   "id": "node/12006252905",
+   "lat": 51.127628,
+   "lon": 71.425059,
+   "kind": "shop/cosmetics",
+   "name": "Bobbi Brown",
+   "tags": {
+    "name": "Bobbi Brown",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 771 709 3024",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/11801676310",
+   "lat": 51.124341,
+   "lon": 71.432386,
+   "kind": "shop/electronics",
+   "name": "Bork",
+   "tags": {
+    "name": "Bork",
+    "shop": "electronics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 7172 27 70 54",
+    "contact:website": "https://www.bork.kz/"
+   }
+  },
+  {
+   "id": "node/5936676246",
+   "lat": 51.134254,
+   "lon": 71.436492,
+   "kind": "amenity/cafe",
+   "name": "Borough",
+   "tags": {
+    "name": "Borough",
+    "amenity": "cafe",
+    "addr:street": "улица Сарайшык",
+    "opening_hours": "Mo-Su 12:30-23:00"
+   }
+  },
+  {
+   "id": "node/6176565830",
+   "lat": 51.12483,
+   "lon": 71.432781,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "16",
+    "addr:city": "Астана",
+    "phone": "+7 7172 738946",
+    "website": "https://www.bcg.com/offices/astana.aspx"
+   }
+  },
+  {
+   "id": "node/12252726457",
+   "lat": 51.130744,
+   "lon": 71.439224,
+   "kind": "shop/outpost",
+   "name": "Boxberry",
+   "tags": {
+    "name": "Boxberry",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 10:00-14:00,14:30-20:00",
+    "contact:phone": "+7 700 080 3547",
+    "contact:website": "https://boxberrypost.kz"
+   }
+  },
+  {
+   "id": "node/12006252915",
+   "lat": 51.125063,
+   "lon": 71.432558,
+   "kind": "shop/clothes",
+   "name": "Brunello Cucinelli",
+   "tags": {
+    "name": "Brunello Cucinelli",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 643 2770",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252920",
+   "lat": 51.124799,
+   "lon": 71.431979,
+   "kind": "shop/jewelry",
+   "name": "Cartier",
+   "tags": {
+    "name": "Cartier",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 524 2909",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/11385693786",
+   "lat": 51.136581,
+   "lon": 71.420252,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 777 280 3618",
+    "contact:website": "https://cdek.kz"
+   }
+  },
+  {
+   "id": "node/11385693853",
+   "lat": 51.129189,
+   "lon": 71.433347,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 707 979 0303;+7 800 0701405",
+    "contact:website": "https://cdek.kz"
+   }
+  },
+  {
+   "id": "node/11505939092",
+   "lat": 51.13377,
+   "lon": 71.428449,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "contact:phone": "+7 700 337 3432;+7 800 0701405",
+    "contact:website": "https://cdek.kz/"
+   }
+  },
+  {
+   "id": "node/8595533444",
+   "lat": 51.124395,
+   "lon": 71.424294,
+   "kind": "amenity/post_office",
+   "name": "CDEK",
+   "tags": {
+    "name": "CDEK",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 10:00-20:00;Sa-Su 10:00-18:00",
+    "contact:phone": "+7 700 000 4242;+7 717 264 2233",
+    "contact:website": "https://cdek.ru/"
+   }
+  },
+  {
+   "id": "node/11920102269",
+   "lat": 51.124721,
+   "lon": 71.433976,
+   "kind": "amenity/bar",
+   "name": "Celentano retro bar",
+   "tags": {
+    "name": "Celentano retro bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12006252912",
+   "lat": 51.124273,
+   "lon": 71.43185,
+   "kind": "shop/watches",
+   "name": "Chopard",
+   "tags": {
+    "name": "Chopard",
+    "shop": "watches",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 032 6148",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252907",
+   "lat": 51.127965,
+   "lon": 71.424761,
+   "kind": "shop/clothes",
+   "name": "Code de Vie Keruen",
+   "tags": {
+    "name": "Code de Vie Keruen",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 752 7312;+7 7172 79 55 60",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252910",
+   "lat": 51.124842,
+   "lon": 71.432601,
+   "kind": "shop/clothes",
+   "name": "Code de Vie Talan",
+   "tags": {
+    "name": "Code de Vie Talan",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 643 2815;+7 7172 79 11 11",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/6494912582",
+   "lat": 51.131189,
+   "lon": 71.420767,
+   "kind": "amenity/cafe",
+   "name": "Coffee Like",
+   "tags": {
+    "name": "Coffee Like",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-20:00",
+    "contact:phone": "+7 341 2908292;+7 800 3334130",
+    "contact:website": "https://coffee-like.com/"
+   }
+  },
+  {
+   "id": "node/7569228633",
+   "lat": 51.130267,
+   "lon": 71.421561,
+   "kind": "amenity/cafe",
+   "name": "Coffee Like",
+   "tags": {
+    "name": "Coffee Like",
+    "amenity": "cafe",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "6",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+7 341 290-82-92;+7 800 333-41-30",
+    "website": "https://coffee-like.com"
+   }
+  },
+  {
+   "id": "node/5936674485",
+   "lat": 51.134197,
+   "lon": 71.436838,
+   "kind": "amenity/fast_food",
+   "name": "Coffee&food",
+   "tags": {
+    "name": "Coffee&food",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6408271985",
+   "lat": 51.129382,
+   "lon": 71.428593,
+   "kind": "amenity/cafe",
+   "name": "CrepeCafe",
+   "tags": {
+    "name": "CrepeCafe",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-00:00; Sa-Su 09:00-00:00",
+    "contact:phone": "+7 771 949 4949",
+    "contact:website": "https://crepecafe.kz"
+   }
+  },
+  {
+   "id": "node/10564988185",
+   "lat": 51.128566,
+   "lon": 71.433325,
+   "kind": "amenity/cafe",
+   "name": "Degirmen",
+   "tags": {
+    "name": "Degirmen",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-00:00",
+    "contact:phone": "+7 708 377 7778",
+    "contact:website": "http://degirmen.kz/"
+   }
+  },
+  {
+   "id": "node/13467930244",
+   "lat": 51.128593,
+   "lon": 71.43314,
+   "kind": "amenity/restaurant",
+   "name": "Divan",
+   "tags": {
+    "name": "Divan",
+    "amenity": "restaurant",
+    "opening_hours": "closed"
+   }
+  },
+  {
+   "id": "node/12006252914",
+   "lat": 51.124667,
+   "lon": 71.431743,
+   "kind": "shop/clothes",
+   "name": "Dolce & Gabbana",
+   "tags": {
+    "name": "Dolce & Gabbana",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 301 7909",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/14100100182",
+   "lat": 51.130288,
+   "lon": 71.429011,
+   "kind": "amenity/cafe",
+   "name": "Drinkit",
+   "tags": {
+    "name": "Drinkit",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13389011564",
+   "lat": 51.134005,
+   "lon": 71.425038,
+   "kind": "amenity/charging_station",
+   "name": "EDrive",
+   "tags": {
+    "name": "EDrive",
+    "amenity": "charging_station",
+    "addr:street": "улица Сарайшык",
+    "addr:housenumber": "24",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/4966002774",
+   "lat": 51.124819,
+   "lon": 71.434329,
+   "kind": "amenity/pharmacy",
+   "name": "Europharma",
+   "tags": {
+    "name": "Europharma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "contact:phone": "+7 701 604 2134;3303",
+    "contact:website": "https://europharma.kz/"
+   }
+  },
+  {
+   "id": "node/4966002804",
+   "lat": 51.129071,
+   "lon": 71.437638,
+   "kind": "amenity/pharmacy",
+   "name": "Europharma",
+   "tags": {
+    "name": "Europharma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 701 604 2547;3303",
+    "contact:website": "https://europharma.kz/"
+   }
+  },
+  {
+   "id": "node/7887246428",
+   "lat": 51.12502,
+   "lon": 71.422723,
+   "kind": "amenity/pharmacy",
+   "name": "Europharma",
+   "tags": {
+    "name": "Europharma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 701 604 2094;3303",
+    "contact:website": "https://europharma.kz/"
+   }
+  },
+  {
+   "id": "node/7887246434",
+   "lat": 51.135946,
+   "lon": 71.422432,
+   "kind": "amenity/pharmacy",
+   "name": "Europharma",
+   "tags": {
+    "name": "Europharma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 701 604 1918;3303",
+    "contact:website": "https://europharma.kz/"
+   }
+  },
+  {
+   "id": "node/13390640291",
+   "lat": 51.131188,
+   "lon": 71.424971,
+   "kind": "amenity/charging_station",
+   "name": "EVS",
+   "tags": {
+    "name": "EVS",
+    "amenity": "charging_station",
+    "addr:street": "улица Динмухамеда Кунаева",
+    "addr:housenumber": "10",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/4506675831",
+   "lat": 51.126539,
+   "lon": 71.436177,
+   "kind": "tourism/hostel",
+   "name": "EXPO HOSTEL",
+   "tags": {
+    "name": "EXPO HOSTEL",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/9047285105",
+   "lat": 51.127665,
+   "lon": 71.42548,
+   "kind": "amenity/fast_food",
+   "name": "Food Solutions",
+   "tags": {
+    "name": "Food Solutions",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-23:45",
+    "contact:phone": "+7 717 255 2181;+7 727 332 4020",
+    "contact:website": "https://foodsolutions.kz/"
+   }
+  },
+  {
+   "id": "node/8237721392",
+   "lat": 51.130912,
+   "lon": 71.425987,
+   "kind": "amenity/bank",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz/"
+   }
+  },
+  {
+   "id": "node/8237721393",
+   "lat": 51.125613,
+   "lon": 71.436914,
+   "kind": "amenity/bank",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz/"
+   }
+  },
+  {
+   "id": "node/8237746238",
+   "lat": 51.124742,
+   "lon": 71.432064,
+   "kind": "amenity/bank",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Su 09:00-13:00,14:00-20:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz/"
+   }
+  },
+  {
+   "id": "node/8367024329",
+   "lat": 51.130828,
+   "lon": 71.424099,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Fr 09:00-19:00;Sa 10:00-15:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/8367024338",
+   "lat": 51.124789,
+   "lon": 71.432167,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/8367024348",
+   "lat": 51.130668,
+   "lon": 71.422669,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Sa 09:00-18:30",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/8367024359",
+   "lat": 51.12614,
+   "lon": 71.437171,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/8367024370",
+   "lat": 51.130781,
+   "lon": 71.426867,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "24/7",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/8367024395",
+   "lat": 51.128083,
+   "lon": 71.425347,
+   "kind": "amenity/atm",
+   "name": "ForteBank",
+   "tags": {
+    "name": "ForteBank",
+    "amenity": "atm",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 800 0800819;7575",
+    "contact:website": "https://forte.kz"
+   }
+  },
+  {
+   "id": "node/10770446474",
+   "lat": 51.124341,
+   "lon": 71.432027,
+   "kind": "office/financial_advisor",
+   "name": "Freedom Broker",
+   "tags": {
+    "name": "Freedom Broker",
+    "office": "financial_advisor",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "contact:phone": "+7 727 355 7555;7555",
+    "contact:website": "https://ffin.kz"
+   }
+  },
+  {
+   "id": "node/9504452277",
+   "lat": 51.126958,
+   "lon": 71.419991,
+   "kind": "shop/mobile_phone",
+   "name": "Freedom Mobile",
+   "tags": {
+    "name": "Freedom Mobile",
+    "shop": "mobile_phone",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 747 949 9108",
+    "contact:website": "https://Fmobile.kz/"
+   }
+  },
+  {
+   "id": "node/13313122337",
+   "lat": 51.129847,
+   "lon": 71.424194,
+   "kind": "amenity/cafe",
+   "name": "Gasteria",
+   "tags": {
+    "name": "Gasteria",
+    "amenity": "cafe",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "8/1",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/6746317792",
+   "lat": 51.13084,
+   "lon": 71.423943,
+   "kind": "shop/tobacco",
+   "name": "glo",
+   "tags": {
+    "name": "glo",
+    "shop": "tobacco",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 800 0801080-5757",
+    "contact:website": "https://myglo.kz/"
+   }
+  },
+  {
+   "id": "node/11345949802",
+   "lat": 51.130148,
+   "lon": 71.436442,
+   "kind": "amenity/bar",
+   "name": "Golpas",
+   "tags": {
+    "name": "Golpas",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 12:00-01:00",
+    "contact:phone": "+7 707 304 0605;+7 7172 51 61 85",
+    "contact:website": "https://golpas.cafe"
+   }
+  },
+  {
+   "id": "node/2691137163",
+   "lat": 51.128925,
+   "lon": 71.422002,
+   "kind": "amenity/childcare",
+   "name": "Gymboree",
+   "tags": {
+    "name": "Gymboree",
+    "amenity": "childcare",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/11910149469",
+   "lat": 51.127668,
+   "lon": 71.424663,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 7172 59 15 68",
+    "contact:website": "https://halykbank.kz"
+   }
+  },
+  {
+   "id": "node/12618164213",
+   "lat": 51.130557,
+   "lon": 71.423211,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 7172 59 19 73",
+    "contact:website": "https://halykbank.kz"
+   }
+  },
+  {
+   "id": "node/12618164215",
+   "lat": 51.131165,
+   "lon": 71.421347,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "+7 7172 59 19 71",
+    "contact:website": "https://halykbank.kz"
+   }
+  },
+  {
+   "id": "node/12618164220",
+   "lat": 51.126266,
+   "lon": 71.425539,
+   "kind": "amenity/bank",
+   "name": "Halyk Bank",
+   "tags": {
+    "name": "Halyk Bank",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-14:00",
+    "contact:phone": "+7 7172 59 19 30",
+    "contact:website": "https://halykbank.kz"
+   }
+  },
+  {
+   "id": "node/4792472508",
+   "lat": 51.136041,
+   "lon": 71.421948,
+   "kind": "amenity/cafe",
+   "name": "HamStar",
+   "tags": {
+    "name": "HamStar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4506652983",
+   "lat": 51.132562,
+   "lon": 71.436442,
+   "kind": "tourism/hostel",
+   "name": "Hostel Nochleg",
+   "tags": {
+    "name": "Hostel Nochleg",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/4327888589",
+   "lat": 51.139762,
+   "lon": 71.425684,
+   "kind": "tourism/hostel",
+   "name": "Hostel Nomad 4x4",
+   "tags": {
+    "name": "Hostel Nomad 4x4",
+    "tourism": "hostel",
+    "addr:street": "Нұртас Оңдасынов көшесі",
+    "addr:housenumber": "52",
+    "addr:postcode": "010017",
+    "addr:city": "Астана",
+    "phone": "+7(771)3731727"
+   }
+  },
+  {
+   "id": "node/12973295848",
+   "lat": 51.138219,
+   "lon": 71.421786,
+   "kind": "amenity/kindergarten",
+   "name": "I-Zerek",
+   "tags": {
+    "name": "I-Zerek",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/4506675474",
+   "lat": 51.127805,
+   "lon": 71.425328,
+   "kind": "amenity/cinema",
+   "name": "IMAX Кинопарк7",
+   "tags": {
+    "name": "IMAX Кинопарк7",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/11031842679",
+   "lat": 51.1337,
+   "lon": 71.429506,
+   "kind": "amenity/doctors",
+   "name": "Invitro",
+   "tags": {
+    "name": "Invitro",
+    "amenity": "doctors",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 07:30-15:30; Sa 08:00-12:00",
+    "contact:phone": "+7 7272 58 58 88",
+    "contact:website": "https://invitro.kz/"
+   }
+  },
+  {
+   "id": "node/4895226721",
+   "lat": 51.127559,
+   "lon": 71.424814,
+   "kind": "shop/mobile_phone",
+   "name": "Ipoint.kz Apple store",
+   "tags": {
+    "name": "Ipoint.kz Apple store",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/11656378999",
+   "lat": 51.128218,
+   "lon": 71.425123,
+   "kind": "shop/electronics",
+   "name": "iSpace",
+   "tags": {
+    "name": "iSpace",
+    "shop": "electronics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 701 571 0213",
+    "contact:website": "https://ispace.kz/"
+   }
+  },
+  {
+   "id": "node/5936655487",
+   "lat": 51.132823,
+   "lon": 71.434839,
+   "kind": "tourism/hotel",
+   "name": "Jasmine",
+   "tags": {
+    "name": "Jasmine",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/12006252903",
+   "lat": 51.128344,
+   "lon": 71.425311,
+   "kind": "shop/perfumery",
+   "name": "Jo Malone",
+   "tags": {
+    "name": "Jo Malone",
+    "shop": "perfumery",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 771 709 3024",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/3233195397",
+   "lat": 51.136787,
+   "lon": 71.417437,
+   "kind": "tourism/hotel",
+   "name": "Jumbaktas",
+   "tags": {
+    "name": "Jumbaktas",
+    "tourism": "hotel",
+    "phone": "+7-7172-579-777",
+    "website": "https://jumbaktas.kz/"
+   }
+  },
+  {
+   "id": "node/8944227495",
+   "lat": 51.126125,
+   "lon": 71.425686,
+   "kind": "amenity/bank",
+   "name": "Jusan",
+   "tags": {
+    "name": "Jusan",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-19:00;Sa 10:00-14:00",
+    "contact:phone": "+7 717 255 9143"
+   }
+  },
+  {
+   "id": "node/2546787325",
+   "lat": 51.126347,
+   "lon": 71.425141,
+   "kind": "amenity/bank",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "bank",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "12",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+7 727 2585965",
+    "website": "https://kaspi.kz"
+   }
+  },
+  {
+   "id": "node/8621201698",
+   "lat": 51.128468,
+   "lon": 71.435708,
+   "kind": "amenity/bank",
+   "name": "Kaspi.kz",
+   "tags": {
+    "name": "Kaspi.kz",
+    "amenity": "bank",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "14",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+7 727 2585965",
+    "website": "https://kaspi.kz"
+   }
+  },
+  {
+   "id": "node/11951889669",
+   "lat": 51.123677,
+   "lon": 71.431515,
+   "kind": "amenity/post_office",
+   "name": "KAZPOST",
+   "tags": {
+    "name": "KAZPOST",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/7670738828",
+   "lat": 51.128024,
+   "lon": 71.426126,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-24:00",
+    "contact:phone": "+7 727 334 1156;7797",
+    "contact:website": "https://www.kfc-kazakhstan.kz/"
+   }
+  },
+  {
+   "id": "node/12006252909",
+   "lat": 51.127404,
+   "lon": 71.425161,
+   "kind": "shop/clothes",
+   "name": "Kiehl's",
+   "tags": {
+    "name": "Kiehl's",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 301 7681",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252917",
+   "lat": 51.124559,
+   "lon": 71.431695,
+   "kind": "shop/clothes",
+   "name": "Kiton",
+   "tags": {
+    "name": "Kiton",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 872 6881",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12101838401",
+   "lat": 51.130054,
+   "lon": 71.425504,
+   "kind": "amenity/fast_food",
+   "name": "Korean street food",
+   "tags": {
+    "name": "Korean street food",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12850121241",
+   "lat": 51.128095,
+   "lon": 71.418975,
+   "kind": "shop/pastry",
+   "name": "La Crème Boutique",
+   "tags": {
+    "name": "La Crème Boutique",
+    "shop": "pastry",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "1а",
+    "phone": "+7 7473950505",
+    "website": "https://www.lacreme.kz/"
+   }
+  },
+  {
+   "id": "node/13230394599",
+   "lat": 51.126769,
+   "lon": 71.421784,
+   "kind": "amenity/restaurant",
+   "name": "Leto Cafe",
+   "tags": {
+    "name": "Leto Cafe",
+    "amenity": "restaurant",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "8Б",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 12:00-02:00",
+    "phone": "+77005050502",
+    "website": "https://white.kz"
+   }
+  },
+  {
+   "id": "node/12006252916",
+   "lat": 51.12497,
+   "lon": 71.433041,
+   "kind": "shop/clothes",
+   "name": "Loro Piana",
+   "tags": {
+    "name": "Loro Piana",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 643 2795",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/6404769888",
+   "lat": 51.128348,
+   "lon": 71.434821,
+   "kind": "amenity/cafe",
+   "name": "Mado",
+   "tags": {
+    "name": "Mado",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10799137518",
+   "lat": 51.13096,
+   "lon": 71.424131,
+   "kind": "shop/convenience",
+   "name": "Magnum",
+   "tags": {
+    "name": "Magnum",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "contact:phone": "7766",
+    "contact:website": "https://magnum.kz/"
+   }
+  },
+  {
+   "id": "node/12973411247",
+   "lat": 51.141293,
+   "lon": 71.423386,
+   "kind": "shop/convenience",
+   "name": "many",
+   "tags": {
+    "name": "many",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/11910202470",
+   "lat": 51.128406,
+   "lon": 71.425064,
+   "kind": "amenity/cafe",
+   "name": "marrone rosso",
+   "tags": {
+    "name": "marrone rosso",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13858040201",
+   "lat": 51.129966,
+   "lon": 71.437674,
+   "kind": "amenity/cafe",
+   "name": "Master Coffee",
+   "tags": {
+    "name": "Master Coffee",
+    "amenity": "cafe",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "35",
+    "opening_hours": "Mo-Fr 07:15-23:00; Sa-Su 08:15-00:00",
+    "phone": "+7 702 249 41 13"
+   }
+  },
+  {
+   "id": "node/10971339994",
+   "lat": 51.128852,
+   "lon": 71.420166,
+   "kind": "shop/furniture",
+   "name": "Mebel.kz",
+   "tags": {
+    "name": "Mebel.kz",
+    "shop": "furniture",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 701 006 3672",
+    "contact:website": "https://mebel.kz/"
+   }
+  },
+  {
+   "id": "node/12041597369",
+   "lat": 51.125125,
+   "lon": 71.431813,
+   "kind": "amenity/cafe",
+   "name": "MÖKKi",
+   "tags": {
+    "name": "MÖKKi",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9047285107",
+   "lat": 51.128058,
+   "lon": 71.425649,
+   "kind": "shop/baby_goods",
+   "name": "Mothercare",
+   "tags": {
+    "name": "Mothercare",
+    "shop": "baby_goods",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 800 2505225",
+    "contact:website": "https://www.mothercare.ru"
+   }
+  },
+  {
+   "id": "node/12973398799",
+   "lat": 51.137072,
+   "lon": 71.422591,
+   "kind": "amenity/music_school",
+   "name": "Music academy",
+   "tags": {
+    "name": "Music academy",
+    "amenity": "music_school"
+   }
+  },
+  {
+   "id": "node/13390881693",
+   "lat": 51.124233,
+   "lon": 71.433769,
+   "kind": "amenity/charging_station",
+   "name": "MyCharge",
+   "tags": {
+    "name": "MyCharge",
+    "amenity": "charging_station",
+    "addr:street": "Достық көшесі",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/11345949788",
+   "lat": 51.134901,
+   "lon": 71.430691,
+   "kind": "shop/nutrition_supplements",
+   "name": "NL International",
+   "tags": {
+    "name": "NL International",
+    "shop": "nutrition_supplements",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 705 742 4244",
+    "contact:website": "https://ng.nlstar.com"
+   }
+  },
+  {
+   "id": "node/9850536720",
+   "lat": 51.135995,
+   "lon": 71.42264,
+   "kind": "office/insurance",
+   "name": "Nomad Insurance",
+   "tags": {
+    "name": "Nomad Insurance",
+    "office": "insurance",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00",
+    "contact:phone": "+7 717 222 2463",
+    "contact:website": "https://nomad.kz/"
+   }
+  },
+  {
+   "id": "node/11951933569",
+   "lat": 51.133637,
+   "lon": 71.429973,
+   "kind": "shop/clothes",
+   "name": "NS STORE",
+   "tags": {
+    "name": "NS STORE",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4506661171",
+   "lat": 51.131083,
+   "lon": 71.434217,
+   "kind": "amenity/bank",
+   "name": "Nurbank",
+   "tags": {
+    "name": "Nurbank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/258308438",
+   "lat": 51.125843,
+   "lon": 71.434517,
+   "kind": "office/yes",
+   "name": "Nursaya Deluxe",
+   "tags": {
+    "name": "Nursaya Deluxe",
+    "office": "yes",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "13/3"
+   }
+  },
+  {
+   "id": "node/6404773385",
+   "lat": 51.135277,
+   "lon": 71.426222,
+   "kind": "amenity/restaurant",
+   "name": "ocean basket",
+   "tags": {
+    "name": "ocean basket",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10828935514",
+   "lat": 51.129305,
+   "lon": 71.419696,
+   "kind": "leisure/sauna",
+   "name": "Onyx Spa Astana",
+   "tags": {
+    "name": "Onyx Spa Astana",
+    "leisure": "sauna",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "1/2",
+    "addr:city": "Астана",
+    "opening_hours": "10:00-23:00"
+   }
+  },
+  {
+   "id": "node/6404747238",
+   "lat": 51.125008,
+   "lon": 71.431906,
+   "kind": "amenity/bar",
+   "name": "Ozen",
+   "tags": {
+    "name": "Ozen",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11419984559",
+   "lat": 51.136389,
+   "lon": 71.428412,
+   "kind": "shop/outpost",
+   "name": "Ozon",
+   "tags": {
+    "name": "Ozon",
+    "shop": "outpost",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "contact:phone": "+7 495 2321000",
+    "contact:website": "https://ozon.kz"
+   }
+  },
+  {
+   "id": "node/12293708058",
+   "lat": 51.127714,
+   "lon": 71.424954,
+   "kind": "amenity/restaurant",
+   "name": "Paul",
+   "tags": {
+    "name": "Paul",
+    "amenity": "restaurant",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "contact:phone": "+7 700 965 3926",
+    "contact:website": "https://paul.kz/"
+   }
+  },
+  {
+   "id": "node/14100100183",
+   "lat": 51.129328,
+   "lon": 71.428273,
+   "kind": "amenity/restaurant",
+   "name": "Peek-a-boo",
+   "tags": {
+    "name": "Peek-a-boo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14089471172",
+   "lat": 51.127775,
+   "lon": 71.422767,
+   "kind": "amenity/cafe",
+   "name": "Qaganat",
+   "tags": {
+    "name": "Qaganat",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1843876259",
+   "lat": 51.127986,
+   "lon": 71.437234,
+   "kind": "amenity/cafe",
+   "name": "Rafe",
+   "tags": {
+    "name": "Rafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4133854089",
+   "lat": 51.129729,
+   "lon": 71.425986,
+   "kind": "amenity/cafe",
+   "name": "Rafe",
+   "tags": {
+    "name": "Rafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4668263039",
+   "lat": 51.124613,
+   "lon": 71.434218,
+   "kind": "amenity/car_rental",
+   "name": "Rent car by Tulpar",
+   "tags": {
+    "name": "Rent car by Tulpar",
+    "amenity": "car_rental",
+    "phone": "+77786366263 watsap",
+    "website": "https://www.transport-tulpar.kz"
+   }
+  },
+  {
+   "id": "node/12041597269",
+   "lat": 51.124994,
+   "lon": 71.432617,
+   "kind": "amenity/restaurant",
+   "name": "RIBAMBELLE",
+   "tags": {
+    "name": "RIBAMBELLE",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/240909218",
+   "lat": 51.13394,
+   "lon": 71.421423,
+   "kind": "tourism/hotel",
+   "name": "Rixos President Astana",
+   "tags": {
+    "name": "Rixos President Astana",
+    "tourism": "hotel",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "7",
+    "addr:city": "Астана",
+    "phone": "+7 7172 24 50 50",
+    "website": "https://presidentastana-ru.rixos.com/"
+   }
+  },
+  {
+   "id": "node/10171453644",
+   "lat": 51.135103,
+   "lon": 71.41823,
+   "kind": "amenity/fast_food",
+   "name": "Roni Napoletana",
+   "tags": {
+    "name": "Roni Napoletana",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 778 132 1188",
+    "contact:website": "https://ronipizza.kz/"
+   }
+  },
+  {
+   "id": "node/4216612692",
+   "lat": 51.134651,
+   "lon": 71.429742,
+   "kind": "shop/beauty",
+   "name": "Royal Beauty",
+   "tags": {
+    "name": "Royal Beauty",
+    "shop": "beauty",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+77024823434. +77172602444",
+    "website": "r-b.kz"
+   }
+  },
+  {
+   "id": "node/13977599415",
+   "lat": 51.130135,
+   "lon": 71.435495,
+   "kind": "shop/florist",
+   "name": "Rozy.kz",
+   "tags": {
+    "name": "Rozy.kz",
+    "shop": "florist",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "35",
+    "addr:postcode": "010017",
+    "addr:city": "Астана",
+    "opening_hours": "24/7",
+    "phone": "+7 747 290 4253",
+    "website": "https://rozy.com.kz"
+   }
+  },
+  {
+   "id": "node/10798946230",
+   "lat": 51.125029,
+   "lon": 71.432231,
+   "kind": "amenity/restaurant",
+   "name": "Selfie",
+   "tags": {
+    "name": "Selfie",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 12:00-00:00",
+    "contact:phone": "+7 777 000 0515",
+    "contact:website": "https://goodproject.kz/"
+   }
+  },
+  {
+   "id": "way/1089447288",
+   "lat": 51.133142,
+   "lon": 71.432372,
+   "kind": "office/yes",
+   "name": "Sensata",
+   "tags": {
+    "name": "Sensata",
+    "office": "yes",
+    "addr:street": "Сарайшық көшесі",
+    "addr:housenumber": "34а"
+   }
+  },
+  {
+   "id": "node/12520323214",
+   "lat": 51.123449,
+   "lon": 71.433132,
+   "kind": "office/company",
+   "name": "Sinooil",
+   "tags": {
+    "name": "Sinooil",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:30-17:30",
+    "contact:phone": "+7 7172 53 91 82",
+    "contact:website": "https://sinooil.kz"
+   }
+  },
+  {
+   "id": "node/10227824687",
+   "lat": 51.125088,
+   "lon": 71.426877,
+   "kind": "shop/supermarket",
+   "name": "Small",
+   "tags": {
+    "name": "Small",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 09:00-24:00",
+    "contact:phone": "+7 800 0707170",
+    "contact:website": "https://small.kz"
+   }
+  },
+  {
+   "id": "node/9504445848",
+   "lat": 51.124558,
+   "lon": 71.434398,
+   "kind": "shop/supermarket",
+   "name": "Small",
+   "tags": {
+    "name": "Small",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "contact:phone": "+7 800 0707170",
+    "contact:website": "https://small.kz/"
+   }
+  },
+  {
+   "id": "node/5132817725",
+   "lat": 51.125069,
+   "lon": 71.432656,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:30-23:00; Sa-Su 08:00-23:00",
+    "contact:phone": "+7 727 339 9860;+7 800 0802185",
+    "contact:website": "https://www.starbucks.com.kz/"
+   }
+  },
+  {
+   "id": "node/9047331868",
+   "lat": 51.130891,
+   "lon": 71.423656,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:30-19:00",
+    "contact:phone": "+7 727 339 9860;+7 800 0802185",
+    "contact:website": "https://www.starbucks.com.kz/"
+   }
+  },
+  {
+   "id": "node/9047331880",
+   "lat": 51.128073,
+   "lon": 71.425491,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 09:00-23:00",
+    "contact:phone": "+7 727 339 9860;+7 800 0802185",
+    "contact:website": "https://www.starbucks.com.kz/"
+   }
+  },
+  {
+   "id": "node/8709479663",
+   "lat": 51.128202,
+   "lon": 71.425365,
+   "kind": "shop/electronics",
+   "name": "Technodom",
+   "tags": {
+    "name": "Technodom",
+    "shop": "electronics",
+    "opening_hours": "Fr 10:00-20:00;Mo-Th 10:00-21:00;Sa 14:00-22:00;Su 10:00-22:00",
+    "contact:phone": "+7 705 926 8888;+7 800 0801111;1717",
+    "contact:website": "https://www.technodom.kz/"
+   }
+  },
+  {
+   "id": "node/11832321437",
+   "lat": 51.124078,
+   "lon": 71.431269,
+   "kind": "amenity/charging_station",
+   "name": "Tesla Supercharger",
+   "tags": {
+    "name": "Tesla Supercharger",
+    "amenity": "charging_station",
+    "opening_hours": "24/7",
+    "website": "https://www.tesla.com/findus/location/supercharger/nursultansupercharger"
+   }
+  },
+  {
+   "id": "node/4384857439",
+   "lat": 51.128656,
+   "lon": 71.421381,
+   "kind": "amenity/restaurant",
+   "name": "The Kitchen",
+   "tags": {
+    "name": "The Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Достық көшесі"
+   }
+  },
+  {
+   "id": "relation/8205730",
+   "lat": 51.124475,
+   "lon": 71.431644,
+   "kind": "tourism/hotel",
+   "name": "The Ritz-Carlton, Astana",
+   "tags": {
+    "name": "The Ritz-Carlton, Astana",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/12006252911",
+   "lat": 51.124566,
+   "lon": 71.432864,
+   "kind": "shop/clothes",
+   "name": "Tiffany & Co.",
+   "tags": {
+    "name": "Tiffany & Co.",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 512 6439",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/4506661170",
+   "lat": 51.129994,
+   "lon": 71.437389,
+   "kind": "shop/supermarket",
+   "name": "TROY MARKET",
+   "tags": {
+    "name": "TROY MARKET",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/10261957247",
+   "lat": 51.128517,
+   "lon": 71.418187,
+   "kind": "shop/baby_goods",
+   "name": "Uti-Puti",
+   "tags": {
+    "name": "Uti-Puti",
+    "shop": "baby_goods",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 707 784 9801;+7 707 784 9802",
+    "contact:website": "https://uti-puti.kz"
+   }
+  },
+  {
+   "id": "node/12006252913",
+   "lat": 51.124368,
+   "lon": 71.432832,
+   "kind": "shop/clothes",
+   "name": "Valentino",
+   "tags": {
+    "name": "Valentino",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 301 5091",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/4500875345",
+   "lat": 51.133793,
+   "lon": 71.429028,
+   "kind": "shop/clothes",
+   "name": "Venera's Bridal",
+   "tags": {
+    "name": "Venera's Bridal",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12006252918",
+   "lat": 51.124304,
+   "lon": 71.43221,
+   "kind": "shop/clothes",
+   "name": "Viled Kids",
+   "tags": {
+    "name": "Viled Kids",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 914 0190",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252919",
+   "lat": 51.125155,
+   "lon": 71.431936,
+   "kind": "shop/clothes",
+   "name": "Viled Men",
+   "tags": {
+    "name": "Viled Men",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 026 5451",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252927",
+   "lat": 51.125226,
+   "lon": 71.431823,
+   "kind": "shop/clothes",
+   "name": "Viled Style",
+   "tags": {
+    "name": "Viled Style",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 728 1116;+7 7272 79 11 11",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/12006252921",
+   "lat": 51.12428,
+   "lon": 71.432564,
+   "kind": "shop/clothes",
+   "name": "Viled Women",
+   "tags": {
+    "name": "Viled Women",
+    "shop": "clothes",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 700 000 2727;+7 701 914 0154",
+    "contact:website": "https://viled.kz"
+   }
+  },
+  {
+   "id": "node/13467930245",
+   "lat": 51.130193,
+   "lon": 71.438488,
+   "kind": "amenity/studio",
+   "name": "Voice",
+   "tags": {
+    "name": "Voice",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/11920102369",
+   "lat": 51.12486,
+   "lon": 71.434174,
+   "kind": "leisure/sports_centre",
+   "name": "WORKOUT FITNESS & GYM",
+   "tags": {
+    "name": "WORKOUT FITNESS & GYM",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/4108293189",
+   "lat": 51.126643,
+   "lon": 71.435085,
+   "kind": "shop/photo",
+   "name": "Yan Ray photostudio",
+   "tags": {
+    "name": "Yan Ray photostudio",
+    "shop": "photo",
+    "phone": "8 (777) 801-88-80"
+   }
+  },
+  {
+   "id": "node/11968915669",
+   "lat": 51.123724,
+   "lon": 71.431535,
+   "kind": "amenity/post_office",
+   "name": "YM TRANS",
+   "tags": {
+    "name": "YM TRANS",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/5936674486",
+   "lat": 51.134237,
+   "lon": 71.436627,
+   "kind": "amenity/fast_food",
+   "name": "York food",
+   "tags": {
+    "name": "York food",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10598438988",
+   "lat": 51.129413,
+   "lon": 71.42809,
+   "kind": "amenity/fast_food",
+   "name": "YouMe",
+   "tags": {
+    "name": "YouMe",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "contact:phone": "+7 771 949 4949",
+    "contact:website": "https://yms.kz"
+   }
+  },
+  {
+   "id": "node/6312771198",
+   "lat": 51.128953,
+   "lon": 71.438478,
+   "kind": "amenity/restaurant",
+   "name": "Z-1",
+   "tags": {
+    "name": "Z-1",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1753812095",
+   "lat": 51.134495,
+   "lon": 71.430671,
+   "kind": "shop/stationery",
+   "name": "Абди",
+   "tags": {
+    "name": "Абди",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/3210889987",
+   "lat": 51.137995,
+   "lon": 71.418845,
+   "kind": "shop/car_parts",
+   "name": "Автобезопасность",
+   "tags": {
+    "name": "Автобезопасность",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "node/2389142298",
+   "lat": 51.130814,
+   "lon": 71.443252,
+   "kind": "office/government",
+   "name": "Агенство РК по защите конкуренции",
+   "tags": {
+    "name": "Агенство РК по защите конкуренции",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142320",
+   "lat": 51.125957,
+   "lon": 71.438767,
+   "kind": "office/government",
+   "name": "Агенство РК по информации и связи",
+   "tags": {
+    "name": "Агенство РК по информации и связи",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142321",
+   "lat": 51.126032,
+   "lon": 71.438742,
+   "kind": "office/government",
+   "name": "Агенство РК по управлению земельными ресурсами",
+   "tags": {
+    "name": "Агенство РК по управлению земельными ресурсами",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4930916421",
+   "lat": 51.130354,
+   "lon": 71.436962,
+   "kind": "shop/convenience",
+   "name": "Азель",
+   "tags": {
+    "name": "Азель",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10576198312",
+   "lat": 51.135938,
+   "lon": 71.422565,
+   "kind": "shop/doityourself",
+   "name": "Азия Паркет Центр",
+   "tags": {
+    "name": "Азия Паркет Центр",
+    "shop": "doityourself"
+   }
+  },
+  {
+   "id": "node/5969018392",
+   "lat": 51.125533,
+   "lon": 71.436317,
+   "kind": "amenity/kindergarten",
+   "name": "Ак булак",
+   "tags": {
+    "name": "Ак булак",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/263617851",
+   "lat": 51.127473,
+   "lon": 71.439783,
+   "kind": "office/yes",
+   "name": "Алтын Орда",
+   "tags": {
+    "name": "Алтын Орда",
+    "office": "yes",
+    "addr:street": "Мәңгілік Ел даңғылы",
+    "addr:housenumber": "8"
+   }
+  },
+  {
+   "id": "node/13947915903",
+   "lat": 51.124777,
+   "lon": 71.434711,
+   "kind": "office/yes",
+   "name": "АО \"ЦЭФ\"",
+   "tags": {
+    "name": "АО \"ЦЭФ\"",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/4915119663",
+   "lat": 51.134417,
+   "lon": 71.435691,
+   "kind": "amenity/restaurant",
+   "name": "Арай",
+   "tags": {
+    "name": "Арай",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/243041609",
+   "lat": 51.133939,
+   "lon": 71.443752,
+   "kind": "leisure/park",
+   "name": "Арай саябағы",
+   "tags": {
+    "name": "Арай саябағы",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4932079521",
+   "lat": 51.136743,
+   "lon": 71.42106,
+   "kind": "shop/convenience",
+   "name": "Арсен",
+   "tags": {
+    "name": "Арсен",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2388707906",
+   "lat": 51.129493,
+   "lon": 71.418251,
+   "kind": "amenity/community_centre",
+   "name": "Астана-Экспо КС",
+   "tags": {
+    "name": "Астана-Экспо КС",
+    "amenity": "community_centre",
+    "tourism": "gallery",
+    "contact:phone": "+7(7172) 52-42-33",
+    "contact:website": "http://www.astana-expo.com"
+   }
+  },
+  {
+   "id": "node/4242565091",
+   "lat": 51.129156,
+   "lon": 71.420396,
+   "kind": "amenity/community_centre",
+   "name": "Астана-Экспо КС",
+   "tags": {
+    "name": "Астана-Экспо КС",
+    "amenity": "community_centre",
+    "contact:phone": "+7(7172) 27-82-82",
+    "contact:website": "http://www.astana-expo.com"
+   }
+  },
+  {
+   "id": "node/11162304905",
+   "lat": 51.131615,
+   "lon": 71.427532,
+   "kind": "amenity/restaurant",
+   "name": "Атлас",
+   "tags": {
+    "name": "Атлас",
+    "amenity": "restaurant",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "29",
+    "addr:postcode": "01000",
+    "addr:city": "Астана",
+    "opening_hours": "Su-Sa 10:00-02:00",
+    "phone": "+7 (771) 231-36-14",
+    "website": "https://atlasrestobar.taplink.ws/"
+   }
+  },
+  {
+   "id": "node/1241522343",
+   "lat": 51.133179,
+   "lon": 71.430008,
+   "kind": "amenity/bank",
+   "name": "АТФ Банк",
+   "tags": {
+    "name": "АТФ Банк",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13395423560",
+   "lat": 51.130013,
+   "lon": 71.442177,
+   "kind": "office/government",
+   "name": "Ауыл шаруашылығы министрлігі",
+   "tags": {
+    "name": "Ауыл шаруашылығы министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142331",
+   "lat": 51.123903,
+   "lon": 71.439309,
+   "kind": "office/government",
+   "name": "Әділет министрлігі",
+   "tags": {
+    "name": "Әділет министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/258753491",
+   "lat": 51.12754,
+   "lon": 71.435247,
+   "kind": "amenity/fountain",
+   "name": "Әнші субұрқақтар",
+   "tags": {
+    "name": "Әнші субұрқақтар",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/2546787315",
+   "lat": 51.125373,
+   "lon": 71.425107,
+   "kind": "shop/convenience",
+   "name": "Байток",
+   "tags": {
+    "name": "Байток",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4932043227",
+   "lat": 51.136074,
+   "lon": 71.429633,
+   "kind": "shop/convenience",
+   "name": "Балнур",
+   "tags": {
+    "name": "Балнур",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/230400891",
+   "lat": 51.125597,
+   "lon": 71.422918,
+   "kind": "amenity/townhall",
+   "name": "Банк Астаны",
+   "tags": {
+    "name": "Банк Астаны",
+    "amenity": "townhall",
+    "addr:street": "Сауран көшесі",
+    "addr:housenumber": "1",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00",
+    "phone": "+7 (7172) 55‒93‒17",
+    "website": "https://www.bankastana.kz/"
+   }
+  },
+  {
+   "id": "node/4914321223",
+   "lat": 51.126635,
+   "lon": 71.423339,
+   "kind": "shop/electronics",
+   "name": "Белый ветер",
+   "tags": {
+    "name": "Белый ветер",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/2546787324",
+   "lat": 51.125575,
+   "lon": 71.424845,
+   "kind": "shop/convenience",
+   "name": "Береке",
+   "tags": {
+    "name": "Береке",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4930861623",
+   "lat": 51.130539,
+   "lon": 71.438768,
+   "kind": "shop/convenience",
+   "name": "Береке",
+   "tags": {
+    "name": "Береке",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4930861624",
+   "lat": 51.130724,
+   "lon": 71.439024,
+   "kind": "amenity/pharmacy",
+   "name": "Биоферм",
+   "tags": {
+    "name": "Биоферм",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4915119666",
+   "lat": 51.133398,
+   "lon": 71.435927,
+   "kind": "amenity/fast_food",
+   "name": "Бургер Кинг",
+   "tags": {
+    "name": "Бургер Кинг",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5936571985",
+   "lat": 51.142601,
+   "lon": 71.425221,
+   "kind": "amenity/veterinary",
+   "name": "Византия",
+   "tags": {
+    "name": "Византия",
+    "amenity": "veterinary"
+   }
+  },
+  {
+   "id": "node/13467930242",
+   "lat": 51.123448,
+   "lon": 71.431127,
+   "kind": "office/guide",
+   "name": "Влето.kz",
+   "tags": {
+    "name": "Влето.kz",
+    "office": "guide",
+    "addr:street": "Сығанақ көшесі",
+    "addr:housenumber": "25",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/4985151333",
+   "lat": 51.12642,
+   "lon": 71.424699,
+   "kind": "amenity/bank",
+   "name": "ВТБ Банк",
+   "tags": {
+    "name": "ВТБ Банк",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "contact:phone": "5050",
+    "contact:website": "https://www.vtb-bank.kz/"
+   }
+  },
+  {
+   "id": "node/5778951181",
+   "lat": 51.135494,
+   "lon": 71.425577,
+   "kind": "shop/supermarket",
+   "name": "Гастроном",
+   "tags": {
+    "name": "Гастроном",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5936638688",
+   "lat": 51.135131,
+   "lon": 71.431737,
+   "kind": "shop/travel_agency",
+   "name": "Гелиос",
+   "tags": {
+    "name": "Гелиос",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/13395423558",
+   "lat": 51.125351,
+   "lon": 71.439003,
+   "kind": "office/government",
+   "name": "Ғылым және жоғары білім министрлігі",
+   "tags": {
+    "name": "Ғылым және жоғары білім министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/1527868438",
+   "lat": 51.131465,
+   "lon": 71.435941,
+   "kind": "amenity/school",
+   "name": "Д. Қонаев ат. №66 мектеп-лицей",
+   "tags": {
+    "name": "Д. Қонаев ат. №66 мектеп-лицей",
+    "amenity": "school",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "33/1"
+   }
+  },
+  {
+   "id": "node/2389142301",
+   "lat": 51.129764,
+   "lon": 71.441762,
+   "kind": "office/government",
+   "name": "Денсаулық сақтау министрлігі",
+   "tags": {
+    "name": "Денсаулық сақтау министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4763352922",
+   "lat": 51.139322,
+   "lon": 71.42016,
+   "kind": "amenity/kindergarten",
+   "name": "Детский сад \"Асыл\"",
+   "tags": {
+    "name": "Детский сад \"Асыл\"",
+    "amenity": "kindergarten",
+    "addr:postcode": "000001",
+    "opening_hours": "Mo-Fr 07:30-20:00",
+    "phone": "87471778975"
+   }
+  },
+  {
+   "id": "node/4986970159",
+   "lat": 51.131532,
+   "lon": 71.429173,
+   "kind": "tourism/hotel",
+   "name": "Дипломат",
+   "tags": {
+    "name": "Дипломат",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14100100181",
+   "lat": 51.130326,
+   "lon": 71.429025,
+   "kind": "amenity/fast_food",
+   "name": "Додо Пицца",
+   "tags": {
+    "name": "Додо Пицца",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4932063822",
+   "lat": 51.136632,
+   "lon": 71.426597,
+   "kind": "shop/convenience",
+   "name": "Дос",
+   "tags": {
+    "name": "Дос",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4128370256",
+   "lat": 51.139511,
+   "lon": 71.422715,
+   "kind": "shop/garden_centre",
+   "name": "Еврофлора",
+   "tags": {
+    "name": "Еврофлора",
+    "shop": "garden_centre",
+    "addr:street": "Елубай Тайбеков көшесі",
+    "addr:housenumber": "67",
+    "addr:postcode": "100000",
+    "addr:city": "Астана",
+    "opening_hours": "9:00-20:00",
+    "contact:phone": "+7 701 553 7079;+7 701 948 9051;+7 747 564 8492",
+    "contact:website": "https://www.euroflora.kz/"
+   }
+  },
+  {
+   "id": "way/1530050669",
+   "lat": 51.123085,
+   "lon": 71.434227,
+   "kind": "office/yes",
+   "name": "Евроцентр",
+   "tags": {
+    "name": "Евроцентр",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/2389142302",
+   "lat": 51.129621,
+   "lon": 71.44154,
+   "kind": "office/government",
+   "name": "Еңбек және халықты әлеуметтік қорғау министрлігі",
+   "tags": {
+    "name": "Еңбек және халықты әлеуметтік қорғау министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/5936563487",
+   "lat": 51.138954,
+   "lon": 71.42921,
+   "kind": "amenity/kindergarten",
+   "name": "Жанарым",
+   "tags": {
+    "name": "Жанарым",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/4932043222",
+   "lat": 51.132566,
+   "lon": 71.42812,
+   "kind": "shop/convenience",
+   "name": "Жанель",
+   "tags": {
+    "name": "Жанель",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/69232075",
+   "lat": 51.135989,
+   "lon": 71.438455,
+   "kind": "leisure/park",
+   "name": "Жетісу саябағы",
+   "tags": {
+    "name": "Жетісу саябағы",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/230403281",
+   "lat": 51.129522,
+   "lon": 71.443999,
+   "kind": "amenity/courthouse",
+   "name": "Жоғарғы сот",
+   "tags": {
+    "name": "Жоғарғы сот",
+    "amenity": "courthouse",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "39",
+    "addr:city": "Астана",
+    "website": "https://www.sud.gov.kz/"
+   }
+  },
+  {
+   "id": "node/2389142300",
+   "lat": 51.130243,
+   "lon": 71.442497,
+   "kind": "office/government",
+   "name": "Жоғары аудиторлық палатасы",
+   "tags": {
+    "name": "Жоғары аудиторлық палатасы",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/289011352",
+   "lat": 51.130352,
+   "lon": 71.423095,
+   "kind": "office/yes",
+   "name": "Изумрудный квартал",
+   "tags": {
+    "name": "Изумрудный квартал",
+    "office": "yes",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "8",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/8920568347",
+   "lat": 51.134244,
+   "lon": 71.424815,
+   "kind": "office/diplomatic",
+   "name": "Индонезия Республикасының елшілігі",
+   "tags": {
+    "name": "Индонезия Республикасының елшілігі",
+    "office": "diplomatic",
+    "addr:street": "улица Сарайшык",
+    "addr:housenumber": "22",
+    "phone": "+7 (7172) 79-06-70",
+    "website": "https://kemlu.go.id/nur-sultan"
+   }
+  },
+  {
+   "id": "node/4594452990",
+   "lat": 51.130381,
+   "lon": 71.425801,
+   "kind": "leisure/fitness_centre",
+   "name": "йога-центр \"натарадж\"",
+   "tags": {
+    "name": "йога-центр \"натарадж\"",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/4932063821",
+   "lat": 51.136494,
+   "lon": 71.426559,
+   "kind": "shop/convenience",
+   "name": "Каде",
+   "tags": {
+    "name": "Каде",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/14419661906",
+   "lat": 51.133521,
+   "lon": 71.437666,
+   "kind": "tourism/artwork",
+   "name": "Караван верблюдов",
+   "tags": {
+    "name": "Караван верблюдов",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/258761318",
+   "lat": 51.138608,
+   "lon": 71.439712,
+   "kind": "amenity/kindergarten",
+   "name": "Карлыгаш № 2",
+   "tags": {
+    "name": "Карлыгаш № 2",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/5936638686",
+   "lat": 51.135407,
+   "lon": 71.430542,
+   "kind": "amenity/cafe",
+   "name": "Кафела",
+   "tags": {
+    "name": "Кафела",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4506673731",
+   "lat": 51.127677,
+   "lon": 71.425244,
+   "kind": "shop/supermarket",
+   "name": "Керуен",
+   "tags": {
+    "name": "Керуен",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "way/108096984",
+   "lat": 51.12779,
+   "lon": 71.42531,
+   "kind": "shop/mall",
+   "name": "Керуен",
+   "tags": {
+    "name": "Керуен",
+    "shop": "mall",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "9",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/2389142322",
+   "lat": 51.12589,
+   "lon": 71.438708,
+   "kind": "office/government",
+   "name": "Комитет информации и архивов",
+   "tags": {
+    "name": "Комитет информации и архивов",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142312",
+   "lat": 51.128069,
+   "lon": 71.439875,
+   "kind": "office/government",
+   "name": "Комитет информации Министерства Здравоохранения РК",
+   "tags": {
+    "name": "Комитет информации Министерства Здравоохранения РК",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142323",
+   "lat": 51.125746,
+   "lon": 71.438718,
+   "kind": "office/government",
+   "name": "Комитет науки",
+   "tags": {
+    "name": "Комитет науки",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142324",
+   "lat": 51.125635,
+   "lon": 71.438705,
+   "kind": "office/government",
+   "name": "Комитет по делам религии",
+   "tags": {
+    "name": "Комитет по делам религии",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142325",
+   "lat": 51.125484,
+   "lon": 71.438697,
+   "kind": "office/government",
+   "name": "Комитет по контролю в сфере образования и науки",
+   "tags": {
+    "name": "Комитет по контролю в сфере образования и науки",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142307",
+   "lat": 51.12861,
+   "lon": 71.440821,
+   "kind": "office/government",
+   "name": "Комитет по контролю в сфере оказания медицинских услуг",
+   "tags": {
+    "name": "Комитет по контролю в сфере оказания медицинских услуг",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142308",
+   "lat": 51.128187,
+   "lon": 71.440493,
+   "kind": "office/government",
+   "name": "Комитет по организации правовой помощи и оказанию юридических услуг населению",
+   "tags": {
+    "name": "Комитет по организации правовой помощи и оказанию юридических услуг населению",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142326",
+   "lat": 51.125354,
+   "lon": 71.438698,
+   "kind": "office/government",
+   "name": "Комитет по охране прав детей",
+   "tags": {
+    "name": "Комитет по охране прав детей",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142309",
+   "lat": 51.128642,
+   "lon": 71.44021,
+   "kind": "office/government",
+   "name": "Комитет по правам интелектуальной собственности",
+   "tags": {
+    "name": "Комитет по правам интелектуальной собственности",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142327",
+   "lat": 51.125199,
+   "lon": 71.438703,
+   "kind": "office/government",
+   "name": "Комитет по языкам",
+   "tags": {
+    "name": "Комитет по языкам",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142328",
+   "lat": 51.125063,
+   "lon": 71.438711,
+   "kind": "office/government",
+   "name": "Комитет природоохранного контроля",
+   "tags": {
+    "name": "Комитет природоохранного контроля",
+    "office": "government",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/2389142310",
+   "lat": 51.128449,
+   "lon": 71.440057,
+   "kind": "office/government",
+   "name": "Комитет регистрационной службы",
+   "tags": {
+    "name": "Комитет регистрационной службы",
+    "office": "government"
+   }
+  },
+  {
+   "id": "way/1296051287",
+   "lat": 51.13842,
+   "lon": 71.436228,
+   "kind": "leisure/garden",
+   "name": "Корей бақшасы",
+   "tags": {
+    "name": "Корей бақшасы",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/2388707871",
+   "lat": 51.127996,
+   "lon": 71.420439,
+   "kind": "amenity/car_wash",
+   "name": "Корме",
+   "tags": {
+    "name": "Корме",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "way/230358847",
+   "lat": 51.128641,
+   "lon": 71.42038,
+   "kind": "tourism/gallery",
+   "name": "Көрме",
+   "tags": {
+    "name": "Көрме",
+    "tourism": "gallery",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "3",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/11443113041",
+   "lat": 51.128051,
+   "lon": 71.420156,
+   "kind": "shop/kitchen",
+   "name": "Кухни Модуль",
+   "tags": {
+    "name": "Кухни Модуль",
+    "shop": "kitchen",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "contact:phone": "+7 771 949 9342",
+    "contact:website": "https://kuhni-modul.kz/"
+   }
+  },
+  {
+   "id": "way/1383291292",
+   "lat": 51.127821,
+   "lon": 71.441497,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасы Парламентінің Мәжілісі",
+   "tags": {
+    "name": "Қазақстан Республикасы Парламентінің Мәжілісі",
+    "office": "government",
+    "website": "https://mazhilis.parlam.kz/"
+   }
+  },
+  {
+   "id": "way/1383291281",
+   "lat": 51.127561,
+   "lon": 71.441923,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасы Парламентінің Сенаты",
+   "tags": {
+    "name": "Қазақстан Республикасы Парламентінің Сенаты",
+    "office": "government",
+    "addr:street": "Мәңгілік Ел даңғылы",
+    "addr:housenumber": "4",
+    "website": "https://senate.parlam.kz/"
+   }
+  },
+  {
+   "id": "node/2389142317",
+   "lat": 51.125486,
+   "lon": 71.440302,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасы Президенті мен Үкіметінің Әкімшілік ғимараттары дирекциясы",
+   "tags": {
+    "name": "Қазақстан Республикасы Президенті мен Үкіметінің Әкімшілік ғимараттары дирекциясы",
+    "office": "government"
+   }
+  },
+  {
+   "id": "relation/3468477",
+   "lat": 51.131618,
+   "lon": 71.431858,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасы Сыртқы істер министрлігі",
+   "tags": {
+    "name": "Қазақстан Республикасы Сыртқы істер министрлігі",
+    "office": "government",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "31",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "way/230401643",
+   "lat": 51.124892,
+   "lon": 71.42922,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасының Қорғаныс министрлігі",
+   "tags": {
+    "name": "Қазақстан Республикасының Қорғаныс министрлігі",
+    "office": "government",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "14",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "way/230403290",
+   "lat": 51.12552,
+   "lon": 71.440831,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасының Үкіметі",
+   "tags": {
+    "name": "Қазақстан Республикасының Үкіметі",
+    "office": "government",
+    "addr:street": "Мәңгілік Ел даңғылы",
+    "addr:housenumber": "6",
+    "addr:city": "Астана",
+    "website": "https://primeminister.kz/"
+   }
+  },
+  {
+   "id": "way/230358855",
+   "lat": 51.127215,
+   "lon": 71.427151,
+   "kind": "amenity/library",
+   "name": "Қазақстан Республикасының Ұлттық академиялық кітапханасы",
+   "tags": {
+    "name": "Қазақстан Республикасының Ұлттық академиялық кітапханасы",
+    "amenity": "library",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "11",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "way/230358856",
+   "lat": 51.127967,
+   "lon": 71.427018,
+   "kind": "office/government",
+   "name": "Қазақстан Республикасының ұлттық мұрағаты",
+   "tags": {
+    "name": "Қазақстан Республикасының ұлттық мұрағаты",
+    "office": "government",
+    "addr:street": "Нұржол желек жолы",
+    "addr:housenumber": "12",
+    "addr:city": "Астана",
+    "website": "https://nmrk.kz/"
+   }
+  },
+  {
+   "id": "way/350186370",
+   "lat": 51.130949,
+   "lon": 71.421539,
+   "kind": "office/company",
+   "name": "Қазақстан Темір Жолы",
+   "tags": {
+    "name": "Қазақстан Темір Жолы",
+    "office": "company",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "6",
+    "addr:city": "Астана",
+    "website": "https://www.railways.kz/"
+   }
+  },
+  {
+   "id": "way/230361896",
+   "lat": 51.131265,
+   "lon": 71.419934,
+   "kind": "office/telecommunication",
+   "name": "Қазмедиа орталығы",
+   "tags": {
+    "name": "Қазмедиа орталығы",
+    "office": "telecommunication",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "4",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/13395423561",
+   "lat": 51.129898,
+   "lon": 71.441952,
+   "kind": "office/government",
+   "name": "Қаржы министрлігі",
+   "tags": {
+    "name": "Қаржы министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2636598103",
+   "lat": 51.131452,
+   "lon": 71.416431,
+   "kind": "office/government",
+   "name": "ҚР Көлік және коммуникация министрлігі",
+   "tags": {
+    "name": "ҚР Көлік және коммуникация министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142316",
+   "lat": 51.1257,
+   "lon": 71.440434,
+   "kind": "office/government",
+   "name": "ҚР Президент Администрациясі",
+   "tags": {
+    "name": "ҚР Президент Администрациясі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142305",
+   "lat": 51.129036,
+   "lon": 71.440499,
+   "kind": "office/government",
+   "name": "ҚР Статистика агенттігі",
+   "tags": {
+    "name": "ҚР Статистика агенттігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4932063922",
+   "lat": 51.135645,
+   "lon": 71.424067,
+   "kind": "shop/convenience",
+   "name": "Лазурный",
+   "tags": {
+    "name": "Лазурный",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4932063921",
+   "lat": 51.136924,
+   "lon": 71.423307,
+   "kind": "shop/convenience",
+   "name": "Латифа",
+   "tags": {
+    "name": "Латифа",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12520559589",
+   "lat": 51.127925,
+   "lon": 71.42545,
+   "kind": "amenity/cafe",
+   "name": "Лепим и варим",
+   "tags": {
+    "name": "Лепим и варим",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "contact:phone": "+7 707 180 7400",
+    "contact:website": "https://lepimivarim.ru"
+   }
+  },
+  {
+   "id": "node/2826184438",
+   "lat": 51.129652,
+   "lon": 71.433972,
+   "kind": "amenity/bar",
+   "name": "Лигалайф",
+   "tags": {
+    "name": "Лигалайф",
+    "amenity": "bar",
+    "opening_hours": "09:00-06:00",
+    "website": "https://www.fairplay.kz/"
+   }
+  },
+  {
+   "id": "node/4932054121",
+   "lat": 51.136323,
+   "lon": 71.427487,
+   "kind": "shop/convenience",
+   "name": "Лимон",
+   "tags": {
+    "name": "Лимон",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/263617534",
+   "lat": 51.126216,
+   "lon": 71.439252,
+   "kind": "amenity/courthouse",
+   "name": "Мамандандырылған ауданаралық әкімшілік сот",
+   "tags": {
+    "name": "Мамандандырылған ауданаралық әкімшілік сот",
+    "amenity": "courthouse",
+    "addr:street": "Мәңгілік Ел даңғылы",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/13395423559",
+   "lat": 51.123517,
+   "lon": 71.439362,
+   "kind": "office/government",
+   "name": "Мәдениет және ақпарат министрлігі",
+   "tags": {
+    "name": "Мәдениет және ақпарат министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "relation/19990253",
+   "lat": 51.126542,
+   "lon": 71.441024,
+   "kind": "office/government",
+   "name": "Министрліктер үйі",
+   "tags": {
+    "name": "Министрліктер үйі",
+    "office": "government",
+    "addr:street": "Мәңгілік Ел даңғылы",
+    "addr:housenumber": "8",
+    "addr:postcode": "Z05K5K8",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/4932051821",
+   "lat": 51.136141,
+   "lon": 71.427491,
+   "kind": "shop/convenience",
+   "name": "Мисон",
+   "tags": {
+    "name": "Мисон",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/1530050672",
+   "lat": 51.124573,
+   "lon": 71.434564,
+   "kind": "office/yes",
+   "name": "Москва",
+   "tags": {
+    "name": "Москва",
+    "office": "yes",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "18",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/5936655589",
+   "lat": 51.132527,
+   "lon": 71.434678,
+   "kind": "amenity/restaurant",
+   "name": "Мост",
+   "tags": {
+    "name": "Мост",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12973310460",
+   "lat": 51.139744,
+   "lon": 71.422043,
+   "kind": "amenity/kindergarten",
+   "name": "Мөлдір",
+   "tags": {
+    "name": "Мөлдір",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/2389142306",
+   "lat": 51.128866,
+   "lon": 71.440368,
+   "kind": "office/government",
+   "name": "Национальное космическое агенство",
+   "tags": {
+    "name": "Национальное космическое агенство",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2546787323",
+   "lat": 51.125867,
+   "lon": 71.424485,
+   "kind": "office/lawyer",
+   "name": "Нотариус",
+   "tags": {
+    "name": "Нотариус",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/13620484606",
+   "lat": 51.128465,
+   "lon": 71.433911,
+   "kind": "amenity/pub",
+   "name": "Ну, шоты!",
+   "tags": {
+    "name": "Ну, шоты!",
+    "amenity": "pub",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "14"
+   }
+  },
+  {
+   "id": "node/4931862221",
+   "lat": 51.130755,
+   "lon": 71.426375,
+   "kind": "shop/convenience",
+   "name": "НУР-САН",
+   "tags": {
+    "name": "НУР-САН",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/230403270",
+   "lat": 51.129287,
+   "lon": 71.435986,
+   "kind": "office/yes",
+   "name": "Нұрсая",
+   "tags": {
+    "name": "Нұрсая",
+    "office": "yes",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "14/3",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/2546787317",
+   "lat": 51.125045,
+   "lon": 71.424908,
+   "kind": "shop/convenience",
+   "name": "Ңұр-ай",
+   "tags": {
+    "name": "Ңұр-ай",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2540818462",
+   "lat": 51.126017,
+   "lon": 71.424476,
+   "kind": "amenity/pharmacy",
+   "name": "Ойық Фарм",
+   "tags": {
+    "name": "Ойық Фарм",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Сауран көшесі",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/2389142330",
+   "lat": 51.125349,
+   "lon": 71.439166,
+   "kind": "office/government",
+   "name": "Оқу-ағарту министрлігі",
+   "tags": {
+    "name": "Оқу-ағарту министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142329",
+   "lat": 51.12492,
+   "lon": 71.438714,
+   "kind": "office/government",
+   "name": "Өртке қарсы қызмет комитеті",
+   "tags": {
+    "name": "Өртке қарсы қызмет комитеті",
+    "office": "government",
+    "website": "https://www.gov.kz/memleket/entities/kps"
+   }
+  },
+  {
+   "id": "node/2540818469",
+   "lat": 51.126287,
+   "lon": 71.424471,
+   "kind": "shop/convenience",
+   "name": "Өскен Өңір",
+   "tags": {
+    "name": "Өскен Өңір",
+    "shop": "convenience",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "12",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2546787320",
+   "lat": 51.124882,
+   "lon": 71.425933,
+   "kind": "shop/convenience",
+   "name": "Паприка",
+   "tags": {
+    "name": "Паприка",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4876041621",
+   "lat": 51.136019,
+   "lon": 71.421079,
+   "kind": "amenity/restaurant",
+   "name": "Пивоварофф",
+   "tags": {
+    "name": "Пивоварофф",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8595205064",
+   "lat": 51.12467,
+   "lon": 71.43459,
+   "kind": "amenity/bar",
+   "name": "Пинта",
+   "tags": {
+    "name": "Пинта",
+    "amenity": "bar",
+    "opening_hours": "Fr-Sa 12:00-03:00; Mo-Th,Su 12:00-02:00",
+    "contact:phone": "+7 778 445 9895",
+    "contact:website": "http://pinta.kz/"
+   }
+  },
+  {
+   "id": "node/2158757216",
+   "lat": 51.130077,
+   "lon": 71.438668,
+   "kind": "amenity/post_office",
+   "name": "Почта №17",
+   "tags": {
+    "name": "Почта №17",
+    "amenity": "post_office",
+    "addr:street": "Қонаев көшесі",
+    "addr:housenumber": "35",
+    "addr:postcode": "010017",
+    "addr:city": "Астана",
+    "opening_hours": "Mo-Su 09:00-09:00",
+    "website": "https://post.kz/"
+   }
+  },
+  {
+   "id": "node/2389142318",
+   "lat": 51.125421,
+   "lon": 71.440477,
+   "kind": "office/government",
+   "name": "Премьер-Министр канцеляриясы",
+   "tags": {
+    "name": "Премьер-Министр канцеляриясы",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/1241522354",
+   "lat": 51.130574,
+   "lon": 71.434326,
+   "kind": "shop/supermarket",
+   "name": "Рамстор",
+   "tags": {
+    "name": "Рамстор",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/5244250150",
+   "lat": 51.126324,
+   "lon": 71.437424,
+   "kind": "amenity/restaurant",
+   "name": "Рахат",
+   "tags": {
+    "name": "Рахат",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 08:00-21:00"
+   }
+  },
+  {
+   "id": "node/5936655488",
+   "lat": 51.132531,
+   "lon": 71.436706,
+   "kind": "office/lawyer",
+   "name": "Республиканская нотариальная палата",
+   "tags": {
+    "name": "Республиканская нотариальная палата",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/2540803808",
+   "lat": 51.126444,
+   "lon": 71.424486,
+   "kind": "shop/shoes",
+   "name": "Сабо",
+   "tags": {
+    "name": "Сабо",
+    "shop": "shoes",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/4953253121",
+   "lat": 51.128167,
+   "lon": 71.422883,
+   "kind": "amenity/restaurant",
+   "name": "Саксаул",
+   "tags": {
+    "name": "Саксаул",
+    "amenity": "restaurant",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "node/5936563488",
+   "lat": 51.138845,
+   "lon": 71.428634,
+   "kind": "shop/convenience",
+   "name": "Самурык",
+   "tags": {
+    "name": "Самурык",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/1530050670",
+   "lat": 51.124469,
+   "lon": 71.436125,
+   "kind": "office/yes",
+   "name": "Санкт-Петербург",
+   "tags": {
+    "name": "Санкт-Петербург",
+    "office": "yes",
+    "addr:street": "Достық көшесі",
+    "addr:housenumber": "20",
+    "addr:city": "Астана"
+   }
+  },
+  {
+   "id": "node/13395423564",
+   "lat": 51.129354,
+   "lon": 71.441361,
+   "kind": "office/government",
+   "name": "Сауда жəне интеграция министрлігі",
+   "tags": {
+    "name": "Сауда жəне интеграция министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/11345949808",
+   "lat": 51.138877,
+   "lon": 71.428715,
+   "kind": "amenity/fast_food",
+   "name": "Синяя волна",
+   "tags": {
+    "name": "Синяя волна",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "contact:phone": "+7 700 100 8100",
+    "contact:website": "https://astana.svolna.kz/"
+   }
+  },
+  {
+   "id": "way/230358854",
+   "lat": 51.127997,
+   "lon": 71.42357,
+   "kind": "leisure/park",
+   "name": "Сквер",
+   "tags": {
+    "name": "Сквер",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4928939565",
+   "lat": 51.129671,
+   "lon": 71.422092,
+   "kind": "amenity/bicycle_rental",
+   "name": "станция Астана байк",
+   "tags": {
+    "name": "станция Астана байк",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4928939566",
+   "lat": 51.13114,
+   "lon": 71.4222,
+   "kind": "amenity/bicycle_rental",
+   "name": "станция Астана байк",
+   "tags": {
+    "name": "станция Астана байк",
+    "amenity": "bicycle_rental",
+    "phone": "+77019608060",
+    "website": "https://velobike.kz/"
+   }
+  },
+  {
+   "id": "node/4108293490",
+   "lat": 51.126424,
+   "lon": 71.43752,
+   "kind": "amenity/cafe",
+   "name": "Тайказан",
+   "tags": {
+    "name": "Тайказан",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 08:00-5:00"
+   }
+  },
+  {
+   "id": "node/11045972153",
+   "lat": 51.128593,
+   "lon": 71.438309,
+   "kind": "shop/confectionery",
+   "name": "Тәп-Тәтті",
+   "tags": {
+    "name": "Тәп-Тәтті",
+    "shop": "confectionery",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "contact:phone": "+7 705 755 6815;+7 771 555 6060",
+    "contact:website": "https://taptatti.kz/"
+   }
+  },
+  {
+   "id": "node/12174679947",
+   "lat": 51.134351,
+   "lon": 71.432063,
+   "kind": "office/it",
+   "name": "ТОО «Business & Technology Services\"",
+   "tags": {
+    "name": "ТОО «Business & Technology Services\"",
+    "office": "it",
+    "addr:street": "улица Сарайшык",
+    "addr:housenumber": "11",
+    "addr:city": "Астана",
+    "website": "https://www.erg.kz/ru/enterprises/too-business-technology-services"
+   }
+  },
+  {
+   "id": "node/13395423566",
+   "lat": 51.13045,
+   "lon": 71.442785,
+   "kind": "office/government",
+   "name": "Төтенше жағдайлар министрлігі",
+   "tags": {
+    "name": "Төтенше жағдайлар министрлігі",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4393920395",
+   "lat": 51.124331,
+   "lon": 71.426598,
+   "kind": "shop/furniture",
+   "name": "Три Кита",
+   "tags": {
+    "name": "Три Кита",
+    "shop": "furniture"
+   }
+  },
+  {
+   "id": "way/1363058986",
+   "lat": 51.135277,
+   "lon": 71.449778,
+   "kind": "leisure/park",
+   "name": "Триатлон саябағы",
+   "tags": {
+    "name": "Триатлон саябағы",
+    "leisure": "park",
+    "addr:city": "Astana"
+   }
+  },
+  {
+   "id": "node/12973410047",
+   "lat": 51.13627,
+   "lon": 71.425071,
+   "kind": "shop/convenience",
+   "name": "У Розы",
+   "tags": {
+    "name": "У Розы",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2389142313",
+   "lat": 51.127859,
+   "lon": 71.439773,
+   "kind": "office/government",
+   "name": "Управление делами президента РК",
+   "tags": {
+    "name": "Управление делами президента РК",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2389142311",
+   "lat": 51.128282,
+   "lon": 71.439975,
+   "kind": "office/government",
+   "name": "Ұлттық ақпараттық технологиялар",
+   "tags": {
+    "name": "Ұлттық ақпараттық технологиялар",
+    "office": "government"
+   }
+  }
+ ]
+}

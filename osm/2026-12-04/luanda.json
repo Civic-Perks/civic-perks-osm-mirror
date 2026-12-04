@@ -1,0 +1,3851 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "luanda",
+ "point": {
+  "lat": -8.815,
+  "lon": 13.23
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:48:42.880Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:47:33Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4786527057",
+   "lat": -8.814946,
+   "lon": 13.234082,
+   "kind": "office/educational_institution",
+   "name": "10 Academica",
+   "tags": {
+    "name": "10 Academica",
+    "office": "educational_institution",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/303131358",
+   "lat": -8.81231,
+   "lon": 13.231018,
+   "kind": "amenity/police",
+   "name": "1ª Esquadra",
+   "tags": {
+    "name": "1ª Esquadra",
+    "amenity": "police",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6858660206",
+   "lat": -8.812855,
+   "lon": 13.229676,
+   "kind": "office/government",
+   "name": "1ª Repatriação Fiscal",
+   "tags": {
+    "name": "1ª Repatriação Fiscal",
+    "office": "government",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2355642169",
+   "lat": -8.81667,
+   "lon": 13.239302,
+   "kind": "office/government",
+   "name": "1º Conservatório do Registo Civil",
+   "tags": {
+    "name": "1º Conservatório do Registo Civil",
+    "office": "government",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/627308097",
+   "lat": -8.821477,
+   "lon": 13.228919,
+   "kind": "amenity/police",
+   "name": "4ª Esquadra",
+   "tags": {
+    "name": "4ª Esquadra",
+    "amenity": "police",
+    "addr:street": "Rua Alexandre Peres",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9904399602",
+   "lat": -8.818678,
+   "lon": 13.229024,
+   "kind": "shop/supermarket",
+   "name": "8 até 19 Supermercado",
+   "tags": {
+    "name": "8 até 19 Supermercado",
+    "shop": "supermarket",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Sa 07:30-19:00, Su 08:30-15:00"
+   }
+  },
+  {
+   "id": "node/13798495701",
+   "lat": -8.816739,
+   "lon": 13.236574,
+   "kind": "office/telecommunication",
+   "name": "A PORTUGAL",
+   "tags": {
+    "name": "A PORTUGAL",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/2952691864",
+   "lat": -8.8115,
+   "lon": 13.238015,
+   "kind": "shop/furniture",
+   "name": "ACASA - Mobiliário e Decoração de Interiores",
+   "tags": {
+    "name": "ACASA - Mobiliário e Decoração de Interiores",
+    "shop": "furniture",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "206",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787692345",
+   "lat": -8.824404,
+   "lon": 13.232453,
+   "kind": "office/company",
+   "name": "ACF Soluções Para Si",
+   "tags": {
+    "name": "ACF Soluções Para Si",
+    "office": "company",
+    "addr:street": "Rua Kruame Nkrumah",
+    "addr:city": "Luanda",
+    "phone": "+244 927 686 909, +244 924 378 499"
+   }
+  },
+  {
+   "id": "way/461706916",
+   "lat": -8.81784,
+   "lon": 13.235743,
+   "kind": "amenity/townhall",
+   "name": "Administração da Cidade de Luanda",
+   "tags": {
+    "name": "Administração da Cidade de Luanda",
+    "amenity": "townhall",
+    "addr:street": "Largo das Ingombotas",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527038",
+   "lat": -8.815844,
+   "lon": 13.237093,
+   "kind": "shop/travel_agency",
+   "name": "Agência de Viagem e Turismo",
+   "tags": {
+    "name": "Agência de Viagem e Turismo",
+    "shop": "travel_agency",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/13960256456",
+   "lat": -8.812792,
+   "lon": 13.228328,
+   "kind": "office/government",
+   "name": "Agência Nacional de Transporte Terrestres (ANTT)",
+   "tags": {
+    "name": "Agência Nacional de Transporte Terrestres (ANTT)",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/13953990953",
+   "lat": -8.812168,
+   "lon": 13.226434,
+   "kind": "office/government",
+   "name": "Agência Nacional de Transportes Terrestres (ANTT)",
+   "tags": {
+    "name": "Agência Nacional de Transportes Terrestres (ANTT)",
+    "office": "government",
+    "phone": "+244 941 004 300"
+   }
+  },
+  {
+   "id": "node/4787590123",
+   "lat": -8.822463,
+   "lon": 13.228099,
+   "kind": "office/government",
+   "name": "Agência para a Promoção de Investimentos e Exportações de Angola (APIEX)",
+   "tags": {
+    "name": "Agência para a Promoção de Investimentos e Exportações de Angola (APIEX)",
+    "office": "government",
+    "addr:street": "Rua Guilherme Capelo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787692344",
+   "lat": -8.824279,
+   "lon": 13.231802,
+   "kind": "shop/travel_agency",
+   "name": "Air Namibia",
+   "tags": {
+    "name": "Air Namibia",
+    "shop": "travel_agency",
+    "addr:street": "Rua Kruame Nkrumah",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5910500485",
+   "lat": -8.822895,
+   "lon": 13.236384,
+   "kind": "amenity/restaurant",
+   "name": "Al Dar - Restaurante & Pastelaria",
+   "tags": {
+    "name": "Al Dar - Restaurante & Pastelaria",
+    "amenity": "restaurant",
+    "addr:street": "Rua Salvador Allende (Salvador Guillermo Allende Gossens)",
+    "addr:housenumber": "62/55",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-12:00",
+    "phone": "+244 923 336 418, +244 912 665 355"
+   }
+  },
+  {
+   "id": "node/5892076816",
+   "lat": -8.816288,
+   "lon": 13.238261,
+   "kind": "office/insurance",
+   "name": "Alfa 5 Segurança Industrial & Patrimonial S.A.R.L.",
+   "tags": {
+    "name": "Alfa 5 Segurança Industrial & Patrimonial S.A.R.L.",
+    "office": "insurance",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/37013328",
+   "lat": -8.809398,
+   "lon": 13.238958,
+   "kind": "office/company",
+   "name": "Alto Comissariado das Nações Unidas para os Refugiados",
+   "tags": {
+    "name": "Alto Comissariado das Nações Unidas para os Refugiados",
+    "office": "company",
+    "addr:street": "Major Kanhangulo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878854271",
+   "lat": -8.821418,
+   "lon": 13.229739,
+   "kind": "office/yes",
+   "name": "Ambigest",
+   "tags": {
+    "name": "Ambigest",
+    "office": "yes",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:housenumber": "48",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5755040513",
+   "lat": -8.811407,
+   "lon": 13.235772,
+   "kind": "amenity/school",
+   "name": "American Schools of Angola -Kulunga Atrium",
+   "tags": {
+    "name": "American Schools of Angola -Kulunga Atrium",
+    "amenity": "school",
+    "addr:street": "Rua V. Pinheiro R. Gomes",
+    "addr:city": "Luanda",
+    "phone": "+244 945 333 000, +244 943 533 352"
+   }
+  },
+  {
+   "id": "node/8268907710",
+   "lat": -8.812593,
+   "lon": 13.235122,
+   "kind": "healthcare/physiotherapist",
+   "name": "Ana Carolina Centro de Fisioterapia",
+   "tags": {
+    "name": "Ana Carolina Centro de Fisioterapia",
+    "healthcare": "physiotherapist",
+    "addr:street": "Major Kanhangulo",
+    "addr:housenumber": "41/43",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 07:00-18:00, Sa 08:00-13:00",
+    "phone": "+244 943 108 310, +244 990 108 310",
+    "website": "https://www.centroanacarolina.co.ao"
+   }
+  },
+  {
+   "id": "node/9901160330",
+   "lat": -8.819451,
+   "lon": 13.234801,
+   "kind": "shop/yes",
+   "name": "Ango risk",
+   "tags": {
+    "name": "Ango risk",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/192080014",
+   "lat": -8.817457,
+   "lon": 13.230709,
+   "kind": "amenity/public_building",
+   "name": "Angola Telecom",
+   "tags": {
+    "name": "Angola Telecom",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "node/4205495290",
+   "lat": -8.822649,
+   "lon": 13.237685,
+   "kind": "shop/car_repair",
+   "name": "Angolauto - Oficinas Maculusso",
+   "tags": {
+    "name": "Angolauto - Oficinas Maculusso",
+    "shop": "car_repair",
+    "addr:street": "Travessa Sidonio Pais",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5644220465",
+   "lat": -8.821108,
+   "lon": 13.232664,
+   "kind": "shop/wholesale",
+   "name": "Angopharmacos",
+   "tags": {
+    "name": "Angopharmacos",
+    "shop": "wholesale"
+   }
+  },
+  {
+   "id": "node/6190679185",
+   "lat": -8.82553,
+   "lon": 13.229776,
+   "kind": "tourism/hotel",
+   "name": "Aparthotel Flamingo",
+   "tags": {
+    "name": "Aparthotel Flamingo",
+    "tourism": "hotel",
+    "addr:street": "Avenida P Marien Ngouabi",
+    "addr:housenumber": "37",
+    "phone": "+244 222 338 598"
+   }
+  },
+  {
+   "id": "node/9903959028",
+   "lat": -8.81319,
+   "lon": 13.232656,
+   "kind": "shop/yes",
+   "name": "Armazéns do Minho",
+   "tags": {
+    "name": "Armazéns do Minho",
+    "shop": "yes",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4260711201",
+   "lat": -8.817605,
+   "lon": 13.231131,
+   "kind": "office/government",
+   "name": "Arquivo Histórico Nacional de Angola",
+   "tags": {
+    "name": "Arquivo Histórico Nacional de Angola",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9901915478",
+   "lat": -8.822618,
+   "lon": 13.229269,
+   "kind": "shop/convenience",
+   "name": "Arreiou",
+   "tags": {
+    "name": "Arreiou",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/6513376170",
+   "lat": -8.819736,
+   "lon": 13.239537,
+   "kind": "amenity/restaurant",
+   "name": "Art Burguer",
+   "tags": {
+    "name": "Art Burguer",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Commandante Che Guevara",
+    "addr:city": "Luanda",
+    "phone": "+244 936 622 009",
+    "website": "www.artburguer.com"
+   }
+  },
+  {
+   "id": "node/4956360542",
+   "lat": -8.811495,
+   "lon": 13.234799,
+   "kind": "shop/car",
+   "name": "ASGM",
+   "tags": {
+    "name": "ASGM",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/4307106692",
+   "lat": -8.815048,
+   "lon": 13.234414,
+   "kind": "amenity/restaurant",
+   "name": "Asia Lounge",
+   "tags": {
+    "name": "Asia Lounge",
+    "amenity": "restaurant",
+    "addr:street": "Rua da Missão",
+    "addr:housenumber": "29",
+    "addr:city": "Luanda",
+    "phone": "+244 921 081 610"
+   }
+  },
+  {
+   "id": "way/207146166",
+   "lat": -8.813403,
+   "lon": 13.233992,
+   "kind": "amenity/bank",
+   "name": "BAI",
+   "tags": {
+    "name": "BAI",
+    "amenity": "bank",
+    "addr:street": "Major Kanhangulo"
+   }
+  },
+  {
+   "id": "node/8735063583",
+   "lat": -8.81357,
+   "lon": 13.230536,
+   "kind": "amenity/bank",
+   "name": "Banco Angolano de Investimento (BAI) Centro de Atendimento à Empresas Sonangol",
+   "tags": {
+    "name": "Banco Angolano de Investimento (BAI) Centro de Atendimento à Empresas Sonangol",
+    "amenity": "bank",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2026383182",
+   "lat": -8.816611,
+   "lon": 13.23181,
+   "kind": "amenity/bank",
+   "name": "Banco Angolano de Investimentos (BAI)",
+   "tags": {
+    "name": "Banco Angolano de Investimentos (BAI)",
+    "amenity": "bank",
+    "addr:street": "Rua Amilcar Cabral (ex Doutor Miguel Pereira Forjaz)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2333018486",
+   "lat": -8.816498,
+   "lon": 13.234879,
+   "kind": "amenity/bank",
+   "name": "Banco Angolano de Investimentos (BAI)",
+   "tags": {
+    "name": "Banco Angolano de Investimentos (BAI)",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4471381493",
+   "lat": -8.815632,
+   "lon": 13.236055,
+   "kind": "amenity/bank",
+   "name": "Banco Angolano de Investimentos (BAI) Agência da Missão",
+   "tags": {
+    "name": "Banco Angolano de Investimentos (BAI) Agência da Missão",
+    "amenity": "bank",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "website": "https://bancobai.ao/"
+   }
+  },
+  {
+   "id": "node/9904106032",
+   "lat": -8.813481,
+   "lon": 13.231055,
+   "kind": "amenity/bank",
+   "name": "Banco Bai",
+   "tags": {
+    "name": "Banco Bai",
+    "amenity": "bank",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8873888823",
+   "lat": -8.808386,
+   "lon": 13.224316,
+   "kind": "amenity/bank",
+   "name": "Banco BAI",
+   "tags": {
+    "name": "Banco BAI",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8714169444",
+   "lat": -8.812871,
+   "lon": 13.2314,
+   "kind": "amenity/bank",
+   "name": "Banco BIC",
+   "tags": {
+    "name": "Banco BIC",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8734964379",
+   "lat": -8.814165,
+   "lon": 13.232473,
+   "kind": "amenity/atm",
+   "name": "Banco BIC",
+   "tags": {
+    "name": "Banco BIC",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/8879081810",
+   "lat": -8.824322,
+   "lon": 13.228267,
+   "kind": "amenity/bank",
+   "name": "Banco BIC",
+   "tags": {
+    "name": "Banco BIC",
+    "amenity": "bank",
+    "addr:street": "Avenida Revolução de Outubro",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2026382988",
+   "lat": -8.816986,
+   "lon": 13.231986,
+   "kind": "amenity/bank",
+   "name": "Banco BIC Angola",
+   "tags": {
+    "name": "Banco BIC Angola",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2333021140",
+   "lat": -8.817599,
+   "lon": 13.238149,
+   "kind": "amenity/bank",
+   "name": "Banco BIC Angola",
+   "tags": {
+    "name": "Banco BIC Angola",
+    "amenity": "bank",
+    "addr:street": "Avenida de Portugal",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr",
+    "website": "https://www.bancobic.ao/"
+   }
+  },
+  {
+   "id": "node/4261530537",
+   "lat": -8.810535,
+   "lon": 13.237478,
+   "kind": "amenity/bank",
+   "name": "Banco BIC Angola",
+   "tags": {
+    "name": "Banco BIC Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786668648",
+   "lat": -8.816363,
+   "lon": 13.231294,
+   "kind": "amenity/bank",
+   "name": "Banco BIC Angola",
+   "tags": {
+    "name": "Banco BIC Angola",
+    "amenity": "bank",
+    "addr:street": "Rua Pedro Felix Machado (ex Neves Pereira)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787690009",
+   "lat": -8.82317,
+   "lon": 13.229786,
+   "kind": "amenity/bank",
+   "name": "Banco BIC Angola",
+   "tags": {
+    "name": "Banco BIC Angola",
+    "amenity": "bank",
+    "addr:street": "Rua Guilherme Capelo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2333019144",
+   "lat": -8.817079,
+   "lon": 13.237569,
+   "kind": "amenity/bank",
+   "name": "Banco Caixa Geral Angola (BCGA)",
+   "tags": {
+    "name": "Banco Caixa Geral Angola (BCGA)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5154403250",
+   "lat": -8.815178,
+   "lon": 13.220687,
+   "kind": "amenity/bank",
+   "name": "Banco Caixa Geral Angola (BCGA)",
+   "tags": {
+    "name": "Banco Caixa Geral Angola (BCGA)",
+    "amenity": "bank",
+    "addr:street": "Avenida Agostinho Neto",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5154403265",
+   "lat": -8.81501,
+   "lon": 13.220857,
+   "kind": "amenity/bank",
+   "name": "Banco Caixa Geral Angola (BCGA)",
+   "tags": {
+    "name": "Banco Caixa Geral Angola (BCGA)",
+    "amenity": "bank",
+    "addr:street": "Avenida Agostinho Neto",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4956358642",
+   "lat": -8.812229,
+   "lon": 13.234819,
+   "kind": "amenity/bank",
+   "name": "Banco Caixa Geral Angola (BCGA) Agência do Bungo",
+   "tags": {
+    "name": "Banco Caixa Geral Angola (BCGA) Agência do Bungo",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13960214925",
+   "lat": -8.811373,
+   "lon": 13.226081,
+   "kind": "amenity/bank",
+   "name": "Banco Comercial Angolano (BCA)",
+   "tags": {
+    "name": "Banco Comercial Angolano (BCA)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4786527034",
+   "lat": -8.815772,
+   "lon": 13.236586,
+   "kind": "amenity/bank",
+   "name": "Banco Comercial Angolano (BCA)",
+   "tags": {
+    "name": "Banco Comercial Angolano (BCA)",
+    "amenity": "bank",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787692350",
+   "lat": -8.824483,
+   "lon": 13.233073,
+   "kind": "amenity/bank",
+   "name": "Banco Comercial Angolano (BCA)",
+   "tags": {
+    "name": "Banco Comercial Angolano (BCA)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8878706613",
+   "lat": -8.81832,
+   "lon": 13.230878,
+   "kind": "amenity/bank",
+   "name": "Banco de Comercio e Indústria (BCI)",
+   "tags": {
+    "name": "Banco de Comercio e Indústria (BCI)",
+    "amenity": "bank",
+    "addr:street": "Rua Conselheiro Júlio de Vilhena",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4340771274",
+   "lat": -8.812632,
+   "lon": 13.227668,
+   "kind": "amenity/bank",
+   "name": "Banco de Comércio e Indústria (BCI)",
+   "tags": {
+    "name": "Banco de Comércio e Indústria (BCI)",
+    "amenity": "bank",
+    "addr:street": "Avenida Rainha Ginga",
+    "addr:housenumber": "79/83",
+    "addr:city": "Luanda",
+    "website": "http://www.bci.co.ao"
+   }
+  },
+  {
+   "id": "node/4783358595",
+   "lat": -8.81928,
+   "lon": 13.228463,
+   "kind": "amenity/bank",
+   "name": "Banco de Comércio e Indústria (BCI)",
+   "tags": {
+    "name": "Banco de Comércio e Indústria (BCI)",
+    "amenity": "bank",
+    "addr:street": "Avenida do 1º Congresso do MPLA (ex Avenida Alvaro Ferreira)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787590130",
+   "lat": -8.822906,
+   "lon": 13.229401,
+   "kind": "amenity/bank",
+   "name": "Banco de Comércio e Indústria (BCI)",
+   "tags": {
+    "name": "Banco de Comércio e Indústria (BCI)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/61884996",
+   "lat": -8.809978,
+   "lon": 13.236165,
+   "kind": "amenity/bank",
+   "name": "Banco de Desenvolvimento de Angola (BDA)",
+   "tags": {
+    "name": "Banco de Desenvolvimento de Angola (BDA)",
+    "amenity": "bank",
+    "addr:street": "Avenida 4 de Fevereiro",
+    "addr:housenumber": "113",
+    "addr:postcode": "1366",
+    "addr:city": "Luanda",
+    "phone": "+244 222 692 800"
+   }
+  },
+  {
+   "id": "node/1635393250",
+   "lat": -8.822018,
+   "lon": 13.238014,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2332927543",
+   "lat": -8.815173,
+   "lon": 13.235703,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2332932228",
+   "lat": -8.815998,
+   "lon": 13.237555,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2333018964",
+   "lat": -8.816594,
+   "lon": 13.236196,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2354964509",
+   "lat": -8.818861,
+   "lon": 13.238546,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2731772093",
+   "lat": -8.818359,
+   "lon": 13.231616,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:street": "Largo Serpa Pinto",
+    "addr:housenumber": "233",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/3073388228",
+   "lat": -8.813217,
+   "lon": 13.233413,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:street": "Rua Major Kanhangulo"
+   }
+  },
+  {
+   "id": "node/4261530534",
+   "lat": -8.809041,
+   "lon": 13.23904,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4261530535",
+   "lat": -8.810694,
+   "lon": 13.238699,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4321805504",
+   "lat": -8.808683,
+   "lon": 13.23821,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:city": "Luanda",
+    "opening_hours": "24/7",
+    "phone": "+244 222 638 900"
+   }
+  },
+  {
+   "id": "node/8874529423",
+   "lat": -8.812806,
+   "lon": 13.230231,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:street": "Rua 25 Abril",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/383124088",
+   "lat": -8.822013,
+   "lon": 13.229273,
+   "kind": "amenity/bank",
+   "name": "Banco de Fomento Angola",
+   "tags": {
+    "name": "Banco de Fomento Angola",
+    "amenity": "bank",
+    "addr:street": "Avenida Revolução de Outubro (ex Serpa Pinto)",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "phone": "222638900"
+   }
+  },
+  {
+   "id": "node/4212676695",
+   "lat": -8.820026,
+   "lon": 13.239557,
+   "kind": "amenity/bank",
+   "name": "Banco de Negócios Internacional (BNI)",
+   "tags": {
+    "name": "Banco de Negócios Internacional (BNI)",
+    "amenity": "bank",
+    "addr:street": "Avenida Che Guevara",
+    "addr:housenumber": "42",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr",
+    "phone": "+244 929 090 060",
+    "website": "www.bni.ao"
+   }
+  },
+  {
+   "id": "node/4786527047",
+   "lat": -8.815262,
+   "lon": 13.23632,
+   "kind": "amenity/bank",
+   "name": "Banco de Negócios Internacional (BNI)",
+   "tags": {
+    "name": "Banco de Negócios Internacional (BNI)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4189243258",
+   "lat": -8.820013,
+   "lon": 13.239586,
+   "kind": "amenity/bank",
+   "name": "Banco de Negócios Internacional (BNI) Edifício Sede",
+   "tags": {
+    "name": "Banco de Negócios Internacional (BNI) Edifício Sede",
+    "amenity": "bank",
+    "addr:street": "Avenida Commandante Che Guevara",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4205489091",
+   "lat": -8.820032,
+   "lon": 13.23952,
+   "kind": "amenity/bank",
+   "name": "Banco de Negócios Internacional (BNI) Sede",
+   "tags": {
+    "name": "Banco de Negócios Internacional (BNI) Sede",
+    "amenity": "bank",
+    "addr:street": "Avenida Commandante Che Guevara (Ex General Carmona)",
+    "addr:city": "Luanda",
+    "website": "http://www.bni.co.ao"
+   }
+  },
+  {
+   "id": "node/13960246133",
+   "lat": -8.814266,
+   "lon": 13.229298,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13960251162",
+   "lat": -8.811067,
+   "lon": 13.225687,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13960278596",
+   "lat": -8.811729,
+   "lon": 13.226499,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13960295152",
+   "lat": -8.817797,
+   "lon": 13.231518,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2333071476",
+   "lat": -8.818198,
+   "lon": 13.235353,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/2375121195",
+   "lat": -8.818465,
+   "lon": 13.231032,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4261530433",
+   "lat": -8.810776,
+   "lon": 13.238622,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank",
+    "addr:street": "Avenida Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5960561385",
+   "lat": -8.81342,
+   "lon": 13.232149,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/37013317",
+   "lat": -8.811718,
+   "lon": 13.233252,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC)",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC)",
+    "amenity": "bank",
+    "addr:street": "Rua Engenheiro Fragoso (ex Doutor Alfredo Troni)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5960560080",
+   "lat": -8.813463,
+   "lon": 13.232155,
+   "kind": "amenity/bank",
+   "name": "Banco de Poupança e Crédito (BPC) Centro de Empresas Muata",
+   "tags": {
+    "name": "Banco de Poupança e Crédito (BPC) Centro de Empresas Muata",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8874542043",
+   "lat": -8.81341,
+   "lon": 13.230112,
+   "kind": "amenity/bank",
+   "name": "Banco Económico",
+   "tags": {
+    "name": "Banco Económico",
+    "amenity": "bank",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/198831359",
+   "lat": -8.817014,
+   "lon": 13.229317,
+   "kind": "amenity/bank",
+   "name": "Banco Económico",
+   "tags": {
+    "name": "Banco Económico",
+    "amenity": "bank",
+    "addr:street": "Avenida do 1º Congresso do MPLA (ex Avenida Alvaro Ferreira)",
+    "addr:housenumber": "8",
+    "addr:city": "Luanda",
+    "website": "https://www.bancoeconomico.ao/"
+   }
+  },
+  {
+   "id": "way/192079378",
+   "lat": -8.815074,
+   "lon": 13.230272,
+   "kind": "amenity/bank",
+   "name": "Banco Económico - Agência Mutamba",
+   "tags": {
+    "name": "Banco Económico - Agência Mutamba",
+    "amenity": "bank",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/5978058666",
+   "lat": -8.810028,
+   "lon": 13.239061,
+   "kind": "amenity/bank",
+   "name": "Banco Económico - Agência Rainha Ginga",
+   "tags": {
+    "name": "Banco Económico - Agência Rainha Ginga",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4859770429",
+   "lat": -8.816777,
+   "lon": 13.229257,
+   "kind": "amenity/bank",
+   "name": "Banco Económico - Agência Sede",
+   "tags": {
+    "name": "Banco Económico - Agência Sede",
+    "amenity": "bank",
+    "opening_hours": "Mo-Sa 08:00-15:00"
+   }
+  },
+  {
+   "id": "node/2333012743",
+   "lat": -8.813856,
+   "lon": 13.234914,
+   "kind": "amenity/bank",
+   "name": "Banco Keve",
+   "tags": {
+    "name": "Banco Keve",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4786527056",
+   "lat": -8.814966,
+   "lon": 13.234119,
+   "kind": "amenity/bank",
+   "name": "Banco Millenium Atlântico",
+   "tags": {
+    "name": "Banco Millenium Atlântico",
+    "amenity": "bank",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5154403248",
+   "lat": -8.815068,
+   "lon": 13.221265,
+   "kind": "office/company",
+   "name": "Banco Millennium Atântico",
+   "tags": {
+    "name": "Banco Millennium Atântico",
+    "office": "company",
+    "addr:street": "Avenida 10 de Agosto (Ex Praia do Bispo)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/13960253612",
+   "lat": -8.814231,
+   "lon": 13.229256,
+   "kind": "amenity/bank",
+   "name": "Banco Millennium Atlântico",
+   "tags": {
+    "name": "Banco Millennium Atlântico",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13960256720",
+   "lat": -8.811848,
+   "lon": 13.22695,
+   "kind": "amenity/bank",
+   "name": "Banco Millennium Atlântico",
+   "tags": {
+    "name": "Banco Millennium Atlântico",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3886623402",
+   "lat": -8.819581,
+   "lon": 13.236833,
+   "kind": "amenity/bank",
+   "name": "Banco Millennium Atlântico",
+   "tags": {
+    "name": "Banco Millennium Atlântico",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4189768208",
+   "lat": -8.819282,
+   "lon": 13.239061,
+   "kind": "amenity/bank",
+   "name": "Banco Millennium Atlântico",
+   "tags": {
+    "name": "Banco Millennium Atlântico",
+    "amenity": "bank",
+    "addr:street": "Avenida Commandante Che Guevara (Ex General Carmona)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4956344237",
+   "lat": -8.817001,
+   "lon": 13.237362,
+   "kind": "amenity/bank",
+   "name": "Banco Millennium Atlântico",
+   "tags": {
+    "name": "Banco Millennium Atlântico",
+    "amenity": "bank",
+    "addr:street": "Avenida de Portugal"
+   }
+  },
+  {
+   "id": "way/37013316",
+   "lat": -8.81087,
+   "lon": 13.234518,
+   "kind": "office/government",
+   "name": "Banco Nacional de Angola (BNA)",
+   "tags": {
+    "name": "Banco Nacional de Angola (BNA)",
+    "office": "government",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2354964519",
+   "lat": -8.81877,
+   "lon": 13.238158,
+   "kind": "amenity/bank",
+   "name": "Banco Sol",
+   "tags": {
+    "name": "Banco Sol",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527042",
+   "lat": -8.815486,
+   "lon": 13.237096,
+   "kind": "amenity/bank",
+   "name": "Banco Sol",
+   "tags": {
+    "name": "Banco Sol",
+    "amenity": "bank",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878787139",
+   "lat": -8.818873,
+   "lon": 13.231267,
+   "kind": "amenity/bank",
+   "name": "Banco Sol",
+   "tags": {
+    "name": "Banco Sol",
+    "amenity": "bank",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/2332928916",
+   "lat": -8.815516,
+   "lon": 13.235646,
+   "kind": "amenity/bank",
+   "name": "Banco VTB Africa",
+   "tags": {
+    "name": "Banco VTB Africa",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3374994209",
+   "lat": -8.819142,
+   "lon": 13.238569,
+   "kind": "amenity/restaurant",
+   "name": "Barbarico Dinner Club",
+   "tags": {
+    "name": "Barbarico Dinner Club",
+    "amenity": "restaurant",
+    "addr:street": "Rua Comandante Che Guevara",
+    "addr:housenumber": "18-20",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Th 11:00-22:30, Fr 07:00-23:45, Sa 12:00-23:30, Su 12:00-17:00",
+    "phone": "+244 948 741 282",
+    "website": "https://www.facebook.com/barbaricorestaurante"
+   }
+  },
+  {
+   "id": "node/3756298382",
+   "lat": -8.819763,
+   "lon": 13.238631,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5338732661",
+   "lat": -8.825034,
+   "lon": 13.229843,
+   "kind": "office/advertising_agency",
+   "name": "BCom Angola",
+   "tags": {
+    "name": "BCom Angola",
+    "office": "advertising_agency",
+    "addr:street": "Avenida P Marien Ngouabi (ex António Barroso)",
+    "addr:housenumber": "69",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 07:00-17:00",
+    "phone": "+244 923 33 89 48",
+    "website": "http://www.bcomangola.com/"
+   }
+  },
+  {
+   "id": "node/4307088795",
+   "lat": -8.813002,
+   "lon": 13.226643,
+   "kind": "amenity/cafe",
+   "name": "Be Delicious",
+   "tags": {
+    "name": "Be Delicious",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5007035081",
+   "lat": -8.815635,
+   "lon": 13.22969,
+   "kind": "shop/books",
+   "name": "Biblioteca Universidade Lusiada de Angola",
+   "tags": {
+    "name": "Biblioteca Universidade Lusiada de Angola",
+    "shop": "books",
+    "addr:street": "Largo do LUMEJI",
+    "addr:housenumber": "11/13"
+   }
+  },
+  {
+   "id": "node/8735033724",
+   "lat": -8.813857,
+   "lon": 13.232666,
+   "kind": "shop/yes",
+   "name": "Bienne",
+   "tags": {
+    "name": "Bienne",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/9904058547",
+   "lat": -8.8135,
+   "lon": 13.230966,
+   "kind": "shop/stationery",
+   "name": "Bismark",
+   "tags": {
+    "name": "Bismark",
+    "shop": "stationery",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6819992040",
+   "lat": -8.818068,
+   "lon": 13.231385,
+   "kind": "shop/yes",
+   "name": "Bloco de Representantes S.A.",
+   "tags": {
+    "name": "Bloco de Representantes S.A.",
+    "shop": "yes",
+    "addr:street": "Rua Amílcar Cabral",
+    "addr:housenumber": "246/250",
+    "phone": "+244 222 333 973, +244 222 334 140"
+   }
+  },
+  {
+   "id": "node/8874844604",
+   "lat": -8.8176,
+   "lon": 13.229742,
+   "kind": "shop/appliance",
+   "name": "Bosch",
+   "tags": {
+    "name": "Bosch",
+    "shop": "appliance"
+   }
+  },
+  {
+   "id": "node/6173017664",
+   "lat": -8.813701,
+   "lon": 13.233048,
+   "kind": "office/consulting",
+   "name": "Boston Consulting Group",
+   "tags": {
+    "name": "Boston Consulting Group",
+    "office": "consulting",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "31 – 17",
+    "addr:city": "Luanda",
+    "phone": "+244 923 167 900",
+    "website": "https://www.bcg.com/offices/luanda/default.aspx"
+   }
+  },
+  {
+   "id": "node/4787692351",
+   "lat": -8.824524,
+   "lon": 13.233136,
+   "kind": "amenity/bank",
+   "name": "BPC",
+   "tags": {
+    "name": "BPC",
+    "amenity": "bank",
+    "addr:street": "Rua Kruame Nkrumah",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8874844605",
+   "lat": -8.817629,
+   "lon": 13.229806,
+   "kind": "amenity/bank",
+   "name": "BPC",
+   "tags": {
+    "name": "BPC",
+    "amenity": "bank",
+    "addr:street": "Rua Conselheiro Júlio de Vilhena",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/591212265",
+   "lat": -8.811446,
+   "lon": 13.222636,
+   "kind": "amenity/parking",
+   "name": "British Embassy Parking",
+   "tags": {
+    "name": "British Embassy Parking",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/6515163712",
+   "lat": -8.814226,
+   "lon": 13.238884,
+   "kind": "amenity/restaurant",
+   "name": "Burako da Floresta",
+   "tags": {
+    "name": "Burako da Floresta",
+    "amenity": "restaurant",
+    "addr:city": "Luanda",
+    "phone": "+244 997 961 894"
+   }
+  },
+  {
+   "id": "node/8878761390",
+   "lat": -8.818559,
+   "lon": 13.231042,
+   "kind": "shop/hairdresser",
+   "name": "Cabelereiro",
+   "tags": {
+    "name": "Cabelereiro",
+    "shop": "hairdresser",
+    "addr:street": "Largo Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5891924763",
+   "lat": -8.812838,
+   "lon": 13.227939,
+   "kind": "shop/yes",
+   "name": "Cabire Alimentos",
+   "tags": {
+    "name": "Cabire Alimentos",
+    "shop": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5891886365",
+   "lat": -8.81216,
+   "lon": 13.233105,
+   "kind": "amenity/bar",
+   "name": "Café Arábica",
+   "tags": {
+    "name": "Café Arábica",
+    "amenity": "bar",
+    "addr:street": "Rua Engenheiro Fragoso (ex Doutor Alfredo Troni)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6447263985",
+   "lat": -8.817242,
+   "lon": 13.23175,
+   "kind": "amenity/cafe",
+   "name": "Caju Rest",
+   "tags": {
+    "name": "Caju Rest",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4787692348",
+   "lat": -8.824461,
+   "lon": 13.233013,
+   "kind": "amenity/bureau_de_change",
+   "name": "Cambio de Divisas",
+   "tags": {
+    "name": "Cambio de Divisas",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/9904399605",
+   "lat": -8.818459,
+   "lon": 13.229133,
+   "kind": "shop/optician",
+   "name": "Campos Oculista",
+   "tags": {
+    "name": "Campos Oculista",
+    "shop": "optician",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/722856325",
+   "lat": -8.824194,
+   "lon": 13.233427,
+   "kind": "amenity/restaurant",
+   "name": "Cantagalo",
+   "tags": {
+    "name": "Cantagalo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9905310414",
+   "lat": -8.815294,
+   "lon": 13.230158,
+   "kind": "amenity/bar",
+   "name": "Capricciosa",
+   "tags": {
+    "name": "Capricciosa",
+    "amenity": "bar",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:housenumber": "24",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4261478502",
+   "lat": -8.815622,
+   "lon": 13.234992,
+   "kind": "shop/hairdresser",
+   "name": "Carapinha Chic",
+   "tags": {
+    "name": "Carapinha Chic",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/8479378499",
+   "lat": -8.822169,
+   "lon": 13.232736,
+   "kind": "amenity/clinic",
+   "name": "Cardiozono BMA",
+   "tags": {
+    "name": "Cardiozono BMA",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida Lenine",
+    "addr:housenumber": "114",
+    "addr:city": "Luanda",
+    "phone": "+244 938 669 369, +244 915 124 584"
+   }
+  },
+  {
+   "id": "node/2375121198",
+   "lat": -8.817777,
+   "lon": 13.224991,
+   "kind": "office/government",
+   "name": "Cartório Notarial",
+   "tags": {
+    "name": "Cartório Notarial",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/3908745405",
+   "lat": -8.818159,
+   "lon": 13.230607,
+   "kind": "office/government",
+   "name": "Cartório Notarial",
+   "tags": {
+    "name": "Cartório Notarial",
+    "office": "government",
+    "addr:street": "Rua Conselheiro Júlio de Vilhena",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/228849421",
+   "lat": -8.817826,
+   "lon": 13.224929,
+   "kind": "amenity/public_building",
+   "name": "Cartório Notarial de Luanda",
+   "tags": {
+    "name": "Cartório Notarial de Luanda",
+    "amenity": "public_building",
+    "office": "government",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4307121490",
+   "lat": -8.813126,
+   "lon": 13.232065,
+   "kind": "shop/supermarket",
+   "name": "Casa dos Frescos",
+   "tags": {
+    "name": "Casa dos Frescos",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/8873888829",
+   "lat": -8.807913,
+   "lon": 13.224416,
+   "kind": "shop/convenience",
+   "name": "Casa dos Frescos",
+   "tags": {
+    "name": "Casa dos Frescos",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/9904106031",
+   "lat": -8.813517,
+   "lon": 13.231049,
+   "kind": "shop/convenience",
+   "name": "Casa dos Frescos",
+   "tags": {
+    "name": "Casa dos Frescos",
+    "shop": "convenience",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8874828098",
+   "lat": -8.817623,
+   "lon": 13.229586,
+   "kind": "shop/furniture",
+   "name": "Casa e Coisas",
+   "tags": {
+    "name": "Casa e Coisas",
+    "shop": "furniture",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527032",
+   "lat": -8.815196,
+   "lon": 13.235893,
+   "kind": "amenity/casino",
+   "name": "Casino Tivoli",
+   "tags": {
+    "name": "Casino Tivoli",
+    "amenity": "casino",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6534259764",
+   "lat": -8.815286,
+   "lon": 13.235969,
+   "kind": "amenity/casino",
+   "name": "Casino Tivoli",
+   "tags": {
+    "name": "Casino Tivoli",
+    "amenity": "casino",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5891886344",
+   "lat": -8.810468,
+   "lon": 13.226328,
+   "kind": "office/company",
+   "name": "Centro de Apóio Empresarial (CAE)",
+   "tags": {
+    "name": "Centro de Apóio Empresarial (CAE)",
+    "office": "company",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527031",
+   "lat": -8.815548,
+   "lon": 13.235834,
+   "kind": "office/employment_agency",
+   "name": "Centro de Emprego Ingombota",
+   "tags": {
+    "name": "Centro de Emprego Ingombota",
+    "office": "employment_agency",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4571524742",
+   "lat": -8.816442,
+   "lon": 13.234802,
+   "kind": "office/diplomatic",
+   "name": "Centro de Pedido de Vistos de Portugal",
+   "tags": {
+    "name": "Centro de Pedido de Vistos de Portugal",
+    "office": "diplomatic",
+    "addr:street": "Avenida de Portugal",
+    "addr:housenumber": "76",
+    "addr:city": "Luanda",
+    "phone": "+244 928 270 036"
+   }
+  },
+  {
+   "id": "node/4205527189",
+   "lat": -8.821898,
+   "lon": 13.235735,
+   "kind": "amenity/school",
+   "name": "Centro Formação de Jornalismo",
+   "tags": {
+    "name": "Centro Formação de Jornalismo",
+    "amenity": "school",
+    "addr:street": "Rua M. Luther King",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8879009389",
+   "lat": -8.823765,
+   "lon": 13.228569,
+   "kind": "amenity/clinic",
+   "name": "Centro Médico Naturmed - Maianga",
+   "tags": {
+    "name": "Centro Médico Naturmed - Maianga",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/8714151076",
+   "lat": -8.813626,
+   "lon": 13.231638,
+   "kind": "shop/optician",
+   "name": "Centro Óptico",
+   "tags": {
+    "name": "Centro Óptico",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/5891924768",
+   "lat": -8.813498,
+   "lon": 13.231825,
+   "kind": "amenity/bar",
+   "name": "Cervejaria Biker",
+   "tags": {
+    "name": "Cervejaria Biker",
+    "amenity": "bar",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9905322624",
+   "lat": -8.815656,
+   "lon": 13.230139,
+   "kind": "amenity/restaurant",
+   "name": "Chá de Caxinde",
+   "tags": {
+    "name": "Chá de Caxinde",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/207186559",
+   "lat": -8.8219,
+   "lon": 13.237641,
+   "kind": "amenity/hospital",
+   "name": "Chevron Clinic",
+   "tags": {
+    "name": "Chevron Clinic",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4307104597",
+   "lat": -8.816961,
+   "lon": 13.232985,
+   "kind": "amenity/restaurant",
+   "name": "Ciao",
+   "tags": {
+    "name": "Ciao",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9951534565",
+   "lat": -8.81754,
+   "lon": 13.229242,
+   "kind": "office/yes",
+   "name": "CIF Luanda One",
+   "tags": {
+    "name": "CIF Luanda One",
+    "office": "yes",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9951534566",
+   "lat": -8.817784,
+   "lon": 13.229141,
+   "kind": "office/yes",
+   "name": "CIF Luanda Two",
+   "tags": {
+    "name": "CIF Luanda Two",
+    "office": "yes",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/192079773",
+   "lat": -8.817373,
+   "lon": 13.229973,
+   "kind": "amenity/cinema",
+   "name": "Cine 1º de Maio",
+   "tags": {
+    "name": "Cine 1º de Maio",
+    "amenity": "cinema",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/420811493",
+   "lat": -8.821019,
+   "lon": 13.23186,
+   "kind": "amenity/cinema",
+   "name": "Cine Alfa",
+   "tags": {
+    "name": "Cine Alfa",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "way/192079536",
+   "lat": -8.815427,
+   "lon": 13.230292,
+   "kind": "amenity/theatre",
+   "name": "Cine Teatro Nacional Luanda",
+   "tags": {
+    "name": "Cine Teatro Nacional Luanda",
+    "amenity": "theatre",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/359585585",
+   "lat": -8.820418,
+   "lon": 13.235701,
+   "kind": "amenity/cinema",
+   "name": "Cine Tropical",
+   "tags": {
+    "name": "Cine Tropical",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "way/207143347",
+   "lat": -8.81489,
+   "lon": 13.23033,
+   "kind": "amenity/cinema",
+   "name": "Cinema Nacional (Chá de Caxinde)",
+   "tags": {
+    "name": "Cinema Nacional (Chá de Caxinde)",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/9904368435",
+   "lat": -8.821007,
+   "lon": 13.227981,
+   "kind": "amenity/clinic",
+   "name": "Clinica Central 29 de Novembro",
+   "tags": {
+    "name": "Clinica Central 29 de Novembro",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4471323192",
+   "lat": -8.815825,
+   "lon": 13.237031,
+   "kind": "amenity/clinic",
+   "name": "Clínica Meditex",
+   "tags": {
+    "name": "Clínica Meditex",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/7850531593",
+   "lat": -8.815391,
+   "lon": 13.236849,
+   "kind": "amenity/clinic",
+   "name": "Clínica Meditex",
+   "tags": {
+    "name": "Clínica Meditex",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "way/783118135",
+   "lat": -8.816269,
+   "lon": 13.230969,
+   "kind": "amenity/hospital",
+   "name": "Clínica Mutamba",
+   "tags": {
+    "name": "Clínica Mutamba",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5892076281",
+   "lat": -8.814433,
+   "lon": 13.235318,
+   "kind": "amenity/college",
+   "name": "Colégio Colina do Sol",
+   "tags": {
+    "name": "Colégio Colina do Sol",
+    "amenity": "college",
+    "addr:street": "Nossa Senhora da Muxima",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787590125",
+   "lat": -8.822735,
+   "lon": 13.228478,
+   "kind": "office/educational_institution",
+   "name": "Colégio Gregorio Semedo - Actividades de Tempos Livres (ATL)",
+   "tags": {
+    "name": "Colégio Gregorio Semedo - Actividades de Tempos Livres (ATL)",
+    "office": "educational_institution",
+    "addr:street": "Rua Guilherme Capelo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787590126",
+   "lat": -8.8228,
+   "lon": 13.228626,
+   "kind": "amenity/college",
+   "name": "Colégio Gregorio Semedo - Pré-universitários",
+   "tags": {
+    "name": "Colégio Gregorio Semedo - Pré-universitários",
+    "amenity": "college",
+    "addr:street": "Rua Guilherme Capelo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6144691686",
+   "lat": -8.817026,
+   "lon": 13.230661,
+   "kind": "amenity/police",
+   "name": "Comando de Protecção de Individualidades Protocolares (CPIP)",
+   "tags": {
+    "name": "Comando de Protecção de Individualidades Protocolares (CPIP)",
+    "amenity": "police",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8735016637",
+   "lat": -8.814267,
+   "lon": 13.232462,
+   "kind": "shop/copyshop",
+   "name": "Cópias",
+   "tags": {
+    "name": "Cópias",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "way/207143349",
+   "lat": -8.814873,
+   "lon": 13.227186,
+   "kind": "leisure/sports_centre",
+   "name": "Coqueiros",
+   "tags": {
+    "name": "Coqueiros",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/3759218134",
+   "lat": -8.818708,
+   "lon": 13.237152,
+   "kind": "amenity/post_office",
+   "name": "Correios de Angola",
+   "tags": {
+    "name": "Correios de Angola",
+    "amenity": "post_office",
+    "addr:street": "Avenida Lenine",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/228856485",
+   "lat": -8.812231,
+   "lon": 13.230082,
+   "kind": "amenity/post_office",
+   "name": "Correios de Angola",
+   "tags": {
+    "name": "Correios de Angola",
+    "amenity": "post_office",
+    "addr:street": "Rua de Pedro Alexandre",
+    "addr:city": "Luanda",
+    "phone": "+244 222 337 800"
+   }
+  },
+  {
+   "id": "node/5891886363",
+   "lat": -8.811913,
+   "lon": 13.227196,
+   "kind": "tourism/hotel",
+   "name": "Costa Hotel",
+   "tags": {
+    "name": "Costa Hotel",
+    "tourism": "hotel",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/420807382",
+   "lat": -8.818715,
+   "lon": 13.230526,
+   "kind": "amenity/childcare",
+   "name": "Creche",
+   "tags": {
+    "name": "Creche",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/14106556901",
+   "lat": -8.811814,
+   "lon": 13.226264,
+   "kind": "amenity/studio",
+   "name": "CRIACOM//BCC",
+   "tags": {
+    "name": "CRIACOM//BCC",
+    "amenity": "studio",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "10/18",
+    "addr:postcode": "0000",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://www.criacom.com/"
+   }
+  },
+  {
+   "id": "way/420806453",
+   "lat": -8.819141,
+   "lon": 13.229017,
+   "kind": "office/ngo",
+   "name": "Cruz Vermelha de Angola",
+   "tags": {
+    "name": "Cruz Vermelha de Angola",
+    "office": "ngo",
+    "addr:street": "Avenida do 1º Congresso do MPLA (Ex Avenida Alvaro Ferreira)",
+    "addr:postcode": "927",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4787692349",
+   "lat": -8.824742,
+   "lon": 13.233035,
+   "kind": "shop/clothes",
+   "name": "D. Francisco Malele - Alta Costura Africana",
+   "tags": {
+    "name": "D. Francisco Malele - Alta Costura Africana",
+    "shop": "clothes",
+    "addr:street": "Rua Kruame Nkrumah",
+    "addr:housenumber": "13",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878687347",
+   "lat": -8.818156,
+   "lon": 13.23053,
+   "kind": "shop/convenience",
+   "name": "Dabucha Mini-mercado",
+   "tags": {
+    "name": "Dabucha Mini-mercado",
+    "shop": "convenience",
+    "addr:street": "Rua Conselheiro Júlio de Vilhena",
+    "addr:housenumber": "18A",
+    "addr:city": "Luanda",
+    "phone": "+244 923 804 308, +244 923 350 951, +244 908 666 836"
+   }
+  },
+  {
+   "id": "way/627308090",
+   "lat": -8.821857,
+   "lon": 13.227742,
+   "kind": "shop/furniture",
+   "name": "Dakaza",
+   "tags": {
+    "name": "Dakaza",
+    "shop": "furniture",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/623965787",
+   "lat": -8.81187,
+   "lon": 13.226231,
+   "kind": "tourism/hostel",
+   "name": "Dalia",
+   "tags": {
+    "name": "Dalia",
+    "tourism": "hostel",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4311999025",
+   "lat": -8.811826,
+   "lon": 13.229366,
+   "kind": "shop/beauty",
+   "name": "Deana Day SPA",
+   "tags": {
+    "name": "Deana Day SPA",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/3756298380",
+   "lat": -8.820173,
+   "lon": 13.237968,
+   "kind": "office/government",
+   "name": "Delegação Provincial de Educação",
+   "tags": {
+    "name": "Delegação Provincial de Educação",
+    "office": "government",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8340964317",
+   "lat": -8.813507,
+   "lon": 13.234067,
+   "kind": "amenity/restaurant",
+   "name": "Dia a Dia",
+   "tags": {
+    "name": "Dia a Dia",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4786527030",
+   "lat": -8.815522,
+   "lon": 13.23576,
+   "kind": "shop/electronics",
+   "name": "Digital Conexção",
+   "tags": {
+    "name": "Digital Conexção",
+    "shop": "electronics",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/461680693",
+   "lat": -8.811198,
+   "lon": 13.236663,
+   "kind": "amenity/nightclub",
+   "name": "DQ",
+   "tags": {
+    "name": "DQ",
+    "amenity": "nightclub",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5154403251",
+   "lat": -8.815054,
+   "lon": 13.220955,
+   "kind": "office/company",
+   "name": "DT Group",
+   "tags": {
+    "name": "DT Group",
+    "office": "company",
+    "addr:street": "Avenida Agostinho Neto",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9901142515",
+   "lat": -8.818826,
+   "lon": 13.233379,
+   "kind": "leisure/fitness_centre",
+   "name": "Dyfit Gym",
+   "tags": {
+    "name": "Dyfit Gym",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/2026382992",
+   "lat": -8.818159,
+   "lon": 13.231295,
+   "kind": "shop/convenience",
+   "name": "Eat",
+   "tags": {
+    "name": "Eat",
+    "shop": "convenience",
+    "addr:street": "Largo Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9903717958",
+   "lat": -8.813652,
+   "lon": 13.231738,
+   "kind": "office/yes",
+   "name": "Edições Novembro E.P.",
+   "tags": {
+    "name": "Edições Novembro E.P.",
+    "office": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "12-26",
+    "addr:postcode": "1312",
+    "addr:city": "Luanda",
+    "phone": "+244 222 036 579",
+    "website": "https://www.edicoesnovembro.co.ao/"
+   }
+  },
+  {
+   "id": "way/37053639",
+   "lat": -8.811364,
+   "lon": 13.231514,
+   "kind": "office/yes",
+   "name": "Edifício Kilamba",
+   "tags": {
+    "name": "Edifício Kilamba",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/420810162",
+   "lat": -8.819293,
+   "lon": 13.231514,
+   "kind": "amenity/hospital",
+   "name": "Edifício Luanda Medical Center",
+   "tags": {
+    "name": "Edifício Luanda Medical Center",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Rua Amílcar Cabral (Largo Serpa Pinto)",
+    "addr:housenumber": "Nº3",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9903769787",
+   "lat": -8.813713,
+   "lon": 13.232097,
+   "kind": "shop/yes",
+   "name": "Electro-mecânica, Lda",
+   "tags": {
+    "name": "Electro-mecânica, Lda",
+    "shop": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "34-40",
+    "addr:city": "Luanda",
+    "phone": "+244 222 334 148, +244 222 330 835, +244 912 504 788"
+   }
+  },
+  {
+   "id": "node/5891924767",
+   "lat": -8.812337,
+   "lon": 13.23263,
+   "kind": "amenity/bar",
+   "name": "Elinga",
+   "tags": {
+    "name": "Elinga",
+    "amenity": "bar",
+    "addr:street": "Largo T. da Cunha",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/497205314",
+   "lat": -8.811734,
+   "lon": 13.222627,
+   "kind": "office/diplomatic",
+   "name": "Embaixada Britânica em Luanda",
+   "tags": {
+    "name": "Embaixada Britânica em Luanda",
+    "office": "diplomatic",
+    "addr:street": "Rua Diogo Cão",
+    "addr:housenumber": "4",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Th 08:00-12:30,13:30-16:30 open \"By appointment only\";Fr 08:00-13:00 open \"By appointment only\";PH off",
+    "contact:website": "https://www.gov.uk/world/organisations/british-embassy-luanda"
+   }
+  },
+  {
+   "id": "node/6515756181",
+   "lat": -8.809201,
+   "lon": 13.237152,
+   "kind": "office/diplomatic",
+   "name": "Embaixada da República de Espanha",
+   "tags": {
+    "name": "Embaixada da República de Espanha",
+    "office": "diplomatic",
+    "addr:street": "Avenida 4 de Fevereiro",
+    "addr:housenumber": "95",
+    "addr:postcode": "3061",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-15:30",
+    "phone": "+224 222 391 166, +224 222 391 187, +244 222 391 188",
+    "website": "http://www.exteriores.gob.es/Embajadas/Luanda/es/Paginas/inicio.aspx"
+   }
+  },
+  {
+   "id": "way/423523504",
+   "lat": -8.818275,
+   "lon": 13.234381,
+   "kind": "office/diplomatic",
+   "name": "Embaixada da República de Itália em Luanda",
+   "tags": {
+    "name": "Embaixada da República de Itália em Luanda",
+    "office": "diplomatic",
+    "addr:street": "Rua Doutor Américo Boavida",
+    "addr:housenumber": "51",
+    "addr:city": "Luanda",
+    "phone": "+244 222 331 245, +244 222 331 246",
+    "website": "https://www.ambluanda.esteri.it/ambasciata_luanda/it/"
+   }
+  },
+  {
+   "id": "node/4248834268",
+   "lat": -8.82251,
+   "lon": 13.236219,
+   "kind": "office/diplomatic",
+   "name": "Embaixada da República Federal da Nigéria em Luanda",
+   "tags": {
+    "name": "Embaixada da República Federal da Nigéria em Luanda",
+    "office": "diplomatic",
+    "addr:street": "Rua Salvador Allende (Salvador Guillermo Allende Gossens)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4248948737",
+   "lat": -8.816159,
+   "lon": 13.236271,
+   "kind": "office/diplomatic",
+   "name": "Embaixada de França",
+   "tags": {
+    "name": "Embaixada de França",
+    "office": "diplomatic",
+    "addr:street": "Rua Reverendo Agostinho Pedro Neto",
+    "addr:housenumber": "31-33",
+    "addr:city": "Luanda",
+    "phone": "+244 222 330 065",
+    "website": "https://ao.ambafrance.org/"
+   }
+  },
+  {
+   "id": "way/228849422",
+   "lat": -8.81711,
+   "lon": 13.236322,
+   "kind": "office/diplomatic",
+   "name": "Embaixada de Portugal",
+   "tags": {
+    "name": "Embaixada de Portugal",
+    "office": "diplomatic",
+    "addr:street": "Avenida de Portugal",
+    "addr:housenumber": "50",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Th 08:30-13:00, 14:00-17:00; Fr 08:30-13:30",
+    "phone": "+244 222 331 079",
+    "website": "https://luanda.embaixadaportugal.mne.gov.pt"
+   }
+  },
+  {
+   "id": "node/9802279207",
+   "lat": -8.810085,
+   "lon": 13.238461,
+   "kind": "office/diplomatic",
+   "name": "Embaixada do Reino de Marrocos",
+   "tags": {
+    "name": "Embaixada do Reino de Marrocos",
+    "office": "diplomatic",
+    "addr:street": "Rua Joaquim Figueiredo Ernesto",
+    "addr:housenumber": "34",
+    "addr:city": "Luanda",
+    "phone": "+244 222 330 978, +244 222 338 847"
+   }
+  },
+  {
+   "id": "node/9904058546",
+   "lat": -8.813473,
+   "lon": 13.231014,
+   "kind": "office/insurance",
+   "name": "Empresa Nacional de Seguros e Resseguros de Angola (ENSA)",
+   "tags": {
+    "name": "Empresa Nacional de Seguros e Resseguros de Angola (ENSA)",
+    "office": "insurance",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5643841172",
+   "lat": -8.809942,
+   "lon": 13.238236,
+   "kind": "office/company",
+   "name": "Eni",
+   "tags": {
+    "name": "Eni",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/6443961724",
+   "lat": -8.818978,
+   "lon": 13.233499,
+   "kind": "office/insurance",
+   "name": "ENSA",
+   "tags": {
+    "name": "ENSA",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/6513151603",
+   "lat": -8.812876,
+   "lon": 13.236893,
+   "kind": "office/educational_institution",
+   "name": "Epagformar Formação Profissional",
+   "tags": {
+    "name": "Epagformar Formação Profissional",
+    "office": "educational_institution",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "77",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878890522",
+   "lat": -8.821576,
+   "lon": 13.229661,
+   "kind": "shop/perfumery",
+   "name": "Equivalenza",
+   "tags": {
+    "name": "Equivalenza",
+    "shop": "perfumery",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9904058550",
+   "lat": -8.813484,
+   "lon": 13.230884,
+   "kind": "shop/perfumery",
+   "name": "Equivalenza",
+   "tags": {
+    "name": "Equivalenza",
+    "shop": "perfumery",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9905322543",
+   "lat": -8.817372,
+   "lon": 13.229664,
+   "kind": "amenity/driving_school",
+   "name": "Escola de Condução Tropical",
+   "tags": {
+    "name": "Escola de Condução Tropical",
+    "amenity": "driving_school",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878943976",
+   "lat": -8.822995,
+   "lon": 13.228858,
+   "kind": "amenity/school",
+   "name": "Escola de Ensino Geral Nº 2002 Maianga",
+   "tags": {
+    "name": "Escola de Ensino Geral Nº 2002 Maianga",
+    "amenity": "school",
+    "addr:street": "Avenida Revolução de Outubro",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "relation/934923",
+   "lat": -8.813873,
+   "lon": 13.237714,
+   "kind": "amenity/school",
+   "name": "Escola São José de Cluny",
+   "tags": {
+    "name": "Escola São José de Cluny",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/226741835",
+   "lat": -8.814481,
+   "lon": 13.238315,
+   "kind": "amenity/school",
+   "name": "Escola São José de Cluny",
+   "tags": {
+    "name": "Escola São José de Cluny",
+    "amenity": "school",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/3074443131",
+   "lat": -8.811768,
+   "lon": 13.229601,
+   "kind": "amenity/restaurant",
+   "name": "Espaço Bahia",
+   "tags": {
+    "name": "Espaço Bahia",
+    "amenity": "restaurant",
+    "addr:city": "Luanda",
+    "phone": "+244 222 370 610"
+   }
+  },
+  {
+   "id": "node/8734978725",
+   "lat": -8.814149,
+   "lon": 13.232494,
+   "kind": "shop/clothes",
+   "name": "Espelho da Moda",
+   "tags": {
+    "name": "Espelho da Moda",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/36963342",
+   "lat": -8.814263,
+   "lon": 13.225977,
+   "kind": "leisure/pitch",
+   "name": "Estádio dos Coqueiros",
+   "tags": {
+    "name": "Estádio dos Coqueiros",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "way/37053633",
+   "lat": -8.814316,
+   "lon": 13.225997,
+   "kind": "leisure/stadium",
+   "name": "Estádio Municipal dos Coqueiros",
+   "tags": {
+    "name": "Estádio Municipal dos Coqueiros",
+    "leisure": "stadium",
+    "addr:street": "Rua dos Coqueiros",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8874613185",
+   "lat": -8.814283,
+   "lon": 13.230195,
+   "kind": "shop/hairdresser",
+   "name": "Estética MP",
+   "tags": {
+    "name": "Estética MP",
+    "shop": "hairdresser",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5853514585",
+   "lat": -8.811353,
+   "lon": 13.237945,
+   "kind": "shop/outdoor",
+   "name": "Extra Sports",
+   "tags": {
+    "name": "Extra Sports",
+    "shop": "outdoor",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "183",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 08:30-13:00",
+    "phone": "+244927593645",
+    "website": "http://www.xsangola.com"
+   }
+  },
+  {
+   "id": "node/9904399600",
+   "lat": -8.818863,
+   "lon": 13.228957,
+   "kind": "shop/tailor",
+   "name": "Fabrica-se Roupas, Vestidos e Costura",
+   "tags": {
+    "name": "Fabrica-se Roupas, Vestidos e Costura",
+    "shop": "tailor",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4248948753",
+   "lat": -8.817866,
+   "lon": 13.234405,
+   "kind": "amenity/pharmacy",
+   "name": "Farmácia Kiluba",
+   "tags": {
+    "name": "Farmácia Kiluba",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4261530538",
+   "lat": -8.810872,
+   "lon": 13.237225,
+   "kind": "amenity/bank",
+   "name": "FiniBanco Angola",
+   "tags": {
+    "name": "FiniBanco Angola",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5891886366",
+   "lat": -8.810453,
+   "lon": 13.236326,
+   "kind": "amenity/bank",
+   "name": "FiniBanco Angola - Travessa Engrácia Fragoso",
+   "tags": {
+    "name": "FiniBanco Angola - Travessa Engrácia Fragoso",
+    "amenity": "bank",
+    "addr:street": "Rua Robert Shields",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9901160338",
+   "lat": -8.819524,
+   "lon": 13.23677,
+   "kind": "office/yes",
+   "name": "Focis Workplace Solutions",
+   "tags": {
+    "name": "Focis Workplace Solutions",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/497205313",
+   "lat": -8.810993,
+   "lon": 13.223277,
+   "kind": "amenity/restaurant",
+   "name": "Fortaleza / Naquele Lugar",
+   "tags": {
+    "name": "Fortaleza / Naquele Lugar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7246710027",
+   "lat": -8.807755,
+   "lon": 13.223201,
+   "kind": "tourism/attraction",
+   "name": "Fortaleza de São Miguel de Luanda",
+   "tags": {
+    "name": "Fortaleza de São Miguel de Luanda",
+    "tourism": "attraction",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5977939735",
+   "lat": -8.810534,
+   "lon": 13.224688,
+   "kind": "tourism/guest_house",
+   "name": "Fortaleza Guest House",
+   "tags": {
+    "name": "Fortaleza Guest House",
+    "tourism": "guest_house",
+    "addr:street": "Calçada Dom Simão Mascarenhas",
+    "addr:housenumber": "5",
+    "addr:city": "Luanda",
+    "opening_hours": "24/7",
+    "phone": "+244 921 712 949",
+    "website": "https://www.fortalezagh.com/properties/fortaleza-guest-house/"
+   }
+  },
+  {
+   "id": "node/8706363544",
+   "lat": -8.813459,
+   "lon": 13.231369,
+   "kind": "shop/photo",
+   "name": "Foto Ngufu",
+   "tags": {
+    "name": "Foto Ngufu",
+    "shop": "photo"
+   }
+  },
+  {
+   "id": "node/4786668655",
+   "lat": -8.81634,
+   "lon": 13.230816,
+   "kind": "shop/yes",
+   "name": "fotocopia",
+   "tags": {
+    "name": "fotocopia",
+    "shop": "yes",
+    "addr:street": "Rua Guilherme Inglês (ex Capelo Ivens)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9904419733",
+   "lat": -8.818423,
+   "lon": 13.229146,
+   "kind": "shop/clothes",
+   "name": "Freeman's Wear",
+   "tags": {
+    "name": "Freeman's Wear",
+    "shop": "clothes",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/3756298384",
+   "lat": -8.818932,
+   "lon": 13.237255,
+   "kind": "amenity/restaurant",
+   "name": "Funge House",
+   "tags": {
+    "name": "Funge House",
+    "amenity": "restaurant",
+    "addr:street": "Av. Lenine",
+    "addr:housenumber": "35/37",
+    "addr:city": "Luanda",
+    "opening_hours": "12:00 - 23:00",
+    "phone": "+244 922 358 966"
+   }
+  },
+  {
+   "id": "node/4786668647",
+   "lat": -8.816523,
+   "lon": 13.231367,
+   "kind": "office/company",
+   "name": "Fusaes",
+   "tags": {
+    "name": "Fusaes",
+    "office": "company",
+    "addr:street": "Rua Guilherme Inglês (ex Capelo Ivens)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9903729904",
+   "lat": -8.813748,
+   "lon": 13.232238,
+   "kind": "shop/yes",
+   "name": "Gare - Mutamba",
+   "tags": {
+    "name": "Gare - Mutamba",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/5058158222",
+   "lat": -8.824548,
+   "lon": 13.229563,
+   "kind": "amenity/bureau_de_change",
+   "name": "Gems Câmbio",
+   "tags": {
+    "name": "Gems Câmbio",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida P Marien Ngouabi (ex António Barroso)",
+    "addr:housenumber": "16",
+    "addr:postcode": "65178999",
+    "opening_hours": "Mo-Sa 07:00-17:00; Su 08:00-06:55",
+    "phone": "923220865",
+    "website": "http://www.gemscambio.com"
+   }
+  },
+  {
+   "id": "node/9903843358",
+   "lat": -8.813589,
+   "lon": 13.232582,
+   "kind": "shop/hairdresser",
+   "name": "Geny Art",
+   "tags": {
+    "name": "Geny Art",
+    "shop": "hairdresser",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda",
+    "phone": "+244 939 282 012, +244 916 768 783"
+   }
+  },
+  {
+   "id": "node/4787590124",
+   "lat": -8.822372,
+   "lon": 13.228113,
+   "kind": "office/company",
+   "name": "Gesterra S.A.",
+   "tags": {
+    "name": "Gesterra S.A.",
+    "office": "company",
+    "addr:street": "Rua Moisés Cardoso (ex Engenheiro Arthur Torres)",
+    "addr:housenumber": "5",
+    "addr:city": "Luanda",
+    "phone": "+244 925 371 536",
+    "website": "https://www.gesterra-angola.com/"
+   }
+  },
+  {
+   "id": "node/5892076268",
+   "lat": -8.813768,
+   "lon": 13.231892,
+   "kind": "office/yes",
+   "name": "Gestinfor, Lda",
+   "tags": {
+    "name": "Gestinfor, Lda",
+    "office": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9903718175",
+   "lat": -8.81372,
+   "lon": 13.232007,
+   "kind": "office/educational_institution",
+   "name": "Get Training Academy Center",
+   "tags": {
+    "name": "Get Training Academy Center",
+    "office": "educational_institution",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "30",
+    "addr:postcode": "1136",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 08:00-21:00, Sa 08:00-12:30",
+    "phone": "+244 922 407 316",
+    "website": "https://www.get-ao.com"
+   }
+  },
+  {
+   "id": "node/5043194044",
+   "lat": -8.811738,
+   "lon": 13.236321,
+   "kind": "shop/bicycle",
+   "name": "Gicate",
+   "tags": {
+    "name": "Gicate",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "way/424758847",
+   "lat": -8.819047,
+   "lon": 13.231584,
+   "kind": "office/insurance",
+   "name": "Global Seguros",
+   "tags": {
+    "name": "Global Seguros",
+    "office": "insurance",
+    "addr:street": "Rua Manuel Caldeira (Ex Dr. A. da Cunha)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5978939519",
+   "lat": -8.821885,
+   "lon": 13.236474,
+   "kind": "office/company",
+   "name": "Global Telesat Angola Sede",
+   "tags": {
+    "name": "Global Telesat Angola Sede",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5892076272",
+   "lat": -8.814253,
+   "lon": 13.233924,
+   "kind": "office/yes",
+   "name": "Globo",
+   "tags": {
+    "name": "Globo",
+    "office": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/432588870",
+   "lat": -8.814217,
+   "lon": 13.235564,
+   "kind": "office/government",
+   "name": "Governo Provincial de Luanda (GPL)",
+   "tags": {
+    "name": "Governo Provincial de Luanda (GPL)",
+    "office": "government",
+    "addr:street": "Nossa Senhora da Muxima",
+    "addr:city": "Luanda",
+    "website": "https://www.governo.gov.ao/"
+   }
+  },
+  {
+   "id": "way/151235605",
+   "lat": -8.815476,
+   "lon": 13.233078,
+   "kind": "amenity/townhall",
+   "name": "Governo Provincial de Luanda (GPL) Serviços Centrais",
+   "tags": {
+    "name": "Governo Provincial de Luanda (GPL) Serviços Centrais",
+    "amenity": "townhall",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5891924765",
+   "lat": -8.813728,
+   "lon": 13.228279,
+   "kind": "tourism/hotel",
+   "name": "Grande Hotel de Luanda",
+   "tags": {
+    "name": "Grande Hotel de Luanda",
+    "tourism": "hotel",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8878783491",
+   "lat": -8.819203,
+   "lon": 13.230845,
+   "kind": "shop/computer",
+   "name": "Gstat Tech",
+   "tags": {
+    "name": "Gstat Tech",
+    "shop": "computer",
+    "addr:street": "Rua Assalto da Moncada",
+    "addr:housenumber": "6",
+    "addr:city": "Luanda",
+    "phone": "+244 930 956 293",
+    "website": "https://www.gsatangola.co.ao/"
+   }
+  },
+  {
+   "id": "node/4956365287",
+   "lat": -8.81029,
+   "lon": 13.23573,
+   "kind": "office/yes",
+   "name": "Guichet Único de Empresa",
+   "tags": {
+    "name": "Guichet Único de Empresa",
+    "office": "yes",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4930720523",
+   "lat": -8.811677,
+   "lon": 13.237409,
+   "kind": "tourism/artwork",
+   "name": "Gunosco Internacionale",
+   "tags": {
+    "name": "Gunosco Internacionale",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9901160322",
+   "lat": -8.819194,
+   "lon": 13.233801,
+   "kind": "leisure/fitness_centre",
+   "name": "Gym Kids",
+   "tags": {
+    "name": "Gym Kids",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/8873888826",
+   "lat": -8.808156,
+   "lon": 13.224364,
+   "kind": "shop/appliance",
+   "name": "Hiper Electro",
+   "tags": {
+    "name": "Hiper Electro",
+    "shop": "appliance"
+   }
+  },
+  {
+   "id": "way/152307629",
+   "lat": -8.823355,
+   "lon": 13.227898,
+   "kind": "amenity/hospital",
+   "name": "Hospital Josina Machel",
+   "tags": {
+    "name": "Hospital Josina Machel",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "relation/8268983",
+   "lat": -8.823887,
+   "lon": 13.226694,
+   "kind": "amenity/hospital",
+   "name": "Hospital Susana Machel (ex Maria Pia)",
+   "tags": {
+    "name": "Hospital Susana Machel (ex Maria Pia)",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:street": "Avenida do 1º Congresso do MPLA (ex Avenida Alvaro Ferreira)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/5892076271",
+   "lat": -8.813348,
+   "lon": 13.233157,
+   "kind": "tourism/hotel",
+   "name": "Hotel Avenida",
+   "tags": {
+    "name": "Hotel Avenida",
+    "tourism": "hotel",
+    "addr:street": "Rua Cerqueira de Lukoki",
+    "addr:city": "Luanda",
+    "phone": "+244 222 334 726, +244 222 334 727, +244 222 371 402, +244 222 395 134",
+    "website": "https://www.geocities.com/hotel_avenida"
+   }
+  },
+  {
+   "id": "node/2026106457",
+   "lat": -8.810891,
+   "lon": 13.225417,
+   "kind": "tourism/hotel",
+   "name": "Hotel Continental",
+   "tags": {
+    "name": "Hotel Continental",
+    "tourism": "hotel",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:housenumber": "18/21",
+    "phone": "+244 222 334 241, +244 222 334 242, +244 222 334 243, +244 222 334 244"
+   }
+  },
+  {
+   "id": "node/2375121202",
+   "lat": -8.817967,
+   "lon": 13.230182,
+   "kind": "tourism/hotel",
+   "name": "Hotel Continental",
+   "tags": {
+    "name": "Hotel Continental",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/220688398",
+   "lat": -8.814474,
+   "lon": 13.235073,
+   "kind": "tourism/hostel",
+   "name": "Hotel Epic Sana Luanda",
+   "tags": {
+    "name": "Hotel Epic Sana Luanda",
+    "tourism": "hostel",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/217342710",
+   "lat": -8.815147,
+   "lon": 13.236069,
+   "kind": "tourism/hotel",
+   "name": "Hotel Tivoli",
+   "tags": {
+    "name": "Hotel Tivoli",
+    "tourism": "hotel",
+    "addr:street": "Rua da Missão",
+    "addr:housenumber": "85",
+    "addr:city": "Luanda",
+    "phone": "+244 222 391 593, +244 222 338 745"
+   }
+  },
+  {
+   "id": "way/432588852",
+   "lat": -8.815388,
+   "lon": 13.236999,
+   "kind": "tourism/hotel",
+   "name": "Hotel Tropico",
+   "tags": {
+    "name": "Hotel Tropico",
+    "tourism": "hotel",
+    "addr:street": "Rua da Missão",
+    "addr:housenumber": "103",
+    "addr:city": "Luanda",
+    "phone": "+244 222 370 070, +244 222 370 022, +244 222 391 448"
+   }
+  },
+  {
+   "id": "way/220689372",
+   "lat": -8.815136,
+   "lon": 13.237318,
+   "kind": "tourism/hotel",
+   "name": "Hotel Trópico",
+   "tags": {
+    "name": "Hotel Trópico",
+    "tourism": "hotel",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/383124557",
+   "lat": -8.821876,
+   "lon": 13.229017,
+   "kind": "office/yes",
+   "name": "HRG Angola",
+   "tags": {
+    "name": "HRG Angola",
+    "office": "yes",
+    "addr:street": "Rua Alexandre Peres",
+    "addr:housenumber": "14",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786668646",
+   "lat": -8.816572,
+   "lon": 13.231678,
+   "kind": "shop/clothes",
+   "name": "Hugo Boss",
+   "tags": {
+    "name": "Hugo Boss",
+    "shop": "clothes",
+    "addr:street": "Rua Guilherme Inglês (ex Capelo Ivens)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/684220589",
+   "lat": -8.817988,
+   "lon": 13.220868,
+   "kind": "amenity/place_of_worship",
+   "name": "Igregia de São Georges",
+   "tags": {
+    "name": "Igregia de São Georges",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/1641882906",
+   "lat": -8.817378,
+   "lon": 13.224123,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja de Jesus",
+   "tags": {
+    "name": "Igreja de Jesus",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "relation/2641670",
+   "lat": -8.816135,
+   "lon": 13.232916,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Nossa Senhora do Carmo",
+   "tags": {
+    "name": "Igreja Nossa Senhora do Carmo",
+    "amenity": "place_of_worship",
+    "addr:street": "Irene Cohen",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/220689430",
+   "lat": -8.814771,
+   "lon": 13.236428,
+   "kind": "amenity/place_of_worship",
+   "name": "Igreja Unida Metodista de Angola",
+   "tags": {
+    "name": "Igreja Unida Metodista de Angola",
+    "amenity": "place_of_worship",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8874512896",
+   "lat": -8.8134,
+   "lon": 13.230054,
+   "kind": "office/yes",
+   "name": "Imogestim",
+   "tags": {
+    "name": "Imogestim",
+    "office": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/10285682241",
+   "lat": -8.814845,
+   "lon": 13.229767,
+   "kind": "shop/car_parts",
+   "name": "Imporafrica",
+   "tags": {
+    "name": "Imporafrica",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/228849423",
+   "lat": -8.818011,
+   "lon": 13.224381,
+   "kind": "amenity/public_building",
+   "name": "Imprensa Nacional",
+   "tags": {
+    "name": "Imprensa Nacional",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "node/13859224207",
+   "lat": -8.812538,
+   "lon": 13.223406,
+   "kind": "office/government",
+   "name": "Inspecção Geral da Administração do Estado (IGAE)",
+   "tags": {
+    "name": "Inspecção Geral da Administração do Estado (IGAE)",
+    "office": "government",
+    "phone": "+244938106982",
+    "website": "igae.gov.ao"
+   }
+  },
+  {
+   "id": "node/5154403249",
+   "lat": -8.815315,
+   "lon": 13.220489,
+   "kind": "office/educational_institution",
+   "name": "Instituto Angolano das Comunicações (INACOM)",
+   "tags": {
+    "name": "Instituto Angolano das Comunicações (INACOM)",
+    "office": "educational_institution",
+    "addr:street": "Avenida Agostinho Neto",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8714169635",
+   "lat": -8.812746,
+   "lon": 13.231638,
+   "kind": "office/educational_institution",
+   "name": "Instituto de Formação Bancária de Angola",
+   "tags": {
+    "name": "Instituto de Formação Bancária de Angola",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/4189243259",
+   "lat": -8.819458,
+   "lon": 13.238897,
+   "kind": "amenity/school",
+   "name": "Instituto Médio de Gestão (IMTG)",
+   "tags": {
+    "name": "Instituto Médio de Gestão (IMTG)",
+    "amenity": "school",
+    "addr:street": "Rua M. Luther King",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/37010144",
+   "lat": -8.823549,
+   "lon": 13.233538,
+   "kind": "office/educational_institution",
+   "name": "Instituto Médio Politécnico Alda Lara",
+   "tags": {
+    "name": "Instituto Médio Politécnico Alda Lara",
+    "office": "educational_institution",
+    "addr:street": "Rua Bento Banha Cardoso",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4783500155",
+   "lat": -8.822252,
+   "lon": 13.227507,
+   "kind": "office/government",
+   "name": "Instituto Nacional de Luta Contra a SIDA (INLS)",
+   "tags": {
+    "name": "Instituto Nacional de Luta Contra a SIDA (INLS)",
+    "office": "government",
+    "addr:street": "Rua Guilherme Capelo",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9904368029",
+   "lat": -8.822711,
+   "lon": 13.227192,
+   "kind": "healthcare/blood_donation",
+   "name": "Instituto Nacional de Sangue (INS)",
+   "tags": {
+    "name": "Instituto Nacional de Sangue (INS)",
+    "healthcare": "blood_donation",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda",
+    "opening_hours": "24/7",
+    "phone": "+244 222 996 443"
+   }
+  },
+  {
+   "id": "node/4248948730",
+   "lat": -8.815034,
+   "lon": 13.234705,
+   "kind": "office/government",
+   "name": "Instituto Nacional de Segurança Social (INSS)",
+   "tags": {
+    "name": "Instituto Nacional de Segurança Social (INSS)",
+    "office": "government",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/303130136",
+   "lat": -8.821559,
+   "lon": 13.23475,
+   "kind": "amenity/university",
+   "name": "Instituto Superior de Ciências da Educação (ISCED)",
+   "tags": {
+    "name": "Instituto Superior de Ciências da Educação (ISCED)",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/8878910924",
+   "lat": -8.821715,
+   "lon": 13.22953,
+   "kind": "office/consulting",
+   "name": "Jaime Madaleno",
+   "tags": {
+    "name": "Jaime Madaleno",
+    "office": "consulting",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6015464687",
+   "lat": -8.817363,
+   "lon": 13.231009,
+   "kind": "amenity/restaurant",
+   "name": "Jukembo",
+   "tags": {
+    "name": "Jukembo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9905614019",
+   "lat": -8.813475,
+   "lon": 13.230843,
+   "kind": "amenity/pharmacy",
+   "name": "Kajyfarma",
+   "tags": {
+    "name": "Kajyfarma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rua Rainha Jinga",
+    "addr:city": "Luanda",
+    "phone": "+244 930 926 700"
+   }
+  },
+  {
+   "id": "node/3746056349",
+   "lat": -8.819343,
+   "lon": 13.2388,
+   "kind": "amenity/fast_food",
+   "name": "KFC",
+   "tags": {
+    "name": "KFC",
+    "amenity": "fast_food",
+    "addr:street": "Avenida Commandante Che Guevara",
+    "addr:city": "Luanda",
+    "phone": "+244 925 192 971, +244 941 397 530",
+    "website": "https://www.kfc.com/"
+   }
+  },
+  {
+   "id": "way/1117810200",
+   "lat": -8.814438,
+   "lon": 13.230129,
+   "kind": "shop/supermarket",
+   "name": "Kibabo",
+   "tags": {
+    "name": "Kibabo",
+    "shop": "supermarket",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Su 07:00-21:00"
+   }
+  },
+  {
+   "id": "node/8735062204",
+   "lat": -8.813448,
+   "lon": 13.230891,
+   "kind": "shop/supermarket",
+   "name": "Kibabo Galerias - Luanda",
+   "tags": {
+    "name": "Kibabo Galerias - Luanda",
+    "shop": "supermarket",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/6513384327",
+   "lat": -8.814569,
+   "lon": 13.230272,
+   "kind": "amenity/restaurant",
+   "name": "Kitanda da Esquina",
+   "tags": {
+    "name": "Kitanda da Esquina",
+    "amenity": "restaurant",
+    "addr:city": "Luanda",
+    "phone": "+244 941 907 090"
+   }
+  },
+  {
+   "id": "node/9904058548",
+   "lat": -8.813492,
+   "lon": 13.230925,
+   "kind": "shop/yes",
+   "name": "Kitec",
+   "tags": {
+    "name": "Kitec",
+    "shop": "yes",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527053",
+   "lat": -8.815085,
+   "lon": 13.234638,
+   "kind": "shop/clothes",
+   "name": "Lacoste",
+   "tags": {
+    "name": "Lacoste",
+    "shop": "clothes",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8873888828",
+   "lat": -8.807994,
+   "lon": 13.224399,
+   "kind": "shop/clothes",
+   "name": "Lacoste",
+   "tags": {
+    "name": "Lacoste",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4786388026",
+   "lat": -8.814451,
+   "lon": 13.232511,
+   "kind": "office/company",
+   "name": "Laufer Construções",
+   "tags": {
+    "name": "Laufer Construções",
+    "office": "company",
+    "addr:street": "Rua Amilcar Cabral (ex Doutor Miguel Pereira Forjaz)",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8879039871",
+   "lat": -8.82379,
+   "lon": 13.228553,
+   "kind": "shop/laundry",
+   "name": "Lavandaria Evgo",
+   "tags": {
+    "name": "Lavandaria Evgo",
+    "shop": "laundry",
+    "addr:street": "Avenida Revolução de Outubro",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8735005460",
+   "lat": -8.813508,
+   "lon": 13.232601,
+   "kind": "shop/laundry",
+   "name": "Lavandarias da Sessenta",
+   "tags": {
+    "name": "Lavandarias da Sessenta",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/3756298381",
+   "lat": -8.819561,
+   "lon": 13.238802,
+   "kind": "shop/electronics",
+   "name": "LG",
+   "tags": {
+    "name": "LG",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/4212706689",
+   "lat": -8.818575,
+   "lon": 13.238293,
+   "kind": "shop/bakery",
+   "name": "Lima",
+   "tags": {
+    "name": "Lima",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4205495291",
+   "lat": -8.814623,
+   "lon": 13.22935,
+   "kind": "shop/books",
+   "name": "Livraria Técnica",
+   "tags": {
+    "name": "Livraria Técnica",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/8874613184",
+   "lat": -8.814296,
+   "lon": 13.230194,
+   "kind": "shop/mobile_phone",
+   "name": "Loja de Acessórios",
+   "tags": {
+    "name": "Loja de Acessórios",
+    "shop": "mobile_phone",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Sa 08:30-18:30"
+   }
+  },
+  {
+   "id": "node/9901160332",
+   "lat": -8.819558,
+   "lon": 13.234908,
+   "kind": "shop/yes",
+   "name": "Loja Samuel Bernardo",
+   "tags": {
+    "name": "Loja Samuel Bernardo",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/8878874960",
+   "lat": -8.821166,
+   "lon": 13.229869,
+   "kind": "office/educational_institution",
+   "name": "London English School",
+   "tags": {
+    "name": "London English School",
+    "office": "educational_institution",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/207186558",
+   "lat": -8.820806,
+   "lon": 13.235973,
+   "kind": "amenity/studio",
+   "name": "Luanda Antena Commercial (LAC)",
+   "tags": {
+    "name": "Luanda Antena Commercial (LAC)",
+    "amenity": "studio",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9903729905",
+   "lat": -8.813724,
+   "lon": 13.232185,
+   "kind": "shop/interior_decoration",
+   "name": "Lwelor",
+   "tags": {
+    "name": "Lwelor",
+    "shop": "interior_decoration",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+244 936 700 108",
+    "website": "https://www.lwelorhome.com"
+   }
+  },
+  {
+   "id": "node/9904058549",
+   "lat": -8.813464,
+   "lon": 13.230973,
+   "kind": "shop/optician",
+   "name": "M.Opticas",
+   "tags": {
+    "name": "M.Opticas",
+    "shop": "optician",
+    "addr:street": "Rua Rainha Ginga",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/8854519555",
+   "lat": -8.812819,
+   "lon": 13.233085,
+   "kind": "shop/yes",
+   "name": "Mabílio M. Albuquerque Commercial, Lda.",
+   "tags": {
+    "name": "Mabílio M. Albuquerque Commercial, Lda.",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/656273502",
+   "lat": -8.822493,
+   "lon": 13.234241,
+   "kind": "amenity/college",
+   "name": "Magistério Mutu-ya-Kevela",
+   "tags": {
+    "name": "Magistério Mutu-ya-Kevela",
+    "amenity": "college",
+    "addr:street": "Avenida Lenine",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/4786527025",
+   "lat": -8.815363,
+   "lon": 13.234648,
+   "kind": "shop/motorcycle",
+   "name": "Mahindra",
+   "tags": {
+    "name": "Mahindra",
+    "shop": "motorcycle",
+    "addr:street": "Rua da Missão",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "node/9583707117",
+   "lat": -8.812919,
+   "lon": 13.22871,
+   "kind": "shop/supermarket",
+   "name": "Mais+",
+   "tags": {
+    "name": "Mais+",
+    "shop": "supermarket",
+    "addr:street": "Rua Rainha Ginga"
+   }
+  },
+  {
+   "id": "node/8878828543",
+   "lat": -8.820399,
+   "lon": 13.230249,
+   "kind": "shop/convenience",
+   "name": "Mamadu Magassa",
+   "tags": {
+    "name": "Mamadu Magassa",
+    "shop": "convenience",
+    "addr:street": "Rua Amilcar Cabral",
+    "addr:city": "Luanda",
+    "phone": "+244 924 617 056"
+   }
+  },
+  {
+   "id": "node/1112906949",
+   "lat": -8.812642,
+   "lon": 13.232498,
+   "kind": "amenity/restaurant",
+   "name": "Mangais",
+   "tags": {
+    "name": "Mangais",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6534185961",
+   "lat": -8.816735,
+   "lon": 13.232836,
+   "kind": "amenity/casino",
+   "name": "Marco Polo",
+   "tags": {
+    "name": "Marco Polo",
+    "amenity": "casino",
+    "addr:street": "Rua Guilherme Inglês",
+    "addr:city": "Luanda"
+   }
+  },
+  {
+   "id": "way/959648267",
+   "lat": -8.822199,
+   "lon": 13.229151,
+   "kind": "amenity/parking",
+   "name": "Martal",
+   "tags": {
+    "name": "Martal",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/3142788342",
+   "lat": -8.82184,
+   "lon": 13.230594,
+   "kind": "shop/supermarket",
+   "name": "Maxi - Maianga",
+   "tags": {
+    "name": "Maxi - Maianga",
+    "shop": "supermarket",
+    "addr:street": "João Rodrigues",
+    "opening_hours": "Mo-Sa 07:00-20:30; Su 08:00-17:00",
+    "phone": "+244 222 334 010",
+    "website": "https://www.maxi.co.ao/"
+   }
+  },
+  {
+   "id": "node/6535017723",
+   "lat": -8.820253,
+   "lon": 13.236059,
+   "kind": "office/consulting",
+   "name": "McKinsey & Company",
+   "tags": {
+    "name": "McKinsey & Company",
+    "office": "consulting",
+    "addr:street": "Avenida Lenine",
+    "addr:city": "Luanda",
+    "phone": "+244226425400",
+    "website": "https://www.mckinsey.com/ao/en"
+   }
+  },
+  {
+   "id": "node/8874602193",
+   "lat": -8.814219,
+   "lon": 13.230201,
+   "kind": "amenity/pharmacy",
+   "name": "Mecofarma",
+   "tags": {
+    "name": "Mecofarma",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida do 1º Congresso do MPLA",
+    "addr:city": "Luanda"
+   }
+  }
+ ]
+}

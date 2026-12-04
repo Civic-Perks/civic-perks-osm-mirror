@@ -1,0 +1,4513 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "amsterdam",
+ "point": {
+  "lat": 52.36667,
+  "lon": 4.88333
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.677Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/2724000776",
+   "lat": 52.369254,
+   "lon": 4.890826,
+   "kind": "amenity/cafe",
+   "name": "'t Doktertje",
+   "tags": {
+    "name": "'t Doktertje",
+    "amenity": "cafe",
+    "addr:street": "Rozenboomsteeg",
+    "addr:housenumber": "4",
+    "addr:postcode": "1012PR",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11576187585",
+   "lat": 52.369494,
+   "lon": 4.870371,
+   "kind": "shop/bicycle",
+   "name": "'t Fietshokje",
+   "tags": {
+    "name": "'t Fietshokje",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/12620469982",
+   "lat": 52.375162,
+   "lon": 4.887124,
+   "kind": "amenity/cafe",
+   "name": "'t Hotel",
+   "tags": {
+    "name": "'t Hotel",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5752436080",
+   "lat": 52.371898,
+   "lon": 4.891017,
+   "kind": "shop/interior_decoration",
+   "name": "'t Japanse Winkeltje",
+   "tags": {
+    "name": "'t Japanse Winkeltje",
+    "shop": "interior_decoration",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "177",
+    "addr:postcode": "1012RK",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+31 20 627 9523",
+    "website": "https://www.japansewinkeltje-webshop.nl/"
+   }
+  },
+  {
+   "id": "node/2721823548",
+   "lat": 52.373462,
+   "lon": 4.882655,
+   "kind": "amenity/kindergarten",
+   "name": "'t Klaproosje",
+   "tags": {
+    "name": "'t Klaproosje",
+    "amenity": "kindergarten",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "196-H",
+    "addr:postcode": "1016HC",
+    "addr:city": "Amsterdam",
+    "website": "https://www.flowerkids.nl/vestigingen/amsterdam-klaproosje/"
+   }
+  },
+  {
+   "id": "node/2721521802",
+   "lat": 52.376084,
+   "lon": 4.891842,
+   "kind": "shop/kiosk",
+   "name": "'t Kroontje",
+   "tags": {
+    "name": "'t Kroontje",
+    "shop": "kiosk",
+    "addr:street": "Lijnbaanssteeg",
+    "addr:housenumber": "3-H",
+    "addr:postcode": "1012TE",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/10862544866",
+   "lat": 52.364037,
+   "lon": 4.884607,
+   "kind": "amenity/bar",
+   "name": "'t Lammetje",
+   "tags": {
+    "name": "'t Lammetje",
+    "amenity": "bar",
+    "addr:street": "Lange Leidsedwarsstraat",
+    "addr:housenumber": "43",
+    "addr:postcode": "1017NG",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Th 22:30-04:00; Fr-Sa 22:30-05:00",
+    "website": "https://tlammetje.com"
+   }
+  },
+  {
+   "id": "node/5752552765",
+   "lat": 52.368128,
+   "lon": 4.889113,
+   "kind": "amenity/pub",
+   "name": "'t Lieverdje",
+   "tags": {
+    "name": "'t Lieverdje",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/9860683034",
+   "lat": 52.368874,
+   "lon": 4.890913,
+   "kind": "shop/florist",
+   "name": "'t Lievertje",
+   "tags": {
+    "name": "'t Lievertje",
+    "shop": "florist",
+    "addr:street": "Spui",
+    "addr:housenumber": "7",
+    "addr:postcode": "1012WX",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 09:00-18:00; Su 11:00-18:00",
+    "phone": "+31 20 627 9062",
+    "website": "https://tlievertje.nl/"
+   }
+  },
+  {
+   "id": "node/4212657871",
+   "lat": 52.370459,
+   "lon": 4.892051,
+   "kind": "amenity/cafe",
+   "name": "'t Mirakel",
+   "tags": {
+    "name": "'t Mirakel",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1908174088",
+   "lat": 52.37374,
+   "lon": 4.892136,
+   "kind": "amenity/cafe",
+   "name": "'t Nieuwe Kafé",
+   "tags": {
+    "name": "'t Nieuwe Kafé",
+    "amenity": "cafe",
+    "addr:street": "Eggertstraat",
+    "addr:housenumber": "8",
+    "addr:postcode": "1012NN",
+    "addr:city": "Amsterdam",
+    "website": "https://www.nieuwe-kafe.nl"
+   }
+  },
+  {
+   "id": "node/2389671440",
+   "lat": 52.368782,
+   "lon": 4.888419,
+   "kind": "amenity/fast_food",
+   "name": "'t Pareltje",
+   "tags": {
+    "name": "'t Pareltje",
+    "amenity": "fast_food",
+    "addr:street": "Heisteeg",
+    "addr:housenumber": "3",
+    "addr:postcode": "1012WC",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "website": "https://www.tpareltje.com/"
+   }
+  },
+  {
+   "id": "node/12117263315",
+   "lat": 52.374413,
+   "lon": 4.890011,
+   "kind": "amenity/restaurant",
+   "name": "'t Sluisje",
+   "tags": {
+    "name": "'t Sluisje",
+    "amenity": "restaurant",
+    "addr:street": "Torensteeg",
+    "addr:housenumber": "1",
+    "addr:postcode": "1012TH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "We-Th 19:00-22:00 \"Reservation required\"; Fr 18:00-20:30,21:00+ \"Reservation required\"; Sa 17:30-20:30,21:00+ \"Reservati",
+    "phone": "+31 20 624 0813",
+    "website": "https://sluisje.nl/"
+   }
+  },
+  {
+   "id": "node/1447362298",
+   "lat": 52.376719,
+   "lon": 4.884139,
+   "kind": "amenity/bar",
+   "name": "'t Smalle",
+   "tags": {
+    "name": "'t Smalle",
+    "amenity": "bar",
+    "addr:street": "Egelantiersgracht",
+    "addr:housenumber": "12",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-01:00",
+    "phone": "+31 20 623 9617",
+    "website": "https://t-smalle.nl"
+   }
+  },
+  {
+   "id": "node/2721829018",
+   "lat": 52.370019,
+   "lon": 4.880267,
+   "kind": "amenity/restaurant",
+   "name": "'t Stuivertje - Marocaine",
+   "tags": {
+    "name": "'t Stuivertje - Marocaine",
+    "amenity": "restaurant",
+    "addr:street": "Hazenstraat",
+    "addr:housenumber": "58-H",
+    "addr:postcode": "1016SR",
+    "addr:city": "Amsterdam",
+    "website": "https://hetstuivertje.nl"
+   }
+  },
+  {
+   "id": "node/1886938104",
+   "lat": 52.370456,
+   "lon": 4.883808,
+   "kind": "amenity/restaurant",
+   "name": "'t Zwaantje",
+   "tags": {
+    "name": "'t Zwaantje",
+    "amenity": "restaurant",
+    "addr:street": "Berenstraat",
+    "addr:housenumber": "12",
+    "addr:postcode": "1016GH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 16:30-23:00",
+    "phone": "+31 20 623 2373",
+    "website": "http://zwaantje-restaurant.nl/"
+   }
+  },
+  {
+   "id": "node/2721723272",
+   "lat": 52.373705,
+   "lon": 4.891189,
+   "kind": "shop/gift",
+   "name": "“Russian Treasures” from Kaufman Collection",
+   "tags": {
+    "name": "“Russian Treasures” from Kaufman Collection",
+    "shop": "gift",
+    "addr:street": "Mozes en Aäronstraat",
+    "addr:housenumber": "8",
+    "addr:postcode": "1012XZ",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724186821",
+   "lat": 52.368325,
+   "lon": 4.897342,
+   "kind": "amenity/cafe",
+   "name": "@droog",
+   "tags": {
+    "name": "@droog",
+    "amenity": "cafe",
+    "addr:street": "Staalstraat",
+    "addr:housenumber": "7B",
+    "addr:postcode": "1011JJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "website": "https://www.droog.com/"
+   }
+  },
+  {
+   "id": "node/2724038824",
+   "lat": 52.367744,
+   "lon": 4.890769,
+   "kind": "shop/clothes",
+   "name": "& Other Stories",
+   "tags": {
+    "name": "& Other Stories",
+    "shop": "clothes",
+    "addr:street": "Heiligeweg",
+    "addr:housenumber": "26",
+    "addr:postcode": "1012XR",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2722208740",
+   "lat": 52.37027,
+   "lon": 4.888788,
+   "kind": "shop/tea",
+   "name": "&tea",
+   "tags": {
+    "name": "&tea",
+    "shop": "tea",
+    "addr:street": "Raamsteeg",
+    "addr:housenumber": "2",
+    "addr:postcode": "1012VZ",
+    "addr:city": "Amsterdam",
+    "website": "https://andtea.nl/"
+   }
+  },
+  {
+   "id": "node/2721355412",
+   "lat": 52.375161,
+   "lon": 4.887147,
+   "kind": "tourism/hotel",
+   "name": "´t Hotel",
+   "tags": {
+    "name": "´t Hotel",
+    "tourism": "hotel",
+    "addr:street": "Leliegracht",
+    "addr:housenumber": "18",
+    "addr:postcode": "1015DE",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+31 20 422 2741",
+    "website": "https://thotel.nl/"
+   }
+  },
+  {
+   "id": "node/4735494228",
+   "lat": 52.372383,
+   "lon": 4.894018,
+   "kind": "shop/gift",
+   "name": "€5 shop",
+   "tags": {
+    "name": "€5 shop",
+    "shop": "gift",
+    "addr:street": "Damstraat",
+    "addr:housenumber": "2",
+    "addr:city": "Amsterdam",
+    "phone": "+31 6 51598341"
+   }
+  },
+  {
+   "id": "node/2724249544",
+   "lat": 52.37243,
+   "lon": 4.893698,
+   "kind": "shop/gift",
+   "name": "100% Holland",
+   "tags": {
+    "name": "100% Holland",
+    "shop": "gift",
+    "addr:street": "Dam",
+    "addr:housenumber": "19",
+    "addr:postcode": "1012JS",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "way/1491563999",
+   "lat": 52.37033,
+   "lon": 4.881021,
+   "kind": "amenity/school",
+   "name": "14e Montessorischool De Jordaan",
+   "tags": {
+    "name": "14e Montessorischool De Jordaan",
+    "amenity": "school",
+    "addr:street": "Elandsstraat",
+    "addr:housenumber": "99",
+    "addr:postcode": "1016RX",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 6239900",
+    "website": "https://www.14e-montessori.nl"
+   }
+  },
+  {
+   "id": "node/11377603685",
+   "lat": 52.37564,
+   "lon": 4.882683,
+   "kind": "office/estate_agent",
+   "name": "27 Huis",
+   "tags": {
+    "name": "27 Huis",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/4360169260",
+   "lat": 52.368672,
+   "lon": 4.894469,
+   "kind": "tourism/artwork",
+   "name": "3 bomen, 6 lenzen",
+   "tags": {
+    "name": "3 bomen, 6 lenzen",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2724250366",
+   "lat": 52.372222,
+   "lon": 4.89345,
+   "kind": "amenity/cafe",
+   "name": "30ML",
+   "tags": {
+    "name": "30ML",
+    "amenity": "cafe",
+    "addr:street": "Rokin",
+    "addr:housenumber": "9",
+    "addr:postcode": "1012KK",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "website": "https://30ml.nl/vestigingen/30ml-rokin/"
+   }
+  },
+  {
+   "id": "node/11132676659",
+   "lat": 52.375251,
+   "lon": 4.891746,
+   "kind": "office/company",
+   "name": "323 Trading",
+   "tags": {
+    "name": "323 Trading",
+    "office": "company",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "120",
+    "addr:postcode": "1012SH",
+    "addr:city": "Amsterdam",
+    "website": "https://323trading.nl"
+   }
+  },
+  {
+   "id": "node/2721723269",
+   "lat": 52.373593,
+   "lon": 4.892363,
+   "kind": "tourism/information",
+   "name": "360 Amsterdam",
+   "tags": {
+    "name": "360 Amsterdam",
+    "tourism": "information",
+    "office": "yes",
+    "addr:street": "Dam",
+    "addr:housenumber": "8",
+    "addr:postcode": "1012NP",
+    "addr:city": "Amsterdam",
+    "website": "https://360amsterdamtours.com/"
+   }
+  },
+  {
+   "id": "node/6491506028",
+   "lat": 52.371487,
+   "lon": 4.883208,
+   "kind": "shop/lighting",
+   "name": "360 Volt",
+   "tags": {
+    "name": "360 Volt",
+    "shop": "lighting"
+   }
+  },
+  {
+   "id": "node/2721941053",
+   "lat": 52.371153,
+   "lon": 4.885166,
+   "kind": "office/yes",
+   "name": "5 Keizers",
+   "tags": {
+    "name": "5 Keizers",
+    "office": "yes",
+    "addr:street": "Keizersgracht",
+    "addr:housenumber": "271",
+    "addr:postcode": "1016ED",
+    "addr:city": "Amsterdam",
+    "website": "https://5keizers.nl"
+   }
+  },
+  {
+   "id": "node/4651652895",
+   "lat": 52.364762,
+   "lon": 4.895876,
+   "kind": "tourism/viewpoint",
+   "name": "7 Bruggen op een rij",
+   "tags": {
+    "name": "7 Bruggen op een rij",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "node/2816414714",
+   "lat": 52.36065,
+   "lon": 4.881717,
+   "kind": "shop/clothes",
+   "name": "7 For All Mankind",
+   "tags": {
+    "name": "7 For All Mankind",
+    "shop": "clothes",
+    "addr:street": "Pieter Cornelisz. Hooftstraat",
+    "addr:housenumber": "52-H",
+    "addr:postcode": "1071CA",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2722192167",
+   "lat": 52.370167,
+   "lon": 4.887703,
+   "kind": "shop/clothes",
+   "name": "A fish named Free",
+   "tags": {
+    "name": "A fish named Free",
+    "shop": "clothes",
+    "addr:street": "Singel",
+    "addr:housenumber": "350",
+    "addr:postcode": "1016AG",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/12085564668",
+   "lat": 52.373302,
+   "lon": 4.882662,
+   "kind": "shop/toys",
+   "name": "A Space Oddity",
+   "tags": {
+    "name": "A Space Oddity",
+    "shop": "toys",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "204",
+    "addr:postcode": "1016HD",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 427 4036",
+    "website": "https://spaceoddity.nl/"
+   }
+  },
+  {
+   "id": "node/2809430470",
+   "lat": 52.362099,
+   "lon": 4.880057,
+   "kind": "amenity/bicycle_rental",
+   "name": "A-Bike",
+   "tags": {
+    "name": "A-Bike",
+    "amenity": "bicycle_rental",
+    "addr:street": "Tesselschadestraat",
+    "addr:housenumber": "1E",
+    "addr:postcode": "1054ET",
+    "addr:city": "Amsterdam",
+    "website": "https://a-bike.eu/"
+   }
+  },
+  {
+   "id": "node/4866292209",
+   "lat": 52.36973,
+   "lon": 4.892804,
+   "kind": "shop/bicycle",
+   "name": "A-bike Dam Square",
+   "tags": {
+    "name": "A-bike Dam Square",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/10784742407",
+   "lat": 52.365795,
+   "lon": 4.884949,
+   "kind": "amenity/bicycle_rental",
+   "name": "A-Bike Rental & Tours - Leidseplein",
+   "tags": {
+    "name": "A-Bike Rental & Tours - Leidseplein",
+    "amenity": "bicycle_rental",
+    "shop": "rental",
+    "opening_hours": "Mo-Th 09:00-17:00; Fr-Su 09:00-18:00",
+    "website": "https://a-bike.nl"
+   }
+  },
+  {
+   "id": "node/8712066310",
+   "lat": 52.367263,
+   "lon": 4.866261,
+   "kind": "shop/second_hand",
+   "name": "A. Mog Tweedehands",
+   "tags": {
+    "name": "A. Mog Tweedehands",
+    "shop": "second_hand",
+    "addr:street": "Bellamystraat",
+    "addr:housenumber": "20",
+    "addr:postcode": "1053BL",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4793824221",
+   "lat": 52.369959,
+   "lon": 4.887188,
+   "kind": "amenity/bar",
+   "name": "A. van Wees Proeflokaal",
+   "tags": {
+    "name": "A. van Wees Proeflokaal",
+    "amenity": "bar",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "319",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11989741365",
+   "lat": 52.369296,
+   "lon": 4.879182,
+   "kind": "shop/clothes",
+   "name": "A.P.C.",
+   "tags": {
+    "name": "A.P.C.",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4150447290",
+   "lat": 52.359554,
+   "lon": 4.88098,
+   "kind": "tourism/hotel",
+   "name": "Aalders",
+   "tags": {
+    "name": "Aalders",
+    "tourism": "hotel",
+    "addr:street": "Jan Luijkenstraat",
+    "addr:housenumber": "13",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 662 0116",
+    "website": "https://hotelaalders.nl"
+   }
+  },
+  {
+   "id": "node/8547043440",
+   "lat": 52.374293,
+   "lon": 4.895592,
+   "kind": "tourism/artwork",
+   "name": "Aanvallende stier",
+   "tags": {
+    "name": "Aanvallende stier",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2809579791",
+   "lat": 52.374511,
+   "lon": 4.873864,
+   "kind": "amenity/fast_food",
+   "name": "Aarti2",
+   "tags": {
+    "name": "Aarti2",
+    "amenity": "fast_food",
+    "addr:street": "Tweede Hugo de Grootstraat",
+    "addr:housenumber": "20",
+    "addr:postcode": "1052LD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 11:30-22:00; Sa-Su 12:00-22:00",
+    "phone": "+31 20 486 7112",
+    "website": "https://aarti2.nl"
+   }
+  },
+  {
+   "id": "node/2724185496",
+   "lat": 52.368203,
+   "lon": 4.897407,
+   "kind": "shop/clothes",
+   "name": "ABCND STORE",
+   "tags": {
+    "name": "ABCND STORE",
+    "shop": "clothes",
+    "addr:street": "Staalstraat",
+    "addr:housenumber": "20",
+    "addr:postcode": "1011JM",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2730036232",
+   "lat": 52.363468,
+   "lon": 4.88226,
+   "kind": "amenity/bank",
+   "name": "ABN AMRO",
+   "tags": {
+    "name": "ABN AMRO",
+    "amenity": "bank",
+    "addr:street": "Leidseplein",
+    "addr:housenumber": "29",
+    "addr:postcode": "1017PS",
+    "addr:city": "Amsterdam",
+    "phone": "+31 10 241 1720",
+    "website": "https://www.abnamro.nl/"
+   }
+  },
+  {
+   "id": "node/2809245837",
+   "lat": 52.370783,
+   "lon": 4.868969,
+   "kind": "shop/clothes",
+   "name": "About Lifestyle",
+   "tags": {
+    "name": "About Lifestyle",
+    "shop": "clothes",
+    "addr:street": "De Clercqstraat",
+    "addr:housenumber": "74H",
+    "addr:postcode": "1052NK",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 7867882",
+    "website": "https://aboutlifestyle.nl"
+   }
+  },
+  {
+   "id": "node/8727834771",
+   "lat": 52.367552,
+   "lon": 4.866602,
+   "kind": "shop/florist",
+   "name": "Abraham Bloemen & Planten",
+   "tags": {
+    "name": "Abraham Bloemen & Planten",
+    "shop": "florist",
+    "addr:street": "Ten Katestraat",
+    "addr:housenumber": "23",
+    "addr:postcode": "1053BW",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We,Fr,Sa 08:30-18:00"
+   }
+  },
+  {
+   "id": "node/10899508449",
+   "lat": 52.364943,
+   "lon": 4.890202,
+   "kind": "tourism/gallery",
+   "name": "AbrahamArt",
+   "tags": {
+    "name": "AbrahamArt",
+    "tourism": "gallery",
+    "addr:street": "Nieuwe Spiegelstraat",
+    "addr:housenumber": "7",
+    "addr:postcode": "1017DB",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "website": "https://www.abrahamart.com"
+   }
+  },
+  {
+   "id": "node/4869724563",
+   "lat": 52.372059,
+   "lon": 4.891167,
+   "kind": "shop/cannabis",
+   "name": "Abraxas",
+   "tags": {
+    "name": "Abraxas",
+    "shop": "cannabis",
+    "addr:street": "Jonge Roelensteeg",
+    "addr:housenumber": "12-14",
+    "addr:postcode": "1012PL",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:00-01:00",
+    "website": "https://www.abraxas.tv"
+   }
+  },
+  {
+   "id": "node/2722209234",
+   "lat": 52.371016,
+   "lon": 4.889388,
+   "kind": "leisure/dance",
+   "name": "Academia de Tango",
+   "tags": {
+    "name": "Academia de Tango",
+    "leisure": "dance",
+    "addr:street": "Spuistraat",
+    "addr:housenumber": "239B",
+    "addr:postcode": "1012VP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Fr 19:00-23:00",
+    "website": "https://academiadetango.nl"
+   }
+  },
+  {
+   "id": "node/2737805843",
+   "lat": 52.364621,
+   "lon": 4.8981,
+   "kind": "amenity/restaurant",
+   "name": "Ace",
+   "tags": {
+    "name": "Ace",
+    "amenity": "restaurant",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "33-2",
+    "addr:postcode": "1017VH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "We-Th 18:00-22:00; Fr-Sa 12:00-22:00; Su 13:00-22:00",
+    "phone": "+31 20 626 9139",
+    "website": "https://restaurantace.nl"
+   }
+  },
+  {
+   "id": "node/2816385048",
+   "lat": 52.358352,
+   "lon": 4.878118,
+   "kind": "shop/jewelry",
+   "name": "Ace & Dik",
+   "tags": {
+    "name": "Ace & Dik",
+    "shop": "jewelry",
+    "addr:street": "Van Baerlestraat",
+    "addr:housenumber": "46",
+    "addr:postcode": "1071AZ",
+    "addr:city": "Amsterdam",
+    "website": "https://www.acejewelers.com"
+   }
+  },
+  {
+   "id": "node/12051596772",
+   "lat": 52.372743,
+   "lon": 4.888156,
+   "kind": "office/company",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "office": "company",
+    "addr:street": "Singel",
+    "addr:housenumber": "258A",
+    "addr:postcode": "1016AB",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 2050738",
+    "website": "https://www.aceandtate.com/"
+   }
+  },
+  {
+   "id": "node/13308416113",
+   "lat": 52.363706,
+   "lon": 4.888802,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/2721938791",
+   "lat": 52.368882,
+   "lon": 4.8855,
+   "kind": "shop/optician",
+   "name": "Ace & Tate",
+   "tags": {
+    "name": "Ace & Tate",
+    "shop": "optician",
+    "addr:street": "Huidenstraat",
+    "addr:housenumber": "20-H",
+    "addr:postcode": "1016ES",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 12:00-18:00",
+    "website": "https://www.aceandtate.com"
+   }
+  },
+  {
+   "id": "node/2729940121",
+   "lat": 52.365263,
+   "lon": 4.885811,
+   "kind": "tourism/hotel",
+   "name": "Acostar Hotel",
+   "tags": {
+    "name": "Acostar Hotel",
+    "tourism": "hotel",
+    "addr:street": "Kerkstraat",
+    "addr:housenumber": "49",
+    "addr:postcode": "1017GB",
+    "addr:city": "Amsterdam",
+    "website": "https://www.acostarhotel.com"
+   }
+  },
+  {
+   "id": "node/2452226921",
+   "lat": 52.3658,
+   "lon": 4.866366,
+   "kind": "shop/variety_store",
+   "name": "Action",
+   "tags": {
+    "name": "Action",
+    "shop": "variety_store",
+    "addr:street": "Kinkerstraat",
+    "addr:housenumber": "214",
+    "addr:postcode": "1053EM",
+    "addr:city": "Amsterdam",
+    "phone": "+31 228 565 656",
+    "website": "https://www.action.com/nl-nl/winkels/amsterdam-kinkerstraat/"
+   }
+  },
+  {
+   "id": "node/2809449329",
+   "lat": 52.362783,
+   "lon": 4.876188,
+   "kind": "shop/beauty",
+   "name": "AD Amsterdam huidkliniek",
+   "tags": {
+    "name": "AD Amsterdam huidkliniek",
+    "shop": "beauty",
+    "addr:street": "Overtoom",
+    "addr:housenumber": "73-H",
+    "addr:postcode": "1054HC",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/8727834770",
+   "lat": 52.367604,
+   "lon": 4.866577,
+   "kind": "shop/bakery",
+   "name": "Ad Straathof Marktbakkerij",
+   "tags": {
+    "name": "Ad Straathof Marktbakkerij",
+    "shop": "bakery",
+    "addr:street": "Ten Katestraat",
+    "addr:housenumber": "21",
+    "addr:postcode": "1053BW",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Sa 07:00-17:00"
+   }
+  },
+  {
+   "id": "node/2737949735",
+   "lat": 52.359587,
+   "lon": 4.893568,
+   "kind": "shop/bicycle",
+   "name": "Ada Bicycles",
+   "tags": {
+    "name": "Ada Bicycles",
+    "shop": "bicycle",
+    "addr:street": "Weteringschans",
+    "addr:housenumber": "195",
+    "addr:postcode": "1017XE",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Fr 09:00-18:00 || \"by appointment\"",
+    "phone": "+31 6 23449457"
+   }
+  },
+  {
+   "id": "node/2724220545",
+   "lat": 52.370073,
+   "lon": 4.892889,
+   "kind": "amenity/restaurant",
+   "name": "Adam & Siam",
+   "tags": {
+    "name": "Adam & Siam",
+    "amenity": "restaurant",
+    "addr:street": "Rokin",
+    "addr:housenumber": "93-H",
+    "addr:postcode": "1012KM",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724001490",
+   "lat": 52.370165,
+   "lon": 4.89155,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "87",
+    "addr:postcode": "1012PA",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2729942808",
+   "lat": 52.366455,
+   "lon": 4.887686,
+   "kind": "shop/clothes",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "clothes",
+    "addr:street": "Leidsestraat",
+    "addr:housenumber": "7",
+    "addr:postcode": "1017NS",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo,Su 12:00-18:00; Tu-Sa 10:00-18:00",
+    "phone": "+31 70 700 6716",
+    "website": "https://www.adidas.com/"
+   }
+  },
+  {
+   "id": "node/5531996706",
+   "lat": 52.372178,
+   "lon": 4.897841,
+   "kind": "shop/clothes",
+   "name": "Adiuvantes",
+   "tags": {
+    "name": "Adiuvantes",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13426669428",
+   "lat": 52.365395,
+   "lon": 4.883345,
+   "kind": "amenity/bar",
+   "name": "Advocatuur",
+   "tags": {
+    "name": "Advocatuur",
+    "amenity": "bar",
+    "opening_hours": "Mo-Sa 06:00-24:00",
+    "website": "https://www.rosewoodhotels.com/en/amsterdam/dining/advocatuur"
+   }
+  },
+  {
+   "id": "node/8373484425",
+   "lat": 52.371371,
+   "lon": 4.893276,
+   "kind": "office/company",
+   "name": "Adyen",
+   "tags": {
+    "name": "Adyen",
+    "office": "company",
+    "addr:street": "Rokin",
+    "addr:housenumber": "49",
+    "addr:postcode": "1012KK",
+    "addr:city": "Amsterdam",
+    "website": "https://www.adyen.com"
+   }
+  },
+  {
+   "id": "node/2737865098",
+   "lat": 52.362834,
+   "lon": 4.898782,
+   "kind": "shop/cosmetics",
+   "name": "Aesop",
+   "tags": {
+    "name": "Aesop",
+    "shop": "cosmetics",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "93-H",
+    "addr:postcode": "1017VK",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo 11:00-18:00; Tu-We 10:00-18:00; Th 10:00-18:30; Fr-Sa 10:00-18:00; Su 11:00-18:00",
+    "phone": "+31 20 228 3043",
+    "website": "https://www.aesop.com/au/r/aesop-utrechtsestraat/"
+   }
+  },
+  {
+   "id": "node/11945638125",
+   "lat": 52.3617,
+   "lon": 4.891814,
+   "kind": "shop/clothes",
+   "name": "afura",
+   "tags": {
+    "name": "afura",
+    "shop": "clothes",
+    "addr:street": "Vijzelgracht",
+    "addr:housenumber": "13",
+    "addr:postcode": "1017HM",
+    "opening_hours": "Mo,Su 13:00-18:00, Tu-Fr 11:00-19:00, Sa 11:00-18:00, Su 13:00-18:00",
+    "phone": "+31 20 331 3091; +31 20 771 5405",
+    "website": "https://afurastore.com/"
+   }
+  },
+  {
+   "id": "node/8736415286",
+   "lat": 52.368575,
+   "lon": 4.869029,
+   "kind": "office/accountant",
+   "name": "Agaath Administraties",
+   "tags": {
+    "name": "Agaath Administraties",
+    "office": "accountant",
+    "addr:street": "Kwakersstraat",
+    "addr:housenumber": "4",
+    "addr:postcode": "1053WC",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4212657874",
+   "lat": 52.36847,
+   "lon": 4.892052,
+   "kind": "shop/clothes",
+   "name": "Agnis B.",
+   "tags": {
+    "name": "Agnis B.",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2725914110",
+   "lat": 52.367484,
+   "lon": 4.888893,
+   "kind": "tourism/hotel",
+   "name": "Agora Hotel",
+   "tags": {
+    "name": "Agora Hotel",
+    "tourism": "hotel",
+    "addr:street": "Singel",
+    "addr:housenumber": "462",
+    "addr:postcode": "1017AW",
+    "addr:city": "Amsterdam",
+    "website": "http://www.hotelagora.nl/"
+   }
+  },
+  {
+   "id": "node/2725878853",
+   "lat": 52.366108,
+   "lon": 4.89945,
+   "kind": "amenity/nightclub",
+   "name": "Air",
+   "tags": {
+    "name": "Air",
+    "amenity": "nightclub",
+    "addr:street": "Amstelstraat",
+    "addr:housenumber": "24",
+    "addr:postcode": "1017DA",
+    "addr:city": "Amsterdam",
+    "website": "https://www.air.nl/"
+   }
+  },
+  {
+   "id": "node/7178942860",
+   "lat": 52.360163,
+   "lon": 4.892014,
+   "kind": "tourism/gallery",
+   "name": "AKINCI",
+   "tags": {
+    "name": "AKINCI",
+    "tourism": "gallery",
+    "addr:street": "Lijnbaansgracht",
+    "addr:housenumber": "317",
+    "addr:postcode": "1017WZ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Sa 13:00-18:00",
+    "phone": "+31 20 638 0480",
+    "website": "https://akinci.nl"
+   }
+  },
+  {
+   "id": "node/1089777272",
+   "lat": 52.372219,
+   "lon": 4.875215,
+   "kind": "amenity/restaurant",
+   "name": "Akitsu",
+   "tags": {
+    "name": "Akitsu",
+    "amenity": "restaurant",
+    "addr:street": "Rozengracht",
+    "addr:housenumber": "228-230",
+    "addr:postcode": "1016SZ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "We-Su 18:00-11:30",
+    "phone": "+31 20 625 3254",
+    "website": "https://www.akitsu-amsterdam.com/"
+   }
+  },
+  {
+   "id": "node/2721521139",
+   "lat": 52.374391,
+   "lon": 4.89097,
+   "kind": "office/foundation",
+   "name": "Akvo Foundation",
+   "tags": {
+    "name": "Akvo Foundation",
+    "office": "foundation",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "162",
+    "addr:postcode": "1012SJ",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 820 0175",
+    "website": "https://akvo.org"
+   }
+  },
+  {
+   "id": "node/5281660321",
+   "lat": 52.364671,
+   "lon": 4.878377,
+   "kind": "amenity/car_rental",
+   "name": "Alamo",
+   "tags": {
+    "name": "Alamo",
+    "amenity": "car_rental",
+    "addr:street": "Nassaukade",
+    "addr:housenumber": "380",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/7178942859",
+   "lat": 52.360156,
+   "lon": 4.892103,
+   "kind": "tourism/gallery",
+   "name": "Albada Jelgersma Gallery",
+   "tags": {
+    "name": "Albada Jelgersma Gallery",
+    "tourism": "gallery",
+    "addr:street": "Lijnbaansgracht",
+    "addr:housenumber": "318",
+    "addr:postcode": "1017WZ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "We-Sa 11:00-18:00",
+    "phone": "+31 20 261 9366",
+    "website": "https://www.albada-jelgersma.com"
+   }
+  },
+  {
+   "id": "way/583973805",
+   "lat": 52.356099,
+   "lon": 4.886705,
+   "kind": "amenity/parking",
+   "name": "Albert Cuypgarage",
+   "tags": {
+    "name": "Albert Cuypgarage",
+    "amenity": "parking",
+    "addr:street": "Ruysdaelkade",
+    "addr:housenumber": "100",
+    "addr:postcode": "1072AT",
+    "addr:city": "Amsterdam",
+    "opening_hours": "24/7",
+    "phone": "+31 20 6241111",
+    "website": "https://www.amsterdam.nl/parkeren/gemeentelijke-parkeergarages/overzicht/albert-cuyp/"
+   }
+  },
+  {
+   "id": "node/5799939636",
+   "lat": 52.356684,
+   "lon": 4.886832,
+   "kind": "amenity/parking_entrance",
+   "name": "Albert Cuypgarage (Uitgang)",
+   "tags": {
+    "name": "Albert Cuypgarage (Uitgang)",
+    "amenity": "parking_entrance",
+    "addr:street": "Ruysdaelkade",
+    "addr:housenumber": "100",
+    "addr:postcode": "1072AT",
+    "addr:city": "Amsterdam",
+    "website": "https://www.amsterdam.nl/parkeren/gemeentelijke-parkeergarages/overzicht/albert-cuyp/"
+   }
+  },
+  {
+   "id": "node/11160879680",
+   "lat": 52.367112,
+   "lon": 4.888902,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa,Su 09:00-22:00",
+    "phone": "+31 88 659 2209",
+    "website": "https://www.ah.nl/winkel/2209"
+   }
+  },
+  {
+   "id": "node/2730036379",
+   "lat": 52.363384,
+   "lon": 4.882068,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Leidseplein",
+    "addr:housenumber": "31",
+    "addr:postcode": "1017PS",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00",
+    "phone": "+31 88 659 2217",
+    "website": "https://www.ah.nl/winkel/2217"
+   }
+  },
+  {
+   "id": "node/34044700",
+   "lat": 52.357214,
+   "lon": 4.879776,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Van Baerlestraat",
+    "addr:housenumber": "33A",
+    "addr:postcode": "1071AP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+31 20 662 0416",
+    "website": "https://www.ah.nl/winkel/1391"
+   }
+  },
+  {
+   "id": "node/34044750",
+   "lat": 52.373881,
+   "lon": 4.883927,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Westermarkt",
+    "addr:housenumber": "21",
+    "addr:postcode": "1016DJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+31 20 421 4000",
+    "website": "https://www.ah.nl/winkel/1458"
+   }
+  },
+  {
+   "id": "node/34044769",
+   "lat": 52.362843,
+   "lon": 4.892207,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "113",
+    "addr:postcode": "1017HJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+31 20 625 9405",
+    "website": "https://www.ah.nl/winkel/1112"
+   }
+  },
+  {
+   "id": "node/34044772",
+   "lat": 52.369856,
+   "lon": 4.88187,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Elandsgracht",
+    "addr:housenumber": "13A",
+    "addr:postcode": "1016TM",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 07:30-22:00",
+    "phone": "+31 20 623 6574",
+    "website": "https://www.ah.nl/winkel/8684"
+   }
+  },
+  {
+   "id": "node/34044774",
+   "lat": 52.362763,
+   "lon": 4.87464,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Overtoom",
+    "addr:housenumber": "116-H",
+    "addr:postcode": "1054HM",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+31 20 612 0333",
+    "website": "https://www.ah.nl/winkel/1460"
+   }
+  },
+  {
+   "id": "node/3721693221",
+   "lat": 52.370859,
+   "lon": 4.870686,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Bilderdijkstraat",
+    "addr:housenumber": "37",
+    "addr:postcode": "1053KK",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su,PH 09:00-22:00",
+    "phone": "+31 20 683 3040",
+    "website": "https://www.ah.nl/winkel/1117"
+   }
+  },
+  {
+   "id": "node/3836926033",
+   "lat": 52.359713,
+   "lon": 4.891796,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Weteringschans",
+    "addr:housenumber": "165D",
+    "addr:postcode": "1017XD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 10:00-20:00",
+    "phone": "+31 20 427 1305",
+    "website": "https://www.ah.nl/winkel/1676"
+   }
+  },
+  {
+   "id": "node/4396190563",
+   "lat": 52.375525,
+   "lon": 4.873602,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Frederik Hendrikstraat",
+    "addr:housenumber": "81",
+    "addr:postcode": "1052HM",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+31 20 582 9860",
+    "website": "https://www.ah.nl/winkel/8636"
+   }
+  },
+  {
+   "id": "node/4453950325",
+   "lat": 52.372842,
+   "lon": 4.890246,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "226",
+    "addr:postcode": "1012RR",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa,Su,PH 08:00-22:00",
+    "phone": "+31 20 421 8344",
+    "website": "https://www.ah.nl/winkel/1001"
+   }
+  },
+  {
+   "id": "node/494157341",
+   "lat": 52.366607,
+   "lon": 4.870368,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Kinkerstraat",
+    "addr:housenumber": "89",
+    "addr:postcode": "1053DJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 10:00-20:00",
+    "phone": "+31 20 618 0088",
+    "website": "https://www.ah.nl/winkel/1497"
+   }
+  },
+  {
+   "id": "node/963498491",
+   "lat": 52.365416,
+   "lon": 4.897888,
+   "kind": "shop/supermarket",
+   "name": "Albert Heijn",
+   "tags": {
+    "name": "Albert Heijn",
+    "shop": "supermarket",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "17",
+    "addr:postcode": "1017VH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+31 88 659 2213",
+    "website": "https://www.ah.nl/winkel/2213"
+   }
+  },
+  {
+   "id": "node/10130394217",
+   "lat": 52.364568,
+   "lon": 4.883305,
+   "kind": "shop/convenience",
+   "name": "Albert Heijn to go",
+   "tags": {
+    "name": "Albert Heijn to go",
+    "shop": "convenience",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "website": "https://www.ah.nl/winkel/5618"
+   }
+  },
+  {
+   "id": "node/251528272",
+   "lat": 52.366612,
+   "lon": 4.89434,
+   "kind": "shop/convenience",
+   "name": "Albert Heijn to go",
+   "tags": {
+    "name": "Albert Heijn to go",
+    "shop": "convenience",
+    "addr:street": "Reguliersbreestraat",
+    "addr:housenumber": "22A",
+    "addr:postcode": "1017CN",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+31 20 330 7799",
+    "website": "https://www.ah.nl/winkel/5602"
+   }
+  },
+  {
+   "id": "node/428078550",
+   "lat": 52.373905,
+   "lon": 4.89382,
+   "kind": "shop/convenience",
+   "name": "Albert Heijn to go",
+   "tags": {
+    "name": "Albert Heijn to go",
+    "shop": "convenience",
+    "addr:street": "Damrak",
+    "addr:housenumber": "89",
+    "addr:postcode": "1012LP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 08:00-22:00; Su 09:00-22:00",
+    "phone": "+31 20 423 5888",
+    "website": "https://www.ah.nl/winkel/5606"
+   }
+  },
+  {
+   "id": "node/792621134",
+   "lat": 52.374866,
+   "lon": 4.893961,
+   "kind": "shop/convenience",
+   "name": "Albert Heijn to go",
+   "tags": {
+    "name": "Albert Heijn to go",
+    "shop": "convenience",
+    "addr:street": "Nieuwendijk",
+    "addr:housenumber": "182",
+    "addr:postcode": "1012MV",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We 08:30-19:00; Th 08:30-21:00; Fr,Sa 08:30-19:00; Su 10:00-19:00",
+    "phone": "+31 20 623 6092",
+    "website": "https://www.ah.nl/winkel/5614"
+   }
+  },
+  {
+   "id": "node/11411948412",
+   "lat": 52.36652,
+   "lon": 4.872948,
+   "kind": "shop/bicycle",
+   "name": "Alex Bikes",
+   "tags": {
+    "name": "Alex Bikes",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/2721945852",
+   "lat": 52.373811,
+   "lon": 4.884534,
+   "kind": "shop/gift",
+   "name": "Alex Souvenirs",
+   "tags": {
+    "name": "Alex Souvenirs",
+    "shop": "gift",
+    "addr:street": "Westermarkt",
+    "addr:housenumber": "3D",
+    "addr:postcode": "1016DH",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11220412732",
+   "lat": 52.375132,
+   "lon": 4.877161,
+   "kind": "shop/travel_agency",
+   "name": "Alferdoos Reizen",
+   "tags": {
+    "name": "Alferdoos Reizen",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/4487248060",
+   "lat": 52.364709,
+   "lon": 4.898094,
+   "kind": "amenity/restaurant",
+   "name": "Alfonso",
+   "tags": {
+    "name": "Alfonso",
+    "amenity": "restaurant",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "29",
+    "addr:postcode": "1017VH",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/10984743870",
+   "lat": 52.37265,
+   "lon": 4.877082,
+   "kind": "amenity/fast_food",
+   "name": "Ali Baba",
+   "tags": {
+    "name": "Ali Baba",
+    "amenity": "fast_food",
+    "opening_hours": "Su-Th 11:00-03:00, Fr,Sa 11:00-24:00"
+   }
+  },
+  {
+   "id": "node/2737808490",
+   "lat": 52.364879,
+   "lon": 4.897761,
+   "kind": "amenity/restaurant",
+   "name": "Ali Ocakbaşı",
+   "tags": {
+    "name": "Ali Ocakbaşı",
+    "amenity": "restaurant",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "558",
+    "addr:postcode": "1017CG",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Fr 16:00-23:00; Sa,Su 14:00-23:00",
+    "website": "https://www.aliocakbasi.nl/page/amsterdam/"
+   }
+  },
+  {
+   "id": "node/2721722595",
+   "lat": 52.374164,
+   "lon": 4.893576,
+   "kind": "shop/smartshop",
+   "name": "Alien Visitors",
+   "tags": {
+    "name": "Alien Visitors",
+    "shop": "smartshop",
+    "addr:street": "Zoutsteeg",
+    "addr:housenumber": "13",
+    "addr:postcode": "1012LX",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724039099",
+   "lat": 52.367473,
+   "lon": 4.890376,
+   "kind": "shop/clothes",
+   "name": "All Saints",
+   "tags": {
+    "name": "All Saints",
+    "shop": "clothes",
+    "addr:street": "Heiligeweg",
+    "addr:housenumber": "49",
+    "addr:postcode": "1012XP",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2721938762",
+   "lat": 52.370439,
+   "lon": 4.884146,
+   "kind": "shop/jewelry",
+   "name": "All the Luck in the World Store",
+   "tags": {
+    "name": "All the Luck in the World Store",
+    "shop": "jewelry",
+    "addr:street": "Berenstraat",
+    "addr:housenumber": "2-H",
+    "addr:postcode": "1016GH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 11:00-18:00"
+   }
+  },
+  {
+   "id": "node/34050791",
+   "lat": 52.368805,
+   "lon": 4.893055,
+   "kind": "tourism/museum",
+   "name": "Allard Pierson Museum",
+   "tags": {
+    "name": "Allard Pierson Museum",
+    "tourism": "museum",
+    "addr:street": "Oude Turfmarkt",
+    "addr:housenumber": "127",
+    "addr:postcode": "1012GC",
+    "addr:city": "Amsterdam",
+    "website": "https://allardpierson.nl/"
+   }
+  },
+  {
+   "id": "node/12160371745",
+   "lat": 52.366487,
+   "lon": 4.86995,
+   "kind": "shop/convenience",
+   "name": "Alles",
+   "tags": {
+    "name": "Alles",
+    "shop": "convenience",
+    "addr:street": "Kinkerstraat",
+    "addr:housenumber": "97",
+    "website": "https://1234alles.nl"
+   }
+  },
+  {
+   "id": "node/6893999585",
+   "lat": 52.376022,
+   "lon": 4.883742,
+   "kind": "shop/clothes",
+   "name": "Almost Summer store",
+   "tags": {
+    "name": "Almost Summer store",
+    "shop": "clothes",
+    "addr:street": "Nieuwe Leliestraat",
+    "addr:housenumber": "6",
+    "addr:postcode": "1015SP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:30-18:30",
+    "phone": "+31 20 422 8721",
+    "website": "http://www.universeonatshirt.com"
+   }
+  },
+  {
+   "id": "node/2722022989",
+   "lat": 52.368827,
+   "lon": 4.883313,
+   "kind": "shop/clothes",
+   "name": "Alohas",
+   "tags": {
+    "name": "Alohas",
+    "shop": "clothes",
+    "addr:street": "Runstraat",
+    "addr:housenumber": "21",
+    "addr:postcode": "1016GJ",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2721830906",
+   "lat": 52.371139,
+   "lon": 4.881774,
+   "kind": "amenity/school",
+   "name": "Altra College Centrum",
+   "tags": {
+    "name": "Altra College Centrum",
+    "amenity": "school",
+    "addr:street": "Konijnenstraat",
+    "addr:housenumber": "7",
+    "addr:postcode": "1016SL",
+    "addr:city": "Amsterdam",
+    "website": "https://www.altrahorizononderwijs.nl/altra-scholen/altra-college-centrum"
+   }
+  },
+  {
+   "id": "node/2724038603",
+   "lat": 52.368716,
+   "lon": 4.891052,
+   "kind": "shop/shoes",
+   "name": "Alysa",
+   "tags": {
+    "name": "Alysa",
+    "shop": "shoes",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "154",
+    "addr:postcode": "1012XE",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2809964354",
+   "lat": 52.36494,
+   "lon": 4.873333,
+   "kind": "tourism/hotel",
+   "name": "Amadi Park Hotel",
+   "tags": {
+    "name": "Amadi Park Hotel",
+    "tourism": "hotel",
+    "addr:street": "Eerste Constantijn Huygensstraat",
+    "addr:housenumber": "26G",
+    "addr:postcode": "1054BR",
+    "addr:city": "Amsterdam",
+    "website": "https://park.amadihotels.com"
+   }
+  },
+  {
+   "id": "node/4454080678",
+   "lat": 52.37336,
+   "lon": 4.889306,
+   "kind": "amenity/restaurant",
+   "name": "Amando Italia",
+   "tags": {
+    "name": "Amando Italia",
+    "amenity": "restaurant",
+    "addr:street": "Raadhuisstraat",
+    "addr:housenumber": "6",
+    "addr:postcode": "1012TJ",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/3087926616",
+   "lat": 52.366616,
+   "lon": 4.892035,
+   "kind": "amenity/restaurant",
+   "name": "Amarylles",
+   "tags": {
+    "name": "Amarylles",
+    "amenity": "restaurant",
+    "addr:street": "Singel",
+    "addr:housenumber": "540",
+    "addr:postcode": "1017 AZ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "website": "https://lunchroomamarylles.nl/nl/"
+   }
+  },
+  {
+   "id": "node/2722192144",
+   "lat": 52.369374,
+   "lon": 4.887183,
+   "kind": "tourism/hotel",
+   "name": "Ambassade Hotel",
+   "tags": {
+    "name": "Ambassade Hotel",
+    "tourism": "hotel",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "341",
+    "addr:postcode": "1016AZ",
+    "addr:city": "Amsterdam",
+    "website": "https://www.ambassade-hotel.nl/nl/home"
+   }
+  },
+  {
+   "id": "node/3459713911",
+   "lat": 52.36737,
+   "lon": 4.892528,
+   "kind": "shop/clothes",
+   "name": "America Today",
+   "tags": {
+    "name": "America Today",
+    "shop": "clothes",
+    "website": "https://www.america-today.com/"
+   }
+  },
+  {
+   "id": "node/1772991829",
+   "lat": 52.368966,
+   "lon": 4.88953,
+   "kind": "shop/books",
+   "name": "American Book Center",
+   "tags": {
+    "name": "American Book Center",
+    "shop": "books",
+    "addr:street": "Spui",
+    "addr:housenumber": "12",
+    "addr:postcode": "1012XA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We 11:00-18:00; Th-Sa 10:00-19:00; Su 11:00-18:30",
+    "phone": "+31 20 625 5537",
+    "website": "https://www.abc.nl/"
+   }
+  },
+  {
+   "id": "node/2724000643",
+   "lat": 52.372459,
+   "lon": 4.892126,
+   "kind": "shop/clothes",
+   "name": "American Eagle",
+   "tags": {
+    "name": "American Eagle",
+    "shop": "clothes",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "3",
+    "addr:postcode": "1012NX",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/12006318922",
+   "lat": 52.365661,
+   "lon": 4.865778,
+   "kind": "shop/beauty",
+   "name": "American Nails",
+   "tags": {
+    "name": "American Nails",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/1348470879",
+   "lat": 52.372388,
+   "lon": 4.885826,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Hartenstraat",
+    "addr:housenumber": "20",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/1348523641",
+   "lat": 52.372264,
+   "lon": 4.885528,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Hartenstraat",
+    "addr:housenumber": "33",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2721823451",
+   "lat": 52.373669,
+   "lon": 4.88267,
+   "kind": "amenity/restaurant",
+   "name": "Amigo",
+   "tags": {
+    "name": "Amigo",
+    "amenity": "restaurant",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "188-H",
+    "addr:postcode": "1016HC",
+    "addr:city": "Amsterdam",
+    "website": "https://www.amigogrill.nl"
+   }
+  },
+  {
+   "id": "node/2721826417",
+   "lat": 52.373686,
+   "lon": 4.88245,
+   "kind": "amenity/restaurant",
+   "name": "Amigo",
+   "tags": {
+    "name": "Amigo",
+    "amenity": "restaurant",
+    "addr:street": "Rozengracht",
+    "addr:housenumber": "5",
+    "addr:postcode": "1016LP",
+    "addr:city": "Amsterdam",
+    "website": "https://www.amigogrill.nl"
+   }
+  },
+  {
+   "id": "node/4216488792",
+   "lat": 52.375555,
+   "lon": 4.889043,
+   "kind": "amenity/cafe",
+   "name": "Amnesia",
+   "tags": {
+    "name": "Amnesia",
+    "amenity": "cafe",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "133",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/12590263410",
+   "lat": 52.365539,
+   "lon": 4.885375,
+   "kind": "shop/gift",
+   "name": "Amor Amor",
+   "tags": {
+    "name": "Amor Amor",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/5532013910",
+   "lat": 52.372428,
+   "lon": 4.898096,
+   "kind": "amenity/stripclub",
+   "name": "Amor Rosso",
+   "tags": {
+    "name": "Amor Rosso",
+    "amenity": "stripclub",
+    "opening_hours": "Mo-Su 20:00-02:00",
+    "phone": "+31 20 627 8954",
+    "website": "https://amorrosso.nl/"
+   }
+  },
+  {
+   "id": "node/12085946416",
+   "lat": 52.366971,
+   "lon": 4.897157,
+   "kind": "shop/music",
+   "name": "Amstel Antiques RECORDS",
+   "tags": {
+    "name": "Amstel Antiques RECORDS",
+    "shop": "music",
+    "addr:street": "Amstel",
+    "addr:housenumber": "110",
+    "addr:postcode": "1017AD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Th-Tu 12:00-17:30",
+    "phone": "+31 6 2246 8685",
+    "website": "http://amstelantiquerecords.com"
+   }
+  },
+  {
+   "id": "node/2410006769",
+   "lat": 52.367768,
+   "lon": 4.897608,
+   "kind": "tourism/hotel",
+   "name": "Amstel Canal Guest House",
+   "tags": {
+    "name": "Amstel Canal Guest House",
+    "tourism": "hotel",
+    "addr:street": "Staalkade",
+    "addr:housenumber": "2",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2737863771",
+   "lat": 52.361413,
+   "lon": 4.896389,
+   "kind": "office/estate_agent",
+   "name": "Amstelland",
+   "tags": {
+    "name": "Amstelland",
+    "office": "estate_agent",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "750-H",
+    "addr:postcode": "1017LD",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11989732921",
+   "lat": 52.369275,
+   "lon": 4.880117,
+   "kind": "office/company",
+   "name": "Amstenrade Advies",
+   "tags": {
+    "name": "Amstenrade Advies",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4866537193",
+   "lat": 52.372256,
+   "lon": 4.894975,
+   "kind": "amenity/restaurant",
+   "name": "Amsterdam",
+   "tags": {
+    "name": "Amsterdam",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2737946291",
+   "lat": 52.359988,
+   "lon": 4.889478,
+   "kind": "office/estate_agent",
+   "name": "amsterdam @ home makelaars",
+   "tags": {
+    "name": "amsterdam @ home makelaars",
+    "office": "estate_agent",
+    "addr:street": "Weteringschans",
+    "addr:housenumber": "143-H",
+    "addr:postcode": "1017SE",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11395804992",
+   "lat": 52.368101,
+   "lon": 4.871275,
+   "kind": "shop/bicycle",
+   "name": "Amsterdam Bike Store",
+   "tags": {
+    "name": "Amsterdam Bike Store",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/3899051223",
+   "lat": 52.358209,
+   "lon": 4.891431,
+   "kind": "tourism/attraction",
+   "name": "Amsterdam canal cruises",
+   "tags": {
+    "name": "Amsterdam canal cruises",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/2722211202",
+   "lat": 52.370769,
+   "lon": 4.889913,
+   "kind": "amenity/social_facility",
+   "name": "Amsterdam Center for Sex Workers",
+   "tags": {
+    "name": "Amsterdam Center for Sex Workers",
+    "amenity": "social_facility",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "292",
+    "addr:postcode": "1012RT",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Th 13:00-21:30; Fr 09:00-17:00",
+    "phone": "+31 20 531 86 00",
+    "website": "https://amsterdamcenterforsexworkers.nl"
+   }
+  },
+  {
+   "id": "node/5758190723",
+   "lat": 52.368735,
+   "lon": 4.887097,
+   "kind": "amenity/cafe",
+   "name": "Amsterdam cheese company",
+   "tags": {
+    "name": "Amsterdam cheese company",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2724000427",
+   "lat": 52.36947,
+   "lon": 4.891014,
+   "kind": "shop/cheese",
+   "name": "Amsterdam Cheese Company",
+   "tags": {
+    "name": "Amsterdam Cheese Company",
+    "shop": "cheese",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "132",
+    "addr:postcode": "1012XD",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2729938133",
+   "lat": 52.366707,
+   "lon": 4.887815,
+   "kind": "shop/cheese",
+   "name": "Amsterdam Cheese Company",
+   "tags": {
+    "name": "Amsterdam Cheese Company",
+    "shop": "cheese",
+    "addr:street": "Leidsestraat",
+    "addr:housenumber": "2",
+    "addr:postcode": "1017PA",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/3458361064",
+   "lat": 52.374929,
+   "lon": 4.894037,
+   "kind": "shop/cheese",
+   "name": "Amsterdam Cheese Company",
+   "tags": {
+    "name": "Amsterdam Cheese Company",
+    "shop": "cheese"
+   }
+  },
+  {
+   "id": "node/2720969322",
+   "lat": 52.376385,
+   "lon": 4.884233,
+   "kind": "tourism/museum",
+   "name": "Amsterdam Cheese Museum",
+   "tags": {
+    "name": "Amsterdam Cheese Museum",
+    "tourism": "museum",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "112",
+    "addr:postcode": "1015EA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 09:00-21:00",
+    "phone": "+31 20 331 6605",
+    "website": "https://www.cheesemuseumamsterdam.com/"
+   }
+  },
+  {
+   "id": "node/5658543885",
+   "lat": 52.37638,
+   "lon": 4.884227,
+   "kind": "shop/cheese",
+   "name": "Amsterdam Cheese Museum",
+   "tags": {
+    "name": "Amsterdam Cheese Museum",
+    "shop": "cheese",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "112",
+    "addr:postcode": "1015EA",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 331 6605",
+    "website": "https://www.cheesemuseumamsterdam.com/"
+   }
+  },
+  {
+   "id": "node/2817455646",
+   "lat": 52.358193,
+   "lon": 4.889555,
+   "kind": "amenity/clinic",
+   "name": "Amsterdam Cosmetic Clinic",
+   "tags": {
+    "name": "Amsterdam Cosmetic Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Stadhouderskade",
+    "addr:housenumber": "66-H",
+    "addr:postcode": "1072AD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "\"By appointment\"",
+    "phone": "+31 20 2146250",
+    "website": "https://www.amsterdamcosmeticclinic.com"
+   }
+  },
+  {
+   "id": "node/11223389456",
+   "lat": 52.36554,
+   "lon": 4.886628,
+   "kind": "office/coworking",
+   "name": "Amsterdam Desk Company",
+   "tags": {
+    "name": "Amsterdam Desk Company",
+    "office": "coworking",
+    "addr:street": "Keizersgracht",
+    "addr:housenumber": "520",
+    "addr:postcode": "1017EK",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 09:00-17:30",
+    "phone": "+31 20 244 5264",
+    "website": "https://www.amsterdamdeskcompany.nl"
+   }
+  },
+  {
+   "id": "node/2724249593",
+   "lat": 52.371682,
+   "lon": 4.896175,
+   "kind": "shop/gift",
+   "name": "Amsterdam Duck Store",
+   "tags": {
+    "name": "Amsterdam Duck Store",
+    "shop": "gift",
+    "addr:street": "Oude Doelenstraat",
+    "addr:housenumber": "2",
+    "addr:postcode": "1012ED",
+    "addr:city": "Amsterdam",
+    "website": "https://www.amsterdamduckstore.com"
+   }
+  },
+  {
+   "id": "node/9124249117",
+   "lat": 52.374769,
+   "lon": 4.888453,
+   "kind": "shop/toys",
+   "name": "Amsterdam Duck Store",
+   "tags": {
+    "name": "Amsterdam Duck Store",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/6299159385",
+   "lat": 52.370139,
+   "lon": 4.89641,
+   "kind": "amenity/charging_station",
+   "name": "Amsterdam elektrisch",
+   "tags": {
+    "name": "Amsterdam elektrisch",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/4866454999",
+   "lat": 52.373962,
+   "lon": 4.895992,
+   "kind": "tourism/museum",
+   "name": "Amsterdam Exchange Experience",
+   "tags": {
+    "name": "Amsterdam Exchange Experience",
+    "tourism": "museum",
+    "addr:street": "Beursplein",
+    "addr:housenumber": "5",
+    "addr:postcode": "1012JW",
+    "opening_hours": "Mo-Su off \"reconstruction work\"",
+    "phone": "+31 20 721 4333",
+    "website": "https://www.euronext.com/nl/markets/amsterdam/amsterdam-exchange-experience"
+   }
+  },
+  {
+   "id": "node/2725914050",
+   "lat": 52.367399,
+   "lon": 4.887734,
+   "kind": "amenity/college",
+   "name": "Amsterdam Film School",
+   "tags": {
+    "name": "Amsterdam Film School",
+    "amenity": "college",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "425",
+    "addr:postcode": "1017BR",
+    "addr:city": "Amsterdam",
+    "website": "http://www.amsterdamfilmschool.com/"
+   }
+  },
+  {
+   "id": "node/2423888952",
+   "lat": 52.363559,
+   "lon": 4.875017,
+   "kind": "shop/florist",
+   "name": "Amsterdam Flora",
+   "tags": {
+    "name": "Amsterdam Flora",
+    "shop": "florist",
+    "addr:street": "Eerste Constantijn Huygensstraat",
+    "addr:housenumber": "57",
+    "addr:postcode": "1054BS",
+    "addr:city": "Amsterdam",
+    "website": "https://amsterdamflora.nl/"
+   }
+  },
+  {
+   "id": "node/4866706196",
+   "lat": 52.372199,
+   "lon": 4.896671,
+   "kind": "office/tourist",
+   "name": "Amsterdam Holiday Service",
+   "tags": {
+    "name": "Amsterdam Holiday Service",
+    "office": "tourist"
+   }
+  },
+  {
+   "id": "node/4807351130",
+   "lat": 52.365077,
+   "lon": 4.884086,
+   "kind": "tourism/attraction",
+   "name": "Amsterdam Hop on Hop Off",
+   "tags": {
+    "name": "Amsterdam Hop on Hop Off",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/2138577002",
+   "lat": 52.363918,
+   "lon": 4.883949,
+   "kind": "tourism/hostel",
+   "name": "Amsterdam Hostel Leidseplein",
+   "tags": {
+    "name": "Amsterdam Hostel Leidseplein",
+    "tourism": "hostel",
+    "website": "https://www.amsterdamhostelleidseplein.com/"
+   }
+  },
+  {
+   "id": "node/1310974734",
+   "lat": 52.367796,
+   "lon": 4.896468,
+   "kind": "tourism/hotel",
+   "name": "Amsterdam House Hotel",
+   "tags": {
+    "name": "Amsterdam House Hotel",
+    "tourism": "hotel",
+    "addr:street": "'s-Gravelandse Veer",
+    "addr:housenumber": "4",
+    "addr:postcode": "1011KM",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 624 6607",
+    "website": "https://www.amsterdamhouse.com/"
+   }
+  },
+  {
+   "id": "node/3901578059",
+   "lat": 52.36803,
+   "lon": 4.892513,
+   "kind": "shop/gift",
+   "name": "Amsterdam Industry",
+   "tags": {
+    "name": "Amsterdam Industry",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/2730033614",
+   "lat": 52.365203,
+   "lon": 4.88074,
+   "kind": "tourism/hotel",
+   "name": "Amsterdam Inn",
+   "tags": {
+    "name": "Amsterdam Inn",
+    "tourism": "hotel",
+    "addr:street": "Leidsegracht",
+    "addr:housenumber": "111",
+    "addr:postcode": "1017ND",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 623 2221",
+    "website": "https://hotelamsterdaminn.com"
+   }
+  },
+  {
+   "id": "node/34050790",
+   "lat": 52.370431,
+   "lon": 4.890429,
+   "kind": "tourism/museum",
+   "name": "Amsterdam Museum",
+   "tags": {
+    "name": "Amsterdam Museum",
+    "tourism": "museum",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "92",
+    "addr:postcode": "1012PH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "website": "https://www.amsterdammuseum.nl/"
+   }
+  },
+  {
+   "id": "node/2721823568",
+   "lat": 52.369936,
+   "lon": 4.88214,
+   "kind": "shop/beauty",
+   "name": "Amsterdam Nail Art Studio",
+   "tags": {
+    "name": "Amsterdam Nail Art Studio",
+    "shop": "beauty",
+    "addr:street": "Elandsgracht",
+    "addr:housenumber": "1A",
+    "addr:postcode": "1016TM",
+    "addr:city": "Amsterdam",
+    "opening_hours": "10:00-19:30",
+    "website": "https://amsterdamnail.nl/"
+   }
+  },
+  {
+   "id": "node/5752552768",
+   "lat": 52.367299,
+   "lon": 4.890568,
+   "kind": "shop/beauty",
+   "name": "Amsterdam Nail Art Studio",
+   "tags": {
+    "name": "Amsterdam Nail Art Studio",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/5232582063",
+   "lat": 52.373594,
+   "lon": 4.892324,
+   "kind": "shop/ticket",
+   "name": "Amsterdam nightlife ticket",
+   "tags": {
+    "name": "Amsterdam nightlife ticket",
+    "shop": "ticket",
+    "addr:street": "Dam",
+    "addr:housenumber": "8",
+    "addr:postcode": "1012NP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+31 6 46590417",
+    "website": "https://amsterdamnightlifeticket.com/"
+   }
+  },
+  {
+   "id": "node/5232582963",
+   "lat": 52.372958,
+   "lon": 4.887496,
+   "kind": "shop/ticket",
+   "name": "Amsterdam nightlife ticket",
+   "tags": {
+    "name": "Amsterdam nightlife ticket",
+    "shop": "ticket",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "221",
+    "addr:postcode": "1016BG",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+31 6 46590417",
+    "website": "https://amsterdamnightlifeticket.com/"
+   }
+  },
+  {
+   "id": "node/5232625588",
+   "lat": 52.361829,
+   "lon": 4.882675,
+   "kind": "shop/ticket",
+   "name": "Amsterdam nightlife ticket",
+   "tags": {
+    "name": "Amsterdam nightlife ticket",
+    "shop": "ticket",
+    "addr:street": "Stadhouderskade",
+    "addr:housenumber": "30",
+    "addr:postcode": "1071ZD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+31 6 46590417",
+    "website": "https://amsterdamnightlifeticket.com/"
+   }
+  },
+  {
+   "id": "node/4534782937",
+   "lat": 52.374714,
+   "lon": 4.894597,
+   "kind": "tourism/artwork",
+   "name": "Amsterdam Oersoep",
+   "tags": {
+    "name": "Amsterdam Oersoep",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4337115891",
+   "lat": 52.364144,
+   "lon": 4.885314,
+   "kind": "shop/tobacco",
+   "name": "Amsterdam Pipe Shop",
+   "tags": {
+    "name": "Amsterdam Pipe Shop",
+    "shop": "tobacco"
+   }
+  },
+  {
+   "id": "node/717804018",
+   "lat": 52.374338,
+   "lon": 4.89255,
+   "kind": "shop/cannabis",
+   "name": "Amsterdam Seed Center",
+   "tags": {
+    "name": "Amsterdam Seed Center",
+    "shop": "cannabis",
+    "addr:street": "Gravenstraat",
+    "addr:housenumber": "12",
+    "addr:postcode": "1012NM",
+    "addr:city": "Amsterdam",
+    "website": "https://www.amsterdamseedcenter.com"
+   }
+  },
+  {
+   "id": "node/12138027449",
+   "lat": 52.369892,
+   "lon": 4.870717,
+   "kind": "shop/beauty",
+   "name": "Amsterdam Skin Clinic",
+   "tags": {
+    "name": "Amsterdam Skin Clinic",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/2724001121",
+   "lat": 52.372627,
+   "lon": 4.891464,
+   "kind": "shop/gift",
+   "name": "Amsterdam Souvenirs",
+   "tags": {
+    "name": "Amsterdam Souvenirs",
+    "shop": "gift",
+    "addr:street": "Paleisstraat",
+    "addr:housenumber": "5",
+    "addr:postcode": "1012RB",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4212657872",
+   "lat": 52.373856,
+   "lon": 4.893774,
+   "kind": "shop/gift",
+   "name": "Amsterdam Today",
+   "tags": {
+    "name": "Amsterdam Today",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/2720969403",
+   "lat": 52.376317,
+   "lon": 4.884175,
+   "kind": "tourism/museum",
+   "name": "Amsterdam Tulip Museum",
+   "tags": {
+    "name": "Amsterdam Tulip Museum",
+    "tourism": "museum",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "116",
+    "addr:postcode": "1015EA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+31 20 421 0095",
+    "website": "https://amsterdamtulipmuseum.com"
+   }
+  },
+  {
+   "id": "node/2721518885",
+   "lat": 52.374824,
+   "lon": 4.890531,
+   "kind": "amenity/bicycle_rental",
+   "name": "Amsterdam Velo",
+   "tags": {
+    "name": "Amsterdam Velo",
+    "amenity": "bicycle_rental",
+    "addr:street": "Spuistraat",
+    "addr:housenumber": "110",
+    "addr:postcode": "1012VA",
+    "addr:city": "Amsterdam",
+    "phone": "+31 6 38306643"
+   }
+  },
+  {
+   "id": "node/2722192421",
+   "lat": 52.368619,
+   "lon": 4.887478,
+   "kind": "shop/jewelry",
+   "name": "Amsterdam Vintage Watches",
+   "tags": {
+    "name": "Amsterdam Vintage Watches",
+    "shop": "jewelry",
+    "addr:street": "Singel",
+    "addr:housenumber": "416-H",
+    "addr:postcode": "1016AK",
+    "addr:city": "Amsterdam",
+    "phone": "+31 6 27171439",
+    "website": "https://amsterdamvintagewatches.com"
+   }
+  },
+  {
+   "id": "node/2721941935",
+   "lat": 52.372295,
+   "lon": 4.884395,
+   "kind": "shop/watches",
+   "name": "Amsterdam Watch Company",
+   "tags": {
+    "name": "Amsterdam Watch Company",
+    "shop": "watches",
+    "addr:street": "Reestraat",
+    "addr:housenumber": "3-H",
+    "addr:postcode": "1016DM",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2440119832",
+   "lat": 52.369003,
+   "lon": 4.882228,
+   "kind": "tourism/hotel",
+   "name": "Amsterdam Wiechmann Hotel",
+   "tags": {
+    "name": "Amsterdam Wiechmann Hotel",
+    "tourism": "hotel",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "328-332",
+    "addr:postcode": "1016HX",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 626 3321",
+    "website": "https://www.hotelwiechmann.nl"
+   }
+  },
+  {
+   "id": "node/2809966844",
+   "lat": 52.363691,
+   "lon": 4.870444,
+   "kind": "amenity/theatre",
+   "name": "Amsterdams Theaterhuis",
+   "tags": {
+    "name": "Amsterdams Theaterhuis",
+    "amenity": "theatre",
+    "addr:street": "Marius van Bouwdijk Bastiaansestraat",
+    "addr:housenumber": "54",
+    "addr:postcode": "1054SP",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4360169261",
+   "lat": 52.369215,
+   "lon": 4.895105,
+   "kind": "amenity/bar",
+   "name": "Amsterdamse Academische Club (UvA)",
+   "tags": {
+    "name": "Amsterdamse Academische Club (UvA)",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2816412163",
+   "lat": 52.359003,
+   "lon": 4.881075,
+   "kind": "office/association",
+   "name": "Amsterdamse Orde van Advocaten",
+   "tags": {
+    "name": "Amsterdamse Orde van Advocaten",
+    "office": "association",
+    "addr:street": "Paulus Potterstraat",
+    "addr:housenumber": "18",
+    "addr:postcode": "1071DA",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 589 6000",
+    "website": "https://www.advocatenorde-amsterdam.nl"
+   }
+  },
+  {
+   "id": "node/2816414760",
+   "lat": 52.36031,
+   "lon": 4.881323,
+   "kind": "tourism/hotel",
+   "name": "AmsterHome",
+   "tags": {
+    "name": "AmsterHome",
+    "tourism": "hotel",
+    "addr:street": "Pieter Cornelisz. Hooftstraat",
+    "addr:housenumber": "63-2",
+    "addr:postcode": "1071BN",
+    "addr:city": "Amsterdam",
+    "website": "https://amsterhomehotel.com/"
+   }
+  },
+  {
+   "id": "node/10300705562",
+   "lat": 52.359359,
+   "lon": 4.893741,
+   "kind": "amenity/restaurant",
+   "name": "AN",
+   "tags": {
+    "name": "AN",
+    "amenity": "restaurant",
+    "addr:street": "Weteringschans",
+    "addr:housenumber": "76",
+    "addr:postcode": "1017XR",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Sa 18:00-22:00",
+    "phone": "+31 20 624 4672",
+    "website": "http://japansrestaurantan.nl"
+   }
+  },
+  {
+   "id": "node/251150450",
+   "lat": 52.372729,
+   "lon": 4.894385,
+   "kind": "tourism/hotel",
+   "name": "Anantara Grand Hotel Krasnapolsky",
+   "tags": {
+    "name": "Anantara Grand Hotel Krasnapolsky",
+    "tourism": "hotel",
+    "addr:street": "Dam",
+    "addr:housenumber": "9",
+    "addr:postcode": "1012JS",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 554 9111",
+    "website": "https://www.anantara.com/en/grand-hotel-krasnapolsky-amsterdam"
+   }
+  },
+  {
+   "id": "node/2722024200",
+   "lat": 52.367908,
+   "lon": 4.882883,
+   "kind": "tourism/hotel",
+   "name": "Andaz Amsterdam Prinsengracht, by Hyatt",
+   "tags": {
+    "name": "Andaz Amsterdam Prinsengracht, by Hyatt",
+    "tourism": "hotel",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "587",
+    "addr:postcode": "1016HT",
+    "addr:city": "Amsterdam",
+    "opening_hours": "24/7",
+    "phone": "+31 20 5231234",
+    "website": "https://www.hyatt.com/andaz/en-US/amsaz-andaz-amsterdam-prinsengracht"
+   }
+  },
+  {
+   "id": "way/47201463",
+   "lat": 52.363157,
+   "lon": 4.871995,
+   "kind": "leisure/playground",
+   "name": "Andreasveldje",
+   "tags": {
+    "name": "Andreasveldje",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/6488383765",
+   "lat": 52.370259,
+   "lon": 4.885869,
+   "kind": "shop/clothes",
+   "name": "Anecdote",
+   "tags": {
+    "name": "Anecdote",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4943034824",
+   "lat": 52.366315,
+   "lon": 4.868187,
+   "kind": "shop/beauty",
+   "name": "Angels beauty style",
+   "tags": {
+    "name": "Angels beauty style",
+    "shop": "beauty",
+    "opening_hours": "Mo-We,Fr,Sa 09:00-19:00; Th 09:00-19:00; Su 13:00-18:00"
+   }
+  },
+  {
+   "id": "node/12117277873",
+   "lat": 52.375091,
+   "lon": 4.887377,
+   "kind": "shop/gift",
+   "name": "Animal Presents",
+   "tags": {
+    "name": "Animal Presents",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/497194300",
+   "lat": 52.36223,
+   "lon": 4.875919,
+   "kind": "amenity/restaurant",
+   "name": "Anmol",
+   "tags": {
+    "name": "Anmol",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 16:00-23:00"
+   }
+  },
+  {
+   "id": "node/5531990529",
+   "lat": 52.371184,
+   "lon": 4.898528,
+   "kind": "shop/interior_decoration",
+   "name": "Anna+Nina",
+   "tags": {
+    "name": "Anna+Nina",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "id": "node/1843810119",
+   "lat": 52.374343,
+   "lon": 4.883535,
+   "kind": "tourism/artwork",
+   "name": "Anne Frank",
+   "tags": {
+    "name": "Anne Frank",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/601081859",
+   "lat": 52.375155,
+   "lon": 4.884098,
+   "kind": "tourism/museum",
+   "name": "Anne Frank Huis",
+   "tags": {
+    "name": "Anne Frank Huis",
+    "tourism": "museum",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "267",
+    "addr:postcode": "1016GV",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su,PH 09:00-22:00 open \"Online tickets only\"; Jan 01 12:00-22:00; Apr 27 Mo-Sa 09:00-17:00; Apr 26 Sa 09:00-17:00; Ma",
+    "phone": "+31 20 556 7105",
+    "website": "https://www.annefrank.org/"
+   }
+  },
+  {
+   "id": "node/1301324761",
+   "lat": 52.375026,
+   "lon": 4.884106,
+   "kind": "shop/gift",
+   "name": "Anne Frank Huis Museumshop",
+   "tags": {
+    "name": "Anne Frank Huis Museumshop",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/1490565052",
+   "lat": 52.356547,
+   "lon": 4.878251,
+   "kind": "tourism/hostel",
+   "name": "Annemarie",
+   "tags": {
+    "name": "Annemarie",
+    "tourism": "hostel",
+    "addr:street": "Jan Willem Brouwersstraat",
+    "addr:housenumber": "14",
+    "addr:postcode": "1071LJ",
+    "addr:city": "Amsterdam",
+    "contact:phone": "+31 20 470 3007"
+   }
+  },
+  {
+   "id": "node/11941568336",
+   "lat": 52.375073,
+   "lon": 4.881742,
+   "kind": "shop/antiques",
+   "name": "Antiek 58",
+   "tags": {
+    "name": "Antiek 58",
+    "shop": "antiques",
+    "opening_hours": "Sa 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/11377622283",
+   "lat": 52.375738,
+   "lon": 4.881007,
+   "kind": "shop/antiques",
+   "name": "Antiek d'Eglantier",
+   "tags": {
+    "name": "Antiek d'Eglantier",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/4067561113",
+   "lat": 52.368822,
+   "lon": 4.878774,
+   "kind": "shop/antiques",
+   "name": "Antiekcentrum Amsterdam",
+   "tags": {
+    "name": "Antiekcentrum Amsterdam",
+    "shop": "antiques",
+    "addr:street": "Elandsgracht",
+    "addr:housenumber": "109",
+    "addr:postcode": "1016TT",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 11:00-18:00; Tu off; Sa,Su 11:00-17:00",
+    "phone": "+31 20 624 9038",
+    "website": "https://www.antiekcentrumamsterdam.nl/"
+   }
+  },
+  {
+   "id": "node/2722191424",
+   "lat": 52.372297,
+   "lon": 4.887505,
+   "kind": "shop/shoes",
+   "name": "Antonia",
+   "tags": {
+    "name": "Antonia",
+    "shop": "shoes",
+    "addr:street": "Gasthuismolensteeg",
+    "addr:housenumber": "16",
+    "addr:postcode": "1016AN",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 11:00-18:00; Su 12:00-17:30"
+   }
+  },
+  {
+   "id": "node/2730035840",
+   "lat": 52.363585,
+   "lon": 4.884899,
+   "kind": "amenity/restaurant",
+   "name": "Antonio's Restaurante",
+   "tags": {
+    "name": "Antonio's Restaurante",
+    "amenity": "restaurant",
+    "addr:street": "Leidsekruisstraat",
+    "addr:housenumber": "22-H",
+    "addr:postcode": "1017RJ",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/3685683067",
+   "lat": 52.363025,
+   "lon": 4.885842,
+   "kind": "tourism/guest_house",
+   "name": "Apartment Vermeer",
+   "tags": {
+    "name": "Apartment Vermeer",
+    "tourism": "guest_house",
+    "website": "https://www.apartmentvermeer.com/"
+   }
+  },
+  {
+   "id": "node/2737956305",
+   "lat": 52.360871,
+   "lon": 4.89183,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheek Koek, Schaeffer & van Tijen",
+   "tags": {
+    "name": "Apotheek Koek, Schaeffer & van Tijen",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Nieuwe Looiersstraat",
+    "addr:housenumber": "3-H",
+    "addr:postcode": "1017VA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 09:00-14:00",
+    "phone": "+31 20 623 5949",
+    "website": "https://www.alphega-apotheek.nl/apotheek/apotheek-koek-schaeffer-van-tijen"
+   }
+  },
+  {
+   "id": "node/11134097449",
+   "lat": 52.365307,
+   "lon": 4.884857,
+   "kind": "amenity/pharmacy",
+   "name": "Apotheek Leidsestraat",
+   "tags": {
+    "name": "Apotheek Leidsestraat",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Leidsestraat",
+    "addr:housenumber": "74-76",
+    "addr:postcode": "1017PD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:30-20:00; Su 11:00-20:00; Sa 09:00-20:00",
+    "phone": "+31 20 422 0210",
+    "website": "https://www.leidsestraatapotheek.nl/"
+   }
+  },
+  {
+   "id": "node/1660329431",
+   "lat": 52.363583,
+   "lon": 4.882544,
+   "kind": "shop/electronics",
+   "name": "Apple Store",
+   "tags": {
+    "name": "Apple Store",
+    "shop": "electronics",
+    "addr:street": "Leidseplein",
+    "addr:housenumber": "25",
+    "addr:postcode": "1017PS",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We,Fr-Sa 10:00-20:00; Th 10:00-21:00; Su 11:00-19:00",
+    "phone": "+31 20 530 2200",
+    "website": "https://www.apple.com/nl/retail/amsterdam/"
+   }
+  },
+  {
+   "id": "node/10984671732",
+   "lat": 52.366769,
+   "lon": 4.873688,
+   "kind": "tourism/artwork",
+   "name": "Aquacosta",
+   "tags": {
+    "name": "Aquacosta",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13012082001",
+   "lat": 52.369973,
+   "lon": 4.866617,
+   "kind": "shop/clothes",
+   "name": "Aquarium Vintage",
+   "tags": {
+    "name": "Aquarium Vintage",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/497180852",
+   "lat": 52.362155,
+   "lon": 4.882685,
+   "kind": "amenity/pub",
+   "name": "Aran",
+   "tags": {
+    "name": "Aran",
+    "amenity": "pub",
+    "addr:street": "Max Euweplein",
+    "addr:housenumber": "73",
+    "addr:postcode": "1017MA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 09:00-20:00",
+    "phone": "+31 20 622 0416",
+    "website": "http://aranpub.nl/"
+   }
+  },
+  {
+   "id": "node/2061794303",
+   "lat": 52.375215,
+   "lon": 4.886996,
+   "kind": "shop/books",
+   "name": "Architectura & Natura",
+   "tags": {
+    "name": "Architectura & Natura",
+    "shop": "books",
+    "addr:street": "Leliegracht",
+    "addr:housenumber": "22",
+    "addr:postcode": "1015DG",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo 12:00-18:00; Tu-Fr 10:30-18:30; Sa 10:30-18:00",
+    "phone": "+31 20 623 6186",
+    "website": "https://www.architectura.nl/"
+   }
+  },
+  {
+   "id": "node/1552005219",
+   "lat": 52.376709,
+   "lon": 4.88926,
+   "kind": "amenity/pub",
+   "name": "Arendsnest",
+   "tags": {
+    "name": "Arendsnest",
+    "amenity": "pub",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "90",
+    "addr:postcode": "1015BS",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Th 14:00-24:00, Fr 14:00-01:00, Sa 12:00-01:00, Su 12:00-24:00",
+    "phone": "+31 20 421 2057",
+    "website": "https://www.arendsnest.nl"
+   }
+  },
+  {
+   "id": "node/2724250111",
+   "lat": 52.371987,
+   "lon": 4.895215,
+   "kind": "amenity/restaurant",
+   "name": "Argentinos",
+   "tags": {
+    "name": "Argentinos",
+    "amenity": "restaurant",
+    "addr:street": "Damstraat",
+    "addr:housenumber": "34",
+    "addr:postcode": "1012JM",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 626 9455",
+    "website": "https://www.argentinosgrill.nl/"
+   }
+  },
+  {
+   "id": "node/10742492990",
+   "lat": 52.370993,
+   "lon": 4.89024,
+   "kind": "tourism/artwork",
+   "name": "Argus",
+   "tags": {
+    "name": "Argus",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2722208747",
+   "lat": 52.370462,
+   "lon": 4.889638,
+   "kind": "shop/antiques",
+   "name": "Ariadne",
+   "tags": {
+    "name": "Ariadne",
+    "shop": "antiques",
+    "addr:street": "Rosmarijnsteeg",
+    "addr:housenumber": "2",
+    "addr:postcode": "1012RP",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/1593841747",
+   "lat": 52.363137,
+   "lon": 4.873394,
+   "kind": "shop/florist",
+   "name": "Arjan bloemen",
+   "tags": {
+    "name": "Arjan bloemen",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/864495524",
+   "lat": 52.366997,
+   "lon": 4.888484,
+   "kind": "shop/clothes",
+   "name": "Arket",
+   "tags": {
+    "name": "Arket",
+    "shop": "clothes",
+    "addr:street": "Koningsplein",
+    "addr:housenumber": "20",
+    "addr:postcode": "1017BB",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We,Fr-Sa 10:00-18:30; Th 10:00-21:00; Su 12:00-18:30",
+    "website": "https://www.arket.com/en_eur/stores/netherlands/amsterdam/koningsplein.html"
+   }
+  },
+  {
+   "id": "node/11262915988",
+   "lat": 52.366991,
+   "lon": 4.888435,
+   "kind": "amenity/cafe",
+   "name": "Arket Café",
+   "tags": {
+    "name": "Arket Café",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Th 09:00-17:00; Su 10:00-17:00; Sa 10:00-18:00; Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/2721941024",
+   "lat": 52.372329,
+   "lon": 4.88343,
+   "kind": "shop/newsagent",
+   "name": "Arman Tabak-Shop",
+   "tags": {
+    "name": "Arman Tabak-Shop",
+    "shop": "newsagent",
+    "addr:street": "Reestraat",
+    "addr:housenumber": "27-H",
+    "addr:postcode": "1016DM",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724000382",
+   "lat": 52.369751,
+   "lon": 4.891334,
+   "kind": "shop/clothes",
+   "name": "Armani Exchange",
+   "tags": {
+    "name": "Armani Exchange",
+    "shop": "clothes",
+    "addr:street": "Kalverstraat",
+    "addr:housenumber": "103",
+    "addr:postcode": "1012PA",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11989749656",
+   "lat": 52.369711,
+   "lon": 4.88048,
+   "kind": "shop/pastry",
+   "name": "Arnold Cornelis",
+   "tags": {
+    "name": "Arnold Cornelis",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/5199660747",
+   "lat": 52.363315,
+   "lon": 4.888698,
+   "kind": "shop/antiques",
+   "name": "Aronson",
+   "tags": {
+    "name": "Aronson",
+    "shop": "antiques"
+   }
+  },
+  {
+   "id": "node/8988132200",
+   "lat": 52.366838,
+   "lon": 4.869384,
+   "kind": "shop/art",
+   "name": "Art Deco - Djoeke Wessing",
+   "tags": {
+    "name": "Art Deco - Djoeke Wessing",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/5331810461",
+   "lat": 52.367164,
+   "lon": 4.885044,
+   "kind": "shop/artgallery",
+   "name": "Art Gallery Keizers 419",
+   "tags": {
+    "name": "Art Gallery Keizers 419",
+    "shop": "artgallery",
+    "addr:street": "Keizersgracht",
+    "addr:housenumber": "419",
+    "addr:postcode": "1016EL",
+    "addr:city": "Amsterdam",
+    "phone": "+31 6 45557265"
+   }
+  },
+  {
+   "id": "node/2722192509",
+   "lat": 52.3682,
+   "lon": 4.887929,
+   "kind": "amenity/college",
+   "name": "Art of Colors Makeup Artist School",
+   "tags": {
+    "name": "Art of Colors Makeup Artist School",
+    "amenity": "college",
+    "addr:street": "Singel",
+    "addr:housenumber": "432",
+    "addr:postcode": "1017AV",
+    "addr:city": "Amsterdam",
+    "website": "https://www.artofcolors.nl/"
+   }
+  },
+  {
+   "id": "node/9039056397",
+   "lat": 52.368506,
+   "lon": 4.886137,
+   "kind": "tourism/museum",
+   "name": "Art Zoo Museum",
+   "tags": {
+    "name": "Art Zoo Museum",
+    "tourism": "museum",
+    "addr:street": "Herengracht",
+    "addr:housenumber": "368",
+    "addr:postcode": "1016CH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-17:00; Jan 1 off; Apr 27 off; Dec 25 off",
+    "phone": "+31 88 518 5001",
+    "website": "https://www.artzoo.com"
+   }
+  },
+  {
+   "id": "node/13082306201",
+   "lat": 52.368901,
+   "lon": 4.890152,
+   "kind": "shop/art",
+   "name": "ArtAmsterdam-Spui",
+   "tags": {
+    "name": "ArtAmsterdam-Spui",
+    "shop": "art",
+    "addr:street": "Spui",
+    "opening_hours": "Su 11:00-18:00",
+    "website": "https://artamsterdam-spui.com"
+   }
+  },
+  {
+   "id": "node/2725914024",
+   "lat": 52.366476,
+   "lon": 4.890761,
+   "kind": "shop/clothes",
+   "name": "Artem Bodywear",
+   "tags": {
+    "name": "Artem Bodywear",
+    "shop": "clothes",
+    "addr:street": "Reguliersdwarsstraat",
+    "addr:housenumber": "39-H",
+    "addr:postcode": "1017BK",
+    "addr:city": "Amsterdam",
+    "website": "https://www.artembodywear.com"
+   }
+  },
+  {
+   "id": "node/3594879920",
+   "lat": 52.362447,
+   "lon": 4.881409,
+   "kind": "tourism/artwork",
+   "name": "Arthur van Schendel",
+   "tags": {
+    "name": "Arthur van Schendel",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10940675205",
+   "lat": 52.374201,
+   "lon": 4.890598,
+   "kind": "shop/confectionery",
+   "name": "Arti Choc",
+   "tags": {
+    "name": "Arti Choc",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/11970725416",
+   "lat": 52.365694,
+   "lon": 4.886322,
+   "kind": "shop/art",
+   "name": "ArtNL",
+   "tags": {
+    "name": "ArtNL",
+    "shop": "art",
+    "addr:street": "Keizersgracht",
+    "addr:housenumber": "510",
+    "addr:postcode": "1017EJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Su,Mo 12:00-18:00; Tu-Sa 10:15-18:00"
+   }
+  },
+  {
+   "id": "node/3117016626",
+   "lat": 52.374539,
+   "lon": 4.891151,
+   "kind": "office/employment_agency",
+   "name": "ARTO",
+   "tags": {
+    "name": "ARTO",
+    "office": "employment_agency",
+    "addr:street": "Nieuwezijds Voorburgwal",
+    "addr:housenumber": "158",
+    "addr:postcode": "1012SJ",
+    "addr:city": "Amsterdam",
+    "website": "https://www.arto.nl/"
+   }
+  },
+  {
+   "id": "node/12320484950",
+   "lat": 52.366384,
+   "lon": 4.877155,
+   "kind": "craft/pottery",
+   "name": "Artsy Avenue",
+   "tags": {
+    "name": "Artsy Avenue",
+    "craft": "pottery",
+    "addr:street": "Nassaukade",
+    "addr:housenumber": "356-H",
+    "addr:postcode": "1054AA",
+    "addr:city": "Amsterdam",
+    "website": "https://artsy-avenue.nl/"
+   }
+  },
+  {
+   "id": "node/2809448153",
+   "lat": 52.368096,
+   "lon": 4.875843,
+   "kind": "amenity/restaurant",
+   "name": "Ashoka kinker",
+   "tags": {
+    "name": "Ashoka kinker",
+    "amenity": "restaurant",
+    "addr:street": "Kinkerstraat",
+    "addr:housenumber": "7",
+    "addr:postcode": "1053DB",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 341 7812"
+   }
+  },
+  {
+   "id": "node/4866537195",
+   "lat": 52.372456,
+   "lon": 4.89433,
+   "kind": "amenity/fast_food",
+   "name": "Asiadam",
+   "tags": {
+    "name": "Asiadam",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2725879622",
+   "lat": 52.36656,
+   "lon": 4.893411,
+   "kind": "amenity/restaurant",
+   "name": "Asian Kitchen",
+   "tags": {
+    "name": "Asian Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "5A",
+    "addr:postcode": "1017HD",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4866537194",
+   "lat": 52.372307,
+   "lon": 4.894722,
+   "kind": "shop/clothes",
+   "name": "Asian Spirit",
+   "tags": {
+    "name": "Asian Spirit",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/8724679407",
+   "lat": 52.366129,
+   "lon": 4.867271,
+   "kind": "shop/convenience",
+   "name": "Asian-caribbean Market",
+   "tags": {
+    "name": "Asian-caribbean Market",
+    "shop": "convenience",
+    "addr:street": "Ten Katestraat",
+    "addr:housenumber": "40",
+    "addr:postcode": "1053CG",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/5028876447",
+   "lat": 52.362029,
+   "lon": 4.880885,
+   "kind": "shop/shoes",
+   "name": "ASICS",
+   "tags": {
+    "name": "ASICS",
+    "shop": "shoes",
+    "addr:street": "Stadhouderskade",
+    "addr:housenumber": "23",
+    "addr:postcode": "1054ES",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 224 9028",
+    "website": "https://www.asics.com/"
+   }
+  },
+  {
+   "id": "node/2720887312",
+   "lat": 52.376825,
+   "lon": 4.881979,
+   "kind": "amenity/restaurant",
+   "name": "Assaggi",
+   "tags": {
+    "name": "Assaggi",
+    "amenity": "restaurant",
+    "addr:street": "Tweede Egelantiersdwarsstraat",
+    "addr:housenumber": "6",
+    "addr:postcode": "1015SC",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724219951",
+   "lat": 52.369353,
+   "lon": 4.893086,
+   "kind": "amenity/cafe",
+   "name": "Assaggio",
+   "tags": {
+    "name": "Assaggio",
+    "amenity": "cafe",
+    "addr:street": "Langebrugsteeg",
+    "addr:housenumber": "11",
+    "addr:postcode": "1012GB",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724284986",
+   "lat": 52.372967,
+   "lon": 4.896112,
+   "kind": "amenity/theatre",
+   "name": "Astaro Theatro",
+   "tags": {
+    "name": "Astaro Theatro",
+    "amenity": "theatre",
+    "addr:street": "Sint Jansstraat",
+    "addr:housenumber": "37",
+    "addr:postcode": "1012HG",
+    "addr:city": "Amsterdam",
+    "website": "https://astarotheatro.com/"
+   }
+  },
+  {
+   "id": "node/441909914",
+   "lat": 52.358696,
+   "lon": 4.89415,
+   "kind": "tourism/hotel",
+   "name": "Asterisk",
+   "tags": {
+    "name": "Asterisk",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2817455678",
+   "lat": 52.358132,
+   "lon": 4.889761,
+   "kind": "tourism/hotel",
+   "name": "Aston City Hotel",
+   "tags": {
+    "name": "Aston City Hotel",
+    "tourism": "hotel",
+    "addr:street": "Stadhouderskade",
+    "addr:housenumber": "68",
+    "addr:postcode": "1072AD",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2817453046",
+   "lat": 52.357011,
+   "lon": 4.888203,
+   "kind": "craft/atelier",
+   "name": "Atelier De Pijp",
+   "tags": {
+    "name": "Atelier De Pijp",
+    "craft": "atelier",
+    "addr:street": "Quellijnstraat",
+    "addr:housenumber": "27A",
+    "addr:postcode": "1072XN",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+31 6 41814973",
+    "website": "https://www.atelierdepijp.nl"
+   }
+  },
+  {
+   "id": "node/10862374674",
+   "lat": 52.360385,
+   "lon": 4.891871,
+   "kind": "shop/art",
+   "name": "Atelier Hop",
+   "tags": {
+    "name": "Atelier Hop",
+    "shop": "art",
+    "addr:street": "Fokke Simonszstraat",
+    "addr:housenumber": "10",
+    "addr:postcode": "1017TG",
+    "addr:city": "Amsterdam",
+    "website": "https://www.atelierhop.com"
+   }
+  },
+  {
+   "id": "node/11747878164",
+   "lat": 52.37556,
+   "lon": 4.882891,
+   "kind": "tourism/gallery",
+   "name": "atelier paradis",
+   "tags": {
+    "name": "atelier paradis",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/1772991830",
+   "lat": 52.368913,
+   "lon": 4.889085,
+   "kind": "shop/books",
+   "name": "Athenaeum Boekhandel",
+   "tags": {
+    "name": "Athenaeum Boekhandel",
+    "shop": "books",
+    "addr:street": "Spui",
+    "addr:housenumber": "14-16",
+    "addr:postcode": "1012XA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 11:00-19:00",
+    "phone": "+31 20 514 1460",
+    "website": "https://athenaeumscheltema.nl/athenaeum"
+   }
+  },
+  {
+   "id": "node/3868737201",
+   "lat": 52.368906,
+   "lon": 4.888931,
+   "kind": "shop/newsagent",
+   "name": "Athenaeum Nieuwscentrum",
+   "tags": {
+    "name": "Athenaeum Nieuwscentrum",
+    "shop": "newsagent",
+    "addr:street": "Spui",
+    "addr:housenumber": "14-16",
+    "addr:postcode": "1012XA",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 10:00-19:00; Su 11:00-19:00",
+    "phone": "+31 20 514 1460",
+    "website": "https://athenaeumscheltema.nl/nieuwscentrum"
+   }
+  },
+  {
+   "id": "node/251528296",
+   "lat": 52.365954,
+   "lon": 4.895492,
+   "kind": "tourism/hotel",
+   "name": "Atlanta",
+   "tags": {
+    "name": "Atlanta",
+    "tourism": "hotel",
+    "addr:street": "Rembrandtplein",
+    "addr:housenumber": "8-10",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 625 3585",
+    "website": "http://www.atlantahotel.nl"
+   }
+  },
+  {
+   "id": "node/4292885778",
+   "lat": 52.373533,
+   "lon": 4.888533,
+   "kind": "office/it",
+   "name": "Atlassian BV",
+   "tags": {
+    "name": "Atlassian BV",
+    "office": "it",
+    "addr:street": "Singel",
+    "addr:housenumber": "236",
+    "addr:postcode": "1016AB",
+    "addr:city": "Amsterdam",
+    "website": "https://www.atlassian.com/"
+   }
+  },
+  {
+   "id": "node/3087939426",
+   "lat": 52.365723,
+   "lon": 4.892735,
+   "kind": "office/yes",
+   "name": "Atria",
+   "tags": {
+    "name": "Atria",
+    "office": "yes",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "20",
+    "addr:postcode": "1017HK",
+    "addr:city": "Amsterdam",
+    "website": "https://www.atria-kennisinstituut.nl"
+   }
+  },
+  {
+   "id": "node/1701389012",
+   "lat": 52.369028,
+   "lon": 4.895553,
+   "kind": "amenity/restaurant",
+   "name": "Atrium",
+   "tags": {
+    "name": "Atrium",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1701389003",
+   "lat": 52.368889,
+   "lon": 4.89545,
+   "kind": "amenity/cafe",
+   "name": "Atrium Café",
+   "tags": {
+    "name": "Atrium Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/725239194",
+   "lat": 52.368281,
+   "lon": 4.889187,
+   "kind": "amenity/university",
+   "name": "Aula UvA",
+   "tags": {
+    "name": "Aula UvA",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/2725879096",
+   "lat": 52.366254,
+   "lon": 4.89337,
+   "kind": "shop/electronics",
+   "name": "Aurora Kontakt B.V.",
+   "tags": {
+    "name": "Aurora Kontakt B.V.",
+    "shop": "electronics",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "27-35",
+    "addr:postcode": "1017HD",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "website": "https://aurorakontakt.nl/"
+   }
+  },
+  {
+   "id": "node/4997957593",
+   "lat": 52.368257,
+   "lon": 4.896703,
+   "kind": "shop/tattoo",
+   "name": "Authentic Arts",
+   "tags": {
+    "name": "Authentic Arts",
+    "shop": "tattoo"
+   }
+  },
+  {
+   "id": "node/11482734693",
+   "lat": 52.360865,
+   "lon": 4.891947,
+   "kind": "shop/car_repair",
+   "name": "Autobedrijf Wassenberg",
+   "tags": {
+    "name": "Autobedrijf Wassenberg",
+    "shop": "car_repair",
+    "addr:street": "Nieuwe Looiersstraat",
+    "addr:housenumber": "5",
+    "addr:postcode": "1017VA",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su off",
+    "phone": "+31 20 623 3888",
+    "website": "https://autowassenberg.nl"
+   }
+  },
+  {
+   "id": "node/12829010139",
+   "lat": 52.360356,
+   "lon": 4.890652,
+   "kind": "office/government",
+   "name": "Autoriteit Financiële Markten",
+   "tags": {
+    "name": "Autoriteit Financiële Markten",
+    "office": "government",
+    "addr:street": "Vijzelgracht",
+    "addr:housenumber": "50",
+    "addr:postcode": "1017HS",
+    "addr:city": "Amsterdam",
+    "website": "https://www.afm.nl/"
+   }
+  },
+  {
+   "id": "node/2810111335",
+   "lat": 52.361339,
+   "lon": 4.870538,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "Overtoom",
+    "addr:housenumber": "197",
+    "addr:postcode": "1054HT",
+    "addr:city": "Amsterdam",
+    "website": "https://www.avis.nl/vestigingen/auto-huren-amsterdam/overtoom"
+   }
+  },
+  {
+   "id": "node/9452669374",
+   "lat": 52.369975,
+   "lon": 4.876668,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "Marnixstraat",
+    "addr:housenumber": "250",
+    "addr:postcode": "1016TL",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:00-16:30; Sa 08:00-13:00",
+    "phone": "+31 88 284 7020",
+    "website": "https://www.avis.nl"
+   }
+  },
+  {
+   "id": "node/11411991290",
+   "lat": 52.366937,
+   "lon": 4.872102,
+   "kind": "shop/convenience",
+   "name": "Avondwinkel Hapje",
+   "tags": {
+    "name": "Avondwinkel Hapje",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2729937432",
+   "lat": 52.364106,
+   "lon": 4.887683,
+   "kind": "shop/cannabis",
+   "name": "Azarius",
+   "tags": {
+    "name": "Azarius",
+    "shop": "cannabis",
+    "addr:street": "Kerkstraat",
+    "addr:housenumber": "119-H",
+    "addr:postcode": "1017GE",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-We 11:00-18:00; Th-Sa 11:00-21:00; Su 12:00-18:00",
+    "phone": "+31 20 489 7914",
+    "website": "https://azarius.nl/pages/azarius_kerkstraat/"
+   }
+  },
+  {
+   "id": "node/1598670231",
+   "lat": 52.374261,
+   "lon": 4.872762,
+   "kind": "amenity/restaurant",
+   "name": "Azur Bleu",
+   "tags": {
+    "name": "Azur Bleu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4706702953",
+   "lat": 52.359851,
+   "lon": 4.878777,
+   "kind": "shop/clothes",
+   "name": "Azzurro Kids",
+   "tags": {
+    "name": "Azzurro Kids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10838723726",
+   "lat": 52.366198,
+   "lon": 4.891711,
+   "kind": "amenity/pub",
+   "name": "B'Femme",
+   "tags": {
+    "name": "B'Femme",
+    "amenity": "pub",
+    "addr:street": "Reguliersdwarsstraat",
+    "addr:housenumber": "48",
+    "addr:postcode": "1017BM",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Fr-Sa 18:00-03:00; Su, Th 18:00-01:00",
+    "phone": "+31 6 55810020"
+   }
+  },
+  {
+   "id": "node/2730037977",
+   "lat": 52.362325,
+   "lon": 4.882462,
+   "kind": "amenity/cafe",
+   "name": "B&B",
+   "tags": {
+    "name": "B&B",
+    "amenity": "cafe",
+    "addr:street": "Max Euweplein",
+    "addr:housenumber": "60",
+    "addr:postcode": "1017MB",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4212657869",
+   "lat": 52.369513,
+   "lon": 4.891883,
+   "kind": "amenity/cafe",
+   "name": "B&B",
+   "tags": {
+    "name": "B&B",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1935816836",
+   "lat": 52.371868,
+   "lon": 4.897023,
+   "kind": "tourism/guest_house",
+   "name": "B&B 1680",
+   "tags": {
+    "name": "B&B 1680",
+    "tourism": "guest_house",
+    "addr:street": "Oudezijds Achterburgwal",
+    "addr:housenumber": "144",
+    "addr:postcode": "1012DV",
+    "addr:city": "Amsterdam",
+    "website": "https://www.bb1680.com"
+   }
+  },
+  {
+   "id": "node/4833026125",
+   "lat": 52.365707,
+   "lon": 4.866931,
+   "kind": "shop/gift",
+   "name": "B&B feestartikelen",
+   "tags": {
+    "name": "B&B feestartikelen",
+    "shop": "gift",
+    "addr:street": "Kinkerstraat",
+    "addr:housenumber": "185",
+    "addr:postcode": "1053DP",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/11273948930",
+   "lat": 52.360656,
+   "lon": 4.882501,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1348470870",
+   "lat": 52.372395,
+   "lon": 4.885592,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes",
+    "addr:street": "Hartenstraat",
+    "addr:housenumber": "26-H",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/14047420901",
+   "lat": 52.366623,
+   "lon": 4.895734,
+   "kind": "amenity/restaurant",
+   "name": "Babal",
+   "tags": {
+    "name": "Babal",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12271181434",
+   "lat": 52.377031,
+   "lon": 4.883819,
+   "kind": "shop/kitchen",
+   "name": "Baboon",
+   "tags": {
+    "name": "Baboon",
+    "shop": "kitchen",
+    "opening_hours": "Mo-Fr 10:00-17:00"
+   }
+  },
+  {
+   "id": "node/8724679404",
+   "lat": 52.366252,
+   "lon": 4.867185,
+   "kind": "shop/baby_goods",
+   "name": "Baby Boem",
+   "tags": {
+    "name": "Baby Boem",
+    "shop": "baby_goods",
+    "addr:street": "Ten Katestraat",
+    "addr:housenumber": "34",
+    "addr:postcode": "1053CG",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2737865206",
+   "lat": 52.362376,
+   "lon": 4.89875,
+   "kind": "shop/hairdresser",
+   "name": "Babycakes",
+   "tags": {
+    "name": "Babycakes",
+    "shop": "hairdresser",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "98A",
+    "addr:postcode": "1017VS",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-We 10:00-19:00; We 12:00-21:00; Fr-Sa 10:00-19:00",
+    "phone": "+31 6 81965900",
+    "website": "https://www.babycakes.nl"
+   }
+  },
+  {
+   "id": "node/11237972677",
+   "lat": 52.37738,
+   "lon": 4.881819,
+   "kind": "shop/clothes",
+   "name": "Babylon Vintage",
+   "tags": {
+    "name": "Babylon Vintage",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11576168837",
+   "lat": 52.36933,
+   "lon": 4.870462,
+   "kind": "amenity/restaurant",
+   "name": "Back",
+   "tags": {
+    "name": "Back",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2737963725",
+   "lat": 52.361039,
+   "lon": 4.888585,
+   "kind": "amenity/cafe",
+   "name": "Back to Black",
+   "tags": {
+    "name": "Back to Black",
+    "amenity": "cafe",
+    "addr:street": "Weteringstraat",
+    "addr:housenumber": "48",
+    "addr:postcode": "1017SP",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa-Su 09:00-18:00",
+    "website": "https://www.backtoblackcoffee.nl"
+   }
+  },
+  {
+   "id": "node/1342449715",
+   "lat": 52.365497,
+   "lon": 4.880253,
+   "kind": "tourism/hotel",
+   "name": "Backstage Hotel",
+   "tags": {
+    "name": "Backstage Hotel",
+    "tourism": "hotel",
+    "addr:street": "Leidsegracht",
+    "addr:housenumber": "114",
+    "addr:postcode": "1016CT",
+    "addr:city": "Amsterdam",
+    "website": "https://www.backstagehotel.com"
+   }
+  },
+  {
+   "id": "node/11985840045",
+   "lat": 52.372965,
+   "lon": 4.879619,
+   "kind": "shop/hairdresser",
+   "name": "Backstage Make-up And Hair",
+   "tags": {
+    "name": "Backstage Make-up And Hair",
+    "shop": "hairdresser",
+    "addr:street": "Rozengracht",
+    "addr:housenumber": "107"
+   }
+  },
+  {
+   "id": "node/2730038863",
+   "lat": 52.361337,
+   "lon": 4.886551,
+   "kind": "amenity/fast_food",
+   "name": "Bagelboy",
+   "tags": {
+    "name": "Bagelboy",
+    "amenity": "fast_food",
+    "addr:street": "Weteringschans",
+    "addr:housenumber": "79",
+    "addr:postcode": "1017RX",
+    "addr:city": "Amsterdam",
+    "website": "https://bagelboyshop.com"
+   }
+  },
+  {
+   "id": "node/2428677526",
+   "lat": 52.368702,
+   "lon": 4.900353,
+   "kind": "amenity/cafe",
+   "name": "Bagels & Beans",
+   "tags": {
+    "name": "Bagels & Beans",
+    "amenity": "cafe",
+    "addr:street": "Waterlooplein",
+    "addr:housenumber": "2",
+    "addr:postcode": "1011PG",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 09:00-17:00; Su 11:00-17:00",
+    "phone": "+31 20 428 8906",
+    "website": "https://www.bagelsbeans.nl"
+   }
+  },
+  {
+   "id": "node/4485068991",
+   "lat": 52.365929,
+   "lon": 4.885935,
+   "kind": "amenity/cafe",
+   "name": "Bagels & Beans",
+   "tags": {
+    "name": "Bagels & Beans",
+    "amenity": "cafe",
+    "addr:street": "Keizersgracht",
+    "addr:housenumber": "504",
+    "addr:postcode": "1017EJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:30-17:00; Sa-Su 09:00-17:00",
+    "phone": "+31 20 330 5508",
+    "website": "https://www.bagelsbeans.nl/"
+   }
+  },
+  {
+   "id": "node/4485079889",
+   "lat": 52.373446,
+   "lon": 4.887987,
+   "kind": "amenity/cafe",
+   "name": "Bagels & Beans",
+   "tags": {
+    "name": "Bagels & Beans",
+    "amenity": "cafe",
+    "addr:street": "Raadhuisstraat",
+    "addr:housenumber": "18",
+    "addr:postcode": "1016DE",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa,Su 09:00-18:00",
+    "phone": "+31 20 638 0788",
+    "website": "https://www.bagelsbeans.nl/"
+   }
+  },
+  {
+   "id": "node/4738035264",
+   "lat": 52.371647,
+   "lon": 4.872833,
+   "kind": "amenity/cafe",
+   "name": "Bagels & Beans",
+   "tags": {
+    "name": "Bagels & Beans",
+    "amenity": "cafe",
+    "addr:street": "De Clercqstraat",
+    "addr:housenumber": "22HS",
+    "addr:postcode": "1052ND",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+31 20 760 2868",
+    "website": "https://www.bagelsbeans.nl/winkel_amsterdam_clercqstraat.shtml"
+   }
+  },
+  {
+   "id": "node/2736379087",
+   "lat": 52.364647,
+   "lon": 4.892821,
+   "kind": "amenity/cafe",
+   "name": "Bagels Cafe",
+   "tags": {
+    "name": "Bagels Cafe",
+    "amenity": "cafe",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "71-H",
+    "addr:postcode": "1017HG",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724827242",
+   "lat": 52.370045,
+   "lon": 4.897365,
+   "kind": "amenity/cannabis",
+   "name": "Bagheera",
+   "tags": {
+    "name": "Bagheera",
+    "amenity": "cannabis",
+    "addr:street": "Kloveniersburgwal",
+    "addr:housenumber": "60-H",
+    "addr:postcode": "1012CX",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2736375399",
+   "lat": 52.362437,
+   "lon": 4.892047,
+   "kind": "shop/jewelry",
+   "name": "Bahique",
+   "tags": {
+    "name": "Bahique",
+    "shop": "jewelry",
+    "addr:street": "Vijzelstraat",
+    "addr:housenumber": "133",
+    "addr:postcode": "1017HJ",
+    "addr:city": "Amsterdam",
+    "website": "http://bahique.nl/"
+   }
+  },
+  {
+   "id": "node/9039078295",
+   "lat": 52.366516,
+   "lon": 4.891502,
+   "kind": "amenity/restaurant",
+   "name": "Baibua",
+   "tags": {
+    "name": "Baibua",
+    "amenity": "restaurant",
+    "addr:street": "Geelvinckssteeg",
+    "addr:housenumber": "6-H",
+    "addr:postcode": "1017BE",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Su 13:00-22:00",
+    "phone": "+31 20 528 9228",
+    "website": "https://baibuathaiseethuis.nl/"
+   }
+  },
+  {
+   "id": "node/5531990535",
+   "lat": 52.371183,
+   "lon": 4.898228,
+   "kind": "shop/bakery",
+   "name": "Bake my Day",
+   "tags": {
+    "name": "Bake my Day",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13344247227",
+   "lat": 52.374981,
+   "lon": 4.872419,
+   "kind": "amenity/restaurant",
+   "name": "Baked",
+   "tags": {
+    "name": "Baked",
+    "amenity": "restaurant",
+    "addr:street": "Hugo de Grootplein",
+    "addr:housenumber": "18-H",
+    "opening_hours": "Mo-Tu,Th-Fr 11:30-19:00; Sa-Su 11:30-16:00",
+    "phone": "+31 6 45644481",
+    "website": "https://bakedamsterdam.com/"
+   }
+  },
+  {
+   "id": "node/4500910636",
+   "lat": 52.357323,
+   "lon": 4.889858,
+   "kind": "amenity/restaurant",
+   "name": "Bakers & Roasters",
+   "tags": {
+    "name": "Bakers & Roasters",
+    "amenity": "restaurant",
+    "addr:street": "Eerste Jacob van Campenstraat",
+    "addr:housenumber": "54-H",
+    "addr:postcode": "1072BH",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:30-16:00; Jan 01,Apr 26,Dec 25,26 off",
+    "website": "https://www.bakersandroasters.com"
+   }
+  },
+  {
+   "id": "node/2724000872",
+   "lat": 52.371247,
+   "lon": 4.892521,
+   "kind": "shop/bakery",
+   "name": "Bakery Cafe",
+   "tags": {
+    "name": "Bakery Cafe",
+    "shop": "bakery",
+    "addr:street": "Rokin",
+    "addr:housenumber": "42",
+    "addr:postcode": "1012KT",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2724369693",
+   "lat": 52.371687,
+   "lon": 4.896584,
+   "kind": "amenity/cafe",
+   "name": "Bakery Cafe",
+   "tags": {
+    "name": "Bakery Cafe",
+    "amenity": "cafe",
+    "addr:street": "Oude Doelenstraat",
+    "addr:housenumber": "7",
+    "addr:postcode": "1012ED",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/10862382693",
+   "lat": 52.361581,
+   "lon": 4.894427,
+   "kind": "office/lawyer",
+   "name": "Bakker Schut & Van der Plas",
+   "tags": {
+    "name": "Bakker Schut & Van der Plas",
+    "office": "lawyer",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "708",
+    "addr:postcode": "1017LA",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 622 3077"
+   }
+  },
+  {
+   "id": "node/3141828790",
+   "lat": 52.373371,
+   "lon": 4.886369,
+   "kind": "shop/confectionery",
+   "name": "Bakkerij Andere Koek",
+   "tags": {
+    "name": "Bakkerij Andere Koek",
+    "shop": "confectionery",
+    "addr:street": "Raadhuisstraat",
+    "addr:housenumber": "29",
+    "addr:postcode": "1016DC",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/2737808863",
+   "lat": 52.363588,
+   "lon": 4.898509,
+   "kind": "shop/bakery",
+   "name": "Bakkerij Verhagen",
+   "tags": {
+    "name": "Bakkerij Verhagen",
+    "shop": "bakery",
+    "addr:street": "Utrechtsestraat",
+    "addr:housenumber": "61",
+    "addr:postcode": "1017VJ",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Sa 07:00-17:30; Su 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/12149719728",
+   "lat": 52.372716,
+   "lon": 4.877373,
+   "kind": "shop/bakery",
+   "name": "Bakkerij Wolf",
+   "tags": {
+    "name": "Bakkerij Wolf",
+    "shop": "bakery",
+    "addr:street": "Rozengracht",
+    "addr:housenumber": "200",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Su 08:00-16:00",
+    "phone": "+31 20 303 60 81"
+   }
+  },
+  {
+   "id": "node/2817516196",
+   "lat": 52.357777,
+   "lon": 4.893171,
+   "kind": "amenity/restaurant",
+   "name": "Bali Brunch 82",
+   "tags": {
+    "name": "Bali Brunch 82",
+    "amenity": "restaurant",
+    "addr:street": "Stadhouderskade",
+    "addr:housenumber": "82A",
+    "addr:postcode": "1073AT",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-18:00"
+   }
+  },
+  {
+   "id": "node/4706702937",
+   "lat": 52.360504,
+   "lon": 4.881182,
+   "kind": "shop/shoes",
+   "name": "Bally",
+   "tags": {
+    "name": "Bally",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/2721947389",
+   "lat": 52.373744,
+   "lon": 4.885562,
+   "kind": "shop/hairdresser",
+   "name": "Balmain",
+   "tags": {
+    "name": "Balmain",
+    "shop": "hairdresser",
+    "addr:street": "Raadhuisstraat",
+    "addr:housenumber": "51",
+    "addr:postcode": "1016DD",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/4149464204",
+   "lat": 52.369468,
+   "lon": 4.879746,
+   "kind": "amenity/restaurant",
+   "name": "Balthazar's Keuken",
+   "tags": {
+    "name": "Balthazar's Keuken",
+    "amenity": "restaurant",
+    "addr:street": "Elandsgracht",
+    "addr:housenumber": "108",
+    "addr:city": "Amsterdam",
+    "phone": "+31 20 420 2114",
+    "website": "https://balthazarskeuken.nl/site/"
+   }
+  },
+  {
+   "id": "node/5163360064",
+   "lat": 52.366889,
+   "lon": 4.888285,
+   "kind": "shop/kiosk",
+   "name": "Balvert",
+   "tags": {
+    "name": "Balvert",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/5838663002",
+   "lat": 52.36289,
+   "lon": 4.88125,
+   "kind": "shop/convenience",
+   "name": "Balvert's fruitbar",
+   "tags": {
+    "name": "Balvert's fruitbar",
+    "shop": "convenience",
+    "addr:street": "Leidsebosje",
+    "addr:housenumber": "1",
+    "addr:postcode": "1054LJ",
+    "addr:city": "Amsterdam"
+   }
+  },
+  {
+   "id": "node/3131099968",
+   "lat": 52.366005,
+   "lon": 4.89471,
+   "kind": "amenity/restaurant",
+   "name": "Bangkok",
+   "tags": {
+    "name": "Bangkok",
+    "amenity": "restaurant",
+    "website": "https://www.restaurant-bangkok.nl"
+   }
+  },
+  {
+   "id": "node/2743624128",
+   "lat": 52.371945,
+   "lon": 4.875464,
+   "kind": "amenity/restaurant",
+   "name": "Bánh Mì Bà Mỹ",
+   "tags": {
+    "name": "Bánh Mì Bà Mỹ",
+    "amenity": "restaurant",
+    "addr:street": "Rozengracht",
+    "addr:housenumber": "239-H",
+    "addr:postcode": "1016SX",
+    "addr:city": "Amsterdam",
+    "opening_hours": "Tu-Th 12:00-20:00; Fr-Su 12:00-21:00",
+    "website": "https://www.banhmibamy.nl/"
+   }
+  },
+  {
+   "id": "node/2720970713",
+   "lat": 52.374541,
+   "lon": 4.882748,
+   "kind": "shop/bakery",
+   "name": "Banh Mi Deli",
+   "tags": {
+    "name": "Banh Mi Deli",
+    "shop": "bakery",
+    "addr:street": "Prinsengracht",
+    "addr:housenumber": "172-H",
+    "addr:postcode": "1016HA",
+    "addr:city": "Amsterdam"
+   }
+  }
+ ]
+}

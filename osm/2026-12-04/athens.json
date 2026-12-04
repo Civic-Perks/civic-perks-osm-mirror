@@ -1,0 +1,4012 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "athens",
+ "point": {
+  "lat": 37.98417,
+  "lon": 23.72806
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:16:31.703Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:15:08Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/3793370434",
+   "lat": 37.982781,
+   "lon": 23.715258,
+   "kind": "amenity/cafe",
+   "name": "...η κυρα Γιώτα",
+   "tags": {
+    "name": "...η κυρα Γιώτα",
+    "amenity": "cafe",
+    "addr:street": "Πλαταιών",
+    "addr:housenumber": "52",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4969147344",
+   "lat": 37.978316,
+   "lon": 23.726432,
+   "kind": "shop/deli",
+   "name": "...περί Λέσβου",
+   "tags": {
+    "name": "...περί Λέσβου",
+    "shop": "deli",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "27",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12379475007",
+   "lat": 37.979974,
+   "lon": 23.728061,
+   "kind": "amenity/restaurant",
+   "name": "\"Η\" Ήπειρος",
+   "tags": {
+    "name": "\"Η\" Ήπειρος",
+    "amenity": "restaurant",
+    "craft": "winery"
+   }
+  },
+  {
+   "id": "node/4041656126",
+   "lat": 37.976513,
+   "lon": 23.731748,
+   "kind": "shop/jewelry",
+   "name": "΄Ιριδα",
+   "tags": {
+    "name": "΄Ιριδα",
+    "shop": "jewelry",
+    "addr:street": "Περικλέους",
+    "addr:housenumber": "5-7",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/7201747860",
+   "lat": 37.983903,
+   "lon": 23.725438,
+   "kind": "amenity/money_transfer",
+   "name": "¥€$",
+   "tags": {
+    "name": "¥€$",
+    "amenity": "money_transfer"
+   }
+  },
+  {
+   "id": "node/7201813117",
+   "lat": 37.984164,
+   "lon": 23.724797,
+   "kind": "amenity/cafe",
+   "name": "€uro cafe",
+   "tags": {
+    "name": "€uro cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2878494178",
+   "lat": 37.980113,
+   "lon": 23.725964,
+   "kind": "shop/yes",
+   "name": "1€",
+   "tags": {
+    "name": "1€",
+    "shop": "yes",
+    "addr:street": "Ευριπίδου",
+    "addr:housenumber": "48",
+    "addr:postcode": "10552",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6328490697",
+   "lat": 37.983991,
+   "lon": 23.729831,
+   "kind": "shop/nuts",
+   "name": "1001 γεύσεις",
+   "tags": {
+    "name": "1001 γεύσεις",
+    "shop": "nuts",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "64",
+    "addr:city": "Αθήνα",
+    "website": "https://1001nuts.gr"
+   }
+  },
+  {
+   "id": "node/6539363627",
+   "lat": 37.980261,
+   "lon": 23.727221,
+   "kind": "shop/nuts",
+   "name": "1001 γεύσεις",
+   "tags": {
+    "name": "1001 γεύσεις",
+    "shop": "nuts",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "42",
+    "addr:city": "Αθήνα",
+    "phone": "+302103224948"
+   }
+  },
+  {
+   "id": "node/4508177033",
+   "lat": 37.990358,
+   "lon": 23.724783,
+   "kind": "amenity/kindergarten",
+   "name": "106ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "106ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/5113709546",
+   "lat": 37.987207,
+   "lon": 23.715627,
+   "kind": "amenity/kindergarten",
+   "name": "134ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "134ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/6758802218",
+   "lat": 37.978032,
+   "lon": 23.725114,
+   "kind": "tourism/hotel",
+   "name": "14 reasons why",
+   "tags": {
+    "name": "14 reasons why",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4457436557",
+   "lat": 37.982404,
+   "lon": 23.740096,
+   "kind": "amenity/school",
+   "name": "14ο Δημοτικό Σχολείο Αθηνών \"Δημήτρης Πικιώνης\"",
+   "tags": {
+    "name": "14ο Δημοτικό Σχολείο Αθηνών \"Δημήτρης Πικιώνης\"",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/302976238",
+   "lat": 37.982318,
+   "lon": 23.740153,
+   "kind": "amenity/school",
+   "name": "14ο Δημοτικό Σχολείο Αθηνών Δημήτρης Πικιώνης",
+   "tags": {
+    "name": "14ο Δημοτικό Σχολείο Αθηνών Δημήτρης Πικιώνης",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4457436558",
+   "lat": 37.982673,
+   "lon": 23.74019,
+   "kind": "amenity/kindergarten",
+   "name": "14ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "14ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/453954981",
+   "lat": 37.987221,
+   "lon": 23.72389,
+   "kind": "amenity/school",
+   "name": "160ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "160ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4436866422",
+   "lat": 37.979027,
+   "lon": 23.736821,
+   "kind": "amenity/restaurant",
+   "name": "17",
+   "tags": {
+    "name": "17",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5130269728",
+   "lat": 37.97807,
+   "lon": 23.723818,
+   "kind": "tourism/hotel",
+   "name": "18 Micon str",
+   "tags": {
+    "name": "18 Micon str",
+    "tourism": "hotel",
+    "phone": "+30 695 54 54 455",
+    "website": "https://www.18miconstr.com/"
+   }
+  },
+  {
+   "id": "node/10156749155",
+   "lat": 37.978416,
+   "lon": 23.739637,
+   "kind": "shop/clothes",
+   "name": "1900 urban islanders",
+   "tags": {
+    "name": "1900 urban islanders",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14155513407",
+   "lat": 37.977328,
+   "lon": 23.72995,
+   "kind": "amenity/cafe",
+   "name": "1937 Coffee bar",
+   "tags": {
+    "name": "1937 Coffee bar",
+    "amenity": "cafe",
+    "addr:street": "Κλειτίου",
+    "addr:housenumber": "1β",
+    "addr:postcode": "10560"
+   }
+  },
+  {
+   "id": "node/11867447808",
+   "lat": 37.98656,
+   "lon": 23.730848,
+   "kind": "amenity/bar",
+   "name": "1982",
+   "tags": {
+    "name": "1982",
+    "amenity": "bar",
+    "addr:street": "Κάνιγγος",
+    "addr:housenumber": "27",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4524009395",
+   "lat": 37.984541,
+   "lon": 23.718452,
+   "kind": "amenity/school",
+   "name": "1o Επαγγελματικό Λύκειο Αθηνών",
+   "tags": {
+    "name": "1o Επαγγελματικό Λύκειο Αθηνών",
+    "amenity": "school",
+    "phone": "+30 210 5221158",
+    "website": "http://1epal-athin.att.sch.gr/"
+   }
+  },
+  {
+   "id": "way/1078410762",
+   "lat": 37.978513,
+   "lon": 23.724786,
+   "kind": "office/government",
+   "name": "1η Δημοτική Κοινότητα Αθήνας",
+   "tags": {
+    "name": "1η Δημοτική Κοινότητα Αθήνας",
+    "office": "government",
+    "addr:street": "Πλατεία Ηρώων",
+    "addr:housenumber": "3",
+    "addr:postcode": "10554",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/195422827",
+   "lat": 37.974249,
+   "lon": 23.73135,
+   "kind": "amenity/school",
+   "name": "1ο Πειραματικό Γυμνάσιο / Λύκειο",
+   "tags": {
+    "name": "1ο Πειραματικό Γυμνάσιο / Λύκειο",
+    "amenity": "school",
+    "addr:street": "Ηπίτου",
+    "addr:housenumber": "15",
+    "addr:postcode": "10557",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4406473607",
+   "lat": 37.984775,
+   "lon": 23.738069,
+   "kind": "amenity/kindergarten",
+   "name": "1ος παιδικός σταθμός Μαυρομιχάλη",
+   "tags": {
+    "name": "1ος παιδικός σταθμός Μαυρομιχάλη",
+    "amenity": "kindergarten",
+    "addr:street": "Μαυρομιχάλη",
+    "addr:housenumber": "63"
+   }
+  },
+  {
+   "id": "node/4384302955",
+   "lat": 37.979517,
+   "lon": 23.730207,
+   "kind": "amenity/cafe",
+   "name": "2 γουλιές & 2 μπουκιές",
+   "tags": {
+    "name": "2 γουλιές & 2 μπουκιές",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "way/455059716",
+   "lat": 37.993319,
+   "lon": 23.727333,
+   "kind": "amenity/school",
+   "name": "2ο Γενικό Λύκειο Αθηνών «Θεόδωρος Αγγελόπουλος»",
+   "tags": {
+    "name": "2ο Γενικό Λύκειο Αθηνών «Θεόδωρος Αγγελόπουλος»",
+    "amenity": "school",
+    "addr:street": "Χέυδεν",
+    "addr:housenumber": "35",
+    "addr:postcode": "10434",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Fr 08:15-14:10",
+    "phone": "+302131300631;+302108814250",
+    "website": "https://2lyk-athin.att.sch.gr/"
+   }
+  },
+  {
+   "id": "node/6477024938",
+   "lat": 37.978997,
+   "lon": 23.725303,
+   "kind": "shop/bag",
+   "name": "3 Quarters",
+   "tags": {
+    "name": "3 Quarters",
+    "shop": "bag",
+    "opening_hours": "12:00-20:00",
+    "phone": "+302111832311",
+    "website": "https://3quarters.design/"
+   }
+  },
+  {
+   "id": "node/2836994811",
+   "lat": 37.975948,
+   "lon": 23.724293,
+   "kind": "amenity/restaurant",
+   "name": "33",
+   "tags": {
+    "name": "33",
+    "amenity": "restaurant",
+    "addr:street": "Αδριανού",
+    "addr:housenumber": "33",
+    "addr:postcode": "10555",
+    "addr:city": "Αθήνα",
+    "phone": "+302114112763",
+    "website": "https://33adrianou.gr/"
+   }
+  },
+  {
+   "id": "node/12997968263",
+   "lat": 37.978499,
+   "lon": 23.731599,
+   "kind": "amenity/bar",
+   "name": "34",
+   "tags": {
+    "name": "34",
+    "amenity": "bar",
+    "addr:street": "Παρνασσού",
+    "addr:housenumber": "34"
+   }
+  },
+  {
+   "id": "node/4463857943",
+   "lat": 37.986072,
+   "lon": 23.732927,
+   "kind": "amenity/school",
+   "name": "35ο & 37ο Δημοτικά Σχολεία Αθηνών",
+   "tags": {
+    "name": "35ο & 37ο Δημοτικά Σχολεία Αθηνών",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4508177034",
+   "lat": 37.990253,
+   "lon": 23.724778,
+   "kind": "amenity/kindergarten",
+   "name": "35ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "35ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/3975819977",
+   "lat": 37.976439,
+   "lon": 23.725577,
+   "kind": "amenity/bar",
+   "name": "360 cocktail bar",
+   "tags": {
+    "name": "360 cocktail bar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5423342201",
+   "lat": 37.97713,
+   "lon": 23.725579,
+   "kind": "tourism/hotel",
+   "name": "360 degrees hotel",
+   "tags": {
+    "name": "360 degrees hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/449312702",
+   "lat": 37.989484,
+   "lon": 23.739136,
+   "kind": "amenity/school",
+   "name": "36ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "36ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Ιουστινιανού",
+    "addr:housenumber": "30",
+    "addr:postcode": "114 73",
+    "opening_hours": "07:45+",
+    "phone": "+30 21 0882 2088",
+    "website": "http://blogs.sch.gr"
+   }
+  },
+  {
+   "id": "way/449312718",
+   "lat": 37.989493,
+   "lon": 23.739135,
+   "kind": "amenity/school",
+   "name": "36ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "36ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Ιουστινιανού",
+    "addr:housenumber": "30-34",
+    "addr:postcode": "114 73",
+    "addr:city": "Αθήνα",
+    "website": "https://blogs.sch.gr/36dimat/"
+   }
+  },
+  {
+   "id": "node/7706889905",
+   "lat": 37.984882,
+   "lon": 23.733477,
+   "kind": "amenity/bar",
+   "name": "37",
+   "tags": {
+    "name": "37",
+    "amenity": "bar",
+    "addr:street": "Εμμανουήλ Μπενάκη",
+    "addr:housenumber": "37",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/234149076",
+   "lat": 37.978646,
+   "lon": 23.729759,
+   "kind": "shop/jewelry",
+   "name": "4 Queens",
+   "tags": {
+    "name": "4 Queens",
+    "shop": "jewelry",
+    "addr:street": "Μιλτιάδου",
+    "addr:housenumber": "3",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4047835069",
+   "lat": 37.977889,
+   "lon": 23.72935,
+   "kind": "shop/clothes",
+   "name": "4!",
+   "tags": {
+    "name": "4!",
+    "shop": "clothes",
+    "addr:street": "Αγίου Μάρκου",
+    "addr:housenumber": "2-6",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4030589367",
+   "lat": 37.977018,
+   "lon": 23.733336,
+   "kind": "amenity/bar",
+   "name": "42",
+   "tags": {
+    "name": "42",
+    "amenity": "bar",
+    "addr:street": "Κολοκοτρώνη",
+    "addr:housenumber": "3",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo 18:00-02:00"
+   }
+  },
+  {
+   "id": "node/4508177036",
+   "lat": 37.987301,
+   "lon": 23.724469,
+   "kind": "amenity/school",
+   "name": "42ο Γενικό Λύκειο Αθηνών",
+   "tags": {
+    "name": "42ο Γενικό Λύκειο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Μαιζώνος",
+    "addr:housenumber": "21-29",
+    "addr:city": "Αθήνα",
+    "website": "http://42lyk-athin.att.sch.gr"
+   }
+  },
+  {
+   "id": "node/12057501044",
+   "lat": 37.973732,
+   "lon": 23.729682,
+   "kind": "amenity/kindergarten",
+   "name": "46ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "46ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten",
+    "phone": "+30 210 3224084",
+    "website": "https://blogs.sch.gr/46nipath/"
+   }
+  },
+  {
+   "id": "node/1434352137",
+   "lat": 37.99055,
+   "lon": 23.721607,
+   "kind": "amenity/school",
+   "name": "4ο Γυμνάσιο-Λύκειο Αθηνών",
+   "tags": {
+    "name": "4ο Γυμνάσιο-Λύκειο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Εράτυρας"
+   }
+  },
+  {
+   "id": "node/4524011767",
+   "lat": 37.983947,
+   "lon": 23.718647,
+   "kind": "amenity/school",
+   "name": "4ο Εργαστηριακό Κέντρο Αθηνών",
+   "tags": {
+    "name": "4ο Εργαστηριακό Κέντρο Αθηνών",
+    "amenity": "school",
+    "phone": "+30 210 5229447",
+    "website": "http://4sek-a-athin.att.sch.gr/"
+   }
+  },
+  {
+   "id": "node/14204593358",
+   "lat": 37.981893,
+   "lon": 23.731384,
+   "kind": "shop/nuts",
+   "name": "5 Almonds",
+   "tags": {
+    "name": "5 Almonds",
+    "shop": "nuts"
+   }
+  },
+  {
+   "id": "node/5924567035",
+   "lat": 37.974743,
+   "lon": 23.7278,
+   "kind": "shop/yes",
+   "name": "5 little poems",
+   "tags": {
+    "name": "5 little poems",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/3939642772",
+   "lat": 37.985753,
+   "lon": 23.73324,
+   "kind": "amenity/bar",
+   "name": "5 δρόμοι",
+   "tags": {
+    "name": "5 δρόμοι",
+    "amenity": "bar",
+    "addr:street": "Σουλτάνη",
+    "addr:housenumber": "1",
+    "addr:city": "Αθήνα",
+    "opening_hours": "11:00-04:00"
+   }
+  },
+  {
+   "id": "way/332520657",
+   "lat": 37.982155,
+   "lon": 23.716372,
+   "kind": "amenity/bar",
+   "name": "500 μίλια μακριά",
+   "tags": {
+    "name": "500 μίλια μακριά",
+    "amenity": "bar",
+    "addr:street": "Σαλαμίνος",
+    "addr:housenumber": "43-45",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156854891",
+   "lat": 37.97931,
+   "lon": 23.738904,
+   "kind": "shop/dry_cleaning",
+   "name": "5àsec",
+   "tags": {
+    "name": "5àsec",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "way/449359969",
+   "lat": 37.986421,
+   "lon": 23.735872,
+   "kind": "amenity/school",
+   "name": "5ο Γυμνάσιο Αθηνών",
+   "tags": {
+    "name": "5ο Γυμνάσιο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Αραχώβης",
+    "addr:housenumber": "48",
+    "addr:postcode": "10681"
+   }
+  },
+  {
+   "id": "node/4524855099",
+   "lat": 37.982663,
+   "lon": 23.716982,
+   "kind": "amenity/school",
+   "name": "64ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "64ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/5113709545",
+   "lat": 37.986977,
+   "lon": 23.715754,
+   "kind": "amenity/school",
+   "name": "66ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "66ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/210103174",
+   "lat": 37.991941,
+   "lon": 23.719086,
+   "kind": "amenity/school",
+   "name": "67ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "67ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4508177037",
+   "lat": 37.990457,
+   "lon": 23.721596,
+   "kind": "amenity/school",
+   "name": "6ο Εσπερινό Γενικό Λύκειο Αθηνών",
+   "tags": {
+    "name": "6ο Εσπερινό Γενικό Λύκειο Αθηνών",
+    "amenity": "school",
+    "addr:street": "Σάμου",
+    "addr:housenumber": "46",
+    "addr:postcode": "10439",
+    "addr:city": "Αθήνα",
+    "phone": "+30 2108846561"
+   }
+  },
+  {
+   "id": "node/2887884746",
+   "lat": 37.976916,
+   "lon": 23.732861,
+   "kind": "amenity/bar",
+   "name": "7 Jokers",
+   "tags": {
+    "name": "7 Jokers",
+    "amenity": "bar",
+    "addr:street": "Βουλής",
+    "addr:housenumber": "7",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/7977117514",
+   "lat": 37.981723,
+   "lon": 23.726073,
+   "kind": "shop/jewelry",
+   "name": "7 seas",
+   "tags": {
+    "name": "7 seas",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3793382411",
+   "lat": 37.977554,
+   "lon": 23.725372,
+   "kind": "amenity/nightclub",
+   "name": "7 times",
+   "tags": {
+    "name": "7 times",
+    "amenity": "nightclub",
+    "addr:street": "Μιαούλη",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/5548784621",
+   "lat": 37.976754,
+   "lon": 23.722885,
+   "kind": "amenity/restaurant",
+   "name": "7 επτά",
+   "tags": {
+    "name": "7 επτά",
+    "amenity": "restaurant",
+    "addr:street": "Άστιγγος",
+    "addr:housenumber": "10",
+    "addr:postcode": "10555",
+    "addr:city": "Αθήνα",
+    "contact:phone": "+302103212010",
+    "contact:website": "https://eptarestaurantbar.gr/"
+   }
+  },
+  {
+   "id": "node/11770181872",
+   "lat": 37.975259,
+   "lon": 23.731251,
+   "kind": "shop/bakery",
+   "name": "72H",
+   "tags": {
+    "name": "72H",
+    "shop": "bakery",
+    "addr:street": "Μητροπόλεως",
+    "addr:housenumber": "27",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12057501043",
+   "lat": 37.973685,
+   "lon": 23.729706,
+   "kind": "amenity/school",
+   "name": "74ο Δημοτικό Σχολείο Αθηνών",
+   "tags": {
+    "name": "74ο Δημοτικό Σχολείο Αθηνών",
+    "amenity": "school",
+    "phone": "+30 210 3229133;+30 210 3215261",
+    "website": "https://74dim-athin.att.sch.gr/"
+   }
+  },
+  {
+   "id": "node/3395088119",
+   "lat": 37.985863,
+   "lon": 23.723496,
+   "kind": "amenity/cinema",
+   "name": "8 Downtown",
+   "tags": {
+    "name": "8 Downtown",
+    "amenity": "cinema",
+    "addr:street": "Καρόλου",
+    "addr:housenumber": "8",
+    "addr:postcode": "10437",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4524855098",
+   "lat": 37.982719,
+   "lon": 23.717109,
+   "kind": "amenity/kindergarten",
+   "name": "85ο Νηπιαγωγείο Αθηνών",
+   "tags": {
+    "name": "85ο Νηπιαγωγείο Αθηνών",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/448767850",
+   "lat": 37.985004,
+   "lon": 23.741376,
+   "kind": "amenity/arts_centre",
+   "name": "A - DASH",
+   "tags": {
+    "name": "A - DASH",
+    "amenity": "arts_centre",
+    "addr:street": "Ασκληπιού",
+    "addr:housenumber": "74",
+    "addr:postcode": "11471",
+    "addr:city": "Αθήνα",
+    "website": "https://a-dash.space"
+   }
+  },
+  {
+   "id": "node/11065886978",
+   "lat": 37.984124,
+   "lon": 23.737081,
+   "kind": "shop/clothes",
+   "name": "A dress on",
+   "tags": {
+    "name": "A dress on",
+    "shop": "clothes",
+    "addr:street": "Μαυρομιχάλη",
+    "addr:housenumber": "48",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156824928",
+   "lat": 37.978562,
+   "lon": 23.738352,
+   "kind": "shop/clothes",
+   "name": "A fil lingerie",
+   "tags": {
+    "name": "A fil lingerie",
+    "shop": "clothes",
+    "addr:street": "Σόλωνος",
+    "addr:housenumber": "22",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/251787098",
+   "lat": 37.976902,
+   "lon": 23.725863,
+   "kind": "tourism/hotel",
+   "name": "A for Athens",
+   "tags": {
+    "name": "A for Athens",
+    "tourism": "hotel",
+    "addr:street": "Μιαούλη",
+    "addr:housenumber": "2",
+    "website": "https://aforathens.com/"
+   }
+  },
+  {
+   "id": "node/10267990909",
+   "lat": 37.978513,
+   "lon": 23.730122,
+   "kind": "shop/gift",
+   "name": "A Future Perfect + Friends",
+   "tags": {
+    "name": "A Future Perfect + Friends",
+    "shop": "gift",
+    "addr:street": "Πραξιτέλους",
+    "addr:housenumber": "23",
+    "addr:postcode": "10562",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12409508900",
+   "lat": 37.976725,
+   "lon": 23.722955,
+   "kind": "amenity/restaurant",
+   "name": "A little taste of home",
+   "tags": {
+    "name": "A little taste of home",
+    "amenity": "restaurant",
+    "addr:street": "Άστιγγος",
+    "addr:housenumber": "8",
+    "addr:postcode": "10555",
+    "addr:city": "Αθήνα",
+    "phone": "+30 211 0011511",
+    "website": "https://alittletasteofhome.gr/"
+   }
+  },
+  {
+   "id": "node/10156855135",
+   "lat": 37.982934,
+   "lon": 23.734847,
+   "kind": "craft/jeweller",
+   "name": "A mano",
+   "tags": {
+    "name": "A mano",
+    "craft": "jeweller",
+    "addr:street": "Σόλωνος",
+    "addr:housenumber": "102",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 10:00-15:00"
+   }
+  },
+  {
+   "id": "node/4030594127",
+   "lat": 37.983982,
+   "lon": 23.738497,
+   "kind": "amenity/restaurant",
+   "name": "A Votre Santé",
+   "tags": {
+    "name": "A Votre Santé",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4049265806",
+   "lat": 37.978751,
+   "lon": 23.72941,
+   "kind": "shop/clothes",
+   "name": "A. D. CLUCI",
+   "tags": {
+    "name": "A. D. CLUCI",
+    "shop": "clothes",
+    "addr:street": "Μιλτιάδου",
+    "addr:housenumber": "6",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6062372341",
+   "lat": 37.974421,
+   "lon": 23.73252,
+   "kind": "shop/jewelry",
+   "name": "A. Leondarakis",
+   "tags": {
+    "name": "A. Leondarakis",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/10156805598",
+   "lat": 37.989749,
+   "lon": 23.729268,
+   "kind": "shop/kitchen",
+   "name": "A. Venos",
+   "tags": {
+    "name": "A. Venos",
+    "shop": "kitchen",
+    "addr:street": "3ης Σεπτεμβρίου",
+    "addr:housenumber": "51",
+    "phone": "+302105220694",
+    "website": "https://venos.com.gr/"
+   }
+  },
+  {
+   "id": "node/4047835076",
+   "lat": 37.978061,
+   "lon": 23.729332,
+   "kind": "shop/shoes",
+   "name": "a.one",
+   "tags": {
+    "name": "a.one",
+    "shop": "shoes",
+    "addr:street": "Αγίου Μάρκου",
+    "addr:housenumber": "8-12",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4049265803",
+   "lat": 37.978736,
+   "lon": 23.729254,
+   "kind": "shop/clothes",
+   "name": "A.R COLLECTION",
+   "tags": {
+    "name": "A.R COLLECTION",
+    "shop": "clothes",
+    "addr:street": "Μιλτιάδου",
+    "addr:housenumber": "10",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9091340717",
+   "lat": 37.976041,
+   "lon": 23.728146,
+   "kind": "shop/supermarket",
+   "name": "AB",
+   "tags": {
+    "name": "AB",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/13674218887",
+   "lat": 37.990302,
+   "lon": 23.721477,
+   "kind": "shop/supermarket",
+   "name": "AB Shop & Go",
+   "tags": {
+    "name": "AB Shop & Go",
+    "shop": "supermarket",
+    "addr:street": "Σάμου",
+    "addr:housenumber": "44",
+    "addr:postcode": "10439",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "phone": "+30 21 0821 0101",
+    "website": "https://www.ab.gr/el"
+   }
+  },
+  {
+   "id": "node/5988841490",
+   "lat": 37.977663,
+   "lon": 23.731369,
+   "kind": "office/educational_institution",
+   "name": "Abanico",
+   "tags": {
+    "name": "Abanico",
+    "office": "educational_institution",
+    "phone": "+302103251214",
+    "website": "https://abanico.gr"
+   }
+  },
+  {
+   "id": "node/10156772098",
+   "lat": 37.991472,
+   "lon": 23.729706,
+   "kind": "shop/bathroom_furnishing",
+   "name": "Abitare",
+   "tags": {
+    "name": "Abitare",
+    "shop": "bathroom_furnishing",
+    "addr:street": "3ης Σεπτεμβρίου",
+    "addr:housenumber": "73",
+    "addr:postcode": "10433",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo,We 10:00-15:00; Tu,Th,Fr 10:00-18:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/10902362512",
+   "lat": 37.975766,
+   "lon": 23.730382,
+   "kind": "tourism/hotel",
+   "name": "AboV Athens",
+   "tags": {
+    "name": "AboV Athens",
+    "tourism": "hotel",
+    "addr:street": "Φωκίωνος",
+    "addr:housenumber": "3",
+    "phone": "+30 2103220579",
+    "website": "https://hotels.cloudbeds.com/reservation/KaWb6N"
+   }
+  },
+  {
+   "id": "node/6727695612",
+   "lat": 37.978361,
+   "lon": 23.723461,
+   "kind": "leisure/dance",
+   "name": "Academia del Tango Studio",
+   "tags": {
+    "name": "Academia del Tango Studio",
+    "leisure": "dance"
+   }
+  },
+  {
+   "id": "way/398993534",
+   "lat": 37.979739,
+   "lon": 23.736078,
+   "kind": "tourism/hotel",
+   "name": "Academias Hotel, Autograph Collection",
+   "tags": {
+    "name": "Academias Hotel, Autograph Collection",
+    "tourism": "hotel",
+    "addr:postcode": "10672",
+    "addr:city": "Αθήνα",
+    "website": "https://www.academiashotel.com"
+   }
+  },
+  {
+   "id": "node/6503451047",
+   "lat": 37.974869,
+   "lon": 23.733244,
+   "kind": "amenity/fast_food",
+   "name": "Acai Athens",
+   "tags": {
+    "name": "Acai Athens",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4041788708",
+   "lat": 37.976269,
+   "lon": 23.730056,
+   "kind": "shop/fashion_accessories",
+   "name": "Accessorise",
+   "tags": {
+    "name": "Accessorise",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/13507514656",
+   "lat": 37.974865,
+   "lon": 23.734414,
+   "kind": "amenity/cafe",
+   "name": "Ace",
+   "tags": {
+    "name": "Ace",
+    "amenity": "cafe",
+    "addr:street": "Όθωνος",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/13346720609",
+   "lat": 37.984938,
+   "lon": 23.724308,
+   "kind": "tourism/hotel",
+   "name": "Achillion",
+   "tags": {
+    "name": "Achillion",
+    "tourism": "hotel",
+    "addr:street": "Αγίου Κωνσταντίνου",
+    "addr:housenumber": "32"
+   }
+  },
+  {
+   "id": "node/10827855116",
+   "lat": 37.990975,
+   "lon": 23.729836,
+   "kind": "amenity/parking",
+   "name": "Acropole",
+   "tags": {
+    "name": "Acropole",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/11148262226",
+   "lat": 37.977228,
+   "lon": 23.724607,
+   "kind": "tourism/hotel",
+   "name": "Acropolis City Life Boutique Hotel",
+   "tags": {
+    "name": "Acropolis City Life Boutique Hotel",
+    "tourism": "hotel",
+    "phone": "+30 2103219573",
+    "website": "https://www.acropoliscitylifehotel.eu/"
+   }
+  },
+  {
+   "id": "node/9221220153",
+   "lat": 37.976394,
+   "lon": 23.731602,
+   "kind": "amenity/bar",
+   "name": "Acropolis View Bar",
+   "tags": {
+    "name": "Acropolis View Bar",
+    "amenity": "bar",
+    "addr:street": "Διομείας",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "way/454677761",
+   "lat": 37.991121,
+   "lon": 23.724838,
+   "kind": "tourism/apartment",
+   "name": "Acropolis View Dream",
+   "tags": {
+    "name": "Acropolis View Dream",
+    "tourism": "apartment",
+    "addr:street": "Μιχαήλ Βόδα",
+    "addr:housenumber": "17",
+    "addr:postcode": "10439",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4030594134",
+   "lat": 37.982846,
+   "lon": 23.735503,
+   "kind": "amenity/post_office",
+   "name": "ACS - ΙΠΠΟΚΡΑΤΟΥΣ",
+   "tags": {
+    "name": "ACS - ΙΠΠΟΚΡΑΤΟΥΣ",
+    "amenity": "post_office",
+    "addr:street": "Ιπποκράτους",
+    "addr:housenumber": "33",
+    "phone": "+302103637010"
+   }
+  },
+  {
+   "id": "node/9857337055",
+   "lat": 37.984981,
+   "lon": 23.730621,
+   "kind": "amenity/post_office",
+   "name": "ACS - ΚΑΝΙΓΓΟΣ",
+   "tags": {
+    "name": "ACS - ΚΑΝΙΓΓΟΣ",
+    "amenity": "post_office",
+    "office": "courier",
+    "addr:street": "Κάνιγγος",
+    "addr:housenumber": "10",
+    "addr:postcode": "10677",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 0382 9023"
+   }
+  },
+  {
+   "id": "node/9857330180",
+   "lat": 37.975865,
+   "lon": 23.728832,
+   "kind": "amenity/post_office",
+   "name": "ACS - ΣΥΝΤΑΓΜΑ",
+   "tags": {
+    "name": "ACS - ΣΥΝΤΑΓΜΑ",
+    "amenity": "post_office",
+    "office": "courier",
+    "phone": "+302103310063"
+   }
+  },
+  {
+   "id": "node/12899147208",
+   "lat": 37.989017,
+   "lon": 23.725781,
+   "kind": "amenity/post_office",
+   "name": "ACS Courier",
+   "tags": {
+    "name": "ACS Courier",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "node/4044366138",
+   "lat": 37.977025,
+   "lon": 23.731962,
+   "kind": "shop/jewelry",
+   "name": "actipis",
+   "tags": {
+    "name": "actipis",
+    "shop": "jewelry",
+    "addr:street": "Λέκκα",
+    "addr:housenumber": "16-18",
+    "addr:postcode": "10562",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9738264516",
+   "lat": 37.977805,
+   "lon": 23.737568,
+   "kind": "shop/clothes",
+   "name": "adda",
+   "tags": {
+    "name": "adda",
+    "shop": "clothes",
+    "addr:street": "Ακαδημίας",
+    "addr:housenumber": "16",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4782413644",
+   "lat": 37.993383,
+   "lon": 23.727688,
+   "kind": "shop/convenience",
+   "name": "Addis Market",
+   "tags": {
+    "name": "Addis Market",
+    "shop": "convenience",
+    "addr:street": "Χέυδεν",
+    "addr:housenumber": "31",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4744424022",
+   "lat": 37.993737,
+   "lon": 23.727206,
+   "kind": "shop/convenience",
+   "name": "Adel",
+   "tags": {
+    "name": "Adel",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/449494409",
+   "lat": 37.982996,
+   "lon": 23.726777,
+   "kind": "tourism/hotel",
+   "name": "Adia Aluma Athens, Curio Collection by Hilton",
+   "tags": {
+    "name": "Adia Aluma Athens, Curio Collection by Hilton",
+    "tourism": "hotel",
+    "addr:street": "Λυκούργου",
+    "addr:housenumber": "18",
+    "addr:postcode": "10552",
+    "addr:city": "Athens",
+    "phone": "+30 21 4444 8946",
+    "website": "https://www.hilton.com/en/hotels/athadqq-adia-aluma-athens/"
+   }
+  },
+  {
+   "id": "node/4041788712",
+   "lat": 37.97629,
+   "lon": 23.729879,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports",
+    "addr:street": "Ερμού",
+    "addr:housenumber": "44",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10185563451",
+   "lat": 37.976731,
+   "lon": 23.728759,
+   "kind": "shop/clothes",
+   "name": "Adidas Originals",
+   "tags": {
+    "name": "Adidas Originals",
+    "shop": "clothes",
+    "addr:street": "Αθηναΐδος",
+    "addr:housenumber": "5",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/11544285627",
+   "lat": 37.976393,
+   "lon": 23.727784,
+   "kind": "shop/sports",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "shop": "sports",
+    "addr:street": "Ερμού",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/449405521",
+   "lat": 37.984402,
+   "lon": 23.731307,
+   "kind": "shop/clothes",
+   "name": "Admiral",
+   "tags": {
+    "name": "Admiral",
+    "shop": "clothes",
+    "addr:street": "Θεμιστοκλέους",
+    "addr:housenumber": "14",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/13198665464",
+   "lat": 37.985793,
+   "lon": 23.731899,
+   "kind": "shop/photo",
+   "name": "AdoPhoto",
+   "tags": {
+    "name": "AdoPhoto",
+    "shop": "photo",
+    "addr:street": "Πατουσά",
+    "addr:housenumber": "1",
+    "addr:postcode": "10677",
+    "addr:city": "Αθήνα",
+    "phone": "+30 210 3304544; +30 210 3847157",
+    "website": "https://www.adophoto.gr/"
+   }
+  },
+  {
+   "id": "node/3803531171",
+   "lat": 37.974726,
+   "lon": 23.727779,
+   "kind": "tourism/hotel",
+   "name": "Adrian",
+   "tags": {
+    "name": "Adrian",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/3793377805",
+   "lat": 37.976068,
+   "lon": 23.726105,
+   "kind": "office/travel_agent",
+   "name": "Adrianos Travel",
+   "tags": {
+    "name": "Adrianos Travel",
+    "office": "travel_agent",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9487303029",
+   "lat": 37.986533,
+   "lon": 23.721298,
+   "kind": "amenity/fuel",
+   "name": "Aegean",
+   "tags": {
+    "name": "Aegean",
+    "amenity": "fuel",
+    "addr:street": "Χίου",
+    "addr:housenumber": "2",
+    "addr:postcode": "10437",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/195310582",
+   "lat": 37.978357,
+   "lon": 23.734265,
+   "kind": "amenity/university",
+   "name": "Aegean College",
+   "tags": {
+    "name": "Aegean College",
+    "amenity": "university",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "17",
+    "addr:city": "Αθήνα",
+    "contact:phone": "+30 210 3211228",
+    "contact:website": "https://aegeancollege.gr"
+   }
+  },
+  {
+   "id": "node/13633235785",
+   "lat": 37.986468,
+   "lon": 23.721356,
+   "kind": "shop/car_repair",
+   "name": "Aegean Λιπαντήριο",
+   "tags": {
+    "name": "Aegean Λιπαντήριο",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/13633347208",
+   "lat": 37.986524,
+   "lon": 23.72137,
+   "kind": "amenity/car_wash",
+   "name": "Aegean Πλυντήριο",
+   "tags": {
+    "name": "Aegean Πλυντήριο",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/3960526444",
+   "lat": 37.97606,
+   "lon": 23.726167,
+   "kind": "amenity/bureau_de_change",
+   "name": "Aego exchange",
+   "tags": {
+    "name": "Aego exchange",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/9670886989",
+   "lat": 37.993568,
+   "lon": 23.72938,
+   "kind": "shop/mobile_phone",
+   "name": "Afghan mobile shop",
+   "tags": {
+    "name": "Afghan mobile shop",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/4040346554",
+   "lat": 37.977339,
+   "lon": 23.736669,
+   "kind": "shop/bathroom_furnishing",
+   "name": "Afoi Deli",
+   "tags": {
+    "name": "Afoi Deli",
+    "shop": "bathroom_furnishing"
+   }
+  },
+  {
+   "id": "node/2051116435",
+   "lat": 37.983121,
+   "lon": 23.736648,
+   "kind": "amenity/bar",
+   "name": "After Dark",
+   "tags": {
+    "name": "After Dark",
+    "amenity": "bar",
+    "addr:street": "Διδότου",
+    "addr:housenumber": "31"
+   }
+  },
+  {
+   "id": "node/4041600219",
+   "lat": 37.976171,
+   "lon": 23.731798,
+   "kind": "amenity/restaurant",
+   "name": "Agavita",
+   "tags": {
+    "name": "Agavita",
+    "amenity": "restaurant",
+    "addr:street": "Διομείας",
+    "addr:housenumber": "10-12",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/929917389",
+   "lat": 37.973871,
+   "lon": 23.725171,
+   "kind": "amenity/place_of_worship",
+   "name": "Agia Paraskevi",
+   "tags": {
+    "name": "Agia Paraskevi",
+    "amenity": "place_of_worship",
+    "opening_hours": "We-Fr 10:30-18:00; Sa 10:30-20:00; Su 07:00-18:00"
+   }
+  },
+  {
+   "id": "node/4049187121",
+   "lat": 37.978474,
+   "lon": 23.729063,
+   "kind": "shop/clothes",
+   "name": "Aida",
+   "tags": {
+    "name": "Aida",
+    "shop": "clothes",
+    "addr:street": "Αγίου Μάρκου",
+    "addr:housenumber": "15",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/13087490501",
+   "lat": 37.97869,
+   "lon": 23.728048,
+   "kind": "amenity/restaurant",
+   "name": "Aioliki Odos",
+   "tags": {
+    "name": "Aioliki Odos",
+    "amenity": "restaurant",
+    "addr:street": "Αιόλου",
+    "addr:housenumber": "57",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156863428",
+   "lat": 37.98454,
+   "lon": 23.726954,
+   "kind": "office/travel_agent",
+   "name": "Aj",
+   "tags": {
+    "name": "Aj",
+    "office": "travel_agent"
+   }
+  },
+  {
+   "id": "node/4018225127",
+   "lat": 37.980157,
+   "lon": 23.736853,
+   "kind": "shop/hairdresser",
+   "name": "Aki Pierro",
+   "tags": {
+    "name": "Aki Pierro",
+    "shop": "hairdresser",
+    "addr:street": "Σόλωνος",
+    "addr:housenumber": "45",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/11559413174",
+   "lat": 37.979577,
+   "lon": 23.73243,
+   "kind": "amenity/restaurant",
+   "name": "Akira",
+   "tags": {
+    "name": "Akira",
+    "amenity": "restaurant",
+    "addr:street": "Galleria Κοραή",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4222226791",
+   "lat": 37.977555,
+   "lon": 23.723676,
+   "kind": "amenity/restaurant",
+   "name": "Akordeon Restaurant",
+   "tags": {
+    "name": "Akordeon Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Χριστοκοπίδου",
+    "addr:housenumber": "7",
+    "phone": "+302103253703"
+   }
+  },
+  {
+   "id": "node/2517499412",
+   "lat": 37.991983,
+   "lon": 23.727315,
+   "kind": "craft/tailor",
+   "name": "Aktar",
+   "tags": {
+    "name": "Aktar",
+    "craft": "tailor"
+   }
+  },
+  {
+   "id": "node/9524505023",
+   "lat": 37.994699,
+   "lon": 23.727037,
+   "kind": "shop/gift",
+   "name": "Al Ahlam",
+   "tags": {
+    "name": "Al Ahlam",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/12951230393",
+   "lat": 37.987098,
+   "lon": 23.727015,
+   "kind": "amenity/restaurant",
+   "name": "Al Dimashqi",
+   "tags": {
+    "name": "Al Dimashqi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12382682629",
+   "lat": 37.99047,
+   "lon": 23.727972,
+   "kind": "shop/convenience",
+   "name": "Al Faiz",
+   "tags": {
+    "name": "Al Faiz",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10156845299",
+   "lat": 37.985426,
+   "lon": 23.72718,
+   "kind": "shop/convenience",
+   "name": "Al Hayat",
+   "tags": {
+    "name": "Al Hayat",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10156823588",
+   "lat": 37.985509,
+   "lon": 23.727207,
+   "kind": "shop/hairdresser",
+   "name": "Al Karam",
+   "tags": {
+    "name": "Al Karam",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/4494224406",
+   "lat": 37.982309,
+   "lon": 23.725537,
+   "kind": "shop/perfumery",
+   "name": "Al Kimija",
+   "tags": {
+    "name": "Al Kimija",
+    "shop": "perfumery",
+    "addr:street": "Αναξαγόρα",
+    "addr:housenumber": "9",
+    "opening_hours": "Mo-Fr 08:30-16:30; Sa 09:00-15:00",
+    "phone": "+30 21 0523 7915",
+    "website": "https://www.platon.com.gr"
+   }
+  },
+  {
+   "id": "node/13362045301",
+   "lat": 37.984349,
+   "lon": 23.734364,
+   "kind": "amenity/restaurant",
+   "name": "Al Kufyia",
+   "tags": {
+    "name": "Al Kufyia",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12382477214",
+   "lat": 37.992042,
+   "lon": 23.726272,
+   "kind": "amenity/restaurant",
+   "name": "Al-Nur",
+   "tags": {
+    "name": "Al-Nur",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12646040515",
+   "lat": 37.975024,
+   "lon": 23.733686,
+   "kind": "amenity/fast_food",
+   "name": "AlAbdalla",
+   "tags": {
+    "name": "AlAbdalla",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/3703929512",
+   "lat": 37.982649,
+   "lon": 23.73254,
+   "kind": "shop/shoes",
+   "name": "Alamoda",
+   "tags": {
+    "name": "Alamoda",
+    "shop": "shoes",
+    "addr:street": "Χαριλάου Τρικούπη",
+    "addr:housenumber": "5",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156809038",
+   "lat": 37.990197,
+   "lon": 23.726934,
+   "kind": "amenity/cafe",
+   "name": "Albara",
+   "tags": {
+    "name": "Albara",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/9524507032",
+   "lat": 37.991208,
+   "lon": 23.726725,
+   "kind": "shop/convenience",
+   "name": "Albasha",
+   "tags": {
+    "name": "Albasha",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/14365741892",
+   "lat": 37.987847,
+   "lon": 23.734921,
+   "kind": "shop/clothes",
+   "name": "aldebaran",
+   "tags": {
+    "name": "aldebaran",
+    "shop": "clothes",
+    "addr:street": "Τοσίτσα",
+    "addr:housenumber": "18",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4406473511",
+   "lat": 37.986903,
+   "lon": 23.737108,
+   "kind": "shop/garden_centre",
+   "name": "Alegre",
+   "tags": {
+    "name": "Alegre",
+    "shop": "garden_centre"
+   }
+  },
+  {
+   "id": "node/5483686472",
+   "lat": 37.975516,
+   "lon": 23.727785,
+   "kind": "shop/yes",
+   "name": "Alexander",
+   "tags": {
+    "name": "Alexander",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/455685178",
+   "lat": 37.984721,
+   "lon": 23.721543,
+   "kind": "amenity/restaurant",
+   "name": "Alexander the Great",
+   "tags": {
+    "name": "Alexander the Great",
+    "amenity": "restaurant",
+    "addr:street": "Μεγάλου Αλεξάνδρου",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Su 13:00-24:00"
+   }
+  },
+  {
+   "id": "node/9274659910",
+   "lat": 37.985399,
+   "lon": 23.719336,
+   "kind": "amenity/fast_food",
+   "name": "Alexander's",
+   "tags": {
+    "name": "Alexander's",
+    "amenity": "fast_food",
+    "addr:street": "Λένορμαν",
+    "addr:housenumber": "4",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/2878494103",
+   "lat": 37.981805,
+   "lon": 23.726237,
+   "kind": "shop/wholesale",
+   "name": "Alexandros Pavlou Stremmenos",
+   "tags": {
+    "name": "Alexandros Pavlou Stremmenos",
+    "shop": "wholesale",
+    "addr:street": "Σωκράτους",
+    "addr:housenumber": "18",
+    "addr:postcode": "10552",
+    "addr:city": "Αθήνα",
+    "phone": "+30 2105222545"
+   }
+  },
+  {
+   "id": "node/4040141539",
+   "lat": 37.9766,
+   "lon": 23.734034,
+   "kind": "shop/jewelry",
+   "name": "Alexopoulos",
+   "tags": {
+    "name": "Alexopoulos",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4040161760",
+   "lat": 37.976414,
+   "lon": 23.733802,
+   "kind": "shop/jewelry",
+   "name": "Alfred Martin",
+   "tags": {
+    "name": "Alfred Martin",
+    "shop": "jewelry",
+    "addr:street": "Καραγιώργη Σερβίας",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/13674244612",
+   "lat": 37.982994,
+   "lon": 23.730441,
+   "kind": "shop/bag",
+   "name": "Alhimistis Bags",
+   "tags": {
+    "name": "Alhimistis Bags",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/14205761301",
+   "lat": 37.987668,
+   "lon": 23.726018,
+   "kind": "amenity/restaurant",
+   "name": "Ali Meraki",
+   "tags": {
+    "name": "Ali Meraki",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13111160042",
+   "lat": 37.985766,
+   "lon": 23.733483,
+   "kind": "amenity/bar",
+   "name": "Alibi",
+   "tags": {
+    "name": "Alibi",
+    "amenity": "bar",
+    "addr:street": "Θεμιστοκλέους",
+    "addr:housenumber": "43-45"
+   }
+  },
+  {
+   "id": "node/4041788692",
+   "lat": 37.97621,
+   "lon": 23.730448,
+   "kind": "shop/jewelry",
+   "name": "Alibi",
+   "tags": {
+    "name": "Alibi",
+    "shop": "jewelry",
+    "addr:street": "Ερμού",
+    "addr:housenumber": "36-38",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/7850788793",
+   "lat": 37.976425,
+   "lon": 23.723264,
+   "kind": "shop/bag",
+   "name": "Alibi",
+   "tags": {
+    "name": "Alibi",
+    "shop": "bag",
+    "website": "https://www.alibi.gr/"
+   }
+  },
+  {
+   "id": "node/5403604482",
+   "lat": 37.979661,
+   "lon": 23.723483,
+   "kind": "tourism/gallery",
+   "name": "Alibi Gallery",
+   "tags": {
+    "name": "Alibi Gallery",
+    "tourism": "gallery",
+    "addr:street": "Σαρρή",
+    "addr:housenumber": "12",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4041600220",
+   "lat": 37.97626,
+   "lon": 23.731804,
+   "kind": "amenity/fast_food",
+   "name": "Aliola's",
+   "tags": {
+    "name": "Aliola's",
+    "amenity": "fast_food",
+    "addr:street": "Διομείας",
+    "addr:housenumber": "10-12",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10080151013",
+   "lat": 37.982595,
+   "lon": 23.727774,
+   "kind": "shop/houseware",
+   "name": "All about",
+   "tags": {
+    "name": "All about",
+    "shop": "houseware",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "54",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5420938128",
+   "lat": 37.982629,
+   "lon": 23.724423,
+   "kind": "amenity/hookah_lounge",
+   "name": "All About Hookah",
+   "tags": {
+    "name": "All About Hookah",
+    "amenity": "hookah_lounge",
+    "addr:street": "Παναγή Τσαλδάρη",
+    "addr:housenumber": "28",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156792273",
+   "lat": 37.992083,
+   "lon": 23.727105,
+   "kind": "office/travel_agent",
+   "name": "All day travel",
+   "tags": {
+    "name": "All day travel",
+    "office": "travel_agent"
+   }
+  },
+  {
+   "id": "node/5403603658",
+   "lat": 37.979502,
+   "lon": 23.723507,
+   "kind": "shop/alcohol",
+   "name": "All drinks",
+   "tags": {
+    "name": "All drinks",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/10798999051",
+   "lat": 37.983708,
+   "lon": 23.729675,
+   "kind": "shop/e-cigarette",
+   "name": "All of vape",
+   "tags": {
+    "name": "All of vape",
+    "shop": "e-cigarette",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "69",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo,We 09:00-20:00; Tu,Th,Fr 09:00-21:00; Sa 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/5657745357",
+   "lat": 37.97743,
+   "lon": 23.737943,
+   "kind": "tourism/gallery",
+   "name": "Allouche-Benias Gallery",
+   "tags": {
+    "name": "Allouche-Benias Gallery",
+    "tourism": "gallery",
+    "addr:street": "Κανάρη",
+    "addr:housenumber": "1",
+    "addr:postcode": "10671",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5244995868",
+   "lat": 37.985807,
+   "lon": 23.730061,
+   "kind": "shop/bookmaker",
+   "name": "allwyn",
+   "tags": {
+    "name": "allwyn",
+    "shop": "bookmaker",
+    "addr:street": "Χαλκοκονδύλη",
+    "addr:housenumber": "9",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/13824597483",
+   "lat": 37.975422,
+   "lon": 23.733651,
+   "kind": "shop/bookmaker",
+   "name": "Allwyn",
+   "tags": {
+    "name": "Allwyn",
+    "shop": "bookmaker"
+   }
+  },
+  {
+   "id": "node/4030593755",
+   "lat": 37.983082,
+   "lon": 23.736368,
+   "kind": "shop/bookmaker",
+   "name": "Allwyn",
+   "tags": {
+    "name": "Allwyn",
+    "shop": "bookmaker",
+    "addr:street": "Ιπποκράτους",
+    "addr:housenumber": "34"
+   }
+  },
+  {
+   "id": "node/4611730268",
+   "lat": 37.98928,
+   "lon": 23.729148,
+   "kind": "shop/bookmaker",
+   "name": "Allwyn",
+   "tags": {
+    "name": "Allwyn",
+    "shop": "bookmaker",
+    "addr:street": "3ης Σεπτεμβρίου",
+    "addr:housenumber": "45"
+   }
+  },
+  {
+   "id": "node/7197230328",
+   "lat": 37.991927,
+   "lon": 23.73111,
+   "kind": "shop/bookmaker",
+   "name": "Allwyn",
+   "tags": {
+    "name": "Allwyn",
+    "shop": "bookmaker",
+    "addr:street": "Πατησίων",
+    "addr:housenumber": "71",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/7947705772",
+   "lat": 37.994055,
+   "lon": 23.730304,
+   "kind": "shop/travel_agency",
+   "name": "Almos Travel",
+   "tags": {
+    "name": "Almos Travel",
+    "shop": "travel_agency",
+    "addr:street": "3ης Σεπτεμβρίου",
+    "addr:housenumber": "99",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4375126594",
+   "lat": 37.982211,
+   "lon": 23.732192,
+   "kind": "shop/outdoor",
+   "name": "Alpamayo Pro",
+   "tags": {
+    "name": "Alpamayo Pro",
+    "shop": "outdoor",
+    "addr:street": "Χαριλάου Τρικούπη",
+    "addr:housenumber": "6-10",
+    "addr:postcode": "10679",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Tu 10:00-15:00; We-Fr 10:00-20:00; Sa 10:00-16:00; Su off",
+    "contact:phone": "+30 210 3627032",
+    "contact:website": "https://www.alpamayopro.gr/"
+   }
+  },
+  {
+   "id": "node/12833618354",
+   "lat": 37.980046,
+   "lon": 23.732075,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/3784563535",
+   "lat": 37.981096,
+   "lon": 23.732072,
+   "kind": "amenity/atm",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/3960522411",
+   "lat": 37.978111,
+   "lon": 23.735108,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "14",
+    "addr:postcode": "10671",
+    "opening_hours": "Mo-Fr 08:00-14:00",
+    "phone": "+30 21 0338 8320",
+    "website": "https://alpha.gr"
+   }
+  },
+  {
+   "id": "node/4017013966",
+   "lat": 37.980701,
+   "lon": 23.725161,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank",
+    "addr:street": "Θεάτρου",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/6199577985",
+   "lat": 37.981251,
+   "lon": 23.73191,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "45"
+   }
+  },
+  {
+   "id": "node/7188340222",
+   "lat": 37.987567,
+   "lon": 23.729333,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank",
+    "addr:street": "Στουρνάρη",
+    "addr:housenumber": "55",
+    "addr:postcode": "10432",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Fr 08:00-14:00",
+    "phone": "+30 21 0524 1484",
+    "website": "https://alpha.gr"
+   }
+  },
+  {
+   "id": "node/9146995907",
+   "lat": 37.978049,
+   "lon": 23.72665,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "16",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/170993798",
+   "lat": 37.980847,
+   "lon": 23.731372,
+   "kind": "amenity/bank",
+   "name": "Alpha Bank",
+   "tags": {
+    "name": "Alpha Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/12793512261",
+   "lat": 37.98108,
+   "lon": 23.731377,
+   "kind": "amenity/arts_centre",
+   "name": "Alpha Bank – Πολιτιστικά",
+   "tags": {
+    "name": "Alpha Bank – Πολιτιστικά",
+    "amenity": "arts_centre",
+    "addr:street": "Πεσμαζόγλου",
+    "addr:housenumber": "12-14",
+    "addr:postcode": "10564",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Fr 08:30-14:30",
+    "contact:phone": "+30 210 3262465",
+    "contact:website": "https://www.alphapolitismos.gr/el/politistiko-katastima-alpha-bank/"
+   }
+  },
+  {
+   "id": "node/12793512262",
+   "lat": 37.980618,
+   "lon": 23.731292,
+   "kind": "amenity/arts_centre",
+   "name": "Alpha Bank – Πολιτιστικά",
+   "tags": {
+    "name": "Alpha Bank – Πολιτιστικά",
+    "amenity": "arts_centre",
+    "addr:street": "Στοά Νικολούδη",
+    "contact:phone": "+30 210 3262465",
+    "contact:website": "https://www.alphapolitismos.gr/el/politistiko-katastima-alpha-bank/"
+   }
+  },
+  {
+   "id": "node/5846365342",
+   "lat": 37.983561,
+   "lon": 23.727182,
+   "kind": "shop/mobile_phone",
+   "name": "Alpha Global Telecom",
+   "tags": {
+    "name": "Alpha Global Telecom",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/10174055177",
+   "lat": 37.98499,
+   "lon": 23.740139,
+   "kind": "amenity/atm",
+   "name": "Alphabank",
+   "tags": {
+    "name": "Alphabank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/3267586925",
+   "lat": 37.981886,
+   "lon": 23.716613,
+   "kind": "amenity/bar",
+   "name": "Alphaville",
+   "tags": {
+    "name": "Alphaville",
+    "amenity": "bar",
+    "addr:street": "Σαλαμίνος",
+    "addr:housenumber": "39",
+    "addr:postcode": "10435",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4187421566",
+   "lat": 37.979853,
+   "lon": 23.739267,
+   "kind": "amenity/restaurant",
+   "name": "Altamira",
+   "tags": {
+    "name": "Altamira",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14204602901",
+   "lat": 37.976812,
+   "lon": 23.722549,
+   "kind": "tourism/hotel",
+   "name": "Altar Suites",
+   "tags": {
+    "name": "Altar Suites",
+    "tourism": "hotel",
+    "addr:street": "Άστιγγος",
+    "addr:housenumber": "11",
+    "addr:postcode": "10555"
+   }
+  },
+  {
+   "id": "node/5994696143",
+   "lat": 37.986974,
+   "lon": 23.740311,
+   "kind": "tourism/hotel",
+   "name": "Alter Athens",
+   "tags": {
+    "name": "Alter Athens",
+    "tourism": "hotel",
+    "addr:street": "Ζωοδόχου Πηγής",
+    "addr:housenumber": "100",
+    "addr:postcode": "11473",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 0330 0397",
+    "website": "https://www.alterathens.gr"
+   }
+  },
+  {
+   "id": "node/11375462325",
+   "lat": 37.979049,
+   "lon": 23.737971,
+   "kind": "leisure/fitness_centre",
+   "name": "Alterlife",
+   "tags": {
+    "name": "Alterlife",
+    "leisure": "fitness_centre",
+    "addr:street": "Σόλωνος",
+    "addr:housenumber": "30",
+    "opening_hours": "Mo-Fr 07:30-23:00; Sa 10:00-18:00",
+    "phone": "+30 21 0361 7740",
+    "website": "https://alterlife.gr/gymnastiria-kolonaki"
+   }
+  },
+  {
+   "id": "node/7041099461",
+   "lat": 37.992598,
+   "lon": 23.731292,
+   "kind": "amenity/cafe",
+   "name": "Alto",
+   "tags": {
+    "name": "Alto",
+    "amenity": "cafe",
+    "addr:street": "Πατησίων",
+    "addr:housenumber": "77-79",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6328494354",
+   "lat": 37.988355,
+   "lon": 23.72921,
+   "kind": "shop/furniture",
+   "name": "Alva",
+   "tags": {
+    "name": "Alva",
+    "shop": "furniture",
+    "addr:street": "3ης Σεπτεμβρίου",
+    "addr:housenumber": "44",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5994375785",
+   "lat": 37.986209,
+   "lon": 23.721419,
+   "kind": "shop/travel_agency",
+   "name": "Alvavel",
+   "tags": {
+    "name": "Alvavel",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/5173881521",
+   "lat": 37.977825,
+   "lon": 23.722966,
+   "kind": "amenity/restaurant",
+   "name": "Alysso",
+   "tags": {
+    "name": "Alysso",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14205786177",
+   "lat": 37.992255,
+   "lon": 23.726121,
+   "kind": "shop/convenience",
+   "name": "Amal",
+   "tags": {
+    "name": "Amal",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/1753890112",
+   "lat": 37.994773,
+   "lon": 23.727321,
+   "kind": "shop/supermarket",
+   "name": "Aman",
+   "tags": {
+    "name": "Aman",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/6060756580",
+   "lat": 37.974812,
+   "lon": 23.733237,
+   "kind": "amenity/cafe",
+   "name": "Amandine",
+   "tags": {
+    "name": "Amandine",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5568961478",
+   "lat": 37.98152,
+   "lon": 23.722704,
+   "kind": "shop/convenience",
+   "name": "Amar Dream",
+   "tags": {
+    "name": "Amar Dream",
+    "shop": "convenience",
+    "addr:street": "Παναγή Τσαλδάρη (Πειραιώς)",
+    "addr:housenumber": "37",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/14281839701",
+   "lat": 37.976264,
+   "lon": 23.731789,
+   "kind": "amenity/restaurant",
+   "name": "Amaranthos Greek Restaurant Athens",
+   "tags": {
+    "name": "Amaranthos Greek Restaurant Athens",
+    "amenity": "restaurant",
+    "addr:street": "Ερμού",
+    "addr:housenumber": "18",
+    "addr:postcode": "105 63",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+30 694 037 5347"
+   }
+  },
+  {
+   "id": "node/12382627165",
+   "lat": 37.990504,
+   "lon": 23.727736,
+   "kind": "shop/perfumery",
+   "name": "Amarilio",
+   "tags": {
+    "name": "Amarilio",
+    "shop": "perfumery"
+   }
+  },
+  {
+   "id": "node/11229036927",
+   "lat": 37.993124,
+   "lon": 23.731416,
+   "kind": "shop/mobile_phone",
+   "name": "Amaze",
+   "tags": {
+    "name": "Amaze",
+    "shop": "mobile_phone",
+    "addr:street": "Πατησίων",
+    "addr:housenumber": "81",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/2609742633",
+   "lat": 37.975175,
+   "lon": 23.731863,
+   "kind": "tourism/hotel",
+   "name": "Amazon Hotel",
+   "tags": {
+    "name": "Amazon Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4047776190",
+   "lat": 37.977742,
+   "lon": 23.729939,
+   "kind": "amenity/bar",
+   "name": "Amber",
+   "tags": {
+    "name": "Amber",
+    "amenity": "bar",
+    "addr:street": "Κολοκοτρώνη",
+    "addr:housenumber": "36",
+    "addr:postcode": "10562",
+    "addr:city": "Αθήνα",
+    "phone": "+30 210 322 7757",
+    "website": "https://amberathens.gr/"
+   }
+  },
+  {
+   "id": "node/1753890248",
+   "lat": 37.992782,
+   "lon": 23.727144,
+   "kind": "shop/dry_cleaning",
+   "name": "American",
+   "tags": {
+    "name": "American",
+    "shop": "dry_cleaning",
+    "addr:street": "Αχαρνών",
+    "addr:housenumber": "76",
+    "addr:postcode": "10434",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6402054941",
+   "lat": 37.986956,
+   "lon": 23.727247,
+   "kind": "shop/laundry",
+   "name": "American Laundry System",
+   "tags": {
+    "name": "American Laundry System",
+    "shop": "laundry",
+    "addr:street": "Καποδιστρίου",
+    "addr:housenumber": "52",
+    "addr:postcode": "10432",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6528176116",
+   "lat": 37.987444,
+   "lon": 23.729705,
+   "kind": "shop/travel_agency",
+   "name": "American Tours Services",
+   "tags": {
+    "name": "American Tours Services",
+    "shop": "travel_agency",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10289768231",
+   "lat": 37.985624,
+   "lon": 23.731895,
+   "kind": "amenity/cafe",
+   "name": "Amor",
+   "tags": {
+    "name": "Amor",
+    "amenity": "cafe",
+    "addr:street": "Κλεισόβης",
+    "addr:housenumber": "12",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4682121551",
+   "lat": 37.979843,
+   "lon": 23.732575,
+   "kind": "amenity/cafe",
+   "name": "Amouage",
+   "tags": {
+    "name": "Amouage",
+    "amenity": "cafe",
+    "addr:street": "Κοραή",
+    "addr:postcode": "10564",
+    "addr:city": "Αθήνα",
+    "contact:phone": "+30 210 3218429"
+   }
+  },
+  {
+   "id": "node/10156859276",
+   "lat": 37.9851,
+   "lon": 23.727099,
+   "kind": "tourism/apartment",
+   "name": "Amvrosia",
+   "tags": {
+    "name": "Amvrosia",
+    "tourism": "apartment",
+    "addr:street": "Σωκράτους",
+    "addr:housenumber": "52"
+   }
+  },
+  {
+   "id": "node/5181320237",
+   "lat": 37.99338,
+   "lon": 23.727747,
+   "kind": "shop/hairdresser",
+   "name": "Anahita",
+   "tags": {
+    "name": "Anahita",
+    "shop": "hairdresser",
+    "addr:street": "Χέυδεν",
+    "addr:housenumber": "31",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6502820639",
+   "lat": 37.981866,
+   "lon": 23.716051,
+   "kind": "amenity/arts_centre",
+   "name": "Anasa",
+   "tags": {
+    "name": "Anasa",
+    "amenity": "arts_centre",
+    "phone": "+30 6932382313",
+    "website": "https://www.anasa.org.gr/"
+   }
+  },
+  {
+   "id": "node/4047835050",
+   "lat": 37.977901,
+   "lon": 23.729806,
+   "kind": "shop/bag",
+   "name": "ANASTASIA",
+   "tags": {
+    "name": "ANASTASIA",
+    "shop": "bag",
+    "addr:street": "Λεωχάρους",
+    "addr:housenumber": "3",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/3987829314",
+   "lat": 37.97628,
+   "lon": 23.732708,
+   "kind": "shop/shoes",
+   "name": "Anatomic step",
+   "tags": {
+    "name": "Anatomic step",
+    "shop": "shoes",
+    "addr:street": "Βουλής",
+    "addr:housenumber": "15",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα",
+    "phone": "+30 210 32 555 40",
+    "website": "http://anatomic.gr/"
+   }
+  },
+  {
+   "id": "node/4040067148",
+   "lat": 37.976852,
+   "lon": 23.733702,
+   "kind": "shop/hairdresser",
+   "name": "Anber",
+   "tags": {
+    "name": "Anber",
+    "shop": "hairdresser",
+    "addr:street": "Σταδίου",
+    "addr:housenumber": "5",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/10156824185",
+   "lat": 37.977145,
+   "lon": 23.72763,
+   "kind": "amenity/restaurant",
+   "name": "Ancho",
+   "tags": {
+    "name": "Ancho",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6065233493",
+   "lat": 37.976935,
+   "lon": 23.722431,
+   "kind": "tourism/apartment",
+   "name": "Ancient Agora Apartments",
+   "tags": {
+    "name": "Ancient Agora Apartments",
+    "tourism": "apartment",
+    "website": "https://www.ancientagoraapartments.eu/"
+   }
+  },
+  {
+   "id": "node/13513482119",
+   "lat": 37.976009,
+   "lon": 23.724041,
+   "kind": "tourism/hotel",
+   "name": "Ancient Agora Plaka",
+   "tags": {
+    "name": "Ancient Agora Plaka",
+    "tourism": "hotel",
+    "addr:street": "Αδριανού",
+    "addr:housenumber": "27",
+    "website": "https://www.ancientagoraplaka.gr/"
+   }
+  },
+  {
+   "id": "node/10655488936",
+   "lat": 37.975865,
+   "lon": 23.723208,
+   "kind": "shop/ticket",
+   "name": "Ancient Angora",
+   "tags": {
+    "name": "Ancient Angora",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/8319984791",
+   "lat": 37.978695,
+   "lon": 23.736509,
+   "kind": "shop/fashion_accessories",
+   "name": "Andrew's Ties",
+   "tags": {
+    "name": "Andrew's Ties",
+    "shop": "fashion_accessories",
+    "addr:street": "Ακαδημίας",
+    "addr:housenumber": "29",
+    "addr:postcode": "10671",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 0339 0945",
+    "website": "https://andrewsties.gr/"
+   }
+  },
+  {
+   "id": "node/9714432012",
+   "lat": 37.983896,
+   "lon": 23.737642,
+   "kind": "shop/beauty",
+   "name": "Andromeda Luxury Spa",
+   "tags": {
+    "name": "Andromeda Luxury Spa",
+    "shop": "beauty",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "phone": "+30 697 333 9111"
+   }
+  },
+  {
+   "id": "node/4041656114",
+   "lat": 37.976015,
+   "lon": 23.731922,
+   "kind": "shop/clothes",
+   "name": "Anel",
+   "tags": {
+    "name": "Anel",
+    "shop": "clothes",
+    "addr:street": "Ερμού",
+    "addr:housenumber": "18",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/8786615935",
+   "lat": 37.97627,
+   "lon": 23.73005,
+   "kind": "shop/household_linen",
+   "name": "Anemos",
+   "tags": {
+    "name": "Anemos",
+    "shop": "household_linen",
+    "website": "https://anemos.gr/"
+   }
+  },
+  {
+   "id": "node/13301310298",
+   "lat": 37.980057,
+   "lon": 23.718651,
+   "kind": "shop/clothes",
+   "name": "Angela Fashion",
+   "tags": {
+    "name": "Angela Fashion",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4018225128",
+   "lat": 37.979547,
+   "lon": 23.735794,
+   "kind": "shop/hairdresser",
+   "name": "Angelos",
+   "tags": {
+    "name": "Angelos",
+    "shop": "hairdresser",
+    "addr:street": "Ομήρου",
+    "addr:housenumber": "17",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4041788699",
+   "lat": 37.9764,
+   "lon": 23.730203,
+   "kind": "amenity/bar",
+   "name": "angies way",
+   "tags": {
+    "name": "angies way",
+    "amenity": "bar",
+    "addr:street": "Ερμού",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5483670392",
+   "lat": 37.97607,
+   "lon": 23.726664,
+   "kind": "amenity/bar",
+   "name": "Anglais",
+   "tags": {
+    "name": "Anglais",
+    "amenity": "bar",
+    "addr:street": "Κηρυκείου",
+    "addr:housenumber": "6",
+    "addr:postcode": "10555",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 5560 1192"
+   }
+  },
+  {
+   "id": "node/12246172764",
+   "lat": 37.980575,
+   "lon": 23.723722,
+   "kind": "tourism/hotel",
+   "name": "Anise Aluma Athens, Tapestry Collection by Hilton",
+   "tags": {
+    "name": "Anise Aluma Athens, Tapestry Collection by Hilton",
+    "tourism": "hotel",
+    "addr:street": "Ευριπίδου",
+    "addr:housenumber": "82",
+    "addr:city": "Αθήνα",
+    "phone": "+30 214 4091800",
+    "website": "https://www.hilton.com/en/hotels/athaaup-anise-aluma-athens"
+   }
+  },
+  {
+   "id": "node/9670927389",
+   "lat": 37.98475,
+   "lon": 23.723598,
+   "kind": "office/guide",
+   "name": "Anna Tours Company",
+   "tags": {
+    "name": "Anna Tours Company",
+    "office": "guide",
+    "addr:street": "Αγίου Κωνσταντίνου",
+    "addr:housenumber": "39",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4041691723",
+   "lat": 37.976345,
+   "lon": 23.731701,
+   "kind": "amenity/cafe",
+   "name": "Annabel",
+   "tags": {
+    "name": "Annabel",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3793382788",
+   "lat": 37.976322,
+   "lon": 23.725599,
+   "kind": "shop/cosmetics",
+   "name": "annie",
+   "tags": {
+    "name": "annie",
+    "shop": "cosmetics",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4040305762",
+   "lat": 37.976755,
+   "lon": 23.734988,
+   "kind": "shop/jewelry",
+   "name": "Anno Nuovo",
+   "tags": {
+    "name": "Anno Nuovo",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/6833114668",
+   "lat": 37.984732,
+   "lon": 23.734066,
+   "kind": "amenity/cafe",
+   "name": "Anteste",
+   "tags": {
+    "name": "Anteste",
+    "amenity": "cafe",
+    "addr:street": "Κωλέττη",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/13371927742",
+   "lat": 37.982765,
+   "lon": 23.732806,
+   "kind": "shop/clothes",
+   "name": "Anthologia",
+   "tags": {
+    "name": "Anthologia",
+    "shop": "clothes",
+    "addr:street": "Ιπποκράτους",
+    "addr:housenumber": "7Α"
+   }
+  },
+  {
+   "id": "node/12729798091",
+   "lat": 37.974181,
+   "lon": 23.731772,
+   "kind": "shop/clothes",
+   "name": "Anthophile",
+   "tags": {
+    "name": "Anthophile",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3372906214",
+   "lat": 37.976002,
+   "lon": 23.723893,
+   "kind": "amenity/restaurant",
+   "name": "Antica",
+   "tags": {
+    "name": "Antica",
+    "amenity": "restaurant",
+    "addr:street": "Αδριανού",
+    "addr:housenumber": "25",
+    "addr:postcode": "10555",
+    "addr:city": "Αθήνα",
+    "phone": "+302103210420"
+   }
+  },
+  {
+   "id": "node/9670535854",
+   "lat": 37.979923,
+   "lon": 23.737059,
+   "kind": "office/publisher",
+   "name": "Antipublishers",
+   "tags": {
+    "name": "Antipublishers",
+    "office": "publisher"
+   }
+  },
+  {
+   "id": "node/4051692881",
+   "lat": 37.980263,
+   "lon": 23.731208,
+   "kind": "shop/art",
+   "name": "Antique Center",
+   "tags": {
+    "name": "Antique Center",
+    "shop": "art",
+    "addr:street": "Σταδίου",
+    "addr:housenumber": "27",
+    "addr:postcode": "10559",
+    "addr:city": "Αθήνα",
+    "website": "https://www.antiquecenter.gr"
+   }
+  },
+  {
+   "id": "node/10156856818",
+   "lat": 37.97997,
+   "lon": 23.737192,
+   "kind": "shop/antiques",
+   "name": "Antiques",
+   "tags": {
+    "name": "Antiques",
+    "shop": "antiques",
+    "addr:street": "Σόλωνος",
+    "addr:housenumber": "46"
+   }
+  },
+  {
+   "id": "node/10156826634",
+   "lat": 37.978912,
+   "lon": 23.739232,
+   "kind": "shop/bag",
+   "name": "Anton Christ",
+   "tags": {
+    "name": "Anton Christ",
+    "shop": "bag"
+   }
+  },
+  {
+   "id": "node/11368874090",
+   "lat": 37.977531,
+   "lon": 23.726513,
+   "kind": "shop/convenience",
+   "name": "AP",
+   "tags": {
+    "name": "AP",
+    "shop": "convenience",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "12",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5975869318",
+   "lat": 37.986764,
+   "lon": 23.720538,
+   "kind": "tourism/apartment",
+   "name": "APARTATHENS",
+   "tags": {
+    "name": "APARTATHENS",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/5642483161",
+   "lat": 37.979089,
+   "lon": 23.723429,
+   "kind": "amenity/bar",
+   "name": "Aperol Spritz",
+   "tags": {
+    "name": "Aperol Spritz",
+    "amenity": "bar",
+    "addr:street": "Αγίων Αναργύρων",
+    "addr:housenumber": "18",
+    "addr:postcode": "10554",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/14211497734",
+   "lat": 37.994615,
+   "lon": 23.72487,
+   "kind": "tourism/hostel",
+   "name": "Aphrodite's House",
+   "tags": {
+    "name": "Aphrodite's House",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "id": "node/3998352457",
+   "lat": 37.979301,
+   "lon": 23.729033,
+   "kind": "amenity/bar",
+   "name": "Apokey",
+   "tags": {
+    "name": "Apokey",
+    "amenity": "bar",
+    "addr:street": "Πραξιτέλους",
+    "addr:housenumber": "37",
+    "addr:postcode": "10560",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/2731034965",
+   "lat": 37.985164,
+   "lon": 23.719979,
+   "kind": "tourism/hotel",
+   "name": "Apollo",
+   "tags": {
+    "name": "Apollo",
+    "tourism": "hotel",
+    "addr:street": "Αχιλλέως",
+    "addr:housenumber": "10",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12074719769",
+   "lat": 37.979353,
+   "lon": 23.722428,
+   "kind": "tourism/hotel",
+   "name": "Apollo Palm",
+   "tags": {
+    "name": "Apollo Palm",
+    "tourism": "hotel",
+    "addr:street": "Κραναού",
+    "addr:housenumber": "3"
+   }
+  },
+  {
+   "id": "node/4596854389",
+   "lat": 37.980191,
+   "lon": 23.731317,
+   "kind": "amenity/fast_food",
+   "name": "Aposto",
+   "tags": {
+    "name": "Aposto",
+    "amenity": "fast_food",
+    "addr:street": "Σταδίου",
+    "addr:housenumber": "27",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6817501178",
+   "lat": 37.983634,
+   "lon": 23.728755,
+   "kind": "amenity/cafe",
+   "name": "Aposto",
+   "tags": {
+    "name": "Aposto",
+    "amenity": "cafe",
+    "addr:street": "Σταδίου",
+    "addr:housenumber": "60",
+    "addr:postcode": "10564",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/6746772856",
+   "lat": 37.979356,
+   "lon": 23.728179,
+   "kind": "shop/shoes",
+   "name": "Apostolakos",
+   "tags": {
+    "name": "Apostolakos",
+    "shop": "shoes",
+    "addr:street": "Αιόλου",
+    "addr:housenumber": "71",
+    "addr:postcode": "10551",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo,We,Sa 09:00-16:00; Tu,Th-Fr 09:00-20:00; Su off"
+   }
+  },
+  {
+   "id": "node/4384300640",
+   "lat": 37.98063,
+   "lon": 23.730487,
+   "kind": "shop/scuba_diving",
+   "name": "Apostolidisdive.gr",
+   "tags": {
+    "name": "Apostolidisdive.gr",
+    "shop": "scuba_diving"
+   }
+  },
+  {
+   "id": "node/5168780019",
+   "lat": 37.987305,
+   "lon": 23.730049,
+   "kind": "amenity/cafe",
+   "name": "appresso",
+   "tags": {
+    "name": "appresso",
+    "amenity": "cafe",
+    "addr:street": "Πατησίων",
+    "addr:housenumber": "37",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4040161758",
+   "lat": 37.97663,
+   "lon": 23.734282,
+   "kind": "shop/jewelry",
+   "name": "Apriati",
+   "tags": {
+    "name": "Apriati",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/4921808517",
+   "lat": 37.983103,
+   "lon": 23.72557,
+   "kind": "shop/mobile_phone",
+   "name": "Ar Mobile",
+   "tags": {
+    "name": "Ar Mobile",
+    "shop": "mobile_phone",
+    "addr:street": "Παναγή Τσαλδάρη (Πειραιώς)",
+    "addr:housenumber": "16-18;16",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5382466507",
+   "lat": 37.993382,
+   "lon": 23.731907,
+   "kind": "shop/supermarket",
+   "name": "Araw",
+   "tags": {
+    "name": "Araw",
+    "shop": "supermarket",
+    "addr:street": "Πατησίων",
+    "addr:housenumber": "70",
+    "addr:city": "Αθήνα",
+    "website": "https://www.araw-market.gr"
+   }
+  },
+  {
+   "id": "node/4051730564",
+   "lat": 37.979994,
+   "lon": 23.72912,
+   "kind": "amenity/restaurant",
+   "name": "Arcade",
+   "tags": {
+    "name": "Arcade",
+    "amenity": "restaurant",
+    "tourism": "hotel",
+    "addr:street": "Στοά Παππού",
+    "addr:postcode": "10559",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/14317710701",
+   "lat": 37.97558,
+   "lon": 23.725769,
+   "kind": "tourism/information",
+   "name": "Archaeological site of Hadrian's Library",
+   "tags": {
+    "name": "Archaeological site of Hadrian's Library",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/9258994378",
+   "lat": 37.977513,
+   "lon": 23.727744,
+   "kind": "amenity/restaurant",
+   "name": "Archaeon Gastronomia - Αρχαίων Γαστρονομία",
+   "tags": {
+    "name": "Archaeon Gastronomia - Αρχαίων Γαστρονομία",
+    "amenity": "restaurant",
+    "office": "publisher",
+    "addr:street": "Καρόρη",
+    "addr:housenumber": "8",
+    "addr:postcode": "10551",
+    "addr:city": "Athens",
+    "opening_hours": "\"private dining only with reservations\"",
+    "phone": "+302106541798",
+    "website": "https://www.archaeongastronomia.gr"
+   }
+  },
+  {
+   "id": "way/449494416",
+   "lat": 37.983117,
+   "lon": 23.726228,
+   "kind": "tourism/hotel",
+   "name": "Ares",
+   "tags": {
+    "name": "Ares",
+    "tourism": "hotel",
+    "addr:street": "Παναγή Τσαλδάρη",
+    "addr:housenumber": "7",
+    "addr:postcode": "10552",
+    "addr:city": "Αθήνα",
+    "website": "https://ares-athens-hotel.gr/"
+   }
+  },
+  {
+   "id": "node/4041582767",
+   "lat": 37.976222,
+   "lon": 23.732342,
+   "kind": "shop/jewelry",
+   "name": "Argento",
+   "tags": {
+    "name": "Argento",
+    "shop": "jewelry",
+    "addr:street": "ΑΘΑΝΑΣΙΟΥ ΑΞΑΡΛΙΑΝ",
+    "addr:housenumber": "3-5",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/5483686657",
+   "lat": 37.975504,
+   "lon": 23.727838,
+   "kind": "shop/jewelry",
+   "name": "Argentum",
+   "tags": {
+    "name": "Argentum",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/12926003127",
+   "lat": 37.984425,
+   "lon": 23.727068,
+   "kind": "amenity/bureau_de_change",
+   "name": "Argo Exchange",
+   "tags": {
+    "name": "Argo Exchange",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/6966230027",
+   "lat": 37.974787,
+   "lon": 23.734218,
+   "kind": "amenity/bureau_de_change",
+   "name": "Argo Exchange",
+   "tags": {
+    "name": "Argo Exchange",
+    "amenity": "bureau_de_change",
+    "addr:street": "Φιλελλήνων",
+    "addr:housenumber": "1",
+    "addr:postcode": "10557",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 0331 3830",
+    "website": "https://argo-exchange.gr/%cf%86%ce%b9%ce%bb%ce%b5%ce%bb%ce%bb%ce%ae%ce%bd%cf%89%ce%bd/"
+   }
+  },
+  {
+   "id": "node/7023795266",
+   "lat": 37.983533,
+   "lon": 23.728252,
+   "kind": "amenity/bureau_de_change",
+   "name": "Argo Exchange",
+   "tags": {
+    "name": "Argo Exchange",
+    "amenity": "bureau_de_change",
+    "addr:street": "Πλατεία Ομονοίας",
+    "addr:housenumber": "18",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9675804830",
+   "lat": 37.989309,
+   "lon": 23.726873,
+   "kind": "shop/convenience",
+   "name": "Arian",
+   "tags": {
+    "name": "Arian",
+    "shop": "convenience",
+    "addr:street": "Αχαρνών",
+    "addr:housenumber": "26",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/1231406510",
+   "lat": 37.979486,
+   "lon": 23.725734,
+   "kind": "tourism/hotel",
+   "name": "Arion Hotel",
+   "tags": {
+    "name": "Arion Hotel",
+    "tourism": "hotel",
+    "addr:street": "Αγίου Δημητρίου",
+    "addr:housenumber": "18",
+    "addr:city": "Αθήνα",
+    "phone": "+30 210 3216777",
+    "website": "https://www.arionhotel.gr/"
+   }
+  },
+  {
+   "id": "node/10721605204",
+   "lat": 37.986909,
+   "lon": 23.727536,
+   "kind": "amenity/cafe",
+   "name": "Aristo",
+   "tags": {
+    "name": "Aristo",
+    "amenity": "cafe",
+    "addr:street": "Αριστοτέλους",
+    "addr:housenumber": "12",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4254080090",
+   "lat": 37.990745,
+   "lon": 23.720678,
+   "kind": "tourism/hotel",
+   "name": "Ariston",
+   "tags": {
+    "name": "Ariston",
+    "tourism": "hotel",
+    "addr:street": "Θεόδωρου Δηληγιάννη",
+    "addr:housenumber": "53"
+   }
+  },
+  {
+   "id": "node/7669274827",
+   "lat": 37.981391,
+   "lon": 23.726543,
+   "kind": "shop/hairdresser",
+   "name": "Arkan",
+   "tags": {
+    "name": "Arkan",
+    "shop": "hairdresser",
+    "addr:street": "Κλεισθένους",
+    "addr:housenumber": "3",
+    "addr:postcode": "10552",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4040067130",
+   "lat": 37.976667,
+   "lon": 23.733263,
+   "kind": "shop/travel_agency",
+   "name": "Arma",
+   "tags": {
+    "name": "Arma",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/14307687691",
+   "lat": 37.976607,
+   "lon": 23.72153,
+   "kind": "tourism/artwork",
+   "name": "ARMANDO",
+   "tags": {
+    "name": "ARMANDO",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2021572774",
+   "lat": 37.984695,
+   "lon": 23.729884,
+   "kind": "amenity/cafe",
+   "name": "Aroma",
+   "tags": {
+    "name": "Aroma",
+    "amenity": "cafe",
+    "addr:street": "Γλάδστωνος",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/10989697294",
+   "lat": 37.989221,
+   "lon": 23.729846,
+   "kind": "amenity/cafe",
+   "name": "Aroma Πόλις",
+   "tags": {
+    "name": "Aroma Πόλις",
+    "amenity": "cafe",
+    "addr:street": "Μάρνη",
+    "addr:housenumber": "10",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/11646810259",
+   "lat": 37.983998,
+   "lon": 23.732126,
+   "kind": "shop/perfumery",
+   "name": "Aromatisou",
+   "tags": {
+    "name": "Aromatisou",
+    "shop": "perfumery",
+    "addr:street": "Ακαδημίας",
+    "addr:housenumber": "75",
+    "addr:city": "Αθήνα",
+    "phone": "+30 21 0382 0143"
+   }
+  },
+  {
+   "id": "node/4937273459",
+   "lat": 37.977811,
+   "lon": 23.726311,
+   "kind": "shop/garden_centre",
+   "name": "Arotro",
+   "tags": {
+    "name": "Arotro",
+    "shop": "garden_centre",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "19",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/3998346919",
+   "lat": 37.97898,
+   "lon": 23.729542,
+   "kind": "shop/art",
+   "name": "Art & hobby",
+   "tags": {
+    "name": "Art & hobby",
+    "shop": "art",
+    "addr:street": "Πραξιτέλους",
+    "addr:housenumber": "31",
+    "addr:postcode": "10561",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9720445336",
+   "lat": 37.987247,
+   "lon": 23.731609,
+   "kind": "shop/art",
+   "name": "Art Center",
+   "tags": {
+    "name": "Art Center",
+    "shop": "art",
+    "contact:phone": "+30 210 3838859"
+   }
+  },
+  {
+   "id": "node/7772653326",
+   "lat": 37.986699,
+   "lon": 23.728904,
+   "kind": "amenity/cafe",
+   "name": "Art Coffee",
+   "tags": {
+    "name": "Art Coffee",
+    "amenity": "cafe",
+    "addr:street": "Καποδιστρίου",
+    "addr:housenumber": "36",
+    "addr:postcode": "10432",
+    "addr:city": "Αθήνα",
+    "phone": "+30 2105239477"
+   }
+  },
+  {
+   "id": "node/4040491616",
+   "lat": 37.97651,
+   "lon": 23.732044,
+   "kind": "shop/art",
+   "name": "art gallery",
+   "tags": {
+    "name": "art gallery",
+    "shop": "art",
+    "addr:street": "Περικλέους",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "10563",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/13516652970",
+   "lat": 37.974914,
+   "lon": 23.726167,
+   "kind": "tourism/gallery",
+   "name": "Art In Gifts",
+   "tags": {
+    "name": "Art In Gifts",
+    "tourism": "gallery",
+    "addr:street": "Δεξίππου",
+    "addr:housenumber": "3",
+    "website": "https://www.instagram.com/reels/C7Dq6tONJSY/"
+   }
+  },
+  {
+   "id": "node/7593005848",
+   "lat": 37.98383,
+   "lon": 23.732284,
+   "kind": "shop/musical_instrument",
+   "name": "Art Music",
+   "tags": {
+    "name": "Art Music",
+    "shop": "musical_instrument",
+    "addr:street": "Ακαδημίας",
+    "addr:housenumber": "69",
+    "addr:postcode": "10678",
+    "addr:city": "Αθήνα",
+    "website": "https://www.artmusic.gr"
+   }
+  },
+  {
+   "id": "node/7181735672",
+   "lat": 37.987628,
+   "lon": 23.727728,
+   "kind": "tourism/hotel",
+   "name": "Art Suites Korai",
+   "tags": {
+    "name": "Art Suites Korai",
+    "tourism": "hotel",
+    "addr:street": "Μάρνη",
+    "addr:housenumber": "27",
+    "addr:postcode": "10432",
+    "addr:city": "Αθήνα",
+    "website": "https://www.artsuiteskorai.gr/"
+   }
+  },
+  {
+   "id": "node/7803881085",
+   "lat": 37.979471,
+   "lon": 23.724521,
+   "kind": "amenity/restaurant",
+   "name": "Art Εδέμ",
+   "tags": {
+    "name": "Art Εδέμ",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10658247413",
+   "lat": 37.982347,
+   "lon": 23.728872,
+   "kind": "shop/clothes",
+   "name": "Art.85",
+   "tags": {
+    "name": "Art.85",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6506056174",
+   "lat": 37.986728,
+   "lon": 23.72774,
+   "kind": "shop/Κορνίζες,_αφίσες,Passe-Partout,Καθρέπτες_κ.λ.π.",
+   "name": "Artcube",
+   "tags": {
+    "name": "Artcube",
+    "shop": "Κορνίζες,_αφίσες,Passe-Partout,Καθρέπτες_κ.λ.π.",
+    "addr:street": "Καποδιστρίου",
+    "addr:housenumber": "41",
+    "addr:postcode": "10432",
+    "addr:city": "Αθήνα",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/10845049450",
+   "lat": 37.985241,
+   "lon": 23.731779,
+   "kind": "amenity/cafe",
+   "name": "Arte",
+   "tags": {
+    "name": "Arte",
+    "amenity": "cafe",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/11770211755",
+   "lat": 37.97802,
+   "lon": 23.733735,
+   "kind": "shop/optician",
+   "name": "Artemiadis",
+   "tags": {
+    "name": "Artemiadis",
+    "shop": "optician",
+    "addr:street": "Στοά Μιχαήλ Κ. Λεμού",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4040141535",
+   "lat": 37.976555,
+   "lon": 23.733952,
+   "kind": "shop/optician",
+   "name": "Artemiadis",
+   "tags": {
+    "name": "Artemiadis",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/6434664211",
+   "lat": 37.977606,
+   "lon": 23.72418,
+   "kind": "craft/handicraft",
+   "name": "Articraft",
+   "tags": {
+    "name": "Articraft",
+    "craft": "handicraft"
+   }
+  },
+  {
+   "id": "node/3452970682",
+   "lat": 37.975339,
+   "lon": 23.732333,
+   "kind": "shop/jewelry",
+   "name": "Artin",
+   "tags": {
+    "name": "Artin",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3998351562",
+   "lat": 37.976813,
+   "lon": 23.73206,
+   "kind": "amenity/bar",
+   "name": "Artizan",
+   "tags": {
+    "name": "Artizan",
+    "amenity": "bar",
+    "addr:street": "Λέκκα",
+    "addr:housenumber": "12",
+    "addr:postcode": "10562",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12050816131",
+   "lat": 37.985994,
+   "lon": 23.732715,
+   "kind": "amenity/bar",
+   "name": "Artzentina Bar",
+   "tags": {
+    "name": "Artzentina Bar",
+    "amenity": "bar",
+    "addr:street": "Κωλέττη",
+    "addr:housenumber": "40-42",
+    "addr:postcode": "10682",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/14142390806",
+   "lat": 37.989475,
+   "lon": 23.730282,
+   "kind": "office/yes",
+   "name": "ARVIS ΑΕ Περιβαλλοντικές Επιχειρήσεις Ελλάδος",
+   "tags": {
+    "name": "ARVIS ΑΕ Περιβαλλοντικές Επιχειρήσεις Ελλάδος",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/6592278643",
+   "lat": 37.985109,
+   "lon": 23.73775,
+   "kind": "shop/convenience",
+   "name": "Asian Mini Market",
+   "tags": {
+    "name": "Asian Mini Market",
+    "shop": "convenience",
+    "addr:street": "Χαριλάου Τρικούπη",
+    "addr:housenumber": "72",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "way/449650384",
+   "lat": 37.978401,
+   "lon": 23.720805,
+   "kind": "tourism/hotel",
+   "name": "Asomaton",
+   "tags": {
+    "name": "Asomaton",
+    "tourism": "hotel",
+    "addr:street": "Αγίων Ασωμάτων",
+    "addr:housenumber": "10",
+    "addr:postcode": "10553",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/12076383869",
+   "lat": 37.978321,
+   "lon": 23.728081,
+   "kind": "amenity/restaurant",
+   "name": "Ateno cook",
+   "tags": {
+    "name": "Ateno cook",
+    "amenity": "restaurant",
+    "addr:street": "Αιόλου",
+    "addr:housenumber": "52"
+   }
+  },
+  {
+   "id": "node/5483686656",
+   "lat": 37.975456,
+   "lon": 23.72794,
+   "kind": "shop/yes",
+   "name": "Athen's house",
+   "tags": {
+    "name": "Athen's house",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/3960517788",
+   "lat": 37.975781,
+   "lon": 23.727328,
+   "kind": "shop/jewelry",
+   "name": "Athena",
+   "tags": {
+    "name": "Athena",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/5848611885",
+   "lat": 37.984575,
+   "lon": 23.727517,
+   "kind": "amenity/fast_food",
+   "name": "Athena",
+   "tags": {
+    "name": "Athena",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5368723373",
+   "lat": 37.975604,
+   "lon": 23.727795,
+   "kind": "shop/jewelry",
+   "name": "Athena Gold",
+   "tags": {
+    "name": "Athena Gold",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/5920719923",
+   "lat": 37.975295,
+   "lon": 23.728505,
+   "kind": "shop/cosmetics",
+   "name": "Athena olive",
+   "tags": {
+    "name": "Athena olive",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/4682144747",
+   "lat": 37.974486,
+   "lon": 23.732995,
+   "kind": "amenity/restaurant",
+   "name": "Athena´s Cook",
+   "tags": {
+    "name": "Athena´s Cook",
+    "amenity": "restaurant",
+    "addr:street": "Νίκης",
+    "addr:housenumber": "20",
+    "addr:postcode": "10557",
+    "addr:city": "Αθήνα",
+    "website": "https://athenascook.gr/"
+   }
+  },
+  {
+   "id": "node/4729929901",
+   "lat": 37.977221,
+   "lon": 23.735267,
+   "kind": "amenity/cafe",
+   "name": "Athénée",
+   "tags": {
+    "name": "Athénée",
+    "amenity": "cafe",
+    "addr:street": "Πανεπιστημίου",
+    "addr:housenumber": "9",
+    "addr:postcode": "10564",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/9794709224",
+   "lat": 37.982718,
+   "lon": 23.7265,
+   "kind": "shop/clothes",
+   "name": "Athénée",
+   "tags": {
+    "name": "Athénée",
+    "shop": "clothes",
+    "addr:street": "Σωκράτους",
+    "addr:housenumber": "32",
+    "addr:postcode": "10552",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/14331420802",
+   "lat": 37.978417,
+   "lon": 23.722203,
+   "kind": "tourism/hotel",
+   "name": "Athenian Lofts",
+   "tags": {
+    "name": "Athenian Lofts",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/11037713753",
+   "lat": 37.98243,
+   "lon": 23.723838,
+   "kind": "shop/convenience",
+   "name": "Athens",
+   "tags": {
+    "name": "Athens",
+    "shop": "convenience",
+    "addr:street": "Δεληγιώργη",
+    "addr:housenumber": "1-3",
+    "addr:city": "Αθήνα"
+   }
+  },
+  {
+   "id": "node/4018068072",
+   "lat": 37.977873,
+   "lon": 23.726232,
+   "kind": "tourism/hotel",
+   "name": "Athens 21",
+   "tags": {
+    "name": "Athens 21",
+    "tourism": "hotel",
+    "addr:street": "Αθηνάς",
+    "addr:housenumber": "23"
+   }
+  },
+  {
+   "id": "node/13228697624",
+   "lat": 37.981152,
+   "lon": 23.737248,
+   "kind": "office/lawyer",
+   "name": "Athens Attorneys",
+   "tags": {
+    "name": "Athens Attorneys",
+    "office": "lawyer",
+    "addr:street": "Σίνα",
+    "addr:housenumber": "38",
+    "addr:city": "Αθήνα",
+    "phone": "+30 211 2148168",
+    "website": "https://athensattorneys.gr"
+   }
+  },
+  {
+   "id": "way/453822130",
+   "lat": 37.988697,
+   "lon": 23.726179,
+   "kind": "amenity/parking",
+   "name": "Athens Auto Parking",
+   "tags": {
+    "name": "Athens Auto Parking",
+    "amenity": "parking",
+    "addr:street": "Μάγερ",
+    "addr:housenumber": "35"
+   }
+  },
+  {
+   "id": "node/4682160669",
+   "lat": 37.980765,
+   "lon": 23.736575,
+   "kind": "shop/bakery",
+   "name": "Athens Bakery",
+   "tags": {
+    "name": "Athens Bakery",
+    "shop": "bakery",
+    "opening_hours": "Mo-Fr 06:30-21:30; Sa 07:00-18:00",
+    "phone": "+30 2103610450",
+    "website": "https://www.athensbakery.gr/"
+   }
+  },
+  {
+   "id": "way/222360242",
+   "lat": 37.976816,
+   "lon": 23.736265,
+   "kind": "tourism/hotel",
+   "name": "Athens Capital",
+   "tags": {
+    "name": "Athens Capital",
+    "tourism": "hotel",
+    "addr:city": "Αθήνα"
+   }
+  }
+ ]
+}

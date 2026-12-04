@@ -1,0 +1,4134 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "montevideo",
+ "point": {
+  "lat": -34.90592,
+  "lon": -56.19131
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:51:58.437Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:50:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/4534494006",
+   "lat": -34.90469,
+   "lon": -56.20259,
+   "kind": "amenity/restaurant",
+   "name": "25 de Mayo",
+   "tags": {
+    "name": "25 de Mayo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4884196722",
+   "lat": -34.904797,
+   "lon": -56.202616,
+   "kind": "shop/bakery",
+   "name": "25 de Mayo",
+   "tags": {
+    "name": "25 de Mayo",
+    "shop": "bakery",
+    "addr:street": "25 de Mayo",
+    "addr:housenumber": "655"
+   }
+  },
+  {
+   "id": "node/4532890714",
+   "lat": -34.915039,
+   "lon": -56.185189,
+   "kind": "shop/convenience",
+   "name": "360",
+   "tags": {
+    "name": "360",
+    "shop": "convenience",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/455162905",
+   "lat": -34.901735,
+   "lon": -56.192087,
+   "kind": "shop/convenience",
+   "name": "360",
+   "tags": {
+    "name": "360",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/945563276",
+   "lat": -34.909427,
+   "lon": -56.189008,
+   "kind": "shop/hardware",
+   "name": "4 del sur",
+   "tags": {
+    "name": "4 del sur",
+    "shop": "hardware",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1241",
+    "addr:city": "Montevideo",
+    "phone": "+59829017233"
+   }
+  },
+  {
+   "id": "node/5728719199",
+   "lat": -34.904578,
+   "lon": -56.197354,
+   "kind": "shop/convenience",
+   "name": "5 Estrellas V",
+   "tags": {
+    "name": "5 Estrellas V",
+    "shop": "convenience",
+    "addr:street": "Convención",
+    "addr:housenumber": "1449",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "24/7",
+    "contact:phone": "+598 29039024"
+   }
+  },
+  {
+   "id": "way/455838553",
+   "lat": -34.906074,
+   "lon": -56.179539,
+   "kind": "office/security",
+   "name": "Abelenda Hermanos",
+   "tags": {
+    "name": "Abelenda Hermanos",
+    "office": "security",
+    "addr:street": "Minas",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/1692542394",
+   "lat": -34.896774,
+   "lon": -56.190239,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "addr:street": "Nueva York",
+    "addr:housenumber": "1267",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-14:00",
+    "phone": "+598 2924 4360"
+   }
+  },
+  {
+   "id": "node/1692594887",
+   "lat": -34.912399,
+   "lon": -56.185998,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Avenida Gonzalo Ramírez",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4516166107",
+   "lat": -34.906273,
+   "lon": -56.18694,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "opening_hours": "Mo-Fr 08:00-18:30; Sa 08:00-12:30",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4522164569",
+   "lat": -34.905966,
+   "lon": -56.180358,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1661",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 08:30-13:00",
+    "phone": "+598 2409 0480",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4525481411",
+   "lat": -34.907284,
+   "lon": -56.204011,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "addr:street": "Sarandí",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4529312481",
+   "lat": -34.906359,
+   "lon": -56.178502,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1751",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-13:00",
+    "phone": "+598 2407 4055"
+   }
+  },
+  {
+   "id": "node/4530581051",
+   "lat": -34.903209,
+   "lon": -56.180913,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/4530619272",
+   "lat": -34.903021,
+   "lon": -56.189194,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/4530652253",
+   "lat": -34.903339,
+   "lon": -56.194346,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida Uruguay",
+    "addr:housenumber": "1032 bis",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4530678434",
+   "lat": -34.900361,
+   "lon": -56.191594,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida Libertador Brigadier General Lavalleja",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4530801662",
+   "lat": -34.902895,
+   "lon": -56.190663,
+   "kind": "amenity/bureau_de_change",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Fr 08:30-20:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/4531106299",
+   "lat": -34.901767,
+   "lon": -56.187499,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Paysandú",
+    "addr:city": "Montevideo",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4535006221",
+   "lat": -34.909921,
+   "lon": -56.193334,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Maldonado",
+    "addr:city": "Montevideo",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5708700692",
+   "lat": -34.903922,
+   "lon": -56.191516,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "opening_hours": "Mo-Fr 08:00-20:30",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5716234626",
+   "lat": -34.905423,
+   "lon": -56.186196,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5718807658",
+   "lat": -34.905173,
+   "lon": -56.200893,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5718807660",
+   "lat": -34.904535,
+   "lon": -56.182299,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5844324471",
+   "lat": -34.906082,
+   "lon": -56.190129,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5849950917",
+   "lat": -34.904003,
+   "lon": -56.193888,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1457",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:00-19:30; Sa 09:00-13:00",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5888846079",
+   "lat": -34.903844,
+   "lon": -56.188084,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/5909034055",
+   "lat": -34.906277,
+   "lon": -56.19368,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1341",
+    "opening_hours": "Sa 09:00-13:30,09:30-18:00",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/6011352877",
+   "lat": -34.903039,
+   "lon": -56.189213,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab",
+   "tags": {
+    "name": "Abitab",
+    "amenity": "payment_centre",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4532949626",
+   "lat": -34.905565,
+   "lon": -56.198605,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab Agencia 19/36",
+   "tags": {
+    "name": "Abitab Agencia 19/36",
+    "amenity": "payment_centre",
+    "shop": "lottery",
+    "addr:street": "Colonia",
+    "addr:housenumber": "836",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "phone": "+598 2908 5235",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4534573434",
+   "lat": -34.90569,
+   "lon": -56.198378,
+   "kind": "amenity/payment_centre",
+   "name": "Abitab Agencia Mautone",
+   "tags": {
+    "name": "Abitab Agencia Mautone",
+    "amenity": "payment_centre",
+    "addr:street": "Andes",
+    "addr:housenumber": "1387",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:30-21:30; Sa 08:30-19:30",
+    "phone": "+598 2901 0240",
+    "website": "https://www.abitab.com.uy/"
+   }
+  },
+  {
+   "id": "node/4527219790",
+   "lat": -34.899914,
+   "lon": -56.192168,
+   "kind": "office/lawyer",
+   "name": "Abogados",
+   "tags": {
+    "name": "Abogados",
+    "office": "lawyer",
+    "addr:street": "Avenida General Rondeau"
+   }
+  },
+  {
+   "id": "node/4515978334",
+   "lat": -34.896779,
+   "lon": -56.190172,
+   "kind": "amenity/pharmacy",
+   "name": "Abril",
+   "tags": {
+    "name": "Abril",
+    "amenity": "pharmacy",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4530658415",
+   "lat": -34.902681,
+   "lon": -56.198652,
+   "kind": "amenity/veterinary",
+   "name": "Abroveterinaria Manati",
+   "tags": {
+    "name": "Abroveterinaria Manati",
+    "amenity": "veterinary"
+   }
+  },
+  {
+   "id": "node/4534426380",
+   "lat": -34.902013,
+   "lon": -56.179307,
+   "kind": "office/educational_institution",
+   "name": "Academia de Peluquería",
+   "tags": {
+    "name": "Academia de Peluquería",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/9146903745",
+   "lat": -34.904605,
+   "lon": -56.178661,
+   "kind": "office/ngo",
+   "name": "Acociación Uruguaya de Alzheimer y Similares",
+   "tags": {
+    "name": "Acociación Uruguaya de Alzheimer y Similares",
+    "office": "ngo",
+    "addr:street": "Magallanes",
+    "addr:housenumber": "1320 PB",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+598 2400 8797",
+    "website": "https://audas.wordpress.com/"
+   }
+  },
+  {
+   "id": "node/4535056711",
+   "lat": -34.909865,
+   "lon": -56.195209,
+   "kind": "shop/gas",
+   "name": "Acodike",
+   "tags": {
+    "name": "Acodike",
+    "shop": "gas",
+    "addr:street": "Maldonado"
+   }
+  },
+  {
+   "id": "node/3193702061",
+   "lat": -34.903361,
+   "lon": -56.184676,
+   "kind": "shop/copyshop",
+   "name": "Acrílicos",
+   "tags": {
+    "name": "Acrílicos",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/5627791727",
+   "lat": -34.906015,
+   "lon": -56.185293,
+   "kind": "office/estate_agent",
+   "name": "ACSA",
+   "tags": {
+    "name": "ACSA",
+    "office": "estate_agent",
+    "addr:street": "Santiago de Chile",
+    "addr:housenumber": "1324",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+598 2908 0241",
+    "website": "https://www.acsa.com.uy/"
+   }
+  },
+  {
+   "id": "node/4540471987",
+   "lat": -34.908458,
+   "lon": -56.188962,
+   "kind": "office/company",
+   "name": "Activa Alarmas",
+   "tags": {
+    "name": "Activa Alarmas",
+    "office": "company",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1250",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4535006254",
+   "lat": -34.909478,
+   "lon": -56.1868,
+   "kind": "shop/pet",
+   "name": "Acuario Central",
+   "tags": {
+    "name": "Acuario Central",
+    "shop": "pet",
+    "addr:street": "Maldonado"
+   }
+  },
+  {
+   "id": "node/9887499778",
+   "lat": -34.908519,
+   "lon": -56.187111,
+   "kind": "office/association",
+   "name": "ADEOM",
+   "tags": {
+    "name": "ADEOM",
+    "office": "association",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1330",
+    "addr:city": "Montevideo",
+    "phone": "+5498 2902 7060",
+    "website": "http://www.adeom.org.uy/"
+   }
+  },
+  {
+   "id": "way/481581284",
+   "lat": -34.911661,
+   "lon": -56.198506,
+   "kind": "leisure/pitch",
+   "name": "AEBU Baby Fútbol",
+   "tags": {
+    "name": "AEBU Baby Fútbol",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "node/11038299450",
+   "lat": -34.905903,
+   "lon": -56.181443,
+   "kind": "leisure/fitness_centre",
+   "name": "Aerobic",
+   "tags": {
+    "name": "Aerobic",
+    "leisure": "fitness_centre",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4497864389",
+   "lat": -34.906354,
+   "lon": -56.193714,
+   "kind": "shop/travel_agency",
+   "name": "Aeromundo",
+   "tags": {
+    "name": "Aeromundo",
+    "shop": "travel_agency",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1337",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-12:00",
+    "contact:phone": "+598 29089945",
+    "contact:website": "http://www.aeromundo.com.uy"
+   }
+  },
+  {
+   "id": "node/9885602435",
+   "lat": -34.907414,
+   "lon": -56.184811,
+   "kind": "amenity/arts_centre",
+   "name": "Afroumbandismo Verde",
+   "tags": {
+    "name": "Afroumbandismo Verde",
+    "amenity": "arts_centre",
+    "addr:street": "Soriano",
+    "addr:housenumber": "1426",
+    "addr:city": "Montevideo",
+    "website": "https://montevideo.gub.uy/areas-tematicas/personas-y-ciudadania/afrodescendientes/mapeo-afrodescendencia-resiliente/afroumbandismo-verde"
+   }
+  },
+  {
+   "id": "node/4525312173",
+   "lat": -34.908848,
+   "lon": -56.191655,
+   "kind": "office/association",
+   "name": "AGADU",
+   "tags": {
+    "name": "AGADU",
+    "office": "association",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1122",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/2491401454",
+   "lat": -34.907355,
+   "lon": -56.200324,
+   "kind": "office/government",
+   "name": "Agesic",
+   "tags": {
+    "name": "Agesic",
+    "office": "government",
+    "addr:street": "Liniers",
+    "addr:housenumber": "1324",
+    "addr:city": "Montevideo",
+    "phone": "+598 29012929",
+    "website": "https://www.agesic.gub.uy/"
+   }
+  },
+  {
+   "id": "node/12182131453",
+   "lat": -34.905583,
+   "lon": -56.183604,
+   "kind": "shop/paint",
+   "name": "Aguerrebere",
+   "tags": {
+    "name": "Aguerrebere",
+    "shop": "paint",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1489",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "node/4534465003",
+   "lat": -34.905064,
+   "lon": -56.195063,
+   "kind": "office/company",
+   "name": "AIG",
+   "tags": {
+    "name": "AIG",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/4527120968",
+   "lat": -34.902364,
+   "lon": -56.193521,
+   "kind": "shop/outdoor",
+   "name": "Aire y Sol",
+   "tags": {
+    "name": "Aire y Sol",
+    "shop": "outdoor",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "1068",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 0397"
+   }
+  },
+  {
+   "id": "node/5735063621",
+   "lat": -34.906198,
+   "lon": -56.202092,
+   "kind": "tourism/gallery",
+   "name": "Al Sur",
+   "tags": {
+    "name": "Al Sur",
+    "tourism": "gallery",
+    "addr:street": "Bartolomé Mitre",
+    "addr:housenumber": "1368",
+    "addr:postcode": "11000",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11637622589",
+   "lat": -34.906727,
+   "lon": -56.188224,
+   "kind": "shop/frozen_food",
+   "name": "Alaska",
+   "tags": {
+    "name": "Alaska",
+    "shop": "frozen_food"
+   }
+  },
+  {
+   "id": "node/11635326184",
+   "lat": -34.905478,
+   "lon": -56.187168,
+   "kind": "shop/stationery",
+   "name": "Alberto Gandulia",
+   "tags": {
+    "name": "Alberto Gandulia",
+    "shop": "stationery",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-13:00"
+   }
+  },
+  {
+   "id": "node/12854213136",
+   "lat": -34.903277,
+   "lon": -56.179067,
+   "kind": "shop/stationery",
+   "name": "Alberto Gandulia",
+   "tags": {
+    "name": "Alberto Gandulia",
+    "shop": "stationery",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1716",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5976089989",
+   "lat": -34.904856,
+   "lon": -56.189053,
+   "kind": "shop/stationery",
+   "name": "Alberto Gandulia",
+   "tags": {
+    "name": "Alberto Gandulia",
+    "shop": "stationery"
+   }
+  },
+  {
+   "id": "node/5735065561",
+   "lat": -34.904616,
+   "lon": -56.198824,
+   "kind": "amenity/school",
+   "name": "Aldey",
+   "tags": {
+    "name": "Aldey",
+    "amenity": "school",
+    "addr:street": "Mercedes",
+    "addr:housenumber": "830",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "contact:website": "http://aldey.edu.uy"
+   }
+  },
+  {
+   "id": "way/456877440",
+   "lat": -34.900379,
+   "lon": -56.181996,
+   "kind": "shop/car_repair",
+   "name": "Alemar",
+   "tags": {
+    "name": "Alemar",
+    "shop": "car_repair",
+    "addr:street": "Paysandú",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4525199761",
+   "lat": -34.908575,
+   "lon": -56.18791,
+   "kind": "shop/beauty",
+   "name": "Alfa Juste",
+   "tags": {
+    "name": "Alfa Juste",
+    "shop": "beauty",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1296",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "way/456808396",
+   "lat": -34.908464,
+   "lon": -56.19256,
+   "kind": "office/association",
+   "name": "Alianza Cultural Uruguay-Estados Unidos de América",
+   "tags": {
+    "name": "Alianza Cultural Uruguay-Estados Unidos de América",
+    "office": "association",
+    "addr:street": "Paraguay",
+    "addr:housenumber": "1217",
+    "addr:city": "Montevideo",
+    "website": "https://www.alianza.edu.uy/"
+   }
+  },
+  {
+   "id": "node/11672904922",
+   "lat": -34.907591,
+   "lon": -56.187663,
+   "kind": "amenity/restaurant",
+   "name": "AliBaba",
+   "tags": {
+    "name": "AliBaba",
+    "amenity": "restaurant",
+    "addr:street": "Soriano",
+    "addr:housenumber": "1302",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 4131"
+   }
+  },
+  {
+   "id": "node/4528733726",
+   "lat": -34.897299,
+   "lon": -56.192167,
+   "kind": "shop/doityourself",
+   "name": "Alimport",
+   "tags": {
+    "name": "Alimport",
+    "shop": "doityourself",
+    "addr:street": "Avenida General Rondeau"
+   }
+  },
+  {
+   "id": "node/13160687202",
+   "lat": -34.907643,
+   "lon": -56.201377,
+   "kind": "amenity/cafe",
+   "name": "Allegro café",
+   "tags": {
+    "name": "Allegro café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4534724468",
+   "lat": -34.910798,
+   "lon": -56.192261,
+   "kind": "shop/gas",
+   "name": "Almaca",
+   "tags": {
+    "name": "Almaca",
+    "shop": "gas",
+    "addr:street": "Durazno",
+    "addr:housenumber": "1092",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 7504; +598 2900 0175"
+   }
+  },
+  {
+   "id": "node/4525397596",
+   "lat": -34.909259,
+   "lon": -56.196841,
+   "kind": "shop/yes",
+   "name": "Almacorso",
+   "tags": {
+    "name": "Almacorso",
+    "shop": "yes",
+    "addr:street": "Convención",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5666873698",
+   "lat": -34.906842,
+   "lon": -56.202604,
+   "kind": "shop/convenience",
+   "name": "Almendro Almacen Natural",
+   "tags": {
+    "name": "Almendro Almacen Natural",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/13073281966",
+   "lat": -34.898032,
+   "lon": -56.185732,
+   "kind": "tourism/hostel",
+   "name": "Alohate",
+   "tags": {
+    "name": "Alohate",
+    "tourism": "hostel",
+    "addr:street": "Miguelete",
+    "addr:housenumber": "1470",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5735042075",
+   "lat": -34.905607,
+   "lon": -56.201806,
+   "kind": "shop/convenience",
+   "name": "Alquimia",
+   "tags": {
+    "name": "Alquimia",
+    "shop": "convenience",
+    "addr:street": "Rincón",
+    "addr:housenumber": "672",
+    "addr:postcode": "11000",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5718807940",
+   "lat": -34.905268,
+   "lon": -56.201157,
+   "kind": "shop/houseware",
+   "name": "Altamira",
+   "tags": {
+    "name": "Altamira",
+    "shop": "houseware",
+    "addr:street": "Rincón",
+    "addr:housenumber": "701",
+    "addr:postcode": "11000",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:30",
+    "contact:phone": "+598 29030817:+598 98855507",
+    "contact:website": "https://www.altamiraoe.uy/"
+   }
+  },
+  {
+   "id": "node/4540502079",
+   "lat": -34.908047,
+   "lon": -56.182593,
+   "kind": "shop/trade",
+   "name": "ALU Shop",
+   "tags": {
+    "name": "ALU Shop",
+    "shop": "trade",
+    "addr:street": "Canelones",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "way/456842756",
+   "lat": -34.908927,
+   "lon": -56.179138,
+   "kind": "shop/yes",
+   "name": "Aluman",
+   "tags": {
+    "name": "Aluman",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4532997394",
+   "lat": -34.906086,
+   "lon": -56.181518,
+   "kind": "shop/furniture",
+   "name": "Alumóveis - La Casa del Módulo",
+   "tags": {
+    "name": "Alumóveis - La Casa del Módulo",
+    "shop": "furniture",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1580",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4535056748",
+   "lat": -34.910599,
+   "lon": -56.184848,
+   "kind": "shop/car_repair",
+   "name": "Álvarez",
+   "tags": {
+    "name": "Álvarez",
+    "shop": "car_repair",
+    "addr:street": "Santiago de Chile",
+    "addr:housenumber": "1074",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5561913527",
+   "lat": -34.90039,
+   "lon": -56.189569,
+   "kind": "shop/hardware",
+   "name": "Alvarez Ferrou",
+   "tags": {
+    "name": "Alvarez Ferrou",
+    "shop": "hardware",
+    "addr:street": "Yi",
+    "addr:housenumber": "1634",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/3200111661",
+   "lat": -34.905277,
+   "lon": -56.189026,
+   "kind": "tourism/hotel",
+   "name": "Alvear",
+   "tags": {
+    "name": "Alvear",
+    "tourism": "hotel",
+    "addr:street": "Yi",
+    "addr:housenumber": "1372,1374",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 02 44",
+    "website": "https://hotelalvearmontevideo.com"
+   }
+  },
+  {
+   "id": "node/4525627490",
+   "lat": -34.906953,
+   "lon": -56.193635,
+   "kind": "shop/alcohol",
+   "name": "Alvear",
+   "tags": {
+    "name": "Alvear",
+    "shop": "alcohol",
+    "addr:street": "Río Negro",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:30-20:00; Sa 09:30-14:00"
+   }
+  },
+  {
+   "id": "node/944750319",
+   "lat": -34.90793,
+   "lon": -56.203336,
+   "kind": "shop/convenience",
+   "name": "Ama de Casa",
+   "tags": {
+    "name": "Ama de Casa",
+    "shop": "convenience",
+    "addr:street": "Buenos Aires",
+    "addr:housenumber": "559",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11342741706",
+   "lat": -34.904628,
+   "lon": -56.182577,
+   "kind": "amenity/fast_food",
+   "name": "American Donuts",
+   "tags": {
+    "name": "American Donuts",
+    "amenity": "fast_food",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/2670736007",
+   "lat": -34.901099,
+   "lon": -56.192288,
+   "kind": "amenity/pharmacy",
+   "name": "Amistad",
+   "tags": {
+    "name": "Amistad",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida Libertador Brigadier General Lavalleja",
+    "addr:housenumber": "1601",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-13:00",
+    "phone": "+598 2901 6000"
+   }
+  },
+  {
+   "id": "node/5773963201",
+   "lat": -34.905929,
+   "lon": -56.190025,
+   "kind": "amenity/bureau_de_change",
+   "name": "Amorelli",
+   "tags": {
+    "name": "Amorelli",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1204",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:30-13:30",
+    "contact:phone": "+598 29020909;+598 29014514"
+   }
+  },
+  {
+   "id": "node/4525350214",
+   "lat": -34.909148,
+   "lon": -56.195686,
+   "kind": "shop/laundry",
+   "name": "Amy",
+   "tags": {
+    "name": "Amy",
+    "shop": "laundry",
+    "addr:street": "Canelones",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "relation/16176404",
+   "lat": -34.901652,
+   "lon": -56.192666,
+   "kind": "office/company",
+   "name": "ANCAP",
+   "tags": {
+    "name": "ANCAP",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/945605747",
+   "lat": -34.90813,
+   "lon": -56.18191,
+   "kind": "amenity/restaurant",
+   "name": "Andale Taqueria Vegana",
+   "tags": {
+    "name": "Andale Taqueria Vegana",
+    "amenity": "restaurant",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1552",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/1912095752",
+   "lat": -34.909514,
+   "lon": -56.197934,
+   "kind": "amenity/pharmacy",
+   "name": "Andes",
+   "tags": {
+    "name": "Andes",
+    "amenity": "pharmacy",
+    "addr:street": "Andes",
+    "addr:housenumber": "1187",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 6098"
+   }
+  },
+  {
+   "id": "node/10604956859",
+   "lat": -34.911051,
+   "lon": -56.196391,
+   "kind": "amenity/pub",
+   "name": "Andrómeda Bar Cooperativo",
+   "tags": {
+    "name": "Andrómeda Bar Cooperativo",
+    "amenity": "pub",
+    "addr:street": "Durazno",
+    "addr:housenumber": "902",
+    "addr:city": "Montevideo",
+    "opening_hours": "We-Su 19:30-01:30",
+    "phone": "+59898336380",
+    "website": "https://andromeda.coop"
+   }
+  },
+  {
+   "id": "node/3181263155",
+   "lat": -34.90779,
+   "lon": -56.193648,
+   "kind": "office/government",
+   "name": "ANEP-CODICEN",
+   "tags": {
+    "name": "ANEP-CODICEN",
+    "office": "government",
+    "addr:street": "Soriano",
+    "addr:housenumber": "1045",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4534864654",
+   "lat": -34.90879,
+   "lon": -56.19074,
+   "kind": "amenity/school",
+   "name": "Anima",
+   "tags": {
+    "name": "Anima",
+    "amenity": "school",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1162",
+    "addr:city": "Montevideo",
+    "website": "https://anima.edu.uy/"
+   }
+  },
+  {
+   "id": "node/945594974",
+   "lat": -34.907475,
+   "lon": -56.19863,
+   "kind": "amenity/community_centre",
+   "name": "Anima Espacio Cultural",
+   "tags": {
+    "name": "Anima Espacio Cultural",
+    "amenity": "community_centre",
+    "addr:street": "San José",
+    "addr:housenumber": "822,824",
+    "addr:city": "Montevideo",
+    "phone": "+598 2410 8826",
+    "website": "https://www.animaespacio.org"
+   }
+  },
+  {
+   "id": "node/4530652261",
+   "lat": -34.903586,
+   "lon": -56.196034,
+   "kind": "office/educational_institution",
+   "name": "Antares",
+   "tags": {
+    "name": "Antares",
+    "office": "educational_institution",
+    "addr:street": "Río Branco",
+    "addr:housenumber": "1494",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 9897",
+    "website": "https://www.escueladeenfermeriaantares.com/"
+   }
+  },
+  {
+   "id": "node/4747953758",
+   "lat": -34.906532,
+   "lon": -56.181348,
+   "kind": "amenity/love_hotel",
+   "name": "Antares",
+   "tags": {
+    "name": "Antares",
+    "amenity": "love_hotel",
+    "addr:street": "Lorenzo Carnelli",
+    "addr:housenumber": "1325",
+    "addr:city": "Montevideo",
+    "phone": "+598 2419 6963"
+   }
+  },
+  {
+   "id": "node/4534426991",
+   "lat": -34.904184,
+   "lon": -56.184624,
+   "kind": "amenity/pharmacy",
+   "name": "Antartida",
+   "tags": {
+    "name": "Antartida",
+    "amenity": "pharmacy",
+    "addr:street": "Colonia",
+    "addr:housenumber": "1475",
+    "addr:city": "Montevideo",
+    "phone": "+598 2401 6506",
+    "website": "https://farmaciaantartida.com.uy/"
+   }
+  },
+  {
+   "id": "node/4526840777",
+   "lat": -34.905456,
+   "lon": -56.184577,
+   "kind": "shop/telecommunication",
+   "name": "Antel",
+   "tags": {
+    "name": "Antel",
+    "shop": "telecommunication"
+   }
+  },
+  {
+   "id": "node/5130601421",
+   "lat": -34.906836,
+   "lon": -56.192279,
+   "kind": "shop/mobile_phone",
+   "name": "Antel",
+   "tags": {
+    "name": "Antel",
+    "shop": "mobile_phone",
+    "addr:street": "San José"
+   }
+  },
+  {
+   "id": "node/11006345078",
+   "lat": -34.910863,
+   "lon": -56.181418,
+   "kind": "shop/convenience",
+   "name": "Antonio",
+   "tags": {
+    "name": "Antonio",
+    "shop": "convenience",
+    "addr:street": "Isla de Flores",
+    "addr:housenumber": "1560",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4526538476",
+   "lat": -34.897001,
+   "lon": -56.184271,
+   "kind": "shop/car_parts",
+   "name": "Apolo Juntas",
+   "tags": {
+    "name": "Apolo Juntas",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "node/4530752133",
+   "lat": -34.906823,
+   "lon": -56.178782,
+   "kind": "shop/bakery",
+   "name": "Appetite",
+   "tags": {
+    "name": "Appetite",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/5167572722",
+   "lat": -34.905519,
+   "lon": -56.184165,
+   "kind": "office/it",
+   "name": "Apraful Software",
+   "tags": {
+    "name": "Apraful Software",
+    "office": "it",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1467",
+    "addr:city": "Montevideo",
+    "opening_hours": "Sa-Su 08:00-08:00; Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/4526878589",
+   "lat": -34.905659,
+   "lon": -56.199938,
+   "kind": "amenity/restaurant",
+   "name": "Arariyo",
+   "tags": {
+    "name": "Arariyo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6383481947",
+   "lat": -34.906185,
+   "lon": -56.19838,
+   "kind": "office/government",
+   "name": "ARCE",
+   "tags": {
+    "name": "ARCE",
+    "office": "government",
+    "addr:street": "Andes",
+    "addr:housenumber": "1365",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/4534724461",
+   "lat": -34.910791,
+   "lon": -56.192126,
+   "kind": "shop/copyshop",
+   "name": "Argengraf",
+   "tags": {
+    "name": "Argengraf",
+    "shop": "copyshop",
+    "addr:street": "Durazno",
+    "addr:housenumber": "1098",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 3078"
+   }
+  },
+  {
+   "id": "node/4526991263",
+   "lat": -34.906001,
+   "lon": -56.195358,
+   "kind": "amenity/bureau_de_change",
+   "name": "Argentina",
+   "tags": {
+    "name": "Argentina",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/4516185912",
+   "lat": -34.902447,
+   "lon": -56.187345,
+   "kind": "shop/yes",
+   "name": "Arho",
+   "tags": {
+    "name": "Arho",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4527057340",
+   "lat": -34.902161,
+   "lon": -56.193659,
+   "kind": "shop/trade",
+   "name": "ARHO",
+   "tags": {
+    "name": "ARHO",
+    "shop": "trade",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "1067",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4527057314",
+   "lat": -34.902327,
+   "lon": -56.195859,
+   "kind": "shop/outdoor",
+   "name": "Armería Zarzabal",
+   "tags": {
+    "name": "Armería Zarzabal",
+    "shop": "outdoor",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "965",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 0498",
+    "website": "https://zarzabal.com/"
+   }
+  },
+  {
+   "id": "node/4527057334",
+   "lat": -34.902199,
+   "lon": -56.194244,
+   "kind": "shop/hardware",
+   "name": "Armhel",
+   "tags": {
+    "name": "Armhel",
+    "shop": "hardware",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "1047",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 8400",
+    "website": "http://armhel.com"
+   }
+  },
+  {
+   "id": "node/5676458323",
+   "lat": -34.901179,
+   "lon": -56.195214,
+   "kind": "shop/computer",
+   "name": "Arnaldo C. Castro",
+   "tags": {
+    "name": "Arnaldo C. Castro",
+    "shop": "computer",
+    "addr:street": "Julio Herrera y Obes",
+    "addr:housenumber": "1626",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+598 2902 7000",
+    "website": "https://www.arnaldocastro.com.uy/"
+   }
+  },
+  {
+   "id": "node/4526840776",
+   "lat": -34.905391,
+   "lon": -56.184487,
+   "kind": "shop/clothes",
+   "name": "Arrow Legacy",
+   "tags": {
+    "name": "Arrow Legacy",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4525627496",
+   "lat": -34.906962,
+   "lon": -56.193955,
+   "kind": "shop/leather",
+   "name": "Arte y Tradición",
+   "tags": {
+    "name": "Arte y Tradición",
+    "shop": "leather",
+    "addr:street": "San José",
+    "addr:housenumber": "1029",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5413034321",
+   "lat": -34.906958,
+   "lon": -56.190234,
+   "kind": "amenity/restaurant",
+   "name": "Ashot",
+   "tags": {
+    "name": "Ashot",
+    "amenity": "restaurant",
+    "addr:street": "Zelmar Michelini",
+    "addr:housenumber": "1295",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 11:00-17:00",
+    "contact:phone": "+598 29007250"
+   }
+  },
+  {
+   "id": "node/9885372232",
+   "lat": -34.907503,
+   "lon": -56.188749,
+   "kind": "office/foundation",
+   "name": "Asociación Celíaca del Uruguay",
+   "tags": {
+    "name": "Asociación Celíaca del Uruguay",
+    "office": "foundation",
+    "addr:street": "Soriano",
+    "addr:housenumber": "1255",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo 11:00-17:00; Tu 13:00-17:00; Th 13:00-17:00; Fr 11:00-17:00",
+    "phone": "+598 2902 6966; +598 98 047 251",
+    "website": "https://acelu.org/"
+   }
+  },
+  {
+   "id": "node/9885388539",
+   "lat": -34.909591,
+   "lon": -56.195394,
+   "kind": "office/ngo",
+   "name": "Asociación Civil Otras Manos",
+   "tags": {
+    "name": "Asociación Civil Otras Manos",
+    "office": "ngo",
+    "addr:street": "Wilson Ferreira Aldunate",
+    "addr:housenumber": "1168",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+598 2908 4020",
+    "website": "https://www.otrasmanos.org/"
+   }
+  },
+  {
+   "id": "node/9885633093",
+   "lat": -34.902562,
+   "lon": -56.196154,
+   "kind": "office/association",
+   "name": "Asociación Civil Ser Libre",
+   "tags": {
+    "name": "Asociación Civil Ser Libre",
+    "office": "association",
+    "addr:street": "Río Branco",
+    "addr:housenumber": "1548",
+    "addr:city": "Montevideo",
+    "phone": "+598 99 910 858",
+    "website": "https://serlibre.org.uy/"
+   }
+  },
+  {
+   "id": "node/9146488699",
+   "lat": -34.911481,
+   "lon": -56.189892,
+   "kind": "amenity/arts_centre",
+   "name": "Asociación Cultural Cuareim 1080",
+   "tags": {
+    "name": "Asociación Cultural Cuareim 1080",
+    "amenity": "arts_centre",
+    "office": "association",
+    "addr:street": "Carlos Gardel",
+    "addr:housenumber": "1194",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+598 94 011 171",
+    "website": "https://montevideo.gub.uy/areas-tematicas/personas-y-ciudadania/afrodescendientes/mapeo-afrodescendencia-resiliente/asociacion-cultural-cuareim-1080"
+   }
+  },
+  {
+   "id": "node/4534724488",
+   "lat": -34.910178,
+   "lon": -56.183704,
+   "kind": "office/association",
+   "name": "Asociacion Cultural Israelita",
+   "tags": {
+    "name": "Asociacion Cultural Israelita",
+    "office": "association",
+    "addr:street": "Durazno"
+   }
+  },
+  {
+   "id": "node/9885633094",
+   "lat": -34.909461,
+   "lon": -56.180387,
+   "kind": "amenity/arts_centre",
+   "name": "Asociación Cultural y Social Uruguay Negro | ACSUN",
+   "tags": {
+    "name": "Asociación Cultural y Social Uruguay Negro | ACSUN",
+    "amenity": "arts_centre",
+    "addr:street": "Lorenzo Carnelli",
+    "addr:housenumber": "1142",
+    "addr:city": "Montevideo",
+    "website": "https://www.mapeosociedadcivil.uy/organizaciones/asociacion-cultural-y-social-uruguay-negro/"
+   }
+  },
+  {
+   "id": "node/9885388537",
+   "lat": -34.907476,
+   "lon": -56.192462,
+   "kind": "office/foundation",
+   "name": "Asociacion de Diabeticos del Uruguay",
+   "tags": {
+    "name": "Asociacion de Diabeticos del Uruguay",
+    "office": "foundation",
+    "addr:street": "Paraguay",
+    "addr:housenumber": "1273",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-20:30; Sa 09:00-12:30",
+    "phone": "+598 2901 6214",
+    "website": "http://www.adu.org.uy/"
+   }
+  },
+  {
+   "id": "node/3086571812",
+   "lat": -34.90905,
+   "lon": -56.202436,
+   "kind": "office/association",
+   "name": "Asociación de Empleados Bancarios del Uruguay",
+   "tags": {
+    "name": "Asociación de Empleados Bancarios del Uruguay",
+    "office": "association",
+    "addr:street": "Camacuá",
+    "addr:housenumber": "575",
+    "addr:city": "Montevideo",
+    "phone": "+598 2916 1060",
+    "website": "https://www.aebu.org.uy"
+   }
+  },
+  {
+   "id": "node/9887512565",
+   "lat": -34.908429,
+   "lon": -56.17852,
+   "kind": "office/association",
+   "name": "Asociacion de Funcionarios de UTU",
+   "tags": {
+    "name": "Asociacion de Funcionarios de UTU",
+    "office": "association",
+    "addr:street": "Magallanes",
+    "addr:housenumber": "1161",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 16:00-20:00",
+    "phone": "+598 2410 9289",
+    "website": "http://www.afutu.org.uy/"
+   }
+  },
+  {
+   "id": "node/11291938045",
+   "lat": -34.903223,
+   "lon": -56.190395,
+   "kind": "office/association",
+   "name": "Asociación de Ingenieros del Uruguay",
+   "tags": {
+    "name": "Asociación de Ingenieros del Uruguay",
+    "office": "association",
+    "addr:street": "Cuareim",
+    "addr:housenumber": "1492",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 8951 ; +598 2901 1762",
+    "website": "https://www.aiu.org.uy/"
+   }
+  },
+  {
+   "id": "node/9885526465",
+   "lat": -34.911979,
+   "lon": -56.190151,
+   "kind": "amenity/arts_centre",
+   "name": "Asociación de Integración Cultural Tangó",
+   "tags": {
+    "name": "Asociación de Integración Cultural Tangó",
+    "amenity": "arts_centre",
+    "office": "association",
+    "addr:street": "Curuguaty",
+    "addr:housenumber": "1030",
+    "addr:city": "Montevideo",
+    "phone": "+598 98 108 421",
+    "website": "https://www.mapeosociedadcivil.uy/organizaciones/asociacion-de-integracion-cultural-tango/"
+   }
+  },
+  {
+   "id": "node/9885441215",
+   "lat": -34.909717,
+   "lon": -56.19058,
+   "kind": "office/association",
+   "name": "Asociación de Maestros del Uruguay - Montevideo",
+   "tags": {
+    "name": "Asociación de Maestros del Uruguay - Montevideo",
+    "office": "association",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1170",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 16:00-20:00",
+    "phone": "+598 2901 2540",
+    "website": "http://www.ademumontevideo.com.uy/"
+   }
+  },
+  {
+   "id": "node/9885706091",
+   "lat": -34.89918,
+   "lon": -56.192242,
+   "kind": "office/association",
+   "name": "Asociación de Mujeres Rurales del Uruguay",
+   "tags": {
+    "name": "Asociación de Mujeres Rurales del Uruguay",
+    "office": "association",
+    "addr:street": "Avenida General Rondeau",
+    "addr:housenumber": "1701,1703",
+    "addr:city": "Montevideo",
+    "website": "https://coprofam.org/amru/"
+   }
+  },
+  {
+   "id": "node/3608077158",
+   "lat": -34.909441,
+   "lon": -56.20124,
+   "kind": "leisure/sports_centre",
+   "name": "Asociación Hebraica y Macabi",
+   "tags": {
+    "name": "Asociación Hebraica y Macabi",
+    "leisure": "sports_centre",
+    "addr:street": "Camacuá",
+    "addr:housenumber": "623",
+    "addr:city": "Montevideo",
+    "phone": "+598 2916 1246",
+    "website": "http://www.hebraicamacabi.com/"
+   }
+  },
+  {
+   "id": "relation/16116594",
+   "lat": -34.913189,
+   "lon": -56.183275,
+   "kind": "office/diplomatic",
+   "name": "Asociación Latinoamericana de Integracion",
+   "tags": {
+    "name": "Asociación Latinoamericana de Integracion",
+    "office": "diplomatic",
+    "addr:street": "Cebollatí",
+    "addr:housenumber": "1461",
+    "addr:city": "Montevideo",
+    "website": "https://www.aladi.org/"
+   }
+  },
+  {
+   "id": "node/7320076503",
+   "lat": -34.907302,
+   "lon": -56.188838,
+   "kind": "office/association",
+   "name": "Asociación Nacional de Broadcasters Uruguayos",
+   "tags": {
+    "name": "Asociación Nacional de Broadcasters Uruguayos",
+    "office": "association",
+    "addr:street": "Carlos Quijano",
+    "addr:housenumber": "1264",
+    "addr:city": "Montevideo",
+    "website": "https://andebu.org/"
+   }
+  },
+  {
+   "id": "node/6309939888",
+   "lat": -34.905391,
+   "lon": -56.18258,
+   "kind": "office/association",
+   "name": "Asociación Uruguaya de Futbol",
+   "tags": {
+    "name": "Asociación Uruguaya de Futbol",
+    "office": "association",
+    "addr:street": "Guayabo",
+    "addr:housenumber": "1531",
+    "addr:postcode": "11200",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 14:00-19:00",
+    "phone": "+598 2400 7101",
+    "website": "https://www.auf.org.uy/"
+   }
+  },
+  {
+   "id": "node/4526991265",
+   "lat": -34.906264,
+   "lon": -56.198242,
+   "kind": "amenity/bureau_de_change",
+   "name": "Aspen",
+   "tags": {
+    "name": "Aspen",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "843",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-13:00",
+    "phone": "+598 2901 3665",
+    "website": "http://www.aspen.com.uy"
+   }
+  },
+  {
+   "id": "node/1912116733",
+   "lat": -34.90287,
+   "lon": -56.187295,
+   "kind": "amenity/pharmacy",
+   "name": "Astral",
+   "tags": {
+    "name": "Astral",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida Uruguay",
+    "addr:housenumber": "1350",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 2490"
+   }
+  },
+  {
+   "id": "node/4569065354",
+   "lat": -34.905733,
+   "lon": -56.190999,
+   "kind": "shop/kiosk",
+   "name": "Ateneo",
+   "tags": {
+    "name": "Ateneo",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "way/567042742",
+   "lat": -34.905216,
+   "lon": -56.191133,
+   "kind": "tourism/museum",
+   "name": "Ateneo",
+   "tags": {
+    "name": "Ateneo",
+    "tourism": "museum",
+    "addr:street": "Plaza Cagancha",
+    "addr:housenumber": "1157",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 14:00-22:00",
+    "website": "http://ateneodemontevideo.uy/"
+   }
+  },
+  {
+   "id": "node/4530581057",
+   "lat": -34.903077,
+   "lon": -56.181005,
+   "kind": "shop/tattoo",
+   "name": "Atípico Tatoo",
+   "tags": {
+    "name": "Atípico Tatoo",
+    "shop": "tattoo",
+    "phone": "+598 2408 0620"
+   }
+  },
+  {
+   "id": "node/4540409620",
+   "lat": -34.907383,
+   "lon": -56.203681,
+   "kind": "shop/watches",
+   "name": "Atlanthis",
+   "tags": {
+    "name": "Atlanthis",
+    "shop": "watches",
+    "addr:street": "Ituzaingó",
+    "addr:city": "Montevideo",
+    "website": "https://www.tualianza.com.uy/"
+   }
+  },
+  {
+   "id": "node/4232064203",
+   "lat": -34.904281,
+   "lon": -56.198708,
+   "kind": "amenity/theatre",
+   "name": "Auditorio Nacional \"Adela Reta\"",
+   "tags": {
+    "name": "Auditorio Nacional \"Adela Reta\"",
+    "amenity": "theatre",
+    "addr:street": "Andes",
+    "addr:housenumber": "1455",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 7084",
+    "website": "www.auditorio.com.uy"
+   }
+  },
+  {
+   "id": "node/1955937509",
+   "lat": -34.906415,
+   "lon": -56.196285,
+   "kind": "amenity/theatre",
+   "name": "Auditorio Nelly Goitiño",
+   "tags": {
+    "name": "Auditorio Nelly Goitiño",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "way/456857746",
+   "lat": -34.90698,
+   "lon": -56.191092,
+   "kind": "tourism/hotel",
+   "name": "Austral Hotel",
+   "tags": {
+    "name": "Austral Hotel",
+    "tourism": "hotel",
+    "addr:street": "Héctor Gutiérrez Ruiz",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4530801635",
+   "lat": -34.899969,
+   "lon": -56.188719,
+   "kind": "shop/car_parts",
+   "name": "Auto Juntas",
+   "tags": {
+    "name": "Auto Juntas",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/456814139",
+   "lat": -34.907531,
+   "lon": -56.192152,
+   "kind": "shop/yes",
+   "name": "AutoDirect",
+   "tags": {
+    "name": "AutoDirect",
+    "shop": "yes",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4529386658",
+   "lat": -34.902608,
+   "lon": -56.192509,
+   "kind": "office/company",
+   "name": "Automovil Club del Uruguay",
+   "tags": {
+    "name": "Automovil Club del Uruguay",
+    "office": "company",
+    "website": "https://acu.com.uy/"
+   }
+  },
+  {
+   "id": "way/179296930",
+   "lat": -34.904487,
+   "lon": -56.188922,
+   "kind": "office/association",
+   "name": "Automovil Club del Uruguay",
+   "tags": {
+    "name": "Automovil Club del Uruguay",
+    "office": "association",
+    "addr:street": "Colonia",
+    "addr:housenumber": "1291",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "way/456828367",
+   "lat": -34.901193,
+   "lon": -56.188273,
+   "kind": "shop/car_parts",
+   "name": "Autopartista",
+   "tags": {
+    "name": "Autopartista",
+    "shop": "car_parts",
+    "addr:street": "Yaguarón",
+    "addr:housenumber": "1590"
+   }
+  },
+  {
+   "id": "node/4406235559",
+   "lat": -34.898086,
+   "lon": -56.192383,
+   "kind": "shop/car",
+   "name": "Ayax",
+   "tags": {
+    "name": "Ayax",
+    "shop": "car",
+    "addr:street": "Avenida General Rondeau",
+    "addr:housenumber": "1751",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4406235560",
+   "lat": -34.898496,
+   "lon": -56.192358,
+   "kind": "shop/car",
+   "name": "Ayax",
+   "tags": {
+    "name": "Ayax",
+    "shop": "car",
+    "addr:street": "Avenida General Rondeau",
+    "addr:housenumber": "1749",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4528733721",
+   "lat": -34.897807,
+   "lon": -56.192036,
+   "kind": "shop/car_parts",
+   "name": "Ayax",
+   "tags": {
+    "name": "Ayax",
+    "shop": "car_parts",
+    "addr:street": "Avenida General Rondeau"
+   }
+  },
+  {
+   "id": "node/4532938115",
+   "lat": -34.904589,
+   "lon": -56.185375,
+   "kind": "shop/baby_goods",
+   "name": "Baby City",
+   "tags": {
+    "name": "Baby City",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "way/508542984",
+   "lat": -34.913989,
+   "lon": -56.183376,
+   "kind": "leisure/pitch",
+   "name": "Baby Fútbol Enrique López",
+   "tags": {
+    "name": "Baby Fútbol Enrique López",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "id": "node/5708700693",
+   "lat": -34.906249,
+   "lon": -56.197947,
+   "kind": "amenity/bureau_de_change",
+   "name": "Bacacay",
+   "tags": {
+    "name": "Bacacay",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "853,855",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:30-18:30; Sa 08:30-12:30",
+    "contact:phone": "+598 2901 2400;+598 2902 4044;+598 2908 7940",
+    "contact:website": "http://www.bacacaysf.com/"
+   }
+  },
+  {
+   "id": "node/4563667150",
+   "lat": -34.907408,
+   "lon": -56.197466,
+   "kind": "amenity/stripclub",
+   "name": "Baires Show",
+   "tags": {
+    "name": "Baires Show",
+    "amenity": "stripclub",
+    "addr:street": "San José",
+    "addr:housenumber": "872",
+    "addr:city": "Montevideo",
+    "opening_hours": "21:00-05:00",
+    "phone": "+59829003304"
+   }
+  },
+  {
+   "id": "node/4488995689",
+   "lat": -34.90802,
+   "lon": -56.195223,
+   "kind": "shop/bakery",
+   "name": "Bakery/ Cafe",
+   "tags": {
+    "name": "Bakery/ Cafe",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/2501658654",
+   "lat": -34.906546,
+   "lon": -56.191855,
+   "kind": "tourism/hotel",
+   "name": "Balmoral Plaza Hotel",
+   "tags": {
+    "name": "Balmoral Plaza Hotel",
+    "tourism": "hotel",
+    "addr:street": "Circunvalación Doctor Enrique Tarigo",
+    "addr:housenumber": "1126",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 2393",
+    "website": "https://www.balmoral.com.uy/"
+   }
+  },
+  {
+   "id": "node/3086539625",
+   "lat": -34.903251,
+   "lon": -56.200241,
+   "kind": "office/government",
+   "name": "Banco Central del Uruguay",
+   "tags": {
+    "name": "Banco Central del Uruguay",
+    "office": "government",
+    "addr:street": "Avenida Int Mpal Juan P. Fabini",
+    "addr:housenumber": "777",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "phone": "1967",
+    "website": "https://www.bcu.gub.uy/"
+   }
+  },
+  {
+   "id": "node/2191438311",
+   "lat": -34.90638,
+   "lon": -56.202987,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación Argentina",
+   "tags": {
+    "name": "Banco de la Nación Argentina",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4406229606",
+   "lat": -34.907108,
+   "lon": -56.203412,
+   "kind": "office/government",
+   "name": "Banco de Previsión Social",
+   "tags": {
+    "name": "Banco de Previsión Social",
+    "office": "government",
+    "addr:street": "Sarandí",
+    "addr:housenumber": "570",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11099675880",
+   "lat": -34.903734,
+   "lon": -56.193678,
+   "kind": "office/insurance",
+   "name": "Banco de Seguros del Estado",
+   "tags": {
+    "name": "Banco de Seguros del Estado",
+    "office": "insurance",
+    "addr:street": "Mercedes",
+    "addr:housenumber": "1051",
+    "opening_hours": "Mo-Fr 12:00-17:00",
+    "phone": "+598 2908 9303",
+    "website": "http://bse.com.uy"
+   }
+  },
+  {
+   "id": "node/11159434496",
+   "lat": -34.905834,
+   "lon": -56.202448,
+   "kind": "office/diplomatic",
+   "name": "Banco Interamericano de Desarrollo",
+   "tags": {
+    "name": "Banco Interamericano de Desarrollo",
+    "office": "diplomatic",
+    "addr:street": "Rincón",
+    "addr:housenumber": "640",
+    "addr:city": "Montevideo",
+    "phone": "+598 2915 4330"
+   }
+  },
+  {
+   "id": "node/11159608030",
+   "lat": -34.905798,
+   "lon": -56.19958,
+   "kind": "office/diplomatic",
+   "name": "Banco Mundial",
+   "tags": {
+    "name": "Banco Mundial",
+    "office": "diplomatic",
+    "addr:street": "Plaza Independencia",
+    "addr:housenumber": "759",
+    "addr:city": "Montevideo",
+    "phone": "+598 2905 2300",
+    "website": "https://www.bancomundial.org/uy"
+   }
+  },
+  {
+   "id": "node/5882545233",
+   "lat": -34.905822,
+   "lon": -56.192095,
+   "kind": "amenity/bank",
+   "name": "Bandes",
+   "tags": {
+    "name": "Bandes",
+    "amenity": "bank",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1121",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 11:00-17:00",
+    "contact:phone": "+598 29012882;+598 29020144",
+    "contact:website": "http://www.bandes.com.uy/"
+   }
+  },
+  {
+   "id": "node/3184661891",
+   "lat": -34.908151,
+   "lon": -56.203571,
+   "kind": "amenity/restaurant",
+   "name": "Bar 17",
+   "tags": {
+    "name": "Bar 17",
+    "amenity": "restaurant",
+    "addr:street": "Buenos Aires",
+    "addr:housenumber": "550",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4710937991",
+   "lat": -34.909982,
+   "lon": -56.196512,
+   "kind": "amenity/restaurant",
+   "name": "Bar 36",
+   "tags": {
+    "name": "Bar 36",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4488995690",
+   "lat": -34.908378,
+   "lon": -56.197772,
+   "kind": "amenity/restaurant",
+   "name": "Bar Americano",
+   "tags": {
+    "name": "Bar Americano",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 07:00-12:00,08:00-24:00"
+   }
+  },
+  {
+   "id": "node/4525199754",
+   "lat": -34.908569,
+   "lon": -56.18761,
+   "kind": "amenity/bar",
+   "name": "Bar Andorra",
+   "tags": {
+    "name": "Bar Andorra",
+    "amenity": "bar",
+    "addr:street": "Doctor Aquiles R. Lanza",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 18:00-02:00; Sa, Su 19:00-02:00",
+    "phone": "+598 2900 5461"
+   }
+  },
+  {
+   "id": "node/953062279",
+   "lat": -34.905638,
+   "lon": -56.189275,
+   "kind": "amenity/restaurant",
+   "name": "Bar Facal",
+   "tags": {
+    "name": "Bar Facal",
+    "amenity": "restaurant",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1249",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Su-Th 08:00-01:00; Fr-Sa 08:00-03:00",
+    "phone": "+598 2908 7741",
+    "website": "http://www.facal.com.uy"
+   }
+  },
+  {
+   "id": "node/4525312158",
+   "lat": -34.908824,
+   "lon": -56.191172,
+   "kind": "amenity/restaurant",
+   "name": "Bar Gula",
+   "tags": {
+    "name": "Bar Gula",
+    "amenity": "restaurant",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1150",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 1378"
+   }
+  },
+  {
+   "id": "node/4530468055",
+   "lat": -34.907166,
+   "lon": -56.193673,
+   "kind": "amenity/restaurant",
+   "name": "Bar Hispano",
+   "tags": {
+    "name": "Bar Hispano",
+    "amenity": "restaurant",
+    "addr:street": "San José",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4534465008",
+   "lat": -34.905284,
+   "lon": -56.198379,
+   "kind": "amenity/restaurant",
+   "name": "Bar Madison",
+   "tags": {
+    "name": "Bar Madison",
+    "amenity": "restaurant",
+    "addr:street": "Andes",
+    "addr:housenumber": "1403",
+    "addr:city": "Montevideo",
+    "opening_hours": "08:00-01:00",
+    "phone": "+598 2900 4074"
+   }
+  },
+  {
+   "id": "node/4516027347",
+   "lat": -34.904184,
+   "lon": -56.19265,
+   "kind": "amenity/bar",
+   "name": "Bar Mercantil",
+   "tags": {
+    "name": "Bar Mercantil",
+    "amenity": "bar",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4522387578",
+   "lat": -34.906516,
+   "lon": -56.188122,
+   "kind": "amenity/bar",
+   "name": "Bar Montevideo",
+   "tags": {
+    "name": "Bar Montevideo",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4526997033",
+   "lat": -34.90267,
+   "lon": -56.198435,
+   "kind": "amenity/bar",
+   "name": "Bar Oxford",
+   "tags": {
+    "name": "Bar Oxford",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4527120980",
+   "lat": -34.902274,
+   "lon": -56.191927,
+   "kind": "amenity/bar",
+   "name": "Bar Pasandu",
+   "tags": {
+    "name": "Bar Pasandu",
+    "amenity": "bar",
+    "addr:street": "Paysandú",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/13131824201",
+   "lat": -34.907614,
+   "lon": -56.199572,
+   "kind": "amenity/restaurant",
+   "name": "Bar Tasende",
+   "tags": {
+    "name": "Bar Tasende",
+    "amenity": "restaurant",
+    "addr:street": "Ciudadela",
+    "addr:housenumber": "1300",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Sa 10:00-00:00",
+    "phone": "+598 2900 2970",
+    "website": "https://www.instagram.com/bartasende/"
+   }
+  },
+  {
+   "id": "node/4531186881",
+   "lat": -34.901324,
+   "lon": -56.179549,
+   "kind": "amenity/bar",
+   "name": "Bar Venecia",
+   "tags": {
+    "name": "Bar Venecia",
+    "amenity": "bar",
+    "addr:street": "Gaboto",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11044779617",
+   "lat": -34.906404,
+   "lon": -56.179389,
+   "kind": "shop/hairdresser",
+   "name": "Barber Shop The Lord",
+   "tags": {
+    "name": "Barber Shop The Lord",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/5968937969",
+   "lat": -34.90236,
+   "lon": -56.18846,
+   "kind": "shop/hairdresser",
+   "name": "Barbería Los Desiguales",
+   "tags": {
+    "name": "Barbería Los Desiguales",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/3193691762",
+   "lat": -34.90325,
+   "lon": -56.184403,
+   "kind": "craft/shoemaker",
+   "name": "Barcelona",
+   "tags": {
+    "name": "Barcelona",
+    "craft": "shoemaker",
+    "contact:phone": "+598 2409 1498"
+   }
+  },
+  {
+   "id": "way/456680123",
+   "lat": -34.911336,
+   "lon": -56.186056,
+   "kind": "shop/paint",
+   "name": "Barraca Daniel",
+   "tags": {
+    "name": "Barraca Daniel",
+    "shop": "paint"
+   }
+  },
+  {
+   "id": "node/4526676129",
+   "lat": -34.905109,
+   "lon": -56.186732,
+   "kind": "shop/electronics",
+   "name": "Barraca Europa Outlet",
+   "tags": {
+    "name": "Barraca Europa Outlet",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/4530619260",
+   "lat": -34.902719,
+   "lon": -56.188206,
+   "kind": "shop/yes",
+   "name": "Bascú",
+   "tags": {
+    "name": "Bascú",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4622004491",
+   "lat": -34.899923,
+   "lon": -56.188478,
+   "kind": "shop/car_parts",
+   "name": "basel LTDA.",
+   "tags": {
+    "name": "basel LTDA.",
+    "shop": "car_parts",
+    "addr:street": "Yaguarón",
+    "addr:housenumber": "1650",
+    "phone": "+598 2900 1044"
+   }
+  },
+  {
+   "id": "node/11060769977",
+   "lat": -34.906474,
+   "lon": -56.179261,
+   "kind": "shop/bakery",
+   "name": "Basilico",
+   "tags": {
+    "name": "Basilico",
+    "shop": "bakery",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1722 Bis",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5659720003",
+   "lat": -34.903695,
+   "lon": -56.18306,
+   "kind": "amenity/bar",
+   "name": "Bateleur",
+   "tags": {
+    "name": "Bateleur",
+    "amenity": "bar",
+    "contact:website": "https://bateleurvegano.com/"
+   }
+  },
+  {
+   "id": "node/4526979695",
+   "lat": -34.904342,
+   "lon": -56.182609,
+   "kind": "shop/bazar",
+   "name": "Bazar News",
+   "tags": {
+    "name": "Bazar News",
+    "shop": "bazar",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1549",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 09:30-13:30",
+    "phone": "+598 2403 1708"
+   }
+  },
+  {
+   "id": "node/4530652254",
+   "lat": -34.903341,
+   "lon": -56.194382,
+   "kind": "shop/yes",
+   "name": "Bazinga",
+   "tags": {
+    "name": "Bazinga",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/1315455459",
+   "lat": -34.906454,
+   "lon": -56.201269,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Sarandí",
+    "addr:housenumber": "689",
+    "addr:city": "Montevideo",
+    "phone": "+598 2915 8115"
+   }
+  },
+  {
+   "id": "node/1909149680",
+   "lat": -34.900151,
+   "lon": -56.191274,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Galicia",
+    "addr:housenumber": "1167",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 0551"
+   }
+  },
+  {
+   "id": "node/1909149685",
+   "lat": -34.905482,
+   "lon": -56.194951,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Julio Herrera y Obes",
+    "addr:housenumber": "1389",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 5850"
+   }
+  },
+  {
+   "id": "way/456417693",
+   "lat": -34.904022,
+   "lon": -56.180883,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1632",
+    "addr:city": "Montevideo",
+    "phone": "+598 2408 3720"
+   }
+  },
+  {
+   "id": "node/4531182306",
+   "lat": -34.900424,
+   "lon": -56.193165,
+   "kind": "shop/yes",
+   "name": "Beiroa & Cia.",
+   "tags": {
+    "name": "Beiroa & Cia.",
+    "shop": "yes",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/3193701761",
+   "lat": -34.903324,
+   "lon": -56.184582,
+   "kind": "shop/hairdresser",
+   "name": "Bellísima",
+   "tags": {
+    "name": "Bellísima",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "way/456824629",
+   "lat": -34.89651,
+   "lon": -56.184926,
+   "kind": "shop/car_repair",
+   "name": "Belu Neumaticos",
+   "tags": {
+    "name": "Belu Neumaticos",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/4515978313",
+   "lat": -34.905133,
+   "lon": -56.192763,
+   "kind": "office/insurance",
+   "name": "Beneficia",
+   "tags": {
+    "name": "Beneficia",
+    "office": "insurance",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11734282550",
+   "lat": -34.900539,
+   "lon": -56.194074,
+   "kind": "shop/car_parts",
+   "name": "Berlina",
+   "tags": {
+    "name": "Berlina",
+    "shop": "car_parts",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1650",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4534465006",
+   "lat": -34.905218,
+   "lon": -56.196773,
+   "kind": "shop/dry_cleaning",
+   "name": "Better Life",
+   "tags": {
+    "name": "Better Life",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/11006345077",
+   "lat": -34.91037,
+   "lon": -56.186753,
+   "kind": "shop/computer",
+   "name": "BGH Service Xiaomi",
+   "tags": {
+    "name": "BGH Service Xiaomi",
+    "shop": "computer",
+    "addr:street": "Durazno",
+    "addr:housenumber": "1334",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4888379122",
+   "lat": -34.898184,
+   "lon": -56.186632,
+   "kind": "shop/convenience",
+   "name": "Bianca",
+   "tags": {
+    "name": "Bianca",
+    "shop": "convenience",
+    "addr:street": "Gianelli",
+    "addr:housenumber": "1455"
+   }
+  },
+  {
+   "id": "node/1974473092",
+   "lat": -34.900345,
+   "lon": -56.19436,
+   "kind": "shop/hardware",
+   "name": "Bianchi Hnos.",
+   "tags": {
+    "name": "Bianchi Hnos.",
+    "shop": "hardware",
+    "addr:street": "Galicia",
+    "addr:housenumber": "1049",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 08:30-18:00; Sa 09:00-12:30",
+    "phone": "+598 2902 2902"
+   }
+  },
+  {
+   "id": "node/11102028727",
+   "lat": -34.905754,
+   "lon": -56.202738,
+   "kind": "amenity/library",
+   "name": "Biblioteca del Centro Cultural de España",
+   "tags": {
+    "name": "Biblioteca del Centro Cultural de España",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "way/995566865",
+   "lat": -34.90986,
+   "lon": -56.201689,
+   "kind": "amenity/library",
+   "name": "Biblioteca Infantil José H. Figueira",
+   "tags": {
+    "name": "Biblioteca Infantil José H. Figueira",
+    "amenity": "library",
+    "opening_hours": "Mo-Fr 11:00-16:45"
+   }
+  },
+  {
+   "id": "node/4603812799",
+   "lat": -34.90993,
+   "lon": -56.19345,
+   "kind": "craft/locksmith",
+   "name": "Bido",
+   "tags": {
+    "name": "Bido",
+    "craft": "locksmith",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1044",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 6692; +598 99 619 649"
+   }
+  },
+  {
+   "id": "node/4530801642",
+   "lat": -34.900862,
+   "lon": -56.188642,
+   "kind": "shop/motorcycle",
+   "name": "Biela II",
+   "tags": {
+    "name": "Biela II",
+    "shop": "motorcycle"
+   }
+  },
+  {
+   "id": "node/4530801643",
+   "lat": -34.900793,
+   "lon": -56.188649,
+   "kind": "shop/car_repair",
+   "name": "Biela II",
+   "tags": {
+    "name": "Biela II",
+    "shop": "car_repair"
+   }
+  },
+  {
+   "id": "node/4603812800",
+   "lat": -34.909928,
+   "lon": -56.193425,
+   "kind": "shop/dry_cleaning",
+   "name": "Biere",
+   "tags": {
+    "name": "Biere",
+    "shop": "dry_cleaning",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1046",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/3249348563",
+   "lat": -34.908339,
+   "lon": -56.199796,
+   "kind": "amenity/cafe",
+   "name": "Bilú Guidaí",
+   "tags": {
+    "name": "Bilú Guidaí",
+    "amenity": "cafe",
+    "addr:street": "Soriano",
+    "addr:housenumber": "757",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/2783426311",
+   "lat": -34.906539,
+   "lon": -56.191825,
+   "kind": "amenity/restaurant",
+   "name": "Biobar",
+   "tags": {
+    "name": "Biobar",
+    "amenity": "restaurant",
+    "addr:street": "Circunvalación Doctor Enrique Tarigo",
+    "addr:housenumber": "1126",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+598 2902 2393"
+   }
+  },
+  {
+   "id": "node/945430505",
+   "lat": -34.908967,
+   "lon": -56.184335,
+   "kind": "shop/shoes",
+   "name": "Bisignano",
+   "tags": {
+    "name": "Bisignano",
+    "shop": "shoes",
+    "addr:street": "Doctor Javier Barrios Amorín",
+    "addr:housenumber": "1159",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:15-18:00; Sa 09:15-15:00",
+    "phone": "+598 2908 0061"
+   }
+  },
+  {
+   "id": "node/11382364606",
+   "lat": -34.901285,
+   "lon": -56.200487,
+   "kind": "office/it",
+   "name": "Bisnext",
+   "tags": {
+    "name": "Bisnext",
+    "office": "it",
+    "addr:street": "Galicia",
+    "addr:housenumber": "780",
+    "phone": "+598 2400 2886",
+    "website": "https://bisnext.com.uy/"
+   }
+  },
+  {
+   "id": "node/4535006192",
+   "lat": -34.910209,
+   "lon": -56.197605,
+   "kind": "amenity/restaurant",
+   "name": "Blanco Negro",
+   "tags": {
+    "name": "Blanco Negro",
+    "amenity": "restaurant",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1150"
+   }
+  },
+  {
+   "id": "node/5413060321",
+   "lat": -34.909572,
+   "lon": -56.200045,
+   "kind": "amenity/bar",
+   "name": "Bliss",
+   "tags": {
+    "name": "Bliss",
+    "amenity": "bar",
+    "addr:street": "Ciudadela",
+    "addr:housenumber": "1188",
+    "addr:city": "Montevideo",
+    "opening_hours": "16:00-00:00",
+    "phone": "+598 2903 0801"
+   }
+  },
+  {
+   "id": "node/5893779588",
+   "lat": -34.906106,
+   "lon": -56.195556,
+   "kind": "shop/clothes",
+   "name": "Blockstore",
+   "tags": {
+    "name": "Blockstore",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/456266394",
+   "lat": -34.909488,
+   "lon": -56.199859,
+   "kind": "amenity/pub",
+   "name": "Bluzz Bar",
+   "tags": {
+    "name": "Bluzz Bar",
+    "amenity": "pub",
+    "addr:street": "Canelones",
+    "addr:housenumber": "760",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 6559",
+    "website": "www.bluzz.com.uy"
+   }
+  },
+  {
+   "id": "node/5893771581",
+   "lat": -34.905924,
+   "lon": -56.193545,
+   "kind": "office/travel_agent",
+   "name": "BN Tours",
+   "tags": {
+    "name": "BN Tours",
+    "office": "travel_agent",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1356 Bis",
+    "opening_hours": "Mo-Fr 09:30-13:00, 14:00-18:30"
+   }
+  },
+  {
+   "id": "node/13894739411",
+   "lat": -34.905673,
+   "lon": -56.18027,
+   "kind": "shop/books",
+   "name": "Bookshop",
+   "tags": {
+    "name": "Bookshop",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/4525481409",
+   "lat": -34.907477,
+   "lon": -56.203779,
+   "kind": "shop/yes",
+   "name": "Boris",
+   "tags": {
+    "name": "Boris",
+    "shop": "yes",
+    "addr:street": "Ituzaingó",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5108574555",
+   "lat": -34.907077,
+   "lon": -56.193319,
+   "kind": "amenity/fast_food",
+   "name": "Bosque Bambu",
+   "tags": {
+    "name": "Bosque Bambu",
+    "amenity": "fast_food",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 11:30-18:30",
+    "contact:phone": "+598 2902 7720"
+   }
+  },
+  {
+   "id": "node/4526979699",
+   "lat": -34.905469,
+   "lon": -56.187285,
+   "kind": "leisure/bowling_alley",
+   "name": "Bowling Center",
+   "tags": {
+    "name": "Bowling Center",
+    "leisure": "bowling_alley"
+   }
+  },
+  {
+   "id": "node/4530581078",
+   "lat": -34.896641,
+   "lon": -56.184765,
+   "kind": "shop/medical_supply",
+   "name": "BPS",
+   "tags": {
+    "name": "BPS",
+    "shop": "medical_supply"
+   }
+  },
+  {
+   "id": "node/9883420151",
+   "lat": -34.906912,
+   "lon": -56.190658,
+   "kind": "office/estate_agent",
+   "name": "Braglia",
+   "tags": {
+    "name": "Braglia",
+    "office": "estate_agent",
+    "addr:street": "San José",
+    "addr:housenumber": "1180",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4529339986",
+   "lat": -34.905351,
+   "lon": -56.19245,
+   "kind": "shop/optician",
+   "name": "Brancaccio",
+   "tags": {
+    "name": "Brancaccio",
+    "shop": "optician",
+    "addr:street": "Paraguay",
+    "addr:housenumber": "1384",
+    "addr:city": "Montevideo",
+    "phone": "+598 2903 2555"
+   }
+  },
+  {
+   "id": "node/5234123145",
+   "lat": -34.908414,
+   "lon": -56.18779,
+   "kind": "amenity/cafe",
+   "name": "Brecha Bar y Café",
+   "tags": {
+    "name": "Brecha Bar y Café",
+    "amenity": "cafe",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/3086970267",
+   "lat": -34.909468,
+   "lon": -56.18748,
+   "kind": "amenity/bar",
+   "name": "Bremen",
+   "tags": {
+    "name": "Bremen",
+    "amenity": "bar",
+    "addr:street": "Maldonado",
+    "addr:housenumber": "1308",
+    "addr:city": "Montevideo",
+    "opening_hours": "Th-Sa 20:00-24:00",
+    "website": "https://facebook.com/bar.bremen1"
+   }
+  },
+  {
+   "id": "node/10933807005",
+   "lat": -34.906203,
+   "lon": -56.198235,
+   "kind": "shop/beauty",
+   "name": "Brilla siempre Bella",
+   "tags": {
+    "name": "Brilla siempre Bella",
+    "shop": "beauty",
+    "addr:street": "Andes",
+    "addr:housenumber": "1365",
+    "opening_hours": "Mo-Su 09:00-19:30"
+   }
+  },
+  {
+   "id": "node/538527502",
+   "lat": -34.906734,
+   "lon": -56.190502,
+   "kind": "amenity/pharmacy",
+   "name": "Britanica",
+   "tags": {
+    "name": "Britanica",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/13434563164",
+   "lat": -34.906486,
+   "lon": -56.179598,
+   "kind": "amenity/fast_food",
+   "name": "Bronx",
+   "tags": {
+    "name": "Bronx",
+    "amenity": "fast_food",
+    "addr:street": "Minas",
+    "addr:housenumber": "1280",
+    "addr:city": "Montevideo",
+    "phone": "+598 2412 1122"
+   }
+  },
+  {
+   "id": "node/4529339988",
+   "lat": -34.904916,
+   "lon": -56.192498,
+   "kind": "shop/bakery",
+   "name": "Bros",
+   "tags": {
+    "name": "Bros",
+    "shop": "bakery",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/2363635121",
+   "lat": -34.899219,
+   "lon": -56.188755,
+   "kind": "shop/motorcycle",
+   "name": "Bubi Motos",
+   "tags": {
+    "name": "Bubi Motos",
+    "shop": "motorcycle",
+    "addr:street": "Yaguarón",
+    "addr:housenumber": "1697",
+    "opening_hours": "Mo-Fr 08:30-19:00; Sa 08:30-13:00",
+    "phone": "+598 2900 4055"
+   }
+  },
+  {
+   "id": "node/944496451",
+   "lat": -34.907071,
+   "lon": -56.182645,
+   "kind": "shop/yes",
+   "name": "Builder",
+   "tags": {
+    "name": "Builder",
+    "shop": "yes",
+    "addr:street": "Soriano",
+    "addr:housenumber": "1529,1529 BIS",
+    "addr:postcode": "11200",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-14:00",
+    "website": "https://buildershop.com/"
+   }
+  },
+  {
+   "id": "node/4532963277",
+   "lat": -34.905027,
+   "lon": -56.202871,
+   "kind": "shop/travel_agency",
+   "name": "Buquebus Turismo",
+   "tags": {
+    "name": "Buquebus Turismo",
+    "shop": "travel_agency",
+    "addr:street": "Bartolomé Mitre",
+    "addr:housenumber": "1441",
+    "addr:postcode": "11000",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/11035670163",
+   "lat": -34.906242,
+   "lon": -56.193933,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/455177576",
+   "lat": -34.905802,
+   "lon": -56.186974,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1348",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 5054",
+    "website": "https://www.burgerking.com.uy/"
+   }
+  },
+  {
+   "id": "node/4649091893",
+   "lat": -34.907193,
+   "lon": -56.191309,
+   "kind": "tourism/hostel",
+   "name": "Caballo Loco Hostel",
+   "tags": {
+    "name": "Caballo Loco Hostel",
+    "tourism": "hostel",
+    "addr:street": "Héctor Gutiérrez Ruiz",
+    "addr:housenumber": "1287"
+   }
+  },
+  {
+   "id": "relation/7259130",
+   "lat": -34.906527,
+   "lon": -56.202685,
+   "kind": "tourism/museum",
+   "name": "Cabildo",
+   "tags": {
+    "name": "Cabildo",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "way/448060404",
+   "lat": -34.908853,
+   "lon": -56.200598,
+   "kind": "office/financial",
+   "name": "CAF Uruguay",
+   "tags": {
+    "name": "CAF Uruguay",
+    "office": "financial",
+    "website": "https://www.caf.com/en/countries/uruguay/"
+   }
+  },
+  {
+   "id": "node/5757320539",
+   "lat": -34.906082,
+   "lon": -56.192145,
+   "kind": "amenity/cafe",
+   "name": "Café Central",
+   "tags": {
+    "name": "Café Central",
+    "amenity": "cafe",
+    "addr:street": "Avenida 18 de Julio"
+   }
+  },
+  {
+   "id": "node/5976333653",
+   "lat": -34.903818,
+   "lon": -56.188261,
+   "kind": "amenity/cafe",
+   "name": "Cafe Doc",
+   "tags": {
+    "name": "Cafe Doc",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6173219808",
+   "lat": -34.906833,
+   "lon": -56.198524,
+   "kind": "amenity/cafe",
+   "name": "Café Salvo",
+   "tags": {
+    "name": "Café Salvo",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11623538569",
+   "lat": -34.90673,
+   "lon": -56.198528,
+   "kind": "amenity/cafe",
+   "name": "Café Social Club",
+   "tags": {
+    "name": "Café Social Club",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12634222018",
+   "lat": -34.905473,
+   "lon": -56.197296,
+   "kind": "amenity/cafe",
+   "name": "Cafelino",
+   "tags": {
+    "name": "Cafelino",
+    "amenity": "cafe",
+    "addr:street": "Colonia",
+    "addr:housenumber": "890,894",
+    "website": "https://cafelino.uy"
+   }
+  },
+  {
+   "id": "node/4530802291",
+   "lat": -34.903145,
+   "lon": -56.194926,
+   "kind": "shop/pawnbroker",
+   "name": "Caja de Oro Del Uruguay",
+   "tags": {
+    "name": "Caja de Oro Del Uruguay",
+    "shop": "pawnbroker"
+   }
+  },
+  {
+   "id": "node/14175830001",
+   "lat": -34.91085,
+   "lon": -56.193507,
+   "kind": "leisure/fitness_centre",
+   "name": "Calavera Crew",
+   "tags": {
+    "name": "Calavera Crew",
+    "leisure": "fitness_centre",
+    "addr:street": "Durazno",
+    "addr:housenumber": "1032"
+   }
+  },
+  {
+   "id": "node/3197739161",
+   "lat": -34.906979,
+   "lon": -56.194518,
+   "kind": "shop/butcher",
+   "name": "Calpryca",
+   "tags": {
+    "name": "Calpryca",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/5893771377",
+   "lat": -34.905878,
+   "lon": -56.193577,
+   "kind": "amenity/bureau_de_change",
+   "name": "Cambilex",
+   "tags": {
+    "name": "Cambilex",
+    "amenity": "bureau_de_change",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1358"
+   }
+  },
+  {
+   "id": "node/5508279323",
+   "lat": -34.903098,
+   "lon": -56.179498,
+   "kind": "amenity/bureau_de_change",
+   "name": "Cambio 18",
+   "tags": {
+    "name": "Cambio 18",
+    "amenity": "bureau_de_change"
+   }
+  },
+  {
+   "id": "node/5508279922",
+   "lat": -34.90578,
+   "lon": -56.187863,
+   "kind": "amenity/bureau_de_change",
+   "name": "Cambio 18",
+   "tags": {
+    "name": "Cambio 18",
+    "amenity": "bureau_de_change",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1302",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/14166790002",
+   "lat": -34.900244,
+   "lon": -56.190871,
+   "kind": "amenity/bureau_de_change",
+   "name": "Cambio Suizo",
+   "tags": {
+    "name": "Cambio Suizo",
+    "amenity": "bureau_de_change",
+    "addr:street": "Galicia",
+    "addr:housenumber": "1200",
+    "website": "https://www.cambiosuizo.com.uy"
+   }
+  },
+  {
+   "id": "node/4529312464",
+   "lat": -34.908893,
+   "lon": -56.181851,
+   "kind": "shop/hardware",
+   "name": "CAmeril",
+   "tags": {
+    "name": "CAmeril",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/4535056743",
+   "lat": -34.910243,
+   "lon": -56.184851,
+   "kind": "shop/confectionery",
+   "name": "Candy Bar",
+   "tags": {
+    "name": "Candy Bar",
+    "shop": "confectionery",
+    "addr:street": "Durazno",
+    "addr:housenumber": "1402",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/6965390255",
+   "lat": -34.907956,
+   "lon": -56.1794,
+   "kind": "amenity/place_of_worship",
+   "name": "Capilla de los Padres Capuchinos",
+   "tags": {
+    "name": "Capilla de los Padres Capuchinos",
+    "amenity": "place_of_worship",
+    "addr:street": "Canelones",
+    "addr:housenumber": "1660",
+    "addr:city": "Montevideo",
+    "phone": "+598 2410 6313",
+    "website": "https://icm.org.uy/"
+   }
+  },
+  {
+   "id": "node/6985441055",
+   "lat": -34.907095,
+   "lon": -56.179131,
+   "kind": "amenity/place_of_worship",
+   "name": "Capilla del Sanatorio del Círculo Católico",
+   "tags": {
+    "name": "Capilla del Sanatorio del Círculo Católico",
+    "amenity": "place_of_worship",
+    "phone": "+598 2410 9268"
+   }
+  },
+  {
+   "id": "node/6965381484",
+   "lat": -34.901269,
+   "lon": -56.179967,
+   "kind": "amenity/place_of_worship",
+   "name": "Capilla Santuario Eucarístico Nacional de las Hermanas Adoratrices del Santísimo Sacramento",
+   "tags": {
+    "name": "Capilla Santuario Eucarístico Nacional de las Hermanas Adoratrices del Santísimo Sacramento",
+    "amenity": "place_of_worship",
+    "addr:street": "Mercedes",
+    "addr:housenumber": "1731",
+    "addr:city": "Montevideo",
+    "phone": "+598 2900 6137",
+    "website": "https://icm.org.uy/"
+   }
+  },
+  {
+   "id": "node/944747758",
+   "lat": -34.901388,
+   "lon": -56.191738,
+   "kind": "shop/car_parts",
+   "name": "CAR - Accesorios y Repuestos",
+   "tags": {
+    "name": "CAR - Accesorios y Repuestos",
+    "shop": "car_parts",
+    "addr:street": "Avenida General Rondeau",
+    "addr:housenumber": "1594",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 09:30-18:30; Sa 09:30-12:00",
+    "phone": "+598 2909 2518",
+    "website": "https://www.caraccesorios.uy"
+   }
+  },
+  {
+   "id": "node/4525481403",
+   "lat": -34.907684,
+   "lon": -56.203708,
+   "kind": "shop/hairdresser",
+   "name": "Carabella",
+   "tags": {
+    "name": "Carabella",
+    "shop": "hairdresser",
+    "addr:street": "Ituzaingó",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11100881386",
+   "lat": -34.906408,
+   "lon": -56.188791,
+   "kind": "amenity/prison",
+   "name": "Cárcel Central",
+   "tags": {
+    "name": "Cárcel Central",
+    "amenity": "prison"
+   }
+  },
+  {
+   "id": "node/4702687389",
+   "lat": -34.903942,
+   "lon": -56.188233,
+   "kind": "shop/car_repair",
+   "name": "carlos carabajal",
+   "tags": {
+    "name": "carlos carabajal",
+    "shop": "car_repair",
+    "addr:street": "Yaguarón",
+    "addr:housenumber": "1449 bis"
+   }
+  },
+  {
+   "id": "node/11807599966",
+   "lat": -34.905063,
+   "lon": -56.18366,
+   "kind": "shop/appliance",
+   "name": "Carlos Gutierrez",
+   "tags": {
+    "name": "Carlos Gutierrez",
+    "shop": "appliance"
+   }
+  },
+  {
+   "id": "node/2355231776",
+   "lat": -34.90468,
+   "lon": -56.186594,
+   "kind": "shop/electronics",
+   "name": "Carlos Gutierrez S.A",
+   "tags": {
+    "name": "Carlos Gutierrez S.A",
+    "shop": "electronics",
+    "addr:street": "Colonia",
+    "addr:housenumber": "1372",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "way/457359668",
+   "lat": -34.907719,
+   "lon": -56.178593,
+   "kind": "shop/art",
+   "name": "Carlos Musse",
+   "tags": {
+    "name": "Carlos Musse",
+    "shop": "art",
+    "addr:street": "Canelones",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/11183787241",
+   "lat": -34.902883,
+   "lon": -56.187413,
+   "kind": "shop/mobile_phone",
+   "name": "Carmel Importaciones",
+   "tags": {
+    "name": "Carmel Importaciones",
+    "shop": "mobile_phone",
+    "addr:street": "Avenida Uruguay",
+    "addr:housenumber": "1342,1344,1344 BIS",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/6005806090",
+   "lat": -34.902774,
+   "lon": -56.183119,
+   "kind": "shop/butcher",
+   "name": "Carnelandia",
+   "tags": {
+    "name": "Carnelandia",
+    "shop": "butcher"
+   }
+  },
+  {
+   "id": "node/4531106294",
+   "lat": -34.901829,
+   "lon": -56.1885,
+   "kind": "shop/butcher",
+   "name": "Carnelinda",
+   "tags": {
+    "name": "Carnelinda",
+    "shop": "butcher",
+    "addr:street": "Paysandú",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4535188822",
+   "lat": -34.910876,
+   "lon": -56.184394,
+   "kind": "shop/butcher",
+   "name": "Carnes Sur",
+   "tags": {
+    "name": "Carnes Sur",
+    "shop": "butcher",
+    "addr:street": "Isla de Flores",
+    "addr:city": "Montevideo",
+    "phone": "+598 2908 0277"
+   }
+  },
+  {
+   "id": "node/11165051041",
+   "lat": -34.906492,
+   "lon": -56.178691,
+   "kind": "shop/butcher",
+   "name": "Carnicería Central",
+   "tags": {
+    "name": "Carnicería Central",
+    "shop": "butcher",
+    "addr:street": "Constituyente",
+    "addr:housenumber": "1750",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/9352871615",
+   "lat": -34.900599,
+   "lon": -56.182347,
+   "kind": "shop/butcher",
+   "name": "Carnicería Paysandú",
+   "tags": {
+    "name": "Carnicería Paysandú",
+    "shop": "butcher",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "1649",
+    "addr:postcode": "11200",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Su 07:30-13:30,16:30-20:30",
+    "phone": "+598 2400 4556"
+   }
+  },
+  {
+   "id": "node/11825698716",
+   "lat": -34.904705,
+   "lon": -56.182785,
+   "kind": "shop/electronics",
+   "name": "Carolina's House",
+   "tags": {
+    "name": "Carolina's House",
+    "shop": "electronics",
+    "addr:street": "Avenida 18 de Julio",
+    "addr:housenumber": "1524",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5077024021",
+   "lat": -34.910345,
+   "lon": -56.189661,
+   "kind": "shop/travel_agency",
+   "name": "Carpag Tur",
+   "tags": {
+    "name": "Carpag Tur",
+    "shop": "travel_agency",
+    "addr:street": "Zelmar Michelini",
+    "addr:housenumber": "1106",
+    "addr:postcode": "11114",
+    "addr:city": "Montevideo",
+    "phone": "+598 96 636 796",
+    "website": "https://carpagtur.wixsite.com/carpagtur"
+   }
+  },
+  {
+   "id": "way/456877151",
+   "lat": -34.901388,
+   "lon": -56.185189,
+   "kind": "shop/car_repair",
+   "name": "Carper Service",
+   "tags": {
+    "name": "Carper Service",
+    "shop": "car_repair",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "1523",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 07:00-18:30;Sa 07:00-12:00"
+   }
+  },
+  {
+   "id": "node/4532913086",
+   "lat": -34.902444,
+   "lon": -56.179902,
+   "kind": "office/company",
+   "name": "Carrera",
+   "tags": {
+    "name": "Carrera",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5171719926",
+   "lat": -34.90148,
+   "lon": -56.191753,
+   "kind": "shop/bicycle",
+   "name": "Casa Briano ltda",
+   "tags": {
+    "name": "Casa Briano ltda",
+    "shop": "bicycle",
+    "addr:street": "Avenida General Rondeau",
+    "addr:housenumber": "1590",
+    "phone": "+598 2901 9115"
+   }
+  },
+  {
+   "id": "node/11589810821",
+   "lat": -34.909,
+   "lon": -56.187742,
+   "kind": "tourism/hostel",
+   "name": "Casa Copada",
+   "tags": {
+    "name": "Casa Copada",
+    "tourism": "hostel",
+    "addr:street": "Doctor Aquiles R. Lanza",
+    "addr:housenumber": "1183"
+   }
+  },
+  {
+   "id": "node/4532938111",
+   "lat": -34.90424,
+   "lon": -56.184245,
+   "kind": "amenity/restaurant",
+   "name": "Casa de Comida Vegetariana",
+   "tags": {
+    "name": "Casa de Comida Vegetariana",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4516027346",
+   "lat": -34.904351,
+   "lon": -56.192626,
+   "kind": "amenity/restaurant",
+   "name": "Casa de Comidas",
+   "tags": {
+    "name": "Casa de Comidas",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9885633095",
+   "lat": -34.910535,
+   "lon": -56.179458,
+   "kind": "amenity/arts_centre",
+   "name": "Casa de la Cultura Afrouruguaya",
+   "tags": {
+    "name": "Casa de la Cultura Afrouruguaya",
+    "amenity": "arts_centre",
+    "addr:street": "Isla de Flores",
+    "addr:housenumber": "1645",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 15:00-17:00",
+    "website": "https://casaafrouruguaya.org/"
+   }
+  },
+  {
+   "id": "node/4714087492",
+   "lat": -34.9096,
+   "lon": -56.195626,
+   "kind": "shop/hardware",
+   "name": "Casa De La Engrampadora",
+   "tags": {
+    "name": "Casa De La Engrampadora",
+    "shop": "hardware",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+598 2900 8488",
+    "website": "https://www.lacasadelaengrampadora.com.uy/"
+   }
+  },
+  {
+   "id": "node/4540089352",
+   "lat": -34.906292,
+   "lon": -56.203043,
+   "kind": "office/political_party",
+   "name": "Casa del Partido Nacional",
+   "tags": {
+    "name": "Casa del Partido Nacional",
+    "office": "political_party",
+    "addr:street": "Juan Carlos Gómez",
+    "addr:housenumber": "1384",
+    "addr:city": "Montevideo",
+    "website": "https://www.partidonacional.org.uy/"
+   }
+  },
+  {
+   "id": "way/456842794",
+   "lat": -34.898431,
+   "lon": -56.188722,
+   "kind": "shop/yes",
+   "name": "Casa del Resorte",
+   "tags": {
+    "name": "Casa del Resorte",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4410670375",
+   "lat": -34.899681,
+   "lon": -56.186052,
+   "kind": "shop/hardware",
+   "name": "Casa del Retén",
+   "tags": {
+    "name": "Casa del Retén",
+    "shop": "hardware",
+    "addr:street": "Galicia",
+    "addr:housenumber": "1418",
+    "addr:postcode": "11200",
+    "addr:city": "Montevideo",
+    "phone": "+598 2401 4958",
+    "website": "http://www.hectorcardelino.com"
+   }
+  },
+  {
+   "id": "node/9885441214",
+   "lat": -34.911861,
+   "lon": -56.189705,
+   "kind": "amenity/community_centre",
+   "name": "Casa del Vecino al Sur",
+   "tags": {
+    "name": "Casa del Vecino al Sur",
+    "amenity": "community_centre",
+    "office": "association",
+    "addr:street": "Zelmar Michelini",
+    "addr:housenumber": "993",
+    "addr:city": "Montevideo",
+    "website": "https://montevideo.gub.uy/areas-tematicas/personas-y-ciudadania/afrodescendientes/mapeo-afrodescendencia-resiliente/casa-del-vecino-al-sur"
+   }
+  },
+  {
+   "id": "node/4530801682",
+   "lat": -34.90301,
+   "lon": -56.192419,
+   "kind": "shop/clothes",
+   "name": "Casa Greco",
+   "tags": {
+    "name": "Casa Greco",
+    "shop": "clothes",
+    "addr:street": "Avenida Uruguay",
+    "addr:housenumber": "1121",
+    "addr:city": "Montevideo",
+    "phone": "+598 2903 1031",
+    "website": "https://www.casagreco.uy/"
+   }
+  },
+  {
+   "id": "node/11943774098",
+   "lat": -34.907129,
+   "lon": -56.196293,
+   "kind": "shop/houseware",
+   "name": "casa jardín",
+   "tags": {
+    "name": "casa jardín",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "way/456847849",
+   "lat": -34.902912,
+   "lon": -56.191362,
+   "kind": "shop/yes",
+   "name": "Casa Sanz",
+   "tags": {
+    "name": "Casa Sanz",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/3671145947",
+   "lat": -34.908005,
+   "lon": -56.203248,
+   "kind": "tourism/guest_house",
+   "name": "Casa Sarandi",
+   "tags": {
+    "name": "Casa Sarandi",
+    "tourism": "guest_house",
+    "addr:street": "Buenos Aires",
+    "addr:housenumber": "558",
+    "addr:postcode": "11000",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5667403493",
+   "lat": -34.904119,
+   "lon": -56.181314,
+   "kind": "shop/convenience",
+   "name": "Casa Singer",
+   "tags": {
+    "name": "Casa Singer",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10967290206",
+   "lat": -34.903644,
+   "lon": -56.187708,
+   "kind": "shop/clothes",
+   "name": "Casa Tricotti",
+   "tags": {
+    "name": "Casa Tricotti",
+    "shop": "clothes",
+    "addr:street": "Mercedes",
+    "addr:housenumber": "1321",
+    "phone": "+598 2903 3387",
+    "website": "https://www.casatricotti.com/"
+   }
+  },
+  {
+   "id": "node/4525627499",
+   "lat": -34.906959,
+   "lon": -56.19381,
+   "kind": "tourism/hotel",
+   "name": "Casablanca",
+   "tags": {
+    "name": "Casablanca",
+    "tourism": "hotel",
+    "addr:street": "San José",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4620931853",
+   "lat": -34.901781,
+   "lon": -56.193943,
+   "kind": "shop/hardware",
+   "name": "Casaretto",
+   "tags": {
+    "name": "Casaretto",
+    "shop": "hardware",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1580",
+    "addr:city": "Montevideo",
+    "phone": "+598 2902 3210",
+    "website": "https://www.adolfocasaretto.com/"
+   }
+  },
+  {
+   "id": "node/14350238871",
+   "lat": -34.906767,
+   "lon": -56.192547,
+   "kind": "shop/mobile_phone",
+   "name": "Case House",
+   "tags": {
+    "name": "Case House",
+    "shop": "mobile_phone",
+    "addr:street": "Paraguay",
+    "addr:housenumber": "1311"
+   }
+  },
+  {
+   "id": "node/11137567125",
+   "lat": -34.903398,
+   "lon": -56.179346,
+   "kind": "shop/money_lender",
+   "name": "Cash",
+   "tags": {
+    "name": "Cash",
+    "shop": "money_lender"
+   }
+  },
+  {
+   "id": "node/4516027345",
+   "lat": -34.905833,
+   "lon": -56.192423,
+   "kind": "shop/money_lender",
+   "name": "Cash",
+   "tags": {
+    "name": "Cash",
+    "shop": "money_lender",
+    "addr:street": "Paraguay",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/4532966462",
+   "lat": -34.908103,
+   "lon": -56.204173,
+   "kind": "shop/money_lender",
+   "name": "Cash",
+   "tags": {
+    "name": "Cash",
+    "shop": "money_lender"
+   }
+  },
+  {
+   "id": "node/4516027349",
+   "lat": -34.903041,
+   "lon": -56.192639,
+   "kind": "office/insurance",
+   "name": "Casur Seguros",
+   "tags": {
+    "name": "Casur Seguros",
+    "office": "insurance",
+    "addr:street": "Avenida Uruguay",
+    "addr:housenumber": "1107",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/944572779",
+   "lat": -34.908895,
+   "lon": -56.183042,
+   "kind": "shop/convenience",
+   "name": "Catalina",
+   "tags": {
+    "name": "Catalina",
+    "shop": "convenience",
+    "addr:street": "Doctor Andrés Martínez Trueba",
+    "addr:housenumber": "1151",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/5578359126",
+   "lat": -34.913789,
+   "lon": -56.186458,
+   "kind": "amenity/restaurant",
+   "name": "Cebollatí",
+   "tags": {
+    "name": "Cebollatí",
+    "amenity": "restaurant",
+    "addr:street": "Cebollatí",
+    "addr:housenumber": "1326",
+    "opening_hours": "Th-Su 12:00-17:00"
+   }
+  },
+  {
+   "id": "node/11108748578",
+   "lat": -34.906408,
+   "lon": -56.190323,
+   "kind": "shop/mobile_phone",
+   "name": "Cell Terrier",
+   "tags": {
+    "name": "Cell Terrier",
+    "shop": "mobile_phone",
+    "addr:street": "Zelmar Michelini",
+    "addr:housenumber": "1321",
+    "addr:postcode": "11100",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 10:30-18:30"
+   }
+  },
+  {
+   "id": "node/4527150389",
+   "lat": -34.902041,
+   "lon": -56.191629,
+   "kind": "shop/mobile_phone",
+   "name": "Cellular Center",
+   "tags": {
+    "name": "Cellular Center",
+    "shop": "mobile_phone",
+    "addr:street": "Avenida General Rondeau",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/7110965539",
+   "lat": -34.90151,
+   "lon": -56.180185,
+   "kind": "office/association",
+   "name": "Centro Asturiano - Casa de Asturias",
+   "tags": {
+    "name": "Centro Asturiano - Casa de Asturias",
+    "office": "association",
+    "addr:street": "Mercedes",
+    "addr:housenumber": "1716"
+   }
+  },
+  {
+   "id": "node/4527057312",
+   "lat": -34.90251,
+   "lon": -56.195403,
+   "kind": "shop/butcher",
+   "name": "Centro Carnes",
+   "tags": {
+    "name": "Centro Carnes",
+    "shop": "butcher",
+    "addr:street": "Paysandú",
+    "addr:housenumber": "992",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/9885526469",
+   "lat": -34.905778,
+   "lon": -56.202721,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural de España",
+   "tags": {
+    "name": "Centro Cultural de España",
+    "amenity": "arts_centre",
+    "addr:street": "Rincón",
+    "addr:housenumber": "629",
+    "addr:city": "Montevideo",
+    "opening_hours": "Mo-Fr 11:00-19:00",
+    "phone": "+598 2915 2250",
+    "website": "https://cce.org.uy/"
+   }
+  },
+  {
+   "id": "node/9885526470",
+   "lat": -34.905345,
+   "lon": -56.2037,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural de Música",
+   "tags": {
+    "name": "Centro Cultural de Música",
+    "amenity": "arts_centre",
+    "addr:street": "Juan Carlos Gómez",
+    "addr:housenumber": "1445",
+    "addr:city": "Montevideo",
+    "phone": "+598 2915 4474",
+    "website": "https://ccmusica.org.uy/"
+   }
+  },
+  {
+   "id": "node/9150038262",
+   "lat": -34.912193,
+   "lon": -56.193054,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural La Calenda",
+   "tags": {
+    "name": "Centro Cultural La Calenda",
+    "amenity": "arts_centre",
+    "addr:street": "Río Negro",
+    "addr:housenumber": "1025",
+    "addr:city": "Montevideo"
+   }
+  },
+  {
+   "id": "node/9150038265",
+   "lat": -34.898502,
+   "lon": -56.18584,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural Mi Morena",
+   "tags": {
+    "name": "Centro Cultural Mi Morena",
+    "amenity": "arts_centre",
+    "phone": "+598 99 911 030",
+    "website": "https://www.facebook.com/mimorenacandombe/"
+   }
+  },
+  {
+   "id": "node/9885526466",
+   "lat": -34.909074,
+   "lon": -56.192069,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural Urbano",
+   "tags": {
+    "name": "Centro Cultural Urbano",
+    "amenity": "arts_centre",
+    "addr:street": "Paraguay",
+    "addr:housenumber": "1190",
+    "addr:city": "Montevideo",
+    "phone": "+598 2901 8868",
+    "website": "http://www.cultura.mec.gub.uy/"
+   }
+  },
+  {
+   "id": "node/14014991293",
+   "lat": -34.905329,
+   "lon": -56.178857,
+   "kind": "amenity/childcare",
+   "name": "Centro De Educación Infantil Araity",
+   "tags": {
+    "name": "Centro De Educación Infantil Araity",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/14014991279",
+   "lat": -34.900479,
+   "lon": -56.193571,
+   "kind": "amenity/childcare",
+   "name": "Centro De Educación Inicial Hijos De Funcionarios De Banco De Seguros Del Estado (C.E.I.B.S.E.)",
+   "tags": {
+    "name": "Centro De Educación Inicial Hijos De Funcionarios De Banco De Seguros Del Estado (C.E.I.B.S.E.)",
+    "amenity": "childcare"
+   }
+  }
+ ]
+}

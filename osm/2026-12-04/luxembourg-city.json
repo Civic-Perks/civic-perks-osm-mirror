@@ -1,0 +1,4101 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "luxembourg-city",
+ "point": {
+  "lat": 49.61139,
+  "lon": 6.13
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:13:34.621Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:12:02Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/3665837625",
+   "lat": 49.60177,
+   "lon": 6.13659,
+   "kind": "amenity/bar",
+   "name": ":buvette",
+   "tags": {
+    "name": ":buvette",
+    "amenity": "bar",
+    "opening_hours": "Mo 11:00-14:00, Tu,We 11:00-14:00,16:30-23:00, Th,Fr 11:00-14:00,16:30-01:00, Sa 16:30-01:00, Su 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/1824761125",
+   "lat": 49.613382,
+   "lon": 6.12689,
+   "kind": "shop/alcohol",
+   "name": "14° and more",
+   "tags": {
+    "name": "14° and more",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/2128284285",
+   "lat": 49.602019,
+   "lon": 6.126817,
+   "kind": "shop/art",
+   "name": "2 images",
+   "tags": {
+    "name": "2 images",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/2408327682",
+   "lat": 49.605089,
+   "lon": 6.119816,
+   "kind": "office/estate_agent",
+   "name": "2MF",
+   "tags": {
+    "name": "2MF",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/11750209129",
+   "lat": 49.608403,
+   "lon": 6.119158,
+   "kind": "office/it",
+   "name": "352 Digital",
+   "tags": {
+    "name": "352 Digital",
+    "office": "it",
+    "addr:street": "Boulevard Grande-Duchesse Charlotte",
+    "addr:housenumber": "29",
+    "addr:postcode": "1331",
+    "addr:city": "Luxembourg",
+    "contact:phone": "+352 2020 3352",
+    "contact:website": "https://www.352.digital/"
+   }
+  },
+  {
+   "id": "node/1798571860",
+   "lat": 49.602632,
+   "lon": 6.133247,
+   "kind": "shop/clothes",
+   "name": "41ème Avenue",
+   "tags": {
+    "name": "41ème Avenue",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1824761169",
+   "lat": 49.61314,
+   "lon": 6.126807,
+   "kind": "shop/dry_cleaning",
+   "name": "5àsec",
+   "tags": {
+    "name": "5àsec",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/1874627922",
+   "lat": 49.6095,
+   "lon": 6.118594,
+   "kind": "shop/dry_cleaning",
+   "name": "5àsec",
+   "tags": {
+    "name": "5àsec",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "node/10867096182",
+   "lat": 49.602261,
+   "lon": 6.131308,
+   "kind": "shop/hairdresser",
+   "name": "9th Street Barber Shop",
+   "tags": {
+    "name": "9th Street Barber Shop",
+    "shop": "hairdresser",
+    "addr:street": "Rue Glesener",
+    "addr:housenumber": "9",
+    "addr:postcode": "1631",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/174547317",
+   "lat": 49.603226,
+   "lon": 6.134744,
+   "kind": "amenity/restaurant",
+   "name": "À la Soupe",
+   "tags": {
+    "name": "À la Soupe",
+    "amenity": "restaurant",
+    "addr:street": "Rue Bender",
+    "addr:housenumber": "4",
+    "addr:postcode": "1229",
+    "addr:city": "Luxembourg",
+    "website": "www.lepotager.lu"
+   }
+  },
+  {
+   "id": "node/11141094253",
+   "lat": 49.601082,
+   "lon": 6.131111,
+   "kind": "amenity/social_facility",
+   "name": "A vos côtés",
+   "tags": {
+    "name": "A vos côtés",
+    "amenity": "social_facility",
+    "addr:street": "Rue de Strasbourg",
+    "addr:housenumber": "21",
+    "addr:postcode": "2561",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo 09:00-11:00; PH off",
+    "phone": "(+352) 26 29 61 28",
+    "website": "https://inter-actions.lu"
+   }
+  },
+  {
+   "id": "node/8078313800",
+   "lat": 49.60425,
+   "lon": 6.130808,
+   "kind": "shop/optician",
+   "name": "A Vue d'Oeil",
+   "tags": {
+    "name": "A Vue d'Oeil",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/4376081194",
+   "lat": 49.608851,
+   "lon": 6.119446,
+   "kind": "amenity/doctors",
+   "name": "A.F.P. Service Asbl",
+   "tags": {
+    "name": "A.F.P. Service Asbl",
+    "amenity": "doctors",
+    "healthcare": "doctor"
+   }
+  },
+  {
+   "id": "node/2205912434",
+   "lat": 49.607365,
+   "lon": 6.120156,
+   "kind": "office/communication",
+   "name": "A3com",
+   "tags": {
+    "name": "A3com",
+    "office": "communication"
+   }
+  },
+  {
+   "id": "node/2206013151",
+   "lat": 49.60418,
+   "lon": 6.124977,
+   "kind": "office/financial",
+   "name": "AAA Consulting",
+   "tags": {
+    "name": "AAA Consulting",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/2138273348",
+   "lat": 49.601452,
+   "lon": 6.128557,
+   "kind": "office/estate_agent",
+   "name": "Aal Avenue",
+   "tags": {
+    "name": "Aal Avenue",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/412372131",
+   "lat": 49.604832,
+   "lon": 6.133382,
+   "kind": "amenity/bicycle_rental",
+   "name": "Aal Bréck",
+   "tags": {
+    "name": "Aal Bréck",
+    "amenity": "bicycle_rental",
+    "website": "http://www.veloh.lu"
+   }
+  },
+  {
+   "id": "node/1984329775",
+   "lat": 49.603898,
+   "lon": 6.129759,
+   "kind": "amenity/restaurant",
+   "name": "Aayam",
+   "tags": {
+    "name": "Aayam",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2239535857",
+   "lat": 49.607932,
+   "lon": 6.135967,
+   "kind": "office/estate_agent",
+   "name": "Ab Lux",
+   "tags": {
+    "name": "Ab Lux",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/14408665887",
+   "lat": 49.609576,
+   "lon": 6.11867,
+   "kind": "healthcare/physiotherapist",
+   "name": "Abdel Malak Rafaat",
+   "tags": {
+    "name": "Abdel Malak Rafaat",
+    "healthcare": "physiotherapist",
+    "addr:street": "Avenue du 10 septembre",
+    "addr:housenumber": "6",
+    "addr:postcode": "2550",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/1286913175",
+   "lat": 49.61227,
+   "lon": 6.127932,
+   "kind": "office/insurance",
+   "name": "ABF Assurances",
+   "tags": {
+    "name": "ABF Assurances",
+    "office": "insurance",
+    "phone": "+352 27 85 84 89",
+    "website": "https://www.editus.lu/fr/abf-assurances-societe-de-courtage-sarl-luxembourg-1531847"
+   }
+  },
+  {
+   "id": "way/169042239",
+   "lat": 49.612444,
+   "lon": 6.131354,
+   "kind": "office/estate_agent",
+   "name": "Abri & Co",
+   "tags": {
+    "name": "Abri & Co",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "way/157773915",
+   "lat": 49.61126,
+   "lon": 6.124414,
+   "kind": "leisure/fitness_centre",
+   "name": "Absolut'addict",
+   "tags": {
+    "name": "Absolut'addict",
+    "leisure": "fitness_centre"
+   }
+  },
+  {
+   "id": "node/1984329718",
+   "lat": 49.603762,
+   "lon": 6.130533,
+   "kind": "shop/optician",
+   "name": "Acuitis",
+   "tags": {
+    "name": "Acuitis",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/2138273505",
+   "lat": 49.601834,
+   "lon": 6.130059,
+   "kind": "office/ngo",
+   "name": "ADA asbl",
+   "tags": {
+    "name": "ADA asbl",
+    "office": "ngo",
+    "addr:street": "Rue Glesener",
+    "addr:housenumber": "39",
+    "addr:postcode": "1631",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+352 45 68 68 1",
+    "website": "https://www.ada-microfinance.org"
+   }
+  },
+  {
+   "id": "node/8617012085",
+   "lat": 49.609871,
+   "lon": 6.128394,
+   "kind": "office/estate_agent",
+   "name": "Adéquat Immobilier",
+   "tags": {
+    "name": "Adéquat Immobilier",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/1832590904",
+   "lat": 49.612167,
+   "lon": 6.124327,
+   "kind": "shop/hairdresser",
+   "name": "Adikt Barber",
+   "tags": {
+    "name": "Adikt Barber",
+    "shop": "hairdresser",
+    "addr:street": "Boulevard Prince Henri",
+    "addr:housenumber": "11",
+    "addr:postcode": "1724",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Th 10:00-19:00; Fr 10:00-20:00; Sa 09:00-18:00",
+    "phone": "+352 28 99 14 27",
+    "website": "https://www.adiktbarber.lu/"
+   }
+  },
+  {
+   "id": "node/1832590899",
+   "lat": 49.610846,
+   "lon": 6.124454,
+   "kind": "shop/tattoo",
+   "name": "Adikt Ink",
+   "tags": {
+    "name": "Adikt Ink",
+    "shop": "tattoo",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/5775508253",
+   "lat": 49.6137,
+   "lon": 6.14197,
+   "kind": "shop/tattoo",
+   "name": "AdiktInk",
+   "tags": {
+    "name": "AdiktInk",
+    "shop": "tattoo"
+   }
+  },
+  {
+   "id": "way/163756001",
+   "lat": 49.606229,
+   "lon": 6.119168,
+   "kind": "office/government",
+   "name": "Administration de l'Enregistrement, des Domaines et de la TVA",
+   "tags": {
+    "name": "Administration de l'Enregistrement, des Domaines et de la TVA",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:30-12:00,14:00-16:00"
+   }
+  },
+  {
+   "id": "node/3522206123",
+   "lat": 49.609631,
+   "lon": 6.133653,
+   "kind": "office/government",
+   "name": "Administration des bâtiments publics",
+   "tags": {
+    "name": "Administration des bâtiments publics",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/9535193381",
+   "lat": 49.605587,
+   "lon": 6.139009,
+   "kind": "amenity/government",
+   "name": "Administration des enquêtes techniques (AET)",
+   "tags": {
+    "name": "Administration des enquêtes techniques (AET)",
+    "amenity": "government",
+    "opening_hours": "Mo-Fr 08:00-12:00, 13:00-17:00",
+    "contact:phone": "+352 247 84403"
+   }
+  },
+  {
+   "id": "way/164184557",
+   "lat": 49.617496,
+   "lon": 6.131136,
+   "kind": "office/government",
+   "name": "Administration des Ponts et Chaussées",
+   "tags": {
+    "name": "Administration des Ponts et Chaussées",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2405656486",
+   "lat": 49.60467,
+   "lon": 6.120075,
+   "kind": "office/government",
+   "name": "Administration des Services Techniques de l'Agriculture",
+   "tags": {
+    "name": "Administration des Services Techniques de l'Agriculture",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2258844140",
+   "lat": 49.609549,
+   "lon": 6.134917,
+   "kind": "office/government",
+   "name": "Administration du musée national d'histoire naturelle",
+   "tags": {
+    "name": "Administration du musée national d'histoire naturelle",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2138273500",
+   "lat": 49.600732,
+   "lon": 6.129052,
+   "kind": "healthcare/physiotherapist",
+   "name": "Adriana Costa Kinésithérapie",
+   "tags": {
+    "name": "Adriana Costa Kinésithérapie",
+    "healthcare": "physiotherapist",
+    "addr:street": "Rue de Strasbourg",
+    "addr:housenumber": "48-50",
+    "addr:postcode": "2560",
+    "addr:city": "Luxembourg",
+    "phone": "+352 621 20 80 55"
+   }
+  },
+  {
+   "id": "node/2350019614",
+   "lat": 49.610003,
+   "lon": 6.118032,
+   "kind": "office/financial",
+   "name": "AFC Benelux",
+   "tags": {
+    "name": "AFC Benelux",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/13909026701",
+   "lat": 49.613218,
+   "lon": 6.127214,
+   "kind": "amenity/restaurant",
+   "name": "Agave mexican food",
+   "tags": {
+    "name": "Agave mexican food",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Bains",
+    "addr:housenumber": "20",
+    "opening_hours": "Tu-Sa 12:00-14:00, 18:00-22:00",
+    "website": "https://www.agave-restaurant.lu/"
+   }
+  },
+  {
+   "id": "node/2218581170",
+   "lat": 49.619277,
+   "lon": 6.120709,
+   "kind": "office/estate_agent",
+   "name": "Agence Immobilière du Luxembourg",
+   "tags": {
+    "name": "Agence Immobilière du Luxembourg",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/1814893603",
+   "lat": 49.606937,
+   "lon": 6.127796,
+   "kind": "amenity/bank",
+   "name": "Agence Place de Metz",
+   "tags": {
+    "name": "Agence Place de Metz",
+    "amenity": "bank",
+    "addr:street": "Place de Metz",
+    "addr:housenumber": "2",
+    "addr:postcode": "2954",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-16:00",
+    "phone": "+352 40 15 39 02",
+    "website": "https://www.bcee.lu/Agences/Luxembourg/Luxembourg/Place-de-Metz"
+   }
+  },
+  {
+   "id": "node/1798571646",
+   "lat": 49.602626,
+   "lon": 6.133887,
+   "kind": "office/religion",
+   "name": "Agenda Semanal",
+   "tags": {
+    "name": "Agenda Semanal",
+    "office": "religion"
+   }
+  },
+  {
+   "id": "way/53785176",
+   "lat": 49.613333,
+   "lon": 6.127178,
+   "kind": "office/government",
+   "name": "Agir Luxembourg",
+   "tags": {
+    "name": "Agir Luxembourg",
+    "office": "government",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "25B",
+    "addr:postcode": "2449",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/54230527",
+   "lat": 49.609583,
+   "lon": 6.133233,
+   "kind": "office/government",
+   "name": "Agriculture, Alimentation et Viticulture",
+   "tags": {
+    "name": "Agriculture, Alimentation et Viticulture",
+    "office": "government",
+    "addr:street": "Rue de la Congrégation",
+    "addr:housenumber": "1",
+    "addr:postcode": "1352",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 08:30-11:30, 14:00-17:00; PH off",
+    "phone": "+352 247-82500"
+   }
+  },
+  {
+   "id": "node/4347893376",
+   "lat": 49.607761,
+   "lon": 6.134335,
+   "kind": "tourism/artwork",
+   "name": "Air",
+   "tags": {
+    "name": "Air",
+    "tourism": "artwork",
+    "website": "https://www.horst-glaesker.de/Galerie/Fullscreen_Kunst_Raum/Feu_Eau_Terre_Air.html"
+   }
+  },
+  {
+   "id": "node/621856051",
+   "lat": 49.611624,
+   "lon": 6.130226,
+   "kind": "amenity/restaurant",
+   "name": "Aka Cité",
+   "tags": {
+    "name": "Aka Cité",
+    "amenity": "restaurant",
+    "addr:street": "Rue Genistre",
+    "addr:housenumber": "3",
+    "addr:postcode": "1623",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr,Su 12:00-14:00, Mo-Th 19:00-22:00, Fr,Sa 19:00-22:30, Sa 12:00-17:30; PH off",
+    "phone": "+352 20 33 22 45",
+    "website": "https://aka.lu/"
+   }
+  },
+  {
+   "id": "node/7466757254",
+   "lat": 49.601381,
+   "lon": 6.132342,
+   "kind": "shop/bicycle",
+   "name": "AKOR Café & Cycles",
+   "tags": {
+    "name": "AKOR Café & Cycles",
+    "shop": "bicycle",
+    "addr:street": "Rue de Strasbourg",
+    "addr:housenumber": "3",
+    "addr:postcode": "2561",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 09:00-18:00; PH off",
+    "website": "https://arnoldkontz.lu"
+   }
+  },
+  {
+   "id": "node/1984329739",
+   "lat": 49.604984,
+   "lon": 6.130227,
+   "kind": "amenity/restaurant",
+   "name": "AL 21",
+   "tags": {
+    "name": "AL 21",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1805574486",
+   "lat": 49.610301,
+   "lon": 6.127831,
+   "kind": "amenity/restaurant",
+   "name": "al bacio",
+   "tags": {
+    "name": "al bacio",
+    "amenity": "restaurant",
+    "website": "https://www.albacio.lu/"
+   }
+  },
+  {
+   "id": "node/8593047476",
+   "lat": 49.603623,
+   "lon": 6.133358,
+   "kind": "shop/optician",
+   "name": "Alain Affelou",
+   "tags": {
+    "name": "Alain Affelou",
+    "shop": "optician",
+    "opening_hours": "Mo-Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/13291571739",
+   "lat": 49.60212,
+   "lon": 6.13291,
+   "kind": "shop/beauty",
+   "name": "Alenes Beauty",
+   "tags": {
+    "name": "Alenes Beauty",
+    "shop": "beauty",
+    "addr:street": "Avenue de la Gare",
+    "addr:housenumber": "50",
+    "addr:postcode": "1610",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 09:00-19:00; PH off",
+    "phone": "+35228371892"
+   }
+  },
+  {
+   "id": "way/127664222",
+   "lat": 49.615414,
+   "lon": 6.132878,
+   "kind": "leisure/playground",
+   "name": "Alfred Kowalsky",
+   "tags": {
+    "name": "Alfred Kowalsky",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/1469268514",
+   "lat": 49.612638,
+   "lon": 6.121419,
+   "kind": "shop/convenience",
+   "name": "Alima Am Parc",
+   "tags": {
+    "name": "Alima Am Parc",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/1984329720",
+   "lat": 49.603857,
+   "lon": 6.129882,
+   "kind": "amenity/pub",
+   "name": "Alison café",
+   "tags": {
+    "name": "Alison café",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13291571738",
+   "lat": 49.602808,
+   "lon": 6.132813,
+   "kind": "shop/cosmetics",
+   "name": "Alize Beauty",
+   "tags": {
+    "name": "Alize Beauty",
+    "shop": "cosmetics",
+    "addr:street": "Avenue de la Gare",
+    "addr:housenumber": "36",
+    "addr:postcode": "1610",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 10:00-18:30"
+   }
+  },
+  {
+   "id": "way/171829841",
+   "lat": 49.610754,
+   "lon": 6.132162,
+   "kind": "shop/books",
+   "name": "All English Bookstore",
+   "tags": {
+    "name": "All English Bookstore",
+    "shop": "books",
+    "addr:street": "Rue de la Reine",
+    "addr:housenumber": "4",
+    "addr:postcode": "2418",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 09:00-18:30"
+   }
+  },
+  {
+   "id": "node/2205035048",
+   "lat": 49.607878,
+   "lon": 6.123128,
+   "kind": "amenity/place_of_worship",
+   "name": "All Saints",
+   "tags": {
+    "name": "All Saints",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/1286133723",
+   "lat": 49.613144,
+   "lon": 6.129313,
+   "kind": "shop/deli",
+   "name": "Allitalì",
+   "tags": {
+    "name": "Allitalì",
+    "shop": "deli",
+    "opening_hours": "Mo-Fr 10:00-18:30, Sa 09:30-19:00",
+    "phone": "+352 27 91 09 73"
+   }
+  },
+  {
+   "id": "node/1832458393",
+   "lat": 49.609378,
+   "lon": 6.125476,
+   "kind": "office/financial",
+   "name": "Alternative Leaders",
+   "tags": {
+    "name": "Alternative Leaders",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/3762423875",
+   "lat": 49.610296,
+   "lon": 6.133871,
+   "kind": "amenity/restaurant",
+   "name": "Am Véierzéng",
+   "tags": {
+    "name": "Am Véierzéng",
+    "amenity": "restaurant",
+    "opening_hours": "10:00-18:00"
+   }
+  },
+  {
+   "id": "node/662933462",
+   "lat": 49.613243,
+   "lon": 6.129209,
+   "kind": "office/diplomatic",
+   "name": "Ambassade d'Autriche",
+   "tags": {
+    "name": "Ambassade d'Autriche",
+    "office": "diplomatic",
+    "addr:street": "Rue des Bains",
+    "addr:housenumber": "3",
+    "addr:postcode": "1212",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 10:00-12:30; PH off",
+    "phone": "+352 471188",
+    "website": "https://www.bmeia.gv.at/oeb-luxemburg/"
+   }
+  },
+  {
+   "id": "node/8042954359",
+   "lat": 49.61486,
+   "lon": 6.114809,
+   "kind": "office/diplomatic",
+   "name": "Ambassade d'Irlande",
+   "tags": {
+    "name": "Ambassade d'Irlande",
+    "office": "diplomatic",
+    "addr:street": "Route d'Arlon",
+    "addr:housenumber": "28",
+    "addr:postcode": "1140",
+    "addr:city": "Luxembourg",
+    "phone": "+352 45 06 10-1"
+   }
+  },
+  {
+   "id": "node/662933456",
+   "lat": 49.605382,
+   "lon": 6.119356,
+   "kind": "office/diplomatic",
+   "name": "Ambassade d'Italie",
+   "tags": {
+    "name": "Ambassade d'Italie",
+    "office": "diplomatic",
+    "addr:street": "Rue Marie-Adélaïde",
+    "addr:housenumber": "5-7",
+    "addr:postcode": "2128",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-12:30, Th 14:00-16:30",
+    "phone": "+352 44 36 44 1",
+    "website": "https://amblussemburgo.esteri.it"
+   }
+  },
+  {
+   "id": "node/1248365910",
+   "lat": 49.605078,
+   "lon": 6.130543,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de Finlande",
+   "tags": {
+    "name": "Ambassade de Finlande",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/8617012074",
+   "lat": 49.609869,
+   "lon": 6.129399,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de France",
+   "tags": {
+    "name": "Ambassade de France",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/8633089810",
+   "lat": 49.609719,
+   "lon": 6.120781,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de France",
+   "tags": {
+    "name": "Ambassade de France",
+    "office": "diplomatic",
+    "phone": "+352 45 72 71",
+    "website": "https://lu.ambafrance.org/"
+   }
+  },
+  {
+   "id": "node/14376951788",
+   "lat": 49.608341,
+   "lon": 6.120927,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de la République de Corée",
+   "tags": {
+    "name": "Ambassade de la République de Corée",
+    "office": "diplomatic",
+    "website": "https://overseas.mofa.go.kr/lu-ko/index.do"
+   }
+  },
+  {
+   "id": "way/58774697",
+   "lat": 49.617693,
+   "lon": 6.126233,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de la République Tchèque",
+   "tags": {
+    "name": "Ambassade de la République Tchèque",
+    "office": "diplomatic",
+    "addr:street": "Rond-Point Robert Schuman",
+    "addr:housenumber": "2",
+    "addr:postcode": "2525",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo,We 09:00-12:00",
+    "contact:phone": "+352 264 778 11",
+    "contact:website": "https://www.mzv.cz/luxembourg"
+   }
+  },
+  {
+   "id": "way/161244585",
+   "lat": 49.620712,
+   "lon": 6.125793,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de Pologne",
+   "tags": {
+    "name": "Ambassade de Pologne",
+    "office": "diplomatic",
+    "addr:street": "Rue Guillaume Schneider",
+    "addr:housenumber": "24",
+    "addr:postcode": "2522",
+    "addr:city": "Luxembourg",
+    "phone": "+352 26 00 32",
+    "website": "https://www.gov.pl/web/luksemburg"
+   }
+  },
+  {
+   "id": "node/662933461",
+   "lat": 49.613391,
+   "lon": 6.127051,
+   "kind": "office/diplomatic",
+   "name": "Ambassade de Suisse",
+   "tags": {
+    "name": "Ambassade de Suisse",
+    "office": "diplomatic",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "25A",
+    "addr:postcode": "2449",
+    "addr:city": "Luxembourg",
+    "phone": "+352 22 74 74 1",
+    "website": "https://www.eda.admin.ch/countries/luxembourg/en/home/representations/embassy.html"
+   }
+  },
+  {
+   "id": "node/4704098617",
+   "lat": 49.606369,
+   "lon": 6.126889,
+   "kind": "office/diplomatic",
+   "name": "Ambassade des Pays-Bas",
+   "tags": {
+    "name": "Ambassade des Pays-Bas",
+    "office": "diplomatic",
+    "addr:street": "Rue Sainte-Zithe",
+    "addr:housenumber": "6",
+    "addr:postcode": "2763",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-12:30",
+    "phone": "+352227570",
+    "website": "https://www.nederlandwereldwijd.nl/landen/luxemburg/over-ons/ambassade-in-luxemburg"
+   }
+  },
+  {
+   "id": "node/8042954358",
+   "lat": 49.61259,
+   "lon": 6.124399,
+   "kind": "office/diplomatic",
+   "name": "Ambassade du Cap-Vert",
+   "tags": {
+    "name": "Ambassade du Cap-Vert",
+    "office": "diplomatic",
+    "addr:street": "Boulevard Prince Henri",
+    "addr:housenumber": "9B",
+    "addr:postcode": "1724",
+    "addr:city": "Luxembourg",
+    "phone": "+352 26 48 09 48"
+   }
+  },
+  {
+   "id": "way/208442619",
+   "lat": 49.618772,
+   "lon": 6.118554,
+   "kind": "office/diplomatic",
+   "name": "Ambassade du Japon",
+   "tags": {
+    "name": "Ambassade du Japon",
+    "office": "diplomatic",
+    "addr:street": "Avenue de la Faïencerie",
+    "addr:housenumber": "62",
+    "addr:postcode": "1510",
+    "addr:city": "Luxembourg",
+    "phone": "+352 46 41 51 1",
+    "website": "https://www.lu.emb-japan.go.jp/"
+   }
+  },
+  {
+   "id": "node/8633087015",
+   "lat": 49.608218,
+   "lon": 6.121,
+   "kind": "office/diplomatic",
+   "name": "Ambassade du Royaume-Uni",
+   "tags": {
+    "name": "Ambassade du Royaume-Uni",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 09:00-17:00 open \"By appointment only\"",
+    "contact:website": "https://www.gov.uk/world/organisations/british-embassy-in-luxembourg"
+   }
+  },
+  {
+   "id": "node/6750868307",
+   "lat": 49.612236,
+   "lon": 6.13287,
+   "kind": "office/diplomatic",
+   "name": "Ambassadeurs avec résidence à Luxembourg",
+   "tags": {
+    "name": "Ambassadeurs avec résidence à Luxembourg",
+    "office": "diplomatic",
+    "addr:street": "Rue du Palais de Justice",
+    "addr:housenumber": "9",
+    "addr:postcode": "1841",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/58774698",
+   "lat": 49.618255,
+   "lon": 6.126679,
+   "kind": "office/diplomatic",
+   "name": "Ambassage d'Espagne",
+   "tags": {
+    "name": "Ambassage d'Espagne",
+    "office": "diplomatic",
+    "phone": "+352 46 02 55"
+   }
+  },
+  {
+   "id": "way/169658003",
+   "lat": 49.610094,
+   "lon": 6.129207,
+   "kind": "amenity/restaurant",
+   "name": "Ambrosia",
+   "tags": {
+    "name": "Ambrosia",
+    "amenity": "restaurant",
+    "addr:street": "Rue Notre-Dame",
+    "addr:housenumber": "10",
+    "addr:postcode": "2240",
+    "addr:city": "Luxembourg",
+    "opening_hours": "11:30-14:30; 18:00-23:30",
+    "phone": "+352 26478044"
+   }
+  },
+  {
+   "id": "node/412423214",
+   "lat": 49.613343,
+   "lon": 6.12582,
+   "kind": "amenity/bicycle_rental",
+   "name": "Amélie",
+   "tags": {
+    "name": "Amélie",
+    "amenity": "bicycle_rental",
+    "website": "http://www.veloh.lu"
+   }
+  },
+  {
+   "id": "way/168215999",
+   "lat": 49.611945,
+   "lon": 6.128872,
+   "kind": "shop/clothes",
+   "name": "American Vintage",
+   "tags": {
+    "name": "American Vintage",
+    "shop": "clothes",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "67",
+    "addr:postcode": "1661",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/2138273350",
+   "lat": 49.601009,
+   "lon": 6.126477,
+   "kind": "office/charity",
+   "name": "Amnesty International",
+   "tags": {
+    "name": "Amnesty International",
+    "office": "charity"
+   }
+  },
+  {
+   "id": "node/9368112086",
+   "lat": 49.611323,
+   "lon": 6.132454,
+   "kind": "amenity/restaurant",
+   "name": "Amore Pasta Club",
+   "tags": {
+    "name": "Amore Pasta Club",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1286757292",
+   "lat": 49.611968,
+   "lon": 6.128256,
+   "kind": "shop/beauty",
+   "name": "Anette Weber-Krier",
+   "tags": {
+    "name": "Anette Weber-Krier",
+    "shop": "beauty",
+    "opening_hours": "Mo-Fr 08:00-20:00, Sa 08:00-18:00; PH off",
+    "phone": "+352 22 58 41",
+    "website": "https://weber-krier.com/"
+   }
+  },
+  {
+   "id": "node/1984329721",
+   "lat": 49.60402,
+   "lon": 6.131303,
+   "kind": "shop/hairdresser",
+   "name": "Angelo & Antoine",
+   "tags": {
+    "name": "Angelo & Antoine",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/1984329722",
+   "lat": 49.604064,
+   "lon": 6.130306,
+   "kind": "shop/clothes",
+   "name": "Anita",
+   "tags": {
+    "name": "Anita",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1286773308",
+   "lat": 49.612747,
+   "lon": 6.129026,
+   "kind": "shop/antiques",
+   "name": "Antikarat",
+   "tags": {
+    "name": "Antikarat",
+    "shop": "antiques",
+    "opening_hours": "Tu-Sa 13:00-18:00; PH off",
+    "phone": "+352 26 20 15 64",
+    "website": "https://www.editus.lu/en/antikarat-sarl-luxembourg-16809"
+   }
+  },
+  {
+   "id": "way/1286133726",
+   "lat": 49.613146,
+   "lon": 6.12908,
+   "kind": "shop/fashion_accessories",
+   "name": "Antiquités Mike Decker",
+   "tags": {
+    "name": "Antiquités Mike Decker",
+    "shop": "fashion_accessories",
+    "addr:street": "Rue Beaumont",
+    "addr:housenumber": "14",
+    "addr:postcode": "1219",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 10:00-18:00; PH off",
+    "website": "https://www.cityshopping.lu/fr/commerces/mode-et-accessoires/de-vous-elles-ville-haute"
+   }
+  },
+  {
+   "id": "way/205398714",
+   "lat": 49.603109,
+   "lon": 6.12383,
+   "kind": "leisure/playground",
+   "name": "Anvers",
+   "tags": {
+    "name": "Anvers",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "way/512306581",
+   "lat": 49.603268,
+   "lon": 6.122586,
+   "kind": "leisure/dog_park",
+   "name": "Anvers",
+   "tags": {
+    "name": "Anvers",
+    "leisure": "dog_park",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/168215992",
+   "lat": 49.611941,
+   "lon": 6.128979,
+   "kind": "shop/jewelry",
+   "name": "APM Monaco",
+   "tags": {
+    "name": "APM Monaco",
+    "shop": "jewelry",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "65",
+    "addr:postcode": "1661",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/13278526944",
+   "lat": 49.612022,
+   "lon": 6.127235,
+   "kind": "shop/clothes",
+   "name": "Apostrophe",
+   "tags": {
+    "name": "Apostrophe",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/171829851",
+   "lat": 49.611372,
+   "lon": 6.132939,
+   "kind": "amenity/nightclub",
+   "name": "Apoteca",
+   "tags": {
+    "name": "Apoteca",
+    "amenity": "nightclub",
+    "addr:street": "Rue de la Boucherie",
+    "addr:housenumber": "12",
+    "addr:postcode": "1247",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/168038822",
+   "lat": 49.611415,
+   "lon": 6.130614,
+   "kind": "office/religion",
+   "name": "Archevêché de Luxembourg",
+   "tags": {
+    "name": "Archevêché de Luxembourg",
+    "office": "religion",
+    "contact:website": "https://www.cathol.lu"
+   }
+  },
+  {
+   "id": "way/48994655",
+   "lat": 49.608393,
+   "lon": 6.134394,
+   "kind": "office/government",
+   "name": "Archives nationales Luxembourg",
+   "tags": {
+    "name": "Archives nationales Luxembourg",
+    "office": "government",
+    "addr:street": "Plateau du Saint-Esprit",
+    "addr:housenumber": "16",
+    "addr:postcode": "1475",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa 08:30-11:30; PH off"
+   }
+  },
+  {
+   "id": "node/2305504267",
+   "lat": 49.615181,
+   "lon": 6.134178,
+   "kind": "office/architect",
+   "name": "Arco",
+   "tags": {
+    "name": "Arco",
+    "office": "architect"
+   }
+  },
+  {
+   "id": "node/2140152378",
+   "lat": 49.600963,
+   "lon": 6.128452,
+   "kind": "amenity/social_facility",
+   "name": "Arcus",
+   "tags": {
+    "name": "Arcus",
+    "amenity": "social_facility",
+    "addr:street": "Place de Strasbourg",
+    "addr:housenumber": "2",
+    "addr:postcode": "2562",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/157773918",
+   "lat": 49.611168,
+   "lon": 6.124391,
+   "kind": "office/financial",
+   "name": "Argentabank",
+   "tags": {
+    "name": "Argentabank",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/239450537",
+   "lat": 49.612912,
+   "lon": 6.130026,
+   "kind": "shop/antiques",
+   "name": "Armand A. Wagner",
+   "tags": {
+    "name": "Armand A. Wagner",
+    "shop": "antiques",
+    "addr:street": "Rue Beaumont",
+    "addr:housenumber": "1B",
+    "addr:postcode": "1219",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/14408694980",
+   "lat": 49.609546,
+   "lon": 6.11858,
+   "kind": "amenity/dentist",
+   "name": "Arndt-Christian Höhne",
+   "tags": {
+    "name": "Arndt-Christian Höhne",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Avenue du 10 septembre",
+    "addr:housenumber": "6",
+    "addr:postcode": "2550",
+    "addr:city": "Luxembourg",
+    "phone": "+352 26 44 12 18"
+   }
+  },
+  {
+   "id": "node/1832458402",
+   "lat": 49.61029,
+   "lon": 6.124834,
+   "kind": "shop/hairdresser",
+   "name": "Aroma",
+   "tags": {
+    "name": "Aroma",
+    "shop": "hairdresser",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "41",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/8608012758",
+   "lat": 49.611318,
+   "lon": 6.133703,
+   "kind": "amenity/pub",
+   "name": "Art Scène",
+   "tags": {
+    "name": "Art Scène",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/5120549921",
+   "lat": 49.612107,
+   "lon": 6.132287,
+   "kind": "leisure/fitness_centre",
+   "name": "Ashtanga yoga",
+   "tags": {
+    "name": "Ashtanga yoga",
+    "leisure": "fitness_centre",
+    "website": "https://www.ashtangayoga.lu/"
+   }
+  },
+  {
+   "id": "node/8593112478",
+   "lat": 49.604627,
+   "lon": 6.132023,
+   "kind": "shop/supermarket",
+   "name": "Asia Market",
+   "tags": {
+    "name": "Asia Market",
+    "shop": "supermarket",
+    "website": "https://moa.lu"
+   }
+  },
+  {
+   "id": "node/1984329724",
+   "lat": 49.605164,
+   "lon": 6.130827,
+   "kind": "office/relocation",
+   "name": "Assist Relocation",
+   "tags": {
+    "name": "Assist Relocation",
+    "office": "relocation"
+   }
+  },
+  {
+   "id": "node/3624021522",
+   "lat": 49.619467,
+   "lon": 6.120439,
+   "kind": "amenity/doctors",
+   "name": "Association médicale du Limpertsberg",
+   "tags": {
+    "name": "Association médicale du Limpertsberg",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Avenue Pasteur",
+    "addr:housenumber": "53",
+    "addr:postcode": "2311",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/169658028",
+   "lat": 49.61022,
+   "lon": 6.128177,
+   "kind": "shop/jewelry",
+   "name": "Atelier Bravig",
+   "tags": {
+    "name": "Atelier Bravig",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/930617406",
+   "lat": 49.60259,
+   "lon": 6.126301,
+   "kind": "amenity/restaurant",
+   "name": "Athena",
+   "tags": {
+    "name": "Athena",
+    "amenity": "restaurant",
+    "addr:street": "Rue Adolphe Fischer",
+    "addr:housenumber": "59",
+    "addr:postcode": "1520",
+    "opening_hours": "Tu-Fr 11:30-14:30, 18:30-00:00; Sa 18:30-23:00; Su 11:30-14:30",
+    "phone": "+352 26 48 37 51",
+    "website": "https://restaurant-athena.lu/"
+   }
+  },
+  {
+   "id": "node/2408327583",
+   "lat": 49.604404,
+   "lon": 6.120667,
+   "kind": "office/estate_agent",
+   "name": "Athome group",
+   "tags": {
+    "name": "Athome group",
+    "office": "estate_agent"
+   }
+  },
+  {
+   "id": "node/8083757177",
+   "lat": 49.611401,
+   "lon": 6.12713,
+   "kind": "amenity/restaurant",
+   "name": "Atmos",
+   "tags": {
+    "name": "Atmos",
+    "amenity": "restaurant",
+    "addr:street": "Rue de la Poste",
+    "addr:housenumber": "32",
+    "addr:postcode": "2346",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-01:00; Su closed",
+    "phone": "+352 691 815 496",
+    "website": "https://atmos.lu/"
+   }
+  },
+  {
+   "id": "node/10870271871",
+   "lat": 49.601316,
+   "lon": 6.12604,
+   "kind": "shop/hairdresser",
+   "name": "Atmosp'Hair Pétrusse",
+   "tags": {
+    "name": "Atmosp'Hair Pétrusse",
+    "shop": "hairdresser",
+    "addr:street": "Rue Woodrow Wilson",
+    "addr:housenumber": "1",
+    "addr:postcode": "2732",
+    "addr:city": "Luxembourg",
+    "phone": "+ 352 26 48 17 12",
+    "website": "https://atmosphair.fr/salons/luxembourg-petrusse/"
+   }
+  },
+  {
+   "id": "node/2128284129",
+   "lat": 49.601905,
+   "lon": 6.125955,
+   "kind": "amenity/restaurant",
+   "name": "Au Coin",
+   "tags": {
+    "name": "Au Coin",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Fr 12:00-14:00,18:00-01:00, Mo 12:00-14:00, Sa 18:00-01:00"
+   }
+  },
+  {
+   "id": "node/13653516958",
+   "lat": 49.610863,
+   "lon": 6.128717,
+   "kind": "amenity/restaurant",
+   "name": "Au P'tit Max",
+   "tags": {
+    "name": "Au P'tit Max",
+    "amenity": "restaurant",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "5",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 12:00-13:30,19:00-21:30",
+    "phone": "+352 22 13 60",
+    "website": "https://www.auptitmax.lu/"
+   }
+  },
+  {
+   "id": "node/3762322350",
+   "lat": 49.601524,
+   "lon": 6.133793,
+   "kind": "tourism/hotel",
+   "name": "Auberge Gaglioti",
+   "tags": {
+    "name": "Auberge Gaglioti",
+    "tourism": "hotel",
+    "addr:street": "Rue du Fort Neipperg",
+    "addr:housenumber": "64",
+    "addr:postcode": "2230",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Su 11:30-14:30,18:00-23:00",
+    "phone": "+352 49 00 39"
+   }
+  },
+  {
+   "id": "node/1984329725",
+   "lat": 49.606534,
+   "lon": 6.128137,
+   "kind": "shop/hifi",
+   "name": "Audio Concept",
+   "tags": {
+    "name": "Audio Concept",
+    "shop": "hifi"
+   }
+  },
+  {
+   "id": "node/2138273355",
+   "lat": 49.60319,
+   "lon": 6.131065,
+   "kind": "shop/hifi",
+   "name": "Audiophille",
+   "tags": {
+    "name": "Audiophille",
+    "shop": "hifi",
+    "addr:street": "Rue d'Anvers",
+    "addr:housenumber": "1",
+    "addr:postcode": "1130",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Fr 09:30-12:00,13:00-18:00; Sa 09:30-12:00,13:30-18:00; PH off"
+   }
+  },
+  {
+   "id": "node/2417887711",
+   "lat": 49.608959,
+   "lon": 6.116696,
+   "kind": "office/financial",
+   "name": "Augemus",
+   "tags": {
+    "name": "Augemus",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/13244290996",
+   "lat": 49.602187,
+   "lon": 6.136998,
+   "kind": "amenity/cafe",
+   "name": "Aupa",
+   "tags": {
+    "name": "Aupa",
+    "amenity": "cafe",
+    "addr:postcode": "1260",
+    "opening_hours": "Mo-Fr 07:30-16:30; Sa 09:00-17:00",
+    "website": "https://www.aupacoffee.com/"
+   }
+  },
+  {
+   "id": "node/13657131806",
+   "lat": 49.600815,
+   "lon": 6.132671,
+   "kind": "amenity/driving_school",
+   "name": "Auto-Ecole Rookie",
+   "tags": {
+    "name": "Auto-Ecole Rookie",
+    "amenity": "driving_school",
+    "addr:street": "Place de la Gare",
+    "addr:housenumber": "16",
+    "addr:postcode": "1616",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 10:00-12:30,13:00-18:30; PH off",
+    "phone": "+352 40 40 41",
+    "website": "https://www.rookie.lu/"
+   }
+  },
+  {
+   "id": "node/2218581174",
+   "lat": 49.61939,
+   "lon": 6.120702,
+   "kind": "amenity/driving_school",
+   "name": "Auto-Moto-École Pepe",
+   "tags": {
+    "name": "Auto-Moto-École Pepe",
+    "amenity": "driving_school",
+    "addr:street": "Avenue Pasteur",
+    "addr:housenumber": "47",
+    "addr:postcode": "2311",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo 09:30-11:00,18:00-19:00; We 09:30-11:00,18:00-19:00; Tu 15:00-16:00,18:00-19:00; Fr 15:00-16:00; PH off",
+    "website": "https://autoecolepepe.lu"
+   }
+  },
+  {
+   "id": "way/161912540",
+   "lat": 49.615472,
+   "lon": 6.115316,
+   "kind": "office/financial",
+   "name": "Avega",
+   "tags": {
+    "name": "Avega",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/12394119384",
+   "lat": 49.610518,
+   "lon": 6.11851,
+   "kind": "office/financial",
+   "name": "Avencor",
+   "tags": {
+    "name": "Avencor",
+    "office": "financial",
+    "addr:street": "Boulevard Grande-Duchesse Charlotte"
+   }
+  },
+  {
+   "id": "node/2138273361",
+   "lat": 49.603948,
+   "lon": 6.130375,
+   "kind": "office/insurance",
+   "name": "Axa",
+   "tags": {
+    "name": "Axa",
+    "office": "insurance",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "32",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/11519842643",
+   "lat": 49.618824,
+   "lon": 6.122399,
+   "kind": "office/insurance",
+   "name": "AXA",
+   "tags": {
+    "name": "AXA",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/12391590821",
+   "lat": 49.613617,
+   "lon": 6.12,
+   "kind": "office/insurance",
+   "name": "AXA",
+   "tags": {
+    "name": "AXA",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "way/233394862",
+   "lat": 49.608542,
+   "lon": 6.119424,
+   "kind": "office/insurance",
+   "name": "AXA",
+   "tags": {
+    "name": "AXA",
+    "office": "insurance"
+   }
+  },
+  {
+   "id": "node/2140152380",
+   "lat": 49.602915,
+   "lon": 6.130815,
+   "kind": "shop/pawnbroker",
+   "name": "Ayten",
+   "tags": {
+    "name": "Ayten",
+    "shop": "pawnbroker",
+    "opening_hours": "Mo-Fr 10:00-17:00; PH off"
+   }
+  },
+  {
+   "id": "way/159818951",
+   "lat": 49.611855,
+   "lon": 6.129195,
+   "kind": "shop/clothes",
+   "name": "Ba&sh",
+   "tags": {
+    "name": "Ba&sh",
+    "shop": "clothes",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "59",
+    "addr:postcode": "1661",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 10:00-18:30",
+    "phone": "+35228 99 62 10"
+   }
+  },
+  {
+   "id": "node/8599715269",
+   "lat": 49.610236,
+   "lon": 6.133063,
+   "kind": "amenity/restaurant",
+   "name": "Bacchus",
+   "tags": {
+    "name": "Bacchus",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/107435895",
+   "lat": 49.613731,
+   "lon": 6.128805,
+   "kind": "leisure/sports_hall",
+   "name": "Badanstalt",
+   "tags": {
+    "name": "Badanstalt",
+    "leisure": "sports_hall",
+    "addr:street": "Rue des Bains",
+    "addr:housenumber": "12",
+    "addr:postcode": "1212",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Fr 08:00-21:30, Sa 08:00-20:00, Su 08:00-12:00; PH off; Sep 29- Oct 19 off \"annual maintenance\""
+   }
+  },
+  {
+   "id": "node/13295349662",
+   "lat": 49.613659,
+   "lon": 6.128608,
+   "kind": "leisure/sauna",
+   "name": "Badanstalt Sauna",
+   "tags": {
+    "name": "Badanstalt Sauna",
+    "leisure": "sauna",
+    "addr:street": "Rue des Bains",
+    "addr:housenumber": "12",
+    "addr:postcode": "1212",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu 08:00-11:00 \"Women only\", Tu 11:00-21:30, We 08:00-12:00 \"Women only\", We 12:00-21:30, Th 08:00-11:00 \"Men only\", Th ",
+    "website": "https://www.vdl.lu/en/visiting/sport-and-leisure/sporting-facilities/swimming-pools/badanstalt"
+   }
+  },
+  {
+   "id": "node/13295349663",
+   "lat": 49.613543,
+   "lon": 6.12865,
+   "kind": "amenity/shower",
+   "name": "Badanstalt Showers and Baths",
+   "tags": {
+    "name": "Badanstalt Showers and Baths",
+    "amenity": "shower",
+    "addr:street": "Rue des Bains",
+    "addr:housenumber": "12",
+    "addr:postcode": "1212",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 08:00-18:00, Su 08:00-11:00; PH off; Sep 29- Oct 19 off \"annual maintenance\"",
+    "website": "https://www.vdl.lu/en/visiting/sport-and-leisure/sporting-facilities/swimming-pools/badanstalt"
+   }
+  },
+  {
+   "id": "node/1984329772",
+   "lat": 49.604388,
+   "lon": 6.129745,
+   "kind": "shop/clothes",
+   "name": "Bagatelle",
+   "tags": {
+    "name": "Bagatelle",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/4922191038",
+   "lat": 49.603242,
+   "lon": 6.130386,
+   "kind": "amenity/restaurant",
+   "name": "Bak Gi Bo",
+   "tags": {
+    "name": "Bak Gi Bo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2305504271",
+   "lat": 49.608134,
+   "lon": 6.132338,
+   "kind": "office/financial",
+   "name": "Baker & McKenzie",
+   "tags": {
+    "name": "Baker & McKenzie",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/621851270",
+   "lat": 49.611189,
+   "lon": 6.127156,
+   "kind": "amenity/atm",
+   "name": "Bancomat",
+   "tags": {
+    "name": "Bancomat",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9571595612",
+   "lat": 49.61873,
+   "lon": 6.142004,
+   "kind": "amenity/atm",
+   "name": "Bancomat",
+   "tags": {
+    "name": "Bancomat",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/970004076",
+   "lat": 49.61722,
+   "lon": 6.14037,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bancs-terre et Chênevélos",
+   "tags": {
+    "name": "Bancs-terre et Chênevélos",
+    "amenity": "bicycle_parking",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8593112472",
+   "lat": 49.603887,
+   "lon": 6.132247,
+   "kind": "amenity/restaurant",
+   "name": "Bangkok",
+   "tags": {
+    "name": "Bangkok",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/157773997",
+   "lat": 49.609891,
+   "lon": 6.12479,
+   "kind": "office/financial",
+   "name": "Bank of China",
+   "tags": {
+    "name": "Bank of China",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/57903067",
+   "lat": 49.614754,
+   "lon": 6.129576,
+   "kind": "amenity/bank",
+   "name": "Banque centrale du Luxembourg",
+   "tags": {
+    "name": "Banque centrale du Luxembourg",
+    "amenity": "bank",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "2",
+    "addr:postcode": "2983",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/157773917",
+   "lat": 49.610138,
+   "lon": 6.124682,
+   "kind": "office/financial",
+   "name": "Banque Centrale du Luxembourg",
+   "tags": {
+    "name": "Banque Centrale du Luxembourg",
+    "office": "financial",
+    "contact:website": "https://www.bcl.lu/"
+   }
+  },
+  {
+   "id": "way/169622599",
+   "lat": 49.612597,
+   "lon": 6.125406,
+   "kind": "amenity/bank",
+   "name": "Banque de Luxembourg",
+   "tags": {
+    "name": "Banque de Luxembourg",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-17:00"
+   }
+  },
+  {
+   "id": "way/94661933",
+   "lat": 49.613055,
+   "lon": 6.125492,
+   "kind": "amenity/bank",
+   "name": "Banque de Luxembourg",
+   "tags": {
+    "name": "Banque de Luxembourg",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/172333025",
+   "lat": 49.613291,
+   "lon": 6.124991,
+   "kind": "office/financial",
+   "name": "Banque de Luxembourg Investments",
+   "tags": {
+    "name": "Banque de Luxembourg Investments",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/1832590900",
+   "lat": 49.611702,
+   "lon": 6.124366,
+   "kind": "shop/poststamps",
+   "name": "Banque du Timbre",
+   "tags": {
+    "name": "Banque du Timbre",
+    "shop": "poststamps"
+   }
+  },
+  {
+   "id": "way/157773921",
+   "lat": 49.609566,
+   "lon": 6.125736,
+   "kind": "office/financial",
+   "name": "Banque Invik",
+   "tags": {
+    "name": "Banque Invik",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/210440164",
+   "lat": 49.613064,
+   "lon": 6.121119,
+   "kind": "office/yes",
+   "name": "Banque Populaire",
+   "tags": {
+    "name": "Banque Populaire",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/8618244325",
+   "lat": 49.613073,
+   "lon": 6.121111,
+   "kind": "office/financial",
+   "name": "Banque Popularie",
+   "tags": {
+    "name": "Banque Popularie",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/161483006",
+   "lat": 49.618676,
+   "lon": 6.127635,
+   "kind": "office/financial",
+   "name": "Banque Privée Edmond de Rothschild",
+   "tags": {
+    "name": "Banque Privée Edmond de Rothschild",
+    "office": "financial",
+    "addr:street": "Boulevard Emmanuel Servais",
+    "addr:housenumber": "14",
+    "addr:postcode": "2535",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/161483017",
+   "lat": 49.618839,
+   "lon": 6.128401,
+   "kind": "office/financial",
+   "name": "Banque Privée Edmond de Rothschild",
+   "tags": {
+    "name": "Banque Privée Edmond de Rothschild",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "way/161483036",
+   "lat": 49.618805,
+   "lon": 6.128111,
+   "kind": "office/financial",
+   "name": "Banque Privée Edmond de Rothschild",
+   "tags": {
+    "name": "Banque Privée Edmond de Rothschild",
+    "office": "financial",
+    "addr:street": "Boulevard Emmanuel Servais",
+    "addr:housenumber": "18",
+    "addr:postcode": "2535",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/838523872",
+   "lat": 49.61876,
+   "lon": 6.127975,
+   "kind": "office/financial",
+   "name": "Banque Privée Edmond de Rothschild",
+   "tags": {
+    "name": "Banque Privée Edmond de Rothschild",
+    "office": "financial",
+    "addr:street": "Boulevard Emmanuel Servais",
+    "addr:housenumber": "16",
+    "addr:postcode": "2535",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/2260738711",
+   "lat": 49.613926,
+   "lon": 6.144637,
+   "kind": "amenity/restaurant",
+   "name": "Bao Bar",
+   "tags": {
+    "name": "Bao Bar",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Clausen",
+    "addr:housenumber": "51",
+    "addr:postcode": "1342",
+    "addr:city": "Luxembourg",
+    "opening_hours": "We,Th 12:00-14:00,18:00-22:00; Fr,Sa 12:00-14:00,18:00-22:30, Su 12:00-14:00, 18:00-22:00; PH off",
+    "phone": "+352 661 953 122",
+    "website": "https://baobar.lu/"
+   }
+  },
+  {
+   "id": "way/1286040848",
+   "lat": 49.613194,
+   "lon": 6.129576,
+   "kind": "craft/winery",
+   "name": "Bar à Vin",
+   "tags": {
+    "name": "Bar à Vin",
+    "craft": "winery",
+    "phone": "+352 26 26 21 26",
+    "website": "https://www.baravin.lu/"
+   }
+  },
+  {
+   "id": "node/1824761114",
+   "lat": 49.613217,
+   "lon": 6.127159,
+   "kind": "amenity/restaurant",
+   "name": "Bar Rouge",
+   "tags": {
+    "name": "Bar Rouge",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2130487386",
+   "lat": 49.600807,
+   "lon": 6.130821,
+   "kind": "amenity/pub",
+   "name": "Barbarella",
+   "tags": {
+    "name": "Barbarella",
+    "amenity": "pub",
+    "addr:street": "Rue Joseph Junck",
+    "addr:housenumber": "36",
+    "addr:postcode": "1839",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Su 09:00-00:00"
+   }
+  },
+  {
+   "id": "node/8593047443",
+   "lat": 49.603519,
+   "lon": 6.134366,
+   "kind": "shop/hairdresser",
+   "name": "Barber Station",
+   "tags": {
+    "name": "Barber Station",
+    "shop": "hairdresser",
+    "addr:street": "Rue du Fort Wallis",
+    "addr:housenumber": "18",
+    "addr:postcode": "2714",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "phone": "+352 691 901 851",
+    "website": "https://www.barberstation.lu/"
+   }
+  },
+  {
+   "id": "node/13618993483",
+   "lat": 49.600943,
+   "lon": 6.128747,
+   "kind": "shop/hairdresser",
+   "name": "BarberTime",
+   "tags": {
+    "name": "BarberTime",
+    "shop": "hairdresser",
+    "addr:street": "Rue Mil Neuf Cents",
+    "addr:housenumber": "2",
+    "addr:postcode": "2157",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 09:00-19:00",
+    "phone": "+35227676358",
+    "website": "https://barbertimeluxembourg.lu/"
+   }
+  },
+  {
+   "id": "node/2196231583",
+   "lat": 49.61723,
+   "lon": 6.122606,
+   "kind": "office/financial",
+   "name": "Barclays",
+   "tags": {
+    "name": "Barclays",
+    "office": "financial"
+   }
+  },
+  {
+   "id": "node/2472267878",
+   "lat": 49.612371,
+   "lon": 6.130041,
+   "kind": "shop/confectionery",
+   "name": "Bärenland",
+   "tags": {
+    "name": "Bärenland",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/6605270800",
+   "lat": 49.604351,
+   "lon": 6.131939,
+   "kind": "amenity/ice_cream",
+   "name": "Bargello",
+   "tags": {
+    "name": "Bargello",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "way/1286685556",
+   "lat": 49.61254,
+   "lon": 6.128248,
+   "kind": "office/estate_agent",
+   "name": "Barnes",
+   "tags": {
+    "name": "Barnes",
+    "office": "estate_agent",
+    "opening_hours": "Mo-Fr 09:00-18:00, Sa \"Sur Rendez-Vous\"; PH off",
+    "phone": "+352 28 99 24 94",
+    "website": "https://www.barnes-luxembourg.com/"
+   }
+  },
+  {
+   "id": "node/2196231599",
+   "lat": 49.617332,
+   "lon": 6.122826,
+   "kind": "amenity/bar",
+   "name": "Barrels",
+   "tags": {
+    "name": "Barrels",
+    "amenity": "bar",
+    "opening_hours": "Tu 18:00-00:00; We 18:00-00:00; Th 18:00-00:00; Fr 18:00-01:00; Sa 18:00-01:00; PH off",
+    "phone": "0035227402121",
+    "website": "https://www.barrels.lu"
+   }
+  },
+  {
+   "id": "node/13657131801",
+   "lat": 49.600827,
+   "lon": 6.132429,
+   "kind": "leisure/fitness_centre",
+   "name": "Basic-Fit",
+   "tags": {
+    "name": "Basic-Fit",
+    "leisure": "fitness_centre",
+    "addr:street": "Rue Joseph Junck",
+    "addr:housenumber": "12",
+    "addr:postcode": "1839",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 06:00-22:30; Sa,Su 09:00-19:00",
+    "website": "https://www.basic-fit.com/fr-lu/salles-de-fitness/luxembourg"
+   }
+  },
+  {
+   "id": "way/171465124",
+   "lat": 49.611694,
+   "lon": 6.132155,
+   "kind": "shop/clothes",
+   "name": "Basics & bespoke",
+   "tags": {
+    "name": "Basics & bespoke",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/172914657",
+   "lat": 49.611736,
+   "lon": 6.13214,
+   "kind": "shop/tailor",
+   "name": "Basics & Bespoke",
+   "tags": {
+    "name": "Basics & Bespoke",
+    "shop": "tailor"
+   }
+  },
+  {
+   "id": "relation/5464932",
+   "lat": 49.610593,
+   "lon": 6.128827,
+   "kind": "amenity/restaurant",
+   "name": "Basta Cosi",
+   "tags": {
+    "name": "Basta Cosi",
+    "amenity": "restaurant",
+    "addr:street": "Rue Louvigny",
+    "addr:housenumber": "10",
+    "addr:postcode": "1946",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/6855335525",
+   "lat": 49.618689,
+   "lon": 6.123254,
+   "kind": "amenity/restaurant",
+   "name": "Basta Così",
+   "tags": {
+    "name": "Basta Così",
+    "amenity": "restaurant",
+    "addr:street": "Avenue Pasteur",
+    "addr:housenumber": "18",
+    "addr:postcode": "2310",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 11:30-14:00,18:30-22:00; Sa 18:30-23:00; PH off",
+    "contact:phone": "+352 26268555",
+    "contact:website": "https://www.bastacosi.lu/glacis/restaurant/fr/"
+   }
+  },
+  {
+   "id": "node/8593112473",
+   "lat": 49.604219,
+   "lon": 6.131905,
+   "kind": "shop/craft",
+   "name": "Bastelkiste",
+   "tags": {
+    "name": "Bastelkiste",
+    "shop": "craft",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "phone": "+352 40 05 06",
+    "website": "https://www.bastelkiste.lu"
+   }
+  },
+  {
+   "id": "relation/6486875",
+   "lat": 49.607339,
+   "lon": 6.134693,
+   "kind": "amenity/courthouse",
+   "name": "Bâtiment commun",
+   "tags": {
+    "name": "Bâtiment commun",
+    "amenity": "courthouse",
+    "addr:street": "Plateau du Saint-Esprit",
+    "addr:housenumber": "6",
+    "addr:postcode": "1475",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "relation/1686713",
+   "lat": 49.618149,
+   "lon": 6.141222,
+   "kind": "office/government",
+   "name": "Bâtiment Robert Schuman",
+   "tags": {
+    "name": "Bâtiment Robert Schuman",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2505326848",
+   "lat": 49.608558,
+   "lon": 6.133124,
+   "kind": "amenity/restaurant",
+   "name": "Batucada",
+   "tags": {
+    "name": "Batucada",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:45-14:00,18:30-22:00"
+   }
+  },
+  {
+   "id": "way/170976849",
+   "lat": 49.611042,
+   "lon": 6.130043,
+   "kind": "shop/jewelry",
+   "name": "Baulesch",
+   "tags": {
+    "name": "Baulesch",
+    "shop": "jewelry",
+    "addr:street": "Rue du Curé",
+    "addr:housenumber": "10",
+    "addr:postcode": "1368",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/8617049613",
+   "lat": 49.610314,
+   "lon": 6.131862,
+   "kind": "amenity/restaurant",
+   "name": "Bazaar",
+   "tags": {
+    "name": "Bazaar",
+    "amenity": "restaurant",
+    "contact:phone": "+352 2889 9030"
+   }
+  },
+  {
+   "id": "node/13659505441",
+   "lat": 49.601074,
+   "lon": 6.132891,
+   "kind": "office/company",
+   "name": "BCD Travel",
+   "tags": {
+    "name": "BCD Travel",
+    "office": "company",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "78",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg",
+    "website": "https://www.bcdtravel.com/country/luxembourg/"
+   }
+  },
+  {
+   "id": "node/2138273365",
+   "lat": 49.601399,
+   "lon": 6.128584,
+   "kind": "office/travel_agent",
+   "name": "BCD Travel",
+   "tags": {
+    "name": "BCD Travel",
+    "office": "travel_agent"
+   }
+  },
+  {
+   "id": "node/2196231579",
+   "lat": 49.617773,
+   "lon": 6.123523,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Allée Scheffer",
+    "addr:housenumber": "33",
+    "addr:postcode": "2520",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 08:45-17:00; PH off"
+   }
+  },
+  {
+   "id": "node/647516419",
+   "lat": 49.60831,
+   "lon": 6.135147,
+   "kind": "amenity/atm",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/8078313789",
+   "lat": 49.601717,
+   "lon": 6.132895,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-13:00",
+    "phone": "4015-9200"
+   }
+  },
+  {
+   "id": "node/8083757186",
+   "lat": 49.611783,
+   "lon": 6.127246,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-13:00",
+    "phone": "+352 40 15 91 90",
+    "website": "https://www.spuerkeess.lu/en/private-customers/tools/our-branch-network/"
+   }
+  },
+  {
+   "id": "node/8594842445",
+   "lat": 49.607304,
+   "lon": 6.128469,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/924018948",
+   "lat": 49.609409,
+   "lon": 6.118133,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Avenue du 10 septembre",
+    "addr:housenumber": "14",
+    "addr:postcode": "2550",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "relation/12537923",
+   "lat": 49.605327,
+   "lon": 6.127561,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Rue Sainte-Zithe",
+    "addr:housenumber": "16",
+    "addr:postcode": "2763",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "relation/2169074",
+   "lat": 49.605702,
+   "lon": 6.130127,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "19",
+    "addr:postcode": "1931",
+    "addr:city": "Luxembourg",
+    "website": "https://www.spuerkees.lu"
+   }
+  },
+  {
+   "id": "way/171465175",
+   "lat": 49.610679,
+   "lon": 6.131966,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Rue de la Reine",
+    "addr:housenumber": "2",
+    "addr:postcode": "2418",
+    "addr:city": "Luxembourg",
+    "phone": "+352 40 15 92 70"
+   }
+  },
+  {
+   "id": "way/210509856",
+   "lat": 49.606445,
+   "lon": 6.126771,
+   "kind": "amenity/bank",
+   "name": "BCEE",
+   "tags": {
+    "name": "BCEE",
+    "amenity": "bank",
+    "addr:street": "Rue Sainte-Zithe",
+    "addr:housenumber": "4",
+    "addr:postcode": "2763",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/889184148",
+   "lat": 49.607433,
+   "lon": 6.128572,
+   "kind": "tourism/attraction",
+   "name": "BCEE Clock Tower",
+   "tags": {
+    "name": "BCEE Clock Tower",
+    "tourism": "attraction",
+    "addr:street": "Place de Metz",
+    "addr:housenumber": "2",
+    "addr:postcode": "2954",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 08:45-17:00",
+    "phone": "+352 40151",
+    "website": "https://www.bcee.lu/"
+   }
+  },
+  {
+   "id": "node/8593269977",
+   "lat": 49.603145,
+   "lon": 6.132844,
+   "kind": "amenity/bank",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "bank",
+    "addr:street": "Avenue de la Gare",
+    "addr:housenumber": "30",
+    "addr:postcode": "1610",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Fr 08:45-11:45,13:30-17:30; Sa 08:45-11:45,13:30-17:00",
+    "phone": "+352 40 21 21 4000"
+   }
+  },
+  {
+   "id": "node/9684881873",
+   "lat": 49.601069,
+   "lon": 6.130393,
+   "kind": "office/consulting",
+   "name": "Beam Cloud Native DevOps",
+   "tags": {
+    "name": "Beam Cloud Native DevOps",
+    "office": "consulting",
+    "addr:street": "Rue de Strasbourg",
+    "addr:housenumber": "28",
+    "addr:postcode": "2560",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "phone": "+352 555 683 1",
+    "website": "https://www.beam.lu/"
+   }
+  },
+  {
+   "id": "node/8078313786",
+   "lat": 49.60151,
+   "lon": 6.133939,
+   "kind": "shop/cosmetics",
+   "name": "Beauté du Monde",
+   "tags": {
+    "name": "Beauté du Monde",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/7361957430",
+   "lat": 49.613971,
+   "lon": 6.127844,
+   "kind": "shop/interior_decoration",
+   "name": "Beckstreetfive",
+   "tags": {
+    "name": "Beckstreetfive",
+    "shop": "interior_decoration",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "8",
+    "addr:postcode": "2449",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/8083757185",
+   "lat": 49.611697,
+   "lon": 6.127216,
+   "kind": "amenity/restaurant",
+   "name": "Beckstreetfive",
+   "tags": {
+    "name": "Beckstreetfive",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4161035798",
+   "lat": 49.610707,
+   "lon": 6.129902,
+   "kind": "amenity/restaurant",
+   "name": "Beet",
+   "tags": {
+    "name": "Beet",
+    "amenity": "restaurant",
+    "addr:street": "Place Guillaume II",
+    "addr:housenumber": "32",
+    "addr:postcode": "1648",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 11:30-21:30",
+    "phone": "+352 26 20 13 75",
+    "website": "https://www.beet.lu/"
+   }
+  },
+  {
+   "id": "node/2217683189",
+   "lat": 49.618615,
+   "lon": 6.12402,
+   "kind": "amenity/pub",
+   "name": "Bei der Bom",
+   "tags": {
+    "name": "Bei der Bom",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/171829835",
+   "lat": 49.610394,
+   "lon": 6.132162,
+   "kind": "amenity/restaurant",
+   "name": "Bei der Boma",
+   "tags": {
+    "name": "Bei der Boma",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8599715274",
+   "lat": 49.610136,
+   "lon": 6.132522,
+   "kind": "amenity/pub",
+   "name": "Beim Lentz",
+   "tags": {
+    "name": "Beim Lentz",
+    "amenity": "pub",
+    "addr:street": "Rue de l'Eau",
+    "addr:housenumber": "2",
+    "opening_hours": "Tu-We 10:00-23:00; Th 10:00-00:00; Fr-Sa 10:00-01:00"
+   }
+  },
+  {
+   "id": "way/170447965",
+   "lat": 49.610945,
+   "lon": 6.130114,
+   "kind": "amenity/pub",
+   "name": "Beim Rénert",
+   "tags": {
+    "name": "Beim Rénert",
+    "amenity": "pub",
+    "addr:street": "Place Guillaume II",
+    "addr:housenumber": "20",
+    "addr:postcode": "1648",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo,Su off; Tu-Sa 10:00-24:45",
+    "website": "https://www.beimrenert.lu/de/"
+   }
+  },
+  {
+   "id": "node/4319531838",
+   "lat": 49.615676,
+   "lon": 6.131074,
+   "kind": "amenity/bicycle_rental",
+   "name": "Béinchen",
+   "tags": {
+    "name": "Béinchen",
+    "amenity": "bicycle_rental",
+    "website": "http://www.veloh.lu"
+   }
+  },
+  {
+   "id": "node/1762527224",
+   "lat": 49.601427,
+   "lon": 6.134255,
+   "kind": "tourism/hotel",
+   "name": "Belappart",
+   "tags": {
+    "name": "Belappart",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/9370471509",
+   "lat": 49.612102,
+   "lon": 6.12708,
+   "kind": "shop/chocolate",
+   "name": "Belgian Chocolate House",
+   "tags": {
+    "name": "Belgian Chocolate House",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "id": "node/12367733774",
+   "lat": 49.610874,
+   "lon": 6.128815,
+   "kind": "amenity/restaurant",
+   "name": "Bella Ciao",
+   "tags": {
+    "name": "Bella Ciao",
+    "amenity": "restaurant",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "3",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo 11:30-00:00; Su,Tu,We 11:00-00:00; Fr-Sa 11:00-01:00",
+    "phone": "+352 26 20 16 70",
+    "website": "https://www.bellaciao.lu/"
+   }
+  },
+  {
+   "id": "node/2138273376",
+   "lat": 49.601501,
+   "lon": 6.1321,
+   "kind": "amenity/restaurant",
+   "name": "Bella Napoli",
+   "tags": {
+    "name": "Bella Napoli",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Strasbourg",
+    "addr:housenumber": "4",
+    "addr:postcode": "2560",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 12:00-13:50,18:15-22:00; Sa 18:15-22:00; Su 12:00-13:50,18:15-22:00",
+    "phone": "+352493367",
+    "website": "http://www.bellanapoli.lu"
+   }
+  },
+  {
+   "id": "way/1276349474",
+   "lat": 49.611367,
+   "lon": 6.133034,
+   "kind": "amenity/cafe",
+   "name": "Bellamy",
+   "tags": {
+    "name": "Bellamy",
+    "amenity": "cafe",
+    "addr:street": "Rue de la Boucherie",
+    "addr:housenumber": "16",
+    "addr:postcode": "1247",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/2408327589",
+   "lat": 49.604903,
+   "lon": 6.121573,
+   "kind": "amenity/social_facility",
+   "name": "Belle Vallée",
+   "tags": {
+    "name": "Belle Vallée",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "node/8618816221",
+   "lat": 49.613082,
+   "lon": 6.120075,
+   "kind": "office/government",
+   "name": "Beruffsinformatiounszentrum",
+   "tags": {
+    "name": "Beruffsinformatiounszentrum",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2260738699",
+   "lat": 49.614406,
+   "lon": 6.145053,
+   "kind": "amenity/fast_food",
+   "name": "Best Grill",
+   "tags": {
+    "name": "Best Grill",
+    "amenity": "fast_food",
+    "addr:street": "Rue de Clausen",
+    "addr:housenumber": "63",
+    "addr:postcode": "1342",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 11:00-22:30; Sa 12:00-22:30; Su 17:00-22:00",
+    "phone": "+352 27 84 83 86"
+   }
+  },
+  {
+   "id": "node/2130487384",
+   "lat": 49.601207,
+   "lon": 6.132774,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "76",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-12:00; PH off"
+   }
+  },
+  {
+   "id": "node/2130487487",
+   "lat": 49.601263,
+   "lon": 6.132825,
+   "kind": "amenity/atm",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "atm",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "76",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/2239536031",
+   "lat": 49.612138,
+   "lon": 6.141961,
+   "kind": "amenity/atm",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4892325155",
+   "lat": 49.610986,
+   "lon": 6.125787,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-16:30"
+   }
+  },
+  {
+   "id": "node/7772394046",
+   "lat": 49.610528,
+   "lon": 6.126593,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "27",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-16:00; PH off",
+    "contact:phone": "+352 4242 2000",
+    "contact:website": "https://www.bgl.lu/fr/particuliers/contact/localisateur-agences.html"
+   }
+  },
+  {
+   "id": "way/171465219",
+   "lat": 49.611789,
+   "lon": 6.132416,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "addr:street": "Rue du Marché-aux-Herbes",
+    "addr:housenumber": "1-3",
+    "addr:postcode": "1720",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:30-16:30"
+   }
+  },
+  {
+   "id": "way/209400958",
+   "lat": 49.618427,
+   "lon": 6.124704,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "addr:street": "Allée Scheffer",
+    "addr:housenumber": "43-45",
+    "addr:postcode": "2520",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-12:00,13:30-16:30"
+   }
+  },
+  {
+   "id": "way/76750235",
+   "lat": 49.613894,
+   "lon": 6.12707,
+   "kind": "amenity/bank",
+   "name": "BGL BNP Paribas",
+   "tags": {
+    "name": "BGL BNP Paribas",
+    "amenity": "bank",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "10A",
+    "addr:postcode": "2449",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/14087896601",
+   "lat": 49.609561,
+   "lon": 6.130837,
+   "kind": "amenity/library",
+   "name": "Bibliothèque nationale",
+   "tags": {
+    "name": "Bibliothèque nationale",
+    "amenity": "library",
+    "addr:street": "Rue Notre-Dame",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/8914413834",
+   "lat": 49.620519,
+   "lon": 6.121362,
+   "kind": "amenity/public_bookcase",
+   "name": "Bicherschaf",
+   "tags": {
+    "name": "Bicherschaf",
+    "amenity": "public_bookcase",
+    "website": "http://www.vdl.lu/bicherschaf"
+   }
+  },
+  {
+   "id": "node/8914451227",
+   "lat": 49.612778,
+   "lon": 6.130634,
+   "kind": "amenity/public_bookcase",
+   "name": "Bicherschaf",
+   "tags": {
+    "name": "Bicherschaf",
+    "amenity": "public_bookcase",
+    "website": "http://www.vdl.lu/bicherschaf"
+   }
+  },
+  {
+   "id": "way/313614834",
+   "lat": 49.6102,
+   "lon": 6.131275,
+   "kind": "amenity/townhall",
+   "name": "Biergerzentrum",
+   "tags": {
+    "name": "Biergerzentrum",
+    "amenity": "townhall",
+    "addr:street": "Place Guillaume II",
+    "addr:housenumber": "44",
+    "addr:postcode": "1648",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/4018493318",
+   "lat": 49.612738,
+   "lon": 6.142403,
+   "kind": "amenity/pub",
+   "name": "Big Beer Company",
+   "tags": {
+    "name": "Big Beer Company",
+    "amenity": "pub",
+    "addr:street": "Rives de Clausen",
+    "addr:housenumber": "12",
+    "addr:postcode": "2165",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Th 17:00-01:00; Fr 17:00-15:00; Sa 12:00-03:00; Su 12:00-01:00",
+    "contact:phone": "+352 26 20 10 17",
+    "contact:website": "https://www.bigbeercompany.lu/"
+   }
+  },
+  {
+   "id": "node/2408327590",
+   "lat": 49.604361,
+   "lon": 6.120688,
+   "kind": "office/construction_materials",
+   "name": "Bigmat",
+   "tags": {
+    "name": "Bigmat",
+    "office": "construction_materials"
+   }
+  },
+  {
+   "id": "node/1811903805",
+   "lat": 49.612497,
+   "lon": 6.127992,
+   "kind": "shop/jewelry",
+   "name": "Bijouterie Maryse Hoffman",
+   "tags": {
+    "name": "Bijouterie Maryse Hoffman",
+    "shop": "jewelry",
+    "addr:street": "Avenue de la Porte-Neuve",
+    "addr:housenumber": "11A",
+    "addr:postcode": "2227",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Sa 10:00-18:00; PH off",
+    "phone": "+352 47 18 73",
+    "website": "https://www.bijoux-streff.lu/"
+   }
+  },
+  {
+   "id": "node/5276083318",
+   "lat": 49.618838,
+   "lon": 6.136677,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikebox Pfaffenthal-Kirchberg - Kirchberg",
+   "tags": {
+    "name": "Bikebox Pfaffenthal-Kirchberg - Kirchberg",
+    "amenity": "bicycle_parking",
+    "phone": "+352 2489 4516",
+    "website": "https://www.cfl.lu/en-gb/withoutbarrier/detail/bikebox"
+   }
+  },
+  {
+   "id": "node/11233610711",
+   "lat": 49.619056,
+   "lon": 6.132593,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikebox Pfaffenthal-Kirchberg - Pfaffenthal - Nord",
+   "tags": {
+    "name": "Bikebox Pfaffenthal-Kirchberg - Pfaffenthal - Nord",
+    "amenity": "bicycle_parking",
+    "phone": "+352 2489 4516",
+    "website": "https://www.cfl.lu/en-gb/withoutbarrier/detail/bikebox"
+   }
+  },
+  {
+   "id": "node/11233610710",
+   "lat": 49.618714,
+   "lon": 6.132456,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikebox Pfaffenthal-Kirchberg Pfaffenthal Sud",
+   "tags": {
+    "name": "Bikebox Pfaffenthal-Kirchberg Pfaffenthal Sud",
+    "amenity": "bicycle_parking",
+    "phone": "+352 2489 4516",
+    "website": "https://www.cfl.lu/en-gb/withoutbarrier/detail/bikebox"
+   }
+  },
+  {
+   "id": "way/1267896554",
+   "lat": 49.612734,
+   "lon": 6.130989,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikebox Theaterplaatz",
+   "tags": {
+    "name": "Bikebox Theaterplaatz",
+    "amenity": "bicycle_parking",
+    "phone": "+352 47 96 23 10",
+    "website": "https://www.cfl.lu/en-gb/withoutbarrier/detail/bikebox"
+   }
+  },
+  {
+   "id": "way/1254348965",
+   "lat": 49.62035,
+   "lon": 6.122616,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bikebox Victor Hugo",
+   "tags": {
+    "name": "Bikebox Victor Hugo",
+    "amenity": "bicycle_parking",
+    "phone": "+352 47 96 23 10",
+    "website": "https://www.cfl.lu/en-gb/withoutbarrier/detail/bikebox"
+   }
+  },
+  {
+   "id": "node/10223152058",
+   "lat": 49.610684,
+   "lon": 6.125757,
+   "kind": "amenity/bank",
+   "name": "BIL",
+   "tags": {
+    "name": "BIL",
+    "amenity": "bank",
+    "addr:street": "Boulevard Royal",
+    "addr:housenumber": "26A",
+    "addr:postcode": "2449",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "way/174008807",
+   "lat": 49.602936,
+   "lon": 6.131863,
+   "kind": "amenity/bank",
+   "name": "BIL",
+   "tags": {
+    "name": "BIL",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:30-17:30"
+   }
+  },
+  {
+   "id": "node/13650326297",
+   "lat": 49.600785,
+   "lon": 6.12767,
+   "kind": "healthcare/laboratory",
+   "name": "BioneXt",
+   "tags": {
+    "name": "BioneXt",
+    "healthcare": "laboratory",
+    "addr:street": "Rue Adolphe Fischer",
+    "addr:housenumber": "106",
+    "addr:postcode": "1521",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 06:00-12:00; Sa 07:00-12:00",
+    "phone": "(+352) 27 321",
+    "website": "https://www.bionext.lu/laboratoire-luxembourg-gare"
+   }
+  },
+  {
+   "id": "node/13657131808",
+   "lat": 49.600978,
+   "lon": 6.133014,
+   "kind": "healthcare/laboratory",
+   "name": "BioneXt",
+   "tags": {
+    "name": "BioneXt",
+    "healthcare": "laboratory",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "80",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 06:00-16:00; Sa 07:00-12:00",
+    "phone": "(+352) 27 321",
+    "website": "https://www.bionext.lu/de/laboratoire-luxembourg-gare-the-arc"
+   }
+  },
+  {
+   "id": "node/2260738687",
+   "lat": 49.614091,
+   "lon": 6.144742,
+   "kind": "healthcare/laboratory",
+   "name": "BioneXt",
+   "tags": {
+    "name": "BioneXt",
+    "healthcare": "laboratory",
+    "opening_hours": "Mo-Fr 06:30-12:00; Sa 07:00-11:00; PH off",
+    "phone": "+352 27 321",
+    "website": "https://www.bionext.lu/en/laboratoire-clausen"
+   }
+  },
+  {
+   "id": "node/970004068",
+   "lat": 49.616532,
+   "lon": 6.141014,
+   "kind": "tourism/artwork",
+   "name": "Bird Feeder",
+   "tags": {
+    "name": "Bird Feeder",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2138273381",
+   "lat": 49.601299,
+   "lon": 6.125994,
+   "kind": "shop/trade",
+   "name": "Bisconlux",
+   "tags": {
+    "name": "Bisconlux",
+    "shop": "trade",
+    "opening_hours": "Mo-Fr 09:00-12:00"
+   }
+  },
+  {
+   "id": "node/4874379121",
+   "lat": 49.611445,
+   "lon": 6.133458,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Parc Beaux Arts",
+   "tags": {
+    "name": "Bistro Parc Beaux Arts",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1856361096",
+   "lat": 49.602787,
+   "lon": 6.13555,
+   "kind": "amenity/pub",
+   "name": "Bistrot de Bonnevoie",
+   "tags": {
+    "name": "Bistrot de Bonnevoie",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/71194173",
+   "lat": 49.610881,
+   "lon": 6.129554,
+   "kind": "amenity/restaurant",
+   "name": "Bistrot de la Lorraine",
+   "tags": {
+    "name": "Bistrot de la Lorraine",
+    "amenity": "restaurant",
+    "addr:street": "Rue Chimay",
+    "addr:housenumber": "2A",
+    "addr:postcode": "1333",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/8593269965",
+   "lat": 49.603486,
+   "lon": 6.131693,
+   "kind": "amenity/restaurant",
+   "name": "Bistrot de la Place de Paris",
+   "tags": {
+    "name": "Bistrot de la Place de Paris",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/171829819",
+   "lat": 49.610561,
+   "lon": 6.132578,
+   "kind": "amenity/bar",
+   "name": "Bistrot de la Presse",
+   "tags": {
+    "name": "Bistrot de la Presse",
+    "amenity": "bar",
+    "addr:street": "Rue du Marché-aux-Herbes",
+    "addr:housenumber": "24",
+    "addr:postcode": "1728",
+    "addr:city": "Luxembourg",
+    "website": "https://www.bistrotpresse.lu/"
+   }
+  },
+  {
+   "id": "node/14409277888",
+   "lat": 49.60997,
+   "lon": 6.11989,
+   "kind": "office/financial",
+   "name": "Bitstamp",
+   "tags": {
+    "name": "Bitstamp",
+    "office": "financial",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "40",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/12101350858",
+   "lat": 49.612134,
+   "lon": 6.131968,
+   "kind": "amenity/restaurant",
+   "name": "Blends",
+   "tags": {
+    "name": "Blends",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Fr 10:00-01:00; Sa 11:30-23:30; Su 12:00-21:30"
+   }
+  },
+  {
+   "id": "way/170976863",
+   "lat": 49.610566,
+   "lon": 6.128464,
+   "kind": "shop/clothes",
+   "name": "Bliss Bridal",
+   "tags": {
+    "name": "Bliss Bridal",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/127664300",
+   "lat": 49.61549,
+   "lon": 6.132395,
+   "kind": "leisure/sports_centre",
+   "name": "Bloc House",
+   "tags": {
+    "name": "Bloc House",
+    "leisure": "sports_centre",
+    "addr:street": "Rue du Pont",
+    "addr:housenumber": "12",
+    "addr:postcode": "2344",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-We, Fr 18:00-21:00; Su 15:00-18:00; Th 19:00-21:00 open \"Training room only\"; PH off",
+    "phone": "+352 661 262 388",
+    "website": "https://www.blochouse.lu"
+   }
+  },
+  {
+   "id": "node/2350019625",
+   "lat": 49.609974,
+   "lon": 6.118549,
+   "kind": "shop/electronics",
+   "name": "Block",
+   "tags": {
+    "name": "Block",
+    "shop": "electronics",
+    "addr:street": "Avenue Gaston Diderich",
+    "addr:housenumber": "3",
+    "addr:postcode": "1420",
+    "addr:city": "Luxembourg",
+    "website": "https://www.electricite-block.lu/"
+   }
+  },
+  {
+   "id": "node/8740231327",
+   "lat": 49.600799,
+   "lon": 6.12791,
+   "kind": "amenity/cafe",
+   "name": "Bloom",
+   "tags": {
+    "name": "Bloom",
+    "amenity": "cafe",
+    "addr:street": "Rue Adolphe Fischer",
+    "addr:housenumber": "101",
+    "addr:postcode": "1521",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa-Su 09:00-18:00",
+    "contact:phone": "+352 28 99 80 20",
+    "website": "https://www.bloomluxembourgcoffee.com/"
+   }
+  },
+  {
+   "id": "node/4071737451",
+   "lat": 49.605523,
+   "lon": 6.11943,
+   "kind": "office/company",
+   "name": "BoB Marketing & Projects",
+   "tags": {
+    "name": "BoB Marketing & Projects",
+    "office": "company",
+    "addr:street": "Rue Marie-Adélaïde",
+    "addr:housenumber": "3",
+    "addr:postcode": "2128",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/168645050",
+   "lat": 49.612766,
+   "lon": 6.128312,
+   "kind": "amenity/restaurant",
+   "name": "Bobo Chic",
+   "tags": {
+    "name": "Bobo Chic",
+    "amenity": "restaurant",
+    "opening_hours": "Tu-Th 11:00-18:00, Fr 11:00-22:00, Sa 12:00-20:00",
+    "phone": "+352661201184",
+    "website": "https://bobochic.lu/"
+   }
+  },
+  {
+   "id": "node/12248355645",
+   "lat": 49.610045,
+   "lon": 6.126508,
+   "kind": "amenity/bank",
+   "name": "BOC",
+   "tags": {
+    "name": "BOC",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/621867608",
+   "lat": 49.611413,
+   "lon": 6.136201,
+   "kind": "tourism/viewpoint",
+   "name": "Bock",
+   "tags": {
+    "name": "Bock",
+    "tourism": "viewpoint"
+   }
+  },
+  {
+   "id": "way/168038826",
+   "lat": 49.61142,
+   "lon": 6.131288,
+   "kind": "amenity/restaurant",
+   "name": "Bodega",
+   "tags": {
+    "name": "Bodega",
+    "amenity": "restaurant",
+    "addr:street": "Rue du Curé",
+    "addr:housenumber": "5A",
+    "addr:postcode": "1368",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Sa 11:30-14:00,19:00-22:00; PH off",
+    "phone": "+352 22 25 53",
+    "website": "https://www.bodega.lu/"
+   }
+  },
+  {
+   "id": "node/2417887712",
+   "lat": 49.608753,
+   "lon": 6.119476,
+   "kind": "shop/alcohol",
+   "name": "Bodega Salferso Wine",
+   "tags": {
+    "name": "Bodega Salferso Wine",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "way/159818942",
+   "lat": 49.611795,
+   "lon": 6.129524,
+   "kind": "shop/jewelry",
+   "name": "Bogère",
+   "tags": {
+    "name": "Bogère",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "way/169389582",
+   "lat": 49.610476,
+   "lon": 6.127842,
+   "kind": "shop/clothes",
+   "name": "BOGGI Milano",
+   "tags": {
+    "name": "BOGGI Milano",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1798571682",
+   "lat": 49.612637,
+   "lon": 6.129556,
+   "kind": "shop/clothes",
+   "name": "Bogner",
+   "tags": {
+    "name": "Bogner",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5001364129",
+   "lat": 49.611866,
+   "lon": 6.130662,
+   "kind": "shop/furniture",
+   "name": "Bolia",
+   "tags": {
+    "name": "Bolia",
+    "shop": "furniture",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "33",
+    "addr:postcode": "1661",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 10:00-18:30; Sa 10:00-19:00",
+    "phone": "+33 973725128"
+   }
+  },
+  {
+   "id": "node/8075154022",
+   "lat": 49.614389,
+   "lon": 6.129086,
+   "kind": "tourism/artwork",
+   "name": "Bon pour 2F",
+   "tags": {
+    "name": "Bon pour 2F",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1832458420",
+   "lat": 49.612516,
+   "lon": 6.12387,
+   "kind": "amenity/bar",
+   "name": "Bonne nouvelle",
+   "tags": {
+    "name": "Bonne nouvelle",
+    "amenity": "bar",
+    "addr:street": "Avenue Émile Reuter",
+    "addr:housenumber": "16a",
+    "website": "https://bonnenouvelle.lu/"
+   }
+  },
+  {
+   "id": "node/2205034931",
+   "lat": 49.612958,
+   "lon": 6.121266,
+   "kind": "office/diplomatic",
+   "name": "Botschaft der Bundesrepublik Deutschland",
+   "tags": {
+    "name": "Botschaft der Bundesrepublik Deutschland",
+    "office": "diplomatic",
+    "addr:street": "Avenue Émile Reuter",
+    "addr:housenumber": "20-24",
+    "addr:postcode": "2420",
+    "addr:city": "Luxembourg",
+    "contact:website": "https://luxemburg.diplo.de/"
+   }
+  },
+  {
+   "id": "way/1293047341",
+   "lat": 49.612292,
+   "lon": 6.129306,
+   "kind": "shop/sports",
+   "name": "Bouncewear",
+   "tags": {
+    "name": "Bouncewear",
+    "shop": "sports",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "48",
+    "addr:postcode": "1660",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Fr 11:00-18:00, Sa 10:00-18:00; PH off",
+    "phone": "+352 26 43 60"
+   }
+  },
+  {
+   "id": "node/2128284131",
+   "lat": 49.603572,
+   "lon": 6.130172,
+   "kind": "shop/florist",
+   "name": "Bouquets Tendance",
+   "tags": {
+    "name": "Bouquets Tendance",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/4906469775",
+   "lat": 49.610466,
+   "lon": 6.136752,
+   "kind": "shop/gift",
+   "name": "Boutique",
+   "tags": {
+    "name": "Boutique",
+    "shop": "gift",
+    "website": "https://www.neimenster.lu/Culture/Infrastructures/Boutique"
+   }
+  },
+  {
+   "id": "node/2149813032",
+   "lat": 49.602701,
+   "lon": 6.1387,
+   "kind": "shop/art",
+   "name": "Boutique Kanne",
+   "tags": {
+    "name": "Boutique Kanne",
+    "shop": "art"
+   }
+  },
+  {
+   "id": "node/13653327788",
+   "lat": 49.610821,
+   "lon": 6.128362,
+   "kind": "shop/clothes",
+   "name": "Boutique MIA",
+   "tags": {
+    "name": "Boutique MIA",
+    "shop": "clothes",
+    "addr:street": "Avenue Monterey",
+    "addr:housenumber": "11A",
+    "addr:postcode": "2163",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo 12:00-18:30; Tu-Fr 09:30-18:30; Fr 09:30-18:00; PH off",
+    "phone": "+352 26 20 07 57",
+    "website": "https://www.boutiquemia.lu/"
+   }
+  },
+  {
+   "id": "node/2138273371",
+   "lat": 49.601202,
+   "lon": 6.128692,
+   "kind": "amenity/bank",
+   "name": "BPI",
+   "tags": {
+    "name": "BPI",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4064613319",
+   "lat": 49.602679,
+   "lon": 6.130948,
+   "kind": "office/company",
+   "name": "Brainiact S.à r.l.",
+   "tags": {
+    "name": "Brainiact S.à r.l.",
+    "office": "company",
+    "addr:street": "Rue André Duchscher",
+    "addr:housenumber": "6",
+    "addr:postcode": "1424",
+    "addr:city": "Luxembourg",
+    "website": "https://brainiact.com/"
+   }
+  },
+  {
+   "id": "node/621781859",
+   "lat": 49.612004,
+   "lon": 6.142209,
+   "kind": "amenity/parking",
+   "name": "Brasserie",
+   "tags": {
+    "name": "Brasserie",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/2173105531",
+   "lat": 49.610629,
+   "lon": 6.136619,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Abtei",
+   "tags": {
+    "name": "Brasserie Abtei",
+    "amenity": "restaurant",
+    "addr:street": "Rue Munster",
+    "addr:housenumber": "28",
+    "addr:postcode": "2160",
+    "addr:city": "Luxembourg",
+    "phone": "+352 26 20 52 98 4",
+    "website": "https://www.brasserie-abtei.lu/"
+   }
+  },
+  {
+   "id": "node/8083757160",
+   "lat": 49.611883,
+   "lon": 6.127216,
+   "kind": "amenity/bar",
+   "name": "Brasserie Cathedrale",
+   "tags": {
+    "name": "Brasserie Cathedrale",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1762538724",
+   "lat": 49.603134,
+   "lon": 6.134499,
+   "kind": "amenity/pub",
+   "name": "Brasserie de la place",
+   "tags": {
+    "name": "Brasserie de la place",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/1805574479",
+   "lat": 49.610061,
+   "lon": 6.127831,
+   "kind": "amenity/pub",
+   "name": "Brasserie des Nations",
+   "tags": {
+    "name": "Brasserie des Nations",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/1292936289",
+   "lat": 49.611598,
+   "lon": 6.129836,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie du Cercle",
+   "tags": {
+    "name": "Brasserie du Cercle",
+    "amenity": "restaurant",
+    "addr:street": "Rue des Capucins",
+    "addr:housenumber": "2A",
+    "addr:postcode": "1313",
+    "addr:city": "Luxembourg",
+    "opening_hours": "11:00-11:30 open \"Kitchen Closed\" , 11:30-22:00 open",
+    "phone": "+352 47 45 12",
+    "website": "https://www.brasserie-du-cercle.lu/"
+   }
+  },
+  {
+   "id": "way/37804004",
+   "lat": 49.617363,
+   "lon": 6.126982,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie du theatre",
+   "tags": {
+    "name": "Brasserie du theatre",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/170447951",
+   "lat": 49.610397,
+   "lon": 6.129732,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Favorite",
+   "tags": {
+    "name": "Brasserie Favorite",
+    "amenity": "restaurant",
+    "addr:street": "Rue Chimay",
+    "addr:housenumber": "15",
+    "addr:postcode": "1333",
+    "addr:city": "Luxembourg",
+    "website": "https://brasseriefavorite.site/"
+   }
+  },
+  {
+   "id": "way/170447998",
+   "lat": 49.610984,
+   "lon": 6.130487,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Guillaume",
+   "tags": {
+    "name": "Brasserie Guillaume",
+    "amenity": "restaurant",
+    "addr:street": "Place Guillaume II",
+    "addr:housenumber": "12-14",
+    "addr:postcode": "1648",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/1827616247",
+   "lat": 49.621002,
+   "lon": 6.124011,
+   "kind": "amenity/pub",
+   "name": "Brasserie L'Authentique",
+   "tags": {
+    "name": "Brasserie L'Authentique",
+    "amenity": "pub",
+    "addr:street": "Avenue du Bois",
+    "addr:housenumber": "42",
+    "addr:postcode": "1251",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 10:00-15:00,18:00-00:00",
+    "phone": "+352 27 47 87 73"
+   }
+  },
+  {
+   "id": "node/1846701544",
+   "lat": 49.613141,
+   "lon": 6.144164,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Mansfeld",
+   "tags": {
+    "name": "Brasserie Mansfeld",
+    "amenity": "restaurant",
+    "website": "https://brasserie-mansfeld.lu/"
+   }
+  },
+  {
+   "id": "node/2321325667",
+   "lat": 49.615794,
+   "lon": 6.131113,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Restaurant Osada",
+   "tags": {
+    "name": "Brasserie Restaurant Osada",
+    "amenity": "restaurant",
+    "addr:postcode": "2143",
+    "opening_hours": "Su 11:30-14:00; Tu 11:30-14:00; We-Sa 11:30-14:00, 18:00-21:30",
+    "phone": "+352 26 20 21 14"
+   }
+  },
+  {
+   "id": "node/7197953485",
+   "lat": 49.617363,
+   "lon": 6.126849,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Schuman",
+   "tags": {
+    "name": "Brasserie Schuman",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11530104967",
+   "lat": 49.61773,
+   "lon": 6.119819,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Seppl",
+   "tags": {
+    "name": "Brasserie Seppl",
+    "amenity": "restaurant",
+    "addr:street": "Avenue de la Faïencerie",
+    "addr:housenumber": "42",
+    "addr:postcode": "1510",
+    "addr:city": "Luxembourg",
+    "website": "https://www.leseppl.lu/de/"
+   }
+  },
+  {
+   "id": "node/8740231017",
+   "lat": 49.602141,
+   "lon": 6.127059,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Um Eck",
+   "tags": {
+    "name": "Brasserie Um Eck",
+    "amenity": "restaurant",
+    "phone": "+35227911601"
+   }
+  },
+  {
+   "id": "way/168584405",
+   "lat": 49.6122,
+   "lon": 6.12821,
+   "kind": "shop/watches",
+   "name": "Breitling",
+   "tags": {
+    "name": "Breitling",
+    "shop": "watches",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+35 22 65 144",
+    "website": "https://www.breitling.com/lu-en/stores/breitling-boutiques/lu/breitling-boutique-luxembourg/"
+   }
+  },
+  {
+   "id": "node/414028161",
+   "lat": 49.613837,
+   "lon": 6.144544,
+   "kind": "amenity/pub",
+   "name": "Britannia Pub",
+   "tags": {
+    "name": "Britannia Pub",
+    "amenity": "pub",
+    "addr:street": "Rue de Clausen",
+    "addr:housenumber": "69",
+    "addr:postcode": "2118",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Fr 17:00-01:00, Sa,Su 13:00-01:00; PH off"
+   }
+  },
+  {
+   "id": "node/1836539469",
+   "lat": 49.6116,
+   "lon": 6.128489,
+   "kind": "amenity/restaurant",
+   "name": "Brochettes & Cie",
+   "tags": {
+    "name": "Brochettes & Cie",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/157773932",
+   "lat": 49.60947,
+   "lon": 6.125534,
+   "kind": "amenity/bank",
+   "name": "BSI",
+   "tags": {
+    "name": "BSI",
+    "amenity": "bank",
+    "addr:street": "Avenue Marie-Thérèse",
+    "addr:housenumber": "6",
+    "addr:postcode": "2132",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/6604147076",
+   "lat": 49.602809,
+   "lon": 6.131498,
+   "kind": "amenity/fast_food",
+   "name": "BSweet Doughnuts",
+   "tags": {
+    "name": "BSweet Doughnuts",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2130487398",
+   "lat": 49.600841,
+   "lon": 6.13069,
+   "kind": "amenity/money_transfer",
+   "name": "BT Money",
+   "tags": {
+    "name": "BT Money",
+    "amenity": "money_transfer",
+    "addr:street": "Rue Joseph Junck",
+    "addr:housenumber": "38",
+    "addr:postcode": "1839",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-We 09:00-19:00; Th 09:00-18:00; Fr 09:00-19:00; Sa 10:00-18:00",
+    "website": "https://bt.money/"
+   }
+  },
+  {
+   "id": "node/1802169409",
+   "lat": 49.612312,
+   "lon": 6.129981,
+   "kind": "amenity/restaurant",
+   "name": "Bubble House",
+   "tags": {
+    "name": "Bubble House",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8262105164",
+   "lat": 49.603831,
+   "lon": 6.134482,
+   "kind": "shop/laundry",
+   "name": "Bubble´N´Lock laverie - laundromat",
+   "tags": {
+    "name": "Bubble´N´Lock laverie - laundromat",
+    "shop": "laundry",
+    "addr:street": "Rue du Fort Wallis",
+    "addr:housenumber": "12",
+    "addr:postcode": "2714",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+352691334738",
+    "website": "https://www.bubblenlock.lu/"
+   }
+  },
+  {
+   "id": "node/14321942255",
+   "lat": 49.611905,
+   "lon": 6.132494,
+   "kind": "shop/hairdresser",
+   "name": "Bubbles Hairdresser",
+   "tags": {
+    "name": "Bubbles Hairdresser",
+    "shop": "hairdresser",
+    "addr:street": "Rue du Palais de Justice",
+    "addr:housenumber": "5",
+    "addr:postcode": "1841",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Tu-Th 10:00-19:00; Fr 10:00-19:30; Sa 09:00-18:30; Su-Mo off",
+    "phone": "+352 26 84 59 70",
+    "website": "https://www.bubbles.lu/"
+   }
+  },
+  {
+   "id": "node/8592095541",
+   "lat": 49.602316,
+   "lon": 6.1369,
+   "kind": "shop/hairdresser",
+   "name": "Bubbles Hairdresser",
+   "tags": {
+    "name": "Bubbles Hairdresser",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/2140152384",
+   "lat": 49.602313,
+   "lon": 6.13077,
+   "kind": "amenity/restaurant",
+   "name": "Buongiorno",
+   "tags": {
+    "name": "Buongiorno",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8617012066",
+   "lat": 49.60991,
+   "lon": 6.130226,
+   "kind": "office/government",
+   "name": "Bureau des passeports, visas et légalisations",
+   "tags": {
+    "name": "Bureau des passeports, visas et légalisations",
+    "office": "government",
+    "opening_hours": "Mo-Fr 08:30-16:00",
+    "website": "https://guichet.public.lu/en/organismes/organismes_citoyens/ministere-affaires-etrangeres/bureau-passeports-visas.html"
+   }
+  },
+  {
+   "id": "node/4716216696",
+   "lat": 49.602295,
+   "lon": 6.131434,
+   "kind": "amenity/restaurant",
+   "name": "Burger Brothers",
+   "tags": {
+    "name": "Burger Brothers",
+    "amenity": "restaurant",
+    "addr:street": "Rue Glesener",
+    "addr:housenumber": "7",
+    "addr:postcode": "1631",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/12082835258",
+   "lat": 49.611581,
+   "lon": 6.12925,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "opening_hours": "Su-Th 10:00-00:00; Fr-Sa 10:00-03:00"
+   }
+  },
+  {
+   "id": "node/8078313792",
+   "lat": 49.601651,
+   "lon": 6.133345,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-We 10:30-24:00, Th 10:30-01:00, Fr,Sa 10:30-03:00"
+   }
+  },
+  {
+   "id": "way/1292815059",
+   "lat": 49.611473,
+   "lon": 6.13107,
+   "kind": "shop/interior_decoration",
+   "name": "Butlers",
+   "tags": {
+    "name": "Butlers",
+    "shop": "interior_decoration",
+    "addr:street": "Rue du Curé",
+    "addr:housenumber": "5",
+    "addr:postcode": "1368",
+    "addr:city": "Luxembourg",
+    "opening_hours": "Mo-Th 10:00-18:00, Fr-Sa 10:00-18:30; PH off",
+    "phone": "+352 26 20 00 77",
+    "website": "http://www.butlers.lu/"
+   }
+  },
+  {
+   "id": "node/4071801623",
+   "lat": 49.611304,
+   "lon": 6.133918,
+   "kind": "shop/gift",
+   "name": "Buttéck um Fëschmaart",
+   "tags": {
+    "name": "Buttéck um Fëschmaart",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/6469846985",
+   "lat": 49.606779,
+   "lon": 6.128019,
+   "kind": "shop/hairdresser",
+   "name": "By Jeremy Hair Spa",
+   "tags": {
+    "name": "By Jeremy Hair Spa",
+    "shop": "hairdresser",
+    "addr:street": "Avenue de la Liberté",
+    "addr:housenumber": "4",
+    "addr:postcode": "1930",
+    "addr:city": "Luxembourg",
+    "phone": "+35227997934",
+    "website": "https://byjeremy.com/"
+   }
+  },
+  {
+   "id": "node/1829544790",
+   "lat": 49.610969,
+   "lon": 6.132247,
+   "kind": "shop/gift",
+   "name": "C et M Gross",
+   "tags": {
+    "name": "C et M Gross",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/13653516968",
+   "lat": 49.610908,
+   "lon": 6.128949,
+   "kind": "shop/gift",
+   "name": "C&M Gross",
+   "tags": {
+    "name": "C&M Gross",
+    "shop": "gift",
+    "addr:street": "Place d'Armes",
+    "addr:housenumber": "17",
+    "addr:postcode": "1136",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/4750603427",
+   "lat": 49.609688,
+   "lon": 6.127207,
+   "kind": "amenity/cafe",
+   "name": "ca(fé)sino",
+   "tags": {
+    "name": "ca(fé)sino",
+    "amenity": "cafe",
+    "addr:street": "Rue Notre-Dame",
+    "addr:housenumber": "41",
+    "addr:postcode": "2345",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "way/164194788",
+   "lat": 49.608647,
+   "lon": 6.120682,
+   "kind": "office/insurance",
+   "name": "CAA",
+   "tags": {
+    "name": "CAA",
+    "office": "insurance",
+    "addr:street": "Boulevard Joseph II",
+    "addr:housenumber": "7",
+    "addr:postcode": "1840",
+    "addr:city": "Luxembourg"
+   }
+  },
+  {
+   "id": "node/5733616136",
+   "lat": 49.608096,
+   "lon": 6.133191,
+   "kind": "amenity/courthouse",
+   "name": "Cabinet d'instruction de Luxembourg",
+   "tags": {
+    "name": "Cabinet d'instruction de Luxembourg",
+    "amenity": "courthouse",
+    "phone": "+352 475981 2454"
+   }
+  }
+ ]
+}

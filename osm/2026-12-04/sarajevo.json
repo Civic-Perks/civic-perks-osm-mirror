@@ -1,0 +1,3983 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "sarajevo",
+ "point": {
+  "lat": 43.85639,
+  "lon": 18.41306
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:14:27.407Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:13:07Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/1832996885",
+   "lat": 43.864039,
+   "lon": 18.41484,
+   "kind": "amenity/restaurant",
+   "name": "4 sobe gospođe Safije",
+   "tags": {
+    "name": "4 sobe gospođe Safije",
+    "amenity": "restaurant",
+    "addr:street": "Čekaluša",
+    "addr:housenumber": "61",
+    "phone": "+387 33 202745",
+    "website": "http://www.4sgs.net"
+   }
+  },
+  {
+   "id": "way/191143644",
+   "lat": 43.857454,
+   "lon": 18.411728,
+   "kind": "amenity/post_office",
+   "name": "71103 Sarajevo",
+   "tags": {
+    "name": "71103 Sarajevo",
+    "amenity": "post_office",
+    "addr:street": "Ulica maršala Tita",
+    "addr:housenumber": "12",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/12538613735",
+   "lat": 43.865291,
+   "lon": 18.409391,
+   "kind": "office/tax_advisor",
+   "name": "A&A Consulting LTD",
+   "tags": {
+    "name": "A&A Consulting LTD",
+    "office": "tax_advisor",
+    "addr:street": "Merhemića trg",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "061139306",
+    "website": "https://aconsulting.ba/"
+   }
+  },
+  {
+   "id": "node/11594294938",
+   "lat": 43.855442,
+   "lon": 18.410032,
+   "kind": "office/company",
+   "name": "Acibadem",
+   "tags": {
+    "name": "Acibadem",
+    "office": "company",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "contact:phone": "+387 33 223013;+387 60 33 18 324",
+    "contact:website": "https://acibadem.ba/"
+   }
+  },
+  {
+   "id": "node/8184201006",
+   "lat": 43.855192,
+   "lon": 18.408517,
+   "kind": "amenity/atm",
+   "name": "Addiko Bank",
+   "tags": {
+    "name": "Addiko Bank",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/6431902585",
+   "lat": 43.857097,
+   "lon": 18.407856,
+   "kind": "office/lawyer",
+   "name": "Advokat | Muamer Suljić LL.M. | Sarajevo",
+   "tags": {
+    "name": "Advokat | Muamer Suljić LL.M. | Sarajevo",
+    "office": "lawyer",
+    "addr:street": "Kralja Tvrtka",
+    "addr:housenumber": "8",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "00:00-24:00",
+    "phone": "+387 61 742 505",
+    "website": "https://kanz.ba/"
+   }
+  },
+  {
+   "id": "node/5308057972",
+   "lat": 43.857226,
+   "lon": 18.416282,
+   "kind": "office/lawyer",
+   "name": "Advokati Alija Galijatović i Mirza Pecikoza",
+   "tags": {
+    "name": "Advokati Alija Galijatović i Mirza Pecikoza",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/1301967607",
+   "lat": 43.854745,
+   "lon": 18.406103,
+   "kind": "office/government",
+   "name": "Agencija za državnu službu BiH",
+   "tags": {
+    "name": "Agencija za državnu službu BiH",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4359836900",
+   "lat": 43.85955,
+   "lon": 18.42442,
+   "kind": "amenity/fast_food",
+   "name": "aGo Sandwich & Pizza",
+   "tags": {
+    "name": "aGo Sandwich & Pizza",
+    "amenity": "fast_food",
+    "addr:street": "Mula Mustafe Bašeskije",
+    "addr:housenumber": "17",
+    "opening_hours": "Mo-Sa 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/8984136021",
+   "lat": 43.857807,
+   "lon": 18.422835,
+   "kind": "amenity/clinic",
+   "name": "Ajanović Muhamed priv.stan i ordinacija Sanaris",
+   "tags": {
+    "name": "Ajanović Muhamed priv.stan i ordinacija Sanaris",
+    "amenity": "clinic",
+    "healthcare": "laboratory",
+    "addr:street": "Branilaca Sarajeva",
+    "addr:housenumber": "45"
+   }
+  },
+  {
+   "id": "node/2322147612",
+   "lat": 43.854921,
+   "lon": 18.4209,
+   "kind": "shop/supermarket",
+   "name": "AK Marketi",
+   "tags": {
+    "name": "AK Marketi",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 07:00-21:30; PH,Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "way/190115359",
+   "lat": 43.855962,
+   "lon": 18.417808,
+   "kind": "amenity/university",
+   "name": "Akademija likovnih umjetnosti",
+   "tags": {
+    "name": "Akademija likovnih umjetnosti",
+    "amenity": "university",
+    "addr:street": "Obala Maka Dizdara",
+    "addr:housenumber": "3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "website": "https://alu.unsa.ba/"
+   }
+  },
+  {
+   "id": "node/2134792476",
+   "lat": 43.850696,
+   "lon": 18.402376,
+   "kind": "amenity/kindergarten",
+   "name": "Akademija Radosti",
+   "tags": {
+    "name": "Akademija Radosti",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "way/190196500",
+   "lat": 43.856845,
+   "lon": 18.4224,
+   "kind": "amenity/university",
+   "name": "Akademija scenskih umjetnosti",
+   "tags": {
+    "name": "Akademija scenskih umjetnosti",
+    "amenity": "university",
+    "addr:street": "Obala Kulina bana",
+    "addr:housenumber": "11",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "website": "https://www.asu.unsa.ba/"
+   }
+  },
+  {
+   "id": "node/5738771179",
+   "lat": 43.855568,
+   "lon": 18.410787,
+   "kind": "office/company",
+   "name": "Akademija387",
+   "tags": {
+    "name": "Akademija387",
+    "office": "company",
+    "contact:phone": "+387 33 941261",
+    "contact:website": "http://www.academy387.com"
+   }
+  },
+  {
+   "id": "node/12088763331",
+   "lat": 43.858464,
+   "lon": 18.416425,
+   "kind": "amenity/studio",
+   "name": "Al Jazeera Balkans",
+   "tags": {
+    "name": "Al Jazeera Balkans",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/10601157206",
+   "lat": 43.847957,
+   "lon": 18.421519,
+   "kind": "office/company",
+   "name": "Al-Malki Hambina Carina",
+   "tags": {
+    "name": "Al-Malki Hambina Carina",
+    "office": "company",
+    "addr:street": "Hambina Carina",
+    "addr:housenumber": "1"
+   }
+  },
+  {
+   "id": "node/2006881412",
+   "lat": 43.851843,
+   "lon": 18.402599,
+   "kind": "amenity/fast_food",
+   "name": "Alibaba",
+   "tags": {
+    "name": "Alibaba",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10607658805",
+   "lat": 43.859551,
+   "lon": 18.411535,
+   "kind": "tourism/guest_house",
+   "name": "Alić Azra priv.stan",
+   "tags": {
+    "name": "Alić Azra priv.stan",
+    "tourism": "guest_house",
+    "addr:street": "Alipašina",
+    "addr:housenumber": "13"
+   }
+  },
+  {
+   "id": "node/13246197000",
+   "lat": 43.858642,
+   "lon": 18.424173,
+   "kind": "tourism/artwork",
+   "name": "Alija Isaković",
+   "tags": {
+    "name": "Alija Isaković",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/224364263",
+   "lat": 43.857952,
+   "lon": 18.412763,
+   "kind": "amenity/place_of_worship",
+   "name": "Alipašina džamija",
+   "tags": {
+    "name": "Alipašina džamija",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/2322149601",
+   "lat": 43.856251,
+   "lon": 18.422691,
+   "kind": "shop/bakery",
+   "name": "Alisa",
+   "tags": {
+    "name": "Alisa",
+    "shop": "bakery",
+    "opening_hours": "Mo-Su 06:00-23:00; PH off"
+   }
+  },
+  {
+   "id": "node/10604882105",
+   "lat": 43.848451,
+   "lon": 18.404508,
+   "kind": "office/company",
+   "name": "Aljaberi priv.kuća",
+   "tags": {
+    "name": "Aljaberi priv.kuća",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10604883005",
+   "lat": 43.848378,
+   "lon": 18.404239,
+   "kind": "office/company",
+   "name": "Aljaberi priv.kuća",
+   "tags": {
+    "name": "Aljaberi priv.kuća",
+    "office": "company",
+    "addr:street": "Trebevićka",
+    "addr:housenumber": "38"
+   }
+  },
+  {
+   "id": "node/4186895537",
+   "lat": 43.857676,
+   "lon": 18.427673,
+   "kind": "shop/clothes",
+   "name": "Allure",
+   "tags": {
+    "name": "Allure",
+    "shop": "clothes",
+    "addr:street": "Hadžiristića",
+    "addr:housenumber": "2",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/12909594801",
+   "lat": 43.856863,
+   "lon": 18.411753,
+   "kind": "shop/beauty",
+   "name": "Allure Beauty Salon",
+   "tags": {
+    "name": "Allure Beauty Salon",
+    "shop": "beauty",
+    "addr:street": "Vrazova",
+    "addr:housenumber": "16"
+   }
+  },
+  {
+   "id": "node/12088763026",
+   "lat": 43.858331,
+   "lon": 18.416447,
+   "kind": "shop/clothes",
+   "name": "Alma ras",
+   "tags": {
+    "name": "Alma ras",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4806585443",
+   "lat": 43.855968,
+   "lon": 18.405757,
+   "kind": "amenity/taxi",
+   "name": "Alta",
+   "tags": {
+    "name": "Alta",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/4447819530",
+   "lat": 43.856602,
+   "lon": 18.406477,
+   "kind": "amenity/bicycle_rental",
+   "name": "ALTA Shopping Centar",
+   "tags": {
+    "name": "ALTA Shopping Centar",
+    "amenity": "bicycle_rental",
+    "addr:street": "Franca Lehara",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "website": "https://www.nextbike.ba"
+   }
+  },
+  {
+   "id": "way/118942246",
+   "lat": 43.856405,
+   "lon": 18.405906,
+   "kind": "shop/mall",
+   "name": "Alta Shopping Center",
+   "tags": {
+    "name": "Alta Shopping Center",
+    "shop": "mall",
+    "addr:street": "France Lahara",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 10:00-20:00"
+   }
+  },
+  {
+   "id": "node/2322150643",
+   "lat": 43.856251,
+   "lon": 18.422607,
+   "kind": "amenity/fast_food",
+   "name": "Amar's Doner II",
+   "tags": {
+    "name": "Amar's Doner II",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 08:00-24:00"
+   }
+  },
+  {
+   "id": "node/4892842108",
+   "lat": 43.852768,
+   "lon": 18.402169,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Federativne Republike Brazil",
+   "tags": {
+    "name": "Ambasada Federativne Republike Brazil",
+    "office": "diplomatic",
+    "contact:phone": "+387 33 921802",
+    "contact:website": "http://sarajevo.itamaraty.gov.br"
+   }
+  },
+  {
+   "id": "node/2037487399",
+   "lat": 43.855921,
+   "lon": 18.41517,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Grčke",
+   "tags": {
+    "name": "Ambasada Grčke",
+    "office": "diplomatic",
+    "addr:street": "Obala Maka Dizdara",
+    "addr:housenumber": "1",
+    "opening_hours": "08:30-16:30",
+    "contact:phone": "+387 33 203516",
+    "contact:website": "https://www.mfa.gr/missionsabroad/bosnia-herzegovina.html"
+   }
+  },
+  {
+   "id": "node/4452895791",
+   "lat": 43.856027,
+   "lon": 18.419006,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Islamske Republike Iran",
+   "tags": {
+    "name": "Ambasada Islamske Republike Iran",
+    "office": "diplomatic",
+    "addr:street": "Obala Maka Dizdara",
+    "addr:housenumber": "6",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "contact:phone": "+387 33 650210",
+    "contact:website": "http://sarajevo.mfa.ir"
+   }
+  },
+  {
+   "id": "way/190196342",
+   "lat": 43.859753,
+   "lon": 18.41772,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kraljevine Danske",
+   "tags": {
+    "name": "Ambasada Kraljevine Danske",
+    "office": "diplomatic",
+    "addr:street": "Ulica Mehmeda Spahe",
+    "addr:housenumber": "26",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 60 323 0572",
+    "website": "https://bosnienhercegovina.um.dk/"
+   }
+  },
+  {
+   "id": "node/5062779209",
+   "lat": 43.852804,
+   "lon": 18.402744,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kraljevine Holandije",
+   "tags": {
+    "name": "Ambasada Kraljevine Holandije",
+    "office": "diplomatic",
+    "addr:street": "Grbavička",
+    "addr:housenumber": "4",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+38733562600",
+    "contact:phone": "+387 33 562600",
+    "website": "https://www.nederlandwereldwijd.nl/landen/bosnie-en-herzegovina/over-ons/ambassade-in-sarajevo",
+    "contact:website": "https://www.nederlandse-ambassade.com/Ambassade/8239/Nederland-in-Sarajevo"
+   }
+  },
+  {
+   "id": "node/4795773970",
+   "lat": 43.859058,
+   "lon": 18.426091,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kraljevine Norveške",
+   "tags": {
+    "name": "Ambasada Kraljevine Norveške",
+    "office": "diplomatic",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "20",
+    "opening_hours": "Mo-Fr 09:00-15:00 \"embassy\"; Mo-Fr 09:00-10:00 \"consulate section telephone hour\"; Mo-Fr 10:00-12:00 \"consulate section ",
+    "contact:phone": "+387 33 254 000",
+    "website": "https://www.norway.no/bosnia-herzegovina/",
+    "contact:website": "https://www.norway.no/en/bosnia-herzegovina"
+   }
+  },
+  {
+   "id": "node/1788617457",
+   "lat": 43.860074,
+   "lon": 18.402663,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Kraljevine Saudijske Arabije",
+   "tags": {
+    "name": "Ambasada Kraljevine Saudijske Arabije",
+    "office": "diplomatic",
+    "addr:street": "Kalemova",
+    "addr:housenumber": "40",
+    "opening_hours": "Mo-Fr 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/6217183958",
+   "lat": 43.851304,
+   "lon": 18.404149,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Mađarske u Sarajevu",
+   "tags": {
+    "name": "Ambasada Mađarske u Sarajevu",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Th 08:00-16:30;Fr 08:00-14:00",
+    "contact:phone": "+387 33 205302",
+    "contact:website": "https://sarajevo.mfa.gov.hu"
+   }
+  },
+  {
+   "id": "node/5370201573",
+   "lat": 43.866484,
+   "lon": 18.418206,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Republike Poljske u Sarajevu",
+   "tags": {
+    "name": "Ambasada Republike Poljske u Sarajevu",
+    "office": "diplomatic",
+    "addr:street": "Višnjik",
+    "addr:housenumber": "20",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo,Tu,Th,Fr 09:00-13:00 \"konsulat\"",
+    "contact:phone": "+387 33 290500",
+    "contact:website": "http://www.sarajewo.msz.gov.pl"
+   }
+  },
+  {
+   "id": "node/5443182558",
+   "lat": 43.855559,
+   "lon": 18.410362,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Republike Slovenije",
+   "tags": {
+    "name": "Ambasada Republike Slovenije",
+    "office": "diplomatic",
+    "addr:street": "Maglajska",
+    "addr:housenumber": "4",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "contact:phone": "+387 33 251790",
+    "contact:website": "http://www.sarajevo.veleposlanistvo.si"
+   }
+  },
+  {
+   "id": "node/5520017602",
+   "lat": 43.855982,
+   "lon": 18.418406,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Republike Srbije",
+   "tags": {
+    "name": "Ambasada Republike Srbije",
+    "office": "diplomatic",
+    "addr:street": "Obala Maka Dizdara",
+    "addr:housenumber": "3a",
+    "opening_hours": "Mo-Fr 09:00-17:00; Mo-Fr 09:00-13:00 \"конзуларно одељење (рад са странкама)\"",
+    "contact:phone": "+387 33 260090",
+    "contact:website": "http://sarajevo.mfa.gov.rs"
+   }
+  },
+  {
+   "id": "way/191813388",
+   "lat": 43.854295,
+   "lon": 18.398761,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Republike Turske u Sarajevu",
+   "tags": {
+    "name": "Ambasada Republike Turske u Sarajevu",
+    "office": "diplomatic",
+    "addr:street": "Vilsonovo šetalište",
+    "addr:housenumber": "bb",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 09:00-12:30,14:00-18:00",
+    "contact:phone": "+387 33 568-750",
+    "contact:website": "https://saraybosna-be.mfa.gov.tr"
+   }
+  },
+  {
+   "id": "node/5977909204",
+   "lat": 43.85155,
+   "lon": 18.410214,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Ruske Federacije u Bosni i Hercegovini",
+   "tags": {
+    "name": "Ambasada Ruske Federacije u Bosni i Hercegovini",
+    "office": "diplomatic",
+    "addr:street": "Urijan Dedina",
+    "addr:housenumber": "93/95",
+    "addr:postcode": "71000",
+    "opening_hours": "Mo-Th 08:30-17:30; Fr 08:30-16:15",
+    "contact:phone": "+387 33 668147",
+    "contact:website": "http://www.sarajevo.mid.ru"
+   }
+  },
+  {
+   "id": "way/167466553",
+   "lat": 43.857299,
+   "lon": 18.40021,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Sjedinjenih Američkih Država",
+   "tags": {
+    "name": "Ambasada Sjedinjenih Američkih Država",
+    "office": "diplomatic",
+    "addr:street": "Roberta C. Frasurea",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "contact:phone": "+387 33 704000",
+    "contact:website": "https://sarajevo.usembassy.gov"
+   }
+  },
+  {
+   "id": "node/3092172702",
+   "lat": 43.859065,
+   "lon": 18.426176,
+   "kind": "office/diplomatic",
+   "name": "Ambasada Švedske",
+   "tags": {
+    "name": "Ambasada Švedske",
+    "office": "diplomatic",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "20",
+    "contact:phone": "+387 33 276030",
+    "contact:website": "http://www.swedenabroad.com/sarajevo"
+   }
+  },
+  {
+   "id": "node/2322150644",
+   "lat": 43.856091,
+   "lon": 18.423915,
+   "kind": "shop/convenience",
+   "name": "Ambrela D.o.o",
+   "tags": {
+    "name": "Ambrela D.o.o",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 07:00-20:00"
+   }
+  },
+  {
+   "id": "node/2107059496",
+   "lat": 43.857267,
+   "lon": 18.407217,
+   "kind": "office/yes",
+   "name": "American Councils for Education",
+   "tags": {
+    "name": "American Councils for Education",
+    "office": "yes",
+    "addr:street": "Krajla Tvrtka",
+    "addr:housenumber": "13",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/2276911268",
+   "lat": 43.856972,
+   "lon": 18.417298,
+   "kind": "amenity/library",
+   "name": "Američki kučak",
+   "tags": {
+    "name": "Američki kučak",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/13174995144",
+   "lat": 43.858809,
+   "lon": 18.41738,
+   "kind": "shop/supermarket",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/13256579743",
+   "lat": 43.859786,
+   "lon": 18.424107,
+   "kind": "shop/supermarket",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2134785995",
+   "lat": 43.854095,
+   "lon": 18.406287,
+   "kind": "shop/convenience",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2134792475",
+   "lat": 43.852359,
+   "lon": 18.404433,
+   "kind": "shop/convenience",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4302253092",
+   "lat": 43.858693,
+   "lon": 18.420488,
+   "kind": "shop/supermarket",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "supermarket",
+    "addr:street": "Maršala Tita",
+    "opening_hours": "Mo-Sa 07:30-22:00; Su,PH off"
+   }
+  },
+  {
+   "id": "way/191219172",
+   "lat": 43.851776,
+   "lon": 18.425102,
+   "kind": "shop/supermarket",
+   "name": "Amko",
+   "tags": {
+    "name": "Amko",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 07:00-21:00"
+   }
+  },
+  {
+   "id": "node/4549896234",
+   "lat": 43.854523,
+   "lon": 18.417542,
+   "kind": "shop/supermarket",
+   "name": "Amko Komerc d.o.o",
+   "tags": {
+    "name": "Amko Komerc d.o.o",
+    "shop": "supermarket",
+    "addr:street": "Soukbunar",
+    "website": "https://amko.ba/"
+   }
+  },
+  {
+   "id": "node/12535891342",
+   "lat": 43.864393,
+   "lon": 18.405908,
+   "kind": "shop/supermarket",
+   "name": "Amko Komerc Koševsko Brdo",
+   "tags": {
+    "name": "Amko Komerc Koševsko Brdo",
+    "shop": "supermarket",
+    "addr:street": "Antuna Hangija",
+    "addr:housenumber": "47",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "phone": "033209412"
+   }
+  },
+  {
+   "id": "node/6168503121",
+   "lat": 43.852299,
+   "lon": 18.411039,
+   "kind": "tourism/hotel",
+   "name": "Aparthotel Centar Sarajevo",
+   "tags": {
+    "name": "Aparthotel Centar Sarajevo",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/4261977794",
+   "lat": 43.848569,
+   "lon": 18.40896,
+   "kind": "tourism/guest_house",
+   "name": "Apartment Berković",
+   "tags": {
+    "name": "Apartment Berković",
+    "tourism": "guest_house",
+    "addr:street": "Porodice Font",
+    "addr:housenumber": "2b",
+    "addr:postcode": "71000"
+   }
+  },
+  {
+   "id": "node/5873406127",
+   "lat": 43.85807,
+   "lon": 18.423657,
+   "kind": "tourism/apartment",
+   "name": "Apartment BONBON1",
+   "tags": {
+    "name": "Apartment BONBON1",
+    "tourism": "apartment",
+    "addr:street": "Muhameda Kantardžića",
+    "addr:housenumber": "1",
+    "addr:city": "Sarajevo",
+    "phone": "+387 61 108 378",
+    "website": "https://www.sarajevorent.com/property/apartment-bonbon1/"
+   }
+  },
+  {
+   "id": "node/5873382833",
+   "lat": 43.85731,
+   "lon": 18.406927,
+   "kind": "tourism/apartment",
+   "name": "Apartment CENTER",
+   "tags": {
+    "name": "Apartment CENTER",
+    "tourism": "apartment",
+    "phone": "+387 61 108 378",
+    "website": "https://www.sarajevorent.com/property/apartment-center"
+   }
+  },
+  {
+   "id": "node/5873400505",
+   "lat": 43.857987,
+   "lon": 18.407272,
+   "kind": "tourism/apartment",
+   "name": "Apartment CITY",
+   "tags": {
+    "name": "Apartment CITY",
+    "tourism": "apartment",
+    "phone": "+387 61 108 378",
+    "website": "https://www.sarajevorent.com/property/apartment-city"
+   }
+  },
+  {
+   "id": "node/4383613535",
+   "lat": 43.858047,
+   "lon": 18.421638,
+   "kind": "tourism/guest_house",
+   "name": "Apartment Kirlic",
+   "tags": {
+    "name": "Apartment Kirlic",
+    "tourism": "guest_house",
+    "addr:street": "Branilaca Sarajeva",
+    "addr:housenumber": "35"
+   }
+  },
+  {
+   "id": "node/9942566155",
+   "lat": 43.856155,
+   "lon": 18.426569,
+   "kind": "tourism/apartment",
+   "name": "Apartment Lulu",
+   "tags": {
+    "name": "Apartment Lulu",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/12088763280",
+   "lat": 43.85823,
+   "lon": 18.416874,
+   "kind": "shop/health_food",
+   "name": "ApiMED",
+   "tags": {
+    "name": "ApiMED",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "node/2156306461",
+   "lat": 43.860773,
+   "lon": 18.424559,
+   "kind": "office/diplomatic",
+   "name": "Apostolska nuncijatura",
+   "tags": {
+    "name": "Apostolska nuncijatura",
+    "office": "diplomatic",
+    "addr:street": "Pehlivanuša",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/2007221897",
+   "lat": 43.854736,
+   "lon": 18.41732,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka",
+   "tags": {
+    "name": "Apoteka",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/6489994485",
+   "lat": 43.851799,
+   "lon": 18.403063,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka \"Medikaliz\"",
+   "tags": {
+    "name": "Apoteka \"Medikaliz\"",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Zagrebačka",
+    "addr:housenumber": "15",
+    "addr:postcode": "71000",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-15:00",
+    "phone": "+38733215777"
+   }
+  },
+  {
+   "id": "node/2322219856",
+   "lat": 43.862875,
+   "lon": 18.413092,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Altea",
+   "tags": {
+    "name": "Apoteka Altea",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Koševo",
+    "addr:housenumber": "32"
+   }
+  },
+  {
+   "id": "node/5750996572",
+   "lat": 43.858759,
+   "lon": 18.418644,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Centar",
+   "tags": {
+    "name": "Apoteka Centar",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Maršala Tita",
+    "addr:housenumber": "40",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 07:30-21:00",
+    "phone": "+38733714270",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "node/2959334140",
+   "lat": 43.861736,
+   "lon": 18.420135,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Denida",
+   "tags": {
+    "name": "Apoteka Denida",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Kevrin potok",
+    "addr:housenumber": "3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "08:00-16:00"
+   }
+  },
+  {
+   "id": "node/5751131327",
+   "lat": 43.866249,
+   "lon": 18.413372,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Koševo",
+   "tags": {
+    "name": "Apoteka Koševo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Bolnička",
+    "addr:housenumber": "9",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 07:30-20:00, Sa 07:30-15:00",
+    "phone": "+38733264120",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "node/5745473432",
+   "lat": 43.857968,
+   "lon": 18.408403,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Marijin Dvor",
+   "tags": {
+    "name": "Apoteka Marijin Dvor",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/5751015224",
+   "lat": 43.862054,
+   "lon": 18.416968,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Mejtaš",
+   "tags": {
+    "name": "Apoteka Mejtaš",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Čekaluša",
+    "addr:housenumber": "29",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 07:30-20:00, Sa 07:30-15:00",
+    "phone": "+38733262410",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "node/5751002680",
+   "lat": 43.857577,
+   "lon": 18.420668,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Pozorište",
+   "tags": {
+    "name": "Apoteka Pozorište",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Branilaca Sarajeva",
+    "addr:housenumber": "21",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 07:30-21:00, Sa 09:00-15:00",
+    "phone": "+38733259620",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "node/2007320471",
+   "lat": 43.857,
+   "lon": 18.414107,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Skenderija",
+   "tags": {
+    "name": "Apoteka Skenderija",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Reisa Džemaludina Čauševića",
+    "addr:housenumber": "4",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 07:30-20:00, Sa 07:30-15:00",
+    "phone": "+38733714290",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "node/4302808789",
+   "lat": 43.859139,
+   "lon": 18.425724,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Stari Grad",
+   "tags": {
+    "name": "Apoteka Stari Grad",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Fra Grge Martića",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Su-Fr 07:30-20:00; Sa 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/5745431735",
+   "lat": 43.858714,
+   "lon": 18.419061,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Vita",
+   "tags": {
+    "name": "Apoteka Vita",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-22:00;Sa 09:00-19:00;Su off",
+    "contact:phone": "+387 33 222522",
+    "contact:website": "http://apotekavita.com"
+   }
+  },
+  {
+   "id": "node/5751024397",
+   "lat": 43.856878,
+   "lon": 18.411396,
+   "kind": "amenity/pharmacy",
+   "name": "Apoteka Vrazova",
+   "tags": {
+    "name": "Apoteka Vrazova",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Vrazova",
+    "addr:housenumber": "11",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 07:30-20:00",
+    "phone": "+38733266535",
+    "website": "https://www.apoteke-sarajevo.ba/"
+   }
+  },
+  {
+   "id": "way/10487401",
+   "lat": 43.857529,
+   "lon": 18.419973,
+   "kind": "leisure/park",
+   "name": "Arheološki park “Kalin hadži Alijine džamije”",
+   "tags": {
+    "name": "Arheološki park “Kalin hadži Alijine džamije”",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/10600879010",
+   "lat": 43.858012,
+   "lon": 18.415815,
+   "kind": "office/company",
+   "name": "Arhitektonsko dizajnerski studio",
+   "tags": {
+    "name": "Arhitektonsko dizajnerski studio",
+    "office": "company",
+    "addr:street": "Branislava Đurđeva"
+   }
+  },
+  {
+   "id": "way/680765571",
+   "lat": 43.858205,
+   "lon": 18.413725,
+   "kind": "amenity/archive",
+   "name": "Arhiv Bosne i Hercegovine",
+   "tags": {
+    "name": "Arhiv Bosne i Hercegovine",
+    "amenity": "archive",
+    "addr:street": "Reisa Džemaludina Čauševića",
+    "addr:housenumber": "6",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "contact:phone": "+387 33 206 492",
+    "website": "https://arhivbih.gov.ba/"
+   }
+  },
+  {
+   "id": "node/7909276377",
+   "lat": 43.858336,
+   "lon": 18.416533,
+   "kind": "shop/mall",
+   "name": "ARIA",
+   "tags": {
+    "name": "ARIA",
+    "shop": "mall",
+    "addr:street": "Trg djece Sarajeva",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 08:00-23:00; Su 08:00-22:00",
+    "website": "https://www.ariamall.ba/"
+   }
+  },
+  {
+   "id": "node/11582270370",
+   "lat": 43.856121,
+   "lon": 18.42052,
+   "kind": "amenity/restaurant",
+   "name": "Arigato Sushi",
+   "tags": {
+    "name": "Arigato Sushi",
+    "amenity": "restaurant",
+    "addr:street": "Čobanija",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 10:00-23:00; Sa 12:00-23:00",
+    "phone": "+38762991525"
+   }
+  },
+  {
+   "id": "way/23480355",
+   "lat": 43.854204,
+   "lon": 18.400673,
+   "kind": "tourism/artwork",
+   "name": "Ars Aevi",
+   "tags": {
+    "name": "Ars Aevi",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5301870035",
+   "lat": 43.855633,
+   "lon": 18.418359,
+   "kind": "shop/art",
+   "name": "Ars Galerija Paleta",
+   "tags": {
+    "name": "Ars Galerija Paleta",
+    "shop": "art",
+    "addr:street": "Hamdije Kreševljakovića",
+    "addr:housenumber": "13",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/1610659417",
+   "lat": 43.856691,
+   "lon": 18.414938,
+   "kind": "amenity/cinema",
+   "name": "Art cinema Kriterion",
+   "tags": {
+    "name": "Art cinema Kriterion",
+    "amenity": "cinema",
+    "addr:street": "Obala Kulina bana",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Th 12:00-24:00; Fr-Sa 13:00-24:00; Su 17:00-23:00",
+    "phone": "+387 33 203 113",
+    "website": "https://www.kriterion.ba/"
+   }
+  },
+  {
+   "id": "node/11044363199",
+   "lat": 43.855535,
+   "lon": 18.408918,
+   "kind": "shop/jewelry",
+   "name": "Artefakt",
+   "tags": {
+    "name": "Artefakt",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/12088763279",
+   "lat": 43.858154,
+   "lon": 18.41669,
+   "kind": "shop/jewelry",
+   "name": "Artefakt nakit",
+   "tags": {
+    "name": "Artefakt nakit",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3730415907",
+   "lat": 43.859656,
+   "lon": 18.414426,
+   "kind": "amenity/bank",
+   "name": "Asa Banka",
+   "tags": {
+    "name": "Asa Banka",
+    "amenity": "bank",
+    "addr:street": "Danijela Ozme",
+    "addr:housenumber": "18",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-13:00",
+    "website": "https://www.sberbank.ba"
+   }
+  },
+  {
+   "id": "node/254264377",
+   "lat": 43.858906,
+   "lon": 18.425443,
+   "kind": "amenity/bank",
+   "name": "ASA Banka",
+   "tags": {
+    "name": "ASA Banka",
+    "amenity": "bank",
+    "addr:street": "Strossmayerova",
+    "addr:housenumber": "3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-13:00",
+    "phone": "+387 33 250000",
+    "website": "https://www.sberbank.ba"
+   }
+  },
+  {
+   "id": "way/190122879",
+   "lat": 43.856314,
+   "lon": 18.42508,
+   "kind": "amenity/place_of_worship",
+   "name": "Aškenaška sinagoga",
+   "tags": {
+    "name": "Aškenaška sinagoga",
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "addr:street": "Hamdije Kreševljakovića",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 10:00-14:00"
+   }
+  },
+  {
+   "id": "node/1404335910",
+   "lat": 43.866766,
+   "lon": 18.409443,
+   "kind": "shop/bakery",
+   "name": "ASPEK Ciglane",
+   "tags": {
+    "name": "ASPEK Ciglane",
+    "shop": "bakery",
+    "addr:street": "Alipašina",
+    "addr:housenumber": "bb",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/9664492039",
+   "lat": 43.85827,
+   "lon": 18.426703,
+   "kind": "amenity/cafe",
+   "name": "Asta Cafe&Restaurant",
+   "tags": {
+    "name": "Asta Cafe&Restaurant",
+    "amenity": "cafe",
+    "addr:street": "Zelenih beretki",
+    "addr:housenumber": "9",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 07:00-23:00",
+    "phone": "+387 (0)33 252 100"
+   }
+  },
+  {
+   "id": "node/12032699226",
+   "lat": 43.856414,
+   "lon": 18.406354,
+   "kind": "shop/electronics",
+   "name": "AT Store",
+   "tags": {
+    "name": "AT Store",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/12032699227",
+   "lat": 43.855576,
+   "lon": 18.407338,
+   "kind": "shop/electronics",
+   "name": "AT Store",
+   "tags": {
+    "name": "AT Store",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "way/522988077",
+   "lat": 43.858109,
+   "lon": 18.414064,
+   "kind": "leisure/garden",
+   "name": "Atrij Predsjedništva",
+   "tags": {
+    "name": "Atrij Predsjedništva",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/5825439453",
+   "lat": 43.858581,
+   "lon": 18.419225,
+   "kind": "amenity/cafe",
+   "name": "August Cafe",
+   "tags": {
+    "name": "August Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6219117830",
+   "lat": 43.860324,
+   "lon": 18.415461,
+   "kind": "office/diplomatic",
+   "name": "Austrijska ambasada",
+   "tags": {
+    "name": "Austrijska ambasada",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 08:00-12:00; Mo-Th 14:00-15:00 \"Passausgabe\"; PH off",
+    "contact:phone": "+387 33 279400",
+    "contact:website": "https://www.bmeia.gv.at/oeb-sarajewo"
+   }
+  },
+  {
+   "id": "node/4981633221",
+   "lat": 43.858793,
+   "lon": 18.398937,
+   "kind": "amenity/taxi",
+   "name": "Autobuska stanica",
+   "tags": {
+    "name": "Autobuska stanica",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/4709499428",
+   "lat": 43.857917,
+   "lon": 18.418083,
+   "kind": "shop/car_parts",
+   "name": "Avanti",
+   "tags": {
+    "name": "Avanti",
+    "shop": "car_parts",
+    "addr:street": "Branilaca Sarajeva",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "08:00-20:00"
+   }
+  },
+  {
+   "id": "node/1409587219",
+   "lat": 43.860984,
+   "lon": 18.401636,
+   "kind": "amenity/parking",
+   "name": "Avaz",
+   "tags": {
+    "name": "Avaz",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/14311827485",
+   "lat": 43.861175,
+   "lon": 18.401918,
+   "kind": "amenity/charging_station",
+   "name": "Avaz Twist Tower",
+   "tags": {
+    "name": "Avaz Twist Tower",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/5328208692",
+   "lat": 43.861347,
+   "lon": 18.402088,
+   "kind": "amenity/bicycle_rental",
+   "name": "Avaz Twist Tower",
+   "tags": {
+    "name": "Avaz Twist Tower",
+    "amenity": "bicycle_rental",
+    "website": "https://www.nextbike.ba"
+   }
+  },
+  {
+   "id": "way/175903147",
+   "lat": 43.86088,
+   "lon": 18.402277,
+   "kind": "amenity/parking",
+   "name": "Avaz Twist Tower - Parking",
+   "tags": {
+    "name": "Avaz Twist Tower - Parking",
+    "amenity": "parking",
+    "addr:street": "Tešanjska",
+    "addr:housenumber": "24a",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/2496733534",
+   "lat": 43.863579,
+   "lon": 18.415814,
+   "kind": "amenity/restaurant",
+   "name": "Avlija",
+   "tags": {
+    "name": "Avlija",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2107070157",
+   "lat": 43.857806,
+   "lon": 18.41672,
+   "kind": "shop/clothes",
+   "name": "Azel France",
+   "tags": {
+    "name": "Azel France",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:00-21:00;Su,PH off"
+   }
+  },
+  {
+   "id": "node/2107070705",
+   "lat": 43.858991,
+   "lon": 18.420542,
+   "kind": "shop/clothes",
+   "name": "Azel France",
+   "tags": {
+    "name": "Azel France",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:00-21:00;Su off"
+   }
+  },
+  {
+   "id": "node/5526076802",
+   "lat": 43.858075,
+   "lon": 18.404759,
+   "kind": "shop/clothes",
+   "name": "Azel France",
+   "tags": {
+    "name": "Azel France",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:00-21:00;Su off",
+    "contact:website": "https://www.azel.ba"
+   }
+  },
+  {
+   "id": "node/12088763317",
+   "lat": 43.858233,
+   "lon": 18.416274,
+   "kind": "amenity/pharmacy",
+   "name": "B Pharm Pharmacia",
+   "tags": {
+    "name": "B Pharm Pharmacia",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/938872354",
+   "lat": 43.85789,
+   "lon": 18.404242,
+   "kind": "amenity/bar",
+   "name": "Babaloo",
+   "tags": {
+    "name": "Babaloo",
+    "amenity": "bar",
+    "addr:street": "Kranjčevićeva",
+    "addr:postcode": "71000",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/12396169442",
+   "lat": 43.859866,
+   "lon": 18.425052,
+   "kind": "amenity/hookah_lounge",
+   "name": "Babos",
+   "tags": {
+    "name": "Babos",
+    "amenity": "hookah_lounge"
+   }
+  },
+  {
+   "id": "node/12088763277",
+   "lat": 43.858299,
+   "lon": 18.416668,
+   "kind": "shop/baby_goods",
+   "name": "Baby centar",
+   "tags": {
+    "name": "Baby centar",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/10702980699",
+   "lat": 43.85498,
+   "lon": 18.399856,
+   "kind": "shop/baby_goods",
+   "name": "Baby Centar",
+   "tags": {
+    "name": "Baby Centar",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/12088763281",
+   "lat": 43.858236,
+   "lon": 18.416847,
+   "kind": "shop/health_food",
+   "name": "Badem Boutique",
+   "tags": {
+    "name": "Badem Boutique",
+    "shop": "health_food"
+   }
+  },
+  {
+   "id": "way/193024569",
+   "lat": 43.858283,
+   "lon": 18.405154,
+   "kind": "amenity/fast_food",
+   "name": "Bagrem",
+   "tags": {
+    "name": "Bagrem",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 08:00-20:00"
+   }
+  },
+  {
+   "id": "node/10601218905",
+   "lat": 43.861204,
+   "lon": 18.404345,
+   "kind": "tourism/guest_house",
+   "name": "Bakalović Ernest priv.kuća",
+   "tags": {
+    "name": "Bakalović Ernest priv.kuća",
+    "tourism": "guest_house",
+    "addr:street": "Antuna Hangija",
+    "addr:housenumber": "107"
+   }
+  },
+  {
+   "id": "way/190239536",
+   "lat": 43.856932,
+   "lon": 18.427315,
+   "kind": "amenity/place_of_worship",
+   "name": "Bakr-babina džamija",
+   "tags": {
+    "name": "Bakr-babina džamija",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4428207523",
+   "lat": 43.858555,
+   "lon": 18.418337,
+   "kind": "amenity/bar",
+   "name": "Balkan Ekspres",
+   "tags": {
+    "name": "Balkan Ekspres",
+    "amenity": "bar",
+    "addr:street": "Maršala Tita",
+    "addr:housenumber": "38d",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 09:00-23:30"
+   }
+  },
+  {
+   "id": "node/11044363187",
+   "lat": 43.855466,
+   "lon": 18.407772,
+   "kind": "shop/clothes",
+   "name": "Barbosa",
+   "tags": {
+    "name": "Barbosa",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/3762360454",
+   "lat": 43.85754,
+   "lon": 18.420968,
+   "kind": "amenity/cafe",
+   "name": "Barometar",
+   "tags": {
+    "name": "Barometar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11049082699",
+   "lat": 43.855508,
+   "lon": 18.408444,
+   "kind": "amenity/fast_food",
+   "name": "BASH",
+   "tags": {
+    "name": "BASH",
+    "amenity": "fast_food",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 33 745 932",
+    "website": "https://www.bash.ba/"
+   }
+  },
+  {
+   "id": "node/12033142433",
+   "lat": 43.857648,
+   "lon": 18.420285,
+   "kind": "amenity/fast_food",
+   "name": "BASH",
+   "tags": {
+    "name": "BASH",
+    "amenity": "fast_food",
+    "addr:street": "Kulovića",
+    "addr:housenumber": "5",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 33 745 935",
+    "website": "https://www.bash.ba/"
+   }
+  },
+  {
+   "id": "node/2007962221",
+   "lat": 43.859,
+   "lon": 18.425222,
+   "kind": "amenity/bank",
+   "name": "BBI",
+   "tags": {
+    "name": "BBI",
+    "amenity": "bank",
+    "addr:street": "Trg Fra Grge Martića",
+    "addr:housenumber": "4",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+387 33 253920",
+    "website": "https://bbi.ba/"
+   }
+  },
+  {
+   "id": "node/3808591899",
+   "lat": 43.858432,
+   "lon": 18.416469,
+   "kind": "amenity/bank",
+   "name": "BBI",
+   "tags": {
+    "name": "BBI",
+    "amenity": "bank",
+    "addr:street": "Trg djece Sarajeva",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 10:00-18:00; Su 12:00-18:00",
+    "phone": "+387 33 275 177",
+    "website": "https://bbi.ba/"
+   }
+  },
+  {
+   "id": "node/4447819531",
+   "lat": 43.857939,
+   "lon": 18.416366,
+   "kind": "amenity/bicycle_rental",
+   "name": "BBI centar",
+   "tags": {
+    "name": "BBI centar",
+    "amenity": "bicycle_rental",
+    "addr:street": "Trg djece Sarajeva",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "website": "https://www.nextbike.ba"
+   }
+  },
+  {
+   "id": "node/12395648665",
+   "lat": 43.856071,
+   "lon": 18.42054,
+   "kind": "amenity/fast_food",
+   "name": "Beba Burgers",
+   "tags": {
+    "name": "Beba Burgers",
+    "amenity": "fast_food",
+    "addr:street": "Čobanija",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/12396152820",
+   "lat": 43.85924,
+   "lon": 18.4265,
+   "kind": "shop/clothes",
+   "name": "Bebakids",
+   "tags": {
+    "name": "Bebakids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10600844105",
+   "lat": 43.855913,
+   "lon": 18.410804,
+   "kind": "office/company",
+   "name": "Bejtović Una \\ Bejtović Communications",
+   "tags": {
+    "name": "Bejtović Una \\ Bejtović Communications",
+    "office": "company",
+    "addr:street": "Hiseta",
+    "addr:housenumber": "15"
+   }
+  },
+  {
+   "id": "node/12088763296",
+   "lat": 43.858177,
+   "lon": 18.416554,
+   "kind": "shop/jewelry",
+   "name": "Bektić nakit design",
+   "tags": {
+    "name": "Bektić nakit design",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/8184201008",
+   "lat": 43.85553,
+   "lon": 18.407534,
+   "kind": "shop/clothes",
+   "name": "Bershka",
+   "tags": {
+    "name": "Bershka",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12088763318",
+   "lat": 43.858232,
+   "lon": 18.416293,
+   "kind": "shop/books",
+   "name": "Best Solution Company",
+   "tags": {
+    "name": "Best Solution Company",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/12088763276",
+   "lat": 43.858165,
+   "lon": 18.416352,
+   "kind": "shop/houseware",
+   "name": "Beurer",
+   "tags": {
+    "name": "Beurer",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "node/2958319652",
+   "lat": 43.858708,
+   "lon": 18.424585,
+   "kind": "shop/sports",
+   "name": "BH FAN SHOP - Zvanični fan shop Nogometnog/Fudbalskog saveza BiH.",
+   "tags": {
+    "name": "BH FAN SHOP - Zvanični fan shop Nogometnog/Fudbalskog saveza BiH.",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/8184200998",
+   "lat": 43.855391,
+   "lon": 18.408795,
+   "kind": "amenity/post_office",
+   "name": "BH Pošta",
+   "tags": {
+    "name": "BH Pošta",
+    "amenity": "post_office",
+    "opening_hours": "PH,Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "id": "node/5738832110",
+   "lat": 43.855609,
+   "lon": 18.408885,
+   "kind": "shop/telecommunication",
+   "name": "BH Telecom Centar SCC",
+   "tags": {
+    "name": "BH Telecom Centar SCC",
+    "shop": "telecommunication",
+    "addr:street": "Hiseta",
+    "addr:housenumber": "bb",
+    "opening_hours": "Mo-Fr 07:45-18:00;Sa 08:00-13:30;Su off",
+    "contact:phone": "+387 33 520022"
+   }
+  },
+  {
+   "id": "way/23710722",
+   "lat": 43.854556,
+   "lon": 18.401944,
+   "kind": "tourism/museum",
+   "name": "Biblioteka i uprava",
+   "tags": {
+    "name": "Biblioteka i uprava",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/13251493945",
+   "lat": 43.857073,
+   "lon": 18.417277,
+   "kind": "amenity/library",
+   "name": "Biblioteka Sarajeva",
+   "tags": {
+    "name": "Biblioteka Sarajeva",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/2322176767",
+   "lat": 43.85721,
+   "lon": 18.41457,
+   "kind": "amenity/library",
+   "name": "Biblioteka Sarajeva",
+   "tags": {
+    "name": "Biblioteka Sarajeva",
+    "amenity": "library",
+    "addr:street": "Mis Irbina"
+   }
+  },
+  {
+   "id": "node/13246229510",
+   "lat": 43.856275,
+   "lon": 18.418952,
+   "kind": "tourism/artwork",
+   "name": "Biciklista na žici",
+   "tags": {
+    "name": "Biciklista na žici",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5321609669",
+   "lat": 43.855197,
+   "lon": 18.416506,
+   "kind": "office/association",
+   "name": "BIHAMK",
+   "tags": {
+    "name": "BIHAMK",
+    "office": "association",
+    "addr:street": "Skenderija",
+    "addr:housenumber": "5",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-17:00; Sa 08:00-14:00",
+    "phone": "+387 33 208 440",
+    "website": "https://bihamk.ba"
+   }
+  },
+  {
+   "id": "node/4302808589",
+   "lat": 43.859771,
+   "lon": 18.425131,
+   "kind": "amenity/pharmacy",
+   "name": "Biljna apoteka Megamedica",
+   "tags": {
+    "name": "Biljna apoteka Megamedica",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-16:00",
+    "contact:website": "http://www.megamedica.ba"
+   }
+  },
+  {
+   "id": "node/12088763299",
+   "lat": 43.858133,
+   "lon": 18.416451,
+   "kind": "shop/baby_goods",
+   "name": "Bimaco",
+   "tags": {
+    "name": "Bimaco",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "id": "node/1067773879",
+   "lat": 43.865423,
+   "lon": 18.409885,
+   "kind": "shop/supermarket",
+   "name": "Bingo",
+   "tags": {
+    "name": "Bingo",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2322222403",
+   "lat": 43.862206,
+   "lon": 18.416915,
+   "kind": "shop/convenience",
+   "name": "Bingo",
+   "tags": {
+    "name": "Bingo",
+    "shop": "convenience",
+    "opening_hours": "Mo-Sa 07:00-21:30"
+   }
+  },
+  {
+   "id": "node/3712018143",
+   "lat": 43.859846,
+   "lon": 18.423613,
+   "kind": "shop/supermarket",
+   "name": "Bingo",
+   "tags": {
+    "name": "Bingo",
+    "shop": "supermarket",
+    "addr:street": "Dženetića čikma",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "website": "https://www.bingotuzla.ba/"
+   }
+  },
+  {
+   "id": "node/4046137954",
+   "lat": 43.856379,
+   "lon": 18.405815,
+   "kind": "shop/supermarket",
+   "name": "Bingo",
+   "tags": {
+    "name": "Bingo",
+    "shop": "supermarket",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 09:00-20:00"
+   }
+  },
+  {
+   "id": "node/5313604911",
+   "lat": 43.858475,
+   "lon": 18.403783,
+   "kind": "shop/supermarket",
+   "name": "Bingo",
+   "tags": {
+    "name": "Bingo",
+    "shop": "supermarket",
+    "addr:street": "Kranjčevićeva",
+    "addr:housenumber": "23"
+   }
+  },
+  {
+   "id": "node/6168645481",
+   "lat": 43.857701,
+   "lon": 18.42002,
+   "kind": "shop/health_food",
+   "name": "BiOrganic",
+   "tags": {
+    "name": "BiOrganic",
+    "shop": "health_food",
+    "opening_hours": "Mo-Sa 08:00-20:00;Su off"
+   }
+  },
+  {
+   "id": "node/10603882413",
+   "lat": 43.858248,
+   "lon": 18.416816,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/4935314122",
+   "lat": 43.856323,
+   "lon": 18.405836,
+   "kind": "shop/shoes",
+   "name": "Birkenstock",
+   "tags": {
+    "name": "Birkenstock",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/11592800326",
+   "lat": 43.858241,
+   "lon": 18.402997,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM - Shitcoins.club",
+   "tags": {
+    "name": "Bitcoin ATM - Shitcoins.club",
+    "amenity": "atm",
+    "addr:street": "Kranjčevićeva",
+    "addr:housenumber": "33",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "24/7",
+    "phone": "+385 99 603 3886",
+    "website": "https://shitcoins.club/bitcoin-bankomati/bitcoin-atm-sarajevo"
+   }
+  },
+  {
+   "id": "node/1183616942",
+   "lat": 43.853947,
+   "lon": 18.419813,
+   "kind": "shop/sports",
+   "name": "BiŽ Sport",
+   "tags": {
+    "name": "BiŽ Sport",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/6168958440",
+   "lat": 43.865661,
+   "lon": 18.420353,
+   "kind": "amenity/taxi",
+   "name": "Bjelave džamija",
+   "tags": {
+    "name": "Bjelave džamija",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/11104735063",
+   "lat": 43.85751,
+   "lon": 18.41579,
+   "kind": "amenity/restaurant",
+   "name": "Blanco",
+   "tags": {
+    "name": "Blanco",
+    "amenity": "restaurant",
+    "phone": "+38733867900"
+   }
+  },
+  {
+   "id": "node/2322209702",
+   "lat": 43.859045,
+   "lon": 18.420452,
+   "kind": "amenity/bar",
+   "name": "Blind Tiger",
+   "tags": {
+    "name": "Blind Tiger",
+    "amenity": "bar",
+    "addr:street": "Dalmatinska ulica",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "opening_hours": "Mo-Fr 10:00-13:00, 14:00-00:30; Su 10:00-00:00; Sa 10:00-00:30",
+    "phone": "+387 33 849-522"
+   }
+  },
+  {
+   "id": "node/10702980690",
+   "lat": 43.855128,
+   "lon": 18.399296,
+   "kind": "shop/clothes",
+   "name": "Blukids",
+   "tags": {
+    "name": "Blukids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12088763027",
+   "lat": 43.858335,
+   "lon": 18.416367,
+   "kind": "shop/clothes",
+   "name": "Blukids",
+   "tags": {
+    "name": "Blukids",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2418688760",
+   "lat": 43.855034,
+   "lon": 18.413871,
+   "kind": "shop/nutrition_supplements",
+   "name": "Body and Health Shop d.o.o. Sarajevo",
+   "tags": {
+    "name": "Body and Health Shop d.o.o. Sarajevo",
+    "shop": "nutrition_supplements",
+    "addr:street": "Terezije",
+    "addr:housenumber": "bb",
+    "addr:postcode": "71000",
+    "website": "https://www.proteini.ba/"
+   }
+  },
+  {
+   "id": "node/6684760907",
+   "lat": 43.861232,
+   "lon": 18.402142,
+   "kind": "amenity/clinic",
+   "name": "Bona Dea IVF Klinika",
+   "tags": {
+    "name": "Bona Dea IVF Klinika",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Tešanjska",
+    "addr:housenumber": "24a",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+387 873 600"
+   }
+  },
+  {
+   "id": "node/8422048961",
+   "lat": 43.856477,
+   "lon": 18.408926,
+   "kind": "shop/bakery",
+   "name": "Bonjour Artisan Bakery",
+   "tags": {
+    "name": "Bonjour Artisan Bakery",
+    "shop": "bakery",
+    "addr:street": "Dolina",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/12909198902",
+   "lat": 43.854888,
+   "lon": 18.399689,
+   "kind": "shop/books",
+   "name": "books.ba",
+   "tags": {
+    "name": "books.ba",
+    "shop": "books",
+    "addr:street": "Zmaja od Bosne",
+    "addr:housenumber": "7",
+    "website": "https://www.books.ba"
+   }
+  },
+  {
+   "id": "node/12088763275",
+   "lat": 43.858333,
+   "lon": 18.416498,
+   "kind": "shop/clothes",
+   "name": "Borboleta Joaillerie",
+   "tags": {
+    "name": "Borboleta Joaillerie",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5990658885",
+   "lat": 43.856128,
+   "lon": 18.407695,
+   "kind": "shop/shoes",
+   "name": "Borovo",
+   "tags": {
+    "name": "Borovo",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/191991991",
+   "lat": 43.857108,
+   "lon": 18.422041,
+   "kind": "amenity/theatre",
+   "name": "Bosanski kulturni centar",
+   "tags": {
+    "name": "Bosanski kulturni centar",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/8984033826",
+   "lat": 43.857969,
+   "lon": 18.411818,
+   "kind": "office/forestry",
+   "name": "Bosanskohercegovačke Šume",
+   "tags": {
+    "name": "Bosanskohercegovačke Šume",
+    "office": "forestry"
+   }
+  },
+  {
+   "id": "node/13853995847",
+   "lat": 43.854742,
+   "lon": 18.406825,
+   "kind": "amenity/charging_station",
+   "name": "Bosman Parking",
+   "tags": {
+    "name": "Bosman Parking",
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "id": "node/4806292186",
+   "lat": 43.858767,
+   "lon": 18.41593,
+   "kind": "amenity/bank",
+   "name": "Bosna Bank International",
+   "tags": {
+    "name": "Bosna Bank International",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/191191496",
+   "lat": 43.85496,
+   "lon": 18.409015,
+   "kind": "amenity/car_wash",
+   "name": "Bosnasport",
+   "tags": {
+    "name": "Bosnasport",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/6740371089",
+   "lat": 43.854915,
+   "lon": 18.419003,
+   "kind": "amenity/language_school",
+   "name": "Bosnian2Go",
+   "tags": {
+    "name": "Bosnian2Go",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/4597705595",
+   "lat": 43.858632,
+   "lon": 18.402386,
+   "kind": "shop/computer",
+   "name": "Bosnien Business Solutions",
+   "tags": {
+    "name": "Bosnien Business Solutions",
+    "shop": "computer",
+    "addr:street": "Kranjčevićeva",
+    "addr:housenumber": "39",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-16:30"
+   }
+  },
+  {
+   "id": "way/157329441",
+   "lat": 43.859918,
+   "lon": 18.425224,
+   "kind": "amenity/library",
+   "name": "Bošnjački institut",
+   "tags": {
+    "name": "Bošnjački institut",
+    "amenity": "library",
+    "addr:street": "Mula Mustafe Bašeskije",
+    "addr:housenumber": "21",
+    "contact:phone": "+387 33 444044"
+   }
+  },
+  {
+   "id": "node/938872353",
+   "lat": 43.857711,
+   "lon": 18.403565,
+   "kind": "amenity/restaurant",
+   "name": "Boss",
+   "tags": {
+    "name": "Boss",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1424258198",
+   "lat": 43.85457,
+   "lon": 18.402705,
+   "kind": "leisure/garden",
+   "name": "Botanical Garden of the National Museum of Bosnia and Herzegovina",
+   "tags": {
+    "name": "Botanical Garden of the National Museum of Bosnia and Herzegovina",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/2322230236",
+   "lat": 43.857038,
+   "lon": 18.405992,
+   "kind": "amenity/cafe",
+   "name": "Boulevard",
+   "tags": {
+    "name": "Boulevard",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5958964088",
+   "lat": 43.861239,
+   "lon": 18.41236,
+   "kind": "tourism/guest_house",
+   "name": "Boutique Guest House EMPL 74",
+   "tags": {
+    "name": "Boutique Guest House EMPL 74",
+    "tourism": "guest_house",
+    "addr:street": "Sutjeska br.",
+    "addr:housenumber": "18/3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/2007963209",
+   "lat": 43.859434,
+   "lon": 18.420528,
+   "kind": "amenity/cafe",
+   "name": "Brasil",
+   "tags": {
+    "name": "Brasil",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5183419944",
+   "lat": 43.856419,
+   "lon": 18.41198,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie August Braun",
+   "tags": {
+    "name": "Brasserie August Braun",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 07:00-23:00",
+    "contact:phone": "+387 33 206166",
+    "contact:website": "http://augustbraun.simplesite.com"
+   }
+  },
+  {
+   "id": "node/11044363200",
+   "lat": 43.855524,
+   "lon": 18.408908,
+   "kind": "shop/jewelry",
+   "name": "Brosway",
+   "tags": {
+    "name": "Brosway",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/11044363182",
+   "lat": 43.855564,
+   "lon": 18.407756,
+   "kind": "shop/clothes",
+   "name": "Brums",
+   "tags": {
+    "name": "Brums",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10958470133",
+   "lat": 43.861319,
+   "lon": 18.419002,
+   "kind": "amenity/bar",
+   "name": "Bugatti",
+   "tags": {
+    "name": "Bugatti",
+    "amenity": "bar",
+    "addr:street": "Čekaluša",
+    "addr:housenumber": "3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 09:00-24:00"
+   }
+  },
+  {
+   "id": "node/5046588825",
+   "lat": 43.858878,
+   "lon": 18.423693,
+   "kind": "amenity/fast_food",
+   "name": "Buregdžinica Bosna 2",
+   "tags": {
+    "name": "Buregdžinica Bosna 2",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa, Su 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/2276927363",
+   "lat": 43.857901,
+   "lon": 18.416937,
+   "kind": "amenity/fast_food",
+   "name": "Buregdžinica Sarajka",
+   "tags": {
+    "name": "Buregdžinica Sarajka",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6544771896",
+   "lat": 43.854534,
+   "lon": 18.41788,
+   "kind": "amenity/fast_food",
+   "name": "Buregdžinica Skend",
+   "tags": {
+    "name": "Buregdžinica Skend",
+    "amenity": "fast_food",
+    "addr:street": "Skenderija",
+    "addr:housenumber": "24",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 08:00-17:00; PH off",
+    "phone": "+387 62 983925"
+   }
+  },
+  {
+   "id": "node/11044363168",
+   "lat": 43.855399,
+   "lon": 18.408029,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Vrbanja",
+    "addr:housenumber": "1",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/2218421201",
+   "lat": 43.861345,
+   "lon": 18.412354,
+   "kind": "amenity/fast_food",
+   "name": "Burgerizam",
+   "tags": {
+    "name": "Burgerizam",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5079386021",
+   "lat": 43.859282,
+   "lon": 18.426972,
+   "kind": "amenity/bureau_de_change",
+   "name": "Bursa export-import",
+   "tags": {
+    "name": "Bursa export-import",
+    "amenity": "bureau_de_change",
+    "opening_hours": "Mo-Sa 08:00-22:00"
+   }
+  },
+  {
+   "id": "node/5301351218",
+   "lat": 43.85746,
+   "lon": 18.426237,
+   "kind": "shop/ticket",
+   "name": "Bus Tickets",
+   "tags": {
+    "name": "Bus Tickets",
+    "shop": "ticket",
+    "phone": "+38733451555",
+    "website": "https://gras.ba/"
+   }
+  },
+  {
+   "id": "node/5148544797",
+   "lat": 43.856924,
+   "lon": 18.417745,
+   "kind": "shop/books",
+   "name": "Buybook",
+   "tags": {
+    "name": "Buybook",
+    "shop": "books",
+    "addr:street": "Radićeva",
+    "addr:housenumber": "4",
+    "addr:postcode": "71000",
+    "website": "https://www.buybook.ba/"
+   }
+  },
+  {
+   "id": "node/11044363172",
+   "lat": 43.855578,
+   "lon": 18.408541,
+   "kind": "shop/sports",
+   "name": "Buzz",
+   "tags": {
+    "name": "Buzz",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/12088763301",
+   "lat": 43.858143,
+   "lon": 18.416558,
+   "kind": "shop/clothes",
+   "name": "Cacharel",
+   "tags": {
+    "name": "Cacharel",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2107067570",
+   "lat": 43.858648,
+   "lon": 18.42175,
+   "kind": "amenity/cafe",
+   "name": "Cafe Hotel Hecco",
+   "tags": {
+    "name": "Cafe Hotel Hecco",
+    "amenity": "cafe",
+    "addr:street": "Ferhadija",
+    "addr:postcode": "71000"
+   }
+  },
+  {
+   "id": "node/4849025192",
+   "lat": 43.8522,
+   "lon": 18.401533,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Pizzeria \"Bell\"",
+   "tags": {
+    "name": "Cafe Pizzeria \"Bell\"",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8422060345",
+   "lat": 43.858728,
+   "lon": 18.423167,
+   "kind": "amenity/cafe",
+   "name": "Cafe Restaurant Revolucija 1764",
+   "tags": {
+    "name": "Cafe Restaurant Revolucija 1764",
+    "amenity": "cafe",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "5",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+38733203600"
+   }
+  },
+  {
+   "id": "node/10601082906",
+   "lat": 43.865737,
+   "lon": 18.409779,
+   "kind": "amenity/cafe",
+   "name": "Caffe \"City bar\"",
+   "tags": {
+    "name": "Caffe \"City bar\"",
+    "amenity": "cafe",
+    "addr:street": "Merhemića trg"
+   }
+  },
+  {
+   "id": "node/5614667522",
+   "lat": 43.861239,
+   "lon": 18.402189,
+   "kind": "amenity/bar",
+   "name": "CAFFÈ 35",
+   "tags": {
+    "name": "CAFFÈ 35",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10601138405",
+   "lat": 43.861543,
+   "lon": 18.416611,
+   "kind": "amenity/cafe",
+   "name": "Caffe bar \"Que Passa\"",
+   "tags": {
+    "name": "Caffe bar \"Que Passa\"",
+    "amenity": "cafe",
+    "addr:street": "Džidžikovac"
+   }
+  },
+  {
+   "id": "node/2276915690",
+   "lat": 43.855239,
+   "lon": 18.41124,
+   "kind": "amenity/bar",
+   "name": "Caffe bar Hag",
+   "tags": {
+    "name": "Caffe bar Hag",
+    "amenity": "bar",
+    "addr:street": "Kotromanića",
+    "addr:housenumber": "48",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/6612102578",
+   "lat": 43.859263,
+   "lon": 18.418337,
+   "kind": "amenity/cafe",
+   "name": "Caffe bar POINT",
+   "tags": {
+    "name": "Caffe bar POINT",
+    "amenity": "cafe",
+    "addr:street": "Pruščakova",
+    "addr:housenumber": "5",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 08:00-24:00",
+    "contact:phone": "+387 33 838 357",
+    "contact:website": "https://www.caffebarpoint.ba"
+   }
+  },
+  {
+   "id": "node/5305441004",
+   "lat": 43.857927,
+   "lon": 18.408733,
+   "kind": "amenity/cafe",
+   "name": "Caffe Felicita",
+   "tags": {
+    "name": "Caffe Felicita",
+    "amenity": "cafe",
+    "addr:street": "Kranjčevićeva",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 12:00-16:00",
+    "contact:phone": "+387 61153753"
+   }
+  },
+  {
+   "id": "node/5183803683",
+   "lat": 43.859181,
+   "lon": 18.402098,
+   "kind": "amenity/cafe",
+   "name": "Caffe Grad",
+   "tags": {
+    "name": "Caffe Grad",
+    "amenity": "cafe",
+    "addr:street": "Tešanjska",
+    "addr:housenumber": "3",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/1314030921",
+   "lat": 43.865234,
+   "lon": 18.409396,
+   "kind": "amenity/cafe",
+   "name": "Caffe London",
+   "tags": {
+    "name": "Caffe London",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1314030923",
+   "lat": 43.864997,
+   "lon": 18.409336,
+   "kind": "amenity/cafe",
+   "name": "Caffe Paris",
+   "tags": {
+    "name": "Caffe Paris",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12395846001",
+   "lat": 43.855439,
+   "lon": 18.415197,
+   "kind": "amenity/cafe",
+   "name": "Caffe R",
+   "tags": {
+    "name": "Caffe R",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4833131019",
+   "lat": 43.857798,
+   "lon": 18.419837,
+   "kind": "amenity/cafe",
+   "name": "Caffe von Habsburg",
+   "tags": {
+    "name": "Caffe von Habsburg",
+    "amenity": "cafe",
+    "addr:street": "Branilaca Sarajeva",
+    "addr:housenumber": "13",
+    "addr:postcode": "71000"
+   }
+  },
+  {
+   "id": "node/4305198205",
+   "lat": 43.859636,
+   "lon": 18.421944,
+   "kind": "amenity/restaurant",
+   "name": "Cakum Pakum",
+   "tags": {
+    "name": "Cakum Pakum",
+    "amenity": "restaurant",
+    "addr:street": "Kaptol",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Sa 08:00-23:00",
+    "phone": "00 387 619 553 10"
+   }
+  },
+  {
+   "id": "node/11044363188",
+   "lat": 43.855507,
+   "lon": 18.407633,
+   "kind": "shop/clothes",
+   "name": "Calliope",
+   "tags": {
+    "name": "Calliope",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10603882412",
+   "lat": 43.858384,
+   "lon": 18.416874,
+   "kind": "shop/clothes",
+   "name": "Calvin Klein",
+   "tags": {
+    "name": "Calvin Klein",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12032699224",
+   "lat": 43.856492,
+   "lon": 18.405801,
+   "kind": "shop/clothes",
+   "name": "Calzedonia",
+   "tags": {
+    "name": "Calzedonia",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12088763319",
+   "lat": 43.858221,
+   "lon": 18.416288,
+   "kind": "office/accountant",
+   "name": "Capitalia",
+   "tags": {
+    "name": "Capitalia",
+    "office": "accountant"
+   }
+  },
+  {
+   "id": "node/2006951060",
+   "lat": 43.853077,
+   "lon": 18.400126,
+   "kind": "amenity/restaurant",
+   "name": "Cappuccino",
+   "tags": {
+    "name": "Cappuccino",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12088763320",
+   "lat": 43.858225,
+   "lon": 18.416301,
+   "kind": "amenity/car_rental",
+   "name": "Car 4 You",
+   "tags": {
+    "name": "Car 4 You",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/10565803202",
+   "lat": 43.856169,
+   "lon": 18.407219,
+   "kind": "amenity/cafe",
+   "name": "Caribou Coffee",
+   "tags": {
+    "name": "Caribou Coffee",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13366734281",
+   "lat": 43.859208,
+   "lon": 18.398895,
+   "kind": "office/government",
+   "name": "Carinski referat Pošta Sarajevo",
+   "tags": {
+    "name": "Carinski referat Pošta Sarajevo",
+    "office": "government",
+    "addr:street": "Put života",
+    "addr:housenumber": "bb",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-15:00",
+    "contact:phone": "+387 33 659 276"
+   }
+  },
+  {
+   "id": "node/10702980694",
+   "lat": 43.854999,
+   "lon": 18.399322,
+   "kind": "shop/clothes",
+   "name": "Carpisa",
+   "tags": {
+    "name": "Carpisa",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12088763300",
+   "lat": 43.858139,
+   "lon": 18.416508,
+   "kind": "shop/clothes",
+   "name": "Carpisa",
+   "tags": {
+    "name": "Carpisa",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10702980701",
+   "lat": 43.8549,
+   "lon": 18.399897,
+   "kind": "shop/houseware",
+   "name": "Casa Bianca",
+   "tags": {
+    "name": "Casa Bianca",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "node/5313596801",
+   "lat": 43.856518,
+   "lon": 18.406049,
+   "kind": "amenity/cafe",
+   "name": "Casa del Caffe",
+   "tags": {
+    "name": "Casa del Caffe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10958552822",
+   "lat": 43.863575,
+   "lon": 18.41521,
+   "kind": "amenity/bar",
+   "name": "CDA",
+   "tags": {
+    "name": "CDA",
+    "amenity": "bar",
+    "addr:street": "Gabelina",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "way/201534399",
+   "lat": 43.863416,
+   "lon": 18.415239,
+   "kind": "amenity/stage",
+   "name": "CDA",
+   "tags": {
+    "name": "CDA",
+    "amenity": "stage",
+    "addr:street": "Gabelina",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/5345042580",
+   "lat": 43.858698,
+   "lon": 18.41987,
+   "kind": "amenity/cafe",
+   "name": "Čeka",
+   "tags": {
+    "name": "Čeka",
+    "amenity": "cafe",
+    "addr:street": "Maršala Tita",
+    "addr:housenumber": "50",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 08:00-00:00; Su 09:00-23:00",
+    "contact:phone": "+387 33 220461",
+    "website": "http://ceka.ba"
+   }
+  },
+  {
+   "id": "node/10031960818",
+   "lat": 43.858388,
+   "lon": 18.423326,
+   "kind": "amenity/pub",
+   "name": "Celtic Pub",
+   "tags": {
+    "name": "Celtic Pub",
+    "amenity": "pub",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "12",
+    "addr:postcode": "71000",
+    "opening_hours": "Mo-Th 07:00-02:00; Fr-Sa 07:00-04:00; Su 07:00-01:00"
+   }
+  },
+  {
+   "id": "node/5738278332",
+   "lat": 43.852518,
+   "lon": 18.413291,
+   "kind": "amenity/clinic",
+   "name": "Centar za demenciju",
+   "tags": {
+    "name": "Centar za demenciju",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "contact:phone": "+387 33 228351",
+    "contact:website": "http://demencija.org"
+   }
+  },
+  {
+   "id": "node/10601743906",
+   "lat": 43.858906,
+   "lon": 18.405983,
+   "kind": "office/company",
+   "name": "Centar za edukaciju Sudija",
+   "tags": {
+    "name": "Centar za edukaciju Sudija",
+    "office": "company",
+    "addr:street": "Kranjčevićeva"
+   }
+  },
+  {
+   "id": "node/13394840267",
+   "lat": 43.858974,
+   "lon": 18.425993,
+   "kind": "office/research",
+   "name": "Centar za istraživanje historije Jevreja Bosne i Hercegovine",
+   "tags": {
+    "name": "Centar za istraživanje historije Jevreja Bosne i Hercegovine",
+    "office": "research",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "16",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/2250052134",
+   "lat": 43.858357,
+   "lon": 18.423541,
+   "kind": "amenity/library",
+   "name": "Centar za poslovnu edukaciju",
+   "tags": {
+    "name": "Centar za poslovnu edukaciju",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "node/5312432369",
+   "lat": 43.857556,
+   "lon": 18.411861,
+   "kind": "amenity/community_centre",
+   "name": "Centar za zdravo starenje - Općina Centar",
+   "tags": {
+    "name": "Centar za zdravo starenje - Općina Centar",
+    "amenity": "community_centre",
+    "addr:street": "Maršala Tita",
+    "addr:housenumber": "12",
+    "opening_hours": "Mo-Fr 09:00-15:00"
+   }
+  },
+  {
+   "id": "node/14177926201",
+   "lat": 43.85794,
+   "lon": 18.416929,
+   "kind": "tourism/apartment",
+   "name": "Central Apartments",
+   "tags": {
+    "name": "Central Apartments",
+    "tourism": "apartment",
+    "addr:street": "Mis Irbina",
+    "addr:housenumber": "24",
+    "addr:postcode": "71000"
+   }
+  },
+  {
+   "id": "node/10031990917",
+   "lat": 43.858119,
+   "lon": 18.426649,
+   "kind": "amenity/cafe",
+   "name": "Central Café",
+   "tags": {
+    "name": "Central Café",
+    "amenity": "cafe",
+    "addr:street": "Sime Milutinovića",
+    "addr:housenumber": "12",
+    "addr:postcode": "71000"
+   }
+  },
+  {
+   "id": "node/13390789923",
+   "lat": 43.859032,
+   "lon": 18.420028,
+   "kind": "office/government",
+   "name": "Centralna banka Bosne i Hercegovine",
+   "tags": {
+    "name": "Centralna banka Bosne i Hercegovine",
+    "office": "government",
+    "addr:street": "Maršala Tita",
+    "addr:housenumber": "25",
+    "addr:city": "Sarajevo",
+    "contact:phone": "+387 33 278 123",
+    "website": "https://www.cbbh.ba/"
+   }
+  },
+  {
+   "id": "node/12396164576",
+   "lat": 43.859057,
+   "lon": 18.425963,
+   "kind": "shop/travel_agency",
+   "name": "Centrotours",
+   "tags": {
+    "name": "Centrotours",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/6166732760",
+   "lat": 43.859618,
+   "lon": 18.413006,
+   "kind": "office/government",
+   "name": "Cetrnalna izborna komisija",
+   "tags": {
+    "name": "Cetrnalna izborna komisija",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/2006950895",
+   "lat": 43.851166,
+   "lon": 18.401821,
+   "kind": "amenity/fast_food",
+   "name": "Ćevabdžinica Agronom",
+   "tags": {
+    "name": "Ćevabdžinica Agronom",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5105517721",
+   "lat": 43.858438,
+   "lon": 18.423254,
+   "kind": "amenity/restaurant",
+   "name": "Ćevabdžinica Nune",
+   "tags": {
+    "name": "Ćevabdžinica Nune",
+    "amenity": "restaurant",
+    "addr:street": "Ferhadija",
+    "addr:housenumber": "12",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 08:00-21:30; Su off",
+    "phone": "+38733212946",
+    "website": "https://nune.ba/"
+   }
+  },
+  {
+   "id": "node/4571888855",
+   "lat": 43.859002,
+   "lon": 18.399272,
+   "kind": "amenity/restaurant",
+   "name": "Čevabdžinica Zmaj",
+   "tags": {
+    "name": "Čevabdžinica Zmaj",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2006881497",
+   "lat": 43.851993,
+   "lon": 18.402862,
+   "kind": "amenity/cafe",
+   "name": "CHE2",
+   "tags": {
+    "name": "CHE2",
+    "amenity": "cafe",
+    "addr:street": "Zagrebačka",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 61 60 39 60"
+   }
+  },
+  {
+   "id": "node/2136025491",
+   "lat": 43.858306,
+   "lon": 18.426611,
+   "kind": "amenity/pub",
+   "name": "Cheers",
+   "tags": {
+    "name": "Cheers",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/12088763302",
+   "lat": 43.858262,
+   "lon": 18.416239,
+   "kind": "amenity/fast_food",
+   "name": "Chickies",
+   "tags": {
+    "name": "Chickies",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2107017919",
+   "lat": 43.859262,
+   "lon": 18.425174,
+   "kind": "amenity/fast_food",
+   "name": "Chipas",
+   "tags": {
+    "name": "Chipas",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/8977959135",
+   "lat": 43.857557,
+   "lon": 18.425866,
+   "kind": "shop/hairdresser",
+   "name": "Cibus",
+   "tags": {
+    "name": "Cibus",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "way/463306585",
+   "lat": 43.850864,
+   "lon": 18.407174,
+   "kind": "amenity/place_of_worship",
+   "name": "Ciduk Adin",
+   "tags": {
+    "name": "Ciduk Adin",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/12065882733",
+   "lat": 43.857398,
+   "lon": 18.403543,
+   "kind": "amenity/fast_food",
+   "name": "Čiko Food Truck",
+   "tags": {
+    "name": "Čiko Food Truck",
+    "amenity": "fast_food",
+    "website": "https://me-qr.com/guOIbcN"
+   }
+  },
+  {
+   "id": "node/9946018137",
+   "lat": 43.856451,
+   "lon": 18.404374,
+   "kind": "amenity/cinema",
+   "name": "Cineplexx",
+   "tags": {
+    "name": "Cineplexx",
+    "amenity": "cinema",
+    "addr:street": "Zmaja od Bosne",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "node/2632661299",
+   "lat": 43.859052,
+   "lon": 18.422677,
+   "kind": "tourism/hotel",
+   "name": "City Boutique Hotel",
+   "tags": {
+    "name": "City Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Mula Mustafe Bašeskije",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 33 566 850",
+    "website": "https://www.cityhotel.ba/"
+   }
+  },
+  {
+   "id": "node/6398931362",
+   "lat": 43.866178,
+   "lon": 18.418108,
+   "kind": "amenity/dentist",
+   "name": "City Dent",
+   "tags": {
+    "name": "City Dent",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Višnjik",
+    "addr:housenumber": "34B",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/9827688912",
+   "lat": 43.857736,
+   "lon": 18.427423,
+   "kind": "tourism/hotel",
+   "name": "City One Diamond",
+   "tags": {
+    "name": "City One Diamond",
+    "tourism": "hotel",
+    "addr:street": "Hadžiristića",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/1112466076",
+   "lat": 43.858123,
+   "lon": 18.427264,
+   "kind": "amenity/pub",
+   "name": "City Pub",
+   "tags": {
+    "name": "City Pub",
+    "amenity": "pub",
+    "addr:street": "Hadžiristića",
+    "addr:housenumber": "bb"
+   }
+  },
+  {
+   "id": "node/5313596805",
+   "lat": 43.856433,
+   "lon": 18.406168,
+   "kind": "shop/watches",
+   "name": "City Time",
+   "tags": {
+    "name": "City Time",
+    "shop": "watches"
+   }
+  },
+  {
+   "id": "node/8422060344",
+   "lat": 43.859396,
+   "lon": 18.425633,
+   "kind": "amenity/cafe",
+   "name": "City Walk",
+   "tags": {
+    "name": "City Walk",
+    "amenity": "cafe",
+    "addr:street": "Trg Fra Grge Martića",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 11:00-21:30",
+    "phone": "+38733877866"
+   }
+  },
+  {
+   "id": "node/5843378390",
+   "lat": 43.856068,
+   "lon": 18.424338,
+   "kind": "tourism/apartment",
+   "name": "Cityscape Luxury Flat",
+   "tags": {
+    "name": "Cityscape Luxury Flat",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/2316790831",
+   "lat": 43.858443,
+   "lon": 18.425841,
+   "kind": "amenity/bar",
+   "name": "Club Downtown",
+   "tags": {
+    "name": "Club Downtown",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2007221800",
+   "lat": 43.855523,
+   "lon": 18.420523,
+   "kind": "amenity/bar",
+   "name": "Club Teatar",
+   "tags": {
+    "name": "Club Teatar",
+    "amenity": "bar",
+    "addr:street": "Čobanija",
+    "addr:housenumber": "10",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 08:00-03:00, Su 08:00-00:00",
+    "phone": "+387 61555788",
+    "website": "https://www.facebook.com/clubteatar.sarajevo"
+   }
+  },
+  {
+   "id": "node/4300665790",
+   "lat": 43.858186,
+   "lon": 18.425892,
+   "kind": "shop/cosmetics",
+   "name": "cm",
+   "tags": {
+    "name": "cm",
+    "shop": "cosmetics",
+    "addr:street": "Strossmayerova"
+   }
+  },
+  {
+   "id": "node/10703011208",
+   "lat": 43.854777,
+   "lon": 18.399755,
+   "kind": "shop/cosmetics",
+   "name": "CM",
+   "tags": {
+    "name": "CM",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/5332924248",
+   "lat": 43.85521,
+   "lon": 18.419601,
+   "kind": "amenity/restaurant",
+   "name": "Čobanija",
+   "tags": {
+    "name": "Čobanija",
+    "amenity": "restaurant",
+    "addr:street": "Skenderija",
+    "addr:housenumber": "31",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "contact:phone": "+387 62940000",
+    "website": "https://www.facebook.com/kodsemira"
+   }
+  },
+  {
+   "id": "node/938872352",
+   "lat": 43.858511,
+   "lon": 18.402409,
+   "kind": "amenity/cafe",
+   "name": "Coccinelle",
+   "tags": {
+    "name": "Coccinelle",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11044364712",
+   "lat": 43.855512,
+   "lon": 18.408688,
+   "kind": "shop/fashion_accessories",
+   "name": "Cocopat",
+   "tags": {
+    "name": "Cocopat",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/2523293560",
+   "lat": 43.85554,
+   "lon": 18.417483,
+   "kind": "amenity/cafe",
+   "name": "Coffee \"HOUSE\"",
+   "tags": {
+    "name": "Coffee \"HOUSE\"",
+    "amenity": "cafe",
+    "addr:street": "Hamdije Kreševljakovića",
+    "addr:housenumber": "7c",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 61842139",
+    "website": "https://www.facebook.com/coffeehousebih"
+   }
+  },
+  {
+   "id": "node/4642790184",
+   "lat": 43.857951,
+   "lon": 18.425341,
+   "kind": "amenity/cafe",
+   "name": "Coffee O Clock",
+   "tags": {
+    "name": "Coffee O Clock",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:30-23:00"
+   }
+  },
+  {
+   "id": "node/2006881425",
+   "lat": 43.852806,
+   "lon": 18.404117,
+   "kind": "amenity/bar",
+   "name": "Coffee Station",
+   "tags": {
+    "name": "Coffee Station",
+    "amenity": "bar",
+    "addr:street": "Zagrebačka",
+    "addr:housenumber": "4a",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Sa 07:00-23:00; Su 08:00-23:00",
+    "phone": "+387 33 951 289"
+   }
+  },
+  {
+   "id": "node/5743675507",
+   "lat": 43.854916,
+   "lon": 18.412822,
+   "kind": "amenity/casino",
+   "name": "Coloseum Club",
+   "tags": {
+    "name": "Coloseum Club",
+    "amenity": "casino",
+    "contact:phone": "+387 33 250860",
+    "contact:website": "http://www.coloseum-club.com"
+   }
+  },
+  {
+   "id": "node/4642790183",
+   "lat": 43.857735,
+   "lon": 18.398252,
+   "kind": "office/ngo",
+   "name": "Confucius Institute Sarajevo",
+   "tags": {
+    "name": "Confucius Institute Sarajevo",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/8975088684",
+   "lat": 43.856336,
+   "lon": 18.422327,
+   "kind": "shop/copyshop",
+   "name": "Copy",
+   "tags": {
+    "name": "Copy",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/13249590748",
+   "lat": 43.858493,
+   "lon": 18.417069,
+   "kind": "amenity/cafe",
+   "name": "Cordoba",
+   "tags": {
+    "name": "Cordoba",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/12088763303",
+   "lat": 43.858248,
+   "lon": 18.416235,
+   "kind": "amenity/cafe",
+   "name": "Cordoba Cafe",
+   "tags": {
+    "name": "Cordoba Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11044363189",
+   "lat": 43.855564,
+   "lon": 18.407684,
+   "kind": "shop/clothes",
+   "name": "Cortefiel",
+   "tags": {
+    "name": "Cortefiel",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/12088763335",
+   "lat": 43.858456,
+   "lon": 18.416327,
+   "kind": "office/yes",
+   "name": "Cortix",
+   "tags": {
+    "name": "Cortix",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/12396139861",
+   "lat": 43.859232,
+   "lon": 18.426317,
+   "kind": "shop/cosmetics",
+   "name": "Cosmetic Market",
+   "tags": {
+    "name": "Cosmetic Market",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "way/191697820",
+   "lat": 43.858685,
+   "lon": 18.412183,
+   "kind": "shop/convenience",
+   "name": "Cosmetic Market",
+   "tags": {
+    "name": "Cosmetic Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/10703011214",
+   "lat": 43.85477,
+   "lon": 18.399342,
+   "kind": "shop/hairdresser",
+   "name": "Cosmetics Studio",
+   "tags": {
+    "name": "Cosmetics Studio",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "way/190115376",
+   "lat": 43.855592,
+   "lon": 18.415449,
+   "kind": "tourism/hotel",
+   "name": "Courtyard",
+   "tags": {
+    "name": "Courtyard",
+    "tourism": "hotel",
+    "addr:street": "Hamdije Kreševljakovića",
+    "addr:housenumber": "1",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/10597467405",
+   "lat": 43.853932,
+   "lon": 18.417105,
+   "kind": "amenity/nightclub",
+   "name": "Cristal S. Club",
+   "tags": {
+    "name": "Cristal S. Club",
+    "amenity": "nightclub",
+    "addr:street": "Soukbunar",
+    "addr:housenumber": "4"
+   }
+  },
+  {
+   "id": "way/292383469",
+   "lat": 43.861163,
+   "lon": 18.422909,
+   "kind": "amenity/place_of_worship",
+   "name": "Crkva Kraljice svete krunice",
+   "tags": {
+    "name": "Crkva Kraljice svete krunice",
+    "amenity": "place_of_worship",
+    "addr:street": "Sarač Ismailova",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "way/205658752",
+   "lat": 43.860981,
+   "lon": 18.425609,
+   "kind": "amenity/place_of_worship",
+   "name": "Crkva svetih Ćirila i Metoda",
+   "tags": {
+    "name": "Crkva svetih Ćirila i Metoda",
+    "amenity": "place_of_worship",
+    "addr:street": "Josipa Štadlera",
+    "addr:housenumber": "5"
+   }
+  },
+  {
+   "id": "way/118942247",
+   "lat": 43.856501,
+   "lon": 18.406965,
+   "kind": "amenity/place_of_worship",
+   "name": "Crkva svetog Josipa",
+   "tags": {
+    "name": "Crkva svetog Josipa",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/190196410",
+   "lat": 43.858672,
+   "lon": 18.418858,
+   "kind": "amenity/place_of_worship",
+   "name": "Crkva svetog Vinka Paulskoga",
+   "tags": {
+    "name": "Crkva svetog Vinka Paulskoga",
+    "amenity": "place_of_worship",
+    "addr:street": "Maršala Tita",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo"
+   }
+  },
+  {
+   "id": "node/10845735931",
+   "lat": 43.856346,
+   "lon": 18.404074,
+   "kind": "shop/supermarket",
+   "name": "Crvena Jabuka Gastro Market",
+   "tags": {
+    "name": "Crvena Jabuka Gastro Market",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2066540033",
+   "lat": 43.855224,
+   "lon": 18.420351,
+   "kind": "shop/jewelry",
+   "name": "CSV Optimus Energetix",
+   "tags": {
+    "name": "CSV Optimus Energetix",
+    "shop": "jewelry",
+    "addr:street": "Skenderija",
+    "addr:housenumber": "42",
+    "addr:postcode": "71000",
+    "website": "http://www.energetix.ba"
+   }
+  },
+  {
+   "id": "node/5301351217",
+   "lat": 43.857346,
+   "lon": 18.426262,
+   "kind": "amenity/taxi",
+   "name": "Ćumurija",
+   "tags": {
+    "name": "Ćumurija",
+    "amenity": "taxi"
+   }
+  },
+  {
+   "id": "node/10601081921",
+   "lat": 43.862727,
+   "lon": 18.409158,
+   "kind": "tourism/apartment",
+   "name": "Čurćić Marija\\Herman priv.stan",
+   "tags": {
+    "name": "Čurćić Marija\\Herman priv.stan",
+    "tourism": "apartment",
+    "addr:street": "Avde Hume",
+    "addr:housenumber": "2"
+   }
+  },
+  {
+   "id": "node/2134792480",
+   "lat": 43.852333,
+   "lon": 18.403168,
+   "kind": "amenity/cafe",
+   "name": "Curry",
+   "tags": {
+    "name": "Curry",
+    "amenity": "cafe",
+    "addr:street": "Grbavička",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Fr 09:00-23:00; Sa-Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/2959334572",
+   "lat": 43.861342,
+   "lon": 18.420207,
+   "kind": "shop/florist",
+   "name": "Cvjećara Livia",
+   "tags": {
+    "name": "Cvjećara Livia",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/2007276396",
+   "lat": 43.85627,
+   "lon": 18.422545,
+   "kind": "amenity/car_wash",
+   "name": "Dado",
+   "tags": {
+    "name": "Dado",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/2007962839",
+   "lat": 43.857557,
+   "lon": 18.42179,
+   "kind": "shop/convenience",
+   "name": "Dan & Noć",
+   "tags": {
+    "name": "Dan & Noć",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/13256579742",
+   "lat": 43.856067,
+   "lon": 18.417396,
+   "kind": "tourism/artwork",
+   "name": "Daniel Ozmo",
+   "tags": {
+    "name": "Daniel Ozmo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4664747989",
+   "lat": 43.856274,
+   "lon": 18.411523,
+   "kind": "amenity/nightclub",
+   "name": "Das ist Walter",
+   "tags": {
+    "name": "Das ist Walter",
+    "amenity": "nightclub",
+    "opening_hours": "We 22:00-05:00; Fr 22:00-06:00; Sa 22:00-06:00"
+   }
+  },
+  {
+   "id": "node/11253112711",
+   "lat": 43.858075,
+   "lon": 18.426208,
+   "kind": "amenity/bar",
+   "name": "Deco Bar",
+   "tags": {
+    "name": "Deco Bar",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/10603882405",
+   "lat": 43.858448,
+   "lon": 18.416837,
+   "kind": "shop/clothes",
+   "name": "DeFacto",
+   "tags": {
+    "name": "DeFacto",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4935316722",
+   "lat": 43.856291,
+   "lon": 18.405447,
+   "kind": "shop/shoes",
+   "name": "Deichmann",
+   "tags": {
+    "name": "Deichmann",
+    "shop": "shoes",
+    "opening_hours": "Mo-Sa 09:00-22:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/6219485168",
+   "lat": 43.855563,
+   "lon": 18.415904,
+   "kind": "office/diplomatic",
+   "name": "Delegacija Evropske unije u Bosni i Hercegovini",
+   "tags": {
+    "name": "Delegacija Evropske unije u Bosni i Hercegovini",
+    "office": "diplomatic",
+    "addr:street": "Skenderija",
+    "addr:housenumber": "3a",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "opening_hours": "Mo-Th 08:30-17:30;Fr 08:30-14:00",
+    "contact:phone": "+387 33 254-700",
+    "contact:website": "https://www.eeas.europa.eu/delegations/bosnia-and-herzegovina_bs"
+   }
+  },
+  {
+   "id": "node/8938947984",
+   "lat": 43.858858,
+   "lon": 18.424398,
+   "kind": "shop/supermarket",
+   "name": "Delikatesa",
+   "tags": {
+    "name": "Delikatesa",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2007963244",
+   "lat": 43.856767,
+   "lon": 18.421985,
+   "kind": "amenity/cafe",
+   "name": "Delikatesna Radnia",
+   "tags": {
+    "name": "Delikatesna Radnia",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2010477147",
+   "lat": 43.867063,
+   "lon": 18.41425,
+   "kind": "amenity/car_wash",
+   "name": "Delta",
+   "tags": {
+    "name": "Delta",
+    "amenity": "car_wash"
+   }
+  },
+  {
+   "id": "node/11044363186",
+   "lat": 43.855601,
+   "lon": 18.407447,
+   "kind": "shop/toys",
+   "name": "Denis",
+   "tags": {
+    "name": "Denis",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/12088763274",
+   "lat": 43.858255,
+   "lon": 18.416596,
+   "kind": "shop/toys",
+   "name": "Denis",
+   "tags": {
+    "name": "Denis",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/12088763273",
+   "lat": 43.858216,
+   "lon": 18.416389,
+   "kind": "shop/clothes",
+   "name": "Denny Rose",
+   "tags": {
+    "name": "Denny Rose",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2322219858",
+   "lat": 43.862068,
+   "lon": 18.413456,
+   "kind": "shop/convenience",
+   "name": "Deny Prom Marketi",
+   "tags": {
+    "name": "Deny Prom Marketi",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/5343581696",
+   "lat": 43.861906,
+   "lon": 18.413574,
+   "kind": "amenity/doctors",
+   "name": "Derma Estetika",
+   "tags": {
+    "name": "Derma Estetika",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Alekse Šantića",
+    "addr:housenumber": "2",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "contact:phone": "+387 33 215820",
+    "contact:website": "http://www.dermaestetika.ba"
+   }
+  },
+  {
+   "id": "node/13248759911",
+   "lat": 43.858965,
+   "lon": 18.41372,
+   "kind": "tourism/artwork",
+   "name": "Derviš Sušić",
+   "tags": {
+    "name": "Derviš Sušić",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2333118818",
+   "lat": 43.861668,
+   "lon": 18.413657,
+   "kind": "amenity/restaurant",
+   "name": "Dervoz Buregdžinica",
+   "tags": {
+    "name": "Dervoz Buregdžinica",
+    "amenity": "restaurant",
+    "addr:street": "Koševo",
+    "addr:housenumber": "24",
+    "addr:postcode": "71000",
+    "addr:city": "Sarajevo",
+    "phone": "+387 33 205428"
+   }
+  }
+ ]
+}

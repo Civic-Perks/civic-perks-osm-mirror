@@ -1,0 +1,3792 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "lima",
+ "point": {
+  "lat": -12.06,
+  "lon": -77.0375
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:51:10.232Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:49:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/6125962949",
+   "lat": -12.068024,
+   "lon": -77.040671,
+   "kind": "amenity/waste_basket",
+   "name": "01",
+   "tags": {
+    "name": "01",
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "id": "node/6125967481",
+   "lat": -12.06802,
+   "lon": -77.040569,
+   "kind": "amenity/bench",
+   "name": "01",
+   "tags": {
+    "name": "01",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "node/6125967483",
+   "lat": -12.068855,
+   "lon": -77.04182,
+   "kind": "amenity/waste_basket",
+   "name": "02",
+   "tags": {
+    "name": "02",
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "id": "node/6125969885",
+   "lat": -12.068733,
+   "lon": -77.041675,
+   "kind": "amenity/bench",
+   "name": "03",
+   "tags": {
+    "name": "03",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "node/6125969886",
+   "lat": -12.068908,
+   "lon": -77.041587,
+   "kind": "amenity/bench",
+   "name": "04",
+   "tags": {
+    "name": "04",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "node/6125967738",
+   "lat": -12.069092,
+   "lon": -77.041458,
+   "kind": "amenity/bench",
+   "name": "06",
+   "tags": {
+    "name": "06",
+    "amenity": "bench"
+   }
+  },
+  {
+   "id": "node/4115579261",
+   "lat": -12.061087,
+   "lon": -77.038024,
+   "kind": "tourism/hotel",
+   "name": "1900 Backpacker's Hostel",
+   "tags": {
+    "name": "1900 Backpacker's Hostel",
+    "tourism": "hotel",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:city": "Lima",
+    "website": "https://1900hostel.com/"
+   }
+  },
+  {
+   "id": "node/4334162864",
+   "lat": -12.054798,
+   "lon": -77.034398,
+   "kind": "shop/yes",
+   "name": "A Chong",
+   "tags": {
+    "name": "A Chong",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4337693213",
+   "lat": -12.060663,
+   "lon": -77.042177,
+   "kind": "shop/electronics",
+   "name": "ABC",
+   "tags": {
+    "name": "ABC",
+    "shop": "electronics",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "way/721517030",
+   "lat": -12.056483,
+   "lon": -77.042586,
+   "kind": "amenity/college",
+   "name": "Academia ADUNI y César Vallejo - Sede Breña",
+   "tags": {
+    "name": "Academia ADUNI y César Vallejo - Sede Breña",
+    "amenity": "college",
+    "addr:street": "Av. Bolivia 537, Breña 15082",
+    "addr:postcode": "15082",
+    "opening_hours": "Mo-Sa 08:00-17:00",
+    "phone": "+51 1 4800048",
+    "website": "https://aduni.edu.pe/"
+   }
+  },
+  {
+   "id": "node/5076423511",
+   "lat": -12.065153,
+   "lon": -77.034266,
+   "kind": "office/educational_institution",
+   "name": "Academia Intelectus",
+   "tags": {
+    "name": "Academia Intelectus",
+    "office": "educational_institution",
+    "addr:street": "José Diaz",
+    "addr:housenumber": "202",
+    "phone": "+51 1 3306153",
+    "website": "https://www.assopnp.com"
+   }
+  },
+  {
+   "id": "way/436307699",
+   "lat": -12.065261,
+   "lon": -77.042783,
+   "kind": "office/financial",
+   "name": "Acceso",
+   "tags": {
+    "name": "Acceso",
+    "office": "financial",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/6726103600",
+   "lat": -12.050667,
+   "lon": -77.034515,
+   "kind": "shop/clothes",
+   "name": "ADAMS",
+   "tags": {
+    "name": "ADAMS",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/9391037026",
+   "lat": -12.056658,
+   "lon": -77.037665,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/12829302152",
+   "lat": -12.069256,
+   "lon": -77.038482,
+   "kind": "amenity/restaurant",
+   "name": "ADRRA Taberna Criolla Peruana",
+   "tags": {
+    "name": "ADRRA Taberna Criolla Peruana",
+    "amenity": "restaurant",
+    "addr:street": "Av. República de Chile , Jesús María 15072",
+    "addr:housenumber": "462",
+    "addr:postcode": "15072",
+    "addr:city": "Jesús María",
+    "opening_hours": "Tu-Su 11:00-18:00",
+    "phone": "+51975023983",
+    "website": "https://www.facebook.com/p/Addra-Criollo-61553038713025/"
+   }
+  },
+  {
+   "id": "node/4388373156",
+   "lat": -12.058352,
+   "lon": -77.043243,
+   "kind": "amenity/place_of_worship",
+   "name": "Adventista España",
+   "tags": {
+    "name": "Adventista España",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/4706464791",
+   "lat": -12.050965,
+   "lon": -77.035994,
+   "kind": "office/telecommunication",
+   "name": "Aegis Perú",
+   "tags": {
+    "name": "Aegis Perú",
+    "office": "telecommunication"
+   }
+  },
+  {
+   "id": "node/5082563096",
+   "lat": -12.059561,
+   "lon": -77.029596,
+   "kind": "office/insurance",
+   "name": "AFOCAT",
+   "tags": {
+    "name": "AFOCAT",
+    "office": "insurance",
+    "addr:street": "Avenida Manco Cápac",
+    "addr:housenumber": "127"
+   }
+  },
+  {
+   "id": "node/4399296600",
+   "lat": -12.05721,
+   "lon": -77.027606,
+   "kind": "shop/mall",
+   "name": "Aguas Marinas",
+   "tags": {
+    "name": "Aguas Marinas",
+    "shop": "mall",
+    "addr:city": "Barrios Altos"
+   }
+  },
+  {
+   "id": "node/7265423012",
+   "lat": -12.057602,
+   "lon": -77.035811,
+   "kind": "tourism/artwork",
+   "name": "Águila",
+   "tags": {
+    "name": "Águila",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7265423013",
+   "lat": -12.057746,
+   "lon": -77.035796,
+   "kind": "tourism/artwork",
+   "name": "Águila",
+   "tags": {
+    "name": "Águila",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4344816862",
+   "lat": -12.065898,
+   "lon": -77.0375,
+   "kind": "shop/yes",
+   "name": "Aguilar Cirugia Plastica",
+   "tags": {
+    "name": "Aguilar Cirugia Plastica",
+    "shop": "yes",
+    "addr:street": "Avenida Arequipa"
+   }
+  },
+  {
+   "id": "node/6448508900",
+   "lat": -12.062761,
+   "lon": -77.027209,
+   "kind": "amenity/bus_station",
+   "name": "Alcimar",
+   "tags": {
+    "name": "Alcimar",
+    "amenity": "bus_station",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:housenumber": "1541"
+   }
+  },
+  {
+   "id": "node/4334269012",
+   "lat": -12.060803,
+   "lon": -77.038058,
+   "kind": "amenity/arts_centre",
+   "name": "Alliance Française",
+   "tags": {
+    "name": "Alliance Française",
+    "amenity": "arts_centre",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:housenumber": "1550",
+    "addr:city": "Lima",
+    "phone": "+51 1 4230139"
+   }
+  },
+  {
+   "id": "node/4708341093",
+   "lat": -12.063735,
+   "lon": -77.032493,
+   "kind": "amenity/bus_station",
+   "name": "America Express",
+   "tags": {
+    "name": "America Express",
+    "amenity": "bus_station",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/4346222712",
+   "lat": -12.066985,
+   "lon": -77.037754,
+   "kind": "shop/travel_agency",
+   "name": "American Ansori",
+   "tags": {
+    "name": "American Ansori",
+    "shop": "travel_agency",
+    "addr:city": "Santa Beatriz"
+   }
+  },
+  {
+   "id": "node/7272079546",
+   "lat": -12.062339,
+   "lon": -77.035537,
+   "kind": "amenity/theatre",
+   "name": "Anfiteatro Nicomedes Santa Cruz",
+   "tags": {
+    "name": "Anfiteatro Nicomedes Santa Cruz",
+    "amenity": "theatre",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/7184601306",
+   "lat": -12.054278,
+   "lon": -77.0311,
+   "kind": "amenity/theatre",
+   "name": "Anfiteatro Parque Universitario",
+   "tags": {
+    "name": "Anfiteatro Parque Universitario",
+    "amenity": "theatre",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4337462461",
+   "lat": -12.062679,
+   "lon": -77.04008,
+   "kind": "shop/yes",
+   "name": "Angisa",
+   "tags": {
+    "name": "Angisa",
+    "shop": "yes",
+    "addr:street": "Avenida Guzman Blanco",
+    "addr:housenumber": "375",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/435477232",
+   "lat": -12.059396,
+   "lon": -77.030063,
+   "kind": "shop/car_parts",
+   "name": "Anillos",
+   "tags": {
+    "name": "Anillos",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/437790132",
+   "lat": -12.059216,
+   "lon": -77.026978,
+   "kind": "shop/mall",
+   "name": "Apecosur",
+   "tags": {
+    "name": "Apecosur",
+    "shop": "mall",
+    "addr:street": "Prolongacion Andahuaylas",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/435520974",
+   "lat": -12.052631,
+   "lon": -77.042661,
+   "kind": "amenity/clinic",
+   "name": "APRA",
+   "tags": {
+    "name": "APRA",
+    "amenity": "clinic",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "way/721087060",
+   "lat": -12.052755,
+   "lon": -77.042875,
+   "kind": "office/political_party",
+   "name": "APRA",
+   "tags": {
+    "name": "APRA",
+    "office": "political_party",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/7044127786",
+   "lat": -12.050718,
+   "lon": -77.034582,
+   "kind": "amenity/fast_food",
+   "name": "Arabic Fast Food",
+   "tags": {
+    "name": "Arabic Fast Food",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1398991707",
+   "lat": -12.050014,
+   "lon": -77.034028,
+   "kind": "amenity/pharmacy",
+   "name": "Arcangel",
+   "tags": {
+    "name": "Arcangel",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Jirón de la Unión",
+    "addr:housenumber": "805",
+    "addr:postcode": "01",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Fr 08:30-20:00"
+   }
+  },
+  {
+   "id": "node/4336154438",
+   "lat": -12.054699,
+   "lon": -77.043108,
+   "kind": "amenity/pharmacy",
+   "name": "Arcangel",
+   "tags": {
+    "name": "Arcangel",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida República de Venezuela"
+   }
+  },
+  {
+   "id": "way/435543056",
+   "lat": -12.062292,
+   "lon": -77.039096,
+   "kind": "office/company",
+   "name": "ARclad",
+   "tags": {
+    "name": "ARclad",
+    "office": "company",
+    "addr:street": "Jirón Washington",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4137713916",
+   "lat": -12.056891,
+   "lon": -77.033053,
+   "kind": "tourism/hotel",
+   "name": "Arequipa",
+   "tags": {
+    "name": "Arequipa",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/12174929916",
+   "lat": -12.053239,
+   "lon": -77.029848,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "node/12174929943",
+   "lat": -12.049724,
+   "lon": -77.034148,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "node/12174929957",
+   "lat": -12.057126,
+   "lon": -77.037916,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "node/12330838030",
+   "lat": -12.054597,
+   "lon": -77.04536,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "node/13336159089",
+   "lat": -12.050891,
+   "lon": -77.034489,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "node/13478514443",
+   "lat": -12.069572,
+   "lon": -77.038096,
+   "kind": "shop/cosmetics",
+   "name": "Aruma",
+   "tags": {
+    "name": "Aruma",
+    "shop": "cosmetics",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+51 960 363 627",
+    "website": "https://www.aruma.pe"
+   }
+  },
+  {
+   "id": "way/463341784",
+   "lat": -12.052463,
+   "lon": -77.039019,
+   "kind": "amenity/school",
+   "name": "Arzobispo Loayza (santa Maria Reyna)",
+   "tags": {
+    "name": "Arzobispo Loayza (santa Maria Reyna)",
+    "amenity": "school",
+    "addr:street": "Pasaje Nueva Rosita",
+    "addr:housenumber": "160",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/435703349",
+   "lat": -12.04957,
+   "lon": -77.03742,
+   "kind": "office/employment_agency",
+   "name": "Asociación de Empleados del Perú",
+   "tags": {
+    "name": "Asociación de Empleados del Perú",
+    "office": "employment_agency"
+   }
+  },
+  {
+   "id": "way/720403478",
+   "lat": -12.057954,
+   "lon": -77.042251,
+   "kind": "office/ngo",
+   "name": "Asociación Guadalupana",
+   "tags": {
+    "name": "Asociación Guadalupana",
+    "office": "ngo",
+    "addr:street": "Avenida España",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "way/436307696",
+   "lat": -12.065281,
+   "lon": -77.043768,
+   "kind": "shop/car_repair",
+   "name": "Autogas Jireh",
+   "tags": {
+    "name": "Autogas Jireh",
+    "shop": "car_repair",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/4405186501",
+   "lat": -12.054927,
+   "lon": -77.033181,
+   "kind": "shop/hardware",
+   "name": "Autonics",
+   "tags": {
+    "name": "Autonics",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "node/9389615964",
+   "lat": -12.056351,
+   "lon": -77.036997,
+   "kind": "shop/travel_agency",
+   "name": "Avianca",
+   "tags": {
+    "name": "Avianca",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/4904367149",
+   "lat": -12.055307,
+   "lon": -77.028024,
+   "kind": "shop/books",
+   "name": "AVL King",
+   "tags": {
+    "name": "AVL King",
+    "shop": "books",
+    "addr:street": "Jirón Inambari",
+    "addr:housenumber": "739",
+    "phone": "+5114274751",
+    "website": "https://www.avlking.com/"
+   }
+  },
+  {
+   "id": "node/4165578989",
+   "lat": -12.063069,
+   "lon": -77.026942,
+   "kind": "shop/travel_agency",
+   "name": "bahía continental",
+   "tags": {
+    "name": "bahía continental",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/6293547212",
+   "lat": -12.062519,
+   "lon": -77.037327,
+   "kind": "tourism/artwork",
+   "name": "Baile de la Marinera",
+   "tags": {
+    "name": "Baile de la Marinera",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4336195907",
+   "lat": -12.054847,
+   "lon": -77.044901,
+   "kind": "amenity/bank",
+   "name": "BanBif",
+   "tags": {
+    "name": "BanBif",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/7222435588",
+   "lat": -12.049945,
+   "lon": -77.03575,
+   "kind": "amenity/bank",
+   "name": "Banco de Comercio Camaná",
+   "tags": {
+    "name": "Banco de Comercio Camaná",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1863374517",
+   "lat": -12.053877,
+   "lon": -77.037271,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "addr:street": "Jirón Rufino Torrico",
+    "addr:postcode": "15001",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 09:00-13:00",
+    "phone": "+51 1 4235469"
+   }
+  },
+  {
+   "id": "node/1863374532",
+   "lat": -12.057297,
+   "lon": -77.037487,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "phone": "+51 1 4334558"
+   }
+  },
+  {
+   "id": "node/1863374534",
+   "lat": -12.058018,
+   "lon": -77.044544,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa,Su 08:00-12:00",
+    "phone": "+51 1 3326376"
+   }
+  },
+  {
+   "id": "node/1863374548",
+   "lat": -12.064461,
+   "lon": -77.040563,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 08:00-16:30",
+    "phone": "+51 1 4235538"
+   }
+  },
+  {
+   "id": "node/1863374551",
+   "lat": -12.064875,
+   "lon": -77.028838,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "addr:city": "La Victoria",
+    "opening_hours": "Mo-Fr 08:30-16:30; Sa 09:00-11:45",
+    "phone": "+51 1 2659888"
+   }
+  },
+  {
+   "id": "node/4137732783",
+   "lat": -12.051486,
+   "lon": -77.031881,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank",
+    "addr:street": "Jirón Puno",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4336154417",
+   "lat": -12.053814,
+   "lon": -77.03607,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/5201419113",
+   "lat": -12.058437,
+   "lon": -77.03998,
+   "kind": "amenity/atm",
+   "name": "Banco de la Nación",
+   "tags": {
+    "name": "Banco de la Nación",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/1863374547",
+   "lat": -12.064214,
+   "lon": -77.036077,
+   "kind": "amenity/bank",
+   "name": "Banco de la Nación 28 de Julio",
+   "tags": {
+    "name": "Banco de la Nación 28 de Julio",
+    "amenity": "bank",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:housenumber": "910",
+    "addr:postcode": "Lima 15046",
+    "addr:city": "Santa Beatriz",
+    "opening_hours": "Mo-Fr 08:00-17:30; Sa 09:00-13:00",
+    "phone": "+51 1 4243655"
+   }
+  },
+  {
+   "id": "node/4336001434",
+   "lat": -12.051927,
+   "lon": -77.033964,
+   "kind": "amenity/bank",
+   "name": "Banco GNB",
+   "tags": {
+    "name": "Banco GNB",
+    "amenity": "bank",
+    "addr:street": "Avenida Nicolás de Pierola",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/465062014",
+   "lat": -12.051232,
+   "lon": -77.035747,
+   "kind": "amenity/bar",
+   "name": "Bar Munich",
+   "tags": {
+    "name": "Bar Munich",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/1399479845",
+   "lat": -12.051186,
+   "lon": -77.034071,
+   "kind": "amenity/bar",
+   "name": "Barzela",
+   "tags": {
+    "name": "Barzela",
+    "amenity": "bar",
+    "addr:street": "Nicolas de Pierola",
+    "addr:housenumber": "961",
+    "phone": "+51 1 4273068",
+    "website": "http://www.barzela.com"
+   }
+  },
+  {
+   "id": "way/402156549",
+   "lat": -12.060962,
+   "lon": -77.042917,
+   "kind": "amenity/place_of_worship",
+   "name": "Basilica María Auxiliadora",
+   "tags": {
+    "name": "Basilica María Auxiliadora",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/3649810940",
+   "lat": -12.056366,
+   "lon": -77.037687,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:housenumber": "1337",
+    "addr:postcode": "01",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/9390917615",
+   "lat": -12.05681,
+   "lon": -77.037886,
+   "kind": "shop/shoes",
+   "name": "Bata",
+   "tags": {
+    "name": "Bata",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/13071896210",
+   "lat": -12.051712,
+   "lon": -77.033792,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4911736122",
+   "lat": -12.04958,
+   "lon": -77.037621,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/437496532",
+   "lat": -12.061979,
+   "lon": -77.029718,
+   "kind": "amenity/bank",
+   "name": "BBVA",
+   "tags": {
+    "name": "BBVA",
+    "amenity": "bank",
+    "addr:street": "Jirón García Naranjo",
+    "addr:housenumber": "599"
+   }
+  },
+  {
+   "id": "node/4115579258",
+   "lat": -12.064139,
+   "lon": -77.037989,
+   "kind": "amenity/bank",
+   "name": "BBVA Continental",
+   "tags": {
+    "name": "BBVA Continental",
+    "amenity": "bank",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/4231023811",
+   "lat": -12.049734,
+   "lon": -77.037861,
+   "kind": "amenity/bank",
+   "name": "BBVA Continental",
+   "tags": {
+    "name": "BBVA Continental",
+    "amenity": "bank",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4336154432",
+   "lat": -12.054686,
+   "lon": -77.042966,
+   "kind": "amenity/bank",
+   "name": "BBVA Continental",
+   "tags": {
+    "name": "BBVA Continental",
+    "amenity": "bank",
+    "addr:street": "Avenida República de Venezuela"
+   }
+  },
+  {
+   "id": "node/9389615994",
+   "lat": -12.056772,
+   "lon": -77.037405,
+   "kind": "amenity/bank",
+   "name": "BBVA Continental",
+   "tags": {
+    "name": "BBVA Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/435485145",
+   "lat": -12.059105,
+   "lon": -77.032412,
+   "kind": "amenity/bank",
+   "name": "BBVA Continental",
+   "tags": {
+    "name": "BBVA Continental",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4042685267",
+   "lat": -12.056745,
+   "lon": -77.037059,
+   "kind": "amenity/bank",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4388373106",
+   "lat": -12.058111,
+   "lon": -77.047013,
+   "kind": "amenity/atm",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4465379534",
+   "lat": -12.060752,
+   "lon": -77.03472,
+   "kind": "amenity/atm",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/9390917613",
+   "lat": -12.056872,
+   "lon": -77.037768,
+   "kind": "amenity/atm",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/9391037037",
+   "lat": -12.056857,
+   "lon": -77.037049,
+   "kind": "amenity/atm",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/435522265",
+   "lat": -12.061217,
+   "lon": -77.038903,
+   "kind": "amenity/bank",
+   "name": "BCP",
+   "tags": {
+    "name": "BCP",
+    "amenity": "bank",
+    "addr:street": "Jirón Washington",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4213217990",
+   "lat": -12.056395,
+   "lon": -77.042179,
+   "kind": "amenity/bank",
+   "name": "BCP Alfonso Ugarte",
+   "tags": {
+    "name": "BCP Alfonso Ugarte",
+    "amenity": "bank",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1302",
+    "addr:city": "Breña",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "way/435477234",
+   "lat": -12.059302,
+   "lon": -77.029633,
+   "kind": "amenity/bank",
+   "name": "BCP Grau",
+   "tags": {
+    "name": "BCP Grau",
+    "amenity": "bank",
+    "addr:street": "Avenida Almirante Miguel Grau",
+    "addr:housenumber": "101",
+    "addr:postcode": "15033"
+   }
+  },
+  {
+   "id": "node/4351683614",
+   "lat": -12.065082,
+   "lon": -77.029237,
+   "kind": "amenity/bank",
+   "name": "BCP Manco Capac",
+   "tags": {
+    "name": "BCP Manco Capac",
+    "amenity": "bank",
+    "addr:street": "Avenida Manco Cápac",
+    "addr:housenumber": "548"
+   }
+  },
+  {
+   "id": "node/4405165733",
+   "lat": -12.054193,
+   "lon": -77.028867,
+   "kind": "amenity/bank",
+   "name": "BCP Mesa Redonda",
+   "tags": {
+    "name": "BCP Mesa Redonda",
+    "amenity": "bank",
+    "addr:city": "Barrios Altos"
+   }
+  },
+  {
+   "id": "node/4086926127",
+   "lat": -12.05074,
+   "lon": -77.034816,
+   "kind": "amenity/bank",
+   "name": "BCP Plaza San Martín",
+   "tags": {
+    "name": "BCP Plaza San Martín",
+    "amenity": "bank",
+    "addr:street": "Jirón Ocoña",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-13:00"
+   }
+  },
+  {
+   "id": "way/967044141",
+   "lat": -12.059663,
+   "lon": -77.028543,
+   "kind": "shop/bicycle",
+   "name": "Bear Bike",
+   "tags": {
+    "name": "Bear Bike",
+    "shop": "bicycle",
+    "addr:street": "Jirón Misti",
+    "addr:housenumber": "159",
+    "addr:postcode": "15033",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+51 960169538",
+    "website": "https://bearbike.pe/"
+   }
+  },
+  {
+   "id": "node/5331762523",
+   "lat": -12.055241,
+   "lon": -77.039503,
+   "kind": "office/company",
+   "name": "Becatel Peru S.A.C.",
+   "tags": {
+    "name": "Becatel Peru S.A.C.",
+    "office": "company",
+    "addr:street": "Jirón Washington",
+    "addr:housenumber": "1258"
+   }
+  },
+  {
+   "id": "node/4042685266",
+   "lat": -12.056354,
+   "lon": -77.037304,
+   "kind": "amenity/fast_food",
+   "name": "Bembos",
+   "tags": {
+    "name": "Bembos",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4229135891",
+   "lat": -12.050409,
+   "lon": -77.034279,
+   "kind": "amenity/fast_food",
+   "name": "Bembos",
+   "tags": {
+    "name": "Bembos",
+    "amenity": "fast_food",
+    "addr:street": "Jirón de la Unión",
+    "addr:housenumber": "843",
+    "addr:postcode": "15001",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/9389740191",
+   "lat": -12.056826,
+   "lon": -77.036852,
+   "kind": "amenity/ice_cream",
+   "name": "Bembos",
+   "tags": {
+    "name": "Bembos",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/5592987696",
+   "lat": -12.060713,
+   "lon": -77.041034,
+   "kind": "amenity/school",
+   "name": "Benjamin Galecio Mattos",
+   "tags": {
+    "name": "Benjamin Galecio Mattos",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/4351715008",
+   "lat": -12.060694,
+   "lon": -77.029507,
+   "kind": "shop/car_parts",
+   "name": "Benvenuto",
+   "tags": {
+    "name": "Benvenuto",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "node/4356800764",
+   "lat": -12.059492,
+   "lon": -77.028421,
+   "kind": "shop/bicycle",
+   "name": "Bian's",
+   "tags": {
+    "name": "Bian's",
+    "shop": "bicycle",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/11987993106",
+   "lat": -12.056503,
+   "lon": -77.037491,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM - Shitcoins.club",
+   "tags": {
+    "name": "Bitcoin ATM - Shitcoins.club",
+    "amenity": "atm",
+    "addr:street": "Avenida Garcilaso de la Vega",
+    "addr:housenumber": "1337",
+    "addr:postcode": "15001",
+    "addr:city": "Lima",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+51 1 6419247",
+    "website": "https://shitcoins.club/"
+   }
+  },
+  {
+   "id": "node/4353121060",
+   "lat": -12.062377,
+   "lon": -77.029596,
+   "kind": "shop/yes",
+   "name": "bitel",
+   "tags": {
+    "name": "bitel",
+    "shop": "yes",
+    "addr:street": "Avenida Manco Cápac",
+    "addr:housenumber": "338"
+   }
+  },
+  {
+   "id": "node/12764574250",
+   "lat": -12.053634,
+   "lon": -77.043953,
+   "kind": "shop/convenience",
+   "name": "Bodega Dann",
+   "tags": {
+    "name": "Bodega Dann",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/2485238556",
+   "lat": -12.050948,
+   "lon": -77.035359,
+   "kind": "amenity/restaurant",
+   "name": "Bolivar",
+   "tags": {
+    "name": "Bolivar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4344816866",
+   "lat": -12.066316,
+   "lon": -77.037479,
+   "kind": "shop/yes",
+   "name": "Boston",
+   "tags": {
+    "name": "Boston",
+    "shop": "yes",
+    "addr:street": "Avenida Arequipa",
+    "addr:housenumber": "242",
+    "addr:city": "Santa Beatriz"
+   }
+  },
+  {
+   "id": "way/435520967",
+   "lat": -12.051095,
+   "lon": -77.042741,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Antonio",
+   "tags": {
+    "name": "Botica Antonio",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4341802539",
+   "lat": -12.065511,
+   "lon": -77.045566,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Brisey",
+   "tags": {
+    "name": "Botica Brisey",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Avenida Brasil",
+    "addr:housenumber": "600",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "way/435520968",
+   "lat": -12.051136,
+   "lon": -77.042734,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Eli Farma",
+   "tags": {
+    "name": "Botica Eli Farma",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "node/4351714851",
+   "lat": -12.062243,
+   "lon": -77.029302,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Hansel y Gretel",
+   "tags": {
+    "name": "Botica Hansel y Gretel",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "way/437501480",
+   "lat": -12.059497,
+   "lon": -77.030028,
+   "kind": "amenity/pharmacy",
+   "name": "Botica La Victoria",
+   "tags": {
+    "name": "Botica La Victoria",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida Manco Cápac",
+    "addr:housenumber": "104"
+   }
+  },
+  {
+   "id": "way/435495086",
+   "lat": -12.050954,
+   "lon": -77.042996,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Loayza",
+   "tags": {
+    "name": "Botica Loayza",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Jirón Zorritos",
+    "addr:housenumber": "147",
+    "addr:city": "Lima",
+    "phone": "+51 1 332 4795"
+   }
+  },
+  {
+   "id": "node/7300592186",
+   "lat": -12.057734,
+   "lon": -77.028674,
+   "kind": "amenity/pharmacy",
+   "name": "Botica Montevideo",
+   "tags": {
+    "name": "Botica Montevideo",
+    "amenity": "pharmacy",
+    "addr:street": "Jirón Ayacucho",
+    "addr:housenumber": "1100",
+    "opening_hours": "Mo-Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/4336001429",
+   "lat": -12.053044,
+   "lon": -77.029682,
+   "kind": "amenity/pharmacy",
+   "name": "Boticas Del Dr. Simi",
+   "tags": {
+    "name": "Boticas Del Dr. Simi",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4336195961",
+   "lat": -12.055108,
+   "lon": -77.046687,
+   "kind": "amenity/pharmacy",
+   "name": "Boticas Perú",
+   "tags": {
+    "name": "Boticas Perú",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4334291136",
+   "lat": -12.051567,
+   "lon": -77.042586,
+   "kind": "amenity/pharmacy",
+   "name": "Boticas y Salud",
+   "tags": {
+    "name": "Boticas y Salud",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4334597701",
+   "lat": -12.05286,
+   "lon": -77.029576,
+   "kind": "amenity/pharmacy",
+   "name": "Boticas y Salud",
+   "tags": {
+    "name": "Boticas y Salud",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4336154426",
+   "lat": -12.054664,
+   "lon": -77.042564,
+   "kind": "amenity/pharmacy",
+   "name": "Boticas y Salud",
+   "tags": {
+    "name": "Boticas y Salud",
+    "amenity": "pharmacy"
+   }
+  },
+  {
+   "id": "node/4334478705",
+   "lat": -12.055727,
+   "lon": -77.038459,
+   "kind": "shop/yes",
+   "name": "Bravazo",
+   "tags": {
+    "name": "Bravazo",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4337783233",
+   "lat": -12.064018,
+   "lon": -77.045009,
+   "kind": "amenity/clinic",
+   "name": "Brevetes",
+   "tags": {
+    "name": "Brevetes",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "node/4229063029",
+   "lat": -12.050099,
+   "lon": -77.035527,
+   "kind": "amenity/university",
+   "name": "Britanico",
+   "tags": {
+    "name": "Britanico",
+    "amenity": "university",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/1398991712",
+   "lat": -12.050205,
+   "lon": -77.034164,
+   "kind": "amenity/pharmacy",
+   "name": "BTL",
+   "tags": {
+    "name": "BTL",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:30-20:00"
+   }
+  },
+  {
+   "id": "node/6264624191",
+   "lat": -12.061948,
+   "lon": -77.03847,
+   "kind": "amenity/restaurant",
+   "name": "Bufet criollo kasamama",
+   "tags": {
+    "name": "Bufet criollo kasamama",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4042685264",
+   "lat": -12.056358,
+   "lon": -77.037379,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4353121023",
+   "lat": -12.056695,
+   "lon": -77.029584,
+   "kind": "shop/yes",
+   "name": "C.C. Leticia",
+   "tags": {
+    "name": "C.C. Leticia",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4415198792",
+   "lat": -12.06301,
+   "lon": -77.047341,
+   "kind": "shop/beauty",
+   "name": "C&A",
+   "tags": {
+    "name": "C&A",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/4119489601",
+   "lat": -12.054211,
+   "lon": -77.037263,
+   "kind": "shop/computer",
+   "name": "C&C Computer Service S.A.C.",
+   "tags": {
+    "name": "C&C Computer Service S.A.C.",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "node/4359577234",
+   "lat": -12.070516,
+   "lon": -77.036816,
+   "kind": "amenity/cafe",
+   "name": "Cafeteria UTP",
+   "tags": {
+    "name": "Cafeteria UTP",
+    "amenity": "cafe",
+    "addr:city": "Santa Beatriz"
+   }
+  },
+  {
+   "id": "node/6293737755",
+   "lat": -12.062601,
+   "lon": -77.036857,
+   "kind": "amenity/cafe",
+   "name": "Cafetín",
+   "tags": {
+    "name": "Cafetín",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4333946156",
+   "lat": -12.056016,
+   "lon": -77.030136,
+   "kind": "amenity/bank",
+   "name": "Caja Huancayo",
+   "tags": {
+    "name": "Caja Huancayo",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13071896216",
+   "lat": -12.04936,
+   "lon": -77.038498,
+   "kind": "amenity/bank",
+   "name": "Caja Metropolitana",
+   "tags": {
+    "name": "Caja Metropolitana",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/4336001462",
+   "lat": -12.049362,
+   "lon": -77.037904,
+   "kind": "amenity/bank",
+   "name": "Caja Piura",
+   "tags": {
+    "name": "Caja Piura",
+    "amenity": "bank",
+    "addr:street": "Avenida Nicolas de Pierola",
+    "addr:housenumber": "607",
+    "addr:postcode": "01",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/7180773887",
+   "lat": -12.064873,
+   "lon": -77.031511,
+   "kind": "amenity/restaurant",
+   "name": "Caldo gallina nocturno",
+   "tags": {
+    "name": "Caldo gallina nocturno",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Jaime Bausate y Meza",
+    "addr:housenumber": "240 A"
+   }
+  },
+  {
+   "id": "node/4344555369",
+   "lat": -12.067075,
+   "lon": -77.036091,
+   "kind": "shop/yes",
+   "name": "Caleta Marina",
+   "tags": {
+    "name": "Caleta Marina",
+    "shop": "yes",
+    "addr:street": "Avenida Petit Thouars"
+   }
+  },
+  {
+   "id": "node/4344676643",
+   "lat": -12.068089,
+   "lon": -77.037987,
+   "kind": "amenity/restaurant",
+   "name": "Calypso",
+   "tags": {
+    "name": "Calypso",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Alvarez de Arenales",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "node/7003130894",
+   "lat": -12.066627,
+   "lon": -77.035008,
+   "kind": "tourism/hotel",
+   "name": "Camp nou",
+   "tags": {
+    "name": "Camp nou",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "relation/6142740",
+   "lat": -12.068017,
+   "lon": -77.041783,
+   "kind": "leisure/park",
+   "name": "Campo de Marte",
+   "tags": {
+    "name": "Campo de Marte",
+    "leisure": "park",
+    "addr:postcode": "15072",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "node/4405186507",
+   "lat": -12.055311,
+   "lon": -77.031698,
+   "kind": "shop/mall",
+   "name": "Campo ferial San Marcos",
+   "tags": {
+    "name": "Campo ferial San Marcos",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "way/307664857",
+   "lat": -12.064188,
+   "lon": -77.043915,
+   "kind": "leisure/sports_centre",
+   "name": "Cancha 3 - Lima High School",
+   "tags": {
+    "name": "Cancha 3 - Lima High School",
+    "leisure": "sports_centre"
+   }
+  },
+  {
+   "id": "node/4418246293",
+   "lat": -12.059167,
+   "lon": -77.032568,
+   "kind": "shop/computer",
+   "name": "canleb sac",
+   "tags": {
+    "name": "canleb sac",
+    "shop": "computer",
+    "addr:street": "Avenida Almirante Miguel Grau",
+    "addr:housenumber": "243",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "phone": "+51 1 4916052"
+   }
+  },
+  {
+   "id": "node/4334162865",
+   "lat": -12.053676,
+   "lon": -77.033635,
+   "kind": "shop/yes",
+   "name": "Capier Market",
+   "tags": {
+    "name": "Capier Market",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4334302264",
+   "lat": -12.055076,
+   "lon": -77.042248,
+   "kind": "amenity/casino",
+   "name": "Carrusel",
+   "tags": {
+    "name": "Carrusel",
+    "amenity": "casino",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "node/1932068149",
+   "lat": -12.063876,
+   "lon": -77.038975,
+   "kind": "tourism/museum",
+   "name": "Casa Museo José Carlos Mariátegui",
+   "tags": {
+    "name": "Casa Museo José Carlos Mariátegui",
+    "tourism": "museum",
+    "addr:street": "Jirón Washington",
+    "addr:housenumber": "1938",
+    "addr:city": "Lima",
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-17:45; Sa 09:00-13:00",
+    "phone": "+51 1 3306074",
+    "website": "http://museos.cultura.pe/museos/casa-museo-jos%C3%A9-carlos-mari%C3%A1tegui"
+   }
+  },
+  {
+   "id": "node/4201532489",
+   "lat": -12.056806,
+   "lon": -77.042304,
+   "kind": "amenity/nightclub",
+   "name": "Casanova gay",
+   "tags": {
+    "name": "Casanova gay",
+    "amenity": "nightclub"
+   }
+  },
+  {
+   "id": "node/4501734390",
+   "lat": -12.055153,
+   "lon": -77.038533,
+   "kind": "tourism/hotel",
+   "name": "Casino de la guardia civil",
+   "tags": {
+    "name": "Casino de la guardia civil",
+    "tourism": "hotel",
+    "addr:street": "avenida wilson",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/6293616345",
+   "lat": -12.063158,
+   "lon": -77.035566,
+   "kind": "tourism/attraction",
+   "name": "Casita del té",
+   "tags": {
+    "name": "Casita del té",
+    "tourism": "attraction",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/435384437",
+   "lat": -12.062733,
+   "lon": -77.040573,
+   "kind": "amenity/place_of_worship",
+   "name": "Catedral de Fe",
+   "tags": {
+    "name": "Catedral de Fe",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenida Guzman Blanco"
+   }
+  },
+  {
+   "id": "node/4379970489",
+   "lat": -12.060943,
+   "lon": -77.03396,
+   "kind": "amenity/bus_station",
+   "name": "Cavassa",
+   "tags": {
+    "name": "Cavassa",
+    "amenity": "bus_station",
+    "addr:street": "Jirón Antonio Raimondi",
+    "addr:city": "La Victoria"
+   }
+  },
+  {
+   "id": "node/2054044510",
+   "lat": -12.0521,
+   "lon": -77.04249,
+   "kind": "amenity/school",
+   "name": "CEBA Andres Bello",
+   "tags": {
+    "name": "CEBA Andres Bello",
+    "amenity": "school",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1006"
+   }
+  },
+  {
+   "id": "node/2054044511",
+   "lat": -12.05777,
+   "lon": -77.04747,
+   "kind": "amenity/school",
+   "name": "CEBA Ceba - Pronoepsa Portugal",
+   "tags": {
+    "name": "CEBA Ceba - Pronoepsa Portugal",
+    "amenity": "school",
+    "addr:street": "Republica De Portugal",
+    "addr:housenumber": "525",
+    "addr:postcode": "15082",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "node/2054044512",
+   "lat": -12.05734,
+   "lon": -77.04219,
+   "kind": "amenity/school",
+   "name": "CEBA Guadalupe",
+   "tags": {
+    "name": "CEBA Guadalupe",
+    "amenity": "school",
+    "addr:street": "Avenida Republica De Portugal",
+    "addr:housenumber": "119"
+   }
+  },
+  {
+   "id": "node/5593013353",
+   "lat": -12.063162,
+   "lon": -77.04024,
+   "kind": "amenity/school",
+   "name": "Celdep",
+   "tags": {
+    "name": "Celdep",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/413025636",
+   "lat": -12.058377,
+   "lon": -77.039808,
+   "kind": "amenity/police",
+   "name": "Central Operativa de Investigación Policial",
+   "tags": {
+    "name": "Central Operativa de Investigación Policial",
+    "amenity": "police",
+    "addr:street": "Avenida España",
+    "addr:housenumber": "323",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/435382192",
+   "lat": -12.064262,
+   "lon": -77.035708,
+   "kind": "shop/yes",
+   "name": "Centro Comercial 28 de Julio",
+   "tags": {
+    "name": "Centro Comercial 28 de Julio",
+    "shop": "yes",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "way/412300807",
+   "lat": -12.057422,
+   "lon": -77.029332,
+   "kind": "shop/mall",
+   "name": "Centro Comercial 5 Continentes",
+   "tags": {
+    "name": "Centro Comercial 5 Continentes",
+    "shop": "mall",
+    "addr:street": "Jirón Montevideo",
+    "addr:housenumber": "665",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Su 08:00-22:00"
+   }
+  },
+  {
+   "id": "relation/12110566",
+   "lat": -12.054912,
+   "lon": -77.037053,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Centro Lima",
+   "tags": {
+    "name": "Centro Comercial Centro Lima",
+    "shop": "mall",
+    "addr:street": "Avenida Bolivia",
+    "addr:housenumber": "148",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Sa 09:00-21:00",
+    "contact:phone": "+511 4999841",
+    "contact:website": "http://www.centrolima.net/"
+   }
+  },
+  {
+   "id": "node/4399296579",
+   "lat": -12.057763,
+   "lon": -77.028333,
+   "kind": "shop/shoes",
+   "name": "Centro comercial del calzado",
+   "tags": {
+    "name": "Centro comercial del calzado",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "way/406629773",
+   "lat": -12.054195,
+   "lon": -77.029486,
+   "kind": "shop/mall",
+   "name": "Centro Comercial El Hueco",
+   "tags": {
+    "name": "Centro Comercial El Hueco",
+    "shop": "mall",
+    "addr:street": "Avenida Abancay",
+    "addr:city": "Barrios Altos"
+   }
+  },
+  {
+   "id": "way/437901909",
+   "lat": -12.059257,
+   "lon": -77.028536,
+   "kind": "amenity/marketplace",
+   "name": "Centro Comercial El Nuevo Mundo de La Importación",
+   "tags": {
+    "name": "Centro Comercial El Nuevo Mundo de La Importación",
+    "amenity": "marketplace"
+   }
+  },
+  {
+   "id": "way/442240099",
+   "lat": -12.057133,
+   "lon": -77.028352,
+   "kind": "shop/mall",
+   "name": "Centro Comercial El Zapatón",
+   "tags": {
+    "name": "Centro Comercial El Zapatón",
+    "shop": "mall",
+    "addr:street": "Jirón Ayacucho",
+    "addr:housenumber": "1069",
+    "addr:city": "Cercado de Lima",
+    "website": "http://elzapaton.com/"
+   }
+  },
+  {
+   "id": "way/435533334",
+   "lat": -12.055058,
+   "lon": -77.03498,
+   "kind": "shop/hardware",
+   "name": "Centro Comercial Electro Ferretero Paruro II",
+   "tags": {
+    "name": "Centro Comercial Electro Ferretero Paruro II",
+    "shop": "hardware"
+   }
+  },
+  {
+   "id": "way/291979446",
+   "lat": -12.052661,
+   "lon": -77.032433,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Lima Park",
+   "tags": {
+    "name": "Centro Comercial Lima Park",
+    "shop": "mall",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/8346296217",
+   "lat": -12.059034,
+   "lon": -77.027372,
+   "kind": "shop/clothes",
+   "name": "Centro Comercial Marlon Magaly",
+   "tags": {
+    "name": "Centro Comercial Marlon Magaly",
+    "shop": "clothes",
+    "addr:street": "Avenida Almirante Miguel Grau"
+   }
+  },
+  {
+   "id": "way/412300809",
+   "lat": -12.05807,
+   "lon": -77.030489,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Montevideo",
+   "tags": {
+    "name": "Centro Comercial Montevideo",
+    "shop": "mall",
+    "addr:street": "Jirón Montevideo",
+    "addr:housenumber": "590",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/176912191",
+   "lat": -12.061654,
+   "lon": -77.033502,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Polvos Azules",
+   "tags": {
+    "name": "Centro Comercial Polvos Azules",
+    "shop": "mall",
+    "addr:street": "Paseo de la República",
+    "addr:housenumber": "400",
+    "addr:city": "La Victoria",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+51 1 3323140"
+   }
+  },
+  {
+   "id": "way/291979616",
+   "lat": -12.056095,
+   "lon": -77.029178,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Polvos Blancos",
+   "tags": {
+    "name": "Centro Comercial Polvos Blancos",
+    "shop": "mall",
+    "addr:street": "Jirón Ayacucho",
+    "addr:housenumber": "942",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/438201967",
+   "lat": -12.059901,
+   "lon": -77.028433,
+   "kind": "shop/bicycle",
+   "name": "Centro Comercial Real Pemier",
+   "tags": {
+    "name": "Centro Comercial Real Pemier",
+    "shop": "bicycle",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/412300803",
+   "lat": -12.058583,
+   "lon": -77.029648,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Señor de Luren",
+   "tags": {
+    "name": "Centro Comercial Señor de Luren",
+    "shop": "mall",
+    "addr:street": "Avenida Abancay",
+    "addr:housenumber": "1167",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Su 08:00-22:00"
+   }
+  },
+  {
+   "id": "way/435480022",
+   "lat": -12.058061,
+   "lon": -77.029735,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Sumac Fashion",
+   "tags": {
+    "name": "Centro Comercial Sumac Fashion",
+    "shop": "mall",
+    "addr:street": "Avenida Abancay",
+    "addr:housenumber": "1113 - 1119 - 1129 - 1135",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/412300808",
+   "lat": -12.057507,
+   "lon": -77.030331,
+   "kind": "shop/mall",
+   "name": "Centro Comercial Unicachi",
+   "tags": {
+    "name": "Centro Comercial Unicachi",
+    "shop": "mall",
+    "addr:street": "Avenida Abancay",
+    "addr:city": "Barrios Altos"
+   }
+  },
+  {
+   "id": "node/931520830",
+   "lat": -12.070548,
+   "lon": -77.037371,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural de España",
+   "tags": {
+    "name": "Centro Cultural de España",
+    "amenity": "arts_centre",
+    "addr:street": "Natalio Sánchez",
+    "addr:housenumber": "181",
+    "addr:city": "Santa Beatriz",
+    "opening_hours": "Tu-Su 12:00-22:00",
+    "phone": "+511 3300412",
+    "website": "https://ccelima.org/"
+   }
+  },
+  {
+   "id": "node/7865962055",
+   "lat": -12.065437,
+   "lon": -77.034812,
+   "kind": "office/educational_institution",
+   "name": "Centro Cultural Sama",
+   "tags": {
+    "name": "Centro Cultural Sama",
+    "office": "educational_institution",
+    "addr:street": "Parque Hernán Verarde",
+    "addr:housenumber": "97"
+   }
+  },
+  {
+   "id": "way/307057787",
+   "lat": -12.066708,
+   "lon": -77.0429,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural Servulo Gutierrez",
+   "tags": {
+    "name": "Centro Cultural Servulo Gutierrez",
+    "amenity": "arts_centre",
+    "addr:street": "Avenida Horacio Urteaga",
+    "addr:housenumber": "535",
+    "addr:city": "Jesús María",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "website": "https://www.enlima.pe/lugares/centro-cultural-s-rvulo-guti-rrez"
+   }
+  },
+  {
+   "id": "node/5491653552",
+   "lat": -12.056515,
+   "lon": -77.04285,
+   "kind": "amenity/arts_centre",
+   "name": "Centro Cultural UCH",
+   "tags": {
+    "name": "Centro Cultural UCH",
+    "amenity": "arts_centre",
+    "addr:street": "Avenida Bolívar",
+    "addr:housenumber": "537",
+    "phone": "+51 1 7151533",
+    "website": "https://www.uch.edu.pe/centro-cultural/inicio"
+   }
+  },
+  {
+   "id": "node/4790590523",
+   "lat": -12.064992,
+   "lon": -77.035338,
+   "kind": "amenity/school",
+   "name": "Centro Cultural UTP",
+   "tags": {
+    "name": "Centro Cultural UTP",
+    "amenity": "school",
+    "addr:street": "Hernan Velarde",
+    "addr:housenumber": "179"
+   }
+  },
+  {
+   "id": "node/4334597709",
+   "lat": -12.055243,
+   "lon": -77.032165,
+   "kind": "office/lawyer",
+   "name": "Centro de Conciliación",
+   "tags": {
+    "name": "Centro de Conciliación",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/5046971904",
+   "lat": -12.05311,
+   "lon": -77.030884,
+   "kind": "office/yes",
+   "name": "Centro de conciliación extrajudicial",
+   "tags": {
+    "name": "Centro de conciliación extrajudicial",
+    "office": "yes",
+    "addr:street": "Apurimac",
+    "addr:housenumber": "459",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4332968774",
+   "lat": -12.064082,
+   "lon": -77.035061,
+   "kind": "office/yes",
+   "name": "Centro de Conciliación y Arbitraje",
+   "tags": {
+    "name": "Centro de Conciliación y Arbitraje",
+    "office": "yes",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:city": "Santa Beatriz"
+   }
+  },
+  {
+   "id": "node/5468216412",
+   "lat": -12.058816,
+   "lon": -77.041386,
+   "kind": "amenity/community_centre",
+   "name": "Centro de Convenciones Festiva",
+   "tags": {
+    "name": "Centro de Convenciones Festiva",
+    "amenity": "community_centre",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1439",
+    "addr:city": "Cercado de Lima",
+    "phone": "+51 994 235 784"
+   }
+  },
+  {
+   "id": "way/435527921",
+   "lat": -12.058764,
+   "lon": -77.041364,
+   "kind": "amenity/events_venue",
+   "name": "Centro de Convention Festiva",
+   "tags": {
+    "name": "Centro de Convention Festiva",
+    "amenity": "events_venue",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "relation/9699398",
+   "lat": -12.05941,
+   "lon": -77.037091,
+   "kind": "tourism/museum",
+   "name": "Centro de Estudios Histórico-Militares",
+   "tags": {
+    "name": "Centro de Estudios Histórico-Militares",
+    "tourism": "museum",
+    "addr:street": "Avenida 9 de Diciembre",
+    "addr:housenumber": "150",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/836181610",
+   "lat": -12.061144,
+   "lon": -77.032075,
+   "kind": "amenity/clinic",
+   "name": "Centro de Salud Max Arias Schreiber",
+   "tags": {
+    "name": "Centro de Salud Max Arias Schreiber",
+    "amenity": "clinic",
+    "addr:street": "Jirón Antonio Raimondi",
+    "addr:housenumber": "220"
+   }
+  },
+  {
+   "id": "node/8412649674",
+   "lat": -12.059105,
+   "lon": -77.040109,
+   "kind": "amenity/clinic",
+   "name": "Centro Medico Ancije",
+   "tags": {
+    "name": "Centro Medico Ancije",
+    "amenity": "clinic",
+    "addr:street": "Jirón Chota",
+    "addr:housenumber": "1449",
+    "phone": "+51 1 3321603"
+   }
+  },
+  {
+   "id": "node/4336195971",
+   "lat": -12.05502,
+   "lon": -77.047114,
+   "kind": "amenity/pharmacy",
+   "name": "Centro Naturista",
+   "tags": {
+    "name": "Centro Naturista",
+    "amenity": "pharmacy",
+    "addr:street": "Avenida República de Venezuela",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/435385729",
+   "lat": -12.063012,
+   "lon": -77.043483,
+   "kind": "amenity/doctors",
+   "name": "Centro Nuerológico",
+   "tags": {
+    "name": "Centro Nuerológico",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "node/4336195920",
+   "lat": -12.054884,
+   "lon": -77.045472,
+   "kind": "shop/optician",
+   "name": "Centro Optico Sower",
+   "tags": {
+    "name": "Centro Optico Sower",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/4341802544",
+   "lat": -12.065392,
+   "lon": -77.044978,
+   "kind": "shop/yes",
+   "name": "Centro Ortopedico Vicente",
+   "tags": {
+    "name": "Centro Ortopedico Vicente",
+    "shop": "yes",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/12610361133",
+   "lat": -12.060579,
+   "lon": -77.048003,
+   "kind": "amenity/community_centre",
+   "name": "Centro Social Cultural Musical Breña",
+   "tags": {
+    "name": "Centro Social Cultural Musical Breña",
+    "amenity": "community_centre"
+   }
+  },
+  {
+   "id": "way/435527918",
+   "lat": -12.06055,
+   "lon": -77.03978,
+   "kind": "amenity/school",
+   "name": "CEO Mariano Melgar",
+   "tags": {
+    "name": "CEO Mariano Melgar",
+    "amenity": "school",
+    "addr:street": "Avenida 9 de Diciembre",
+    "addr:housenumber": "371",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/5592986243",
+   "lat": -12.055695,
+   "lon": -77.042222,
+   "kind": "amenity/school",
+   "name": "Cesca",
+   "tags": {
+    "name": "Cesca",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/393250200",
+   "lat": -12.05444,
+   "lon": -77.038131,
+   "kind": "office/educational_institution",
+   "name": "CESCA",
+   "tags": {
+    "name": "CESCA",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/2054044516",
+   "lat": -12.055697,
+   "lon": -77.0422,
+   "kind": "amenity/college",
+   "name": "CETPRO Cicex Special English Institute",
+   "tags": {
+    "name": "CETPRO Cicex Special English Institute",
+    "amenity": "college",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1268"
+   }
+  },
+  {
+   "id": "node/1907381914",
+   "lat": -12.0598,
+   "lon": -77.03926,
+   "kind": "amenity/college",
+   "name": "CETPRO CREATEC",
+   "tags": {
+    "name": "CETPRO CREATEC",
+    "amenity": "college",
+    "addr:street": "Avenida Paseo Colón",
+    "addr:housenumber": "318"
+   }
+  },
+  {
+   "id": "node/2054044517",
+   "lat": -12.0577,
+   "lon": -77.04204,
+   "kind": "amenity/college",
+   "name": "CETPRO Intefor",
+   "tags": {
+    "name": "CETPRO Intefor",
+    "amenity": "college",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1378"
+   }
+  },
+  {
+   "id": "node/2054044518",
+   "lat": -12.063074,
+   "lon": -77.044384,
+   "kind": "amenity/college",
+   "name": "CETPRO María Auxiliadora",
+   "tags": {
+    "name": "CETPRO María Auxiliadora",
+    "amenity": "college",
+    "addr:street": "Avenida Brasil",
+    "addr:housenumber": "450"
+   }
+  },
+  {
+   "id": "node/2054044521",
+   "lat": -12.060788,
+   "lon": -77.045095,
+   "kind": "amenity/college",
+   "name": "CETPRO Saturnino Lopez Novoa",
+   "tags": {
+    "name": "CETPRO Saturnino Lopez Novoa",
+    "amenity": "college",
+    "addr:street": "Avenida Brasil",
+    "addr:housenumber": "496"
+   }
+  },
+  {
+   "id": "node/2054044522",
+   "lat": -12.0571,
+   "lon": -77.04208,
+   "kind": "amenity/college",
+   "name": "CETPRO Tecom",
+   "tags": {
+    "name": "CETPRO Tecom",
+    "amenity": "college",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1346"
+   }
+  },
+  {
+   "id": "node/7020369785",
+   "lat": -12.051442,
+   "lon": -77.031487,
+   "kind": "amenity/restaurant",
+   "name": "Cevicheria El Otro Gramadal",
+   "tags": {
+    "name": "Cevicheria El Otro Gramadal",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/434585037",
+   "lat": -12.058253,
+   "lon": -77.042155,
+   "kind": "amenity/restaurant",
+   "name": "cevicheria la olla marina",
+   "tags": {
+    "name": "cevicheria la olla marina",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4337210014",
+   "lat": -12.050103,
+   "lon": -77.04122,
+   "kind": "amenity/restaurant",
+   "name": "Chef Paul",
+   "tags": {
+    "name": "Chef Paul",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4346230993",
+   "lat": -12.06787,
+   "lon": -77.038327,
+   "kind": "amenity/restaurant",
+   "name": "Chicharroneria",
+   "tags": {
+    "name": "Chicharroneria",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4336195947",
+   "lat": -12.055009,
+   "lon": -77.046181,
+   "kind": "amenity/restaurant",
+   "name": "Chifa",
+   "tags": {
+    "name": "Chifa",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4399296479",
+   "lat": -12.057205,
+   "lon": -77.033038,
+   "kind": "amenity/restaurant",
+   "name": "Chifa",
+   "tags": {
+    "name": "Chifa",
+    "amenity": "restaurant",
+    "addr:street": "Miguel Aljovín",
+    "addr:housenumber": "301"
+   }
+  },
+  {
+   "id": "node/4334194818",
+   "lat": -12.065004,
+   "lon": -77.044444,
+   "kind": "amenity/restaurant",
+   "name": "Chifa América",
+   "tags": {
+    "name": "Chifa América",
+    "amenity": "restaurant",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/4351715021",
+   "lat": -12.059687,
+   "lon": -77.029627,
+   "kind": "amenity/restaurant",
+   "name": "Chifa El Delicioso",
+   "tags": {
+    "name": "Chifa El Delicioso",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4344763851",
+   "lat": -12.065651,
+   "lon": -77.036023,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Fulin",
+   "tags": {
+    "name": "Chifa Fulin",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Petit Thouars"
+   }
+  },
+  {
+   "id": "node/4336195901",
+   "lat": -12.05485,
+   "lon": -77.044847,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Guo",
+   "tags": {
+    "name": "Chifa Guo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4336195967",
+   "lat": -12.055028,
+   "lon": -77.047198,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Hong Xing",
+   "tags": {
+    "name": "Chifa Hong Xing",
+    "amenity": "restaurant",
+    "addr:street": "Avenida República de Venezuela",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/438204586",
+   "lat": -12.062305,
+   "lon": -77.028105,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Hong Xuan",
+   "tags": {
+    "name": "Chifa Hong Xuan",
+    "amenity": "restaurant",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/8840402017",
+   "lat": -12.064741,
+   "lon": -77.029441,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Kin Fu",
+   "tags": {
+    "name": "Chifa Kin Fu",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Jaime Bausate y Meza",
+    "addr:housenumber": "396"
+   }
+  },
+  {
+   "id": "node/4356803416",
+   "lat": -12.061498,
+   "lon": -77.027959,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Lucky",
+   "tags": {
+    "name": "Chifa Lucky",
+    "amenity": "restaurant",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/4353165795",
+   "lat": -12.059872,
+   "lon": -77.029931,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Mei Wei",
+   "tags": {
+    "name": "Chifa Mei Wei",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4344676657",
+   "lat": -12.069623,
+   "lon": -77.037737,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Oriental",
+   "tags": {
+    "name": "Chifa Oriental",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Alvarez de Arenales",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "node/4336195928",
+   "lat": -12.054899,
+   "lon": -77.045627,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Real",
+   "tags": {
+    "name": "Chifa Real",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6109869475",
+   "lat": -12.062979,
+   "lon": -77.030006,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Susu",
+   "tags": {
+    "name": "Chifa Susu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4336195936",
+   "lat": -12.054919,
+   "lon": -77.045885,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Ten Sen",
+   "tags": {
+    "name": "Chifa Ten Sen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4334670717",
+   "lat": -12.05454,
+   "lon": -77.044067,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Ton Fong",
+   "tags": {
+    "name": "Chifa Ton Fong",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4351715020",
+   "lat": -12.05977,
+   "lon": -77.029608,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Wan Fa",
+   "tags": {
+    "name": "Chifa Wan Fa",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Manco Cápac",
+    "addr:housenumber": "151"
+   }
+  },
+  {
+   "id": "node/6120083040",
+   "lat": -12.065242,
+   "lon": -77.043991,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Xin Yuan",
+   "tags": {
+    "name": "Chifa Xin Yuan",
+    "amenity": "restaurant",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:housenumber": "222",
+    "addr:city": "Jesús María",
+    "opening_hours": "Mo-Su 11:30-23:00"
+   }
+  },
+  {
+   "id": "node/4346342337",
+   "lat": -12.070584,
+   "lon": -77.037873,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Yang Cheng",
+   "tags": {
+    "name": "Chifa Yang Cheng",
+    "amenity": "restaurant",
+    "addr:street": "Avenida Alvarez de Arenales",
+    "addr:city": "Jesús María"
+   }
+  },
+  {
+   "id": "node/12844725126",
+   "lat": -12.070559,
+   "lon": -77.037875,
+   "kind": "amenity/restaurant",
+   "name": "CHIFA YANG CHENG",
+   "tags": {
+    "name": "CHIFA YANG CHENG",
+    "amenity": "restaurant",
+    "addr:street": "Natalio Sánchez",
+    "addr:housenumber": "219",
+    "addr:postcode": "15072",
+    "addr:city": "Jesús María",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+017190724"
+   }
+  },
+  {
+   "id": "node/4333946145",
+   "lat": -12.058298,
+   "lon": -77.029831,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Yi Dong",
+   "tags": {
+    "name": "Chifa Yi Dong",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4351714846",
+   "lat": -12.062314,
+   "lon": -77.02928,
+   "kind": "amenity/restaurant",
+   "name": "Chifa Yong Xing Cheng",
+   "tags": {
+    "name": "Chifa Yong Xing Cheng",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9389727817",
+   "lat": -12.056349,
+   "lon": -77.036808,
+   "kind": "amenity/restaurant",
+   "name": "Chili's",
+   "tags": {
+    "name": "Chili's",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4595581314",
+   "lat": -12.056356,
+   "lon": -77.037336,
+   "kind": "amenity/fast_food",
+   "name": "China Wok",
+   "tags": {
+    "name": "China Wok",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/4143535450",
+   "lat": -12.051059,
+   "lon": -77.040864,
+   "kind": "office/educational_institution",
+   "name": "CICAT-Salud",
+   "tags": {
+    "name": "CICAT-Salud",
+    "office": "educational_institution",
+    "addr:street": "Jirón Chota",
+    "addr:housenumber": "1281",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4334174873",
+   "lat": -12.052034,
+   "lon": -77.038833,
+   "kind": "office/educational_institution",
+   "name": "Cima's",
+   "tags": {
+    "name": "Cima's",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "way/410083898",
+   "lat": -12.054667,
+   "lon": -77.038635,
+   "kind": "office/educational_institution",
+   "name": "Cima's",
+   "tags": {
+    "name": "Cima's",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "way/194898805",
+   "lat": -12.053923,
+   "lon": -77.043643,
+   "kind": "amenity/cinema",
+   "name": "Cine Star",
+   "tags": {
+    "name": "Cine Star",
+    "amenity": "cinema",
+    "addr:street": "Jirón Iquique",
+    "addr:housenumber": "315",
+    "addr:postcode": "15082",
+    "addr:city": "Breña",
+    "phone": "+51 1 3311789"
+   }
+  },
+  {
+   "id": "way/180292688",
+   "lat": -12.050619,
+   "lon": -77.04012,
+   "kind": "amenity/cinema",
+   "name": "Cine Tauro",
+   "tags": {
+    "name": "Cine Tauro",
+    "amenity": "cinema",
+    "addr:street": "Avenida Washington",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/3542426248",
+   "lat": -12.050163,
+   "lon": -77.034132,
+   "kind": "amenity/cinema",
+   "name": "Cineplanet",
+   "tags": {
+    "name": "Cineplanet",
+    "amenity": "cinema",
+    "addr:street": "Jirón de la Unión",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4042685268",
+   "lat": -12.056303,
+   "lon": -77.03754,
+   "kind": "amenity/cinema",
+   "name": "Cineplanet",
+   "tags": {
+    "name": "Cineplanet",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "node/14262191602",
+   "lat": -12.056977,
+   "lon": -77.037308,
+   "kind": "shop/bakery",
+   "name": "Cinnabon",
+   "tags": {
+    "name": "Cinnabon",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/4351714872",
+   "lat": -12.061486,
+   "lon": -77.029404,
+   "kind": "shop/car_parts",
+   "name": "Cirepsa",
+   "tags": {
+    "name": "Cirepsa",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/1016994546",
+   "lat": -12.063365,
+   "lon": -77.033498,
+   "kind": "amenity/bus_station",
+   "name": "CIVA",
+   "tags": {
+    "name": "CIVA",
+    "amenity": "bus_station",
+    "website": "https://www.civa.com.pe/"
+   }
+  },
+  {
+   "id": "node/4399296519",
+   "lat": -12.058113,
+   "lon": -77.031379,
+   "kind": "tourism/hotel",
+   "name": "Civa Hostal",
+   "tags": {
+    "name": "Civa Hostal",
+    "tourism": "hotel",
+    "addr:street": "Jirón Montevideo",
+    "addr:housenumber": "100"
+   }
+  },
+  {
+   "id": "node/4344676662",
+   "lat": -12.069351,
+   "lon": -77.037782,
+   "kind": "amenity/cafe",
+   "name": "Clamore Café",
+   "tags": {
+    "name": "Clamore Café",
+    "amenity": "cafe",
+    "addr:street": "Avenida Alvarez de Arenales",
+    "addr:city": "Jesús María",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "website": "https://www.facebook.com/clamorecafe"
+   }
+  },
+  {
+   "id": "node/4341802536",
+   "lat": -12.065576,
+   "lon": -77.045621,
+   "kind": "shop/yes",
+   "name": "Clare Import",
+   "tags": {
+    "name": "Clare Import",
+    "shop": "yes",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "node/9389461786",
+   "lat": -12.05718,
+   "lon": -77.037192,
+   "kind": "shop/mobile_phone",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/9389615966",
+   "lat": -12.056413,
+   "lon": -77.0368,
+   "kind": "shop/mobile_phone",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/9390967309",
+   "lat": -12.056709,
+   "lon": -77.037397,
+   "kind": "shop/mobile_phone",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/9391037027",
+   "lat": -12.056763,
+   "lon": -77.037961,
+   "kind": "shop/mobile_phone",
+   "name": "Claro",
+   "tags": {
+    "name": "Claro",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/4586179883",
+   "lat": -12.05272,
+   "lon": -77.041904,
+   "kind": "amenity/clinic",
+   "name": "Clínica de cirugía de día Señor de los Milagros",
+   "tags": {
+    "name": "Clínica de cirugía de día Señor de los Milagros",
+    "amenity": "clinic",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1029",
+    "addr:city": "Cercado de Lima",
+    "phone": "+511 4313434"
+   }
+  },
+  {
+   "id": "way/75223325",
+   "lat": -12.058464,
+   "lon": -77.038667,
+   "kind": "amenity/hospital",
+   "name": "Clinica Internacional",
+   "tags": {
+    "name": "Clinica Internacional",
+    "amenity": "hospital",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:housenumber": "1420",
+    "addr:city": "Cercado de Lima",
+    "phone": "+51 1 619 6161",
+    "website": "https://www.clinicainternacional.com.pe/sede/lima/"
+   }
+  },
+  {
+   "id": "node/4335637487",
+   "lat": -12.050419,
+   "lon": -77.036837,
+   "kind": "amenity/clinic",
+   "name": "Clínica Internacional",
+   "tags": {
+    "name": "Clínica Internacional",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Avenida Nicolás de Pierola",
+    "addr:housenumber": "733"
+   }
+  },
+  {
+   "id": "way/476226205",
+   "lat": -12.057463,
+   "lon": -77.033902,
+   "kind": "amenity/hospital",
+   "name": "Clínica Maison de Sante",
+   "tags": {
+    "name": "Clínica Maison de Sante",
+    "amenity": "hospital"
+   }
+  },
+  {
+   "id": "way/449590605",
+   "lat": -12.067101,
+   "lon": -77.038755,
+   "kind": "leisure/sports_centre",
+   "name": "Club Lawn Tennis de la Exposición",
+   "tags": {
+    "name": "Club Lawn Tennis de la Exposición",
+    "leisure": "sports_centre",
+    "addr:street": "Avenida República de Chile",
+    "addr:housenumber": "254",
+    "addr:city": "Jesús María",
+    "phone": "+51 1 5126000",
+    "website": "http://www.clublawntennis.pe/"
+   }
+  },
+  {
+   "id": "node/7030649085",
+   "lat": -12.051779,
+   "lon": -77.035566,
+   "kind": "tourism/attraction",
+   "name": "Club Nacional",
+   "tags": {
+    "name": "Club Nacional",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/14011497101",
+   "lat": -12.060782,
+   "lon": -77.039028,
+   "kind": "amenity/bus_station",
+   "name": "Colectivos & minivan a Chosica",
+   "tags": {
+    "name": "Colectivos & minivan a Chosica",
+    "amenity": "bus_station",
+    "addr:street": "Jirón Washington"
+   }
+  },
+  {
+   "id": "node/4993021378",
+   "lat": -12.050631,
+   "lon": -77.039131,
+   "kind": "office/association",
+   "name": "Colegio de Sociólogos del Perú",
+   "tags": {
+    "name": "Colegio de Sociólogos del Perú",
+    "office": "association",
+    "addr:street": "Jirón Zepita",
+    "addr:housenumber": "423",
+    "addr:postcode": "01",
+    "addr:city": "Cercado de Lima",
+    "opening_hours": "Mo-Fr 10:00-17:00",
+    "phone": "+51941627553",
+    "website": "https://colegiodesociologosperu.org.pe/"
+   }
+  },
+  {
+   "id": "node/2054044542",
+   "lat": -12.05819,
+   "lon": -77.04348,
+   "kind": "amenity/school",
+   "name": "Colegio El Jardin de las Sonrisas",
+   "tags": {
+    "name": "Colegio El Jardin de las Sonrisas",
+    "amenity": "school",
+    "addr:street": "Avenida España",
+    "addr:housenumber": "634"
+   }
+  },
+  {
+   "id": "node/2054044566",
+   "lat": -12.053514,
+   "lon": -77.044374,
+   "kind": "amenity/school",
+   "name": "Colegio María de la Merced",
+   "tags": {
+    "name": "Colegio María de la Merced",
+    "amenity": "school",
+    "addr:street": "Carhuaz",
+    "addr:housenumber": "248",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "way/402156503",
+   "lat": -12.062138,
+   "lon": -77.043478,
+   "kind": "office/educational_institution",
+   "name": "Colegio Salesiano",
+   "tags": {
+    "name": "Colegio Salesiano",
+    "office": "educational_institution",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "way/434585032",
+   "lat": -12.059748,
+   "lon": -77.040768,
+   "kind": "amenity/school",
+   "name": "Colegios Nicolas Copernico",
+   "tags": {
+    "name": "Colegios Nicolas Copernico",
+    "amenity": "school",
+    "addr:street": "Avenida 9 de Diciembre"
+   }
+  },
+  {
+   "id": "node/4415147720",
+   "lat": -12.061045,
+   "lon": -77.045561,
+   "kind": "leisure/sports_centre",
+   "name": "Coliseo salesial Don Bosco",
+   "tags": {
+    "name": "Coliseo salesial Don Bosco",
+    "leisure": "sports_centre",
+    "addr:street": "Jirón Don Bosco",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "way/435510758",
+   "lat": -12.064301,
+   "lon": -77.039608,
+   "kind": "shop/car_parts",
+   "name": "Comanpar",
+   "tags": {
+    "name": "Comanpar",
+    "shop": "car_parts",
+    "addr:street": "Avenida 28 de Julio",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/4336195981",
+   "lat": -12.055031,
+   "lon": -77.04729,
+   "kind": "shop/yes",
+   "name": "Comercial Libertad",
+   "tags": {
+    "name": "Comercial Libertad",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/4356800762",
+   "lat": -12.059441,
+   "lon": -77.02843,
+   "kind": "shop/convenience",
+   "name": "Comercial Tridentum",
+   "tags": {
+    "name": "Comercial Tridentum",
+    "shop": "convenience",
+    "addr:street": "Jirón Javier Luna Pizarro",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/319328798",
+   "lat": -12.056765,
+   "lon": -77.041072,
+   "kind": "amenity/police",
+   "name": "Comisaría PNP Alfonso Ugarte",
+   "tags": {
+    "name": "Comisaría PNP Alfonso Ugarte",
+    "amenity": "police",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:housenumber": "1235",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/319307986",
+   "lat": -12.058056,
+   "lon": -77.034133,
+   "kind": "amenity/police",
+   "name": "Comisaría PNP Cotabambas",
+   "tags": {
+    "name": "Comisaría PNP Cotabambas",
+    "amenity": "police",
+    "addr:street": "Buenventura",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/319170627",
+   "lat": -12.057825,
+   "lon": -77.034206,
+   "kind": "amenity/police",
+   "name": "Comisaría PNP de la familia Bertha Gonzales Posada Eyzaguirre",
+   "tags": {
+    "name": "Comisaría PNP de la familia Bertha Gonzales Posada Eyzaguirre",
+    "amenity": "police",
+    "addr:street": "Buenventura",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "way/319317829",
+   "lat": -12.068852,
+   "lon": -77.035297,
+   "kind": "amenity/police",
+   "name": "Comisaría PNP Petit Thouars",
+   "tags": {
+    "name": "Comisaría PNP Petit Thouars",
+    "amenity": "police",
+    "addr:street": "Avenida Petit Thouars",
+    "addr:housenumber": "455",
+    "addr:postcode": "15046",
+    "addr:city": "Santa Beatriz",
+    "opening_hours": "24/7",
+    "phone": "+51980122535"
+   }
+  },
+  {
+   "id": "way/318332021",
+   "lat": -12.059734,
+   "lon": -77.045714,
+   "kind": "amenity/fire_station",
+   "name": "Compañía de Bomberos Internacional Nº 14",
+   "tags": {
+    "name": "Compañía de Bomberos Internacional Nº 14",
+    "amenity": "fire_station"
+   }
+  },
+  {
+   "id": "way/318334553",
+   "lat": -12.052313,
+   "lon": -77.035452,
+   "kind": "amenity/fire_station",
+   "name": "Compañía de Bomberos Salvadora Lima Nº 10",
+   "tags": {
+    "name": "Compañía de Bomberos Salvadora Lima Nº 10",
+    "amenity": "fire_station",
+    "addr:street": "Jirón de la Unión",
+    "addr:housenumber": "1027",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "way/435477229",
+   "lat": -12.059429,
+   "lon": -77.030334,
+   "kind": "shop/car_parts",
+   "name": "Compañía Importadora de Anillos",
+   "tags": {
+    "name": "Compañía Importadora de Anillos",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "node/4334624543",
+   "lat": -12.053643,
+   "lon": -77.035045,
+   "kind": "shop/yes",
+   "name": "Compresoras Strong",
+   "tags": {
+    "name": "Compresoras Strong",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "way/449754006",
+   "lat": -12.055021,
+   "lon": -77.038616,
+   "kind": "shop/mall",
+   "name": "Compu Wilson",
+   "tags": {
+    "name": "Compu Wilson",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/4353121028",
+   "lat": -12.056655,
+   "lon": -77.029288,
+   "kind": "shop/electronics",
+   "name": "Compucenter",
+   "tags": {
+    "name": "Compucenter",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "way/291978562",
+   "lat": -12.055066,
+   "lon": -77.037847,
+   "kind": "shop/mall",
+   "name": "Compuplaza",
+   "tags": {
+    "name": "Compuplaza",
+    "shop": "mall",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:housenumber": "1251",
+    "addr:postcode": "Lima 01",
+    "website": "http://www.compuplaza.com.pe/"
+   }
+  },
+  {
+   "id": "node/5796146053",
+   "lat": -12.070146,
+   "lon": -77.038682,
+   "kind": "shop/computer",
+   "name": "COMPUSDISKETT S.R.L",
+   "tags": {
+    "name": "COMPUSDISKETT S.R.L",
+    "shop": "computer",
+    "addr:street": "Avenida Republica de Chile",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-14:00",
+    "website": "https://www.compudiskett.com.pe/"
+   }
+  },
+  {
+   "id": "way/75223321",
+   "lat": -12.054,
+   "lon": -77.039089,
+   "kind": "amenity/school",
+   "name": "Computronic Tech",
+   "tags": {
+    "name": "Computronic Tech",
+    "amenity": "school",
+    "addr:street": "Avenida Uruguay",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "way/435715080",
+   "lat": -12.054895,
+   "lon": -77.043508,
+   "kind": "amenity/place_of_worship",
+   "name": "Comunidad Cristiana Del Espiritu Santo",
+   "tags": {
+    "name": "Comunidad Cristiana Del Espiritu Santo",
+    "amenity": "place_of_worship",
+    "addr:street": "Avenida República de Venezuela"
+   }
+  },
+  {
+   "id": "node/4077482380",
+   "lat": -12.068109,
+   "lon": -77.036693,
+   "kind": "office/yes",
+   "name": "Conadis",
+   "tags": {
+    "name": "Conadis",
+    "office": "yes",
+    "addr:street": "Avenida Arequipa",
+    "addr:city": "Santa Beatriz"
+   }
+  },
+  {
+   "id": "way/298460092",
+   "lat": -12.066354,
+   "lon": -77.042388,
+   "kind": "leisure/park",
+   "name": "Concha Acústica",
+   "tags": {
+    "name": "Concha Acústica",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/401036378",
+   "lat": -12.066649,
+   "lon": -77.042482,
+   "kind": "amenity/theatre",
+   "name": "Concha Acústica",
+   "tags": {
+    "name": "Concha Acústica",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/10200147417",
+   "lat": -12.063824,
+   "lon": -77.041983,
+   "kind": "amenity/restaurant",
+   "name": "Consulado Vegano",
+   "tags": {
+    "name": "Consulado Vegano",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 12:00-17:00"
+   }
+  },
+  {
+   "id": "way/435715081",
+   "lat": -12.054811,
+   "lon": -77.043896,
+   "kind": "amenity/dentist",
+   "name": "Consultorio Dental Medico Moderna",
+   "tags": {
+    "name": "Consultorio Dental Medico Moderna",
+    "amenity": "dentist"
+   }
+  },
+  {
+   "id": "node/9389615967",
+   "lat": -12.05632,
+   "lon": -77.036805,
+   "kind": "shop/electronics",
+   "name": "Coolbox",
+   "tags": {
+    "name": "Coolbox",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "way/435385727",
+   "lat": -12.061207,
+   "lon": -77.041983,
+   "kind": "amenity/school",
+   "name": "Copérnico",
+   "tags": {
+    "name": "Copérnico",
+    "amenity": "school",
+    "addr:street": "Avenida Brasil"
+   }
+  },
+  {
+   "id": "way/435850036",
+   "lat": -12.067485,
+   "lon": -77.032197,
+   "kind": "office/yes",
+   "name": "Corporacion Miyasato",
+   "tags": {
+    "name": "Corporacion Miyasato",
+    "office": "yes",
+    "addr:street": "Avenida Paseo de la República"
+   }
+  },
+  {
+   "id": "node/8346296317",
+   "lat": -12.059118,
+   "lon": -77.028268,
+   "kind": "shop/toys",
+   "name": "Corporación Peru",
+   "tags": {
+    "name": "Corporación Peru",
+    "shop": "toys",
+    "addr:street": "Avenida Almirante Miguel Grau",
+    "addr:housenumber": "500"
+   }
+  },
+  {
+   "id": "node/10115047805",
+   "lat": -12.05169,
+   "lon": -77.041508,
+   "kind": "shop/travel_agency",
+   "name": "Corporación Perú On Net S.R.L.",
+   "tags": {
+    "name": "Corporación Perú On Net S.R.L.",
+    "shop": "travel_agency",
+    "addr:street": "Jirón Davalos Lisson",
+    "addr:housenumber": "360B",
+    "addr:postcode": "15001",
+    "addr:city": "Lima",
+    "website": "https://www.peruonnet.com"
+   }
+  },
+  {
+   "id": "node/4502742822",
+   "lat": -12.053843,
+   "lon": -77.030481,
+   "kind": "amenity/courthouse",
+   "name": "Corte Superior de Justicia de Lima",
+   "tags": {
+    "name": "Corte Superior de Justicia de Lima",
+    "amenity": "courthouse",
+    "addr:street": "Avenida Nicolás de Pierola",
+    "addr:city": "Cercado de Lima",
+    "phone": "+51 1 4277983",
+    "website": "https://www.pj.gob.pe/wps/wcm/connect/CorteSuperiorLimaPJcs/s_corte_superior_lima_utilitarios_antiguo/as_home/as_imagen_prensa/conocenos"
+   }
+  },
+  {
+   "id": "node/6219202486",
+   "lat": -12.050372,
+   "lon": -77.033451,
+   "kind": "amenity/courthouse",
+   "name": "Corte superior de justicia de Lima - Sede Puno Carabaya",
+   "tags": {
+    "name": "Corte superior de justicia de Lima - Sede Puno Carabaya",
+    "amenity": "courthouse",
+    "addr:street": "Jirón Carabaya",
+    "addr:housenumber": "718"
+   }
+  },
+  {
+   "id": "node/11927216098",
+   "lat": -12.058358,
+   "lon": -77.034756,
+   "kind": "amenity/courthouse",
+   "name": "Corte Superior Nacional de Justicia Penal Especializada",
+   "tags": {
+    "name": "Corte Superior Nacional de Justicia Penal Especializada",
+    "amenity": "courthouse",
+    "addr:street": "Jirón Manuel Cuadros",
+    "addr:housenumber": "182"
+   }
+  },
+  {
+   "id": "node/10281239909",
+   "lat": -12.062802,
+   "lon": -77.030574,
+   "kind": "amenity/bus_station",
+   "name": "Cosmos",
+   "tags": {
+    "name": "Cosmos",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/1399479849",
+   "lat": -12.051249,
+   "lon": -77.033974,
+   "kind": "amenity/bar",
+   "name": "Cosmos",
+   "tags": {
+    "name": "Cosmos",
+    "amenity": "bar",
+    "addr:street": "Avenida Nicolas de Pierola",
+    "addr:housenumber": "959",
+    "addr:postcode": "01",
+    "addr:city": "Lima"
+   }
+  },
+  {
+   "id": "node/4334477469",
+   "lat": -12.051405,
+   "lon": -77.038551,
+   "kind": "shop/money_lender",
+   "name": "Credi Jet Perú",
+   "tags": {
+    "name": "Credi Jet Perú",
+    "shop": "money_lender"
+   }
+  },
+  {
+   "id": "node/9389720416",
+   "lat": -12.056384,
+   "lon": -77.037022,
+   "kind": "shop/books",
+   "name": "Crisol",
+   "tags": {
+    "name": "Crisol",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "way/435853555",
+   "lat": -12.064438,
+   "lon": -77.033303,
+   "kind": "amenity/bus_station",
+   "name": "Cromotex",
+   "tags": {
+    "name": "Cromotex",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/9312871521",
+   "lat": -12.05102,
+   "lon": -77.04175,
+   "kind": "shop/travel_agency",
+   "name": "Cruz del SUr",
+   "tags": {
+    "name": "Cruz del SUr",
+    "shop": "travel_agency",
+    "addr:street": "Jirón Quilca",
+    "addr:housenumber": "565",
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "website": "https://www.cruzdelsur.com.pe"
+   }
+  },
+  {
+   "id": "way/410082452",
+   "lat": -12.056921,
+   "lon": -77.038815,
+   "kind": "shop/mall",
+   "name": "Cyber Plaza",
+   "tags": {
+    "name": "Cyber Plaza",
+    "shop": "mall",
+    "addr:street": "Avenida Garcilazo de la Vega",
+    "addr:housenumber": "1348",
+    "addr:city": "Cercado de Lima",
+    "phone": "+51 1 202 5555",
+    "website": "https://www.cyberplaza.com.pe/"
+   }
+  },
+  {
+   "id": "node/4351714877",
+   "lat": -12.061294,
+   "lon": -77.029427,
+   "kind": "shop/beauty",
+   "name": "D' Las Angeles",
+   "tags": {
+    "name": "D' Las Angeles",
+    "shop": "beauty"
+   }
+  },
+  {
+   "id": "node/4334302276",
+   "lat": -12.056515,
+   "lon": -77.042163,
+   "kind": "amenity/restaurant",
+   "name": "D'Hanks",
+   "tags": {
+    "name": "D'Hanks",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4311814894",
+   "lat": -12.054073,
+   "lon": -77.035825,
+   "kind": "amenity/restaurant",
+   "name": "Daria Mar",
+   "tags": {
+    "name": "Daria Mar",
+    "amenity": "restaurant",
+    "addr:street": "Jirón Pachitea",
+    "addr:housenumber": "154"
+   }
+  },
+  {
+   "id": "node/4214681294",
+   "lat": -12.055223,
+   "lon": -77.043646,
+   "kind": "tourism/hotel",
+   "name": "DCO'S",
+   "tags": {
+    "name": "DCO'S",
+    "tourism": "hotel",
+    "addr:street": "Iquique",
+    "addr:housenumber": "459"
+   }
+  },
+  {
+   "id": "node/5593372473",
+   "lat": -12.063871,
+   "lon": -77.03353,
+   "kind": "amenity/school",
+   "name": "De La Construccion - Capeco",
+   "tags": {
+    "name": "De La Construccion - Capeco",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/435506454",
+   "lat": -12.064695,
+   "lon": -77.043035,
+   "kind": "shop/beauty",
+   "name": "Delfines Spa",
+   "tags": {
+    "name": "Delfines Spa",
+    "shop": "beauty",
+    "addr:street": "Avenida 28 de Julio"
+   }
+  },
+  {
+   "id": "node/4405129713",
+   "lat": -12.05033,
+   "lon": -77.037583,
+   "kind": "office/political_party",
+   "name": "Democracia Directa",
+   "tags": {
+    "name": "Democracia Directa",
+    "office": "political_party",
+    "addr:street": "Jirón Cailloma",
+    "addr:city": "Cercado de Lima"
+   }
+  },
+  {
+   "id": "node/4334291173",
+   "lat": -12.052874,
+   "lon": -77.042467,
+   "kind": "amenity/dentist",
+   "name": "Dental Social",
+   "tags": {
+    "name": "Dental Social",
+    "amenity": "dentist",
+    "addr:street": "Avenida Alfonso Ugarte",
+    "addr:city": "Breña"
+   }
+  },
+  {
+   "id": "node/4334388814",
+   "lat": -12.05911,
+   "lon": -77.041939,
+   "kind": "amenity/dentist",
+   "name": "Dental Social",
+   "tags": {
+    "name": "Dental Social",
+    "amenity": "dentist",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "way/435520970",
+   "lat": -12.051673,
+   "lon": -77.04273,
+   "kind": "amenity/dentist",
+   "name": "Dental Social",
+   "tags": {
+    "name": "Dental Social",
+    "amenity": "dentist",
+    "addr:street": "Avenida Alfonso Ugarte"
+   }
+  },
+  {
+   "id": "node/10559779741",
+   "lat": -12.057403,
+   "lon": -77.040641,
+   "kind": "amenity/police",
+   "name": "Departamento Especial de Turismo Lima-Norte",
+   "tags": {
+    "name": "Departamento Especial de Turismo Lima-Norte",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/7247577635",
+   "lat": -12.055748,
+   "lon": -77.037388,
+   "kind": "shop/beverages",
+   "name": "Desayunos Lupe",
+   "tags": {
+    "name": "Desayunos Lupe",
+    "shop": "beverages"
+   }
+  }
+ ]
+}

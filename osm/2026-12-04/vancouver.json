@@ -1,0 +1,4488 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "vancouver",
+ "point": {
+  "lat": 49.26083,
+  "lon": -123.11389
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:56:27.499Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:54:43Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/5866930563",
+   "lat": 49.259935,
+   "lon": -123.114725,
+   "kind": "amenity/cafe",
+   "name": "101 Boba",
+   "tags": {
+    "name": "101 Boba",
+    "amenity": "cafe",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2828",
+    "addr:city": "Vancouver",
+    "opening_hours": "12:00-22:00",
+    "phone": "+1-604-620-8958",
+    "website": "https://101canadaboba.ca/"
+   }
+  },
+  {
+   "id": "node/4280583690",
+   "lat": 49.262282,
+   "lon": -123.114215,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th & Cambie",
+   "tags": {
+    "name": "10th & Cambie",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4536553367",
+   "lat": 49.26222,
+   "lon": -123.109316,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th & Columbia",
+   "tags": {
+    "name": "10th & Columbia",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/5791365318",
+   "lat": 49.262081,
+   "lon": -123.101846,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th & Main",
+   "tags": {
+    "name": "10th & Main",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4686167150",
+   "lat": 49.262055,
+   "lon": -123.104701,
+   "kind": "amenity/bicycle_rental",
+   "name": "10th & Ontario",
+   "tags": {
+    "name": "10th & Ontario",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/6431944130",
+   "lat": 49.26116,
+   "lon": -123.09748,
+   "kind": "amenity/bicycle_rental",
+   "name": "11th & Kingsway",
+   "tags": {
+    "name": "11th & Kingsway",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4346611615",
+   "lat": 49.260605,
+   "lon": -123.113425,
+   "kind": "amenity/bicycle_rental",
+   "name": "12th & Yukon (City Hall)",
+   "tags": {
+    "name": "12th & Yukon (City Hall)",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10148370381",
+   "lat": 49.259542,
+   "lon": -123.114742,
+   "kind": "amenity/bicycle_rental",
+   "name": "13th & Cambie",
+   "tags": {
+    "name": "13th & Cambie",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4349328200",
+   "lat": 49.258769,
+   "lon": -123.115296,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & Cambie",
+   "tags": {
+    "name": "14th & Cambie",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4406354309",
+   "lat": 49.258447,
+   "lon": -123.101804,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & Main",
+   "tags": {
+    "name": "14th & Main",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/5805917925",
+   "lat": 49.258781,
+   "lon": -123.12711,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & Oak",
+   "tags": {
+    "name": "14th & Oak",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4778027949",
+   "lat": 49.258499,
+   "lon": -123.104815,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & Ontario",
+   "tags": {
+    "name": "14th & Ontario",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1524227447",
+   "lat": 49.258442,
+   "lon": -123.100319,
+   "kind": "amenity/bicycle_rental",
+   "name": "14th & Watson",
+   "tags": {
+    "name": "14th & Watson",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10148406205",
+   "lat": 49.254823,
+   "lon": -123.114808,
+   "kind": "amenity/bicycle_rental",
+   "name": "18th & Cambie",
+   "tags": {
+    "name": "18th & Cambie",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/1416842516",
+   "lat": 49.254673,
+   "lon": -123.101306,
+   "kind": "amenity/bicycle_rental",
+   "name": "18th & Main",
+   "tags": {
+    "name": "18th & Main",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4406353765",
+   "lat": 49.270238,
+   "lon": -123.106335,
+   "kind": "amenity/bicycle_rental",
+   "name": "1st & Manitoba",
+   "tags": {
+    "name": "1st & Manitoba",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/10119996110",
+   "lat": 49.251363,
+   "lon": -123.115664,
+   "kind": "amenity/bicycle_rental",
+   "name": "22nd & Cambie",
+   "tags": {
+    "name": "22nd & Cambie",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/6339114663",
+   "lat": 49.263907,
+   "lon": -123.105314,
+   "kind": "amenity/bar",
+   "name": "33 Acres Brewing",
+   "tags": {
+    "name": "33 Acres Brewing",
+    "amenity": "bar",
+    "shop": "alcohol",
+    "opening_hours": "Mo-Fr 09:00-23:00; Sa-Su 10:00-23:00",
+    "phone": "+1-604-620-4589",
+    "website": "https://33acresbrewing.com/"
+   }
+  },
+  {
+   "id": "way/163538013",
+   "lat": 49.264012,
+   "lon": -123.105304,
+   "kind": "craft/brewery",
+   "name": "33 Acres Brewing",
+   "tags": {
+    "name": "33 Acres Brewing",
+    "craft": "brewery",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "15",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-620-4589",
+    "website": "https://33acresbrewing.com/"
+   }
+  },
+  {
+   "id": "node/6339114662",
+   "lat": 49.263907,
+   "lon": -123.10552,
+   "kind": "amenity/bar",
+   "name": "33 Brewing Experiment",
+   "tags": {
+    "name": "33 Brewing Experiment",
+    "amenity": "bar",
+    "shop": "alcohol",
+    "opening_hours": "Mo,Th-Sa 12:00-23:00; Su 13:00-22:00",
+    "phone": "+1-604-812-4281",
+    "website": "https://33brewingexp.com/"
+   }
+  },
+  {
+   "id": "way/163538024",
+   "lat": 49.264015,
+   "lon": -123.105511,
+   "kind": "craft/brewery",
+   "name": "33 Brewing Experiment",
+   "tags": {
+    "name": "33 Brewing Experiment",
+    "craft": "brewery",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "25",
+    "addr:postcode": "V5Y 1M8",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-812-4281",
+    "website": "https://33brewingexp.com/"
+   }
+  },
+  {
+   "id": "node/10054950474",
+   "lat": 49.263317,
+   "lon": -123.112026,
+   "kind": "leisure/dance",
+   "name": "333nergy",
+   "tags": {
+    "name": "333nergy",
+    "leisure": "dance",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "345",
+    "phone": "+1-236-998-8299",
+    "website": "https://333nergy.com/"
+   }
+  },
+  {
+   "id": "node/5773260892",
+   "lat": 49.265454,
+   "lon": -123.108016,
+   "kind": "office/company",
+   "name": "3v Geomatics Inc.",
+   "tags": {
+    "name": "3v Geomatics Inc.",
+    "office": "company",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "128",
+    "addr:postcode": "V5Y 1K7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-604-568-9282"
+   }
+  },
+  {
+   "id": "way/292351765",
+   "lat": 49.259144,
+   "lon": -123.100799,
+   "kind": "amenity/cafe",
+   "name": "49th Parallel Coffee Roasters",
+   "tags": {
+    "name": "49th Parallel Coffee Roasters",
+    "amenity": "cafe",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2902",
+    "addr:postcode": "V5T 3G3",
+    "addr:city": "Vancouver",
+    "opening_hours": "07:00-19:00",
+    "phone": "+1 604-872-4901",
+    "website": "https://49thcafe.com"
+   }
+  },
+  {
+   "id": "way/1389339001",
+   "lat": 49.266452,
+   "lon": -123.100319,
+   "kind": "amenity/bicycle_rental",
+   "name": "5th & Main",
+   "tags": {
+    "name": "5th & Main",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/860814204",
+   "lat": 49.265727,
+   "lon": -123.120228,
+   "kind": "shop/convenience",
+   "name": "7-Eleven",
+   "tags": {
+    "name": "7-Eleven",
+    "shop": "convenience",
+    "website": "https://stores.7-eleven.ca/store/25368"
+   }
+  },
+  {
+   "id": "node/4349328095",
+   "lat": 49.264962,
+   "lon": -123.116994,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Ash",
+   "tags": {
+    "name": "7th & Ash",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4349324142",
+   "lat": 49.265079,
+   "lon": -123.119428,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Heather",
+   "tags": {
+    "name": "7th & Heather",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/6546674495",
+   "lat": 49.265043,
+   "lon": -123.123769,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Laurel",
+   "tags": {
+    "name": "7th & Laurel",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/7647500335",
+   "lat": 49.263534,
+   "lon": -123.101183,
+   "kind": "shop/clothes",
+   "name": "8th & main",
+   "tags": {
+    "name": "8th & main",
+    "shop": "clothes",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2403",
+    "phone": "+1-604-559-5927",
+    "website": "https://8main.ca/pages/vancouver"
+   }
+  },
+  {
+   "id": "way/1411616555",
+   "lat": 49.263822,
+   "lon": -123.105201,
+   "kind": "amenity/bicycle_rental",
+   "name": "8th & Ontario",
+   "tags": {
+    "name": "8th & Ontario",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4890776379",
+   "lat": 49.26362,
+   "lon": -123.099236,
+   "kind": "amenity/bicycle_rental",
+   "name": "8th & Scotia",
+   "tags": {
+    "name": "8th & Scotia",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/9398079862",
+   "lat": 49.263273,
+   "lon": -123.109753,
+   "kind": "shop/pawnbroker",
+   "name": "A B C Jewellery & Loan Pawnbrokers Ltd",
+   "tags": {
+    "name": "A B C Jewellery & Loan Pawnbrokers Ltd",
+    "shop": "pawnbroker",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "223",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 11:00-17:00",
+    "phone": "+1-604-564-7227",
+    "website": "https://www.abcjewelryloan.ca/"
+   }
+  },
+  {
+   "id": "node/917878382",
+   "lat": 49.263217,
+   "lon": -123.127166,
+   "kind": "amenity/restaurant",
+   "name": "A Taste of Vietnam",
+   "tags": {
+    "name": "A Taste of Vietnam",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1016",
+    "opening_hours": "Mo-Fr 11:00-21:00; Sa 11:30-21:00",
+    "phone": "+1-604-730-8383"
+   }
+  },
+  {
+   "id": "node/2933862901",
+   "lat": 49.258196,
+   "lon": -123.101433,
+   "kind": "shop/pawnbroker",
+   "name": "A.A.A. Pawnbrokers",
+   "tags": {
+    "name": "A.A.A. Pawnbrokers",
+    "shop": "pawnbroker",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3021",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+1-604-873-6797",
+    "website": "https://aaapawnbrokers.com/"
+   }
+  },
+  {
+   "id": "node/6448818285",
+   "lat": 49.263118,
+   "lon": -123.118781,
+   "kind": "amenity/restaurant",
+   "name": "A.Bento",
+   "tags": {
+    "name": "A.Bento",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "656",
+    "addr:postcode": "V5Z 1G1",
+    "addr:city": "Vancouver",
+    "opening_hours": "11:30-15:00; 17:00-21:00",
+    "phone": "+1-604-423-9585",
+    "website": "https://www.abento.ca/"
+   }
+  },
+  {
+   "id": "node/9934943008",
+   "lat": 49.25537,
+   "lon": -123.114947,
+   "kind": "shop/optician",
+   "name": "A&P Optical",
+   "tags": {
+    "name": "A&P Optical",
+    "shop": "optician",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3348",
+    "opening_hours": "Mo-Sa 11:00-18:00",
+    "phone": "+1-604-709-3399",
+    "website": "https://www.apoptical.ca/"
+   }
+  },
+  {
+   "id": "node/6419924301",
+   "lat": 49.260851,
+   "lon": -123.116165,
+   "kind": "amenity/fast_food",
+   "name": "A&W",
+   "tags": {
+    "name": "A&W",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/704318028",
+   "lat": 49.263515,
+   "lon": -123.121366,
+   "kind": "amenity/fast_food",
+   "name": "A&W",
+   "tags": {
+    "name": "A&W",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "777",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-21:30; Sa 08:00-21:00; Su 09:00-21:00",
+    "phone": "+1-604-877-0796",
+    "website": "https://web.aw.ca/en/locations/0530/vancouver/west-broadway-vancouver"
+   }
+  },
+  {
+   "id": "way/163538017",
+   "lat": 49.263398,
+   "lon": -123.114412,
+   "kind": "amenity/fast_food",
+   "name": "A&W",
+   "tags": {
+    "name": "A&W",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "467",
+    "addr:postcode": "V5Y 1R4",
+    "addr:city": "Vancouver",
+    "opening_hours": "24/7",
+    "phone": "+1-604-707-0010",
+    "website": "https://web.aw.ca/en/locations/0771/vancouver/cambie-vancouver"
+   }
+  },
+  {
+   "id": "node/10735614354",
+   "lat": 49.269116,
+   "lon": -123.107135,
+   "kind": "craft/floorer",
+   "name": "AAA Flooring",
+   "tags": {
+    "name": "AAA Flooring",
+    "craft": "floorer",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "116",
+    "website": "https://aaaflooring.ca/"
+   }
+  },
+  {
+   "id": "node/13020651007",
+   "lat": 49.26595,
+   "lon": -123.114305,
+   "kind": "amenity/dentist",
+   "name": "Aarm Dental Group on Cambie",
+   "tags": {
+    "name": "Aarm Dental Group on Cambie",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2180",
+    "addr:postcode": "V5Z 4T1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Tu 09:00-18:00; We 10:00-20:00; Th 09:00-20:00; Fr-Sa 09:00-17:00",
+    "contact:phone": "+1-604-684-0224",
+    "contact:website": "https://www.aarm-dental.com/cambie"
+   }
+  },
+  {
+   "id": "node/10734069296",
+   "lat": 49.264865,
+   "lon": -123.100567,
+   "kind": "amenity/dentist",
+   "name": "Aarm Dental Group on Main",
+   "tags": {
+    "name": "Aarm Dental Group on Main",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2270",
+    "addr:postcode": "V5T 0J2",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Tu 09:00-20:00; We-Th 08:00-20:00; Fr-Sa 09:00-20:00",
+    "contact:phone": "+1-604-255-0060",
+    "contact:website": "https://www.aarm-dental.com/main"
+   }
+  },
+  {
+   "id": "node/6060294203",
+   "lat": 49.257678,
+   "lon": -123.114602,
+   "kind": "craft/photographic_laboratory",
+   "name": "ABC photo",
+   "tags": {
+    "name": "ABC photo",
+    "craft": "photographic_laboratory",
+    "addr:street": "West 15th Avenue",
+    "addr:housenumber": "472",
+    "addr:postcode": "V5Y 1Y4",
+    "addr:city": "Vancouver",
+    "website": "https://abcphoto.com/"
+   }
+  },
+  {
+   "id": "node/12247623957",
+   "lat": 49.267244,
+   "lon": -123.108761,
+   "kind": "office/research",
+   "name": "AbCellera Biologics Inc.",
+   "tags": {
+    "name": "AbCellera Biologics Inc.",
+    "office": "research",
+    "addr:street": "West 4th Avenue",
+    "addr:housenumber": "150",
+    "addr:city": "Vancouver",
+    "website": "https://abcellera.com/"
+   }
+  },
+  {
+   "id": "node/12581364160",
+   "lat": 49.261738,
+   "lon": -123.122539,
+   "kind": "amenity/clinic",
+   "name": "Access and Assessment Centre",
+   "tags": {
+    "name": "Access and Assessment Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "803",
+    "website": "https://www.vch.ca/en/location-service/access-and-assessment-centre-aac-vancouver-general-hospital"
+   }
+  },
+  {
+   "id": "node/6060218219",
+   "lat": 49.252994,
+   "lon": -123.115837,
+   "kind": "amenity/childcare",
+   "name": "Acorn - Eight Oaks daycare",
+   "tags": {
+    "name": "Acorn - Eight Oaks daycare",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/10142932444",
+   "lat": 49.263618,
+   "lon": -123.12508,
+   "kind": "healthcare/alternative",
+   "name": "Active Life Health Clinic",
+   "tags": {
+    "name": "Active Life Health Clinic",
+    "healthcare": "alternative",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "943",
+    "addr:postcode": "V5Z 4E1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Tu-We 09:00-18:00; Sa 09:00-16:00",
+    "phone": "+1- 604-783-2846",
+    "website": "https://activetcm.com/"
+   }
+  },
+  {
+   "id": "node/12495827024",
+   "lat": 49.264072,
+   "lon": -123.123251,
+   "kind": "amenity/clinic",
+   "name": "Acubalance Wellness Centre Ltd",
+   "tags": {
+    "name": "Acubalance Wellness Centre Ltd",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "888",
+    "addr:postcode": "V5Z 3Y1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+1-604-678-8600",
+    "website": "https://www.acubalance.ca/"
+   }
+  },
+  {
+   "id": "node/12178691532",
+   "lat": 49.264504,
+   "lon": -123.1024,
+   "kind": "office/lawyer",
+   "name": "Acumen Law",
+   "tags": {
+    "name": "Acumen Law",
+    "office": "lawyer",
+    "addr:street": "East 7th Avenue",
+    "addr:housenumber": "114"
+   }
+  },
+  {
+   "id": "node/9934953947",
+   "lat": 49.255645,
+   "lon": -123.114932,
+   "kind": "shop/beauty",
+   "name": "Adora Salon & Spa",
+   "tags": {
+    "name": "Adora Salon & Spa",
+    "shop": "beauty",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3316",
+    "opening_hours": "Mo-Sa 10:00-18:30; Su 11:00-18:00; PH 11:00-18:00",
+    "phone": "+1-604-379-9225",
+    "website": "https://www.adorasalonspa.com/"
+   }
+  },
+  {
+   "id": "node/11268396510",
+   "lat": 49.256855,
+   "lon": -123.100955,
+   "kind": "shop/tattoo",
+   "name": "Adrenaline Vancity Tattoo",
+   "tags": {
+    "name": "Adrenaline Vancity Tattoo",
+    "shop": "tattoo",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3138",
+    "addr:postcode": "V5T",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 12:00-20:00; Su 11:00-18:00",
+    "phone": "+1-604-262-3528",
+    "website": "https://adrenalinestudios.com/locations/main/"
+   }
+  },
+  {
+   "id": "node/2933886282",
+   "lat": 49.258033,
+   "lon": -123.100893,
+   "kind": "shop/food",
+   "name": "Afra",
+   "tags": {
+    "name": "Afra",
+    "shop": "food",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3046",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/6150629570",
+   "lat": 49.26364,
+   "lon": -123.12208,
+   "kind": "amenity/cafe",
+   "name": "Aidan's Coffee & Food",
+   "tags": {
+    "name": "Aidan's Coffee & Food",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "addr:postcode": "V5Z 1K1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-16:00",
+    "phone": "+1-604-318-2794",
+    "website": "https://www.aidanscafe.com/"
+   }
+  },
+  {
+   "id": "node/10741979195",
+   "lat": 49.263,
+   "lon": -123.098379,
+   "kind": "amenity/restaurant",
+   "name": "AJ's Brooklyn Pizza Joint",
+   "tags": {
+    "name": "AJ's Brooklyn Pizza Joint",
+    "amenity": "restaurant",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "325",
+    "addr:postcode": "V5T1W5",
+    "opening_hours": "Su-Th 11:30-23:00; Fr-Sa 11:30-00:00",
+    "phone": "+1-604-428-5805",
+    "website": "https://ajsbrooklynpizzajoint.com/"
+   }
+  },
+  {
+   "id": "node/5300071022",
+   "lat": 49.26292,
+   "lon": -123.107597,
+   "kind": "shop/hairdresser",
+   "name": "Aklima Salon & Spa",
+   "tags": {
+    "name": "Aklima Salon & Spa",
+    "shop": "hairdresser",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "122",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+1-604-313-3813",
+    "website": "https://aklimasalons.com/"
+   }
+  },
+  {
+   "id": "way/309517994",
+   "lat": 49.26442,
+   "lon": -123.118991,
+   "kind": "amenity/place_of_worship",
+   "name": "Al-Masjid al-Jamia Vancouver",
+   "tags": {
+    "name": "Al-Masjid al-Jamia Vancouver",
+    "amenity": "place_of_worship",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "655"
+   }
+  },
+  {
+   "id": "node/10195324977",
+   "lat": 49.256051,
+   "lon": -123.101552,
+   "kind": "shop/antiques",
+   "name": "Alexander Lamb Antiques",
+   "tags": {
+    "name": "Alexander Lamb Antiques",
+    "shop": "antiques",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3271",
+    "opening_hours": "Mo-Su 14:00-18:00"
+   }
+  },
+  {
+   "id": "node/1769817334",
+   "lat": 49.261235,
+   "lon": -123.100752,
+   "kind": "shop/convenience",
+   "name": "Aling Mary's Store",
+   "tags": {
+    "name": "Aling Mary's Store",
+    "shop": "convenience",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2656",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su 09:30-18:00"
+   }
+  },
+  {
+   "id": "node/4957852333",
+   "lat": 49.257008,
+   "lon": -123.114813,
+   "kind": "amenity/restaurant",
+   "name": "Alley 16",
+   "tags": {
+    "name": "Alley 16",
+    "amenity": "restaurant",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3190",
+    "addr:postcode": "V5Z 2W2",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 17:30-23:00; Sa-Su 12:30-23:00",
+    "phone": "+1-604-710-5039",
+    "website": "https://alley16.com/"
+   }
+  },
+  {
+   "id": "node/10734203239",
+   "lat": 49.268482,
+   "lon": -123.107145,
+   "kind": "office/advertising_agency",
+   "name": "Ambiental Canada",
+   "tags": {
+    "name": "Ambiental Canada",
+    "office": "advertising_agency",
+    "addr:street": "West 3rd Avenue",
+    "addr:housenumber": "115",
+    "website": "http://ambientalcanada.com/"
+   }
+  },
+  {
+   "id": "node/14274551705",
+   "lat": 49.268131,
+   "lon": -123.108655,
+   "kind": "craft/signmaker",
+   "name": "Anchor Signs",
+   "tags": {
+    "name": "Anchor Signs",
+    "craft": "signmaker",
+    "addr:street": "West 3rd Avenue",
+    "addr:housenumber": "190",
+    "phone": "+1-604 299 7446",
+    "website": "https://anchorsigns.ca/"
+   }
+  },
+  {
+   "id": "node/3694529889",
+   "lat": 49.254741,
+   "lon": -123.11546,
+   "kind": "shop/alcohol",
+   "name": "Angry Otter Liquor",
+   "tags": {
+    "name": "Angry Otter Liquor",
+    "shop": "alcohol",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3415",
+    "addr:city": "Vancouver",
+    "opening_hours": "09:00-22:00",
+    "phone": "+1-604-872-2276",
+    "website": "https://www.angryotterliquor.crs/"
+   }
+  },
+  {
+   "id": "node/582801920",
+   "lat": 49.25506,
+   "lon": -123.100886,
+   "kind": "amenity/restaurant",
+   "name": "Anh And Chi",
+   "tags": {
+    "name": "Anh And Chi",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3388",
+    "addr:postcode": "V5V 3M7",
+    "addr:city": "Vancouver",
+    "phone": "+1 604-878-8883",
+    "website": "https://anhandchi.com/"
+   }
+  },
+  {
+   "id": "node/9382966582",
+   "lat": 49.255182,
+   "lon": -123.114895,
+   "kind": "office/estate_agent",
+   "name": "Anson Realty",
+   "tags": {
+    "name": "Anson Realty",
+    "office": "estate_agent",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3378",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-876-9222",
+    "website": "https://www.anson-realty.com/"
+   }
+  },
+  {
+   "id": "node/4483160229",
+   "lat": 49.267276,
+   "lon": -123.114221,
+   "kind": "leisure/fitness_centre",
+   "name": "Anytime Fitness",
+   "tags": {
+    "name": "Anytime Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "489",
+    "addr:city": "Vancouver",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/163538023",
+   "lat": 49.263949,
+   "lon": -123.105096,
+   "kind": "amenity/pub",
+   "name": "Anza Club",
+   "tags": {
+    "name": "Anza Club",
+    "amenity": "pub",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "3",
+    "addr:postcode": "V5Y 1M8",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "node/11337226919",
+   "lat": 49.263448,
+   "lon": -123.09973,
+   "kind": "craft/electronics_repair",
+   "name": "Apple & Berry Repair",
+   "tags": {
+    "name": "Apple & Berry Repair",
+    "craft": "electronics_repair",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "63",
+    "opening_hours": "Mo-Su 12:00-18:00",
+    "phone": "+1-778-889-7195",
+    "website": "https://appleandberry.ca/"
+   }
+  },
+  {
+   "id": "node/9395724357",
+   "lat": 49.262912,
+   "lon": -123.110198,
+   "kind": "amenity/dentist",
+   "name": "Aqua Blue Dental",
+   "tags": {
+    "name": "Aqua Blue Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "228",
+    "opening_hours": "Mo 10:00-18:00; Tu,Th 10:00-19:00; We,Fr 10:00-16:00; Sa 09:00-16:00",
+    "phone": "+1-604-559-5759",
+    "website": "https://aquabluedental.com/"
+   }
+  },
+  {
+   "id": "node/10734069298",
+   "lat": 49.265004,
+   "lon": -123.100561,
+   "kind": "shop/florist",
+   "name": "Arbutus Florist",
+   "tags": {
+    "name": "Arbutus Florist",
+    "shop": "florist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2250",
+    "opening_hours": "Mo-Fr 09:30-16:30; PH \"off\"; Sa-Su \"by appointment\"",
+    "phone": "+1-604-842-3325",
+    "website": "https://arbutusflorist.com/"
+   }
+  },
+  {
+   "id": "node/11382779091",
+   "lat": 49.265022,
+   "lon": -123.109248,
+   "kind": "shop/furniture",
+   "name": "Arbutus Furniture & Closets",
+   "tags": {
+    "name": "Arbutus Furniture & Closets",
+    "shop": "furniture",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "195",
+    "addr:postcode": "V5Y 1L8",
+    "addr:city": "Vancouver",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+1-604-734-1949",
+    "website": "https://arbutus.com/"
+   }
+  },
+  {
+   "id": "node/9147261618",
+   "lat": 49.26249,
+   "lon": -123.09766,
+   "kind": "shop/clothes",
+   "name": "Ardene",
+   "tags": {
+    "name": "Ardene",
+    "shop": "clothes",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "370",
+    "opening_hours": "Mo-Th 09:30-18:00; Fr 09:30-21:00; Sa 09:30-18:00; Su 11:00-17:00",
+    "phone": "+1 604-676-9415",
+    "website": "https://ardene.com/en-ca/pages/store-finder#!/l/vancouver/370-east-broadway/2561956"
+   }
+  },
+  {
+   "id": "node/4358246396",
+   "lat": 49.268588,
+   "lon": -123.104493,
+   "kind": "amenity/cafe",
+   "name": "Argo Cafe",
+   "tags": {
+    "name": "Argo Cafe",
+    "amenity": "cafe",
+    "addr:street": "Ontario Street",
+    "addr:housenumber": "1836",
+    "opening_hours": "Mo-Fr 08:00-15:00; Sa 08:00-14:00",
+    "phone": "+1-604-876-3620",
+    "website": "https://www.argocafe.ca/"
+   }
+  },
+  {
+   "id": "node/10293912046",
+   "lat": 49.257041,
+   "lon": -123.114505,
+   "kind": "office/estate_agent",
+   "name": "ARNE Presentation Centre",
+   "tags": {
+    "name": "ARNE Presentation Centre",
+    "office": "estate_agent",
+    "addr:street": "West 16th Avenue",
+    "addr:housenumber": "483",
+    "phone": "+1-604-800-0882",
+    "website": "https://mondevo.com/"
+   }
+  },
+  {
+   "id": "node/1730974728",
+   "lat": 49.264078,
+   "lon": -123.114051,
+   "kind": "shop/hairdresser",
+   "name": "Artel Salon",
+   "tags": {
+    "name": "Artel Salon",
+    "shop": "hairdresser",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "473",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "node/10732125775",
+   "lat": 49.266277,
+   "lon": -123.106912,
+   "kind": "office/research",
+   "name": "Aspect Biosystems Ltd.",
+   "tags": {
+    "name": "Aspect Biosystems Ltd.",
+    "office": "research",
+    "addr:street": "Manitoba Street",
+    "addr:housenumber": "2131",
+    "phone": "+1-604-263-0502",
+    "website": "http://aspectbiosystems.com/"
+   }
+  },
+  {
+   "id": "node/5300080521",
+   "lat": 49.262918,
+   "lon": -123.10753,
+   "kind": "shop/computer",
+   "name": "Atic",
+   "tags": {
+    "name": "Atic",
+    "shop": "computer",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "120",
+    "addr:postcode": "V5Y 1P3",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 10:30-16:00",
+    "phone": "+1-604-875-8859",
+    "website": "http://www.atic.ca"
+   }
+  },
+  {
+   "id": "node/12964981222",
+   "lat": 49.264924,
+   "lon": -123.108635,
+   "kind": "amenity/studio",
+   "name": "Atmosphere Visual Effects",
+   "tags": {
+    "name": "Atmosphere Visual Effects",
+    "amenity": "studio",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "177",
+    "website": "https://www.atmosphere-vfx.com/"
+   }
+  },
+  {
+   "id": "node/9433450351",
+   "lat": 49.26496,
+   "lon": -123.107094,
+   "kind": "amenity/studio",
+   "name": "Atomic Cartoons",
+   "tags": {
+    "name": "Atomic Cartoons",
+    "amenity": "studio",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "123",
+    "addr:postcode": "V5Y 1L8",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-734-2866",
+    "website": "https://atomiccartoons.com/"
+   }
+  },
+  {
+   "id": "node/13457147201",
+   "lat": 49.265466,
+   "lon": -123.10587,
+   "kind": "shop/art",
+   "name": "Atomic Signs",
+   "tags": {
+    "name": "Atomic Signs",
+    "shop": "art",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "44"
+   }
+  },
+  {
+   "id": "node/9141043105",
+   "lat": 49.264962,
+   "lon": -123.108024,
+   "kind": "craft/signmaker",
+   "name": "Atomic Signs",
+   "tags": {
+    "name": "Atomic Signs",
+    "craft": "signmaker",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "153",
+    "opening_hours": "Mo \"by appointment\"; Tu-Fr 10:00-17:00; Sa 10:00-14:00",
+    "website": "https://atomicsigns.ca/"
+   }
+  },
+  {
+   "id": "way/309514373",
+   "lat": 49.26857,
+   "lon": -123.108573,
+   "kind": "amenity/place_of_worship",
+   "name": "Attitude Baptist Church",
+   "tags": {
+    "name": "Attitude Baptist Church",
+    "amenity": "place_of_worship",
+    "addr:street": "West 3rd Avenue",
+    "addr:housenumber": "171",
+    "website": "https://www.attitudebaptistchurch.ca/"
+   }
+  },
+  {
+   "id": "node/12053895952",
+   "lat": 49.263132,
+   "lon": -123.119462,
+   "kind": "amenity/cafe",
+   "name": "Avik Bakery",
+   "tags": {
+    "name": "Avik Bakery",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "682",
+    "opening_hours": "Mo-Fr 07:00-22:00; Sa-Su 08:00-22:00",
+    "phone": "+1-778-875-2790",
+    "website": "https://www.avikcafe.com/"
+   }
+  },
+  {
+   "id": "node/8975399019",
+   "lat": 49.264075,
+   "lon": -123.113704,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "451",
+    "opening_hours": "Mo-Fr 08:00-16:30; Sa 08:00-15:00; Su 08:00-13:00; PH 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/11273191676",
+   "lat": 49.257767,
+   "lon": -123.101446,
+   "kind": "shop/nuts",
+   "name": "Ayoub's Dried Fruit and Nuts",
+   "tags": {
+    "name": "Ayoub's Dried Fruit and Nuts",
+    "shop": "nuts",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3075",
+    "opening_hours": "Mo-Sa 09:30-20:00; Su 11:00-19:00"
+   }
+  },
+  {
+   "id": "node/10741979189",
+   "lat": 49.263039,
+   "lon": -123.098117,
+   "kind": "healthcare/physiotherapist",
+   "name": "Back in Motion",
+   "tags": {
+    "name": "Back in Motion",
+    "healthcare": "physiotherapist",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "333",
+    "website": "http://www.bimphysio.com"
+   }
+  },
+  {
+   "id": "way/292120592",
+   "lat": 49.269097,
+   "lon": -123.118588,
+   "kind": "amenity/restaurant",
+   "name": "Bae Side",
+   "tags": {
+    "name": "Bae Side",
+    "amenity": "restaurant",
+    "addr:street": "Stamps Landing",
+    "addr:housenumber": "601",
+    "addr:postcode": "V5Z 3Z1"
+   }
+  },
+  {
+   "id": "node/5933599349",
+   "lat": 49.255265,
+   "lon": -123.114945,
+   "kind": "amenity/restaurant",
+   "name": "Baja Racing Sports Bar",
+   "tags": {
+    "name": "Baja Racing Sports Bar",
+    "amenity": "restaurant",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3364",
+    "phone": "+1-604-423-3828"
+   }
+  },
+  {
+   "id": "node/1190106969",
+   "lat": 49.26319,
+   "lon": -123.122457,
+   "kind": "amenity/restaurant",
+   "name": "Banana Leaf on Broadway",
+   "tags": {
+    "name": "Banana Leaf on Broadway",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "820",
+    "addr:postcode": "V5Z 1J8",
+    "opening_hours": "Mo-Su 11:30-22:45",
+    "phone": "+1-604-731-6333",
+    "website": "https://www.bananaleaf-vancouver.com/"
+   }
+  },
+  {
+   "id": "way/88316962",
+   "lat": 49.261157,
+   "lon": -123.118463,
+   "kind": "amenity/social_facility",
+   "name": "Banfield Pavilion",
+   "tags": {
+    "name": "Banfield Pavilion",
+    "amenity": "social_facility",
+    "addr:street": "Ash Street",
+    "addr:housenumber": "2785",
+    "website": "https://www.vch.ca/en/location-service/long-term-care-banfield-pavilion"
+   }
+  },
+  {
+   "id": "way/551500206",
+   "lat": 49.26615,
+   "lon": -123.115325,
+   "kind": "leisure/park",
+   "name": "Barbara Howard Plaza",
+   "tags": {
+    "name": "Barbara Howard Plaza",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4375011990",
+   "lat": 49.260065,
+   "lon": -123.100803,
+   "kind": "shop/hairdresser",
+   "name": "Barber & Co",
+   "tags": {
+    "name": "Barber & Co",
+    "shop": "hairdresser",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2808",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa 09:00-20:00; Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/704317965",
+   "lat": 49.263273,
+   "lon": -123.109896,
+   "kind": "shop/hairdresser",
+   "name": "Barbers Legacy",
+   "tags": {
+    "name": "Barbers Legacy",
+    "shop": "hairdresser",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "223",
+    "opening_hours": "Tu-Fr 10:00-19:00; Sa 10:00-18:00; Su 10:00-17:00",
+    "phone": "+1-604-620-1044",
+    "website": "https://barberslegacy.ca/"
+   }
+  },
+  {
+   "id": "node/1769856586",
+   "lat": 49.262522,
+   "lon": -123.100707,
+   "kind": "amenity/restaurant",
+   "name": "Barney's On Main",
+   "tags": {
+    "name": "Barney's On Main",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2526",
+    "opening_hours": "Mo-Th 10:00-22:00; Fr 10:00-24:00; Sa 09:00-24:00; Su 09:00-22:00",
+    "phone": "+1-604-568-0426",
+    "website": "https://www.barneysonmain.com/"
+   }
+  },
+  {
+   "id": "node/8221578702",
+   "lat": 49.258108,
+   "lon": -123.114611,
+   "kind": "amenity/restaurant",
+   "name": "BBQ & Co.",
+   "tags": {
+    "name": "BBQ & Co.",
+    "amenity": "restaurant",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3088",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 11:00-20:00",
+    "phone": "+1-604-977-8028"
+   }
+  },
+  {
+   "id": "way/135493891",
+   "lat": 49.264396,
+   "lon": -123.115247,
+   "kind": "shop/alcohol",
+   "name": "BC Liquor Store",
+   "tags": {
+    "name": "BC Liquor Store",
+    "shop": "alcohol",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2395",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su-We 09:30-21:00; Th-Sa 09:30-23:00",
+    "phone": "+1-604-660-0158",
+    "website": "https://www.bcliquorstores.com/store/locator/177"
+   }
+  },
+  {
+   "id": "node/7852403841",
+   "lat": 49.264787,
+   "lon": -123.103964,
+   "kind": "shop/medical_supply",
+   "name": "BC Medequip",
+   "tags": {
+    "name": "BC Medequip",
+    "shop": "medical_supply",
+    "addr:street": "East 7th Avenue",
+    "addr:housenumber": "33",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/8111425421",
+   "lat": 49.265662,
+   "lon": -123.116546,
+   "kind": "office/yes",
+   "name": "BC Teachers' Federation",
+   "tags": {
+    "name": "BC Teachers' Federation",
+    "office": "yes",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "550"
+   }
+  },
+  {
+   "id": "node/9687173132",
+   "lat": 49.264832,
+   "lon": -123.115083,
+   "kind": "office/insurance",
+   "name": "BCAA",
+   "tags": {
+    "name": "BCAA",
+    "office": "insurance",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2301",
+    "addr:postcode": "V5Z 2T9",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00",
+    "phone": "+1-604-268-5600",
+    "website": "https://www.bcaa.com/contact-us/make-an-appointment"
+   }
+  },
+  {
+   "id": "node/1769850012",
+   "lat": 49.262438,
+   "lon": -123.100719,
+   "kind": "amenity/cafe",
+   "name": "Bean Around The World",
+   "tags": {
+    "name": "Bean Around The World",
+    "amenity": "cafe",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2528",
+    "opening_hours": "Mo-Fr 07:30-21:30; Sa-Su 08:00-21:30",
+    "website": "https://batwcoffee.com/pages/bean-around-the-world-main-10th"
+   }
+  },
+  {
+   "id": "node/6945901324",
+   "lat": 49.262222,
+   "lon": -123.122332,
+   "kind": "amenity/cafe",
+   "name": "Bean Around The World",
+   "tags": {
+    "name": "Bean Around The World",
+    "amenity": "cafe",
+    "addr:street": "West 10th Avenue",
+    "addr:housenumber": "820",
+    "opening_hours": "Mo-Fr 06:46-16:45"
+   }
+  },
+  {
+   "id": "node/10195324975",
+   "lat": 49.255902,
+   "lon": -123.101558,
+   "kind": "shop/tattoo",
+   "name": "Bebop Ink",
+   "tags": {
+    "name": "Bebop Ink",
+    "shop": "tattoo",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3283",
+    "website": "https://www.bebopink.com/"
+   }
+  },
+  {
+   "id": "node/9374931494",
+   "lat": 49.258751,
+   "lon": -123.100871,
+   "kind": "shop/bed",
+   "name": "Bed-online",
+   "tags": {
+    "name": "Bed-online",
+    "shop": "bed",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2932",
+    "opening_hours": "12:00-18:00",
+    "phone": "+1-604-736-3482",
+    "website": "https://bed-online.ca/"
+   }
+  },
+  {
+   "id": "node/6751964084",
+   "lat": 49.258875,
+   "lon": -123.10139,
+   "kind": "amenity/bank",
+   "name": "Beem Credit Union",
+   "tags": {
+    "name": "Beem Credit Union",
+    "amenity": "bank",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2949",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:30-17:00; Sa 09:30-16:00"
+   }
+  },
+  {
+   "id": "node/5734956454",
+   "lat": 49.263537,
+   "lon": -123.101701,
+   "kind": "tourism/artwork",
+   "name": "Befriend Your Inner Demon",
+   "tags": {
+    "name": "Befriend Your Inner Demon",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/729141425",
+   "lat": 49.263131,
+   "lon": -123.119712,
+   "kind": "shop/telecommunication",
+   "name": "Bell",
+   "tags": {
+    "name": "Bell",
+    "shop": "telecommunication",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "698",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-678-9175",
+    "website": "http://storelocator.bell.ca/bellca/en/BC/Vancouver/Bell-West-Broadway-Mall-2/BC862"
+   }
+  },
+  {
+   "id": "way/292352355",
+   "lat": 49.256449,
+   "lon": -123.101608,
+   "kind": "shop/clothes",
+   "name": "Bello Wedding World",
+   "tags": {
+    "name": "Bello Wedding World",
+    "shop": "clothes",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3207",
+    "opening_hours": "Mo-Fr 13:00-18:00; Sa,Su 12:00-18:00",
+    "phone": "+1-604-872-1245",
+    "website": "https://bellowedding.ca/"
+   }
+  },
+  {
+   "id": "node/7888910498",
+   "lat": 49.255607,
+   "lon": -123.114933,
+   "kind": "amenity/cafe",
+   "name": "BenGong's Tea",
+   "tags": {
+    "name": "BenGong's Tea",
+    "amenity": "cafe",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3318",
+    "addr:city": "Vancouver",
+    "opening_hours": "11:00-13:00",
+    "phone": "+1-604-336-1137"
+   }
+  },
+  {
+   "id": "node/5734955904",
+   "lat": 49.262556,
+   "lon": -123.100671,
+   "kind": "tourism/artwork",
+   "name": "Berries and blue vines",
+   "tags": {
+    "name": "Berries and blue vines",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5357032522",
+   "lat": 49.265544,
+   "lon": -123.114317,
+   "kind": "shop/electronics",
+   "name": "Best Buy",
+   "tags": {
+    "name": "Best Buy",
+    "shop": "electronics",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2220",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 10:00-20:00; Su 11:00-18:00",
+    "phone": "+1-866-237-8289",
+    "website": "https://stores.bestbuy.ca/en-ca/bc/vancouver/2220-cambie-st"
+   }
+  },
+  {
+   "id": "node/5201259550",
+   "lat": 49.265963,
+   "lon": -123.113467,
+   "kind": "office/company",
+   "name": "BestBuy Canada Headquarters",
+   "tags": {
+    "name": "BestBuy Canada Headquarters",
+    "office": "company",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "425",
+    "addr:postcode": "V5Y1L3",
+    "website": "https://www.bestbuy.ca/"
+   }
+  },
+  {
+   "id": "way/323945577",
+   "lat": 49.256703,
+   "lon": -123.120438,
+   "kind": "amenity/place_of_worship",
+   "name": "Beth Hamidrash",
+   "tags": {
+    "name": "Beth Hamidrash",
+    "amenity": "place_of_worship",
+    "addr:street": "Heather Street",
+    "addr:housenumber": "3231",
+    "phone": "+1-604-872-4222",
+    "website": "https://bethhamidrash.com/"
+   }
+  },
+  {
+   "id": "node/12569841161",
+   "lat": 49.26126,
+   "lon": -123.101309,
+   "kind": "shop/e-cigarette",
+   "name": "Big Cloud Vapor Bar",
+   "tags": {
+    "name": "Big Cloud Vapor Bar",
+    "shop": "e-cigarette",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2691",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-714-0111",
+    "website": "https://bigcloudvaporbar.ca/"
+   }
+  },
+  {
+   "id": "node/1262378179",
+   "lat": 49.263182,
+   "lon": -123.122062,
+   "kind": "amenity/fast_food",
+   "name": "Big Star Sandwich Company",
+   "tags": {
+    "name": "Big Star Sandwich Company",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "802",
+    "opening_hours": "Mo-Fr 11:00-19:00; Sa-Su 11:00-17:00",
+    "phone": "+1-236-757-5477",
+    "website": "https://bigstarsandwich.com/"
+   }
+  },
+  {
+   "id": "node/6559045431",
+   "lat": 49.269487,
+   "lon": -123.107259,
+   "kind": "amenity/restaurant",
+   "name": "Big Way Hot Pot",
+   "tags": {
+    "name": "Big Way Hot Pot",
+    "amenity": "restaurant",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "115",
+    "addr:postcode": "V5Y 1B8",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 11:00-02:00",
+    "phone": "+1-604-566-3888",
+    "website": "https://www.bigwayhotpot.com/"
+   }
+  },
+  {
+   "id": "node/7404025658",
+   "lat": 49.26321,
+   "lon": -123.106061,
+   "kind": "shop/bicycle",
+   "name": "Bike Repair Centre",
+   "tags": {
+    "name": "Bike Repair Centre",
+    "shop": "bicycle",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "47",
+    "phone": "+1-604-732-8008",
+    "website": "https://bikerepaircentre.ca/"
+   }
+  },
+  {
+   "id": "way/1089990654",
+   "lat": 49.264403,
+   "lon": -123.102437,
+   "kind": "shop/bicycle",
+   "name": "Bikes For All",
+   "tags": {
+    "name": "Bikes For All",
+    "shop": "bicycle",
+    "addr:street": "East 7th Avenue",
+    "addr:housenumber": "112",
+    "addr:postcode": "V5T 1M6",
+    "opening_hours": "Mo-Su 10:00-18:00"
+   }
+  },
+  {
+   "id": "node/11349295011",
+   "lat": 49.2635,
+   "lon": -123.122959,
+   "kind": "amenity/pharmacy",
+   "name": "BioPro Biologics Pharmacy",
+   "tags": {
+    "name": "BioPro Biologics Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "845",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+1-778-379-8161",
+    "website": "https://biopropharmacy.ca/"
+   }
+  },
+  {
+   "id": "node/12816926042",
+   "lat": 49.258607,
+   "lon": -123.114831,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM Coinsite",
+   "tags": {
+    "name": "Bitcoin ATM Coinsite",
+    "amenity": "atm",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3000",
+    "addr:postcode": "V5Z 2V9",
+    "addr:city": "Vancouver",
+    "opening_hours": "24/7",
+    "phone": "+1-800-896-6411",
+    "website": "https://www.coinsite.ca/"
+   }
+  },
+  {
+   "id": "node/12816938624",
+   "lat": 49.263252,
+   "lon": -123.109076,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM Coinsite",
+   "tags": {
+    "name": "Bitcoin ATM Coinsite",
+    "amenity": "atm",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "191",
+    "addr:postcode": "V5Y 1P4",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 10:00-00:00",
+    "phone": "+1-800-896-6411",
+    "website": "https://www.coinsite.ca/"
+   }
+  },
+  {
+   "id": "node/12797982861",
+   "lat": 49.26327,
+   "lon": -123.128745,
+   "kind": "amenity/atm",
+   "name": "Bitcoin ATM Localcoin",
+   "tags": {
+    "name": "Bitcoin ATM Localcoin",
+    "amenity": "atm",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1092",
+    "addr:postcode": "V6H 2P7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 08:00-01:00",
+    "phone": "+1-877-412-2646",
+    "website": "https://localcoinatm.com"
+   }
+  },
+  {
+   "id": "node/6419929275",
+   "lat": 49.261117,
+   "lon": -123.116857,
+   "kind": "amenity/college",
+   "name": "Blanche Macdonald Centre",
+   "tags": {
+    "name": "Blanche Macdonald Centre",
+    "amenity": "college"
+   }
+  },
+  {
+   "id": "node/13816279224",
+   "lat": 49.260831,
+   "lon": -123.116895,
+   "kind": "shop/coffee",
+   "name": "Blaze Cafe",
+   "tags": {
+    "name": "Blaze Cafe",
+    "shop": "coffee",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 09:00-16:00",
+    "phone": "+1-778-751-2729"
+   }
+  },
+  {
+   "id": "node/4358246579",
+   "lat": 49.266575,
+   "lon": -123.103744,
+   "kind": "amenity/restaurant",
+   "name": "Blaze Gourmet Burgers",
+   "tags": {
+    "name": "Blaze Gourmet Burgers",
+    "amenity": "restaurant",
+    "addr:street": "East 5th Avenue",
+    "addr:housenumber": "43",
+    "addr:postcode": "V5T 1G7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Th 08:30-21:00; Fr 08:30-22:30; Sa 10:00-22:30; Su 10:00-21:00",
+    "phone": "+1 604 568 5486",
+    "website": "https://blazegourmetburgers.com/locations/mount-plesant/"
+   }
+  },
+  {
+   "id": "node/10249951504",
+   "lat": 49.258008,
+   "lon": -123.114614,
+   "kind": "shop/hairdresser",
+   "name": "Blaze Hair Salon",
+   "tags": {
+    "name": "Blaze Hair Salon",
+    "shop": "hairdresser",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3092"
+   }
+  },
+  {
+   "id": "node/729134582",
+   "lat": 49.263452,
+   "lon": -123.119719,
+   "kind": "amenity/cafe",
+   "name": "Blenz Coffee",
+   "tags": {
+    "name": "Blenz Coffee",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "695",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "website": "https://www.blenz.com/news/stores/west-broadway-heather-st/"
+   }
+  },
+  {
+   "id": "node/7120470202",
+   "lat": 49.26252,
+   "lon": -123.109416,
+   "kind": "tourism/information",
+   "name": "Bloomfield Studio",
+   "tags": {
+    "name": "Bloomfield Studio",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "node/10941243965",
+   "lat": 49.261004,
+   "lon": -123.101663,
+   "kind": "shop/florist",
+   "name": "Blossom & Vine Floral Co",
+   "tags": {
+    "name": "Blossom & Vine Floral Co",
+    "shop": "florist",
+    "addr:street": "East 11th Avenue",
+    "addr:housenumber": "156",
+    "opening_hours": "10:00-18:00",
+    "phone": "+1-604-428-2004",
+    "website": "https://blossomandvinefloralco.com/"
+   }
+  },
+  {
+   "id": "node/9359435981",
+   "lat": 49.260326,
+   "lon": -123.101321,
+   "kind": "shop/florist",
+   "name": "Blumen Florals",
+   "tags": {
+    "name": "Blumen Florals",
+    "shop": "florist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2751",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-We 10:00-17:00; Th-Sa 10:00-18:00; Su 10:00-18:00",
+    "phone": "+1-778-389-0882",
+    "website": "https://www.blumenflorals.ca/"
+   }
+  },
+  {
+   "id": "node/5936269497",
+   "lat": 49.269477,
+   "lon": -123.106812,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "103",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Th 09:30-17:00; Fr 09:30-18:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/9045392026",
+   "lat": 49.263531,
+   "lon": -123.121526,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "777",
+    "opening_hours": "Mo-We 09:30-17:00; Th,Fr 09:30-18:00; Sa 09:30-16:00",
+    "website": "https://branches.bmo.com/bc/vancouver/b2715/"
+   }
+  },
+  {
+   "id": "node/4531501352",
+   "lat": 49.270109,
+   "lon": -123.108122,
+   "kind": "amenity/theatre",
+   "name": "BMO Theatre Centre",
+   "tags": {
+    "name": "BMO Theatre Centre",
+    "amenity": "theatre",
+    "addr:street": "West 1st Avenue",
+    "addr:housenumber": "162",
+    "addr:city": "Vancouver",
+    "website": "https://artsclub.com/"
+   }
+  },
+  {
+   "id": "node/14068606167",
+   "lat": 49.263248,
+   "lon": -123.10738,
+   "kind": "office/architect",
+   "name": "Bobo Architecture",
+   "tags": {
+    "name": "Bobo Architecture",
+    "office": "architect",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "119",
+    "phone": "+1-604-440-1374",
+    "website": "https://www.boboarch.ca/"
+   }
+  },
+  {
+   "id": "node/10734203250",
+   "lat": 49.268155,
+   "lon": -123.104335,
+   "kind": "shop/nutrition_supplements",
+   "name": "Body Energy Club",
+   "tags": {
+    "name": "Body Energy Club",
+    "shop": "nutrition_supplements",
+    "addr:street": "East 3rd Avenue",
+    "addr:housenumber": "10",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa-Su 08:00-20:00",
+    "phone": "+1-778-263-0500",
+    "website": "https://www.bodyenergyclub.com/pages/store-vancouver-east-3rd-ontario"
+   }
+  },
+  {
+   "id": "node/13129750364",
+   "lat": 49.26099,
+   "lon": -123.116949,
+   "kind": "shop/nutrition_supplements",
+   "name": "Body Energy Club",
+   "tags": {
+    "name": "Body Energy Club",
+    "shop": "nutrition_supplements"
+   }
+  },
+  {
+   "id": "node/9607744338",
+   "lat": 49.270084,
+   "lon": -123.106824,
+   "kind": "shop/nutrition_supplements",
+   "name": "Body Energy Club",
+   "tags": {
+    "name": "Body Energy Club",
+    "shop": "nutrition_supplements",
+    "addr:street": "Manitoba Street",
+    "addr:housenumber": "1703",
+    "addr:postcode": "V5Y 3K8",
+    "opening_hours": "Sa, Su 08:00-22:00; Mo-Fr 07:00-22:30",
+    "phone": "+1-604-336-3794",
+    "website": "https://www.bodyenergyclub.com/pages/smoothie-bar-supplements-store-olympic-village-vancouver"
+   }
+  },
+  {
+   "id": "node/5375705722",
+   "lat": 49.256251,
+   "lon": -123.101543,
+   "kind": "shop/clothes",
+   "name": "Bohemia Gallery Inc.",
+   "tags": {
+    "name": "Bohemia Gallery Inc.",
+    "shop": "clothes",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3243"
+   }
+  },
+  {
+   "id": "node/10734203235",
+   "lat": 49.268492,
+   "lon": -123.107633,
+   "kind": "office/advertising_agency",
+   "name": "Boldy",
+   "tags": {
+    "name": "Boldy",
+    "office": "advertising_agency",
+    "addr:street": "West 3rd Avenue",
+    "addr:housenumber": "143",
+    "website": "https://boldlyoriginals.com/"
+   }
+  },
+  {
+   "id": "node/729152382",
+   "lat": 49.263119,
+   "lon": -123.118427,
+   "kind": "shop/books",
+   "name": "Book Warehouse",
+   "tags": {
+    "name": "Book Warehouse",
+    "shop": "books",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "632",
+    "addr:postcode": "V5Z 1G1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 10:00-18:00; Su,PH 11:00-17:00",
+    "phone": "+1 604-872-5711",
+    "website": "https://blackbondbooks.com/"
+   }
+  },
+  {
+   "id": "node/860711937",
+   "lat": 49.26568,
+   "lon": -123.122308,
+   "kind": "shop/pet",
+   "name": "Bosley's Pet Food Plus",
+   "tags": {
+    "name": "Bosley's Pet Food Plus",
+    "shop": "pet",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "814"
+   }
+  },
+  {
+   "id": "way/163679151",
+   "lat": 49.265777,
+   "lon": -123.100363,
+   "kind": "amenity/pub",
+   "name": "Brassneck Brewery",
+   "tags": {
+    "name": "Brassneck Brewery",
+    "amenity": "pub",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2148",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-259-7686",
+    "website": "https://brassneck.ca/"
+   }
+  },
+  {
+   "id": "node/12601238299",
+   "lat": 49.262159,
+   "lon": -123.122376,
+   "kind": "amenity/clinic",
+   "name": "Brenda and David Mclean Integrated Spine Clinic",
+   "tags": {
+    "name": "Brenda and David Mclean Integrated Spine Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "West 10th Avenue",
+    "addr:housenumber": "818",
+    "website": "https://www.vch.ca/en/location-service/brenda-david-mclean-integrated-spine-clinic-blusson-spine-centre"
+   }
+  },
+  {
+   "id": "node/973017784",
+   "lat": 49.26359,
+   "lon": -123.127947,
+   "kind": "shop/camera",
+   "name": "Broadway Camera",
+   "tags": {
+    "name": "Broadway Camera",
+    "shop": "camera",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1055",
+    "opening_hours": "Mo-Sa 09:30-18:00; Su,PH 12:00-17:00",
+    "phone": "+1604-733-9282",
+    "website": "https://bccamera.com/"
+   }
+  },
+  {
+   "id": "node/14099527326",
+   "lat": 49.26385,
+   "lon": -123.122045,
+   "kind": "amenity/dentist",
+   "name": "Broadway Dental Gr",
+   "tags": {
+    "name": "Broadway Dental Gr",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "opening_hours": "Mo-Fr 07:30-16:00; Sa 09:00-14:00; PH off",
+    "phone": "+1-604-873-4303",
+    "website": "https://broadwaydentalgroup.ca/"
+   }
+  },
+  {
+   "id": "node/704317979",
+   "lat": 49.263307,
+   "lon": -123.111882,
+   "kind": "shop/locksmith",
+   "name": "Broadway Locksmith",
+   "tags": {
+    "name": "Broadway Locksmith",
+    "shop": "locksmith",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "335",
+    "opening_hours": "Mo-Fr 08:30-17:30; Sa,Su off",
+    "phone": "+1-604-874-1040;+1-604-879-8720",
+    "website": "https://www.broadwaylocksmith.ca/"
+   }
+  },
+  {
+   "id": "node/567130209",
+   "lat": 49.26336,
+   "lon": -123.114173,
+   "kind": "shop/convenience",
+   "name": "Broadway Mini Mart",
+   "tags": {
+    "name": "Broadway Mini Mart",
+    "shop": "convenience",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "453",
+    "addr:postcode": "V5Y 1R4",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "node/14099527330",
+   "lat": 49.263956,
+   "lon": -123.122206,
+   "kind": "amenity/dentist",
+   "name": "Broadway Perio",
+   "tags": {
+    "name": "Broadway Perio",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+1-6048751822",
+    "website": "https://broadwayperio.com/"
+   }
+  },
+  {
+   "id": "node/14100184757",
+   "lat": 49.263602,
+   "lon": -123.118283,
+   "kind": "amenity/doctors",
+   "name": "Broadway Plaza Family Practice",
+   "tags": {
+    "name": "Broadway Plaza Family Practice",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "601",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-604-872-2558",
+    "website": "https://bpfp.ca/"
+   }
+  },
+  {
+   "id": "node/12345209543",
+   "lat": 49.263083,
+   "lon": -123.117956,
+   "kind": "shop/massage",
+   "name": "Broadway Spa",
+   "tags": {
+    "name": "Broadway Spa",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "node/10794114376",
+   "lat": 49.263028,
+   "lon": -123.099307,
+   "kind": "shop/florist",
+   "name": "Brownie's Florist",
+   "tags": {
+    "name": "Brownie's Florist",
+    "shop": "florist",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "273",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-16:00"
+   }
+  },
+  {
+   "id": "node/2933891016",
+   "lat": 49.256458,
+   "lon": -123.101001,
+   "kind": "amenity/pub",
+   "name": "Browns Crafthouse Kitchen & Bar;Browns Crafthouse",
+   "tags": {
+    "name": "Browns Crafthouse Kitchen & Bar;Browns Crafthouse",
+    "amenity": "pub",
+    "addr:street": "East 16th Avenue",
+    "addr:housenumber": "202",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su-We 11:00-23:00; Th-Sa 11:00-24:00",
+    "phone": "+1-604-875-8416",
+    "website": "https://www.brownscrafthouse.com/mainst"
+   }
+  },
+  {
+   "id": "node/14060329910",
+   "lat": 49.259914,
+   "lon": -123.115524,
+   "kind": "amenity/cafe",
+   "name": "Bubble Waffle Cafe",
+   "tags": {
+    "name": "Bubble Waffle Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14060335690",
+   "lat": 49.260754,
+   "lon": -123.116165,
+   "kind": "amenity/cafe",
+   "name": "Bubble Waffle Cafe",
+   "tags": {
+    "name": "Bubble Waffle Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/582801100",
+   "lat": 49.263567,
+   "lon": -123.100436,
+   "kind": "amenity/fast_food",
+   "name": "Budgies Burritos",
+   "tags": {
+    "name": "Budgies Burritos",
+    "amenity": "fast_food",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "44",
+    "opening_hours": "Mo-Sa 11:00-22:00; Su 12:00-19:00",
+    "phone": "+1-604-874-5408",
+    "website": "https://budgiesburritos.com/"
+   }
+  },
+  {
+   "id": "node/14140452596",
+   "lat": 49.255753,
+   "lon": -123.101332,
+   "kind": "shop/cannabis",
+   "name": "Budora",
+   "tags": {
+    "name": "Budora",
+    "shop": "cannabis",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "phone": "+1 778 800 5876",
+    "website": "https://budora.net/"
+   }
+  },
+  {
+   "id": "node/12198110921",
+   "lat": 49.254504,
+   "lon": -123.100633,
+   "kind": "amenity/clinic",
+   "name": "Bueno Medical Clinic",
+   "tags": {
+    "name": "Bueno Medical Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3438"
+   }
+  },
+  {
+   "id": "node/5097621121",
+   "lat": 49.260985,
+   "lon": -123.10076,
+   "kind": "amenity/restaurant",
+   "name": "Burdock & Co",
+   "tags": {
+    "name": "Burdock & Co",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2702",
+    "addr:postcode": "V5T 3E8",
+    "opening_hours": "Th-Mo 17:00-22:00; Tu,We off",
+    "phone": "+1-604-879-0077",
+    "website": "https://www.burdockandco.com/"
+   }
+  },
+  {
+   "id": "way/289846713",
+   "lat": 49.257649,
+   "lon": -123.100807,
+   "kind": "amenity/restaurant",
+   "name": "Burgoo",
+   "tags": {
+    "name": "Burgoo",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3096",
+    "opening_hours": "11:00-22:00; Dec 24 11:00-16:00; Dec 25 \"off\"; Dec 26 11:00-22:00; Dec 31 11:00-20:00; Jan 1 11:00-22:00",
+    "phone": "+1-604-873-1441",
+    "website": "https://burgoo.ca/"
+   }
+  },
+  {
+   "id": "way/161101728",
+   "lat": 49.261754,
+   "lon": -123.097979,
+   "kind": "amenity/social_facility",
+   "name": "Burnham Place",
+   "tags": {
+    "name": "Burnham Place",
+    "amenity": "social_facility",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "205",
+    "website": "https://www.coastmentalhealth.com/burnham-place-a-tribute-to-our-ceo/"
+   }
+  },
+  {
+   "id": "node/1138328971",
+   "lat": 49.265591,
+   "lon": -123.120231,
+   "kind": "shop/dry_cleaning",
+   "name": "Busy Bee Gold",
+   "tags": {
+    "name": "Busy Bee Gold",
+    "shop": "dry_cleaning",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "704"
+   }
+  },
+  {
+   "id": "node/4474919043",
+   "lat": 49.256164,
+   "lon": -123.101547,
+   "kind": "shop/clothes",
+   "name": "C'est La Vie",
+   "tags": {
+    "name": "C'est La Vie",
+    "shop": "clothes",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3247",
+    "addr:postcode": "V5V 3M6",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su-Fr 12:00-18:30; Sa 11:00-18:30",
+    "phone": "+1-604-876-2284",
+    "website": "https://cestlavieboutique.com/"
+   }
+  },
+  {
+   "id": "node/704317960",
+   "lat": 49.263424,
+   "lon": -123.117312,
+   "kind": "amenity/restaurant",
+   "name": "Cactus Club Cafe",
+   "tags": {
+    "name": "Cactus Club Cafe",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "575",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-We 11:00-24:00; Th-Fr 11:00-24:30; Sa 11:30-24:30; Su 11:30-24:00",
+    "phone": "+1-778-909-9964",
+    "website": "https://www.cactusclubcafe.com/locations/broadway-ash/"
+   }
+  },
+  {
+   "id": "node/13905056058",
+   "lat": 49.25444,
+   "lon": -123.115451,
+   "kind": "amenity/dentist",
+   "name": "Cadenza Dental",
+   "tags": {
+    "name": "Cadenza Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3479",
+    "website": "https://www.cadenzadental.ca/"
+   }
+  },
+  {
+   "id": "node/9382964353",
+   "lat": 49.255592,
+   "lon": -123.115375,
+   "kind": "shop/fashion_accessories",
+   "name": "Cadine",
+   "tags": {
+    "name": "Cadine",
+    "shop": "fashion_accessories",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3345",
+    "opening_hours": "We-Su 10:00-18:00; PH \"off\"",
+    "phone": "+1-604-225-5555",
+    "website": "https://shopcadine.com/"
+   }
+  },
+  {
+   "id": "node/9687098700",
+   "lat": 49.265123,
+   "lon": -123.116384,
+   "kind": "amenity/cafe",
+   "name": "Cafe & Life Co.",
+   "tags": {
+    "name": "Cafe & Life Co.",
+    "amenity": "cafe",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "511",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su 10:00-16:00",
+    "phone": "+1-236-235-0136",
+    "website": "https://cafeandlifeco.com/"
+   }
+  },
+  {
+   "id": "node/5933599351",
+   "lat": 49.255536,
+   "lon": -123.114937,
+   "kind": "amenity/restaurant",
+   "name": "Café Gloucester",
+   "tags": {
+    "name": "Café Gloucester",
+    "amenity": "restaurant",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3338",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+1-604 873 3338",
+    "website": "https://cafegloucester.ca/"
+   }
+  },
+  {
+   "id": "node/4061931496",
+   "lat": 49.264819,
+   "lon": -123.117251,
+   "kind": "amenity/cafe",
+   "name": "Caffè Cittadella",
+   "tags": {
+    "name": "Caffè Cittadella",
+    "amenity": "cafe",
+    "addr:street": "Ash Street",
+    "addr:housenumber": "2310",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 08:00-19:00; Su 08:00-18:00",
+    "phone": "+1-604-568-5909",
+    "website": "https://www.caffecittadella.com/"
+   }
+  },
+  {
+   "id": "node/582801711",
+   "lat": 49.256894,
+   "lon": -123.100953,
+   "kind": "amenity/cafe",
+   "name": "Caffè Mira",
+   "tags": {
+    "name": "Caffè Mira",
+    "amenity": "cafe",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3136",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-We 07:30-18:30; Th-Fr 07:30-21:00; Sa 08:30-21:00; Su 08:30-18:30",
+    "website": "https://www.caffemira.com/"
+   }
+  },
+  {
+   "id": "node/9694431431",
+   "lat": 49.257166,
+   "lon": -123.114826,
+   "kind": "shop/hairdresser",
+   "name": "Cafune",
+   "tags": {
+    "name": "Cafune",
+    "shop": "hairdresser",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3172"
+   }
+  },
+  {
+   "id": "node/9784514923",
+   "lat": 49.263486,
+   "lon": -123.116061,
+   "kind": "amenity/dentist",
+   "name": "Cambie Broadway Dental",
+   "tags": {
+    "name": "Cambie Broadway Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "507",
+    "addr:postcode": "V5Z 1E6",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo 09:00-17:00; Tu,We 11:00-19:00; Th-Sa 09:00-16:00; Su off",
+    "phone": "+1 604-877-1878",
+    "website": "https://www.dentistvancouver.com/"
+   }
+  },
+  {
+   "id": "node/5154419276",
+   "lat": 49.259236,
+   "lon": -123.11414,
+   "kind": "tourism/guest_house",
+   "name": "Cambie Lodge",
+   "tags": {
+    "name": "Cambie Lodge",
+    "tourism": "guest_house",
+    "addr:street": "West 13th Avenue",
+    "addr:housenumber": "446",
+    "phone": "+1-604-872-3060",
+    "website": "https://dougwin.com/"
+   }
+  },
+  {
+   "id": "node/6060218220",
+   "lat": 49.253757,
+   "lon": -123.115758,
+   "kind": "amenity/childcare",
+   "name": "Cambie Montessori Children Centre",
+   "tags": {
+    "name": "Cambie Montessori Children Centre",
+    "amenity": "childcare"
+   }
+  },
+  {
+   "id": "node/9687173133",
+   "lat": 49.265119,
+   "lon": -123.115621,
+   "kind": "amenity/dentist",
+   "name": "Cambie Village Dental",
+   "tags": {
+    "name": "Cambie Village Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "511",
+    "addr:city": "Vancouver",
+    "website": "http://www.cambievillagedental.com/"
+   }
+  },
+  {
+   "id": "node/12996601829",
+   "lat": 49.257963,
+   "lon": -123.115311,
+   "kind": "amenity/clinic",
+   "name": "Cambie Village Family Practice",
+   "tags": {
+    "name": "Cambie Village Family Practice",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "way/899957157",
+   "lat": 49.25503,
+   "lon": -123.115491,
+   "kind": "leisure/outdoor_seating",
+   "name": "Cambie-18th Plaza",
+   "tags": {
+    "name": "Cambie-18th Plaza",
+    "leisure": "outdoor_seating"
+   }
+  },
+  {
+   "id": "node/13893922681",
+   "lat": 49.263057,
+   "lon": -123.100701,
+   "kind": "shop/gold_buyer",
+   "name": "Canada Gold",
+   "tags": {
+    "name": "Canada Gold",
+    "shop": "gold_buyer",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2490",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-18:00; Su 11:00-18:00",
+    "phone": "+1-604-876-4653",
+    "website": "https://canadagold.ca/locations/vancouver-flagship/"
+   }
+  },
+  {
+   "id": "node/7236038628",
+   "lat": 49.262396,
+   "lon": -123.098065,
+   "kind": "amenity/post_office",
+   "name": "Canada Post",
+   "tags": {
+    "name": "Canada Post",
+    "amenity": "post_office",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "370",
+    "addr:postcode": "V5T 1W0",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su 12:00-18:00, Sa 10:00-18:00, Mo-Fr 09:00-21:00",
+    "website": "https://www.canadapost-postescanada.ca/cpc/en/tools/find-a-post-office.page?outletId=384321&detail=true"
+   }
+  },
+  {
+   "id": "node/11463588087",
+   "lat": 49.264159,
+   "lon": -123.123807,
+   "kind": "amenity/school",
+   "name": "Canada Royal High School",
+   "tags": {
+    "name": "Canada Royal High School",
+    "amenity": "school",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "896",
+    "phone": "+1-604-564-9431",
+    "website": "https://www.ciraschool.com/"
+   }
+  },
+  {
+   "id": "node/4412694942",
+   "lat": 49.265828,
+   "lon": -123.109936,
+   "kind": "office/ngo",
+   "name": "Canadian Red Cross",
+   "tags": {
+    "name": "Canadian Red Cross",
+    "office": "ngo",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "209",
+    "addr:postcode": "V5Y 1K7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 09:30-16:00",
+    "phone": "+1-604-301-2566",
+    "website": "https://www.redcross.ca/"
+   }
+  },
+  {
+   "id": "node/811017673",
+   "lat": 49.265132,
+   "lon": -123.114299,
+   "kind": "shop/department_store",
+   "name": "Canadian Tire",
+   "tags": {
+    "name": "Canadian Tire",
+    "shop": "department_store",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "2290",
+    "addr:city": "Vancouver",
+    "opening_hours": "08:00-22:00",
+    "phone": "+1-604-707-2290",
+    "website": "https://www.canadiantire.ca/en/store-details/bc/cambie-7th-bc-389.html"
+   }
+  },
+  {
+   "id": "node/10310090170",
+   "lat": 49.256725,
+   "lon": -123.100556,
+   "kind": "shop/cannabis",
+   "name": "Canapa Sky",
+   "tags": {
+    "name": "Canapa Sky",
+    "shop": "cannabis",
+    "addr:street": "East 16th Avenue",
+    "addr:housenumber": "211",
+    "opening_hours": "Mo-Fr 09:00-23:00; Sa-Su 10:00-23:00",
+    "phone": "+1-604-620-9030",
+    "website": "https://canapasky.com/"
+   }
+  },
+  {
+   "id": "node/9607744345",
+   "lat": 49.269517,
+   "lon": -123.108948,
+   "kind": "shop/cannabis",
+   "name": "Canna Cabana",
+   "tags": {
+    "name": "Canna Cabana",
+    "shop": "cannabis",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "191",
+    "addr:postcode": "V5Y 1B8",
+    "opening_hours": "Mo-Su 09:00-23:00"
+   }
+  },
+  {
+   "id": "node/729136932",
+   "lat": 49.26369,
+   "lon": -123.119709,
+   "kind": "shop/hairdresser",
+   "name": "Capelli Salon",
+   "tags": {
+    "name": "Capelli Salon",
+    "shop": "hairdresser",
+    "addr:street": "Heather Street",
+    "addr:housenumber": "2450",
+    "phone": "+1-604-876-3342"
+   }
+  },
+  {
+   "id": "node/10794114375",
+   "lat": 49.262966,
+   "lon": -123.097841,
+   "kind": "amenity/dojo",
+   "name": "Capoeira Aché Brasil Academy",
+   "tags": {
+    "name": "Capoeira Aché Brasil Academy",
+    "amenity": "dojo",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "341",
+    "phone": "+1 778-838-9801",
+    "website": "https://www.achebrasil.com/"
+   }
+  },
+  {
+   "id": "node/11349215830",
+   "lat": 49.260928,
+   "lon": -123.12621,
+   "kind": "amenity/clinic",
+   "name": "Cardiodiagnostic Centre",
+   "tags": {
+    "name": "Cardiodiagnostic Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "opening_hours": "Mo-Sa 07:00-16:30"
+   }
+  },
+  {
+   "id": "node/8689479701",
+   "lat": 49.265389,
+   "lon": -123.106942,
+   "kind": "amenity/restaurant",
+   "name": "Casa Molina",
+   "tags": {
+    "name": "Casa Molina",
+    "amenity": "restaurant",
+    "addr:street": "Manitoba Street",
+    "addr:housenumber": "2211",
+    "opening_hours": "We-Su 16:00-23:00",
+    "phone": "+1-604-620-5445",
+    "website": "https://www.casamolina.ca"
+   }
+  },
+  {
+   "id": "node/9246772904",
+   "lat": 49.254223,
+   "lon": -123.101274,
+   "kind": "shop/water",
+   "name": "Cascade Water Corp",
+   "tags": {
+    "name": "Cascade Water Corp",
+    "shop": "water",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3445",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Tu 10:00-18:00; Th-Fr 10:00-18:00; Sa 10:00-16:00; Su 12:00-16:00",
+    "phone": "+1-604-877-0061",
+    "website": "https://cascadewatervancouver.com/"
+   }
+  },
+  {
+   "id": "node/10698633278",
+   "lat": 49.256792,
+   "lon": -123.10149,
+   "kind": "craft/electronics_repair",
+   "name": "Cell Care Phone Repair",
+   "tags": {
+    "name": "Cell Care Phone Repair",
+    "craft": "electronics_repair",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3187",
+    "addr:postcode": "V5T 3G8",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+1-778-227-2750",
+    "website": "https://cellcare.ca/"
+   }
+  },
+  {
+   "id": "node/5326062864",
+   "lat": 49.266013,
+   "lon": -123.115389,
+   "kind": "tourism/artwork",
+   "name": "Centennial Rocket",
+   "tags": {
+    "name": "Centennial Rocket",
+    "tourism": "artwork",
+    "website": "https://covapp.vancouver.ca/PublicArtRegistry/ArtworkDetail.aspx?ArtworkId=178"
+   }
+  },
+  {
+   "id": "node/9356233666",
+   "lat": 49.258876,
+   "lon": -123.10176,
+   "kind": "amenity/clinic",
+   "name": "Centre Point Medical Centre",
+   "tags": {
+    "name": "Centre Point Medical Centre",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "way/289841080",
+   "lat": 49.258697,
+   "lon": -123.10166,
+   "kind": "shop/mall",
+   "name": "Centrepoint Mall",
+   "tags": {
+    "name": "Centrepoint Mall",
+    "shop": "mall",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2949",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "node/6222595565",
+   "lat": 49.263163,
+   "lon": -123.120861,
+   "kind": "amenity/cafe",
+   "name": "Cha Tra Mue",
+   "tags": {
+    "name": "Cha Tra Mue",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "736",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 11:00-20:00; Sa-Su 12:00-20:00",
+    "website": "https://www.chatramueyvr.com/"
+   }
+  },
+  {
+   "id": "node/14060335675",
+   "lat": 49.26082,
+   "lon": -123.116536,
+   "kind": "amenity/restaurant",
+   "name": "Chaipion",
+   "tags": {
+    "name": "Chaipion",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12601288109",
+   "lat": 49.263069,
+   "lon": -123.122224,
+   "kind": "healthcare/counselling",
+   "name": "Changeways Clinic",
+   "tags": {
+    "name": "Changeways Clinic",
+    "healthcare": "counselling",
+    "addr:street": "Willow Street",
+    "addr:housenumber": "2525",
+    "phone": "+1-604-8710-490",
+    "website": "https://www.changeways.com/"
+   }
+  },
+  {
+   "id": "way/37055592",
+   "lat": 49.267429,
+   "lon": -123.124116,
+   "kind": "leisure/park",
+   "name": "Charleson Park",
+   "tags": {
+    "name": "Charleson Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "way/363247988",
+   "lat": 49.267735,
+   "lon": -123.125754,
+   "kind": "leisure/garden",
+   "name": "Charleson Park Community Garden",
+   "tags": {
+    "name": "Charleson Park Community Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/704317958",
+   "lat": 49.263551,
+   "lon": -123.125484,
+   "kind": "amenity/restaurant",
+   "name": "Chef's Choice Chinese Cuisine",
+   "tags": {
+    "name": "Chef's Choice Chinese Cuisine",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "955",
+    "addr:city": "Vancouver",
+    "opening_hours": "We-Mo 10:30-15:00,17:00-22:00",
+    "phone": "+1-604-620-5199",
+    "website": "https://chefschoice955.ca/"
+   }
+  },
+  {
+   "id": "way/1156518969",
+   "lat": 49.260475,
+   "lon": -123.100681,
+   "kind": "amenity/fuel",
+   "name": "Chevron",
+   "tags": {
+    "name": "Chevron",
+    "amenity": "fuel",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2748",
+    "opening_hours": "24/7",
+    "website": "https://journie.ca/chevron/bc-en/locations?brand=chevron&locationId=43072"
+   }
+  },
+  {
+   "id": "way/88316976",
+   "lat": 49.259749,
+   "lon": -123.123432,
+   "kind": "amenity/childcare",
+   "name": "Child Care Centre",
+   "tags": {
+    "name": "Child Care Centre",
+    "amenity": "childcare",
+    "addr:street": "West 13th Avenue",
+    "addr:housenumber": "899"
+   }
+  },
+  {
+   "id": "way/301736481",
+   "lat": 49.254955,
+   "lon": -123.100456,
+   "kind": "amenity/place_of_worship",
+   "name": "Chinese Pentecostal Church",
+   "tags": {
+    "name": "Chinese Pentecostal Church",
+    "amenity": "place_of_worship",
+    "addr:street": "East 18th Avenue",
+    "addr:housenumber": "215",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:00-17:00; Su 09:00-13:30",
+    "phone": "+1-604-876-1221",
+    "website": "https://www.vcpc.ca/"
+   }
+  },
+  {
+   "id": "node/5761153819",
+   "lat": 49.263054,
+   "lon": -123.115977,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "532",
+    "addr:postcode": "V5Z 1E9",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 10:45-22:00",
+    "phone": "+1-604-829-1374",
+    "website": "https://locations.chipotle.ca/bc/vancouver/532-broadway-w"
+   }
+  },
+  {
+   "id": "node/998565286",
+   "lat": 49.260632,
+   "lon": -123.11539,
+   "kind": "amenity/restaurant",
+   "name": "ChiuChow Seafood Restaurant",
+   "tags": {
+    "name": "ChiuChow Seafood Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "555",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 09:30-15:00,17:00-21:30"
+   }
+  },
+  {
+   "id": "node/9030219630",
+   "lat": 49.269081,
+   "lon": -123.109135,
+   "kind": "amenity/studio",
+   "name": "CHNM-DT",
+   "tags": {
+    "name": "CHNM-DT",
+    "amenity": "studio",
+    "office": "broadcaster",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "180",
+    "website": "https://www.omnitv.ca/"
+   }
+  },
+  {
+   "id": "node/811017663",
+   "lat": 49.254265,
+   "lon": -123.115405,
+   "kind": "shop/supermarket",
+   "name": "Choice's Market",
+   "tags": {
+    "name": "Choice's Market",
+    "shop": "supermarket",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3493",
+    "addr:postcode": "V5Z 2W7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+1-604-875-0099",
+    "website": "https://www.choicesmarkets.com/store/cambie/"
+   }
+  },
+  {
+   "id": "way/324053067",
+   "lat": 49.253818,
+   "lon": -123.115691,
+   "kind": "amenity/place_of_worship",
+   "name": "Chown Memorial & Chinese United Church",
+   "tags": {
+    "name": "Chown Memorial & Chinese United Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3519",
+    "website": "https://cmcuc.com/"
+   }
+  },
+  {
+   "id": "node/7888967878",
+   "lat": 49.263595,
+   "lon": -123.128174,
+   "kind": "amenity/cafe",
+   "name": "Chun Fun How",
+   "tags": {
+    "name": "Chun Fun How",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1067",
+    "addr:city": "Vancouver",
+    "phone": "+16043366922",
+    "website": "https://chunfunhow.ca/"
+   }
+  },
+  {
+   "id": "node/5867020310",
+   "lat": 49.254145,
+   "lon": -123.101278,
+   "kind": "amenity/fast_food",
+   "name": "Church's Chicken",
+   "tags": {
+    "name": "Church's Chicken",
+    "amenity": "fast_food",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3449",
+    "addr:city": "Vancouver",
+    "opening_hours": "24/7",
+    "phone": "+1-604-709-8541"
+   }
+  },
+  {
+   "id": "node/5866981382",
+   "lat": 49.263057,
+   "lon": -123.116236,
+   "kind": "amenity/bank",
+   "name": "CIBC",
+   "tags": {
+    "name": "CIBC",
+    "amenity": "bank",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "538",
+    "addr:postcode": "V5Z 1E9",
+    "opening_hours": "Mo-Fr 09:30-17:00; Sa 09:30-16:00; Su,PH off",
+    "phone": "+1-604-665-2991"
+   }
+  },
+  {
+   "id": "way/235018180",
+   "lat": 49.263315,
+   "lon": -123.108928,
+   "kind": "amenity/restaurant",
+   "name": "Cilantro Indian Cuisine",
+   "tags": {
+    "name": "Cilantro Indian Cuisine",
+    "amenity": "restaurant",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "189",
+    "opening_hours": "Mo-Tu 10:00-23:30; We 10:00-18:00; Th 18:30-21:30; Fr-Su 10:00-24:00",
+    "phone": "+1-604-875-0007",
+    "website": "https://cilantrovancouver.com/"
+   }
+  },
+  {
+   "id": "node/13332424514",
+   "lat": 49.265418,
+   "lon": -123.107196,
+   "kind": "amenity/studio",
+   "name": "Circle Productions",
+   "tags": {
+    "name": "Circle Productions",
+    "amenity": "studio",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "112",
+    "website": "https://circleprod.com/"
+   }
+  },
+  {
+   "id": "node/12729673320",
+   "lat": 49.265866,
+   "lon": -123.10135,
+   "kind": "tourism/motel",
+   "name": "City Centre Motor Inn",
+   "tags": {
+    "name": "City Centre Motor Inn",
+    "tourism": "motel",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2111",
+    "website": "https://narrowgroup.ca/project/city-centre-artist-lodge/"
+   }
+  },
+  {
+   "id": "node/4252114289",
+   "lat": 49.265815,
+   "lon": -123.123621,
+   "kind": "shop/tobacco",
+   "name": "City Cigar Emporium",
+   "tags": {
+    "name": "City Cigar Emporium",
+    "shop": "tobacco",
+    "addr:street": "West 6th Avenue",
+    "addr:housenumber": "888",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+1-604-879-0208"
+   }
+  },
+  {
+   "id": "node/9142771948",
+   "lat": 49.267663,
+   "lon": -123.103076,
+   "kind": "shop/electrical",
+   "name": "City Electric Supply",
+   "tags": {
+    "name": "City Electric Supply",
+    "shop": "electrical",
+    "addr:street": "Quebec Street",
+    "addr:housenumber": "1975",
+    "addr:postcode": "V5T 2Z4",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-16:30; Sa 08:00-12:00",
+    "phone": "+1-604-709-9911",
+    "website": "https://www.cityelectricsupply.ca/branch/1415"
+   }
+  },
+  {
+   "id": "node/6258054385",
+   "lat": 49.261415,
+   "lon": -123.115323,
+   "kind": "amenity/kindergarten",
+   "name": "City Hall Childcare Society I and II",
+   "tags": {
+    "name": "City Hall Childcare Society I and II",
+    "amenity": "kindergarten"
+   }
+  },
+  {
+   "id": "node/8545164149",
+   "lat": 49.263011,
+   "lon": -123.116706,
+   "kind": "healthcare/alternative",
+   "name": "City Hall Massage Therapy",
+   "tags": {
+    "name": "City Hall Massage Therapy",
+    "healthcare": "alternative",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "550",
+    "addr:postcode": "V5Z 0E9",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 08:00-20:00; PH 09:00-16:00",
+    "phone": "+1 604 565-2489",
+    "website": "https://cityhallmassage.com/"
+   }
+  },
+  {
+   "id": "node/7226646239",
+   "lat": 49.261016,
+   "lon": -123.115746,
+   "kind": "amenity/post_office",
+   "name": "City Square",
+   "tags": {
+    "name": "City Square",
+    "amenity": "post_office",
+    "addr:postcode": "V5Z 3X0"
+   }
+  },
+  {
+   "id": "node/9784374701",
+   "lat": 49.260972,
+   "lon": -123.116661,
+   "kind": "amenity/dentist",
+   "name": "City Square Dental Center",
+   "tags": {
+    "name": "City Square Dental Center",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "555",
+    "addr:postcode": "V5Z 3X7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo,Tu,Fr,Sa 08:00-17:00; We,Th 07:00-20:00; Su off",
+    "phone": "+1 604-876-4537",
+    "website": "https://www.vancouverdentist.ca/"
+   }
+  },
+  {
+   "id": "way/323950268",
+   "lat": 49.260893,
+   "lon": -123.116407,
+   "kind": "shop/mall",
+   "name": "City Square Shopping Centre",
+   "tags": {
+    "name": "City Square Shopping Centre",
+    "shop": "mall",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "555",
+    "website": "https://citysquarevan.com/"
+   }
+  },
+  {
+   "id": "node/3148480507",
+   "lat": 49.270789,
+   "lon": -123.11492,
+   "kind": "office/government",
+   "name": "CityStudio Vancouver",
+   "tags": {
+    "name": "CityStudio Vancouver",
+    "office": "government",
+    "addr:street": "Spyglass Place",
+    "addr:housenumber": "1800",
+    "addr:postcode": "V5Z 4K7",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-874-6401",
+    "website": "https://citystudiovancouver.com/"
+   }
+  },
+  {
+   "id": "node/12840665207",
+   "lat": 49.269082,
+   "lon": -123.108696,
+   "kind": "amenity/studio",
+   "name": "CKVU-DT",
+   "tags": {
+    "name": "CKVU-DT",
+    "amenity": "studio",
+    "office": "broadcaster",
+    "addr:street": "West 2nd Avenue",
+    "addr:housenumber": "180",
+    "website": "https://vancouver.citynews.ca/"
+   }
+  },
+  {
+   "id": "node/11299026191",
+   "lat": 49.262857,
+   "lon": -123.103826,
+   "kind": "shop/outdoor",
+   "name": "Climb On Equipment",
+   "tags": {
+    "name": "Climb On Equipment",
+    "shop": "outdoor",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "42",
+    "opening_hours": "Mo-Fr 11:00-20:00, Sa-Su 10:00-18:00; PH 10:00-18:00",
+    "phone": "+1-778-379-0020",
+    "website": "https://climbonequipment.com/"
+   }
+  },
+  {
+   "id": "node/5201230527",
+   "lat": 49.263966,
+   "lon": -123.116686,
+   "kind": "office/government",
+   "name": "Clinical & Systems Transformation",
+   "tags": {
+    "name": "Clinical & Systems Transformation",
+    "office": "government",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "590",
+    "addr:postcode": "V5Z 1C5",
+    "addr:city": "Vancouver",
+    "phone": "+1-604-675-2510",
+    "website": "https://cstproject.ca/"
+   }
+  },
+  {
+   "id": "way/163679941",
+   "lat": 49.267512,
+   "lon": -123.101116,
+   "kind": "shop/bicycle",
+   "name": "Cloud eBikes",
+   "tags": {
+    "name": "Cloud eBikes",
+    "shop": "bicycle",
+    "addr:street": "Main Street",
+    "addr:housenumber": "1991",
+    "addr:city": "Vancouver",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+1-604-728-8347",
+    "website": "https://cloudebikes.ca/"
+   }
+  },
+  {
+   "id": "node/567130365",
+   "lat": 49.263357,
+   "lon": -123.113975,
+   "kind": "amenity/bank",
+   "name": "Coast Capital Savings",
+   "tags": {
+    "name": "Coast Capital Savings",
+    "amenity": "bank",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "445",
+    "addr:postcode": "V5Y 1R4",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:30-17:00; Sa 09:30-16:00"
+   }
+  },
+  {
+   "id": "way/1214478416",
+   "lat": 49.261322,
+   "lon": -123.098646,
+   "kind": "amenity/social_facility",
+   "name": "Coast Mental Health",
+   "tags": {
+    "name": "Coast Mental Health",
+    "amenity": "social_facility",
+    "addr:street": "East 11th Avenue",
+    "addr:housenumber": "293",
+    "phone": "+1-604-872-3502",
+    "website": "https://www.coastmentalhealth.com/"
+   }
+  },
+  {
+   "id": "node/10272183809",
+   "lat": 49.264291,
+   "lon": -123.115808,
+   "kind": "shop/bakery",
+   "name": "COBS Bread",
+   "tags": {
+    "name": "COBS Bread",
+    "shop": "bakery",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "535",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-20:00; Sa-Su 07:30-20:00",
+    "phone": "+1-604-416-4151",
+    "website": "https://www.cobsbread.com/pages/bakeries/8th-at-cambie-bakery"
+   }
+  },
+  {
+   "id": "node/9374931492",
+   "lat": 49.25886,
+   "lon": -123.100871,
+   "kind": "shop/bakery",
+   "name": "COBS Bread",
+   "tags": {
+    "name": "COBS Bread",
+    "shop": "bakery",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2924",
+    "opening_hours": "Mo-Th 06:30-19:30; Fr-Su 06:00-19:30",
+    "phone": "+1-604-708-4935",
+    "website": "https://www.cobsbread.com/local-bakery/main-street-vancouver/"
+   }
+  },
+  {
+   "id": "node/4824054122",
+   "lat": 49.264166,
+   "lon": -123.123986,
+   "kind": "amenity/school",
+   "name": "collège Educacentre",
+   "tags": {
+    "name": "collège Educacentre",
+    "amenity": "school",
+    "addr:street": "West 8th Avenue",
+    "addr:city": "Vancouver"
+   }
+  },
+  {
+   "id": "node/12964981221",
+   "lat": 49.264903,
+   "lon": -123.109154,
+   "kind": "craft/printer",
+   "name": "Colorific Imaging",
+   "tags": {
+    "name": "Colorific Imaging",
+    "craft": "printer",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "195",
+    "opening_hours": "Mo-Fr 08:30-15:00; PH \"off\"",
+    "phone": "+1-604-879-1511",
+    "website": "https://colorificimaging.com/shop/"
+   }
+  },
+  {
+   "id": "node/6359672481",
+   "lat": 49.263858,
+   "lon": -123.102285,
+   "kind": "amenity/music_school",
+   "name": "Colourstrings Conservatory of Music",
+   "tags": {
+    "name": "Colourstrings Conservatory of Music",
+    "amenity": "music_school",
+    "addr:street": "East 8th Avenue",
+    "addr:housenumber": "129",
+    "website": "https://colourstrings.ca/"
+   }
+  },
+  {
+   "id": "node/6546655553",
+   "lat": 49.258911,
+   "lon": -123.109568,
+   "kind": "amenity/bicycle_rental",
+   "name": "Columbia & 14th",
+   "tags": {
+    "name": "Columbia & 14th",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4406354312",
+   "lat": 49.269981,
+   "lon": -123.109585,
+   "kind": "amenity/bicycle_rental",
+   "name": "Columbia & 1st",
+   "tags": {
+    "name": "Columbia & 1st",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12178688767",
+   "lat": 49.266388,
+   "lon": -123.109397,
+   "kind": "amenity/bicycle_rental",
+   "name": "Columbia & 5th",
+   "tags": {
+    "name": "Columbia & 5th",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/12053895950",
+   "lat": 49.263134,
+   "lon": -123.11963,
+   "kind": "shop/shoes",
+   "name": "Comfy feet",
+   "tags": {
+    "name": "Comfy feet",
+    "shop": "shoes",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "688"
+   }
+  },
+  {
+   "id": "node/1141733225",
+   "lat": 49.256999,
+   "lon": -123.127023,
+   "kind": "amenity/cafe",
+   "name": "Comma Cafe",
+   "tags": {
+    "name": "Comma Cafe",
+    "amenity": "cafe",
+    "addr:street": "Oak Street",
+    "addr:housenumber": "3208",
+    "opening_hours": "Mo-Fr 07:30-17:00; Sa, Su 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/6862131651",
+   "lat": 49.264722,
+   "lon": -123.100573,
+   "kind": "amenity/restaurant",
+   "name": "Como Taperia",
+   "tags": {
+    "name": "Como Taperia",
+    "amenity": "restaurant",
+    "addr:street": "East 7th Avenue",
+    "addr:housenumber": "201",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 16:00-23:00",
+    "phone": "+1-604-879-3100",
+    "website": "https://www.comotaperia.com/"
+   }
+  },
+  {
+   "id": "way/136052128",
+   "lat": 49.263229,
+   "lon": -123.102112,
+   "kind": "amenity/restaurant",
+   "name": "Congee Noodle House",
+   "tags": {
+    "name": "Congee Noodle House",
+    "amenity": "restaurant",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "141",
+    "opening_hours": "Mo-Su,PH 09:30-22:00",
+    "phone": "+1-604-879-8221"
+   }
+  },
+  {
+   "id": "way/272488770",
+   "lat": 49.254771,
+   "lon": -123.126856,
+   "kind": "amenity/place_of_worship",
+   "name": "Congregation Schara Tzedeck",
+   "tags": {
+    "name": "Congregation Schara Tzedeck",
+    "amenity": "place_of_worship",
+    "addr:street": "Oak Street",
+    "addr:housenumber": "3476",
+    "phone": "+1-604-736-7607"
+   }
+  },
+  {
+   "id": "node/1141733433",
+   "lat": 49.256885,
+   "lon": -123.127025,
+   "kind": "shop/dry_cleaning",
+   "name": "Connaught Dry Cleaners",
+   "tags": {
+    "name": "Connaught Dry Cleaners",
+    "shop": "dry_cleaning",
+    "addr:street": "Oak Street",
+    "addr:housenumber": "3218",
+    "opening_hours": "Mo-Fr 08:00-18:00; Su 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/10698633280",
+   "lat": 49.256845,
+   "lon": -123.101489,
+   "kind": "amenity/dentist",
+   "name": "Conscious Dentisty",
+   "tags": {
+    "name": "Conscious Dentisty",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3185",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-778-200-9979",
+    "website": "https://www.consciousdentistry.ca"
+   }
+  },
+  {
+   "id": "node/13610676415",
+   "lat": 49.267446,
+   "lon": -123.119643,
+   "kind": "shop/coffee",
+   "name": "Convivial Café and Bakery",
+   "tags": {
+    "name": "Convivial Café and Bakery",
+    "shop": "coffee",
+    "opening_hours": "Mo-Sa 08:30-17:30; Su 10:00-17:30"
+   }
+  },
+  {
+   "id": "node/13929705936",
+   "lat": 49.257672,
+   "lon": -123.126747,
+   "kind": "shop/furniture",
+   "name": "Cook's Upholstery",
+   "tags": {
+    "name": "Cook's Upholstery",
+    "shop": "furniture",
+    "addr:street": "West 15th Avenue",
+    "addr:housenumber": "908"
+   }
+  },
+  {
+   "id": "node/7647500334",
+   "lat": 49.263412,
+   "lon": -123.101188,
+   "kind": "amenity/restaurant",
+   "name": "Courtside Food & Drinks",
+   "tags": {
+    "name": "Courtside Food & Drinks",
+    "amenity": "restaurant",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2415",
+    "opening_hours": "Tu-Th 16:00-22:00; Fr-Sa 16:00-24:00; Su 13:00-22:00",
+    "website": "https://www.courtsideonmain.com/"
+   }
+  },
+  {
+   "id": "node/9395724356",
+   "lat": 49.26291,
+   "lon": -123.110061,
+   "kind": "healthcare/physiotherapist",
+   "name": "Couve",
+   "tags": {
+    "name": "Couve",
+    "healthcare": "physiotherapist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "222",
+    "opening_hours": "Mo-Th 08:00-20:00; Fr 08:00-16:00; Sa 08:00-14:00",
+    "phone": "+1-604-449 -7606",
+    "website": "https://couvehealth.com/"
+   }
+  },
+  {
+   "id": "node/11957030949",
+   "lat": 49.263207,
+   "lon": -123.107135,
+   "kind": "shop/beauty",
+   "name": "Crafty Nail Bar",
+   "tags": {
+    "name": "Crafty Nail Bar",
+    "shop": "beauty",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "111",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 00:00-18:00",
+    "phone": "+1-604-620-5111",
+    "website": "https://craftynailbar.com/"
+   }
+  },
+  {
+   "id": "node/5734956458",
+   "lat": 49.265631,
+   "lon": -123.100573,
+   "kind": "amenity/fast_food",
+   "name": "Cream Pony",
+   "tags": {
+    "name": "Cream Pony",
+    "amenity": "fast_food",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2190",
+    "opening_hours": "07:00-19:00",
+    "phone": "+1-604-565-4604",
+    "website": "https://www.creampony.ca/"
+   }
+  },
+  {
+   "id": "node/10863814357",
+   "lat": 49.26748,
+   "lon": -123.119568,
+   "kind": "amenity/public_bookcase",
+   "name": "Creek Book Exchange",
+   "tags": {
+    "name": "Creek Book Exchange",
+    "amenity": "public_bookcase"
+   }
+  },
+  {
+   "id": "node/1723429819",
+   "lat": 49.263271,
+   "lon": -123.128075,
+   "kind": "shop/beauty",
+   "name": "Crescent Nail & Spa",
+   "tags": {
+    "name": "Crescent Nail & Spa",
+    "shop": "beauty",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1066",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "phone": "+16045687808",
+    "website": "https://www.crescentnailspa.com/"
+   }
+  },
+  {
+   "id": "node/11292099029",
+   "lat": 49.256741,
+   "lon": -123.101653,
+   "kind": "office/accountant",
+   "name": "Cross and Oats",
+   "tags": {
+    "name": "Cross and Oats",
+    "office": "accountant",
+    "addr:street": "East 16th Avenue",
+    "addr:housenumber": "187"
+   }
+  },
+  {
+   "id": "node/11413690118",
+   "lat": 49.263494,
+   "lon": -123.115899,
+   "kind": "amenity/clinic",
+   "name": "Cross Roads Medical Clinic",
+   "tags": {
+    "name": "Cross Roads Medical Clinic",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "507",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 08:00-16:00",
+    "phone": "+1-604-568-7229",
+    "website": "https://www.crossroadsclinics.com/home/medical"
+   }
+  },
+  {
+   "id": "node/11413690130",
+   "lat": 49.263494,
+   "lon": -123.115871,
+   "kind": "healthcare/alternative",
+   "name": "Cross Roads Naturopathic Medicine, Acupuncture and Counselling Services",
+   "tags": {
+    "name": "Cross Roads Naturopathic Medicine, Acupuncture and Counselling Services",
+    "healthcare": "alternative",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "507",
+    "phone": "+1-604-568-6899",
+    "website": "https://crossroadsnaturopathic.com/"
+   }
+  },
+  {
+   "id": "node/11413690132",
+   "lat": 49.263494,
+   "lon": -123.115812,
+   "kind": "amenity/doctors",
+   "name": "Cross Roads Obstetrics and Gynaecology",
+   "tags": {
+    "name": "Cross Roads Obstetrics and Gynaecology",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "507",
+    "phone": "+1-604-872-5484",
+    "website": "https://www.crossroadsobgyn.ca/"
+   }
+  },
+  {
+   "id": "node/11413690131",
+   "lat": 49.263494,
+   "lon": -123.115842,
+   "kind": "healthcare/physiotherapist",
+   "name": "Cross Roads Physiotherapy",
+   "tags": {
+    "name": "Cross Roads Physiotherapy",
+    "healthcare": "physiotherapist",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "507",
+    "phone": "+1-604-568-1337",
+    "website": "https://www.crossroadsphysiotherapy.com/"
+   }
+  },
+  {
+   "id": "node/10734069295",
+   "lat": 49.264795,
+   "lon": -123.10057,
+   "kind": "shop/tea",
+   "name": "Cultivate Tea & Kombucha",
+   "tags": {
+    "name": "Cultivate Tea & Kombucha",
+    "shop": "tea",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2280",
+    "opening_hours": "Mo,We-Sa 12:00-18:00; Su 12:00-17:00",
+    "website": "https://cultivatetea.com/"
+   }
+  },
+  {
+   "id": "node/14060318254",
+   "lat": 49.261108,
+   "lon": -123.116338,
+   "kind": "amenity/cafe",
+   "name": "Culture Coffee & Tea",
+   "tags": {
+    "name": "Culture Coffee & Tea",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1723429843",
+   "lat": 49.263271,
+   "lon": -123.127936,
+   "kind": "shop/beauty",
+   "name": "CüR Laser and Skin",
+   "tags": {
+    "name": "CüR Laser and Skin",
+    "shop": "beauty",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "1062",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo[1-2] 09:00-17:00; Tu,Th 12:00-19:00; We,Fr 09:00-17:00; Sa[1-2] 09:00-17:00; Su off",
+    "phone": "+1-604-662-7368",
+    "website": "https://www.curlaser.com/"
+   }
+  },
+  {
+   "id": "node/4453063071",
+   "lat": 49.265896,
+   "lon": -123.103065,
+   "kind": "amenity/motorcycle_rental",
+   "name": "Cycle BC",
+   "tags": {
+    "name": "Cycle BC",
+    "amenity": "motorcycle_rental",
+    "shop": "bicycle",
+    "opening_hours": "Sep-May: Mo-Su 09:00-17:00; Jun-Aug: Mo-Su 09:00-19:00",
+    "phone": "+1-604-709-5663",
+    "website": "https://cyclebc.ca"
+   }
+  },
+  {
+   "id": "node/6552146474",
+   "lat": 49.269558,
+   "lon": -123.106362,
+   "kind": "leisure/fitness_centre",
+   "name": "d.tox spa",
+   "tags": {
+    "name": "d.tox spa",
+    "leisure": "fitness_centre",
+    "opening_hours": "Mo-Su 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/7120449583",
+   "lat": 49.262169,
+   "lon": -123.112756,
+   "kind": "tourism/information",
+   "name": "Dad's Cookies",
+   "tags": {
+    "name": "Dad's Cookies",
+    "tourism": "information"
+   }
+  },
+  {
+   "id": "way/292351759",
+   "lat": 49.259423,
+   "lon": -123.100788,
+   "kind": "amenity/fast_food",
+   "name": "Dairy Queen",
+   "tags": {
+    "name": "Dairy Queen",
+    "amenity": "fast_food",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2888",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su-Th 10:30-22:00; Fr-Sa 10:30-22:30",
+    "phone": "+1-604-876-1818",
+    "website": "https://www.dairyqueen.com/en-ca/locations/bc/vancouver/2888-main-st/26985/"
+   }
+  },
+  {
+   "id": "node/14014960625",
+   "lat": 49.260751,
+   "lon": -123.116708,
+   "kind": "shop/variety_store",
+   "name": "Daiso",
+   "tags": {
+    "name": "Daiso",
+    "shop": "variety_store",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "555",
+    "phone": "+1-604-558-4100",
+    "website": "https://daisoca.com/"
+   }
+  },
+  {
+   "id": "node/7888910502",
+   "lat": 49.263262,
+   "lon": -123.126334,
+   "kind": "amenity/cafe",
+   "name": "Dalina",
+   "tags": {
+    "name": "Dalina",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "992",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-15:00; PH \"off\"",
+    "phone": "+1-604-423-3101",
+    "website": "https://www.dalina.ca/broadway-oak-cafe"
+   }
+  },
+  {
+   "id": "node/6359672484",
+   "lat": 49.263842,
+   "lon": -123.101599,
+   "kind": "shop/hairdresser",
+   "name": "Dandy Barber",
+   "tags": {
+    "name": "Dandy Barber",
+    "shop": "hairdresser",
+    "addr:street": "East 8th Avenue",
+    "addr:housenumber": "155",
+    "addr:city": "Vancouver",
+    "website": "https://www.dandybarber.com/"
+   }
+  },
+  {
+   "id": "node/7852403848",
+   "lat": 49.264504,
+   "lon": -123.103491,
+   "kind": "shop/chocolate",
+   "name": "Daniel Le Chocolat Belge",
+   "tags": {
+    "name": "Daniel Le Chocolat Belge",
+    "shop": "chocolate",
+    "addr:street": "East 7th Avenue",
+    "addr:housenumber": "88",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 11:00-17:00",
+    "website": "https://danielchocolates.com"
+   }
+  },
+  {
+   "id": "node/10698633281",
+   "lat": 49.256898,
+   "lon": -123.101487,
+   "kind": "shop/hairdresser",
+   "name": "Dapper Barber Lounge",
+   "tags": {
+    "name": "Dapper Barber Lounge",
+    "shop": "hairdresser",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3183",
+    "opening_hours": "Mo-Fr 09:30-20:00; Sa 09:00-19:00; Su 11:00-18:00",
+    "phone": "+1-236-886-2721",
+    "website": "https://dapperbarberlounge.ca/"
+   }
+  },
+  {
+   "id": "node/5062597027",
+   "lat": 49.262812,
+   "lon": -123.102558,
+   "kind": "shop/clothes",
+   "name": "Daub",
+   "tags": {
+    "name": "Daub",
+    "shop": "clothes",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "108",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+1-778 838 6807",
+    "website": "https://daubanddesign.com/"
+   }
+  },
+  {
+   "id": "node/1141732176",
+   "lat": 49.257284,
+   "lon": -123.126961,
+   "kind": "amenity/restaurant",
+   "name": "De Dutch",
+   "tags": {
+    "name": "De Dutch",
+    "amenity": "restaurant",
+    "addr:street": "Oak Street",
+    "addr:housenumber": "3192",
+    "opening_hours": "Mo-Su 08:00-14:00; PH 09:00-14:00",
+    "phone": "+1-604-732-1915",
+    "website": "https://dedutch.com/locations/vancouver-oak-street/"
+   }
+  },
+  {
+   "id": "node/10731995305",
+   "lat": 49.267021,
+   "lon": -123.102554,
+   "kind": "amenity/restaurant",
+   "name": "Dear Gus",
+   "tags": {
+    "name": "Dear Gus",
+    "amenity": "restaurant",
+    "addr:street": "Quebec Street",
+    "addr:housenumber": "2040",
+    "opening_hours": "Mo-Th 16:00-22:00; Fr,Sa 16:00-23:00"
+   }
+  },
+  {
+   "id": "node/12440292588",
+   "lat": 49.263654,
+   "lon": -123.106612,
+   "kind": "shop/clothes",
+   "name": "Decade Studio",
+   "tags": {
+    "name": "Decade Studio",
+    "shop": "clothes",
+    "opening_hours": "Th,Fr 11:00-17:00; Sa,Su 00:00-17:00"
+   }
+  },
+  {
+   "id": "node/9934935855",
+   "lat": 49.255973,
+   "lon": -123.114884,
+   "kind": "amenity/studio",
+   "name": "Deena Media",
+   "tags": {
+    "name": "Deena Media",
+    "amenity": "studio",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3296",
+    "phone": "+1-604-336-0321",
+    "website": "https://www.deenamedia.ca/"
+   }
+  },
+  {
+   "id": "node/8826626282",
+   "lat": 49.263561,
+   "lon": -123.125278,
+   "kind": "amenity/cafe",
+   "name": "Deja Brew Coffeehouse + Fresh Food Cafe",
+   "tags": {
+    "name": "Deja Brew Coffeehouse + Fresh Food Cafe",
+    "amenity": "cafe",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "943",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 06:30-17:00"
+   }
+  },
+  {
+   "id": "node/9141043106",
+   "lat": 49.264964,
+   "lon": -123.108161,
+   "kind": "office/yes",
+   "name": "Denbigh Fine Art Services",
+   "tags": {
+    "name": "Denbigh Fine Art Services",
+    "office": "yes",
+    "addr:street": "West 7th Avenue",
+    "addr:housenumber": "155",
+    "phone": "+1-604-876-3303",
+    "website": "https://www.denbighfas.com/"
+   }
+  },
+  {
+   "id": "node/10734203236",
+   "lat": 49.268494,
+   "lon": -123.107747,
+   "kind": "amenity/studio",
+   "name": "Descriptive Video Works",
+   "tags": {
+    "name": "Descriptive Video Works",
+    "amenity": "studio",
+    "addr:street": "West 3rd Avenue",
+    "addr:housenumber": "147",
+    "website": "https://descriptivevideoworks.com/"
+   }
+  },
+  {
+   "id": "node/1525641846",
+   "lat": 49.260314,
+   "lon": -123.09748,
+   "kind": "shop/car",
+   "name": "Destination Kingsway Honda",
+   "tags": {
+    "name": "Destination Kingsway Honda",
+    "shop": "car",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "368",
+    "opening_hours": "Mo-Th 09:00-19:00; Fr-Sa 09:00-18:00; Su 12:00-17:00",
+    "phone": "+1-604-873-3676",
+    "website": "https://www.kingswayhonda.ca/"
+   }
+  },
+  {
+   "id": "node/7732046119",
+   "lat": 49.263507,
+   "lon": -123.100384,
+   "kind": "shop/antiques",
+   "name": "Dig It Vintage",
+   "tags": {
+    "name": "Dig It Vintage",
+    "shop": "antiques",
+    "addr:street": "Kingsway",
+    "addr:housenumber": "46",
+    "opening_hours": "Mo-Tu,Th-Sa 12:00-19:00; We 12:00-18:00; Su 14:00-19:00",
+    "phone": "+1-604-874-5550"
+   }
+  },
+  {
+   "id": "node/4750151922",
+   "lat": 49.263769,
+   "lon": -123.112451,
+   "kind": "shop/pet",
+   "name": "Discover Dogs",
+   "tags": {
+    "name": "Discover Dogs",
+    "shop": "pet",
+    "addr:street": "West 8th Avenue",
+    "addr:housenumber": "386",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su,PH 10:00-18:00"
+   }
+  },
+  {
+   "id": "way/307243174",
+   "lat": 49.266258,
+   "lon": -123.106263,
+   "kind": "office/company",
+   "name": "DNEG",
+   "tags": {
+    "name": "DNEG",
+    "office": "company",
+    "addr:street": "West 5th Avenue",
+    "addr:housenumber": "68",
+    "addr:postcode": "V5Y 1H6",
+    "addr:city": "Vancouver",
+    "website": "https://www.dneg.com/location/vancouver"
+   }
+  },
+  {
+   "id": "node/14099527324",
+   "lat": 49.263989,
+   "lon": -123.122306,
+   "kind": "amenity/doctors",
+   "name": "Doctor Ben Kang Oral and Facial Surgery",
+   "tags": {
+    "name": "Doctor Ben Kang Oral and Facial Surgery",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "phone": "+1-604-371-0578"
+   }
+  },
+  {
+   "id": "node/14099527327",
+   "lat": 49.263805,
+   "lon": -123.12236,
+   "kind": "amenity/doctors",
+   "name": "Doctor Simon J. Warner",
+   "tags": {
+    "name": "Doctor Simon J. Warner",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "phone": "+1-604-874-7533",
+    "website": "https://drsimonwarner.ca/"
+   }
+  },
+  {
+   "id": "node/14098059632",
+   "lat": 49.263628,
+   "lon": -123.125277,
+   "kind": "amenity/doctors",
+   "name": "Doctor Tammy Gracen",
+   "tags": {
+    "name": "Doctor Tammy Gracen",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "943",
+    "phone": "+1-604-734-7331",
+    "website": "https://drtammygracen.com/"
+   }
+  },
+  {
+   "id": "node/9590609721",
+   "lat": 49.263224,
+   "lon": -123.12521,
+   "kind": "shop/copyshop",
+   "name": "Docuplex Graphic & Prints",
+   "tags": {
+    "name": "Docuplex Graphic & Prints",
+    "shop": "copyshop",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "950",
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "phone": "+1-604-568-6565",
+    "website": "https://www.docuplexgraphic.com/"
+   }
+  },
+  {
+   "id": "node/4467060101",
+   "lat": 49.260753,
+   "lon": -123.116813,
+   "kind": "shop/variety_store",
+   "name": "Dollarama",
+   "tags": {
+    "name": "Dollarama",
+    "shop": "variety_store",
+    "addr:street": "West 12th Avenue",
+    "addr:housenumber": "555",
+    "addr:postcode": "V5Z 3X7",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Sa 09:00-19:00; Th,Fr 09:00-20:00; Su 10:00-18:15",
+    "phone": "+1-604-709-3472",
+    "website": "https://www.dollarama.com/"
+   }
+  },
+  {
+   "id": "way/136052137",
+   "lat": 49.263297,
+   "lon": -123.102313,
+   "kind": "shop/variety_store",
+   "name": "Dollarama",
+   "tags": {
+    "name": "Dollarama",
+    "shop": "variety_store",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "127",
+    "opening_hours": "Mo-Fr 08:00-21:00; Sa 09:00-20:00; Su 09:00-19:00",
+    "website": "https://www.dollarama.com/en-CA/locations/bc/vancouver-127-broadway-e"
+   }
+  },
+  {
+   "id": "node/11349295012",
+   "lat": 49.263156,
+   "lon": -123.120468,
+   "kind": "amenity/fast_food",
+   "name": "Domino's",
+   "tags": {
+    "name": "Domino's",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "728",
+    "addr:city": "Vancouver",
+    "opening_hours": "Su-We 10:00-01:00; Th-Sa 10:00-03:00",
+    "phone": "+1-604-757-1232",
+    "website": "https://pizza.dominos.ca/vancouver-british-columbia-39071/"
+   }
+  },
+  {
+   "id": "node/9395656801",
+   "lat": 49.263345,
+   "lon": -123.11314,
+   "kind": "amenity/fast_food",
+   "name": "Donair and Sub House",
+   "tags": {
+    "name": "Donair and Sub House",
+    "amenity": "fast_food",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "403",
+    "addr:postcode": "V5Y 1R4",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa 11:00-23:00; Su 12:00-22:00",
+    "phone": "+1-604-269-4021",
+    "website": "https://www.zomi.menu/shop/donairandsubhousevancouver"
+   }
+  },
+  {
+   "id": "node/826841608",
+   "lat": 49.259224,
+   "lon": -123.114327,
+   "kind": "tourism/guest_house",
+   "name": "Douglas House",
+   "tags": {
+    "name": "Douglas House",
+    "tourism": "guest_house",
+    "addr:street": "West 13th Avenue",
+    "addr:housenumber": "456",
+    "phone": "+1-604-872-3060",
+    "website": "https://dougwin.com/"
+   }
+  },
+  {
+   "id": "way/743156779",
+   "lat": 49.252547,
+   "lon": -123.122424,
+   "kind": "leisure/park",
+   "name": "Douglas Park",
+   "tags": {
+    "name": "Douglas Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11150959881",
+   "lat": 49.253719,
+   "lon": -123.123348,
+   "kind": "amenity/childcare",
+   "name": "Douglas Park Academy",
+   "tags": {
+    "name": "Douglas Park Academy",
+    "amenity": "childcare",
+    "addr:street": "West 20th Avenue",
+    "addr:housenumber": "845",
+    "addr:postcode": "V5Z 1Y3",
+    "phone": "+1 604 428 5472",
+    "website": "https://douglasparkacademy.com"
+   }
+  },
+  {
+   "id": "way/149964050",
+   "lat": 49.252198,
+   "lon": -123.122437,
+   "kind": "amenity/community_centre",
+   "name": "Douglas Park Community Centre",
+   "tags": {
+    "name": "Douglas Park Community Centre",
+    "amenity": "community_centre",
+    "addr:street": "West 22nd Avenue",
+    "addr:housenumber": "801",
+    "phone": "+1-604-257-8130",
+    "website": "https://douglasparkcc.org/"
+   }
+  },
+  {
+   "id": "node/11134574742",
+   "lat": 49.252307,
+   "lon": -123.122498,
+   "kind": "amenity/kindergarten",
+   "name": "Douglas Park Preschool",
+   "tags": {
+    "name": "Douglas Park Preschool",
+    "amenity": "kindergarten",
+    "phone": "+1-604-257-8134",
+    "website": "https://douglasparkcc.org/facilities/licensed-preschool/"
+   }
+  },
+  {
+   "id": "node/14099527333",
+   "lat": 49.264102,
+   "lon": -123.122331,
+   "kind": "healthcare/alternative",
+   "name": "Dr Bryn",
+   "tags": {
+    "name": "Dr Bryn",
+    "healthcare": "alternative",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "805",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "+1-604-336-9372",
+    "website": "https://drbryn.ca/"
+   }
+  },
+  {
+   "id": "node/10698633287",
+   "lat": 49.257217,
+   "lon": -123.101478,
+   "kind": "amenity/doctors",
+   "name": "Dr Edgardo Wee",
+   "tags": {
+    "name": "Dr Edgardo Wee",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3133"
+   }
+  },
+  {
+   "id": "node/12198110922",
+   "lat": 49.254558,
+   "lon": -123.100655,
+   "kind": "amenity/dentist",
+   "name": "Dr Nilo S. Rey Dental Clinic",
+   "tags": {
+    "name": "Dr Nilo S. Rey Dental Clinic",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3428"
+   }
+  },
+  {
+   "id": "node/9246772906",
+   "lat": 49.254402,
+   "lon": -123.101263,
+   "kind": "amenity/dentist",
+   "name": "Dr. Alex Tsai Dental",
+   "tags": {
+    "name": "Dr. Alex Tsai Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "Main Street",
+    "addr:housenumber": "3431",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo 11:00-19:00; Tu-Fr 10:00-19:00; Sa 09:00-18:00",
+    "phone": "+1-604-708-8134",
+    "website": "https://alextsaidental.com/"
+   }
+  },
+  {
+   "id": "node/5686778785",
+   "lat": 49.263705,
+   "lon": -123.125073,
+   "kind": "amenity/doctors",
+   "name": "Dr. Andrew B. Denton Facial Plastic Surgeon",
+   "tags": {
+    "name": "Dr. Andrew B. Denton Facial Plastic Surgeon",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "943",
+    "addr:postcode": "V5Z 4E1",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "phone": "+1-604-879-3223",
+    "website": "https://doctordenton.com"
+   }
+  },
+  {
+   "id": "node/10741979194",
+   "lat": 49.262991,
+   "lon": -123.097926,
+   "kind": "healthcare/alternative",
+   "name": "Dr. Edwin Lau",
+   "tags": {
+    "name": "Dr. Edwin Lau",
+    "healthcare": "alternative",
+    "addr:street": "East Broadway",
+    "addr:housenumber": "339"
+   }
+  },
+  {
+   "id": "node/9934962274",
+   "lat": 49.25615,
+   "lon": -123.114877,
+   "kind": "shop/massage",
+   "name": "Dragon Massage Spa",
+   "tags": {
+    "name": "Dragon Massage Spa",
+    "shop": "massage",
+    "addr:street": "Cambie Street",
+    "addr:housenumber": "3286"
+   }
+  },
+  {
+   "id": "node/704317954",
+   "lat": 49.263274,
+   "lon": -123.110059,
+   "kind": "shop/chocolate",
+   "name": "Drunken Chocolatier",
+   "tags": {
+    "name": "Drunken Chocolatier",
+    "shop": "chocolate",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "223",
+    "addr:city": "Vancouver",
+    "opening_hours": "We-Fr 11:00-17:30; Sa 11:00-18:00; Su 11:00-17:00",
+    "website": "https://drunkenchocolatier.com/"
+   }
+  },
+  {
+   "id": "node/704318029",
+   "lat": 49.2632,
+   "lon": -123.107388,
+   "kind": "amenity/art_school",
+   "name": "DSC Studio",
+   "tags": {
+    "name": "DSC Studio",
+    "amenity": "art_school",
+    "addr:street": "West Broadway",
+    "addr:housenumber": "119",
+    "phone": "+1-604-679-8277",
+    "website": "https://dscstudio.ca/"
+   }
+  },
+  {
+   "id": "way/292349079",
+   "lat": 49.261565,
+   "lon": -123.100679,
+   "kind": "shop/paint",
+   "name": "Dulux Paints",
+   "tags": {
+    "name": "Dulux Paints",
+    "shop": "paint",
+    "addr:street": "Main Street",
+    "addr:housenumber": "2630",
+    "addr:postcode": "V5T 3E6",
+    "addr:city": "Vancouver",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa 08:00-16:00; Su 09:00-16:00",
+    "phone": "+1-604-879-1504",
+    "website": "https://www.dulux.ca/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4131 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "los-angeles",
+ "point": {
+  "lat": 34.05223,
+  "lon": -118.24368
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:54:46.915Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:52:39Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/7387684586",
+   "lat": 34.051187,
+   "lon": -118.245827,
+   "kind": "amenity/restaurant",
+   "name": "(abeautifullife) Jamaican",
+   "tags": {
+    "name": "(abeautifullife) Jamaican",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4293439841",
+   "lat": 34.04926,
+   "lon": -118.238829,
+   "kind": "amenity/bicycle_rental",
+   "name": "1st & Central",
+   "tags": {
+    "name": "1st & Central",
+    "amenity": "bicycle_rental",
+    "addr:street": "East First Street",
+    "addr:housenumber": "369",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4293444650",
+   "lat": 34.050873,
+   "lon": -118.240932,
+   "kind": "amenity/bicycle_rental",
+   "name": "1st & Judge John Aiso",
+   "tags": {
+    "name": "1st & Judge John Aiso",
+    "amenity": "bicycle_rental",
+    "addr:street": "Judge John Aiso Street",
+    "addr:housenumber": "134",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4293438003",
+   "lat": 34.056985,
+   "lon": -118.253572,
+   "kind": "amenity/bicycle_rental",
+   "name": "2nd & Figueroa",
+   "tags": {
+    "name": "2nd & Figueroa",
+    "amenity": "bicycle_rental",
+    "addr:street": "West 2nd Street",
+    "addr:housenumber": "945",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/8376376557",
+   "lat": 34.053184,
+   "lon": -118.254184,
+   "kind": "amenity/parking",
+   "name": "333 South Hope Parking Garage",
+   "tags": {
+    "name": "333 South Hope Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/4293438530",
+   "lat": 34.04561,
+   "lon": -118.23703,
+   "kind": "amenity/bicycle_rental",
+   "name": "3rd & Rose",
+   "tags": {
+    "name": "3rd & Rose",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Third Street",
+    "addr:housenumber": "740",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4293443447",
+   "lat": 34.04775,
+   "lon": -118.24317,
+   "kind": "amenity/bicycle_rental",
+   "name": "3rd & San Pedro",
+   "tags": {
+    "name": "3rd & San Pedro",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Third Street",
+    "addr:housenumber": "350",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4293438531",
+   "lat": 34.04607,
+   "lon": -118.23309,
+   "kind": "amenity/bicycle_rental",
+   "name": "3rd & Santa Fe",
+   "tags": {
+    "name": "3rd & Santa Fe",
+    "amenity": "bicycle_rental",
+    "addr:street": "East Third Street",
+    "addr:housenumber": "999",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/8373655867",
+   "lat": 34.05117,
+   "lon": -118.253383,
+   "kind": "amenity/parking",
+   "name": "400 South Hope Parking Garage",
+   "tags": {
+    "name": "400 South Hope Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/8376376585",
+   "lat": 34.052039,
+   "lon": -118.255318,
+   "kind": "amenity/parking",
+   "name": "444 South Flower Parking Garage",
+   "tags": {
+    "name": "444 South Flower Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/13799741221",
+   "lat": 34.046063,
+   "lon": -118.245197,
+   "kind": "office/graphic_design",
+   "name": "4th Wall Digital",
+   "tags": {
+    "name": "4th Wall Digital",
+    "office": "graphic_design",
+    "addr:street": "Wall Street",
+    "addr:housenumber": "413",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "24/7",
+    "phone": "+1-909-296-1623",
+    "website": "https://4thwalldigital.com/"
+   }
+  },
+  {
+   "id": "node/4301447959",
+   "lat": 34.050499,
+   "lon": -118.254682,
+   "kind": "amenity/bicycle_rental",
+   "name": "5th & Grand",
+   "tags": {
+    "name": "5th & Grand",
+    "amenity": "bicycle_rental",
+    "addr:street": "South 5th Street",
+    "addr:housenumber": "557",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "way/428019067",
+   "lat": 34.045408,
+   "lon": -118.247377,
+   "kind": "amenity/parking",
+   "name": "5th & LA Wholesale Plaza",
+   "tags": {
+    "name": "5th & LA Wholesale Plaza",
+    "amenity": "parking",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/4885688168",
+   "lat": 34.046135,
+   "lon": -118.251501,
+   "kind": "shop/convenience",
+   "name": "6th Street Market",
+   "tags": {
+    "name": "6th Street Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12579526701",
+   "lat": 34.049946,
+   "lon": -118.24309,
+   "kind": "shop/convenience",
+   "name": "7 Eleven",
+   "tags": {
+    "name": "7 Eleven",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/4465168798",
+   "lat": 34.051154,
+   "lon": -118.254553,
+   "kind": "amenity/restaurant",
+   "name": "71Above",
+   "tags": {
+    "name": "71Above",
+    "amenity": "restaurant",
+    "addr:street": "West 5th Street",
+    "addr:housenumber": "633",
+    "addr:postcode": "90071",
+    "phone": "+1 213-712-2683",
+    "website": "https://www.71above.com/"
+   }
+  },
+  {
+   "id": "node/4293434418",
+   "lat": 34.045082,
+   "lon": -118.253273,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Broadway",
+   "tags": {
+    "name": "7th & Broadway",
+    "amenity": "bicycle_rental",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "307",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4291117330",
+   "lat": 34.04416,
+   "lon": -118.25158,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Main",
+   "tags": {
+    "name": "7th & Main",
+    "amenity": "bicycle_rental",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "111",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/4293434419",
+   "lat": 34.0447,
+   "lon": -118.25244,
+   "kind": "amenity/bicycle_rental",
+   "name": "7th & Spring",
+   "tags": {
+    "name": "7th & Spring",
+    "amenity": "bicycle_rental",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "201",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/3257174687",
+   "lat": 34.05562,
+   "lon": -118.250178,
+   "kind": "amenity/fountain",
+   "name": "A Rose for Lilly",
+   "tags": {
+    "name": "A Rose for Lilly",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/2163606596",
+   "lat": 34.047043,
+   "lon": -118.25241,
+   "kind": "shop/jewelry",
+   "name": "A&A Jewelry Supply",
+   "tags": {
+    "name": "A&A Jewelry Supply",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa 10:00-16:00",
+    "phone": "+1 800-433-5544",
+    "website": "https://www.aajewelry.com/"
+   }
+  },
+  {
+   "id": "node/12661223130",
+   "lat": 34.043918,
+   "lon": -118.251648,
+   "kind": "amenity/fast_food",
+   "name": "ABC Chinese Fast Food",
+   "tags": {
+    "name": "ABC Chinese Fast Food",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12912909729",
+   "lat": 34.060171,
+   "lon": -118.238406,
+   "kind": "amenity/restaurant",
+   "name": "ABC Seafood",
+   "tags": {
+    "name": "ABC Seafood",
+    "amenity": "restaurant",
+    "addr:street": "Ord Street",
+    "addr:housenumber": "205",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-680-2887",
+    "website": "https://www.abcseafoodla.com/"
+   }
+  },
+  {
+   "id": "way/1074067461",
+   "lat": 34.05755,
+   "lon": -118.248345,
+   "kind": "amenity/restaurant",
+   "name": "Abernethy's",
+   "tags": {
+    "name": "Abernethy's",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 17:00-20:00"
+   }
+  },
+  {
+   "id": "node/2652102878",
+   "lat": 34.055815,
+   "lon": -118.248318,
+   "kind": "tourism/artwork",
+   "name": "Abraham Lincoln",
+   "tags": {
+    "name": "Abraham Lincoln",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2164095342",
+   "lat": 34.045254,
+   "lon": -118.253023,
+   "kind": "shop/jewelry",
+   "name": "Ace Jewelry & Loan",
+   "tags": {
+    "name": "Ace Jewelry & Loan",
+    "shop": "jewelry",
+    "opening_hours": "Mo-Fr 09:00-17:30; Sa-Su 10:00-16:30",
+    "phone": "+1 213-622-3333",
+    "website": "https://www.kingspawn.com/"
+   }
+  },
+  {
+   "id": "way/425993594",
+   "lat": 34.053054,
+   "lon": -118.245569,
+   "kind": "amenity/hospital",
+   "name": "Addiction Rehab Los Angeles",
+   "tags": {
+    "name": "Addiction Rehab Los Angeles",
+    "amenity": "hospital",
+    "healthcare": "hospital"
+   }
+  },
+  {
+   "id": "way/24907835",
+   "lat": 34.058243,
+   "lon": -118.247344,
+   "kind": "amenity/theatre",
+   "name": "Ahmanson Theatre",
+   "tags": {
+    "name": "Ahmanson Theatre",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/10301708327",
+   "lat": 34.050825,
+   "lon": -118.239012,
+   "kind": "tourism/artwork",
+   "name": "Airplane Parts",
+   "tags": {
+    "name": "Airplane Parts",
+    "tourism": "artwork",
+    "website": "https://www.moca.org/exhibition/nancy-rubins-chas-stainless-steel-mark-thompsons-airplane-parts-about-1000-pounds-of-stainless-steel-wire-and-gagosians-beverly-hills-space-at-moca-2002"
+   }
+  },
+  {
+   "id": "node/4404804681",
+   "lat": 34.057137,
+   "lon": -118.232575,
+   "kind": "office/bail_bond_agent",
+   "name": "Aladdin Bail Bonds",
+   "tags": {
+    "name": "Aladdin Bail Bonds",
+    "office": "bail_bond_agent",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "way/427628873",
+   "lat": 34.045307,
+   "lon": -118.236437,
+   "kind": "amenity/cafe",
+   "name": "Alfred Coffee",
+   "tags": {
+    "name": "Alfred Coffee",
+    "amenity": "cafe",
+    "addr:street": "Traction Avenue",
+    "addr:housenumber": "714",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Sa-Su 07:00-17:00; Mo-Fr 06:30-16:00",
+    "phone": "+1-213-770-5006",
+    "website": "https://locations.alfred.la/arts-district"
+   }
+  },
+  {
+   "id": "node/4253186544",
+   "lat": 34.054853,
+   "lon": -118.250167,
+   "kind": "office/ngo",
+   "name": "Alfred E. Mann Los Angeles Philharmonic Center",
+   "tags": {
+    "name": "Alfred E. Mann Los Angeles Philharmonic Center",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "node/12661223132",
+   "lat": 34.043976,
+   "lon": -118.251709,
+   "kind": "amenity/fast_food",
+   "name": "Alibrijes Mexican Grill",
+   "tags": {
+    "name": "Alibrijes Mexican Grill",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13399413806",
+   "lat": 34.046943,
+   "lon": -118.238958,
+   "kind": "amenity/restaurant",
+   "name": "Aloha Cafe",
+   "tags": {
+    "name": "Aloha Cafe",
+    "amenity": "restaurant",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "410",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-346-9930",
+    "website": "https://www.eatatalohacafe.com/"
+   }
+  },
+  {
+   "id": "node/13406761131",
+   "lat": 34.061051,
+   "lon": -118.24364,
+   "kind": "amenity/clinic",
+   "name": "AltaMed",
+   "tags": {
+    "name": "AltaMed",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+   }
+  },
+  {
+   "id": "node/10689844407",
+   "lat": 34.061366,
+   "lon": -118.239639,
+   "kind": "amenity/restaurant",
+   "name": "Amboy Quality Meats & Delicious Burgers",
+   "tags": {
+    "name": "Amboy Quality Meats & Delicious Burgers",
+    "amenity": "restaurant",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "727",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo off; Tu-Su 12:00-21:00",
+    "phone": "+1-213-935-8188",
+    "website": "https://amboyqmdb.square.site/?location=CA95XQF6N4AMA#DG7AJ6RZBNK7ZENFBTXCCRB3"
+   }
+  },
+  {
+   "id": "way/1217450057",
+   "lat": 34.057898,
+   "lon": -118.237843,
+   "kind": "tourism/artwork",
+   "name": "América Tropical",
+   "tags": {
+    "name": "América Tropical",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8406712222",
+   "lat": 34.057632,
+   "lon": -118.238162,
+   "kind": "tourism/museum",
+   "name": "América Tropical Interpretative Center",
+   "tags": {
+    "name": "América Tropical Interpretative Center",
+    "tourism": "museum",
+    "website": "https://theamericatropical.org/"
+   }
+  },
+  {
+   "id": "node/13953453516",
+   "lat": 34.044171,
+   "lon": -118.251406,
+   "kind": "office/property_management",
+   "name": "Ames Lofts",
+   "tags": {
+    "name": "Ames Lofts",
+    "office": "property_management",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "111",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-17:00; Su off",
+    "phone": "+1 213-698-5155",
+    "website": "https://amesloftsdtla.com/"
+   }
+  },
+  {
+   "id": "way/428849497",
+   "lat": 34.05645,
+   "lon": -118.235923,
+   "kind": "amenity/bus_station",
+   "name": "Amtrak Thruway Bus Station",
+   "tags": {
+    "name": "Amtrak Thruway Bus Station",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/5695239156",
+   "lat": 34.058472,
+   "lon": -118.238946,
+   "kind": "shop/bakery",
+   "name": "Amy's Bakery",
+   "tags": {
+    "name": "Amy's Bakery",
+    "shop": "bakery",
+    "addr:street": "North Spring Street",
+    "addr:housenumber": "633",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "08:00-18:00",
+    "phone": "+1 213-680-7855"
+   }
+  },
+  {
+   "id": "node/10746685272",
+   "lat": 34.050898,
+   "lon": -118.249073,
+   "kind": "amenity/fast_food",
+   "name": "Ana Maria",
+   "tags": {
+    "name": "Ana Maria",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/13398921833",
+   "lat": 34.046867,
+   "lon": -118.238827,
+   "kind": "shop/camera",
+   "name": "Analog Photomart",
+   "tags": {
+    "name": "Analog Photomart",
+    "shop": "camera",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "416",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://analogphotomart.com/"
+   }
+  },
+  {
+   "id": "way/427628772",
+   "lat": 34.046319,
+   "lon": -118.237541,
+   "kind": "amenity/pub",
+   "name": "Angel City Brewery",
+   "tags": {
+    "name": "Angel City Brewery",
+    "amenity": "pub",
+    "craft": "brewery",
+    "addr:street": "South Alameda Street",
+    "addr:housenumber": "216",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-622-1261",
+    "website": "www.angelcitybrewery.com"
+   }
+  },
+  {
+   "id": "relation/6410855",
+   "lat": 34.052451,
+   "lon": -118.249243,
+   "kind": "amenity/parking",
+   "name": "Angelos Plaza",
+   "tags": {
+    "name": "Angelos Plaza",
+    "amenity": "parking",
+    "addr:street": "North Hill Street",
+    "addr:housenumber": "255"
+   }
+  },
+  {
+   "id": "way/322957598",
+   "lat": 34.051389,
+   "lon": -118.250272,
+   "kind": "tourism/attraction",
+   "name": "Angels Flight",
+   "tags": {
+    "name": "Angels Flight",
+    "tourism": "attraction",
+    "opening_hours": "06:45-22:00",
+    "phone": "+1-213-626-1901",
+    "website": "https://www.angelsflight.org/"
+   }
+  },
+  {
+   "id": "node/10744639082",
+   "lat": 34.051609,
+   "lon": -118.250596,
+   "kind": "shop/ticket",
+   "name": "Angels Flight Ticket Office",
+   "tags": {
+    "name": "Angels Flight Ticket Office",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "way/39563249",
+   "lat": 34.051059,
+   "lon": -118.250589,
+   "kind": "leisure/park",
+   "name": "Angels Knoll Park",
+   "tags": {
+    "name": "Angels Knoll Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/13410503194",
+   "lat": 34.049345,
+   "lon": -118.240694,
+   "kind": "shop/anime",
+   "name": "Anime Jungle",
+   "tags": {
+    "name": "Anime Jungle",
+    "shop": "anime",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "319",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-621-1661",
+    "website": "https://animejungle.net/"
+   }
+  },
+  {
+   "id": "node/10982033349",
+   "lat": 34.04863,
+   "lon": -118.241019,
+   "kind": "shop/anime",
+   "name": "Anime Station",
+   "tags": {
+    "name": "Anime Station",
+    "shop": "anime",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "330",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th,Su 11:00-19:00; Fr-Sa 11:00-20:00",
+    "phone": "+1 213-800-7000",
+    "website": "https://www.animestation.com/"
+   }
+  },
+  {
+   "id": "node/8076561860",
+   "lat": 34.056721,
+   "lon": -118.237742,
+   "kind": "tourism/artwork",
+   "name": "Antonio Aguilar",
+   "tags": {
+    "name": "Antonio Aguilar",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13398920734",
+   "lat": 34.047069,
+   "lon": -118.238675,
+   "kind": "shop/art",
+   "name": "Aomori Nebuta Arts",
+   "tags": {
+    "name": "Aomori Nebuta Arts",
+    "shop": "art",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "448",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/427628773",
+   "lat": 34.045555,
+   "lon": -118.235886,
+   "kind": "shop/clothes",
+   "name": "Apolis: Common Gallery",
+   "tags": {
+    "name": "Apolis: Common Gallery",
+    "shop": "clothes",
+    "addr:street": "East 3rd Street",
+    "addr:housenumber": "806",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-We 12:00-18:00; Th-Sa 12:00-19:00",
+    "phone": "+1-855-427-6547",
+    "website": "https://www.apolisglobal.com/"
+   }
+  },
+  {
+   "id": "node/13991343763",
+   "lat": 34.04704,
+   "lon": -118.238977,
+   "kind": "shop/pet_grooming",
+   "name": "Apricot Dog Grooming",
+   "tags": {
+    "name": "Apricot Dog Grooming",
+    "shop": "pet_grooming",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "408",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/1307785379",
+   "lat": 34.047856,
+   "lon": -118.241061,
+   "kind": "amenity/theatre",
+   "name": "Aratani Theater",
+   "tags": {
+    "name": "Aratani Theater",
+    "amenity": "theatre",
+    "addr:street": "S San Pedro Street",
+    "addr:housenumber": "224",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://www.jaccc.org/"
+   }
+  },
+  {
+   "id": "node/11263955904",
+   "lat": 34.052234,
+   "lon": -118.247127,
+   "kind": "shop/fashion_accessories",
+   "name": "Arketa",
+   "tags": {
+    "name": "Arketa",
+    "shop": "fashion_accessories",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "213",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/6534603985",
+   "lat": 34.044587,
+   "lon": -118.236406,
+   "kind": "tourism/artwork",
+   "name": "Art Share LA",
+   "tags": {
+    "name": "Art Share LA",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/12661223134",
+   "lat": 34.044914,
+   "lon": -118.252636,
+   "kind": "shop/dry_cleaning",
+   "name": "Art's Cleaners",
+   "tags": {
+    "name": "Art's Cleaners",
+    "shop": "dry_cleaning"
+   }
+  },
+  {
+   "id": "way/262726222",
+   "lat": 34.05657,
+   "lon": -118.247223,
+   "kind": "amenity/fountain",
+   "name": "Arthur J. Will Memorial Fountain",
+   "tags": {
+    "name": "Arthur J. Will Memorial Fountain",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/6486352171",
+   "lat": 34.044683,
+   "lon": -118.235291,
+   "kind": "amenity/pub",
+   "name": "Arts District Brewing Company",
+   "tags": {
+    "name": "Arts District Brewing Company",
+    "amenity": "pub",
+    "craft": "brewery",
+    "addr:street": "Traction Avenue",
+    "addr:housenumber": "828",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/543990045",
+   "lat": 34.044341,
+   "lon": -118.250673,
+   "kind": "tourism/gallery",
+   "name": "Arty",
+   "tags": {
+    "name": "Arty",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/5335740034",
+   "lat": 34.052113,
+   "lon": -118.251289,
+   "kind": "amenity/fast_food",
+   "name": "Asiago",
+   "tags": {
+    "name": "Asiago",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "way/429324522",
+   "lat": 34.061164,
+   "lon": -118.240894,
+   "kind": "office/yes",
+   "name": "Asian Center",
+   "tags": {
+    "name": "Asian Center",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/13798182086",
+   "lat": 34.046603,
+   "lon": -118.254251,
+   "kind": "shop/jewelry",
+   "name": "Asik Jewelry",
+   "tags": {
+    "name": "Asik Jewelry",
+    "shop": "jewelry",
+    "addr:street": "South Hill Street",
+    "addr:housenumber": "637",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Sa 10:30-17:00",
+    "phone": "+1-213-623-5407",
+    "website": "https://www.asikjewelry.com/"
+   }
+  },
+  {
+   "id": "node/10744639079",
+   "lat": 34.048993,
+   "lon": -118.250116,
+   "kind": "shop/mobile_phone",
+   "name": "AT&T",
+   "tags": {
+    "name": "AT&T",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/8300188902",
+   "lat": 34.056394,
+   "lon": -118.250849,
+   "kind": "amenity/restaurant",
+   "name": "Âu Lạc",
+   "tags": {
+    "name": "Âu Lạc",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2164203479",
+   "lat": 34.047165,
+   "lon": -118.251205,
+   "kind": "shop/electronics",
+   "name": "Audio Video Plaza Inc",
+   "tags": {
+    "name": "Audio Video Plaza Inc",
+    "shop": "electronics",
+    "website": "http://profile.reliableplaces.com/CA/Los+Angeles/Electronic+Parts+Supplier/Audio+Video+Plaza+Inc"
+   }
+  },
+  {
+   "id": "node/10778796405",
+   "lat": 34.046726,
+   "lon": -118.247194,
+   "kind": "amenity/restaurant",
+   "name": "Authentica Comida Mexicana",
+   "tags": {
+    "name": "Authentica Comida Mexicana",
+    "amenity": "restaurant",
+    "addr:street": "South Los Angeles Street",
+    "addr:housenumber": "433",
+    "addr:postcode": "90013",
+    "opening_hours": "Mo-Su 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/5102682743",
+   "lat": 34.048521,
+   "lon": -118.244976,
+   "kind": "shop/car_parts",
+   "name": "Auto Part & Accessories Wholesale",
+   "tags": {
+    "name": "Auto Part & Accessories Wholesale",
+    "shop": "car_parts"
+   }
+  },
+  {
+   "id": "way/905248737",
+   "lat": 34.057228,
+   "lon": -118.237813,
+   "kind": "tourism/museum",
+   "name": "Avila Adobe",
+   "tags": {
+    "name": "Avila Adobe",
+    "tourism": "museum",
+    "addr:street": "Olvera Street",
+    "addr:housenumber": "10",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Su 09:00-16:00",
+    "phone": "+1 213 680 2525"
+   }
+  },
+  {
+   "id": "way/443287364",
+   "lat": 34.055487,
+   "lon": -118.235827,
+   "kind": "amenity/car_rental",
+   "name": "Avis",
+   "tags": {
+    "name": "Avis",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/10138374557",
+   "lat": 34.050829,
+   "lon": -118.241799,
+   "kind": "amenity/restaurant",
+   "name": "Azay",
+   "tags": {
+    "name": "Azay",
+    "amenity": "restaurant",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "226",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Tu-Fr 11:00-13:30; Sa-Su 09:00-13:30; Th-Sa 17:30-21:30",
+    "phone": "+1-213-628-3431",
+    "website": "https://www.azaylittletokyo.com/"
+   }
+  },
+  {
+   "id": "node/13991343768",
+   "lat": 34.046632,
+   "lon": -118.238458,
+   "kind": "healthcare/alternative",
+   "name": "B.E.S.T. Chiropractic Clinic",
+   "tags": {
+    "name": "B.E.S.T. Chiropractic Clinic",
+    "healthcare": "alternative",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "430",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/2096811589",
+   "lat": 34.047782,
+   "lon": -118.247331,
+   "kind": "amenity/restaurant",
+   "name": "Bäco Mercat",
+   "tags": {
+    "name": "Bäco Mercat",
+    "amenity": "restaurant",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "408",
+    "opening_hours": "Mo-Th 11:30-14:30, 17:30-23:00; Fr, Sa 11:30-15:00, 17:30-00:00; Su 11:30-15:00, 17:00-22:00",
+    "phone": "+1-213-687-8808",
+    "website": "http://www.bacomercat.com"
+   }
+  },
+  {
+   "id": "node/2633410281",
+   "lat": 34.051074,
+   "lon": -118.244811,
+   "kind": "amenity/restaurant",
+   "name": "Badmaash",
+   "tags": {
+    "name": "Badmaash",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/443287367",
+   "lat": 34.056398,
+   "lon": -118.235609,
+   "kind": "office/company",
+   "name": "Baggage Claim",
+   "tags": {
+    "name": "Baggage Claim",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/10263039620",
+   "lat": 34.056213,
+   "lon": -118.250683,
+   "kind": "amenity/restaurant",
+   "name": "Bak's Kitchen",
+   "tags": {
+    "name": "Bak's Kitchen",
+    "amenity": "restaurant",
+    "website": "http://bakskitchen.com"
+   }
+  },
+  {
+   "id": "way/428017484",
+   "lat": 34.046019,
+   "lon": -118.248059,
+   "kind": "tourism/hotel",
+   "name": "Baltimore Hotel",
+   "tags": {
+    "name": "Baltimore Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/14276235656",
+   "lat": 34.047538,
+   "lon": -118.252733,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/8873772430",
+   "lat": 34.056219,
+   "lon": -118.247132,
+   "kind": "amenity/atm",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "way/449567378",
+   "lat": 34.053618,
+   "lon": -118.253273,
+   "kind": "amenity/bank",
+   "name": "Bank of America",
+   "tags": {
+    "name": "Bank of America",
+    "amenity": "bank",
+    "addr:street": "South Hope Street",
+    "addr:housenumber": "333",
+    "addr:city": "Los Angeles",
+    "website": "https://locators.bankofamerica.com/ca/losangeles/financial-centers-los-angeles-15673.html"
+   }
+  },
+  {
+   "id": "node/1434981438",
+   "lat": 34.049657,
+   "lon": -118.242167,
+   "kind": "amenity/atm",
+   "name": "Bank of the West",
+   "tags": {
+    "name": "Bank of the West",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/9599264758",
+   "lat": 34.0522,
+   "lon": -118.252789,
+   "kind": "amenity/bank",
+   "name": "Bank SinoPac",
+   "tags": {
+    "name": "Bank SinoPac",
+    "amenity": "bank",
+    "addr:street": "S Grand Ave",
+    "addr:housenumber": "355",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/560066659",
+   "lat": 34.048626,
+   "lon": -118.247632,
+   "kind": "amenity/bar",
+   "name": "Bar 107",
+   "tags": {
+    "name": "Bar 107",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/5451344729",
+   "lat": 34.048358,
+   "lon": -118.247735,
+   "kind": "amenity/bar",
+   "name": "Bar Ama",
+   "tags": {
+    "name": "Bar Ama",
+    "amenity": "bar",
+    "addr:street": "West 4th Street",
+    "addr:housenumber": "118",
+    "addr:city": "Los Angeles",
+    "website": "http://www.bar-ama.com"
+   }
+  },
+  {
+   "id": "node/13410452173",
+   "lat": 34.04851,
+   "lon": -118.240314,
+   "kind": "amenity/restaurant",
+   "name": "Bar Asobu",
+   "tags": {
+    "name": "Bar Asobu",
+    "amenity": "restaurant",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "351",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "relation/6366079",
+   "lat": 34.0485,
+   "lon": -118.247319,
+   "kind": "tourism/hotel",
+   "name": "Barclay Hotel",
+   "tags": {
+    "name": "Barclay Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/5335740040",
+   "lat": 34.052443,
+   "lon": -118.25108,
+   "kind": "amenity/cafe",
+   "name": "Barista Society",
+   "tags": {
+    "name": "Barista Society",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2164323121",
+   "lat": 34.051215,
+   "lon": -118.247479,
+   "kind": "shop/florist",
+   "name": "basic flowers",
+   "tags": {
+    "name": "basic flowers",
+    "shop": "florist",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+1-213-995-3333",
+    "website": "https://basicflowersla.com/"
+   }
+  },
+  {
+   "id": "node/10982033323",
+   "lat": 34.047196,
+   "lon": -118.238789,
+   "kind": "amenity/restaurant",
+   "name": "bb.q Chicken",
+   "tags": {
+    "name": "bb.q Chicken",
+    "amenity": "restaurant",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "442",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th,Su 11:00-21:00; Fr-Sa 11:00-22:00",
+    "phone": "+1 323-989-9000",
+    "website": "https://bbqchicken.com/"
+   }
+  },
+  {
+   "id": "node/5295375295",
+   "lat": 34.049862,
+   "lon": -118.253895,
+   "kind": "office/it",
+   "name": "Be Structured Technology Group, Inc.",
+   "tags": {
+    "name": "Be Structured Technology Group, Inc.",
+    "office": "it",
+    "addr:street": "South Grand Avenue",
+    "addr:housenumber": "500",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 07:00 -18:00",
+    "phone": "+1 323-639-5454",
+    "website": "https://bestructured.com"
+   }
+  },
+  {
+   "id": "way/456841043",
+   "lat": 34.043663,
+   "lon": -118.237753,
+   "kind": "amenity/parking",
+   "name": "Beacon lot",
+   "tags": {
+    "name": "Beacon lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/8461651381",
+   "lat": 34.045524,
+   "lon": -118.238554,
+   "kind": "shop/bakery",
+   "name": "Beard Papa's",
+   "tags": {
+    "name": "Beard Papa's",
+    "shop": "bakery",
+    "addr:street": "South Alameda Street",
+    "addr:housenumber": "333",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/4116756584",
+   "lat": 34.046177,
+   "lon": -118.244385,
+   "kind": "shop/baby_goods",
+   "name": "Bebemio Inc.",
+   "tags": {
+    "name": "Bebemio Inc.",
+    "shop": "baby_goods",
+    "addr:street": "East 4th Street",
+    "addr:housenumber": "308",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/4267356138",
+   "lat": 34.050817,
+   "lon": -118.25315,
+   "kind": "tourism/artwork",
+   "name": "Bell Communications Around the Globe",
+   "tags": {
+    "name": "Bell Communications Around the Globe",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/443287370",
+   "lat": 34.055803,
+   "lon": -118.235841,
+   "kind": "amenity/ice_cream",
+   "name": "Ben & Jerry's",
+   "tags": {
+    "name": "Ben & Jerry's",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/5159483098",
+   "lat": 34.051051,
+   "lon": -118.254413,
+   "kind": "office/company",
+   "name": "Benchmark Resolution Group",
+   "tags": {
+    "name": "Benchmark Resolution Group",
+    "office": "company",
+    "addr:street": "West 5th Street",
+    "addr:housenumber": "633",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-622-1002",
+    "website": "http://benchmarkresolution.com/"
+   }
+  },
+  {
+   "id": "node/8971277114",
+   "lat": 34.050931,
+   "lon": -118.249042,
+   "kind": "amenity/fast_food",
+   "name": "Bento Ya",
+   "tags": {
+    "name": "Bento Ya",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/7396358385",
+   "lat": 34.050629,
+   "lon": -118.248647,
+   "kind": "amenity/fast_food",
+   "name": "Berlin Currywurst",
+   "tags": {
+    "name": "Berlin Currywurst",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/5335740042",
+   "lat": 34.052376,
+   "lon": -118.250899,
+   "kind": "shop/convenience",
+   "name": "Beyond",
+   "tags": {
+    "name": "Beyond",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "way/206420459",
+   "lat": 34.049879,
+   "lon": -118.2485,
+   "kind": "leisure/park",
+   "name": "Biddy Mason Memorial Park",
+   "tags": {
+    "name": "Biddy Mason Memorial Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/14052497482",
+   "lat": 34.044411,
+   "lon": -118.24898,
+   "kind": "shop/convenience",
+   "name": "Big Apple Store",
+   "tags": {
+    "name": "Big Apple Store",
+    "shop": "convenience",
+    "addr:street": "South Los Angeles Street",
+    "addr:housenumber": "630",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Su 07:30-23:00"
+   }
+  },
+  {
+   "id": "node/2096811182",
+   "lat": 34.047811,
+   "lon": -118.247704,
+   "kind": "shop/bakery",
+   "name": "Big Man Bakes",
+   "tags": {
+    "name": "Big Man Bakes",
+    "shop": "bakery",
+    "addr:street": "South Main Street",
+    "addr:housenumber": "413",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 08:00-22:00; Fr 08:00-24:00; Sa 10:00-24:00; Su off",
+    "phone": "+1 213-617-9100",
+    "website": "http://bigmanbakes.com"
+   }
+  },
+  {
+   "id": "way/904560139",
+   "lat": 34.057101,
+   "lon": -118.236277,
+   "kind": "amenity/bicycle_parking",
+   "name": "Bike Hub",
+   "tags": {
+    "name": "Bike Hub",
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "id": "node/6488829036",
+   "lat": 34.056052,
+   "lon": -118.250536,
+   "kind": "leisure/fitness_centre",
+   "name": "Bikram Yoga Downtown L.A.",
+   "tags": {
+    "name": "Bikram Yoga Downtown L.A.",
+    "leisure": "fitness_centre",
+    "addr:street": "West 1st Street",
+    "addr:housenumber": "700",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/3449754913",
+   "lat": 34.044734,
+   "lon": -118.249425,
+   "kind": "amenity/restaurant",
+   "name": "Black Sheep",
+   "tags": {
+    "name": "Black Sheep",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10830937669",
+   "lat": 34.049022,
+   "lon": -118.240435,
+   "kind": "shop/art",
+   "name": "Blooming Art",
+   "tags": {
+    "name": "Blooming Art",
+    "shop": "art",
+    "addr:street": "Japanese Village Plaza Mall",
+    "addr:housenumber": "129",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "We-Sa 12:00-21:00",
+    "website": "https://bloomingartgallery.square.site/home"
+   }
+  },
+  {
+   "id": "node/2096811531",
+   "lat": 34.047373,
+   "lon": -118.247688,
+   "kind": "amenity/restaurant",
+   "name": "Blossom",
+   "tags": {
+    "name": "Blossom",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6481705990",
+   "lat": 34.046702,
+   "lon": -118.250999,
+   "kind": "amenity/restaurant",
+   "name": "Blu Jam Cafe",
+   "tags": {
+    "name": "Blu Jam Cafe",
+    "amenity": "restaurant",
+    "addr:street": "South Spring Street",
+    "addr:housenumber": "541",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/5335301145",
+   "lat": 34.050716,
+   "lon": -118.247939,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "300",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 07:00-18:00; Sa, Su 07:00-19:00",
+    "website": "https://bluebottlecoffee.com/"
+   }
+  },
+  {
+   "id": "node/3262466437",
+   "lat": 34.0518,
+   "lon": -118.251861,
+   "kind": "amenity/restaurant",
+   "name": "Blue Cow",
+   "tags": {
+    "name": "Blue Cow",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/1074073099",
+   "lat": 34.057253,
+   "lon": -118.247835,
+   "kind": "leisure/garden",
+   "name": "Blue Ribbon Garden",
+   "tags": {
+    "name": "Blue Ribbon Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "way/319307755",
+   "lat": 34.055558,
+   "lon": -118.250249,
+   "kind": "leisure/garden",
+   "name": "Blue Ribbon Garden",
+   "tags": {
+    "name": "Blue Ribbon Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "node/1434981426",
+   "lat": 34.049788,
+   "lon": -118.242094,
+   "kind": "amenity/bank",
+   "name": "BMO",
+   "tags": {
+    "name": "BMO",
+    "amenity": "bank",
+    "addr:street": "Astronaut Ellison S Onizuka Street",
+    "addr:housenumber": "123",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "phone": "+1-213-625-2628",
+    "website": "https://usbranches.bmo.com/ca/los-angeles/bmo223/"
+   }
+  },
+  {
+   "id": "node/11296258669",
+   "lat": 34.045902,
+   "lon": -118.250686,
+   "kind": "amenity/cafe",
+   "name": "Bohemian House of Espresso & Chai",
+   "tags": {
+    "name": "Bohemian House of Espresso & Chai",
+    "amenity": "cafe",
+    "addr:postcode": "90013",
+    "phone": "+1-213-628-3086"
+   }
+  },
+  {
+   "id": "node/6483344868",
+   "lat": 34.052395,
+   "lon": -118.256095,
+   "kind": "amenity/restaurant",
+   "name": "Bonaventure Brewing Company",
+   "tags": {
+    "name": "Bonaventure Brewing Company",
+    "amenity": "restaurant",
+    "addr:street": "Figueroa Street",
+    "addr:housenumber": "404",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/8385994261",
+   "lat": 34.052802,
+   "lon": -118.255409,
+   "kind": "amenity/bar",
+   "name": "BonaVista Lounge",
+   "tags": {
+    "name": "BonaVista Lounge",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10982033348",
+   "lat": 34.048338,
+   "lon": -118.24055,
+   "kind": "shop/anime",
+   "name": "Book Off",
+   "tags": {
+    "name": "Book Off",
+    "shop": "anime",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "340",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 12:00-20:00; Fr-Su 12:00-21:00",
+    "phone": "+1-213-265-7524",
+    "website": "https://www.bookoffusa.com/bookoff-little-tokyo/"
+   }
+  },
+  {
+   "id": "node/12109318506",
+   "lat": 34.050897,
+   "lon": -118.233215,
+   "kind": "amenity/pub",
+   "name": "Boomtown Brewery",
+   "tags": {
+    "name": "Boomtown Brewery",
+    "amenity": "pub",
+    "craft": "brewery"
+   }
+  },
+  {
+   "id": "node/11240456403",
+   "lat": 34.045909,
+   "lon": -118.234019,
+   "kind": "amenity/cafe",
+   "name": "Boxx Coffee Roasters Co.",
+   "tags": {
+    "name": "Boxx Coffee Roasters Co.",
+    "amenity": "cafe",
+    "addr:street": "East 3rd Street",
+    "addr:housenumber": "950",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Su 07:00-18:00",
+    "phone": "+1-424-313-2533",
+    "website": "https://boxxcoffee.la"
+   }
+  },
+  {
+   "id": "node/12661223131",
+   "lat": 34.043941,
+   "lon": -118.251671,
+   "kind": "amenity/fast_food",
+   "name": "Braazo Pizza",
+   "tags": {
+    "name": "Braazo Pizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12144718930",
+   "lat": 34.058267,
+   "lon": -118.240047,
+   "kind": "tourism/artwork",
+   "name": "Bracero Monument",
+   "tags": {
+    "name": "Bracero Monument",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4293438233",
+   "lat": 34.05088,
+   "lon": -118.24825,
+   "kind": "amenity/bicycle_rental",
+   "name": "Broadway & 3rd",
+   "tags": {
+    "name": "Broadway & 3rd",
+    "amenity": "bicycle_rental",
+    "addr:street": "South Broadway Street",
+    "addr:housenumber": "303",
+    "website": "https://bikeshare.metro.net"
+   }
+  },
+  {
+   "id": "node/2163661645",
+   "lat": 34.046655,
+   "lon": -118.252324,
+   "kind": "shop/jewelry",
+   "name": "Broadway Gold Center",
+   "tags": {
+    "name": "Broadway Gold Center",
+    "shop": "jewelry",
+    "website": "http://www.broadwaygold.com/"
+   }
+  },
+  {
+   "id": "way/427942769",
+   "lat": 34.048318,
+   "lon": -118.249991,
+   "kind": "amenity/parking",
+   "name": "Broadway Mall Parking",
+   "tags": {
+    "name": "Broadway Mall Parking",
+    "amenity": "parking",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "450;440",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/427942954",
+   "lat": 34.049723,
+   "lon": -118.24794,
+   "kind": "amenity/parking",
+   "name": "Broadway Spring Center",
+   "tags": {
+    "name": "Broadway Spring Center",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/427817549",
+   "lat": 34.047745,
+   "lon": -118.239993,
+   "kind": "office/yes",
+   "name": "Brunswig Square",
+   "tags": {
+    "name": "Brunswig Square",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "relation/17366473",
+   "lat": 34.055492,
+   "lon": -118.235863,
+   "kind": "amenity/car_rental",
+   "name": "Budget",
+   "tags": {
+    "name": "Budget",
+    "amenity": "car_rental"
+   }
+  },
+  {
+   "id": "node/13406517043",
+   "lat": 34.058144,
+   "lon": -118.240287,
+   "kind": "amenity/restaurant",
+   "name": "Buffalo Wild Wings",
+   "tags": {
+    "name": "Buffalo Wild Wings",
+    "amenity": "restaurant",
+    "addr:street": "North Spring Street",
+    "addr:housenumber": "555",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 11:00-01:00; Fr-Sa 11:00-02:00; Su 11:00-24:00",
+    "phone": "+1 323-329-6285",
+    "website": "https://www.buffalowildwings.com/locations/us/ca/los-angeles/555-north-springs-st/sports-bar-1727/"
+   }
+  },
+  {
+   "id": "node/8792675617",
+   "lat": 34.049534,
+   "lon": -118.239987,
+   "kind": "shop/gift",
+   "name": "Bunkado",
+   "tags": {
+    "name": "Bunkado",
+    "shop": "gift",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "340",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr-Su 11:00-19:00",
+    "phone": "+1 213-625-1122",
+    "website": "https://www.bunkadoonline.com/"
+   }
+  },
+  {
+   "id": "node/6483340746",
+   "lat": 34.050829,
+   "lon": -118.253856,
+   "kind": "amenity/restaurant",
+   "name": "Bunker Hill Bar and Grill",
+   "tags": {
+    "name": "Bunker Hill Bar and Grill",
+    "amenity": "restaurant",
+    "addr:street": "West 5th Street",
+    "addr:housenumber": "601",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/319175177",
+   "lat": 34.056005,
+   "lon": -118.251851,
+   "kind": "shop/convenience",
+   "name": "Bunker Hill Market & Deli",
+   "tags": {
+    "name": "Bunker Hill Market & Deli",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/8657339852",
+   "lat": 34.055498,
+   "lon": -118.253708,
+   "kind": "amenity/parking_entrance",
+   "name": "Bunker Hill Towers Parking Garage",
+   "tags": {
+    "name": "Bunker Hill Towers Parking Garage",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/13606495389",
+   "lat": 34.060554,
+   "lon": -118.244327,
+   "kind": "amenity/fast_food",
+   "name": "Burger King",
+   "tags": {
+    "name": "Burger King",
+    "amenity": "fast_food",
+    "addr:street": "Cesar Chavez Avenue",
+    "addr:housenumber": "700",
+    "addr:postcode": "90012-2103",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Sa 06:00-20:00; Su 07:00-20:00",
+    "phone": "+1 213-626-0152",
+    "website": "https://www.bk.com/store-locator/store/restaurant_6458"
+   }
+  },
+  {
+   "id": "node/8395378218",
+   "lat": 34.045538,
+   "lon": -118.253562,
+   "kind": "shop/department_store",
+   "name": "Burlington",
+   "tags": {
+    "name": "Burlington",
+    "shop": "department_store",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "309",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "opening_hours": "09:00-20:30",
+    "phone": "+1 213-614-7934",
+    "website": "https://stores.burlington.com/ca/los-angeles/959"
+   }
+  },
+  {
+   "id": "node/2096809590",
+   "lat": 34.047388,
+   "lon": -118.249404,
+   "kind": "shop/alcohol",
+   "name": "Buzz Wine Beer Shop",
+   "tags": {
+    "name": "Buzz Wine Beer Shop",
+    "shop": "alcohol"
+   }
+  },
+  {
+   "id": "node/5106542232",
+   "lat": 34.048847,
+   "lon": -118.240448,
+   "kind": "amenity/cafe",
+   "name": "Cafe Dulce",
+   "tags": {
+    "name": "Cafe Dulce",
+    "amenity": "cafe",
+    "shop": "pastry",
+    "addr:street": "Japanese Village Plaza Mall",
+    "addr:housenumber": "134",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 08:00-19:00; Fr-Sa 08:00-21:00; Su 08:00-20:00",
+    "phone": "+1 213-346-9910",
+    "website": "https://cafedulcelittletokyo.square.site/"
+   }
+  },
+  {
+   "id": "node/471255290",
+   "lat": 34.051181,
+   "lon": -118.255818,
+   "kind": "amenity/restaurant",
+   "name": "Cafe Pinot",
+   "tags": {
+    "name": "Cafe Pinot",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8385994263",
+   "lat": 34.052697,
+   "lon": -118.25562,
+   "kind": "amenity/cafe",
+   "name": "CafeNOW",
+   "tags": {
+    "name": "CafeNOW",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4116710780",
+   "lat": 34.046752,
+   "lon": -118.245071,
+   "kind": "shop/toys",
+   "name": "CAL Toys",
+   "tags": {
+    "name": "CAL Toys",
+    "shop": "toys",
+    "addr:street": "East 4th Street",
+    "addr:housenumber": "233",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/12579526601",
+   "lat": 34.049988,
+   "lon": -118.243362,
+   "kind": "amenity/restaurant",
+   "name": "Cali Chilli Kitchen and Bar",
+   "tags": {
+    "name": "Cali Chilli Kitchen and Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1429406976",
+   "lat": 34.050329,
+   "lon": -118.241275,
+   "kind": "amenity/bank",
+   "name": "California Bank and Trust",
+   "tags": {
+    "name": "California Bank and Trust",
+    "amenity": "bank",
+    "addr:street": "South San Pedro Street",
+    "addr:housenumber": "101",
+    "addr:postcode": "90012"
+   }
+  },
+  {
+   "id": "way/425993515",
+   "lat": 34.05977,
+   "lon": -118.247855,
+   "kind": "office/association",
+   "name": "California Community Foundation",
+   "tags": {
+    "name": "California Community Foundation",
+    "office": "association",
+    "addr:street": "West Temple Street",
+    "addr:housenumber": "717",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-413-4130",
+    "website": "https://www.calfund.org/"
+   }
+  },
+  {
+   "id": "node/10138374558",
+   "lat": 34.050928,
+   "lon": -118.241936,
+   "kind": "shop/florist",
+   "name": "California Floral",
+   "tags": {
+    "name": "California Floral",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "way/319143487",
+   "lat": 34.057549,
+   "lon": -118.249228,
+   "kind": "leisure/garden",
+   "name": "California Friendly® Demonstration Garden",
+   "tags": {
+    "name": "California Friendly® Demonstration Garden",
+    "leisure": "garden",
+    "website": "https://ladwp.com/ladwp/faces/ladwp/aboutus/a-inourcommunity/a-ioc-goinggreen/a-ioc-jfbgarden"
+   }
+  },
+  {
+   "id": "way/319143488",
+   "lat": 34.057939,
+   "lon": -118.248862,
+   "kind": "leisure/garden",
+   "name": "California Friendly® Demonstration Garden",
+   "tags": {
+    "name": "California Friendly® Demonstration Garden",
+    "leisure": "garden",
+    "website": "https://ladwp.com/ladwp/faces/ladwp/aboutus/a-inourcommunity/a-ioc-goinggreen/a-ioc-jfbgarden"
+   }
+  },
+  {
+   "id": "node/4281238082",
+   "lat": 34.052484,
+   "lon": -118.252371,
+   "kind": "amenity/restaurant",
+   "name": "California Pizza Kitchen",
+   "tags": {
+    "name": "California Pizza Kitchen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/469789460",
+   "lat": 34.052421,
+   "lon": -118.25104,
+   "kind": "leisure/park",
+   "name": "California Plaza Park",
+   "tags": {
+    "name": "California Plaza Park",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4121132667",
+   "lat": 34.048876,
+   "lon": -118.253695,
+   "kind": "amenity/dentist",
+   "name": "Calm Dental",
+   "tags": {
+    "name": "Calm Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "way/425993506",
+   "lat": 34.051167,
+   "lon": -118.243469,
+   "kind": "office/government",
+   "name": "CalTrans District 7 Headquarters",
+   "tags": {
+    "name": "CalTrans District 7 Headquarters",
+    "office": "government",
+    "addr:street": "S. Main St.",
+    "addr:housenumber": "100",
+    "addr:postcode": "90012",
+    "website": "https://www.dot.ca.gov/dist07/"
+   }
+  },
+  {
+   "id": "node/5394688230",
+   "lat": 34.059321,
+   "lon": -118.253431,
+   "kind": "leisure/dog_park",
+   "name": "Canvas LA Dog Park",
+   "tags": {
+    "name": "Canvas LA Dog Park",
+    "leisure": "dog_park"
+   }
+  },
+  {
+   "id": "node/470891322",
+   "lat": 34.045129,
+   "lon": -118.252971,
+   "kind": "amenity/fast_food",
+   "name": "Carl's Jr.",
+   "tags": {
+    "name": "Carl's Jr.",
+    "amenity": "fast_food",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "229",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-624-1315",
+    "website": "https://locations.carlsjr.com/ca/los-angeles/229-w-7th-street"
+   }
+  },
+  {
+   "id": "node/10138330783",
+   "lat": 34.056422,
+   "lon": -118.238556,
+   "kind": "tourism/artwork",
+   "name": "Carlos III",
+   "tags": {
+    "name": "Carlos III",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5338489422",
+   "lat": 34.04942,
+   "lon": -118.253165,
+   "kind": "amenity/restaurant",
+   "name": "Casa Impanema",
+   "tags": {
+    "name": "Casa Impanema",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/470868182",
+   "lat": 34.048469,
+   "lon": -118.255782,
+   "kind": "amenity/pub",
+   "name": "Casey's Irish",
+   "tags": {
+    "name": "Casey's Irish",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/14434893373",
+   "lat": 34.047091,
+   "lon": -118.2536,
+   "kind": "shop/gold_buyer",
+   "name": "Cash 4 Gold & Diamonds",
+   "tags": {
+    "name": "Cash 4 Gold & Diamonds",
+    "shop": "gold_buyer",
+    "addr:street": "South Hill Street",
+    "addr:housenumber": "617",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 11:00-17:00",
+    "phone": "+1-310-663-1340",
+    "website": "https://cash4goldanddiamond.com"
+   }
+  },
+  {
+   "id": "node/13958141859",
+   "lat": 34.059568,
+   "lon": -118.241466,
+   "kind": "office/property_management",
+   "name": "Castelar Apartments",
+   "tags": {
+    "name": "Castelar Apartments",
+    "office": "property_management",
+    "addr:street": "North Hill Street",
+    "addr:housenumber": "625",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "phone": "+1-213-626-3947",
+    "website": "https://thecastelar.com/"
+   }
+  },
+  {
+   "id": "node/14097875405",
+   "lat": 34.049086,
+   "lon": -118.239692,
+   "kind": "shop/toys",
+   "name": "Catch",
+   "tags": {
+    "name": "Catch",
+    "shop": "toys",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "356",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "way/427817491",
+   "lat": 34.042375,
+   "lon": -118.240073,
+   "kind": "amenity/restaurant",
+   "name": "Catch 21 Seafood",
+   "tags": {
+    "name": "Catch 21 Seafood",
+    "amenity": "restaurant",
+    "addr:street": "Central Avenue",
+    "addr:housenumber": "441",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-485-1614"
+   }
+  },
+  {
+   "id": "node/13406752094",
+   "lat": 34.057181,
+   "lon": -118.244712,
+   "kind": "shop/gift",
+   "name": "Cathedral Gift Shop",
+   "tags": {
+    "name": "Cathedral Gift Shop",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "way/39550465",
+   "lat": 34.058077,
+   "lon": -118.245506,
+   "kind": "amenity/place_of_worship",
+   "name": "Cathedral of Our Lady of the Angels",
+   "tags": {
+    "name": "Cathedral of Our Lady of the Angels",
+    "amenity": "place_of_worship",
+    "addr:street": "West Temple Street",
+    "addr:housenumber": "555",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-680-5200",
+    "website": "https://www.olacathedral.org/"
+   }
+  },
+  {
+   "id": "way/427817659",
+   "lat": 34.04569,
+   "lon": -118.239079,
+   "kind": "amenity/place_of_worship",
+   "name": "Centenary United Methodist Church",
+   "tags": {
+    "name": "Centenary United Methodist Church",
+    "amenity": "place_of_worship",
+    "addr:street": "Central Avenue",
+    "addr:housenumber": "300",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/456884384",
+   "lat": 34.04535,
+   "lon": -118.239162,
+   "kind": "amenity/parking",
+   "name": "Centenary United Methodist Church Parking Lot",
+   "tags": {
+    "name": "Centenary United Methodist Church Parking Lot",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/428019047",
+   "lat": 34.044016,
+   "lon": -118.247295,
+   "kind": "amenity/police",
+   "name": "Central Community Police Station",
+   "tags": {
+    "name": "Central Community Police Station",
+    "amenity": "police"
+   }
+  },
+  {
+   "id": "node/4530721695",
+   "lat": 34.044747,
+   "lon": -118.235602,
+   "kind": "amenity/parking",
+   "name": "CG LOT",
+   "tags": {
+    "name": "CG LOT",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/12087879313",
+   "lat": 34.049276,
+   "lon": -118.238409,
+   "kind": "amenity/cafe",
+   "name": "Chado Tea Room",
+   "tags": {
+    "name": "Chado Tea Room",
+    "amenity": "cafe",
+    "shop": "tea",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "369",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "11:00-18:00",
+    "phone": "+1 213-258-2531",
+    "website": "https://www.chadotearoom.com/location/downtown-la-chado-tea-room/"
+   }
+  },
+  {
+   "id": "node/8656138867",
+   "lat": 34.05214,
+   "lon": -118.252408,
+   "kind": "office/financial_advisor",
+   "name": "Charles Schwab",
+   "tags": {
+    "name": "Charles Schwab",
+    "office": "financial_advisor"
+   }
+  },
+  {
+   "id": "node/14097830990",
+   "lat": 34.050289,
+   "lon": -118.241838,
+   "kind": "amenity/cafe",
+   "name": "Charlie's Tea",
+   "tags": {
+    "name": "Charlie's Tea",
+    "amenity": "cafe",
+    "addr:street": "Astronaut Ellison S Onizuka Street",
+    "addr:housenumber": "118",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/14097834728",
+   "lat": 34.050417,
+   "lon": -118.241878,
+   "kind": "shop/yes",
+   "name": "Charmi",
+   "tags": {
+    "name": "Charmi",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/3259230605",
+   "lat": 34.053263,
+   "lon": -118.250415,
+   "kind": "tourism/artwork",
+   "name": "Chas' Stainless Steel Mark Thompson's Airplane Parts",
+   "tags": {
+    "name": "Chas' Stainless Steel Mark Thompson's Airplane Parts",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13348094826",
+   "lat": 34.059045,
+   "lon": -118.240218,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "621",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa 09:00-14:00; Su off",
+    "phone": "+1-213-757-4786",
+    "website": "https://www.chase.com/locator/banking/us/ca/los-angeles/621-n-broadway"
+   }
+  },
+  {
+   "id": "node/8373655894",
+   "lat": 34.051419,
+   "lon": -118.253358,
+   "kind": "amenity/bank",
+   "name": "Chase",
+   "tags": {
+    "name": "Chase",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su closed",
+    "phone": "+1 213-488-2321",
+    "website": "https://locator.chase.com/ca/los-angeles/400-s-hope-st"
+   }
+  },
+  {
+   "id": "node/14276198145",
+   "lat": 34.052787,
+   "lon": -118.247849,
+   "kind": "amenity/cafe",
+   "name": "Cherry Pick Cafe",
+   "tags": {
+    "name": "Cherry Pick Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3211936879",
+   "lat": 34.058459,
+   "lon": -118.237281,
+   "kind": "amenity/fuel",
+   "name": "Chevron",
+   "tags": {
+    "name": "Chevron",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/2894755461",
+   "lat": 34.057106,
+   "lon": -118.238657,
+   "kind": "amenity/restaurant",
+   "name": "Chiguacle",
+   "tags": {
+    "name": "Chiguacle",
+    "amenity": "restaurant",
+    "addr:housenumber": "103",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 11:00-18:00; Fr 11:00-19:00; Sa-Su 10:00-19:00",
+    "phone": "+1-213-628-3990",
+    "website": "https://www.chiguacle.com"
+   }
+  },
+  {
+   "id": "node/13406799712",
+   "lat": 34.059778,
+   "lon": -118.24177,
+   "kind": "amenity/school",
+   "name": "Child Development Center",
+   "tags": {
+    "name": "Child Development Center",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/10746685277",
+   "lat": 34.050915,
+   "lon": -118.249195,
+   "kind": "shop/spices",
+   "name": "Chiles Secos",
+   "tags": {
+    "name": "Chiles Secos",
+    "shop": "spices",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/10746685278",
+   "lat": 34.050977,
+   "lon": -118.249235,
+   "kind": "amenity/fast_food",
+   "name": "China Cafe",
+   "tags": {
+    "name": "China Cafe",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/429324519",
+   "lat": 34.060639,
+   "lon": -118.241067,
+   "kind": "amenity/library",
+   "name": "Chinatown Branch Library",
+   "tags": {
+    "name": "Chinatown Branch Library",
+    "amenity": "library",
+    "addr:street": "North Hill Street",
+    "addr:housenumber": "639",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo,We 10:00-20:00; Tu,Th 12:00-20:00; Fr,Sa 09:30-17:30",
+    "phone": "+1-213-620-0925",
+    "website": "https://www.lapl.org/branches/chinatown"
+   }
+  },
+  {
+   "id": "node/4121132645",
+   "lat": 34.061104,
+   "lon": -118.24066,
+   "kind": "amenity/pharmacy",
+   "name": "Chinatown Pharmacy",
+   "tags": {
+    "name": "Chinatown Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "North Hill Street",
+    "addr:housenumber": "709",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "phone": "+1 213-687-9999"
+   }
+  },
+  {
+   "id": "node/8793277417",
+   "lat": 34.0494,
+   "lon": -118.239789,
+   "kind": "amenity/restaurant",
+   "name": "Chinchikurin",
+   "tags": {
+    "name": "Chinchikurin",
+    "amenity": "restaurant",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "350",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "We,Th,Su,Mo 11:30-21:00; Fr,Sa 11:30-22:00",
+    "phone": "+1 213-626-0480",
+    "website": "https://www.chinchikurin-usa.com/l-little-tokyo.html"
+   }
+  },
+  {
+   "id": "node/2406454289",
+   "lat": 34.055714,
+   "lon": -118.239212,
+   "kind": "tourism/museum",
+   "name": "Chinese American Museum",
+   "tags": {
+    "name": "Chinese American Museum",
+    "tourism": "museum",
+    "addr:street": "North Los Angeles Street",
+    "addr:housenumber": "425",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Fr-Su 10:00-15:00",
+    "website": "https://camla.org"
+   }
+  },
+  {
+   "id": "node/3060479769",
+   "lat": 34.053361,
+   "lon": -118.251379,
+   "kind": "amenity/fast_food",
+   "name": "Chipotle",
+   "tags": {
+    "name": "Chipotle",
+    "amenity": "fast_food",
+    "addr:street": "South Grand Avenue",
+    "addr:housenumber": "255",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-335-5025",
+    "website": "https://locations.chipotle.com/ca/los-angeles/255-s-grand-ave"
+   }
+  },
+  {
+   "id": "node/12912967352",
+   "lat": 34.061014,
+   "lon": -118.238331,
+   "kind": "amenity/dentist",
+   "name": "Choice Dental",
+   "tags": {
+    "name": "Choice Dental",
+    "amenity": "dentist",
+    "healthcare": "dentist",
+    "addr:street": "New High Street",
+    "addr:housenumber": "733",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Sa 09:30-17:30; Su off",
+    "phone": "+1 213-680-2808",
+    "website": "https://www.choicedentalcenters.com/"
+   }
+  },
+  {
+   "id": "node/2623582902",
+   "lat": 34.055629,
+   "lon": -118.246526,
+   "kind": "tourism/artwork",
+   "name": "Christopher Columbus statue",
+   "tags": {
+    "name": "Christopher Columbus statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13991392257",
+   "lat": 34.04816,
+   "lon": -118.2403,
+   "kind": "amenity/restaurant",
+   "name": "Chubby Cattle",
+   "tags": {
+    "name": "Chubby Cattle",
+    "amenity": "restaurant",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "356",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://www.chubbycattle.com/project/chubby-cattle-little-tokyo/"
+   }
+  },
+  {
+   "id": "node/13115718810",
+   "lat": 34.047728,
+   "lon": -118.254757,
+   "kind": "amenity/restaurant",
+   "name": "Cicada Restaurant and Lounge",
+   "tags": {
+    "name": "Cicada Restaurant and Lounge",
+    "amenity": "restaurant",
+    "addr:street": "South Olive Street",
+    "addr:housenumber": "617",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "phone": "+1 213-488-9488",
+    "website": "https://www.cicadarestaurant.com"
+   }
+  },
+  {
+   "id": "node/3211936878",
+   "lat": 34.057957,
+   "lon": -118.237396,
+   "kind": "amenity/fast_food",
+   "name": "Cielito Lindo",
+   "tags": {
+    "name": "Cielito Lindo",
+    "amenity": "fast_food",
+    "addr:street": "Olvera Street",
+    "addr:housenumber": "23",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th,Su 09:00-20:00; Fr-Sa 09:00-21:00",
+    "phone": "+1-213-687-4391",
+    "website": "https://www.cielitolindo.org/"
+   }
+  },
+  {
+   "id": "node/5335740039",
+   "lat": 34.052304,
+   "lon": -118.251111,
+   "kind": "shop/hairdresser",
+   "name": "Cindolyn's",
+   "tags": {
+    "name": "Cindolyn's",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/1434991983",
+   "lat": 34.049902,
+   "lon": -118.240398,
+   "kind": "amenity/bank",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "bank",
+    "addr:street": "E. 1st St.",
+    "addr:housenumber": "324",
+    "addr:postcode": "90012"
+   }
+  },
+  {
+   "id": "node/471209311",
+   "lat": 34.051619,
+   "lon": -118.255373,
+   "kind": "amenity/bank",
+   "name": "Citigroup",
+   "tags": {
+    "name": "Citigroup",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "way/1052359112",
+   "lat": 34.049201,
+   "lon": -118.24844,
+   "kind": "tourism/hotel",
+   "name": "citizenM Los Angeles Downtown",
+   "tags": {
+    "name": "citizenM Los Angeles Downtown",
+    "tourism": "hotel",
+    "addr:street": "S Spring Street",
+    "addr:housenumber": "361",
+    "website": "https://www.citizenm.com/hotels/united-states/los-angeles/los-angeles-downtown-hotel"
+   }
+  },
+  {
+   "id": "node/8989129225",
+   "lat": 34.04703,
+   "lon": -118.233367,
+   "kind": "amenity/place_of_worship",
+   "name": "City Bible Church",
+   "tags": {
+    "name": "City Bible Church",
+    "amenity": "place_of_worship",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "948",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/10982033352",
+   "lat": 34.049479,
+   "lon": -118.239836,
+   "kind": "shop/hairdresser",
+   "name": "City Hair",
+   "tags": {
+    "name": "City Hair",
+    "shop": "hairdresser",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "342",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/5745696621",
+   "lat": 34.05388,
+   "lon": -118.242673,
+   "kind": "tourism/viewpoint",
+   "name": "City Hall Observation Deck",
+   "tags": {
+    "name": "City Hall Observation Deck",
+    "tourism": "viewpoint",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/8376376561",
+   "lat": 34.052355,
+   "lon": -118.255,
+   "kind": "amenity/parking",
+   "name": "City National Plaza Parking Garage",
+   "tags": {
+    "name": "City National Plaza Parking Garage",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/358826451",
+   "lat": 34.051467,
+   "lon": -118.256595,
+   "kind": "amenity/post_office",
+   "name": "City National Plaza Station Los Angeles Post Office",
+   "tags": {
+    "name": "City National Plaza Station Los Angeles Post Office",
+    "amenity": "post_office"
+   }
+  },
+  {
+   "id": "relation/20418640",
+   "lat": 34.050598,
+   "lon": -118.239174,
+   "kind": "amenity/parking",
+   "name": "City of Los Angeles Lot 7",
+   "tags": {
+    "name": "City of Los Angeles Lot 7",
+    "amenity": "parking",
+    "addr:street": "Judge John Aiso Street",
+    "addr:housenumber": "140",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/5251330564",
+   "lat": 34.052566,
+   "lon": -118.247171,
+   "kind": "office/government",
+   "name": "City of Los Angeles Parking Violation Bureau",
+   "tags": {
+    "name": "City of Los Angeles Parking Violation Bureau",
+    "office": "government",
+    "addr:street": "West 2nd Street",
+    "addr:housenumber": "312",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "way/427628779",
+   "lat": 34.049756,
+   "lon": -118.233146,
+   "kind": "office/government",
+   "name": "City of Los Angeles Personnel Department",
+   "tags": {
+    "name": "City of Los Angeles Personnel Department",
+    "office": "government",
+    "addr:street": "East Temple Street",
+    "addr:housenumber": "700"
+   }
+  },
+  {
+   "id": "way/427628778",
+   "lat": 34.05003,
+   "lon": -118.234225,
+   "kind": "amenity/parking",
+   "name": "City of Los Angeles Personnel Department, Medical Services Division",
+   "tags": {
+    "name": "City of Los Angeles Personnel Department, Medical Services Division",
+    "amenity": "parking",
+    "addr:street": "East Temple Street",
+    "addr:housenumber": "520"
+   }
+  },
+  {
+   "id": "node/5251330563",
+   "lat": 34.052523,
+   "lon": -118.247096,
+   "kind": "amenity/cafe",
+   "name": "Civilization Cafe",
+   "tags": {
+    "name": "Civilization Cafe",
+    "amenity": "cafe",
+    "addr:street": "West 2nd Street",
+    "addr:housenumber": "306",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/425993511",
+   "lat": 34.054983,
+   "lon": -118.243445,
+   "kind": "amenity/courthouse",
+   "name": "Clara Shortridge Foltz Criminal Justice Center",
+   "tags": {
+    "name": "Clara Shortridge Foltz Criminal Justice Center",
+    "amenity": "courthouse",
+    "addr:street": "West Temple Street",
+    "addr:housenumber": "210",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/10746685279",
+   "lat": 34.050771,
+   "lon": -118.248571,
+   "kind": "shop/bakery",
+   "name": "Clark Street Bread",
+   "tags": {
+    "name": "Clark Street Bread",
+    "shop": "bakery",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/557241369",
+   "lat": 34.045366,
+   "lon": -118.252907,
+   "kind": "amenity/bar",
+   "name": "Clifton's Republic",
+   "tags": {
+    "name": "Clifton's Republic",
+    "amenity": "bar",
+    "phone": "+1-213-627-1673",
+    "website": "https://theneverlands.com/cliftons-republic/"
+   }
+  },
+  {
+   "id": "way/1435789965",
+   "lat": 34.053695,
+   "lon": -118.249646,
+   "kind": "amenity/cafe",
+   "name": "Colburn Café",
+   "tags": {
+    "name": "Colburn Café",
+    "amenity": "cafe",
+    "addr:street": "South Grand Avenue",
+    "addr:housenumber": "200",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa 07:00-14:30; Su 11:00-18:30",
+    "website": "https://colburnschool.edu/on-campus/colburn-cafe/"
+   }
+  },
+  {
+   "id": "way/206463625",
+   "lat": 34.053846,
+   "lon": -118.24968,
+   "kind": "amenity/music_school",
+   "name": "Colburn School",
+   "tags": {
+    "name": "Colburn School",
+    "amenity": "music_school",
+    "addr:street": "South Grand Avenue",
+    "addr:housenumber": "200",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-621-2200",
+    "website": "https://colburnschool.edu/"
+   }
+  },
+  {
+   "id": "way/319508591",
+   "lat": 34.054002,
+   "lon": -118.249862,
+   "kind": "amenity/music_school",
+   "name": "Colburn School Music & Dance Building",
+   "tags": {
+    "name": "Colburn School Music & Dance Building",
+    "amenity": "music_school"
+   }
+  },
+  {
+   "id": "way/319507579",
+   "lat": 34.053713,
+   "lon": -118.24939,
+   "kind": "amenity/music_school",
+   "name": "Colburn School Music Building",
+   "tags": {
+    "name": "Colburn School Music Building",
+    "amenity": "music_school"
+   }
+  },
+  {
+   "id": "node/470881976",
+   "lat": 34.044834,
+   "lon": -118.249558,
+   "kind": "amenity/restaurant",
+   "name": "Cole's French Dip",
+   "tags": {
+    "name": "Cole's French Dip",
+    "amenity": "restaurant",
+    "addr:street": "East 6th Street",
+    "addr:housenumber": "118",
+    "addr:city": "Los Angeles",
+    "website": "https://www.colesfrenchdip.com/"
+   }
+  },
+  {
+   "id": "node/543990111",
+   "lat": 34.044987,
+   "lon": -118.248791,
+   "kind": "tourism/gallery",
+   "name": "Compact Space",
+   "tags": {
+    "name": "Compact Space",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/10129049746",
+   "lat": 34.055138,
+   "lon": -118.248506,
+   "kind": "tourism/hotel",
+   "name": "Conrad Los Angeles Hotel",
+   "tags": {
+    "name": "Conrad Los Angeles Hotel",
+    "tourism": "hotel",
+    "website": "https://www.hilton.com/en/hotels/laxavci-conrad-los-angeles/"
+   }
+  },
+  {
+   "id": "node/543989799",
+   "lat": 34.048666,
+   "lon": -118.248239,
+   "kind": "tourism/gallery",
+   "name": "Continental Gallery",
+   "tags": {
+    "name": "Continental Gallery",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/5335740047",
+   "lat": 34.052639,
+   "lon": -118.250898,
+   "kind": "amenity/cafe",
+   "name": "Corner Bakery",
+   "tags": {
+    "name": "Corner Bakery",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13689367630",
+   "lat": 34.050399,
+   "lon": -118.248339,
+   "kind": "shop/tobacco",
+   "name": "Cosmo Smoke Shop",
+   "tags": {
+    "name": "Cosmo Smoke Shop",
+    "shop": "tobacco",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "318",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 08:00-24:00, Fr-Sa 08:00-02:00, Su 08:00-24:00"
+   }
+  },
+  {
+   "id": "way/427628780",
+   "lat": 34.044334,
+   "lon": -118.235808,
+   "kind": "office/government",
+   "name": "County of Los Angeles - Department of Public Social Services",
+   "tags": {
+    "name": "County of Los Angeles - Department of Public Social Services",
+    "office": "government",
+    "addr:street": "East 4th Place",
+    "addr:housenumber": "813",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 08:00-17:00"
+   }
+  },
+  {
+   "id": "node/543989864",
+   "lat": 34.046107,
+   "lon": -118.251369,
+   "kind": "tourism/gallery",
+   "name": "Crack Gallery",
+   "tags": {
+    "name": "Crack Gallery",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/12209583701",
+   "lat": 34.051485,
+   "lon": -118.243243,
+   "kind": "amenity/bank",
+   "name": "Credit Union of Southern California",
+   "tags": {
+    "name": "Credit Union of Southern California",
+    "amenity": "bank",
+    "addr:postcode": "90012",
+    "opening_hours": "Mo-Fr 09:00-16:30",
+    "phone": "+1-866-287-6225",
+    "website": "https://www.cusocal.org/"
+   }
+  },
+  {
+   "id": "node/5615949715",
+   "lat": 34.044524,
+   "lon": -118.252602,
+   "kind": "amenity/pharmacy",
+   "name": "CVS Pharmacy",
+   "tags": {
+    "name": "CVS Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "West 7th Street",
+    "addr:housenumber": "210",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-327-0062",
+    "website": "https://www.cvs.com/store-locator/los-angeles-ca-pharmacies/210-west-7th-street-los-angeles-ca-90014/storeid=10309"
+   }
+  },
+  {
+   "id": "node/4885688169",
+   "lat": 34.046168,
+   "lon": -118.251553,
+   "kind": "amenity/restaurant",
+   "name": "D-Town Burger Bar",
+   "tags": {
+    "name": "D-Town Burger Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/470890156",
+   "lat": 34.049971,
+   "lon": -118.240083,
+   "kind": "amenity/restaurant",
+   "name": "Daikokuya",
+   "tags": {
+    "name": "Daikokuya",
+    "amenity": "restaurant",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "327",
+    "opening_hours": "Mo-Th,Su 11:00-22:00; Fr-Sa 11:00-24:00",
+    "phone": "+1 213-626-1680",
+    "website": "https://group.bishamon-ten.com/daikokuya/littletokyo/"
+   }
+  },
+  {
+   "id": "node/1435041909",
+   "lat": 34.050083,
+   "lon": -118.24024,
+   "kind": "amenity/restaurant",
+   "name": "Daikokuya Annex",
+   "tags": {
+    "name": "Daikokuya Annex",
+    "amenity": "restaurant",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "321",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th,Su 11:00-22:00; Fr-Sa 11:00-24:00",
+    "phone": "+1 213-371-6377",
+    "website": "https://group.bishamon-ten.com/daikokuya/annex/"
+   }
+  },
+  {
+   "id": "way/427628921",
+   "lat": 34.048681,
+   "lon": -118.233091,
+   "kind": "office/newspaper",
+   "name": "Daily Journal",
+   "tags": {
+    "name": "Daily Journal",
+    "office": "newspaper",
+    "addr:street": "East 1st Street",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/8461651376",
+   "lat": 34.045183,
+   "lon": -118.2386,
+   "kind": "shop/variety_store",
+   "name": "Daiso Japan",
+   "tags": {
+    "name": "Daiso Japan",
+    "shop": "variety_store",
+    "addr:street": "South Alameda Street",
+    "addr:housenumber": "333",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/5335740043",
+   "lat": 34.052502,
+   "lon": -118.251033,
+   "kind": "amenity/fast_food",
+   "name": "Dans Deli",
+   "tags": {
+    "name": "Dans Deli",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13952618014",
+   "lat": 34.054601,
+   "lon": -118.248833,
+   "kind": "tourism/museum",
+   "name": "Dataland",
+   "tags": {
+    "name": "Dataland",
+    "tourism": "museum"
+   }
+  },
+  {
+   "id": "node/8660286193",
+   "lat": 34.057322,
+   "lon": -118.25284,
+   "kind": "office/yes",
+   "name": "Daum",
+   "tags": {
+    "name": "Daum",
+    "office": "yes",
+    "website": "https://daumcommercial.com"
+   }
+  },
+  {
+   "id": "node/10982033313",
+   "lat": 34.048273,
+   "lon": -118.239469,
+   "kind": "amenity/fast_food",
+   "name": "Dave's Hot Chicken",
+   "tags": {
+    "name": "Dave's Hot Chicken",
+    "amenity": "fast_food",
+    "addr:street": "South Central Avenue",
+    "addr:housenumber": "131",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-We 10:00-24:00; Th-Su 10:00-01:00",
+    "phone": "+1-323-507-3077",
+    "website": "https://restaurants.daveshotchicken.com/ca/los-angeles/hot-chicken-little-tokyo/"
+   }
+  },
+  {
+   "id": "node/11957198669",
+   "lat": 34.045048,
+   "lon": -118.237588,
+   "kind": "amenity/restaurant",
+   "name": "De La Nonna",
+   "tags": {
+    "name": "De La Nonna",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8791075317",
+   "lat": 34.045723,
+   "lon": -118.235715,
+   "kind": "amenity/bar",
+   "name": "Death & Co - Los Angeles",
+   "tags": {
+    "name": "Death & Co - Los Angeles",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10744639076",
+   "lat": 34.047449,
+   "lon": -118.251521,
+   "kind": "shop/clothes",
+   "name": "Debbie's Bridal",
+   "tags": {
+    "name": "Debbie's Bridal",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13563555486",
+   "lat": 34.050027,
+   "lon": -118.253314,
+   "kind": "office/consulting",
+   "name": "Deloitte",
+   "tags": {
+    "name": "Deloitte",
+    "office": "consulting",
+    "addr:street": "West 5th Street",
+    "addr:housenumber": "555",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/4520429431",
+   "lat": 34.04749,
+   "lon": -118.252485,
+   "kind": "shop/jewelry",
+   "name": "Delphi Jewelry",
+   "tags": {
+    "name": "Delphi Jewelry",
+    "shop": "jewelry",
+    "addr:street": "South Hill Street",
+    "addr:housenumber": "550",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-622-2094",
+    "website": "http://delphijewelryusa.com"
+   }
+  },
+  {
+   "id": "way/216697990",
+   "lat": 34.054507,
+   "lon": -118.231814,
+   "kind": "amenity/restaurant",
+   "name": "Denny's",
+   "tags": {
+    "name": "Denny's",
+    "amenity": "restaurant",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/14276238827",
+   "lat": 34.049055,
+   "lon": -118.255486,
+   "kind": "amenity/dentist",
+   "name": "Dental Arts Dentistry",
+   "tags": {
+    "name": "Dental Arts Dentistry",
+    "amenity": "dentist",
+    "healthcare": "dentist"
+   }
+  },
+  {
+   "id": "node/13991392262",
+   "lat": 34.047684,
+   "lon": -118.239595,
+   "kind": "shop/clothes",
+   "name": "Dodgers Clubhouse",
+   "tags": {
+    "name": "Dodgers Clubhouse",
+    "shop": "clothes",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "374",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/8971277115",
+   "lat": 34.047165,
+   "lon": -118.251776,
+   "kind": "amenity/fast_food",
+   "name": "Donut Friend",
+   "tags": {
+    "name": "Donut Friend",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/10746685280",
+   "lat": 34.050508,
+   "lon": -118.248731,
+   "kind": "amenity/fast_food",
+   "name": "Donut Man",
+   "tags": {
+    "name": "Donut Man",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/8461651394",
+   "lat": 34.045241,
+   "lon": -118.238536,
+   "kind": "shop/collector",
+   "name": "Dorcas",
+   "tags": {
+    "name": "Dorcas",
+    "shop": "collector",
+    "addr:street": "South Alameda Street",
+    "addr:housenumber": "333",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/425993512",
+   "lat": 34.056604,
+   "lon": -118.248927,
+   "kind": "amenity/theatre",
+   "name": "Dorothy Chandler Pavilion",
+   "tags": {
+    "name": "Dorothy Chandler Pavilion",
+    "amenity": "theatre",
+    "addr:street": "North Grand Avenue",
+    "addr:housenumber": "135",
+    "addr:postcode": "90012",
+    "phone": "+1-213-972-0711",
+    "website": "https://www.musiccenter.org/"
+   }
+  },
+  {
+   "id": "way/427817639",
+   "lat": 34.05053,
+   "lon": -118.242665,
+   "kind": "tourism/hotel",
+   "name": "DoubleTree by Hilton Hotel Los Angeles Downtown",
+   "tags": {
+    "name": "DoubleTree by Hilton Hotel Los Angeles Downtown",
+    "tourism": "hotel",
+    "addr:street": "South Los Angeles Street",
+    "addr:housenumber": "120",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://www.hilton.com/en/hotels/laxdtdt-doubletree-los-angeles-downtown/"
+   }
+  },
+  {
+   "id": "node/9917431602",
+   "lat": 34.048504,
+   "lon": -118.252513,
+   "kind": "tourism/artwork",
+   "name": "Doughboy",
+   "tags": {
+    "name": "Doughboy",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4116769713",
+   "lat": 34.045946,
+   "lon": -118.243981,
+   "kind": "shop/toys",
+   "name": "Downtown Baby",
+   "tags": {
+    "name": "Downtown Baby",
+    "shop": "toys",
+    "addr:street": "East 4th Street",
+    "addr:housenumber": "318",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/2021108454",
+   "lat": 34.050177,
+   "lon": -118.245538,
+   "kind": "amenity/cinema",
+   "name": "Downtown Independent",
+   "tags": {
+    "name": "Downtown Independent",
+    "amenity": "cinema"
+   }
+  },
+  {
+   "id": "way/428017955",
+   "lat": 34.04572,
+   "lon": -118.252421,
+   "kind": "amenity/theatre",
+   "name": "Downtown Palace Theatre",
+   "tags": {
+    "name": "Downtown Palace Theatre",
+    "amenity": "theatre",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "630",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "website": "https://www.palacedowntown.com/"
+   }
+  },
+  {
+   "id": "way/427817493",
+   "lat": 34.044617,
+   "lon": -118.243234,
+   "kind": "amenity/social_facility",
+   "name": "Downtown Women's Center",
+   "tags": {
+    "name": "Downtown Women's Center",
+    "amenity": "social_facility",
+    "addr:street": "South Los Angeles Street",
+    "addr:housenumber": "325",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 06:00-16:00; Sa-Su 07:00-15:00",
+    "website": "https://downtownwomenscenter.org/"
+   }
+  },
+  {
+   "id": "node/3237441970",
+   "lat": 34.051049,
+   "lon": -118.254554,
+   "kind": "office/therapist",
+   "name": "Dr. Sandy Peace, PsyD",
+   "tags": {
+    "name": "Dr. Sandy Peace, PsyD",
+    "office": "therapist",
+    "addr:street": "West 5th Street",
+    "addr:housenumber": "633",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles",
+    "opening_hours": "\"by appointment\"",
+    "phone": "+1-310-867-5317",
+    "website": "https://www.drsandypeace.com/"
+   }
+  },
+  {
+   "id": "node/2163606602",
+   "lat": 34.046924,
+   "lon": -118.252064,
+   "kind": "shop/optician",
+   "name": "Drs. Balfour & Shapiro",
+   "tags": {
+    "name": "Drs. Balfour & Shapiro",
+    "shop": "optician",
+    "phone": "+1 213-627-5911",
+    "website": "https://www.balfourshapiro.com/"
+   }
+  },
+  {
+   "id": "node/2163540658",
+   "lat": 34.048932,
+   "lon": -118.25017,
+   "kind": "shop/bicycle",
+   "name": "DTLA Bikes",
+   "tags": {
+    "name": "DTLA Bikes",
+    "shop": "bicycle",
+    "website": "https://dtlabikes.com/"
+   }
+  },
+  {
+   "id": "node/10746685281",
+   "lat": 34.050827,
+   "lon": -118.249219,
+   "kind": "shop/cheese",
+   "name": "DTLA Cheese",
+   "tags": {
+    "name": "DTLA Cheese",
+    "shop": "cheese",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/6479011115",
+   "lat": 34.049777,
+   "lon": -118.249488,
+   "kind": "shop/cheese",
+   "name": "DTLA Cheese Superette",
+   "tags": {
+    "name": "DTLA Cheese Superette",
+    "shop": "cheese",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "363",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "website": "https://www.dtlacheese.com/"
+   }
+  },
+  {
+   "id": "node/8473986184",
+   "lat": 34.046959,
+   "lon": -118.238508,
+   "kind": "shop/hairdresser",
+   "name": "Du Japon Hair Club",
+   "tags": {
+    "name": "Du Japon Hair Club",
+    "shop": "hairdresser",
+    "addr:street": "East 2nd Street",
+    "addr:housenumber": "454",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo,Th-Su 09:00-18:00; Tu-We off",
+    "phone": "+1-213-680-0999",
+    "website": "https://dujaponhairclub.weebly.com/"
+   }
+  },
+  {
+   "id": "node/5335740036",
+   "lat": 34.052075,
+   "lon": -118.25147,
+   "kind": "amenity/fast_food",
+   "name": "Earl of Sandwich",
+   "tags": {
+    "name": "Earl of Sandwich",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11664018946",
+   "lat": 34.061728,
+   "lon": -118.239707,
+   "kind": "amenity/restaurant",
+   "name": "East Garden Restaurant",
+   "tags": {
+    "name": "East Garden Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "North Hill Street",
+    "addr:housenumber": "750",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "08:30-21:00",
+    "phone": "+1 213-262-0723",
+    "website": "http://www.east-garden-restaurant.com/"
+   }
+  },
+  {
+   "id": "node/14272234039",
+   "lat": 34.061313,
+   "lon": -118.239439,
+   "kind": "shop/yes",
+   "name": "East West",
+   "tags": {
+    "name": "East West",
+    "shop": "yes",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "727",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 12:00-17:00; Fr-Sa 11:00-19:00; Su 12:00-18:00",
+    "website": "https://www.eastweststuff.com"
+   }
+  },
+  {
+   "id": "node/9115038106",
+   "lat": 34.050759,
+   "lon": -118.240152,
+   "kind": "amenity/theatre",
+   "name": "East West Players",
+   "tags": {
+    "name": "East West Players",
+    "amenity": "theatre",
+    "addr:street": "Judge John Aiso Street",
+    "addr:housenumber": "120",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://eastwestplayers.org/"
+   }
+  },
+  {
+   "id": "node/14279636601",
+   "lat": 34.061152,
+   "lon": -118.238443,
+   "kind": "shop/second_hand",
+   "name": "East West Shop",
+   "tags": {
+    "name": "East West Shop",
+    "shop": "second_hand",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "727 #115"
+   }
+  },
+  {
+   "id": "node/14272234035",
+   "lat": 34.061465,
+   "lon": -118.23984,
+   "kind": "amenity/community_centre",
+   "name": "East Wind Foundation",
+   "tags": {
+    "name": "East Wind Foundation",
+    "amenity": "community_centre",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "727",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/12912957620",
+   "lat": 34.059904,
+   "lon": -118.238517,
+   "kind": "amenity/bank",
+   "name": "Eastern International Bank",
+   "tags": {
+    "name": "Eastern International Bank",
+    "amenity": "bank",
+    "addr:street": "New High Street",
+    "addr:housenumber": "688",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su off",
+    "phone": "+1-213-687-7228"
+   }
+  },
+  {
+   "id": "node/6478721828",
+   "lat": 34.046117,
+   "lon": -118.234223,
+   "kind": "amenity/restaurant",
+   "name": "Eat Drink Americano",
+   "tags": {
+    "name": "Eat Drink Americano",
+    "amenity": "restaurant",
+    "addr:street": "East 3rd Street",
+    "addr:housenumber": "923",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "way/425993513",
+   "lat": 34.052863,
+   "lon": -118.238893,
+   "kind": "office/government",
+   "name": "Edward R. Roybal Federal Building",
+   "tags": {
+    "name": "Edward R. Roybal Federal Building",
+    "office": "government",
+    "addr:street": "E. Temple St.",
+    "addr:housenumber": "255",
+    "addr:postcode": "90012"
+   }
+  },
+  {
+   "id": "node/5860077085",
+   "lat": 34.050657,
+   "lon": -118.248575,
+   "kind": "amenity/fast_food",
+   "name": "Eggslut",
+   "tags": {
+    "name": "Eggslut",
+    "amenity": "fast_food",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Su 08:00-14:00"
+   }
+  },
+  {
+   "id": "node/6486195540",
+   "lat": 34.045456,
+   "lon": -118.237501,
+   "kind": "amenity/bar",
+   "name": "EightyTwo",
+   "tags": {
+    "name": "EightyTwo",
+    "amenity": "bar",
+    "addr:street": "East 4th Place",
+    "addr:housenumber": "707",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/2645705818",
+   "lat": 34.056491,
+   "lon": -118.246587,
+   "kind": "tourism/artwork",
+   "name": "El Paseo de los Pobladores de Los Angeles",
+   "tags": {
+    "name": "El Paseo de los Pobladores de Los Angeles",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/4946281522",
+   "lat": 34.057491,
+   "lon": -118.23777,
+   "kind": "amenity/restaurant",
+   "name": "El Paseo Inn",
+   "tags": {
+    "name": "El Paseo Inn",
+    "amenity": "restaurant",
+    "addr:street": "Olvera Street",
+    "addr:housenumber": "11"
+   }
+  },
+  {
+   "id": "node/607992176",
+   "lat": 34.050978,
+   "lon": -118.247703,
+   "kind": "amenity/fast_food",
+   "name": "El Pollo Loco",
+   "tags": {
+    "name": "El Pollo Loco",
+    "amenity": "fast_food",
+    "opening_hours": "10:00-23:00",
+    "phone": "+1-213-626-7975",
+    "website": "https://www.elpolloloco.com/"
+   }
+  },
+  {
+   "id": "node/4213558285",
+   "lat": 34.056851,
+   "lon": -118.238556,
+   "kind": "tourism/attraction",
+   "name": "El Pueblo de Los Angeles Historical Monument",
+   "tags": {
+    "name": "El Pueblo de Los Angeles Historical Monument",
+    "tourism": "attraction",
+    "addr:street": "Olvera Street",
+    "addr:city": "Los Angeles",
+    "website": "https://elpueblo.lacity.org"
+   }
+  },
+  {
+   "id": "node/8406622415",
+   "lat": 34.056758,
+   "lon": -118.238187,
+   "kind": "office/ngo",
+   "name": "El Pueblo de Los Angeles Historical Monument Office",
+   "tags": {
+    "name": "El Pueblo de Los Angeles Historical Monument Office",
+    "office": "ngo"
+   }
+  },
+  {
+   "id": "way/892026759",
+   "lat": 34.05625,
+   "lon": -118.240185,
+   "kind": "amenity/parking",
+   "name": "El Pueblo Lot 1",
+   "tags": {
+    "name": "El Pueblo Lot 1",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/216706251",
+   "lat": 34.057718,
+   "lon": -118.239003,
+   "kind": "amenity/parking",
+   "name": "El Pueblo Lot 2",
+   "tags": {
+    "name": "El Pueblo Lot 2",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/905248729",
+   "lat": 34.057808,
+   "lon": -118.237421,
+   "kind": "amenity/parking",
+   "name": "El Pueblo Lot 3",
+   "tags": {
+    "name": "El Pueblo Lot 3",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/206085122",
+   "lat": 34.055581,
+   "lon": -118.238561,
+   "kind": "amenity/parking",
+   "name": "El Pueblo Lot 4",
+   "tags": {
+    "name": "El Pueblo Lot 4",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "way/33527552",
+   "lat": 34.055004,
+   "lon": -118.238214,
+   "kind": "amenity/social_facility",
+   "name": "El Pueblo Lot 5",
+   "tags": {
+    "name": "El Pueblo Lot 5",
+    "amenity": "social_facility"
+   }
+  },
+  {
+   "id": "node/4946281621",
+   "lat": 34.057772,
+   "lon": -118.237576,
+   "kind": "amenity/fast_food",
+   "name": "El Rancho Grande",
+   "tags": {
+    "name": "El Rancho Grande",
+    "amenity": "fast_food",
+    "addr:street": "Olvera Street",
+    "addr:housenumber": "17",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/4209682193",
+   "lat": 34.042865,
+   "lon": -118.249609,
+   "kind": "shop/electronics",
+   "name": "Electronics Store Repair",
+   "tags": {
+    "name": "Electronics Store Repair",
+    "shop": "electronics",
+    "addr:street": "East 7th Street",
+    "addr:housenumber": "215 #E",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/4209682198",
+   "lat": 34.043131,
+   "lon": -118.249989,
+   "kind": "shop/fabric",
+   "name": "Elite Textile Inc.",
+   "tags": {
+    "name": "Elite Textile Inc.",
+    "shop": "fabric",
+    "addr:street": "East 7th Street",
+    "addr:housenumber": "213",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/11887439611",
+   "lat": 34.055394,
+   "lon": -118.242955,
+   "kind": "tourism/artwork",
+   "name": "Embodied",
+   "tags": {
+    "name": "Embodied",
+    "tourism": "artwork",
+    "website": "https://www.lacountyarts.org/experiences/civic-art"
+   }
+  },
+  {
+   "id": "node/7176076986",
+   "lat": 34.061439,
+   "lon": -118.239771,
+   "kind": "amenity/cafe",
+   "name": "endorffeine",
+   "tags": {
+    "name": "endorffeine",
+    "amenity": "cafe",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "727",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 09:00-18:00; Fr-Su off",
+    "website": "https://endorffeine.coffee/"
+   }
+  },
+  {
+   "id": "node/13003903721",
+   "lat": 34.061439,
+   "lon": -118.243994,
+   "kind": "leisure/fitness_centre",
+   "name": "EOS Fitness",
+   "tags": {
+    "name": "EOS Fitness",
+    "leisure": "fitness_centre",
+    "addr:street": "West Cesar East Chavez Avenue",
+    "addr:housenumber": "701",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 05:00-23:00; Fr 05:00-22:00; Sa-Su 07:00-22:00",
+    "phone": "+1-213-528-3132",
+    "website": "https://www.eosfitness.com/gym/los-angeles-downtown-la-cesar-chavez"
+   }
+  },
+  {
+   "id": "node/6488860939",
+   "lat": 34.05124,
+   "lon": -118.255221,
+   "kind": "leisure/fitness_centre",
+   "name": "Equinox",
+   "tags": {
+    "name": "Equinox",
+    "leisure": "fitness_centre",
+    "addr:street": "South Flower Street",
+    "addr:housenumber": "444",
+    "addr:postcode": "90071",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/13939621001",
+   "lat": 34.056083,
+   "lon": -118.235865,
+   "kind": "craft/brewery",
+   "name": "everywhere",
+   "tags": {
+    "name": "everywhere",
+    "craft": "brewery",
+    "addr:street": "North Alameda Street",
+    "addr:housenumber": "800",
+    "addr:postcode": "90012",
+    "opening_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-00:00"
+   }
+  },
+  {
+   "id": "node/8406022130",
+   "lat": 34.051848,
+   "lon": -118.246975,
+   "kind": "tourism/artwork",
+   "name": "Evolution of Los Angeles",
+   "tags": {
+    "name": "Evolution of Los Angeles",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8406022131",
+   "lat": 34.051354,
+   "lon": -118.246183,
+   "kind": "tourism/artwork",
+   "name": "Evolution of Printing",
+   "tags": {
+    "name": "Evolution of Printing",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5919896368",
+   "lat": 34.045355,
+   "lon": -118.251265,
+   "kind": "amenity/nightclub",
+   "name": "Exchange LA",
+   "tags": {
+    "name": "Exchange LA",
+    "amenity": "nightclub",
+    "addr:street": "South Spring Street",
+    "addr:housenumber": "618",
+    "addr:postcode": "90014",
+    "addr:city": "Los Angeles",
+    "phone": "+1-213-627-8070",
+    "website": "https://exchangela.com/"
+   }
+  },
+  {
+   "id": "node/5695239157",
+   "lat": 34.05851,
+   "lon": -118.239015,
+   "kind": "shop/convenience",
+   "name": "Family's Market",
+   "tags": {
+    "name": "Family's Market",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/470881984",
+   "lat": 34.052063,
+   "lon": -118.250964,
+   "kind": "shop/convenience",
+   "name": "Famima",
+   "tags": {
+    "name": "Famima",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/1435012202",
+   "lat": 34.049623,
+   "lon": -118.239585,
+   "kind": "amenity/restaurant",
+   "name": "Far Bar",
+   "tags": {
+    "name": "Far Bar",
+    "amenity": "restaurant",
+    "addr:street": "East 1st Street",
+    "addr:housenumber": "347",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Th 15:00-24:00; Fr-Sa 12:00-01:30; Su 12:00-24:00",
+    "phone": "+1 213-617-9990",
+    "website": "https://www.farbarla.com/"
+   }
+  },
+  {
+   "id": "node/10746685282",
+   "lat": 34.050782,
+   "lon": -118.248677,
+   "kind": "shop/bakery",
+   "name": "Fat and Flour",
+   "tags": {
+    "name": "Fat and Flour",
+    "shop": "bakery",
+    "addr:street": "South Broadway",
+    "addr:housenumber": "317",
+    "addr:postcode": "90013",
+    "addr:city": "Los Angeles"
+   }
+  },
+  {
+   "id": "node/10138374556",
+   "lat": 34.049064,
+   "lon": -118.24104,
+   "kind": "office/government",
+   "name": "Federal Public Defender",
+   "tags": {
+    "name": "Federal Public Defender",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/10982033314",
+   "lat": 34.04803,
+   "lon": -118.239534,
+   "kind": "shop/copyshop",
+   "name": "FedEx Office",
+   "tags": {
+    "name": "FedEx Office",
+    "shop": "copyshop",
+    "addr:street": "South Central Avenue",
+    "addr:housenumber": "181",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-18:00; Su 12:00-18:00",
+    "phone": "+1-213-617-0710",
+    "website": "https://local.fedex.com/en-us/ca/los-angeles/office-1758"
+   }
+  },
+  {
+   "id": "node/11472354716",
+   "lat": 34.052206,
+   "lon": -118.251694,
+   "kind": "shop/copyshop",
+   "name": "FedEx Office",
+   "tags": {
+    "name": "FedEx Office",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/14276225379",
+   "lat": 34.048877,
+   "lon": -118.254961,
+   "kind": "amenity/post_office",
+   "name": "FedEx Office",
+   "tags": {
+    "name": "FedEx Office",
+    "amenity": "post_office",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/10138330784",
+   "lat": 34.056664,
+   "lon": -118.238981,
+   "kind": "tourism/artwork",
+   "name": "Felipe de Neve",
+   "tags": {
+    "name": "Felipe de Neve",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/543990097",
+   "lat": 34.044837,
+   "lon": -118.249091,
+   "kind": "tourism/gallery",
+   "name": "Fifty/ 24LA Gallery",
+   "tags": {
+    "name": "Fifty/ 24LA Gallery",
+    "tourism": "gallery"
+   }
+  },
+  {
+   "id": "node/5335740048",
+   "lat": 34.052617,
+   "lon": -118.251085,
+   "kind": "amenity/fast_food",
+   "name": "Firenza Pizza",
+   "tags": {
+    "name": "Firenza Pizza",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13406783917",
+   "lat": 34.061108,
+   "lon": -118.239378,
+   "kind": "amenity/bank",
+   "name": "First Bank",
+   "tags": {
+    "name": "First Bank",
+    "amenity": "bank",
+    "addr:street": "North Broadway",
+    "addr:housenumber": "725",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "opening_hours": "Mo-Fr 09:00-17:00; Sa-Su off",
+    "phone": "+1 213-625-1888",
+    "website": "https://www.first.bank/About/Locations/LA-Chinatown"
+   }
+  },
+  {
+   "id": "node/14272171950",
+   "lat": 34.057812,
+   "lon": -118.240818,
+   "kind": "amenity/bank",
+   "name": "First City Credit Union",
+   "tags": {
+    "name": "First City Credit Union",
+    "amenity": "bank",
+    "addr:street": "North Spring Street",
+    "addr:housenumber": "555",
+    "addr:postcode": "90012",
+    "addr:city": "Los Angeles",
+    "website": "https://www.firstcitycu.org"
+   }
+  },
+  {
+   "id": "node/1738802899",
+   "lat": 34.049798,
+   "lon": -118.247974,
+   "kind": "amenity/restaurant",
+   "name": "First Cup Caffe",
+   "tags": {
+    "name": "First Cup Caffe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/959006682",
+   "lat": 34.055178,
+   "lon": -118.244765,
+   "kind": "leisure/garden",
+   "name": "Flag Garden",
+   "tags": {
+    "name": "Flag Garden",
+    "leisure": "garden"
+   }
+  },
+  {
+   "id": "way/959006683",
+   "lat": 34.054929,
+   "lon": -118.245001,
+   "kind": "leisure/garden",
+   "name": "Flag Garden",
+   "tags": {
+    "name": "Flag Garden",
+    "leisure": "garden"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2836 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "geneva",
+ "point": {
+  "lat": 46.2,
+  "lon": 6.15
+ },
+ "radiusMeters": 1200,
+ "limit": 200,
+ "at": "2026-12-03T23:06:30.646Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-07-24T11:04:51Z",
+ "count": 200,
+ "places": [
+  {
+   "id": "node/556059633",
+   "lat": 46.200959,
+   "lon": 6.154679,
+   "kind": "shop/travel_agency",
+   "name": "Aerocars voyage",
+   "tags": {
+    "name": "Aerocars voyage",
+    "shop": "travel_agency",
+    "addr:street": "Boulevard Helvétique",
+    "addr:housenumber": "24",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "phone": "+41227868100",
+    "website": "http://www.aerocars.ch"
+   }
+  },
+  {
+   "id": "node/994392629",
+   "lat": 46.208004,
+   "lon": 6.142255,
+   "kind": "amenity/restaurant",
+   "name": "Age d'Or",
+   "tags": {
+    "name": "Age d'Or",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 10:30-22:30"
+   }
+  },
+  {
+   "id": "node/1170039587",
+   "lat": 46.209258,
+   "lon": 6.144457,
+   "kind": "amenity/restaurant",
+   "name": "Al Amir",
+   "tags": {
+    "name": "Al Amir",
+    "amenity": "restaurant",
+    "addr:city": "Genève",
+    "opening_hours": "Su-We 11:00-01:00, Th-Sa 11:00-02:00"
+   }
+  },
+  {
+   "id": "node/1723638568",
+   "lat": 46.201829,
+   "lon": 6.145591,
+   "kind": "amenity/restaurant",
+   "name": "alba",
+   "tags": {
+    "name": "alba",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1017727935",
+   "lat": 46.208079,
+   "lon": 6.143467,
+   "kind": "amenity/pharmacy",
+   "name": "Amavita",
+   "tags": {
+    "name": "Amavita",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/1286683109",
+   "lat": 46.197101,
+   "lon": 6.142176,
+   "kind": "tourism/hotel",
+   "name": "Appart‧hōtel Nonanteneuf",
+   "tags": {
+    "name": "Appart‧hōtel Nonanteneuf",
+    "tourism": "hotel",
+    "addr:street": "Avenue Henri-Dunant",
+    "addr:housenumber": "6",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "website": "https://nonanteneuf-hotel.ch/en/aparthotels/geneve-plainpalais-en/"
+   }
+  },
+  {
+   "id": "node/1464505188",
+   "lat": 46.202269,
+   "lon": 6.150276,
+   "kind": "shop/electronics",
+   "name": "Apple Store rue de Rive",
+   "tags": {
+    "name": "Apple Store rue de Rive",
+    "shop": "electronics",
+    "addr:street": "Rue de Rive (les Rues Basses)",
+    "addr:housenumber": "4",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 09:00-18:00",
+    "phone": "+41 22 318 03 00",
+    "website": "https://www.apple.com/chfr/retail/ruederive/"
+   }
+  },
+  {
+   "id": "node/1291747268",
+   "lat": 46.203096,
+   "lon": 6.149838,
+   "kind": "amenity/bank",
+   "name": "Arab Bank Switzerland",
+   "tags": {
+    "name": "Arab Bank Switzerland",
+    "amenity": "bank",
+    "addr:street": "Place de Longemalle",
+    "addr:housenumber": "10",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1286683112",
+   "lat": 46.196077,
+   "lon": 6.142061,
+   "kind": "amenity/fast_food",
+   "name": "Au bon kebab",
+   "tags": {
+    "name": "Au bon kebab",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/1520133503",
+   "lat": 46.202832,
+   "lon": 6.156402,
+   "kind": "amenity/restaurant",
+   "name": "Au coin du bar",
+   "tags": {
+    "name": "Au coin du bar",
+    "amenity": "restaurant",
+    "addr:street": "Rue François-Versonnex",
+    "addr:housenumber": "17",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "website": "https://www.aucoindubar.ch/"
+   }
+  },
+  {
+   "id": "node/1286683101",
+   "lat": 46.196211,
+   "lon": 6.142104,
+   "kind": "amenity/restaurant",
+   "name": "Au p'tit Vaudois",
+   "tags": {
+    "name": "Au p'tit Vaudois",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1464505190",
+   "lat": 46.200973,
+   "lon": 6.139902,
+   "kind": "amenity/cinema",
+   "name": "Auditorium Fondation Arditi",
+   "tags": {
+    "name": "Auditorium Fondation Arditi",
+    "amenity": "cinema",
+    "addr:street": "Avenue du Mail",
+    "addr:housenumber": "1",
+    "addr:city": "Genève",
+    "opening_hours": "off",
+    "website": "https://auditorium-arditi.ch/"
+   }
+  },
+  {
+   "id": "node/1447469399",
+   "lat": 46.194835,
+   "lon": 6.152734,
+   "kind": "amenity/fuel",
+   "name": "Avia",
+   "tags": {
+    "name": "Avia",
+    "amenity": "fuel",
+    "addr:street": "Rue Monnier",
+    "addr:housenumber": "6",
+    "addr:postcode": "1206",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1486033351",
+   "lat": 46.19882,
+   "lon": 6.155573,
+   "kind": "tourism/artwork",
+   "name": "Babel dans la nuit",
+   "tags": {
+    "name": "Babel dans la nuit",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/693052141",
+   "lat": 46.210355,
+   "lon": 6.154185,
+   "kind": "leisure/water_park",
+   "name": "Bains des Pâquis",
+   "tags": {
+    "name": "Bains des Pâquis",
+    "leisure": "water_park"
+   }
+  },
+  {
+   "id": "node/1361159820",
+   "lat": 46.202316,
+   "lon": 6.142441,
+   "kind": "amenity/bank",
+   "name": "Banque Bordier & Cie.",
+   "tags": {
+    "name": "Banque Bordier & Cie.",
+    "amenity": "bank",
+    "addr:street": "Rue Henriette-et-Jeanne-Rath",
+    "addr:housenumber": "16",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1288864835",
+   "lat": 46.207214,
+   "lon": 6.13943,
+   "kind": "amenity/pharmacy",
+   "name": "Bédat",
+   "tags": {
+    "name": "Bédat",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Boulevard James-Fazy",
+    "addr:housenumber": "7",
+    "addr:postcode": "1201",
+    "opening_hours": "Mo-Fr 08:30-19:00; Sa 10:00-18:00",
+    "phone": "+41 22 732 28 32"
+   }
+  },
+  {
+   "id": "node/973010100",
+   "lat": 46.201389,
+   "lon": 6.150777,
+   "kind": "tourism/hotel",
+   "name": "Bel'Espérance",
+   "tags": {
+    "name": "Bel'Espérance",
+    "tourism": "hotel",
+    "addr:street": "Rue Mina-Audemars (Rue de la Vallée)",
+    "addr:housenumber": "1",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "phone": "+41 22 818 37 37",
+    "website": "https://armeedusalut.ch/offre/bel-esperance/"
+   }
+  },
+  {
+   "id": "node/956481725",
+   "lat": 46.193737,
+   "lon": 6.143143,
+   "kind": "shop/bicycle",
+   "name": "Bike Passion",
+   "tags": {
+    "name": "Bike Passion",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/1027144016",
+   "lat": 46.203486,
+   "lon": 6.137837,
+   "kind": "shop/bicycle",
+   "name": "Bike Sold",
+   "tags": {
+    "name": "Bike Sold",
+    "shop": "bicycle",
+    "opening_hours": "Mo-Fr 10:30-14:00,15:00-19:00",
+    "website": "https://www.bikesold.ch/"
+   }
+  },
+  {
+   "id": "node/616430238",
+   "lat": 46.192623,
+   "lon": 6.146272,
+   "kind": "shop/bicycle",
+   "name": "Bike Store",
+   "tags": {
+    "name": "Bike Store",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/1454894922",
+   "lat": 46.206336,
+   "lon": 6.143547,
+   "kind": "amenity/bar",
+   "name": "Black Sheep",
+   "tags": {
+    "name": "Black Sheep",
+    "amenity": "bar",
+    "addr:street": "Rue des Etuves",
+    "addr:housenumber": "11",
+    "addr:postcode": "1201",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1105370274",
+   "lat": 46.204299,
+   "lon": 6.146467,
+   "kind": "shop/watches",
+   "name": "Blancpain SA",
+   "tags": {
+    "name": "Blancpain SA",
+    "shop": "watches",
+    "addr:street": "Rue du Rhône",
+    "addr:housenumber": "40",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "website": "www.blancpain.com"
+   }
+  },
+  {
+   "id": "node/1168522655",
+   "lat": 46.20923,
+   "lon": 6.144741,
+   "kind": "amenity/restaurant",
+   "name": "Bombay",
+   "tags": {
+    "name": "Bombay",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/1286683108",
+   "lat": 46.19754,
+   "lon": 6.142189,
+   "kind": "shop/bakery",
+   "name": "Boulangerie L'Epi Doré Sarl - Mme Lucia Peixoto",
+   "tags": {
+    "name": "Boulangerie L'Epi Doré Sarl - Mme Lucia Peixoto",
+    "shop": "bakery",
+    "addr:postcode": "1205"
+   }
+  },
+  {
+   "id": "node/1379874950",
+   "lat": 46.204704,
+   "lon": 6.140864,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie des Halles de l'île",
+   "tags": {
+    "name": "Brasserie des Halles de l'île",
+    "amenity": "restaurant",
+    "addr:street": "Place de l'Ile",
+    "addr:housenumber": "1",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "PH,Mo-Su 11:30-24:00"
+   }
+  },
+  {
+   "id": "node/1078650659",
+   "lat": 46.203246,
+   "lon": 6.144935,
+   "kind": "amenity/restaurant",
+   "name": "Brasserie Lipp",
+   "tags": {
+    "name": "Brasserie Lipp",
+    "amenity": "restaurant",
+    "addr:street": "Rue de la Confédération (les Rues Basses)",
+    "addr:housenumber": "8",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa 07:00-02:00; Su 09:00-02:00",
+    "phone": "+41 22 318 80 30"
+   }
+  },
+  {
+   "id": "node/1520142588",
+   "lat": 46.202776,
+   "lon": 6.156633,
+   "kind": "amenity/restaurant",
+   "name": "Café bon vin",
+   "tags": {
+    "name": "Café bon vin",
+    "amenity": "restaurant",
+    "addr:street": "Rue François-Versonnex",
+    "addr:housenumber": "19",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "website": "http://www.restorang.ch/Caf%C3%A9-Bon-Vin-geneve-rtid494.htm"
+   }
+  },
+  {
+   "id": "node/1168522645",
+   "lat": 46.209207,
+   "lon": 6.143795,
+   "kind": "amenity/restaurant",
+   "name": "Café de Paris",
+   "tags": {
+    "name": "Café de Paris",
+    "amenity": "restaurant",
+    "addr:street": "Rue du Mont-Blanc",
+    "addr:housenumber": "26",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "Su-Th 08:30-00:30, Fr,Sa 08:30-01:00",
+    "phone": "+41 22 732 84 50",
+    "website": "http://www.cafe-de-paris.ch"
+   }
+  },
+  {
+   "id": "node/656492497",
+   "lat": 46.20095,
+   "lon": 6.141598,
+   "kind": "amenity/cafe",
+   "name": "Café du Grütli",
+   "tags": {
+    "name": "Café du Grütli",
+    "amenity": "cafe",
+    "addr:street": "Rue du Général-Dufour",
+    "addr:housenumber": "16",
+    "opening_hours": "Mo-Th 08:00-24:00, Fr 16:00-23:00, Sa 16:00-01:00, Su 16:00-23:00",
+    "phone": "+41 22 321 51 58",
+    "website": "https://www.cafedugrutli.ch/"
+   }
+  },
+  {
+   "id": "node/1286683100",
+   "lat": 46.195714,
+   "lon": 6.142076,
+   "kind": "amenity/cafe",
+   "name": "Café du Marché",
+   "tags": {
+    "name": "Café du Marché",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1170039595",
+   "lat": 46.21004,
+   "lon": 6.145246,
+   "kind": "amenity/cafe",
+   "name": "Cafe Vaudois",
+   "tags": {
+    "name": "Cafe Vaudois",
+    "amenity": "cafe",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/36174874",
+   "lat": 46.200308,
+   "lon": 6.137103,
+   "kind": "amenity/fire_station",
+   "name": "Caserne du Vieux-Billard",
+   "tags": {
+    "name": "Caserne du Vieux-Billard",
+    "amenity": "fire_station",
+    "addr:street": "Rue du Vieux-Billard",
+    "addr:housenumber": "11",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "phone": "+41 22 818 23 00",
+    "website": "https://www.sisge.ch/"
+   }
+  },
+  {
+   "id": "node/1459974651",
+   "lat": 46.194612,
+   "lon": 6.143269,
+   "kind": "amenity/theatre",
+   "name": "Casino Théâtre",
+   "tags": {
+    "name": "Casino Théâtre",
+    "amenity": "theatre",
+    "addr:street": "Rue de Carouge",
+    "addr:housenumber": "42",
+    "addr:postcode": "1205",
+    "phone": "+41 22 418 44 00",
+    "website": "https://scenes-culturelles.geneve.ch/casinotheatre/"
+   }
+  },
+  {
+   "id": "node/1497728686",
+   "lat": 46.207367,
+   "lon": 6.144915,
+   "kind": "amenity/bank",
+   "name": "Cembra Banque",
+   "tags": {
+    "name": "Cembra Banque",
+    "amenity": "bank",
+    "addr:street": "Rue du Cendrier",
+    "addr:housenumber": "17",
+    "addr:postcode": "1201",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/624685639",
+   "lat": 46.200533,
+   "lon": 6.159813,
+   "kind": "shop/mall",
+   "name": "Centre Commercial des Eaux-Vives",
+   "tags": {
+    "name": "Centre Commercial des Eaux-Vives",
+    "shop": "mall",
+    "addr:street": "Rue de Jargonnant",
+    "addr:housenumber": "7",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa 07:30-22:00",
+    "website": "https://eauxvives.shop/"
+   }
+  },
+  {
+   "id": "node/964682250",
+   "lat": 46.206989,
+   "lon": 6.14045,
+   "kind": "amenity/college",
+   "name": "Centre de formation professionnelle Arts Appliqués",
+   "tags": {
+    "name": "Centre de formation professionnelle Arts Appliqués",
+    "amenity": "college",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1444933401",
+   "lat": 46.197945,
+   "lon": 6.146549,
+   "kind": "amenity/courthouse",
+   "name": "Chambre administrative de la Cour de justice",
+   "tags": {
+    "name": "Chambre administrative de la Cour de justice",
+    "amenity": "courthouse",
+    "addr:street": "Rue de Saint-Léger",
+    "addr:housenumber": "10",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 08:00-12:00,13:30-16:00",
+    "phone": "+41 22 388 23 30",
+    "website": "http://ge.ch/justice/chambre-administrative-cour-de-droit-public-de-la-cour-de-justice"
+   }
+  },
+  {
+   "id": "node/767144613",
+   "lat": 46.207876,
+   "lon": 6.141677,
+   "kind": "amenity/cafe",
+   "name": "Chatime",
+   "tags": {
+    "name": "Chatime",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/413515780",
+   "lat": 46.20637,
+   "lon": 6.161836,
+   "kind": "amenity/restaurant",
+   "name": "Chez Lopez",
+   "tags": {
+    "name": "Chez Lopez",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1528796172",
+   "lat": 46.203087,
+   "lon": 6.157038,
+   "kind": "amenity/restaurant",
+   "name": "Chez Marino",
+   "tags": {
+    "name": "Chez Marino",
+    "amenity": "restaurant",
+    "addr:street": "Rue Muzy",
+    "addr:housenumber": "22",
+    "addr:postcode": "1207",
+    "opening_hours": "Mo-Su 11:30-14:30, 18:30-23:00",
+    "phone": "+41 22 736 45 16",
+    "website": "https://www.chez-marino.ch/"
+   }
+  },
+  {
+   "id": "node/1286683107",
+   "lat": 46.196663,
+   "lon": 6.142145,
+   "kind": "amenity/fast_food",
+   "name": "Chic Chicken",
+   "tags": {
+    "name": "Chic Chicken",
+    "amenity": "fast_food",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Su,PH 11:00-24:00"
+   }
+  },
+  {
+   "id": "node/1464820955",
+   "lat": 46.202275,
+   "lon": 6.14376,
+   "kind": "amenity/cinema",
+   "name": "Ciné 17",
+   "tags": {
+    "name": "Ciné 17",
+    "amenity": "cinema",
+    "addr:street": "Rue de la Corraterie",
+    "addr:housenumber": "17",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "phone": "+41 22 312 17 17",
+    "website": "http://www.cine17.ch/"
+   }
+  },
+  {
+   "id": "node/1464820981",
+   "lat": 46.201158,
+   "lon": 6.141554,
+   "kind": "amenity/cinema",
+   "name": "Cinémas du Grütli",
+   "tags": {
+    "name": "Cinémas du Grütli",
+    "amenity": "cinema",
+    "addr:street": "Rue du Général-Dufour",
+    "addr:housenumber": "16",
+    "addr:postcode": "1211",
+    "addr:city": "Genève",
+    "opening_hours": "PH,Mo-Su 14:00-21:00+",
+    "phone": "+41 22 320 78 78",
+    "website": "https://www.cinemas-du-grutli.ch/"
+   }
+  },
+  {
+   "id": "node/1520145830",
+   "lat": 46.202814,
+   "lon": 6.156477,
+   "kind": "shop/hairdresser",
+   "name": "Cinquième Avenue",
+   "tags": {
+    "name": "Cinquième Avenue",
+    "shop": "hairdresser",
+    "addr:street": "Rue François-Versonnex",
+    "addr:housenumber": "21",
+    "addr:postcode": "1207",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/937189841",
+   "lat": 46.201053,
+   "lon": 6.165191,
+   "kind": "amenity/theatre",
+   "name": "Comédie De Genève",
+   "tags": {
+    "name": "Comédie De Genève",
+    "amenity": "theatre",
+    "website": "https://www.comedie.ch/"
+   }
+  },
+  {
+   "id": "node/1470039587",
+   "lat": 46.194855,
+   "lon": 6.152043,
+   "kind": "office/diplomatic",
+   "name": "Consulat honoraire de Belgique",
+   "tags": {
+    "name": "Consulat honoraire de Belgique",
+    "office": "diplomatic",
+    "phone": "+41 22 704 10 10",
+    "website": "https://switzerland.diplomatie.belgium.be/fr/ambassade-et-consulats/consulats-honoraires"
+   }
+  },
+  {
+   "id": "node/1539997347",
+   "lat": 46.204249,
+   "lon": 6.14554,
+   "kind": "shop/supermarket",
+   "name": "Coop",
+   "tags": {
+    "name": "Coop",
+    "shop": "supermarket",
+    "addr:street": "Rue du Commerce",
+    "addr:housenumber": "7",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa",
+    "phone": "+41 22 818 02 42",
+    "website": "https://www.coop.ch/fr/entreprise/adresses-et-horaires/detail.html/1919/coop-supermarche-city-geneve-fusterie-food.html"
+   }
+  },
+  {
+   "id": "node/322007998",
+   "lat": 46.193306,
+   "lon": 6.161276,
+   "kind": "shop/supermarket",
+   "name": "Coop",
+   "tags": {
+    "name": "Coop",
+    "shop": "supermarket",
+    "addr:street": "Route de Florissant",
+    "addr:housenumber": "56",
+    "addr:postcode": "1206",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa",
+    "website": "https://www.coop.ch/fr/entreprise/adresses-et-horaires/detail.html/1145/coop-supermarche-geneve-florissant.html"
+   }
+  },
+  {
+   "id": "node/626075546",
+   "lat": 46.196871,
+   "lon": 6.142534,
+   "kind": "shop/supermarket",
+   "name": "Coop",
+   "tags": {
+    "name": "Coop",
+    "shop": "supermarket",
+    "addr:street": "Rue de Carouge",
+    "addr:housenumber": "12",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "website": "https://www.coop.ch/fr/entreprise/adresses-et-horaires/detail.html/6116/coop-city-city-geneve-plainpalais.html"
+   }
+  },
+  {
+   "id": "node/692966432",
+   "lat": 46.204328,
+   "lon": 6.161985,
+   "kind": "shop/supermarket",
+   "name": "Coop",
+   "tags": {
+    "name": "Coop",
+    "shop": "supermarket",
+    "addr:street": "Rue de Montchoisy",
+    "addr:housenumber": "35",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 07:30-19:00; Th 07:30-20:00; Fr 07:30-19:30; Sa 07:30-18:00",
+    "phone": "+41 22 737 06 80",
+    "website": "https://www.coop.ch/fr/entreprise/adresses-et-horaires/detail.html/1295/coop-supermarche-geneve-montchoisy.html"
+   }
+  },
+  {
+   "id": "node/937843131",
+   "lat": 46.194667,
+   "lon": 6.15245,
+   "kind": "shop/supermarket",
+   "name": "Coop",
+   "tags": {
+    "name": "Coop",
+    "shop": "supermarket",
+    "addr:street": "Avenue de Champel",
+    "addr:housenumber": "8c",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 08:00-19:00, Th 08:00-20:00, Fr 08:00-19:30, Sa 08:00-18:00, Su off",
+    "website": "https://www.coop.ch/fr/entreprise/adresses-et-horaires/detail.html/1144/coop-supermarche-geneve-champel.html"
+   }
+  },
+  {
+   "id": "node/499269576",
+   "lat": 46.204745,
+   "lon": 6.157091,
+   "kind": "amenity/restaurant",
+   "name": "Da Paolo",
+   "tags": {
+    "name": "Da Paolo",
+    "amenity": "restaurant",
+    "addr:street": "Rue du Lac",
+    "addr:housenumber": "3",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Su 11:30-23:00",
+    "phone": "+41 22 736 30 49",
+    "website": "https://dapaolo.ch/"
+   }
+  },
+  {
+   "id": "node/499269376",
+   "lat": 46.204276,
+   "lon": 6.15728,
+   "kind": "shop/supermarket",
+   "name": "Denner",
+   "tags": {
+    "name": "Denner",
+    "shop": "supermarket",
+    "addr:street": "Rue du Lac",
+    "addr:housenumber": "10",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa",
+    "website": "https://www.denner.ch/fr/succursales/1207-geneve~s1145085"
+   }
+  },
+  {
+   "id": "node/1741132183",
+   "lat": 46.209805,
+   "lon": 6.144194,
+   "kind": "amenity/swingerclub",
+   "name": "Duplexx",
+   "tags": {
+    "name": "Duplexx",
+    "amenity": "swingerclub",
+    "opening_hours": "Mo-Su 12:00-00:00"
+   }
+  },
+  {
+   "id": "node/281387783",
+   "lat": 46.205332,
+   "lon": 6.155083,
+   "kind": "amenity/ferry_terminal",
+   "name": "Eaux-Vives",
+   "tags": {
+    "name": "Eaux-Vives",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/964932714",
+   "lat": 46.199339,
+   "lon": 6.153329,
+   "kind": "amenity/school",
+   "name": "École Brechbühl",
+   "tags": {
+    "name": "École Brechbühl",
+    "amenity": "school",
+    "addr:street": "Rue Rodolphe-Toepffer",
+    "addr:housenumber": "3",
+    "addr:postcode": "1206",
+    "addr:city": "Genève",
+    "contact:phone": "+41 22 704 14 70",
+    "website": "https://brechbuhl.ch/"
+   }
+  },
+  {
+   "id": "node/944657869",
+   "lat": 46.204555,
+   "lon": 6.160458,
+   "kind": "amenity/school",
+   "name": "Ecole des Eaux-Vives",
+   "tags": {
+    "name": "Ecole des Eaux-Vives",
+    "amenity": "school",
+    "addr:street": "Rue des Eaux-Vives",
+    "addr:housenumber": "86",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "website": "https://edu.ge.ch/primaire/ecole/eaux-vives"
+   }
+  },
+  {
+   "id": "node/950016243",
+   "lat": 46.205717,
+   "lon": 6.137476,
+   "kind": "amenity/school",
+   "name": "Ecole du Seujet",
+   "tags": {
+    "name": "Ecole du Seujet",
+    "amenity": "school",
+    "addr:street": "Quai du Seujet",
+    "addr:housenumber": "8",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "website": "https://edu.ge.ch/primaire/ecole/seujet"
+   }
+  },
+  {
+   "id": "node/1481253448",
+   "lat": 46.195905,
+   "lon": 6.149136,
+   "kind": "amenity/place_of_worship",
+   "name": "Église adventiste du Septième Jour",
+   "tags": {
+    "name": "Église adventiste du Septième Jour",
+    "amenity": "place_of_worship",
+    "website": "https://www.adventistes-geneve.ch/"
+   }
+  },
+  {
+   "id": "node/1170039598",
+   "lat": 46.20934,
+   "lon": 6.144565,
+   "kind": "amenity/restaurant",
+   "name": "El Mektoub",
+   "tags": {
+    "name": "El Mektoub",
+    "amenity": "restaurant",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1284766888",
+   "lat": 46.20272,
+   "lon": 6.150034,
+   "kind": "tourism/gallery",
+   "name": "Eternity Gallery Geneva",
+   "tags": {
+    "name": "Eternity Gallery Geneva",
+    "tourism": "gallery",
+    "addr:street": "Place de Longemalle",
+    "addr:housenumber": "19",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Sa 10:00-19:00",
+    "phone": "+41 22 310 58 43",
+    "website": "www.eternitygallery.com;eternitygallery.com"
+   }
+  },
+  {
+   "id": "node/1434037678",
+   "lat": 46.207361,
+   "lon": 6.139628,
+   "kind": "shop/hairdresser",
+   "name": "Five Stars",
+   "tags": {
+    "name": "Five Stars",
+    "shop": "hairdresser",
+    "opening_hours": "Mo-Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/1528863960",
+   "lat": 46.202903,
+   "lon": 6.161044,
+   "kind": "shop/car",
+   "name": "Garage du temple",
+   "tags": {
+    "name": "Garage du temple",
+    "shop": "car",
+    "addr:street": "Rue Maunoir",
+    "addr:housenumber": "30"
+   }
+  },
+  {
+   "id": "node/286654178",
+   "lat": 46.208608,
+   "lon": 6.145126,
+   "kind": "amenity/post_office",
+   "name": "Genève 1 Mont-Blanc",
+   "tags": {
+    "name": "Genève 1 Mont-Blanc",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/1032773150",
+   "lat": 46.20397,
+   "lon": 6.16208,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Ecole des Vollandes",
+   "tags": {
+    "name": "Genève Ecole des Vollandes",
+    "amenity": "car_sharing",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557844",
+   "lat": 46.202768,
+   "lon": 6.136096,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Hôtel des Finances",
+   "tags": {
+    "name": "Genève Hôtel des Finances",
+    "amenity": "car_sharing",
+    "addr:street": "Rue du Stand",
+    "addr:housenumber": "26",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/931520441",
+   "lat": 46.19435,
+   "lon": 6.14939,
+   "kind": "amenity/car_sharing",
+   "name": "Genève HUG / Rue Lombard",
+   "tags": {
+    "name": "Genève HUG / Rue Lombard",
+    "amenity": "car_sharing",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557843",
+   "lat": 46.19498,
+   "lon": 6.14918,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Parking Lombard",
+   "tags": {
+    "name": "Genève Parking Lombard",
+    "amenity": "car_sharing",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557818",
+   "lat": 46.199546,
+   "lon": 6.150663,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Parking Saint-Antoine",
+   "tags": {
+    "name": "Genève Parking Saint-Antoine",
+    "amenity": "car_sharing",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557822",
+   "lat": 46.195341,
+   "lon": 6.140337,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Parking Uni-Mail",
+   "tags": {
+    "name": "Genève Parking Uni-Mail",
+    "amenity": "car_sharing",
+    "addr:street": "Boulevard Carl-Vogt",
+    "addr:housenumber": "102",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557820",
+   "lat": 46.19816,
+   "lon": 6.14136,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Plainpalais",
+   "tags": {
+    "name": "Genève Plainpalais",
+    "amenity": "car_sharing",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/335557827",
+   "lat": 46.20023,
+   "lon": 6.15887,
+   "kind": "amenity/car_sharing",
+   "name": "Genève Villereuse",
+   "tags": {
+    "name": "Genève Villereuse",
+    "amenity": "car_sharing",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "website": "https://www.mobility.ch/"
+   }
+  },
+  {
+   "id": "node/915082478",
+   "lat": 46.205214,
+   "lon": 6.150264,
+   "kind": "amenity/ferry_terminal",
+   "name": "Genève-Jardin-Anglais",
+   "tags": {
+    "name": "Genève-Jardin-Anglais",
+    "amenity": "ferry_terminal",
+    "website": "https://www.cgn.ch/fr/"
+   }
+  },
+  {
+   "id": "node/915082476",
+   "lat": 46.205063,
+   "lon": 6.151034,
+   "kind": "amenity/ferry_terminal",
+   "name": "Genève-Jardin-Anglais (lac)",
+   "tags": {
+    "name": "Genève-Jardin-Anglais (lac)",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/1035567617",
+   "lat": 46.207252,
+   "lon": 6.148709,
+   "kind": "amenity/ferry_terminal",
+   "name": "Genève-Mt-Blanc",
+   "tags": {
+    "name": "Genève-Mt-Blanc",
+    "amenity": "ferry_terminal",
+    "website": "https://www.cgn.ch/fr/"
+   }
+  },
+  {
+   "id": "node/960890411",
+   "lat": 46.208614,
+   "lon": 6.151201,
+   "kind": "amenity/ferry_terminal",
+   "name": "Genève-Pâquis",
+   "tags": {
+    "name": "Genève-Pâquis",
+    "amenity": "ferry_terminal",
+    "website": "https://www.cgn.ch/fr/"
+   }
+  },
+  {
+   "id": "node/1078782803",
+   "lat": 46.203748,
+   "lon": 6.143345,
+   "kind": "amenity/restaurant",
+   "name": "Gilles Desplanches",
+   "tags": {
+    "name": "Gilles Desplanches",
+    "amenity": "restaurant",
+    "addr:street": "Rue de la Confédération",
+    "addr:housenumber": "2",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/956743605",
+   "lat": 46.20152,
+   "lon": 6.140052,
+   "kind": "amenity/cafe",
+   "name": "Glacier Remor",
+   "tags": {
+    "name": "Glacier Remor",
+    "amenity": "cafe",
+    "addr:street": "Place du Cirque",
+    "addr:housenumber": "3",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Su 07:00-01:00"
+   }
+  },
+  {
+   "id": "node/1539999908",
+   "lat": 46.203737,
+   "lon": 6.147407,
+   "kind": "shop/supermarket",
+   "name": "Globus",
+   "tags": {
+    "name": "Globus",
+    "shop": "supermarket",
+    "addr:street": "Rue du Rhône",
+    "addr:housenumber": "48",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 09:00-19:00; Th 09:00-21:00; Fr 09:00-19:30; Sa 09:00-18:00",
+    "phone": "+41 58 578 50 50",
+    "website": "https://www.globus.ch/fr/stores/geneve"
+   }
+  },
+  {
+   "id": "node/1720511406",
+   "lat": 46.210314,
+   "lon": 6.149552,
+   "kind": "amenity/pub",
+   "name": "Grand Duke Pub",
+   "tags": {
+    "name": "Grand Duke Pub",
+    "amenity": "pub",
+    "addr:street": "Rue de-Monthoux",
+    "addr:housenumber": "8",
+    "addr:postcode": "1201",
+    "opening_hours": "Mo-Th 11:00-02:00, Fr 11:00-04:00, Sa 12:00-04:00, Su 12:00-02:00",
+    "phone": "+41 22 732 74 73"
+   }
+  },
+  {
+   "id": "node/962320975",
+   "lat": 46.206825,
+   "lon": 6.143082,
+   "kind": "amenity/parking",
+   "name": "Grenus",
+   "tags": {
+    "name": "Grenus",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/1459913000",
+   "lat": 46.201188,
+   "lon": 6.141355,
+   "kind": "amenity/theatre",
+   "name": "Grutli",
+   "tags": {
+    "name": "Grutli",
+    "amenity": "theatre",
+    "phone": "+41 22 888 44 88",
+    "website": "https://grutli.ch/"
+   }
+  },
+  {
+   "id": "node/925352312",
+   "lat": 46.202078,
+   "lon": 6.154273,
+   "kind": "shop/supermarket",
+   "name": "Halle de Rive",
+   "tags": {
+    "name": "Halle de Rive",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa",
+    "phone": "+41 22 418 62 30",
+    "website": "https://halle-de-rive.ch"
+   }
+  },
+  {
+   "id": "node/975264548",
+   "lat": 46.198655,
+   "lon": 6.151215,
+   "kind": "amenity/university",
+   "name": "Haute école d'art et de design (HEAD)",
+   "tags": {
+    "name": "Haute école d'art et de design (HEAD)",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/1723651260",
+   "lat": 46.196735,
+   "lon": 6.142931,
+   "kind": "amenity/fast_food",
+   "name": "Holy Cow",
+   "tags": {
+    "name": "Holy Cow",
+    "amenity": "fast_food",
+    "addr:postcode": "1205",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "website": "https://www.holycow.ch/"
+   }
+  },
+  {
+   "id": "node/913057399",
+   "lat": 46.208887,
+   "lon": 6.142933,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Astoria",
+   "tags": {
+    "name": "Hôtel Astoria",
+    "tourism": "hotel",
+    "addr:street": "Place de Cornavin",
+    "addr:housenumber": "6",
+    "addr:postcode": "1201",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1170039650",
+   "lat": 46.209982,
+   "lon": 6.145407,
+   "kind": "tourism/hotel",
+   "name": "Hôtel des Alpes",
+   "tags": {
+    "name": "Hôtel des Alpes",
+    "tourism": "hotel",
+    "addr:street": "Rue des Alpes",
+    "addr:housenumber": "14",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "phone": "+41 22 731 22 00",
+    "website": "https://hotelalpes.ch/"
+   }
+  },
+  {
+   "id": "node/770503881",
+   "lat": 46.202733,
+   "lon": 6.136095,
+   "kind": "amenity/parking",
+   "name": "Hôtel des Finances",
+   "tags": {
+    "name": "Hôtel des Finances",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/1170050774",
+   "lat": 46.20989,
+   "lon": 6.14441,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Le Square",
+   "tags": {
+    "name": "Hôtel Le Square",
+    "tourism": "hotel",
+    "addr:street": "Rue Pradier",
+    "addr:housenumber": "10",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "phone": "+41 22 716 12 00",
+    "website": "https://fassbindhotels.ch/hotel-le-square-a-geneve/"
+   }
+  },
+  {
+   "id": "node/1168515261",
+   "lat": 46.209815,
+   "lon": 6.143788,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Les Arcades",
+   "tags": {
+    "name": "Hôtel Les Arcades",
+    "tourism": "hotel",
+    "addr:street": "Place de Cornavin",
+    "addr:housenumber": "14 – 16",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "phone": "+41 22 715 48 00",
+    "website": "http://www.hotel-arcades.ch"
+   }
+  },
+  {
+   "id": "node/1170039634",
+   "lat": 46.209922,
+   "lon": 6.144882,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Montana",
+   "tags": {
+    "name": "Hôtel Montana",
+    "tourism": "hotel",
+    "addr:street": "Rue des Alpes",
+    "addr:housenumber": "23",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "24/7",
+    "phone": "+41 22 732 08 40",
+    "website": "https://www.hotel-montana-ge.ch/"
+   }
+  },
+  {
+   "id": "node/308940146",
+   "lat": 46.209122,
+   "lon": 6.142999,
+   "kind": "tourism/hotel",
+   "name": "Hôtel Suisse",
+   "tags": {
+    "name": "Hôtel Suisse",
+    "tourism": "hotel",
+    "addr:street": "Place de Cornavin",
+    "addr:housenumber": "10",
+    "addr:postcode": "1201",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/968576849",
+   "lat": 46.203051,
+   "lon": 6.152342,
+   "kind": "shop/clothes",
+   "name": "Hugo Boss",
+   "tags": {
+    "name": "Hugo Boss",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/1170039591",
+   "lat": 46.209166,
+   "lon": 6.144371,
+   "kind": "amenity/restaurant",
+   "name": "Hungky",
+   "tags": {
+    "name": "Hungky",
+    "amenity": "restaurant",
+    "addr:street": "Rue Chaponnière",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/1367616611",
+   "lat": 46.202398,
+   "lon": 6.141078,
+   "kind": "amenity/bank",
+   "name": "Hyposwiss Private Bank",
+   "tags": {
+    "name": "Hyposwiss Private Bank",
+    "amenity": "bank",
+    "addr:street": "Rue du Général-Dufour",
+    "addr:housenumber": "3",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1168522658",
+   "lat": 46.209664,
+   "lon": 6.144925,
+   "kind": "shop/convenience",
+   "name": "Il Monte Bianco",
+   "tags": {
+    "name": "Il Monte Bianco",
+    "shop": "convenience",
+    "addr:street": "Rue Chaponnière",
+    "addr:housenumber": "9",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 07:30-19:30",
+    "phone": "+41 22 732 41 54"
+   }
+  },
+  {
+   "id": "node/1457836088",
+   "lat": 46.193857,
+   "lon": 6.16148,
+   "kind": "amenity/restaurant",
+   "name": "Indigo",
+   "tags": {
+    "name": "Indigo",
+    "amenity": "restaurant",
+    "addr:street": "Route de Florissant",
+    "addr:housenumber": "55",
+    "addr:postcode": "1206",
+    "opening_hours": "Mo-Su 11:30-00:00",
+    "phone": "+41 22 347 31 79",
+    "website": "https://restaurant-indigo.ch"
+   }
+  },
+  {
+   "id": "node/1170039629",
+   "lat": 46.209774,
+   "lon": 6.14367,
+   "kind": "amenity/restaurant",
+   "name": "Jardin de Bonheur",
+   "tags": {
+    "name": "Jardin de Bonheur",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/60018172",
+   "lat": 46.207381,
+   "lon": 6.155889,
+   "kind": "amenity/fountain",
+   "name": "Jet d'eau",
+   "tags": {
+    "name": "Jet d'eau",
+    "amenity": "fountain",
+    "tourism": "attraction",
+    "addr:street": "Jetée des Eaux Vives"
+   }
+  },
+  {
+   "id": "node/1286683106",
+   "lat": 46.195869,
+   "lon": 6.142072,
+   "kind": "amenity/restaurant",
+   "name": "La Baguette d'Or",
+   "tags": {
+    "name": "La Baguette d'Or",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1416059046",
+   "lat": 46.201977,
+   "lon": 6.145362,
+   "kind": "amenity/restaurant",
+   "name": "La Crise",
+   "tags": {
+    "name": "La Crise",
+    "amenity": "restaurant",
+    "addr:street": "Grand-Rue",
+    "addr:housenumber": "14",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "website": "http://facebook.com/restolacrise"
+   }
+  },
+  {
+   "id": "node/1457831442",
+   "lat": 46.196118,
+   "lon": 6.153652,
+   "kind": "amenity/restaurant",
+   "name": "La Fleur de Champel",
+   "tags": {
+    "name": "La Fleur de Champel",
+    "amenity": "restaurant",
+    "addr:street": "Avenue Jules-Crosnier",
+    "addr:housenumber": "6",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1528866214",
+   "lat": 46.202877,
+   "lon": 6.160553,
+   "kind": "amenity/restaurant",
+   "name": "La Fringale",
+   "tags": {
+    "name": "La Fringale",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/499269613",
+   "lat": 46.204049,
+   "lon": 6.157758,
+   "kind": "amenity/restaurant",
+   "name": "La Lanterne",
+   "tags": {
+    "name": "La Lanterne",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1457848341",
+   "lat": 46.193492,
+   "lon": 6.16198,
+   "kind": "amenity/restaurant",
+   "name": "La Maison du Gâteau",
+   "tags": {
+    "name": "La Maison du Gâteau",
+    "amenity": "restaurant",
+    "addr:street": "Route de Florissant",
+    "addr:housenumber": "57",
+    "addr:postcode": "1206",
+    "opening_hours": "Mo-Su 07:00-19:00",
+    "phone": "+41227890800",
+    "website": "https://lamaisondugateau.ch/"
+   }
+  },
+  {
+   "id": "node/1170039627",
+   "lat": 46.209439,
+   "lon": 6.144684,
+   "kind": "amenity/restaurant",
+   "name": "La Matze",
+   "tags": {
+    "name": "La Matze",
+    "amenity": "restaurant",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 11:30-14:30, Mo-Fr 18:30-23:00, Sa 18:30-23:00"
+   }
+  },
+  {
+   "id": "node/481208357",
+   "lat": 46.193814,
+   "lon": 6.142573,
+   "kind": "amenity/post_office",
+   "name": "La Poste",
+   "tags": {
+    "name": "La Poste",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-16:00"
+   }
+  },
+  {
+   "id": "node/967947765",
+   "lat": 46.202008,
+   "lon": 6.153189,
+   "kind": "shop/confectionery",
+   "name": "Ladurée",
+   "tags": {
+    "name": "Ladurée",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/1282981554",
+   "lat": 46.204053,
+   "lon": 6.147635,
+   "kind": "amenity/restaurant",
+   "name": "Le Baroque",
+   "tags": {
+    "name": "Le Baroque",
+    "amenity": "restaurant",
+    "addr:street": "Rue du Rhône",
+    "addr:housenumber": "56",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Su 10:00-10:00, 22:00-22:00; Mo 19:00-20:00; Tu 19:00-20:00, 23:00-00:00; We 12:00-13:00, 20:00-00:00; Th 19:00-02:00; F",
+    "phone": "+41 22 310 39 90",
+    "website": "https://www.lebaroquerestaurant.com/"
+   }
+  },
+  {
+   "id": "node/1459167289",
+   "lat": 46.200406,
+   "lon": 6.134578,
+   "kind": "amenity/theatre",
+   "name": "Le caveau",
+   "tags": {
+    "name": "Le caveau",
+    "amenity": "theatre",
+    "addr:street": "Avenue de Sainte-Clotilde",
+    "addr:housenumber": "9",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/943126505",
+   "lat": 46.202247,
+   "lon": 6.156705,
+   "kind": "amenity/cinema",
+   "name": "Le City",
+   "tags": {
+    "name": "Le City",
+    "amenity": "cinema",
+    "addr:street": "Place des Eaux-Vives",
+    "addr:housenumber": "3",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "phone": "+41 22 736 89 20",
+    "website": "https://les-scala.ch/"
+   }
+  },
+  {
+   "id": "node/1723638567",
+   "lat": 46.201718,
+   "lon": 6.145516,
+   "kind": "amenity/theatre",
+   "name": "Le Poche",
+   "tags": {
+    "name": "Le Poche",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/1707498874",
+   "lat": 46.210345,
+   "lon": 6.147353,
+   "kind": "amenity/restaurant",
+   "name": "Le Pressoir",
+   "tags": {
+    "name": "Le Pressoir",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1464505193",
+   "lat": 46.201098,
+   "lon": 6.147034,
+   "kind": "tourism/attraction",
+   "name": "Les Canons",
+   "tags": {
+    "name": "Les Canons",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/1464505195",
+   "lat": 46.204122,
+   "lon": 6.158103,
+   "kind": "amenity/cinema",
+   "name": "Les Scala",
+   "tags": {
+    "name": "Les Scala",
+    "amenity": "cinema",
+    "addr:street": "Rue des Eaux-Vives",
+    "addr:housenumber": "27",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "phone": "+41 22 736 04 22",
+    "website": "https://les-scala.ch/"
+   }
+  },
+  {
+   "id": "node/1457815170",
+   "lat": 46.195834,
+   "lon": 6.154312,
+   "kind": "amenity/restaurant",
+   "name": "Les Trois Phéniciens",
+   "tags": {
+    "name": "Les Trois Phéniciens",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1170039606",
+   "lat": 46.209393,
+   "lon": 6.145029,
+   "kind": "amenity/cafe",
+   "name": "Los Angeles Cafe",
+   "tags": {
+    "name": "Los Angeles Cafe",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/1432428850",
+   "lat": 46.207219,
+   "lon": 6.141507,
+   "kind": "amenity/restaurant",
+   "name": "Lucky Grill",
+   "tags": {
+    "name": "Lucky Grill",
+    "amenity": "restaurant",
+    "addr:street": "Rue de Cornavin",
+    "addr:housenumber": "3",
+    "opening_hours": "Mo-Th 08:00-23:00; Fr, Sa 08:00-23:30",
+    "phone": "+41 22 900 11 80",
+    "website": "https://luckygrill.ch"
+   }
+  },
+  {
+   "id": "node/1170039608",
+   "lat": 46.210341,
+   "lon": 6.145901,
+   "kind": "amenity/restaurant",
+   "name": "Maison Açai",
+   "tags": {
+    "name": "Maison Açai",
+    "amenity": "restaurant",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1286683110",
+   "lat": 46.197462,
+   "lon": 6.142179,
+   "kind": "amenity/fast_food",
+   "name": "MAKI POKÉ",
+   "tags": {
+    "name": "MAKI POKÉ",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/767144244",
+   "lat": 46.207352,
+   "lon": 6.143153,
+   "kind": "shop/supermarket",
+   "name": "Manor Food",
+   "tags": {
+    "name": "Manor Food",
+    "shop": "supermarket",
+    "addr:street": "Rue de Cornavin",
+    "addr:housenumber": "6",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 08:30-19:00; Th 08:00-21:00; Fr 08:30-19:30; Sa 08:30-18:00",
+    "website": "https://www.manor.ch/fr/store-finder/store/gen"
+   }
+  },
+  {
+   "id": "node/617612331",
+   "lat": 46.209582,
+   "lon": 6.144828,
+   "kind": "amenity/restaurant",
+   "name": "Marina Mezze",
+   "tags": {
+    "name": "Marina Mezze",
+    "amenity": "restaurant",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/292178737",
+   "lat": 46.209017,
+   "lon": 6.14411,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:city": "Genève",
+    "opening_hours": "Su-Th 08:00-24:00, Fr,Sa 08:00-02:00"
+   }
+  },
+  {
+   "id": "node/941457782",
+   "lat": 46.203865,
+   "lon": 6.146534,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Galerie Jean-Malbuisson",
+    "addr:housenumber": "17",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/942043215",
+   "lat": 46.198349,
+   "lon": 6.142782,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Rond-Point de Plainpalais",
+    "addr:housenumber": "1",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "Su-We 09:00-01:00, Th-Sa 09:00-02:00",
+    "phone": "+41 22 320 71 10"
+   }
+  },
+  {
+   "id": "node/972071685",
+   "lat": 46.201966,
+   "lon": 6.15266,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "addr:street": "Cours de Rive",
+    "addr:housenumber": "3",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/322008034",
+   "lat": 46.190858,
+   "lon": 6.15248,
+   "kind": "shop/supermarket",
+   "name": "Migros",
+   "tags": {
+    "name": "Migros",
+    "shop": "supermarket",
+    "addr:street": "Avenue de Champel",
+    "addr:housenumber": "61",
+    "addr:postcode": "1206",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 08:00-19:00; Th 08:00-20:00; Fr 08:00-19:30; Sa 08:00-18:00",
+    "website": "https://filialen.migros.ch/fr/supermarche-migros-geneve-champel/"
+   }
+  },
+  {
+   "id": "node/927225200",
+   "lat": 46.200738,
+   "lon": 6.159064,
+   "kind": "shop/supermarket",
+   "name": "Migros",
+   "tags": {
+    "name": "Migros",
+    "shop": "supermarket",
+    "addr:street": "Rue de la Terrassière",
+    "addr:housenumber": "27",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-We 07:30-19:00; Th 07:30-20:00; Fr 07:30-19:30; Sa 07:30-18:00",
+    "phone": "+41 58 573 40 30",
+    "website": "https://filialen.migros.ch/fr/supermarche-migros-geneve-villereuse/"
+   }
+  },
+  {
+   "id": "node/1403372391",
+   "lat": 46.2025,
+   "lon": 6.140416,
+   "kind": "amenity/restaurant",
+   "name": "mimo",
+   "tags": {
+    "name": "mimo",
+    "amenity": "restaurant",
+    "addr:street": "Place de la Synagogue",
+    "addr:housenumber": "2",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1459163420",
+   "lat": 46.194451,
+   "lon": 6.141423,
+   "kind": "amenity/fast_food",
+   "name": "Misuji sushi",
+   "tags": {
+    "name": "Misuji sushi",
+    "amenity": "fast_food",
+    "addr:street": "Blvd. du pont d'arve",
+    "addr:housenumber": "49",
+    "addr:postcode": "1205",
+    "addr:city": "Genève",
+    "opening_hours": "Tu-Sa 11:30-22:00",
+    "phone": "+41 22 320 70 76",
+    "website": "https://misuji.ch/"
+   }
+  },
+  {
+   "id": "node/1043645227",
+   "lat": 46.203323,
+   "lon": 6.147848,
+   "kind": "shop/florist",
+   "name": "Mog Design Végétal",
+   "tags": {
+    "name": "Mog Design Végétal",
+    "shop": "florist",
+    "opening_hours": "Mo-Fr 08:00-19:00; Sa 09:00-18:00"
+   }
+  },
+  {
+   "id": "node/1563465314",
+   "lat": 46.203025,
+   "lon": 6.143509,
+   "kind": "shop/art",
+   "name": "Moinat SA",
+   "tags": {
+    "name": "Moinat SA",
+    "shop": "art",
+    "addr:street": "Rue de la Corraterie",
+    "addr:housenumber": "9"
+   }
+  },
+  {
+   "id": "node/693052124",
+   "lat": 46.204682,
+   "lon": 6.148633,
+   "kind": "amenity/ferry_terminal",
+   "name": "Molard",
+   "tags": {
+    "name": "Molard",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/693100441",
+   "lat": 46.204158,
+   "lon": 6.162183,
+   "kind": "amenity/pharmacy",
+   "name": "Montchoisy SA",
+   "tags": {
+    "name": "Montchoisy SA",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "opening_hours": "Mo-Fr 08:00-18:30; Sa 08:30-13:00"
+   }
+  },
+  {
+   "id": "node/1712594810",
+   "lat": 46.20637,
+   "lon": 6.139748,
+   "kind": "shop/bicycle",
+   "name": "Moto-Cycles Secours",
+   "tags": {
+    "name": "Moto-Cycles Secours",
+    "shop": "bicycle",
+    "addr:street": "boulevard James-Fazy",
+    "addr:housenumber": "4bis",
+    "addr:postcode": "1201"
+   }
+  },
+  {
+   "id": "node/1121200543",
+   "lat": 46.20713,
+   "lon": 6.143364,
+   "kind": "amenity/pub",
+   "name": "Mulligans",
+   "tags": {
+    "name": "Mulligans",
+    "amenity": "pub",
+    "opening_hours": "Mo-Th 17:00-01:00, Fr,Sa 11:30-02:00"
+   }
+  },
+  {
+   "id": "node/1637895109",
+   "lat": 46.19594,
+   "lon": 6.152663,
+   "kind": "amenity/restaurant",
+   "name": "Octopus",
+   "tags": {
+    "name": "Octopus",
+    "amenity": "restaurant",
+    "addr:street": "Rue de l'Athénée",
+    "addr:postcode": "1206",
+    "addr:city": "Genève",
+    "website": "https://www.restaurantoctopus.ch/"
+   }
+  },
+  {
+   "id": "node/1367616609",
+   "lat": 46.202312,
+   "lon": 6.140357,
+   "kind": "office/physician",
+   "name": "OfficeMed - Centre Médical Georges-Favon",
+   "tags": {
+    "name": "OfficeMed - Centre Médical Georges-Favon",
+    "office": "physician",
+    "addr:street": "Boulevard Georges-Favon",
+    "addr:housenumber": "13",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "phone": "+41 22 311 73 22",
+    "website": "https://www.officemed.ch/"
+   }
+  },
+  {
+   "id": "node/1433205427",
+   "lat": 46.207342,
+   "lon": 6.13912,
+   "kind": "shop/pastry",
+   "name": "Origines Du Goût",
+   "tags": {
+    "name": "Origines Du Goût",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/426237565",
+   "lat": 46.20954,
+   "lon": 6.151519,
+   "kind": "amenity/ferry_terminal",
+   "name": "Pâquis",
+   "tags": {
+    "name": "Pâquis",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/693052139",
+   "lat": 46.209366,
+   "lon": 6.151419,
+   "kind": "amenity/ferry_terminal",
+   "name": "Pâquis",
+   "tags": {
+    "name": "Pâquis",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/700281953",
+   "lat": 46.209194,
+   "lon": 6.151298,
+   "kind": "amenity/ferry_terminal",
+   "name": "Pâquis",
+   "tags": {
+    "name": "Pâquis",
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "id": "node/925352359",
+   "lat": 46.202258,
+   "lon": 6.154671,
+   "kind": "amenity/parking",
+   "name": "Parking de Rive",
+   "tags": {
+    "name": "Parking de Rive",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/770071127",
+   "lat": 46.209812,
+   "lon": 6.146432,
+   "kind": "amenity/parking",
+   "name": "Parking des Alpes",
+   "tags": {
+    "name": "Parking des Alpes",
+    "amenity": "parking",
+    "addr:city": "Genève",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/1303681763",
+   "lat": 46.204452,
+   "lon": 6.150432,
+   "kind": "amenity/parking_entrance",
+   "name": "Parking du Mont-Blanc",
+   "tags": {
+    "name": "Parking du Mont-Blanc",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1303681798",
+   "lat": 46.204571,
+   "lon": 6.149596,
+   "kind": "amenity/parking_entrance",
+   "name": "Parking du Mont-Blanc",
+   "tags": {
+    "name": "Parking du Mont-Blanc",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/921169112",
+   "lat": 46.204627,
+   "lon": 6.149644,
+   "kind": "amenity/parking_entrance",
+   "name": "Parking du Mont-Blanc",
+   "tags": {
+    "name": "Parking du Mont-Blanc",
+    "amenity": "parking_entrance",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/921169130",
+   "lat": 46.204485,
+   "lon": 6.150445,
+   "kind": "amenity/parking_entrance",
+   "name": "Parking du Mont-Blanc",
+   "tags": {
+    "name": "Parking du Mont-Blanc",
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "id": "node/1095290268",
+   "lat": 46.194142,
+   "lon": 6.149991,
+   "kind": "amenity/parking",
+   "name": "Parking Lombard",
+   "tags": {
+    "name": "Parking Lombard",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/624683716",
+   "lat": 46.198262,
+   "lon": 6.140596,
+   "kind": "amenity/parking",
+   "name": "Parking Plaine de Plainpalais",
+   "tags": {
+    "name": "Parking Plaine de Plainpalais",
+    "amenity": "parking",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/770503738",
+   "lat": 46.199659,
+   "lon": 6.15095,
+   "kind": "amenity/parking",
+   "name": "Parking Saint-Antoine",
+   "tags": {
+    "name": "Parking Saint-Antoine",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/951421073",
+   "lat": 46.199774,
+   "lon": 6.14194,
+   "kind": "amenity/parking",
+   "name": "Parking Uni-Dufour",
+   "tags": {
+    "name": "Parking Uni-Dufour",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/1528866216",
+   "lat": 46.202823,
+   "lon": 6.160625,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du 31 Décembre",
+   "tags": {
+    "name": "Pharmacie du 31 Décembre",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Rue du 31-Décembre",
+    "addr:housenumber": "43",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "website": "http://www.pharmaciedu31decembre.ch"
+   }
+  },
+  {
+   "id": "node/1121200530",
+   "lat": 46.206962,
+   "lon": 6.143208,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie du Progrès",
+   "tags": {
+    "name": "Pharmacie du Progrès",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/968533076",
+   "lat": 46.201725,
+   "lon": 6.152222,
+   "kind": "amenity/pharmacy",
+   "name": "Pharmacie Populaire",
+   "tags": {
+    "name": "Pharmacie Populaire",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "addr:street": "Cours de Rive",
+    "addr:housenumber": "2",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 07:45-19:00; Sa 09:00-19:00",
+    "phone": "+41 22 318 69 02",
+    "website": "https://www.pharmaciepopulaire.ch"
+   }
+  },
+  {
+   "id": "node/1433206562",
+   "lat": 46.207635,
+   "lon": 6.141817,
+   "kind": "shop/hairdresser",
+   "name": "Phénomène",
+   "tags": {
+    "name": "Phénomène",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/951421092",
+   "lat": 46.198566,
+   "lon": 6.142103,
+   "kind": "amenity/parking_entrance",
+   "name": "Plaine de Plainpalais",
+   "tags": {
+    "name": "Plaine de Plainpalais",
+    "amenity": "parking_entrance",
+    "addr:street": "Boulevard Georges-Favon"
+   }
+  },
+  {
+   "id": "node/951522621",
+   "lat": 46.198557,
+   "lon": 6.139387,
+   "kind": "amenity/parking_entrance",
+   "name": "Plaine de Plainpalais",
+   "tags": {
+    "name": "Plaine de Plainpalais",
+    "amenity": "parking_entrance",
+    "addr:street": "Avenue du Mail"
+   }
+  },
+  {
+   "id": "node/944657510",
+   "lat": 46.205419,
+   "lon": 6.156474,
+   "kind": "amenity/police",
+   "name": "Police de la Navigation",
+   "tags": {
+    "name": "Police de la Navigation",
+    "amenity": "police",
+    "addr:street": "Quai Gustave-Ador",
+    "addr:housenumber": "11",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 08:30-12:00, 13:30-18:00",
+    "phone": "+41 22 427 68 00",
+    "website": "https://www.ville-geneve.ch/plan-ville/securite/poste-police-cantonale-navigation/"
+   }
+  },
+  {
+   "id": "node/1635090506",
+   "lat": 46.209002,
+   "lon": 6.145064,
+   "kind": "amenity/police",
+   "name": "Police des Pâquis",
+   "tags": {
+    "name": "Police des Pâquis",
+    "amenity": "police",
+    "addr:street": "Rue de Berne",
+    "addr:housenumber": "6",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "phone": "+41 22 427 67 30"
+   }
+  },
+  {
+   "id": "node/1168522650",
+   "lat": 46.209094,
+   "lon": 6.144584,
+   "kind": "amenity/cafe",
+   "name": "Post' Cafe",
+   "tags": {
+    "name": "Post' Cafe",
+    "amenity": "cafe",
+    "addr:street": "Rue de Berne",
+    "addr:housenumber": "7",
+    "addr:postcode": "1201",
+    "opening_hours": "Mo-Fr 06:30-02:00, Sa 10:00-02:00, Su 15:00-02:00",
+    "phone": "+41 22 732 96 63"
+   }
+  },
+  {
+   "id": "node/1100140215",
+   "lat": 46.194939,
+   "lon": 6.151831,
+   "kind": "amenity/post_office",
+   "name": "Poste de Champel",
+   "tags": {
+    "name": "Poste de Champel",
+    "amenity": "post_office",
+    "opening_hours": "Mo-Fr 08:00-18:00; Sa 09:00-12:00"
+   }
+  },
+  {
+   "id": "node/1067893581",
+   "lat": 46.200369,
+   "lon": 6.1494,
+   "kind": "amenity/police",
+   "name": "Poste de Police",
+   "tags": {
+    "name": "Poste de Police",
+    "amenity": "police",
+    "addr:street": "Place du Bourg-de-Four",
+    "addr:housenumber": "3",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "phone": "+41 22 427 76 70"
+   }
+  },
+  {
+   "id": "node/945084035",
+   "lat": 46.201586,
+   "lon": 6.152812,
+   "kind": "amenity/bank",
+   "name": "Raiffeisen",
+   "tags": {
+    "name": "Raiffeisen",
+    "amenity": "bank",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+   }
+  },
+  {
+   "id": "node/1246099025",
+   "lat": 46.20224,
+   "lon": 6.148522,
+   "kind": "office/estate_agent",
+   "name": "Régie du Centre SA",
+   "tags": {
+    "name": "Régie du Centre SA",
+    "office": "estate_agent",
+    "addr:street": "Rue de la Madeleine",
+    "addr:housenumber": "8",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1282930103",
+   "lat": 46.201809,
+   "lon": 6.149928,
+   "kind": "office/yes",
+   "name": "Régie FONCIÈRE S.A.",
+   "tags": {
+    "name": "Régie FONCIÈRE S.A.",
+    "office": "yes",
+    "addr:street": "Rue de la Fontaine",
+    "addr:housenumber": "5",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1286683111",
+   "lat": 46.195554,
+   "lon": 6.142045,
+   "kind": "shop/car",
+   "name": "Renault Retail Group Léman",
+   "tags": {
+    "name": "Renault Retail Group Léman",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/1635105464",
+   "lat": 46.209461,
+   "lon": 6.145181,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Le Chalet Suisse",
+   "tags": {
+    "name": "Restaurant Le Chalet Suisse",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Sa 11:45-14:15,18:30-23:00; Su 11:45-23:00"
+   }
+  },
+  {
+   "id": "node/1369737378",
+   "lat": 46.200183,
+   "lon": 6.142801,
+   "kind": "amenity/restaurant",
+   "name": "Restaurant Le Dorian",
+   "tags": {
+    "name": "Restaurant Le Dorian",
+    "amenity": "restaurant",
+    "addr:street": "Place René-Payot",
+    "addr:housenumber": "1",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Tu-Sa 12:00-24:00"
+   }
+  },
+  {
+   "id": "node/1486033347",
+   "lat": 46.198366,
+   "lon": 6.159174,
+   "kind": "tourism/artwork",
+   "name": "Rêve En La-Bémol (Josef Heeb)",
+   "tags": {
+    "name": "Rêve En La-Bémol (Josef Heeb)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/968576852",
+   "lat": 46.203057,
+   "lon": 6.151954,
+   "kind": "shop/furniture",
+   "name": "Roche Bobois",
+   "tags": {
+    "name": "Roche Bobois",
+    "shop": "furniture",
+    "addr:street": "Rue du Rhône",
+    "addr:housenumber": "100",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "off",
+    "phone": "+41 22 311 01 44",
+    "website": "https://www.roche-bobois.com/"
+   }
+  },
+  {
+   "id": "node/1105370307",
+   "lat": 46.204189,
+   "lon": 6.147032,
+   "kind": "amenity/restaurant",
+   "name": "rooftop°42",
+   "tags": {
+    "name": "rooftop°42",
+    "amenity": "restaurant",
+    "addr:street": "Rue du Rhône",
+    "addr:housenumber": "42",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Tu-Sa 10:00-02:00",
+    "phone": "+41 22 346 77 00",
+    "website": "https://www.rooftop42.com/"
+   }
+  },
+  {
+   "id": "node/474863680",
+   "lat": 46.194852,
+   "lon": 6.145055,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint-François-de-Sales;Église Saint-François-de-Sales",
+   "tags": {
+    "name": "Saint-François-de-Sales;Église Saint-François-de-Sales",
+    "amenity": "place_of_worship",
+    "addr:street": "Rue des Voisins",
+    "addr:housenumber": "21",
+    "addr:postcode": "1205",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1464505200",
+   "lat": 46.202164,
+   "lon": 6.148636,
+   "kind": "amenity/theatre",
+   "name": "Salle Centrale Madeleine",
+   "tags": {
+    "name": "Salle Centrale Madeleine",
+    "amenity": "theatre",
+    "addr:street": "Rue de la Madeleine",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1076670410",
+   "lat": 46.202749,
+   "lon": 6.146505,
+   "kind": "amenity/theatre",
+   "name": "Salle de l'Alhambra",
+   "tags": {
+    "name": "Salle de l'Alhambra",
+    "amenity": "theatre",
+    "addr:street": "Rue de la Rôtisserie",
+    "addr:housenumber": "10",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "website": "https://www.alhambra-geneve.ch"
+   }
+  },
+  {
+   "id": "node/1678656798",
+   "lat": 46.207625,
+   "lon": 6.140445,
+   "kind": "amenity/restaurant",
+   "name": "Sawerdō",
+   "tags": {
+    "name": "Sawerdō",
+    "amenity": "restaurant",
+    "addr:street": "Boulevard James-Fazy",
+    "addr:housenumber": "10 bis",
+    "addr:postcode": "1201",
+    "opening_hours": "Mo-Fr 07:00-18:30; Th 07:00-22:00; Sa,Su 07:30-17:00",
+    "phone": "+41 22 558 01 74",
+    "website": "https://www.sawerdo.ch"
+   }
+  },
+  {
+   "id": "node/1485122695",
+   "lat": 46.192903,
+   "lon": 6.151112,
+   "kind": "amenity/bicycle_parking",
+   "name": "SBB Veloparking Genève Champel 1",
+   "tags": {
+    "name": "SBB Veloparking Genève Champel 1",
+    "amenity": "bicycle_parking",
+    "addr:street": "Avenue de Beau-Séjour",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/36172036",
+   "lat": 46.201681,
+   "lon": 6.159666,
+   "kind": "amenity/townhall",
+   "name": "Service de l’état civil",
+   "tags": {
+    "name": "Service de l’état civil",
+    "amenity": "townhall",
+    "addr:street": "Rue de la Mairie",
+    "addr:housenumber": "37",
+    "opening_hours": "Mo-Fr 08:30-11:45,13:00-17:00; Sa-Su off",
+    "phone": "+41 22 418 66 50",
+    "website": "https://www.geneve.ch/autorites-administration/administration-municipale/departement-cohesion-sociale-solidarite/services-municipaux/service-civil"
+   }
+  },
+  {
+   "id": "node/946440529",
+   "lat": 46.201717,
+   "lon": 6.155025,
+   "kind": "amenity/bar",
+   "name": "Soleil Rouge",
+   "tags": {
+    "name": "Soleil Rouge",
+    "amenity": "bar",
+    "addr:street": "Boulevard Helvétique",
+    "addr:housenumber": "32",
+    "addr:postcode": "1207",
+    "addr:city": "Genève",
+    "website": "https://soleilrouge.ch/"
+   }
+  },
+  {
+   "id": "node/1105255804",
+   "lat": 46.192772,
+   "lon": 6.143179,
+   "kind": "amenity/restaurant",
+   "name": "Spikisi",
+   "tags": {
+    "name": "Spikisi",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Th 10:30-14:30,17:30-01:00, Fr,Sa 10:30-02:00, Su 18:00-01:00"
+   }
+  },
+  {
+   "id": "node/1464820962",
+   "lat": 46.203921,
+   "lon": 6.136084,
+   "kind": "amenity/cinema",
+   "name": "Spoutnik",
+   "tags": {
+    "name": "Spoutnik",
+    "amenity": "cinema",
+    "addr:street": "Rue de la Coulouvrenière",
+    "addr:housenumber": "11",
+    "addr:city": "Genève",
+    "website": "https://spoutnik.info/"
+   }
+  },
+  {
+   "id": "node/1017737845",
+   "lat": 46.209288,
+   "lon": 6.143663,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:30-20:30; Su,PH 07:30-20:30",
+    "website": "https://www.starbucks.co.uk/store-locator/31169-105442/rue-du-mont-blanc"
+   }
+  },
+  {
+   "id": "node/1494687556",
+   "lat": 46.198315,
+   "lon": 6.143242,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 07:00-20:30; Sa 07:30-20:30; Su 08:30-20:30"
+   }
+  },
+  {
+   "id": "node/1494694337",
+   "lat": 46.201936,
+   "lon": 6.153843,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Cours de Rive",
+    "addr:housenumber": "11",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 06:30-20:30; Sa 07:00-20:30; Su 07:30-20:30"
+   }
+  },
+  {
+   "id": "node/626085414",
+   "lat": 46.206384,
+   "lon": 6.145035,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1284766824",
+   "lat": 46.202612,
+   "lon": 6.150854,
+   "kind": "amenity/cafe",
+   "name": "Street Gourmet",
+   "tags": {
+    "name": "Street Gourmet",
+    "amenity": "cafe",
+    "addr:street": "Rue du Prince",
+    "addr:housenumber": "10",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/482113363",
+   "lat": 46.193633,
+   "lon": 6.141814,
+   "kind": "amenity/fuel",
+   "name": "Tamoil",
+   "tags": {
+    "name": "Tamoil",
+    "amenity": "fuel"
+   }
+  },
+  {
+   "id": "node/981691196",
+   "lat": 46.192447,
+   "lon": 6.155065,
+   "kind": "amenity/place_of_worship",
+   "name": "Temple de Champel",
+   "tags": {
+    "name": "Temple de Champel",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/1034422398",
+   "lat": 46.20164,
+   "lon": 6.162885,
+   "kind": "amenity/theatre",
+   "name": "Théâtre Am Stram Gram",
+   "tags": {
+    "name": "Théâtre Am Stram Gram",
+    "amenity": "theatre",
+    "addr:street": "Route de Frontenex",
+    "addr:housenumber": "56",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1635384511",
+   "lat": 46.210124,
+   "lon": 6.150897,
+   "kind": "amenity/theatre",
+   "name": "Théâtre du Léman",
+   "tags": {
+    "name": "Théâtre du Léman",
+    "amenity": "theatre"
+   }
+  },
+  {
+   "id": "node/1168515264",
+   "lat": 46.209495,
+   "lon": 6.143425,
+   "kind": "amenity/bank",
+   "name": "UBS",
+   "tags": {
+    "name": "UBS",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/626082091",
+   "lat": 46.202506,
+   "lon": 6.155989,
+   "kind": "amenity/bank",
+   "name": "UBS",
+   "tags": {
+    "name": "UBS",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/1528866215",
+   "lat": 46.202955,
+   "lon": 6.160478,
+   "kind": "shop/bicycle",
+   "name": "Velo service",
+   "tags": {
+    "name": "Velo service",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "node/913057402",
+   "lat": 46.209005,
+   "lon": 6.142992,
+   "kind": "tourism/hotel",
+   "name": "VisionApartments Hôtel Gare",
+   "tags": {
+    "name": "VisionApartments Hôtel Gare",
+    "tourism": "hotel",
+    "addr:street": "Place de Cornavin",
+    "addr:housenumber": "8",
+    "addr:postcode": "1201",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/626075409",
+   "lat": 46.201056,
+   "lon": 6.139957,
+   "kind": "shop/supermarket",
+   "name": "VOI Migros-Partenaire",
+   "tags": {
+    "name": "VOI Migros-Partenaire",
+    "shop": "supermarket",
+    "addr:street": "Place du Cirque",
+    "addr:housenumber": "2",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 07:00-21:00; Su 08:00-21:00",
+    "phone": "+41 58 573 46 20",
+    "website": "https://www.voi-migrospartner.ch/fr-ch/magasins/voi-voi-geneve-cirque"
+   }
+  },
+  {
+   "id": "node/1450963279",
+   "lat": 46.206529,
+   "lon": 6.143522,
+   "kind": "office/coworking",
+   "name": "Voisins",
+   "tags": {
+    "name": "Voisins",
+    "office": "coworking",
+    "addr:street": "Place De-Grenus",
+    "addr:housenumber": "4",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "phone": "+41 22 731 98 42",
+    "website": "https://www.voisins.ch/"
+   }
+  },
+  {
+   "id": "node/1076776260",
+   "lat": 46.202781,
+   "lon": 6.146848,
+   "kind": "shop/travel_agency",
+   "name": "Voyageurs du Monde",
+   "tags": {
+    "name": "Voyageurs du Monde",
+    "shop": "travel_agency",
+    "addr:street": "Rue de la Rôtisserie",
+    "addr:housenumber": "19",
+    "addr:postcode": "1204",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+    "phone": "+41 22 519 12 10",
+    "website": "https://www.voyageursdumonde.ch/"
+   }
+  },
+  {
+   "id": "node/977660891",
+   "lat": 46.201206,
+   "lon": 6.149571,
+   "kind": "tourism/gallery",
+   "name": "Yellow corner",
+   "tags": {
+    "name": "Yellow corner",
+    "tourism": "gallery",
+    "addr:street": "Rue de la Fontaine",
+    "addr:housenumber": "45",
+    "addr:postcode": "1204",
+    "addr:city": "Genève"
+   }
+  },
+  {
+   "id": "node/1712594805",
+   "lat": 46.206316,
+   "lon": 6.139758,
+   "kind": "amenity/restaurant",
+   "name": "Yukiguni",
+   "tags": {
+    "name": "Yukiguni",
+    "amenity": "restaurant",
+    "addr:street": "Boulevard James-Fazy",
+    "addr:housenumber": "4",
+    "addr:postcode": "1201",
+    "addr:city": "Genève",
+    "opening_hours": "Mo-Fr 11:30-14:00, 18:30-22:00; Sa, Su 12:00-15:00, 19:00-22:00"
+   }
+  }
+ ]
+}

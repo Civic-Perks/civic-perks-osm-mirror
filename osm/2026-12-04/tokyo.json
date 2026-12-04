@@ -1,0 +1,3620 @@
+{
+ "schema": "civic-perks.osm-places-source/1",
+ "city": "tokyo",
+ "point": {
+  "lat": 35.68944,
+  "lon": 139.69167
+ },
+ "radiusMeters": 1200,
+ "limit": 300,
+ "at": "2026-12-03T22:23:43.434Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "osmBase": "2026-12-03T22:22:12Z",
+ "count": 300,
+ "places": [
+  {
+   "id": "node/13520627489",
+   "lat": 35.692862,
+   "lon": 139.703295,
+   "kind": "shop/toys",
+   "name": "#C-pla",
+   "tags": {
+    "name": "#C-pla",
+    "shop": "toys",
+    "website": "https://toshin.jpn.com/shop/%E6%96%B0%E5%AE%BF%E3%82%A2%E3%83%89%E3%83%9B%E3%83%83%E3%82%AF%E5%BA%97/"
+   }
+  },
+  {
+   "id": "node/7659701729",
+   "lat": 35.696416,
+   "lon": 139.698231,
+   "kind": "shop/hairdresser",
+   "name": "1000円カット",
+   "tags": {
+    "name": "1000円カット",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11279563218",
+   "lat": 35.69585,
+   "lon": 139.700558,
+   "kind": "amenity/cinema",
+   "name": "109シネマズプレミアム新宿",
+   "tags": {
+    "name": "109シネマズプレミアム新宿",
+    "amenity": "cinema",
+    "addr:housenumber": "1",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "website": "https://109cinemas.net/premiumshinjuku/"
+   }
+  },
+  {
+   "id": "node/7926531287",
+   "lat": 35.695207,
+   "lon": 139.698712,
+   "kind": "amenity/restaurant",
+   "name": "175°DENO担担麺TOKYO 新宿西口店",
+   "tags": {
+    "name": "175°DENO担担麺TOKYO 新宿西口店",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13321018139",
+   "lat": 35.689234,
+   "lon": 139.697618,
+   "kind": "amenity/restaurant",
+   "name": "1ポンドステーキ専門店",
+   "tags": {
+    "name": "1ポンドステーキ専門店",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "relation/17690633",
+   "lat": 35.690948,
+   "lon": 139.700202,
+   "kind": "shop/confectionery",
+   "name": "35MM",
+   "tags": {
+    "name": "35MM",
+    "shop": "confectionery",
+    "opening_hours": "08:00-22:00",
+    "phone": "+81-3-5925-8255",
+    "website": "https://www.35mm.store/"
+   }
+  },
+  {
+   "id": "node/4481746496",
+   "lat": 35.68591,
+   "lon": 139.679264,
+   "kind": "tourism/hotel",
+   "name": "4 Chrome 41-12 Homachi",
+   "tags": {
+    "name": "4 Chrome 41-12 Homachi",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/7660008318",
+   "lat": 35.694225,
+   "lon": 139.698785,
+   "kind": "amenity/restaurant",
+   "name": "82 ALE HOUSE",
+   "tags": {
+    "name": "82 ALE HOUSE",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7596149882",
+   "lat": 35.692148,
+   "lon": 139.699825,
+   "kind": "shop/storage_rental",
+   "name": "A-B-C",
+   "tags": {
+    "name": "A-B-C",
+    "shop": "storage_rental"
+   }
+  },
+  {
+   "id": "node/11258942259",
+   "lat": 35.692154,
+   "lon": 139.702338,
+   "kind": "shop/shoes",
+   "name": "ABCマート",
+   "tags": {
+    "name": "ABCマート",
+    "shop": "shoes",
+    "addr:housenumber": "2",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "11:00-20:00",
+    "phone": "+81-3-5363-6302",
+    "website": "https://map.abc-mart.net/site/detail/id/45"
+   }
+  },
+  {
+   "id": "node/2197624229",
+   "lat": 35.692204,
+   "lon": 139.702271,
+   "kind": "shop/shoes",
+   "name": "ABCマート",
+   "tags": {
+    "name": "ABCマート",
+    "shop": "shoes",
+    "addr:housenumber": "2",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "11:00-21:00",
+    "phone": "+81-3-5363-6302",
+    "website": "https://map.abc-mart.net/site/detail/id/45"
+   }
+  },
+  {
+   "id": "node/4884844221",
+   "lat": 35.686538,
+   "lon": 139.698941,
+   "kind": "amenity/school",
+   "name": "Abitus",
+   "tags": {
+    "name": "Abitus",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/3199717596",
+   "lat": 35.696441,
+   "lon": 139.700424,
+   "kind": "amenity/pub",
+   "name": "Ace",
+   "tags": {
+    "name": "Ace",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/10836147705",
+   "lat": 35.690898,
+   "lon": 139.701943,
+   "kind": "shop/sports",
+   "name": "Adidas",
+   "tags": {
+    "name": "Adidas",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/11287702869",
+   "lat": 35.689329,
+   "lon": 139.699236,
+   "kind": "amenity/restaurant",
+   "name": "AFURI",
+   "tags": {
+    "name": "AFURI",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-10:00"
+   }
+  },
+  {
+   "id": "node/8387584217",
+   "lat": 35.693487,
+   "lon": 139.700405,
+   "kind": "amenity/restaurant",
+   "name": "AFURI辛紅 新宿サブナード",
+   "tags": {
+    "name": "AFURI辛紅 新宿サブナード",
+    "amenity": "restaurant",
+    "addr:housenumber": "2",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "+81 3-6384-2467",
+    "website": "https://afuri.com/karakurenai/"
+   }
+  },
+  {
+   "id": "node/11559099731",
+   "lat": 35.694634,
+   "lon": 139.702372,
+   "kind": "amenity/bar",
+   "name": "alba",
+   "tags": {
+    "name": "alba",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2198521626",
+   "lat": 35.688303,
+   "lon": 139.696729,
+   "kind": "amenity/bar",
+   "name": "Ale",
+   "tags": {
+    "name": "Ale",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2705556410",
+   "lat": 35.691701,
+   "lon": 139.702679,
+   "kind": "shop/optician",
+   "name": "ALOOK",
+   "tags": {
+    "name": "ALOOK",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/11890940269",
+   "lat": 35.693456,
+   "lon": 139.700827,
+   "kind": "shop/sports",
+   "name": "Alpen",
+   "tags": {
+    "name": "Alpen",
+    "shop": "sports",
+    "addr:postcode": "160-8484",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/11558309350",
+   "lat": 35.694018,
+   "lon": 139.703087,
+   "kind": "amenity/bar",
+   "name": "ALTERNATIVE",
+   "tags": {
+    "name": "ALTERNATIVE",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11126684431",
+   "lat": 35.695601,
+   "lon": 139.682305,
+   "kind": "amenity/cafe",
+   "name": "Always Laughing",
+   "tags": {
+    "name": "Always Laughing",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7572301604",
+   "lat": 35.686554,
+   "lon": 139.700366,
+   "kind": "amenity/parcel_locker",
+   "name": "Amazon Hub ロッカー - カワセミ",
+   "tags": {
+    "name": "Amazon Hub ロッカー - カワセミ",
+    "amenity": "parcel_locker"
+   }
+  },
+  {
+   "id": "node/11178923798",
+   "lat": 35.69476,
+   "lon": 139.701045,
+   "kind": "amenity/brothel",
+   "name": "AMERICAN CRYSTAL",
+   "tags": {
+    "name": "AMERICAN CRYSTAL",
+    "amenity": "brothel",
+    "website": "https://a-crystal.co.jp/a-crystal/"
+   }
+  },
+  {
+   "id": "node/11741212625",
+   "lat": 35.694755,
+   "lon": 139.698326,
+   "kind": "shop/music",
+   "name": "Anchor Records",
+   "tags": {
+    "name": "Anchor Records",
+    "shop": "music",
+    "addr:postcode": "160-0023",
+    "addr:city": "Shinjuku",
+    "opening_hours": "We-Su 13:30-19:00",
+    "website": "https://www.anchorrecord.com/"
+   }
+  },
+  {
+   "id": "node/14333318101",
+   "lat": 35.69138,
+   "lon": 139.7011,
+   "kind": "shop/electronics",
+   "name": "Anker",
+   "tags": {
+    "name": "Anker",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/5523545122",
+   "lat": 35.688566,
+   "lon": 139.703537,
+   "kind": "amenity/nightclub",
+   "name": "Antiknock",
+   "tags": {
+    "name": "Antiknock",
+    "amenity": "nightclub",
+    "addr:housenumber": "15",
+    "addr:city": "新宿区",
+    "phone": "+81 333 505670",
+    "website": "https://www.antiknock.net/"
+   }
+  },
+  {
+   "id": "node/2389061892",
+   "lat": 35.690216,
+   "lon": 139.697261,
+   "kind": "shop/clothes",
+   "name": "AOKI",
+   "tags": {
+    "name": "AOKI",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4339532591",
+   "lat": 35.679341,
+   "lon": 139.693525,
+   "kind": "amenity/pub",
+   "name": "Apple Bee Diner",
+   "tags": {
+    "name": "Apple Bee Diner",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "way/151690844",
+   "lat": 35.685739,
+   "lon": 139.701142,
+   "kind": "amenity/parking",
+   "name": "Asahi Park",
+   "tags": {
+    "name": "Asahi Park",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/1905045601",
+   "lat": 35.690653,
+   "lon": 139.702009,
+   "kind": "amenity/pub",
+   "name": "Asahi Super Dry beer hall",
+   "tags": {
+    "name": "Asahi Super Dry beer hall",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13433065569",
+   "lat": 35.694155,
+   "lon": 139.701556,
+   "kind": "amenity/brothel",
+   "name": "Asian Feeling",
+   "tags": {
+    "name": "Asian Feeling",
+    "amenity": "brothel",
+    "shop": "massage",
+    "opening_hours": "Mo-Su 12:00-03:00",
+    "phone": "+81332020723",
+    "website": "https://asian-feeling.net/"
+   }
+  },
+  {
+   "id": "node/13635151843",
+   "lat": 35.694487,
+   "lon": 139.701594,
+   "kind": "amenity/brothel",
+   "name": "Asian Retreat",
+   "tags": {
+    "name": "Asian Retreat",
+    "amenity": "brothel",
+    "shop": "massage",
+    "opening_hours": "Mo-Su 12:00-03:00",
+    "phone": "+81332020723",
+    "website": "https://asian-feeling.net/"
+   }
+  },
+  {
+   "id": "node/3807698040",
+   "lat": 35.692766,
+   "lon": 139.693782,
+   "kind": "tourism/artwork",
+   "name": "Astronomical clock",
+   "tags": {
+    "name": "Astronomical clock",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10925768162",
+   "lat": 35.692363,
+   "lon": 139.701965,
+   "kind": "shop/mobile_phone",
+   "name": "auショップ",
+   "tags": {
+    "name": "auショップ",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/2389061716",
+   "lat": 35.689473,
+   "lon": 139.696241,
+   "kind": "shop/mobile_phone",
+   "name": "auショップ",
+   "tags": {
+    "name": "auショップ",
+    "shop": "mobile_phone",
+    "addr:housenumber": "3",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+81 3-5325-6526",
+    "website": "http://www.au.kddi.com/"
+   }
+  },
+  {
+   "id": "node/3587802752",
+   "lat": 35.693016,
+   "lon": 139.702787,
+   "kind": "shop/mobile_phone",
+   "name": "auショップ",
+   "tags": {
+    "name": "auショップ",
+    "shop": "mobile_phone",
+    "addr:housenumber": "5",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+81 3-5312-1640",
+    "website": "http://www.au.kddi.com/"
+   }
+  },
+  {
+   "id": "node/6789363006",
+   "lat": 35.689961,
+   "lon": 139.698236,
+   "kind": "shop/mobile_phone",
+   "name": "auショップ",
+   "tags": {
+    "name": "auショップ",
+    "shop": "mobile_phone"
+   }
+  },
+  {
+   "id": "node/12500042718",
+   "lat": 35.68591,
+   "lon": 139.68483,
+   "kind": "amenity/bicycle_rental",
+   "name": "AXAS初台",
+   "tags": {
+    "name": "AXAS初台",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/13726789782",
+   "lat": 35.688876,
+   "lon": 139.685077,
+   "kind": "amenity/bicycle_rental",
+   "name": "AXAS西新宿",
+   "tags": {
+    "name": "AXAS西新宿",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "way/484695624",
+   "lat": 35.68562,
+   "lon": 139.69948,
+   "kind": "amenity/parking",
+   "name": "A棟",
+   "tags": {
+    "name": "A棟",
+    "amenity": "parking"
+   }
+  },
+  {
+   "id": "node/7278447522",
+   "lat": 35.691702,
+   "lon": 139.703809,
+   "kind": "shop/clothes",
+   "name": "B'2nd",
+   "tags": {
+    "name": "B'2nd",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4761163227",
+   "lat": 35.690151,
+   "lon": 139.702614,
+   "kind": "amenity/bar",
+   "name": "Bae CANDY Shinjuku",
+   "tags": {
+    "name": "Bae CANDY Shinjuku",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12328381701",
+   "lat": 35.692876,
+   "lon": 139.703322,
+   "kind": "amenity/bar",
+   "name": "Bagus",
+   "tags": {
+    "name": "Bagus",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/4566498890",
+   "lat": 35.691582,
+   "lon": 139.701168,
+   "kind": "shop/bakery",
+   "name": "BAKE (Cheese tarts)",
+   "tags": {
+    "name": "BAKE (Cheese tarts)",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/12520060635",
+   "lat": 35.682042,
+   "lon": 139.696377,
+   "kind": "shop/laundry",
+   "name": "Baluko Laundry Place",
+   "tags": {
+    "name": "Baluko Laundry Place",
+    "shop": "laundry",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/14320225601",
+   "lat": 35.689498,
+   "lon": 139.696658,
+   "kind": "amenity/bar",
+   "name": "Bar B&F",
+   "tags": {
+    "name": "Bar B&F",
+    "amenity": "bar",
+    "opening_hours": "Mo-Sa 17:00-03:00; Su 17:00-01:00"
+   }
+  },
+  {
+   "id": "node/10961487948",
+   "lat": 35.696027,
+   "lon": 139.70064,
+   "kind": "amenity/bar",
+   "name": "Bar Bellustar",
+   "tags": {
+    "name": "Bar Bellustar",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7926556007",
+   "lat": 35.695925,
+   "lon": 139.699074,
+   "kind": "amenity/bar",
+   "name": "BAR CINE CITTA'",
+   "tags": {
+    "name": "BAR CINE CITTA'",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12337279601",
+   "lat": 35.688756,
+   "lon": 139.697217,
+   "kind": "amenity/bar",
+   "name": "Bar Composition",
+   "tags": {
+    "name": "Bar Composition",
+    "amenity": "bar",
+    "opening_hours": "Mo-Su 17:00-02:00"
+   }
+  },
+  {
+   "id": "node/4761163226",
+   "lat": 35.683872,
+   "lon": 139.698513,
+   "kind": "amenity/bar",
+   "name": "Bar flat",
+   "tags": {
+    "name": "Bar flat",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/14316204501",
+   "lat": 35.697031,
+   "lon": 139.69681,
+   "kind": "amenity/bar",
+   "name": "Bar GRAY",
+   "tags": {
+    "name": "Bar GRAY",
+    "amenity": "bar",
+    "addr:housenumber": "29",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Sa 19:00-05:00; Su off",
+    "phone": "+81-3-4400-8171"
+   }
+  },
+  {
+   "id": "node/13511798372",
+   "lat": 35.696591,
+   "lon": 139.700666,
+   "kind": "amenity/bar",
+   "name": "BAR アオイハコ",
+   "tags": {
+    "name": "BAR アオイハコ",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11494273281",
+   "lat": 35.695019,
+   "lon": 139.70241,
+   "kind": "amenity/bar",
+   "name": "Bar 夜兎",
+   "tags": {
+    "name": "Bar 夜兎",
+    "amenity": "bar",
+    "addr:housenumber": "5",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/5576567521",
+   "lat": 35.694597,
+   "lon": 139.70263,
+   "kind": "amenity/bar",
+   "name": "BAR-PSY-TOKYO",
+   "tags": {
+    "name": "BAR-PSY-TOKYO",
+    "amenity": "bar",
+    "addr:housenumber": "7",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 19:00-05:00",
+    "phone": "+81-3-3208-3139",
+    "website": "https://www.barpsy.com/"
+   }
+  },
+  {
+   "id": "node/475090892",
+   "lat": 35.692472,
+   "lon": 139.702481,
+   "kind": "shop/shoes",
+   "name": "Barney's New York",
+   "tags": {
+    "name": "Barney's New York",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/2391066028",
+   "lat": 35.694613,
+   "lon": 139.692711,
+   "kind": "amenity/cafe",
+   "name": "BBB",
+   "tags": {
+    "name": "BBB",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7946481215",
+   "lat": 35.685018,
+   "lon": 139.687129,
+   "kind": "shop/bicycle",
+   "name": "beaspo",
+   "tags": {
+    "name": "beaspo",
+    "shop": "bicycle"
+   }
+  },
+  {
+   "id": "relation/17691813",
+   "lat": 35.690567,
+   "lon": 139.700231,
+   "kind": "amenity/cafe",
+   "name": "BECK'S COFFEE SHOP",
+   "tags": {
+    "name": "BECK'S COFFEE SHOP",
+    "amenity": "cafe",
+    "opening_hours": "06:30-22:30",
+    "phone": "+81-3-5944-0939",
+    "website": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f1715"
+   }
+  },
+  {
+   "id": "node/7926531308",
+   "lat": 35.694473,
+   "lon": 139.696491,
+   "kind": "amenity/biergarten",
+   "name": "BEER BOMB",
+   "tags": {
+    "name": "BEER BOMB",
+    "amenity": "biergarten"
+   }
+  },
+  {
+   "id": "node/10961487946",
+   "lat": 35.695944,
+   "lon": 139.70064,
+   "kind": "tourism/hotel",
+   "name": "BELLUSTAR TOKYO, A Pan Pacific Hotel",
+   "tags": {
+    "name": "BELLUSTAR TOKYO, A Pan Pacific Hotel",
+    "tourism": "hotel",
+    "website": "https://www.tokyu-kabukicho-tower.jp/hotelbellustar/"
+   }
+  },
+  {
+   "id": "relation/18771762",
+   "lat": 35.691342,
+   "lon": 139.703125,
+   "kind": "leisure/pitch",
+   "name": "BICQLO Stadium",
+   "tags": {
+    "name": "BICQLO Stadium",
+    "leisure": "pitch",
+    "contact:phone": "+81-3-5312-1212"
+   }
+  },
+  {
+   "id": "node/6361879377",
+   "lat": 35.695199,
+   "lon": 139.698411,
+   "kind": "shop/clothes",
+   "name": "BIG VISION",
+   "tags": {
+    "name": "BIG VISION",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5420210492",
+   "lat": 35.691793,
+   "lon": 139.681384,
+   "kind": "shop/motorcycle",
+   "name": "Bike Value Garage",
+   "tags": {
+    "name": "Bike Value Garage",
+    "shop": "motorcycle"
+   }
+  },
+  {
+   "id": "node/12468347562",
+   "lat": 35.690913,
+   "lon": 139.704091,
+   "kind": "shop/health_food",
+   "name": "Bio-ral Shinjuku Marui",
+   "tags": {
+    "name": "Bio-ral Shinjuku Marui",
+    "shop": "health_food",
+    "opening_hours": "Sa-We 11:00-21:00",
+    "contact:phone": "+81333548131",
+    "contact:website": "https://store.lifecorp.jp/detail/east655/"
+   }
+  },
+  {
+   "id": "node/7944016524",
+   "lat": 35.689899,
+   "lon": 139.687788,
+   "kind": "amenity/restaurant",
+   "name": "Bistro Picoler",
+   "tags": {
+    "name": "Bistro Picoler",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4316519293",
+   "lat": 35.691582,
+   "lon": 139.701092,
+   "kind": "amenity/restaurant",
+   "name": "Bittersweet Buffet Shinjuku",
+   "tags": {
+    "name": "Bittersweet Buffet Shinjuku",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11132636568",
+   "lat": 35.682475,
+   "lon": 139.696267,
+   "kind": "office/educational_institution",
+   "name": "BLACK SHIP Lab",
+   "tags": {
+    "name": "BLACK SHIP Lab",
+    "office": "educational_institution"
+   }
+  },
+  {
+   "id": "node/5753699574",
+   "lat": 35.688934,
+   "lon": 139.702089,
+   "kind": "amenity/cafe",
+   "name": "Blue Bottle Coffee",
+   "tags": {
+    "name": "Blue Bottle Coffee",
+    "amenity": "cafe",
+    "addr:housenumber": "6",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 08:00-21:30",
+    "phone": "+81 3 5315-4803",
+    "website": "https://bluebottlecoffee.jp/"
+   }
+  },
+  {
+   "id": "node/2305028267",
+   "lat": 35.686712,
+   "lon": 139.691152,
+   "kind": "shop/car",
+   "name": "BMW",
+   "tags": {
+    "name": "BMW",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/11279563222",
+   "lat": 35.696145,
+   "lon": 139.700701,
+   "kind": "amenity/cafe",
+   "name": "BON LUMIERE VIVA HOKKAIDO PROJECT",
+   "tags": {
+    "name": "BON LUMIERE VIVA HOKKAIDO PROJECT",
+    "amenity": "cafe",
+    "opening_hours": "10:00-20:00"
+   }
+  },
+  {
+   "id": "node/6466401219",
+   "lat": 35.695305,
+   "lon": 139.700797,
+   "kind": "tourism/hostel",
+   "name": "Book and Bed Shinjuku",
+   "tags": {
+    "name": "Book and Bed Shinjuku",
+    "tourism": "hostel",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "website": "https://bookandbedtokyo.com/shinjuku/"
+   }
+  },
+  {
+   "id": "node/12339380154",
+   "lat": 35.687345,
+   "lon": 139.696533,
+   "kind": "amenity/vending_machine",
+   "name": "BOSS",
+   "tags": {
+    "name": "BOSS",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/12339380157",
+   "lat": 35.688361,
+   "lon": 139.698912,
+   "kind": "amenity/vending_machine",
+   "name": "BOSS",
+   "tags": {
+    "name": "BOSS",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/5055360931",
+   "lat": 35.688668,
+   "lon": 139.699923,
+   "kind": "shop/bakery",
+   "name": "Boul'Ange",
+   "tags": {
+    "name": "Boul'Ange",
+    "shop": "bakery",
+    "opening_hours": "08:00-21:00"
+   }
+  },
+  {
+   "id": "node/8016591296",
+   "lat": 35.695235,
+   "lon": 139.682199,
+   "kind": "office/company",
+   "name": "Boundary",
+   "tags": {
+    "name": "Boundary",
+    "office": "company",
+    "addr:housenumber": "12",
+    "addr:postcode": "164-0012",
+    "website": "https://boundary-inc.co.jp/"
+   }
+  },
+  {
+   "id": "node/5905380987",
+   "lat": 35.693373,
+   "lon": 139.700703,
+   "kind": "shop/pawnbroker",
+   "name": "BRAND OFF",
+   "tags": {
+    "name": "BRAND OFF",
+    "shop": "pawnbroker",
+    "addr:housenumber": "7",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "phone": "+81 3-5362-3677",
+    "website": "https://www.brandoff.co.jp/shop_list/shop.php?shop=050_labishinjyuku"
+   }
+  },
+  {
+   "id": "node/13373058285",
+   "lat": 35.687849,
+   "lon": 139.702257,
+   "kind": "amenity/restaurant",
+   "name": "Breizh Cafe Creperie",
+   "tags": {
+    "name": "Breizh Cafe Creperie",
+    "amenity": "restaurant",
+    "addr:housenumber": "2",
+    "addr:postcode": "151-8580",
+    "addr:city": "渋谷区",
+    "phone": "+81-3-5361-1335",
+    "website": "https://le-bretagne.com/creperie/shinjuku/"
+   }
+  },
+  {
+   "id": "node/2637778521",
+   "lat": 35.69479,
+   "lon": 139.691047,
+   "kind": "amenity/fast_food",
+   "name": "C&C Curry",
+   "tags": {
+    "name": "C&C Curry",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/2197500916",
+   "lat": 35.692556,
+   "lon": 139.701019,
+   "kind": "amenity/cafe",
+   "name": "cafe dè Bore",
+   "tags": {
+    "name": "cafe dè Bore",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7168007765",
+   "lat": 35.692826,
+   "lon": 139.703484,
+   "kind": "amenity/cafe",
+   "name": "Cafe Jr",
+   "tags": {
+    "name": "Cafe Jr",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13257152701",
+   "lat": 35.689748,
+   "lon": 139.696231,
+   "kind": "amenity/cafe",
+   "name": "Café la Voie",
+   "tags": {
+    "name": "Café la Voie",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 07:00-22:00"
+   }
+  },
+  {
+   "id": "node/11591065469",
+   "lat": 35.688637,
+   "lon": 139.703127,
+   "kind": "amenity/cafe",
+   "name": "Caffice",
+   "tags": {
+    "name": "Caffice",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 10:00-23:00",
+    "phone": "+81 3-3356-1567",
+    "website": "http://caffice.jp"
+   }
+  },
+  {
+   "id": "node/3807698038",
+   "lat": 35.692786,
+   "lon": 139.694014,
+   "kind": "tourism/artwork",
+   "name": "Caleidoscopio",
+   "tags": {
+    "name": "Caleidoscopio",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/7169619495",
+   "lat": 35.693921,
+   "lon": 139.694937,
+   "kind": "shop/department_store",
+   "name": "Can Do ¥100",
+   "tags": {
+    "name": "Can Do ¥100",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/7175725886",
+   "lat": 35.693952,
+   "lon": 139.694924,
+   "kind": "shop/department_store",
+   "name": "Can Do ¥100",
+   "tags": {
+    "name": "Can Do ¥100",
+    "shop": "department_store",
+    "opening_hours": "Mo-Su,PH 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/4810709223",
+   "lat": 35.694381,
+   "lon": 139.7002,
+   "kind": "shop/gift",
+   "name": "Can Do PePe 8/F",
+   "tags": {
+    "name": "Can Do PePe 8/F",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/7013173670",
+   "lat": 35.69469,
+   "lon": 139.692992,
+   "kind": "office/company",
+   "name": "CEC総研株式会社",
+   "tags": {
+    "name": "CEC総研株式会社",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/475090903",
+   "lat": 35.686214,
+   "lon": 139.70055,
+   "kind": "tourism/hotel",
+   "name": "Century Southern Tower Hotel",
+   "tags": {
+    "name": "Century Southern Tower Hotel",
+    "tourism": "hotel",
+    "addr:housenumber": "1",
+    "addr:postcode": "151-8583",
+    "addr:city": "渋谷区",
+    "phone": "+81353540111",
+    "website": "https://www.southerntower.co.jp/"
+   }
+  },
+  {
+   "id": "node/9670133765",
+   "lat": 35.687669,
+   "lon": 139.697254,
+   "kind": "shop/yes",
+   "name": "Chacott",
+   "tags": {
+    "name": "Chacott",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/7944016523",
+   "lat": 35.69008,
+   "lon": 139.68772,
+   "kind": "amenity/bar",
+   "name": "Chakey's",
+   "tags": {
+    "name": "Chakey's",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2393817487",
+   "lat": 35.695067,
+   "lon": 139.682229,
+   "kind": "amenity/bar",
+   "name": "CHIANTHI-PIETRA",
+   "tags": {
+    "name": "CHIANTHI-PIETRA",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7013280051",
+   "lat": 35.696209,
+   "lon": 139.691037,
+   "kind": "amenity/restaurant",
+   "name": "CHINADOLL 新宿グランドタワー本店",
+   "tags": {
+    "name": "CHINADOLL 新宿グランドタワー本店",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12804362802",
+   "lat": 35.694428,
+   "lon": 139.701132,
+   "kind": "amenity/restaurant",
+   "name": "Chop Life African tokyo",
+   "tags": {
+    "name": "Chop Life African tokyo",
+    "amenity": "restaurant",
+    "addr:housenumber": "12",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 17:00-00:00",
+    "phone": "08048180506"
+   }
+  },
+  {
+   "id": "node/2497252845",
+   "lat": 35.687272,
+   "lon": 139.699213,
+   "kind": "amenity/atm",
+   "name": "Citibank",
+   "tags": {
+    "name": "Citibank",
+    "amenity": "atm",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/2578263546",
+   "lat": 35.696106,
+   "lon": 139.697892,
+   "kind": "shop/yes",
+   "name": "Closet Child",
+   "tags": {
+    "name": "Closet Child",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/12912672917",
+   "lat": 35.696768,
+   "lon": 139.681948,
+   "kind": "office/company",
+   "name": "CloverWorks",
+   "tags": {
+    "name": "CloverWorks",
+    "office": "company",
+    "addr:housenumber": "1",
+    "addr:postcode": "164-0012",
+    "addr:city": "中野区",
+    "website": "https://cloverworks.co.jp/"
+   }
+  },
+  {
+   "id": "node/13584615308",
+   "lat": 35.69187,
+   "lon": 139.702244,
+   "kind": "shop/yes",
+   "name": "Coach",
+   "tags": {
+    "name": "Coach",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/14325397702",
+   "lat": 35.692126,
+   "lon": 139.697189,
+   "kind": "amenity/restaurant",
+   "name": "CoCo Ichibanya",
+   "tags": {
+    "name": "CoCo Ichibanya",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 08:00-23:00"
+   }
+  },
+  {
+   "id": "node/10736151967",
+   "lat": 35.694406,
+   "lon": 139.701988,
+   "kind": "amenity/brothel",
+   "name": "COCOMERO",
+   "tags": {
+    "name": "COCOMERO",
+    "amenity": "brothel",
+    "addr:housenumber": "3",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "website": "https://s-cocomero.jp/top/"
+   }
+  },
+  {
+   "id": "node/1189983719",
+   "lat": 35.693202,
+   "lon": 139.699362,
+   "kind": "amenity/restaurant",
+   "name": "CoCo壱番屋",
+   "tags": {
+    "name": "CoCo壱番屋",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1988412048",
+   "lat": 35.680915,
+   "lon": 139.685433,
+   "kind": "amenity/restaurant",
+   "name": "CoCo壱番屋",
+   "tags": {
+    "name": "CoCo壱番屋",
+    "amenity": "restaurant",
+    "addr:housenumber": "7",
+    "addr:city": "渋谷区",
+    "opening_hours": "Mo-Su 11:00-01:00",
+    "phone": "+81-3-53338283",
+    "website": "https://www.ichibanya.co.jp/"
+   }
+  },
+  {
+   "id": "node/2435100194",
+   "lat": 35.69616,
+   "lon": 139.698312,
+   "kind": "amenity/restaurant",
+   "name": "CoCo壱番屋",
+   "tags": {
+    "name": "CoCo壱番屋",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7943537845",
+   "lat": 35.691077,
+   "lon": 139.686965,
+   "kind": "amenity/restaurant",
+   "name": "CoCo壱番屋",
+   "tags": {
+    "name": "CoCo壱番屋",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13807704001",
+   "lat": 35.686698,
+   "lon": 139.697462,
+   "kind": "amenity/cafe",
+   "name": "Coffee Punkto",
+   "tags": {
+    "name": "Coffee Punkto",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Fr 08:00-16:00"
+   }
+  },
+  {
+   "id": "node/13626398337",
+   "lat": 35.691925,
+   "lon": 139.702844,
+   "kind": "amenity/cafe",
+   "name": "CONVERT COFFEE",
+   "tags": {
+    "name": "CONVERT COFFEE",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/11126684433",
+   "lat": 35.697884,
+   "lon": 139.683668,
+   "kind": "amenity/bar",
+   "name": "Corcovado",
+   "tags": {
+    "name": "Corcovado",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/289492061",
+   "lat": 35.689101,
+   "lon": 139.682529,
+   "kind": "amenity/cafe",
+   "name": "Counterpart Coffee Gallery",
+   "tags": {
+    "name": "Counterpart Coffee Gallery",
+    "amenity": "cafe",
+    "addr:housenumber": "本町3丁目12−16",
+    "addr:postcode": "151-0071",
+    "addr:city": "渋谷区",
+    "opening_hours": "Tu-We, Fr-Su 09:00-18:00",
+    "phone": "+81 3-3378-0577"
+   }
+  },
+  {
+   "id": "node/5966446485",
+   "lat": 35.698844,
+   "lon": 139.697584,
+   "kind": "amenity/restaurant",
+   "name": "Curry",
+   "tags": {
+    "name": "Curry",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7596149883",
+   "lat": 35.692193,
+   "lon": 139.70105,
+   "kind": "shop/storage_rental",
+   "name": "D-E-F",
+   "tags": {
+    "name": "D-E-F",
+    "shop": "storage_rental"
+   }
+  },
+  {
+   "id": "node/12313875534",
+   "lat": 35.683146,
+   "lon": 139.683346,
+   "kind": "amenity/bicycle_rental",
+   "name": "D'sVARIE初台ビル",
+   "tags": {
+    "name": "D'sVARIE初台ビル",
+    "amenity": "bicycle_rental"
+   }
+  },
+  {
+   "id": "node/4663764395",
+   "lat": 35.695265,
+   "lon": 139.701967,
+   "kind": "amenity/restaurant",
+   "name": "daichi no megumi",
+   "tags": {
+    "name": "daichi no megumi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10936438106",
+   "lat": 35.693138,
+   "lon": 139.699384,
+   "kind": "shop/clothes",
+   "name": "Daikokuya",
+   "tags": {
+    "name": "Daikokuya",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10936464005",
+   "lat": 35.692611,
+   "lon": 139.703107,
+   "kind": "shop/clothes",
+   "name": "Daikokuya",
+   "tags": {
+    "name": "Daikokuya",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "way/1461851541",
+   "lat": 35.694329,
+   "lon": 139.689301,
+   "kind": "tourism/hotel",
+   "name": "Daiwa Roynet Hotel Nishi-Shinjuku",
+   "tags": {
+    "name": "Daiwa Roynet Hotel Nishi-Shinjuku",
+    "tourism": "hotel",
+    "addr:housenumber": "39",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "phone": "+81-3-5909-8480",
+    "website": "https://www.daiwaroynet.jp/nishi-shinjuku/"
+   }
+  },
+  {
+   "id": "node/10936461305",
+   "lat": 35.693618,
+   "lon": 139.702677,
+   "kind": "shop/clothes",
+   "name": "dakokuya",
+   "tags": {
+    "name": "dakokuya",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13807767401",
+   "lat": 35.682417,
+   "lon": 139.699696,
+   "kind": "amenity/cafe",
+   "name": "Dimlight Espresso",
+   "tags": {
+    "name": "Dimlight Espresso",
+    "amenity": "cafe",
+    "opening_hours": "Fr-We 09:00-18:00; Th 09:00-17:00",
+    "phone": "+81 3-5350-6220",
+    "website": "http://dimlightespresso.jp"
+   }
+  },
+  {
+   "id": "node/7199500986",
+   "lat": 35.687501,
+   "lon": 139.702413,
+   "kind": "amenity/restaurant",
+   "name": "Din Tai Fung",
+   "tags": {
+    "name": "Din Tai Fung",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12325509301",
+   "lat": 35.692931,
+   "lon": 139.702328,
+   "kind": "amenity/restaurant",
+   "name": "Dona",
+   "tags": {
+    "name": "Dona",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 10:00-22:30"
+   }
+  },
+  {
+   "id": "node/2297992935",
+   "lat": 35.681864,
+   "lon": 139.684813,
+   "kind": "amenity/studio",
+   "name": "Doors",
+   "tags": {
+    "name": "Doors",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/7926455980",
+   "lat": 35.697003,
+   "lon": 139.697995,
+   "kind": "shop/massage",
+   "name": "Dr.stretch 新宿西口店",
+   "tags": {
+    "name": "Dr.stretch 新宿西口店",
+    "shop": "massage"
+   }
+  },
+  {
+   "id": "node/6947272385",
+   "lat": 35.694697,
+   "lon": 139.696648,
+   "kind": "shop/toys",
+   "name": "Dub Store",
+   "tags": {
+    "name": "Dub Store",
+    "shop": "toys"
+   }
+  },
+  {
+   "id": "node/1905045602",
+   "lat": 35.691144,
+   "lon": 139.702469,
+   "kind": "amenity/pub",
+   "name": "Dubliners",
+   "tags": {
+    "name": "Dubliners",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13736218433",
+   "lat": 35.692854,
+   "lon": 139.703544,
+   "kind": "amenity/nightclub",
+   "name": "Dug",
+   "tags": {
+    "name": "Dug",
+    "amenity": "nightclub",
+    "website": "http://www.dug.co.jp/"
+   }
+  },
+  {
+   "id": "node/11558309332",
+   "lat": 35.694176,
+   "lon": 139.702922,
+   "kind": "amenity/internet_cafe",
+   "name": "DVD鑑賞 金太郎",
+   "tags": {
+    "name": "DVD鑑賞 金太郎",
+    "amenity": "internet_cafe"
+   }
+  },
+  {
+   "id": "node/1933369884",
+   "lat": 35.692005,
+   "lon": 139.688215,
+   "kind": "amenity/cafe",
+   "name": "EAST WAY CAFFE",
+   "tags": {
+    "name": "EAST WAY CAFFE",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5066928881",
+   "lat": 35.690853,
+   "lon": 139.691045,
+   "kind": "amenity/bar",
+   "name": "Eau de Vie",
+   "tags": {
+    "name": "Eau de Vie",
+    "amenity": "bar",
+    "website": "https://tokyo.regency.hyatt.com/en/hotel/dining/EaudeVie.html"
+   }
+  },
+  {
+   "id": "node/11126684419",
+   "lat": 35.692827,
+   "lon": 139.681102,
+   "kind": "amenity/prep_school",
+   "name": "ECCジュニア",
+   "tags": {
+    "name": "ECCジュニア",
+    "amenity": "prep_school"
+   }
+  },
+  {
+   "id": "node/7926455974",
+   "lat": 35.697603,
+   "lon": 139.697822,
+   "kind": "amenity/language_school",
+   "name": "ECC外語学院",
+   "tags": {
+    "name": "ECC外語学院",
+    "amenity": "language_school"
+   }
+  },
+  {
+   "id": "node/7207895885",
+   "lat": 35.688613,
+   "lon": 139.699964,
+   "kind": "amenity/fast_food",
+   "name": "Eggslut",
+   "tags": {
+    "name": "Eggslut",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "phone": "+81 3-6773-0424",
+    "website": "https://eggslut.baycrews.co.jp/"
+   }
+  },
+  {
+   "id": "node/7926497579",
+   "lat": 35.696583,
+   "lon": 139.696738,
+   "kind": "amenity/restaurant",
+   "name": "El Shaddai Gallery",
+   "tags": {
+    "name": "El Shaddai Gallery",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2839445414",
+   "lat": 35.686358,
+   "lon": 139.700304,
+   "kind": "amenity/restaurant",
+   "name": "El Torito",
+   "tags": {
+    "name": "El Torito",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5887957881",
+   "lat": 35.697882,
+   "lon": 139.698192,
+   "kind": "leisure/sports_centre",
+   "name": "ESCALADE Climbing Gym",
+   "tags": {
+    "name": "ESCALADE Climbing Gym",
+    "leisure": "sports_centre",
+    "addr:housenumber": "20",
+    "addr:postcode": "160-0023",
+    "phone": "+81-3-5937-0501",
+    "website": "https://www.escalade-climbing.com/"
+   }
+  },
+  {
+   "id": "node/11741212626",
+   "lat": 35.695767,
+   "lon": 139.697599,
+   "kind": "shop/music",
+   "name": "Eurasia",
+   "tags": {
+    "name": "Eurasia",
+    "shop": "music",
+    "addr:housenumber": "15",
+    "addr:postcode": "160-0023",
+    "website": "https://record-eurasia.com"
+   }
+  },
+  {
+   "id": "node/11279563223",
+   "lat": 35.695684,
+   "lon": 139.700398,
+   "kind": "shop/florist",
+   "name": "ex.flower shop & laboratory SHINJUKU",
+   "tags": {
+    "name": "ex.flower shop & laboratory SHINJUKU",
+    "shop": "florist",
+    "opening_hours": "11:00-20:00"
+   }
+  },
+  {
+   "id": "node/6696446434",
+   "lat": 35.687822,
+   "lon": 139.6879,
+   "kind": "shop/laundry",
+   "name": "Excel",
+   "tags": {
+    "name": "Excel",
+    "shop": "laundry"
+   }
+  },
+  {
+   "id": "node/2136747458",
+   "lat": 35.686566,
+   "lon": 139.695209,
+   "kind": "amenity/cafe",
+   "name": "Excelsior",
+   "tags": {
+    "name": "Excelsior",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/8504008220",
+   "lat": 35.694598,
+   "lon": 139.690823,
+   "kind": "office/company",
+   "name": "exsa",
+   "tags": {
+    "name": "exsa",
+    "office": "company",
+    "addr:housenumber": "1",
+    "addr:postcode": "160-0023",
+    "phone": "03-3340-0193",
+    "website": "https://www.exsa.jp/"
+   }
+  },
+  {
+   "id": "way/164560000",
+   "lat": 35.691822,
+   "lon": 139.678877,
+   "kind": "tourism/apartment",
+   "name": "Fare Metallo Japan House",
+   "tags": {
+    "name": "Fare Metallo Japan House",
+    "tourism": "apartment",
+    "addr:housenumber": "11",
+    "addr:city": "中野区"
+   }
+  },
+  {
+   "id": "node/12566753781",
+   "lat": 35.694678,
+   "lon": 139.702074,
+   "kind": "amenity/bar",
+   "name": "Fiesta",
+   "tags": {
+    "name": "Fiesta",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10175695840",
+   "lat": 35.680016,
+   "lon": 139.687106,
+   "kind": "amenity/cafe",
+   "name": "FIRST HILLS COFFEE DANBO",
+   "tags": {
+    "name": "FIRST HILLS COFFEE DANBO",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5722856421",
+   "lat": 35.689088,
+   "lon": 139.69707,
+   "kind": "amenity/restaurant",
+   "name": "fish grills",
+   "tags": {
+    "name": "fish grills",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/8180473318",
+   "lat": 35.688658,
+   "lon": 139.700637,
+   "kind": "amenity/fast_food",
+   "name": "FLIPPER'S STAND NEWoMan新宿店",
+   "tags": {
+    "name": "FLIPPER'S STAND NEWoMan新宿店",
+    "amenity": "fast_food",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+81 3-6685-3311"
+   }
+  },
+  {
+   "id": "node/6268114991",
+   "lat": 35.689999,
+   "lon": 139.701459,
+   "kind": "shop/variety_store",
+   "name": "Flying Tiger Copenhagen",
+   "tags": {
+    "name": "Flying Tiger Copenhagen",
+    "shop": "variety_store"
+   }
+  },
+  {
+   "id": "way/232497186",
+   "lat": 35.68743,
+   "lon": 139.699619,
+   "kind": "amenity/food_court",
+   "name": "FOOD HALL BLAST",
+   "tags": {
+    "name": "FOOD HALL BLAST",
+    "amenity": "food_court"
+   }
+  },
+  {
+   "id": "node/9670121889",
+   "lat": 35.687705,
+   "lon": 139.697374,
+   "kind": "amenity/cafe",
+   "name": "Forest",
+   "tags": {
+    "name": "Forest",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2146107975",
+   "lat": 35.679451,
+   "lon": 139.686998,
+   "kind": "shop/supermarket",
+   "name": "Freshfoodsアカマツ",
+   "tags": {
+    "name": "Freshfoodsアカマツ",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/2146027478",
+   "lat": 35.687631,
+   "lon": 139.69768,
+   "kind": "amenity/cafe",
+   "name": "Friend",
+   "tags": {
+    "name": "Friend",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5533360937",
+   "lat": 35.692584,
+   "lon": 139.69269,
+   "kind": "tourism/artwork",
+   "name": "From One Place to Another From One Material to Another Passages In and Out",
+   "tags": {
+    "name": "From One Place to Another From One Material to Another Passages In and Out",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/2636351323",
+   "lat": 35.693829,
+   "lon": 139.694023,
+   "kind": "shop/greengrocer",
+   "name": "FRUIT SHOP kanno",
+   "tags": {
+    "name": "FRUIT SHOP kanno",
+    "shop": "greengrocer"
+   }
+  },
+  {
+   "id": "node/6612914285",
+   "lat": 35.680284,
+   "lon": 139.686958,
+   "kind": "amenity/cafe",
+   "name": "fuzkue",
+   "tags": {
+    "name": "fuzkue",
+    "amenity": "cafe",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/6126581807",
+   "lat": 35.689872,
+   "lon": 139.701532,
+   "kind": "shop/clothes",
+   "name": "Gap",
+   "tags": {
+    "name": "Gap",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14197823935",
+   "lat": 35.688693,
+   "lon": 139.702093,
+   "kind": "amenity/cafe",
+   "name": "Garden House",
+   "tags": {
+    "name": "Garden House",
+    "amenity": "cafe",
+    "addr:housenumber": "6",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/13321018132",
+   "lat": 35.689519,
+   "lon": 139.697417,
+   "kind": "leisure/amusement_arcade",
+   "name": "GiGO",
+   "tags": {
+    "name": "GiGO",
+    "leisure": "amusement_arcade"
+   }
+  },
+  {
+   "id": "node/4957686538",
+   "lat": 35.695153,
+   "lon": 139.701364,
+   "kind": "leisure/amusement_arcade",
+   "name": "GiGO",
+   "tags": {
+    "name": "GiGO",
+    "leisure": "amusement_arcade",
+    "opening_hours": "Mo-Su,PH 10:00-24:00"
+   }
+  },
+  {
+   "id": "way/673402122",
+   "lat": 35.690081,
+   "lon": 139.699114,
+   "kind": "shop/confectionery",
+   "name": "Gin no Budo",
+   "tags": {
+    "name": "Gin no Budo",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "id": "node/13584615312",
+   "lat": 35.691572,
+   "lon": 139.702981,
+   "kind": "shop/yes",
+   "name": "Ginza Diamond Shiraishi",
+   "tags": {
+    "name": "Ginza Diamond Shiraishi",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/1905045603",
+   "lat": 35.691138,
+   "lon": 139.70255,
+   "kind": "amenity/restaurant",
+   "name": "Ginza Lion",
+   "tags": {
+    "name": "Ginza Lion",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5420239942",
+   "lat": 35.691455,
+   "lon": 139.67868,
+   "kind": "shop/second_hand",
+   "name": "GINZA PARIS",
+   "tags": {
+    "name": "GINZA PARIS",
+    "shop": "second_hand"
+   }
+  },
+  {
+   "id": "node/11559099722",
+   "lat": 35.695085,
+   "lon": 139.702981,
+   "kind": "amenity/bar",
+   "name": "Girl's Bar nomnom",
+   "tags": {
+    "name": "Girl's Bar nomnom",
+    "amenity": "bar",
+    "addr:housenumber": "1",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/13472577519",
+   "lat": 35.685877,
+   "lon": 139.692932,
+   "kind": "office/yes",
+   "name": "GMOオフィスサポート株式会社",
+   "tags": {
+    "name": "GMOオフィスサポート株式会社",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "node/7926531301",
+   "lat": 35.695059,
+   "lon": 139.696811,
+   "kind": "amenity/restaurant",
+   "name": "grill de icocca 新宿本店",
+   "tags": {
+    "name": "grill de icocca 新宿本店",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10925767712",
+   "lat": 35.689859,
+   "lon": 139.701405,
+   "kind": "shop/clothes",
+   "name": "GU",
+   "tags": {
+    "name": "GU",
+    "shop": "clothes",
+    "addr:housenumber": "1",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/13103172101",
+   "lat": 35.691399,
+   "lon": 139.703294,
+   "kind": "shop/clothes",
+   "name": "GU",
+   "tags": {
+    "name": "GU",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/13584878999",
+   "lat": 35.692492,
+   "lon": 139.701625,
+   "kind": "shop/yes",
+   "name": "Gucci",
+   "tags": {
+    "name": "Gucci",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/2197624230",
+   "lat": 35.692014,
+   "lon": 139.701996,
+   "kind": "shop/clothes",
+   "name": "Gucci",
+   "tags": {
+    "name": "Gucci",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6773671470",
+   "lat": 35.687535,
+   "lon": 139.702459,
+   "kind": "shop/clothes",
+   "name": "Gucci",
+   "tags": {
+    "name": "Gucci",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/14232210733",
+   "lat": 35.695069,
+   "lon": 139.701314,
+   "kind": "amenity/restaurant",
+   "name": "Haidilao Hot Pot",
+   "tags": {
+    "name": "Haidilao Hot Pot",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6970815098",
+   "lat": 35.682488,
+   "lon": 139.700032,
+   "kind": "shop/photo",
+   "name": "Hair Make & Photo STUDIO 250",
+   "tags": {
+    "name": "Hair Make & Photo STUDIO 250",
+    "shop": "photo",
+    "craft": "photographer",
+    "addr:housenumber": "11",
+    "addr:city": "渋谷区",
+    "phone": "+81 3-6413-0025"
+   }
+  },
+  {
+   "id": "node/5430894530",
+   "lat": 35.687253,
+   "lon": 139.703869,
+   "kind": "shop/hairdresser",
+   "name": "HAIR STATION",
+   "tags": {
+    "name": "HAIR STATION",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/11741212629",
+   "lat": 35.694566,
+   "lon": 139.698585,
+   "kind": "shop/music",
+   "name": "Hal's Record",
+   "tags": {
+    "name": "Hal's Record",
+    "shop": "music",
+    "addr:housenumber": "17",
+    "addr:postcode": "160-0023",
+    "opening_hours": "12:00-20:00",
+    "website": "http://www.hals-jazz.com/"
+   }
+  },
+  {
+   "id": "node/12712686942",
+   "lat": 35.695215,
+   "lon": 139.698132,
+   "kind": "amenity/restaurant",
+   "name": "Hanabiya",
+   "tags": {
+    "name": "Hanabiya",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/851693618",
+   "lat": 35.690442,
+   "lon": 139.684293,
+   "kind": "shop/florist",
+   "name": "hanamidori-ハナミドリ-",
+   "tags": {
+    "name": "hanamidori-ハナミドリ-",
+    "shop": "florist"
+   }
+  },
+  {
+   "id": "node/13284323534",
+   "lat": 35.691071,
+   "lon": 139.699124,
+   "kind": "amenity/cafe",
+   "name": "Happy Lemon",
+   "tags": {
+    "name": "Happy Lemon",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5455346322",
+   "lat": 35.694629,
+   "lon": 139.70054,
+   "kind": "amenity/restaurant",
+   "name": "Harebare Pecori Shinjuku",
+   "tags": {
+    "name": "Harebare Pecori Shinjuku",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2686458999",
+   "lat": 35.686586,
+   "lon": 139.69671,
+   "kind": "leisure/sports_centre",
+   "name": "HEARTS MMA",
+   "tags": {
+    "name": "HEARTS MMA",
+    "leisure": "sports_centre",
+    "website": "https://www.hearts-mma.com"
+   }
+  },
+  {
+   "id": "node/11330579425",
+   "lat": 35.682954,
+   "lon": 139.690906,
+   "kind": "tourism/gallery",
+   "name": "Hellogallerytokyo",
+   "tags": {
+    "name": "Hellogallerytokyo",
+    "tourism": "gallery",
+    "addr:housenumber": "28-7",
+    "addr:postcode": "151-0053",
+    "addr:city": "渋谷区"
+   }
+  },
+  {
+   "id": "node/5533360932",
+   "lat": 35.693088,
+   "lon": 139.693306,
+   "kind": "tourism/artwork",
+   "name": "Hierapolis",
+   "tags": {
+    "name": "Hierapolis",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/158802528",
+   "lat": 35.692697,
+   "lon": 139.691093,
+   "kind": "tourism/hotel",
+   "name": "Hilton Tokyo",
+   "tags": {
+    "name": "Hilton Tokyo",
+    "tourism": "hotel",
+    "addr:housenumber": "2",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "phone": "+81 3 334 45111",
+    "website": "https://www.hilton.com/en/hotels/tyohitw-hilton-tokyo/"
+   }
+  },
+  {
+   "id": "node/2636351338",
+   "lat": 35.693772,
+   "lon": 139.694111,
+   "kind": "shop/travel_agency",
+   "name": "HIS東日本ビザセンター",
+   "tags": {
+    "name": "HIS東日本ビザセンター",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/5053708756",
+   "lat": 35.696033,
+   "lon": 139.701328,
+   "kind": "amenity/cafe",
+   "name": "Hona Cafe ホナカフェ 新宿シネシティ広場店",
+   "tags": {
+    "name": "Hona Cafe ホナカフェ 新宿シネシティ広場店",
+    "amenity": "cafe",
+    "addr:housenumber": "2",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/10735223566",
+   "lat": 35.693888,
+   "lon": 139.702289,
+   "kind": "tourism/hotel",
+   "name": "HOTEL FINE",
+   "tags": {
+    "name": "HOTEL FINE",
+    "tourism": "hotel",
+    "addr:housenumber": "11",
+    "phone": "+81 3 5292 9886",
+    "website": "https://fine-shinjuku.tokyo/"
+   }
+  },
+  {
+   "id": "node/10821044006",
+   "lat": 35.695915,
+   "lon": 139.700799,
+   "kind": "tourism/hotel",
+   "name": "HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel",
+   "tags": {
+    "name": "HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel",
+    "tourism": "hotel",
+    "website": "https://www.tokyu-kabukicho-tower.jp/hotelgroove/"
+   }
+  },
+  {
+   "id": "node/1887528670",
+   "lat": 35.690252,
+   "lon": 139.702068,
+   "kind": "amenity/pub",
+   "name": "HUB",
+   "tags": {
+    "name": "HUB",
+    "amenity": "pub",
+    "contact:phone": "+81 3-5379-1949"
+   }
+  },
+  {
+   "id": "node/5038351363",
+   "lat": 35.693523,
+   "lon": 139.702798,
+   "kind": "amenity/pub",
+   "name": "HUB",
+   "tags": {
+    "name": "HUB",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13304640596",
+   "lat": 35.682617,
+   "lon": 139.687122,
+   "kind": "amenity/pub",
+   "name": "HUB東京オペラシティ店",
+   "tags": {
+    "name": "HUB東京オペラシティ店",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/475090935",
+   "lat": 35.693828,
+   "lon": 139.698057,
+   "kind": "tourism/hotel",
+   "name": "Ibis",
+   "tags": {
+    "name": "Ibis",
+    "tourism": "hotel",
+    "addr:housenumber": "5",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "opening_hours": "24/7",
+    "phone": "+81-3-3361-1111",
+    "website": "https://www.accorhotels.com/it/hotel-8620-ibis-tokyo-shinjuku/index.shtml"
+   }
+  },
+  {
+   "id": "node/4739538560",
+   "lat": 35.689665,
+   "lon": 139.700585,
+   "kind": "amenity/photo_booth",
+   "name": "ID photo booth",
+   "tags": {
+    "name": "ID photo booth",
+    "amenity": "photo_booth"
+   }
+  },
+  {
+   "id": "node/7944016528",
+   "lat": 35.689371,
+   "lon": 139.687654,
+   "kind": "amenity/restaurant",
+   "name": "INDIAN CURRY＆BAR ナマステヒマール",
+   "tags": {
+    "name": "INDIAN CURRY＆BAR ナマステヒマール",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4881021021",
+   "lat": 35.691576,
+   "lon": 139.70363,
+   "kind": "shop/clothes",
+   "name": "Intimissimi",
+   "tags": {
+    "name": "Intimissimi",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/2389061731",
+   "lat": 35.689942,
+   "lon": 139.696708,
+   "kind": "amenity/restaurant",
+   "name": "inton",
+   "tags": {
+    "name": "inton",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7943537864",
+   "lat": 35.689574,
+   "lon": 139.683472,
+   "kind": "amenity/pub",
+   "name": "Irish Pub Peter Cole 西新宿本店",
+   "tags": {
+    "name": "Irish Pub Peter Cole 西新宿本店",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/3200986957",
+   "lat": 35.69594,
+   "lon": 139.700122,
+   "kind": "amenity/restaurant",
+   "name": "Italian Tomato Cafe Jr.",
+   "tags": {
+    "name": "Italian Tomato Cafe Jr.",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7013173646",
+   "lat": 35.695432,
+   "lon": 139.692961,
+   "kind": "office/company",
+   "name": "ITグループ株式会社",
+   "tags": {
+    "name": "ITグループ株式会社",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/13468034501",
+   "lat": 35.692438,
+   "lon": 139.701814,
+   "kind": "healthcare/optometrist",
+   "name": "J contact Shinjuku",
+   "tags": {
+    "name": "J contact Shinjuku",
+    "healthcare": "optometrist",
+    "opening_hours": "Mo-Fr 11:30-21:00; Su 11:00-19:00; Sa 11:30-20:00"
+   }
+  },
+  {
+   "id": "way/1238106980",
+   "lat": 35.692201,
+   "lon": 139.702211,
+   "kind": "shop/ticket",
+   "name": "J・マーケット",
+   "tags": {
+    "name": "J・マーケット",
+    "shop": "ticket",
+    "phone": "+81 3 5360 6821;+81 3 5360 6822"
+   }
+  },
+  {
+   "id": "way/1238390240",
+   "lat": 35.69266,
+   "lon": 139.702407,
+   "kind": "amenity/vending_machine",
+   "name": "Ｊ・マーケット",
+   "tags": {
+    "name": "Ｊ・マーケット",
+    "amenity": "vending_machine",
+    "opening_hours": "06:00-22:40",
+    "website": "https://j-market.co.jp/shop/vendingmachine"
+   }
+  },
+  {
+   "id": "node/5763313590",
+   "lat": 35.688567,
+   "lon": 139.702534,
+   "kind": "amenity/restaurant",
+   "name": "J.S. BURGERS CAFE",
+   "tags": {
+    "name": "J.S. BURGERS CAFE",
+    "amenity": "restaurant",
+    "addr:housenumber": "3F",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Fr 11:00-23:00; Sa 10:30-23:00; Su,PH 10:30-22:30",
+    "phone": "+81-3-5367-0185",
+    "website": "http://burgers.journal-standard.jp/"
+   }
+  },
+  {
+   "id": "node/7278447519",
+   "lat": 35.691981,
+   "lon": 139.703567,
+   "kind": "amenity/cafe",
+   "name": "J.S.BURGERS CAFE",
+   "tags": {
+    "name": "J.S.BURGERS CAFE",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/7926531299",
+   "lat": 35.695206,
+   "lon": 139.697171,
+   "kind": "shop/hairdresser",
+   "name": "JAPON",
+   "tags": {
+    "name": "JAPON",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/7926531300",
+   "lat": 35.695432,
+   "lon": 139.696757,
+   "kind": "shop/hairdresser",
+   "name": "JAPON",
+   "tags": {
+    "name": "JAPON",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13738652977",
+   "lat": 35.689834,
+   "lon": 139.702213,
+   "kind": "amenity/nightclub",
+   "name": "Jazz Barサムライ",
+   "tags": {
+    "name": "Jazz Barサムライ",
+    "amenity": "nightclub",
+    "website": "https://samurai.favy.jp/"
+   }
+  },
+  {
+   "id": "node/2189558195",
+   "lat": 35.685601,
+   "lon": 139.693296,
+   "kind": "shop/hairdresser",
+   "name": "JIKU",
+   "tags": {
+    "name": "JIKU",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/13112349769",
+   "lat": 35.690243,
+   "lon": 139.6992,
+   "kind": "amenity/ticket_validator",
+   "name": "JR Central West Exit",
+   "tags": {
+    "name": "JR Central West Exit",
+    "amenity": "ticket_validator"
+   }
+  },
+  {
+   "id": "node/5073455396",
+   "lat": 35.690386,
+   "lon": 139.699825,
+   "kind": "amenity/ticket_validator",
+   "name": "JR Central West Exit",
+   "tags": {
+    "name": "JR Central West Exit",
+    "amenity": "ticket_validator"
+   }
+  },
+  {
+   "id": "node/10802648709",
+   "lat": 35.691757,
+   "lon": 139.700963,
+   "kind": "tourism/information",
+   "name": "JR East Service Center",
+   "tags": {
+    "name": "JR East Service Center",
+    "tourism": "information",
+    "office": "yes"
+   }
+  },
+  {
+   "id": "way/541888592",
+   "lat": 35.688436,
+   "lon": 139.700628,
+   "kind": "shop/travel_agency",
+   "name": "JR East Travel Service Centre",
+   "tags": {
+    "name": "JR East Travel Service Centre",
+    "shop": "travel_agency"
+   }
+  },
+  {
+   "id": "node/13112349768",
+   "lat": 35.69018,
+   "lon": 139.699297,
+   "kind": "amenity/vending_machine",
+   "name": "JR Line",
+   "tags": {
+    "name": "JR Line",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/11730153068",
+   "lat": 35.690203,
+   "lon": 139.699826,
+   "kind": "amenity/ticket_validator",
+   "name": "JR・小田急乗換口",
+   "tags": {
+    "name": "JR・小田急乗換口",
+    "amenity": "ticket_validator"
+   }
+  },
+  {
+   "id": "node/4774467784",
+   "lat": 35.685692,
+   "lon": 139.699914,
+   "kind": "amenity/hospital",
+   "name": "JR東京総合病院",
+   "tags": {
+    "name": "JR東京総合病院",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "addr:housenumber": "3",
+    "addr:city": "新宿区",
+    "website": "https://www.jreast.co.jp/hospital/"
+   }
+  },
+  {
+   "id": "node/11279563225",
+   "lat": 35.696012,
+   "lon": 139.700999,
+   "kind": "amenity/fast_food",
+   "name": "KABUKI BURGER&TACOS",
+   "tags": {
+    "name": "KABUKI BURGER&TACOS",
+    "amenity": "fast_food",
+    "opening_hours": "12:00-23:00"
+   }
+  },
+  {
+   "id": "node/13449122972",
+   "lat": 35.696665,
+   "lon": 139.70067,
+   "kind": "amenity/restaurant",
+   "name": "KABUKI 寿司",
+   "tags": {
+    "name": "KABUKI 寿司",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13108688248",
+   "lat": 35.696148,
+   "lon": 139.700409,
+   "kind": "amenity/music_venue",
+   "name": "Kabukicho Street Live",
+   "tags": {
+    "name": "Kabukicho Street Live",
+    "amenity": "music_venue",
+    "website": "https://www.tokyu-kabukicho-tower.jp/special/?spcd=000016"
+   }
+  },
+  {
+   "id": "node/7169620392",
+   "lat": 35.693123,
+   "lon": 139.699514,
+   "kind": "amenity/restaurant",
+   "name": "kabuto Eel Pissed Alley",
+   "tags": {
+    "name": "kabuto Eel Pissed Alley",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7175725887",
+   "lat": 35.693114,
+   "lon": 139.699527,
+   "kind": "amenity/restaurant",
+   "name": "Kabuto Eel, pissed Alley",
+   "tags": {
+    "name": "Kabuto Eel, pissed Alley",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14232210731",
+   "lat": 35.692485,
+   "lon": 139.703238,
+   "kind": "shop/tobacco",
+   "name": "Kagaya",
+   "tags": {
+    "name": "Kagaya",
+    "shop": "tobacco"
+   }
+  },
+  {
+   "id": "node/14232210732",
+   "lat": 35.692518,
+   "lon": 139.703156,
+   "kind": "shop/tobacco",
+   "name": "Kagaya Second",
+   "tags": {
+    "name": "Kagaya Second",
+    "shop": "tobacco"
+   }
+  },
+  {
+   "id": "node/2146107918",
+   "lat": 35.679597,
+   "lon": 139.68695,
+   "kind": "amenity/restaurant",
+   "name": "Kalika",
+   "tags": {
+    "name": "Kalika",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5580334189",
+   "lat": 35.690995,
+   "lon": 139.689093,
+   "kind": "tourism/artwork",
+   "name": "Kami",
+   "tags": {
+    "name": "Kami",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6344743585",
+   "lat": 35.693911,
+   "lon": 139.701376,
+   "kind": "amenity/restaurant",
+   "name": "Kappa Zushi",
+   "tags": {
+    "name": "Kappa Zushi",
+    "amenity": "restaurant",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/14138311464",
+   "lat": 35.694748,
+   "lon": 139.703004,
+   "kind": "amenity/restaurant",
+   "name": "Katsuプリポー",
+   "tags": {
+    "name": "Katsuプリポー",
+    "amenity": "restaurant",
+    "phone": "+81-3-3209-2929",
+    "website": "https://prettyporkfactory.com/"
+   }
+  },
+  {
+   "id": "node/1420800633",
+   "lat": 35.687513,
+   "lon": 139.694856,
+   "kind": "amenity/post_office",
+   "name": "KDDIビル内郵便局",
+   "tags": {
+    "name": "KDDIビル内郵便局",
+    "amenity": "post_office",
+    "addr:housenumber": "3",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "relation/9360288",
+   "lat": 35.690029,
+   "lon": 139.699233,
+   "kind": "shop/department_store",
+   "name": "Keio Department Store Shinjuku",
+   "tags": {
+    "name": "Keio Department Store Shinjuku",
+    "shop": "department_store",
+    "opening_hours": "10:00-20:30"
+   }
+  },
+  {
+   "id": "relation/9360289",
+   "lat": 35.690142,
+   "lon": 139.699257,
+   "kind": "shop/department_store",
+   "name": "Keio Department Store Shinjuku",
+   "tags": {
+    "name": "Keio Department Store Shinjuku",
+    "shop": "department_store",
+    "opening_hours": "10:00-20:30"
+   }
+  },
+  {
+   "id": "way/673402120",
+   "lat": 35.690447,
+   "lon": 139.699129,
+   "kind": "shop/department_store",
+   "name": "Keio Department Store Shinjuku",
+   "tags": {
+    "name": "Keio Department Store Shinjuku",
+    "shop": "department_store",
+    "opening_hours": "10:00-20:30"
+   }
+  },
+  {
+   "id": "node/13094397213",
+   "lat": 35.690199,
+   "lon": 139.699045,
+   "kind": "amenity/vending_machine",
+   "name": "Keio Line",
+   "tags": {
+    "name": "Keio Line",
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "id": "node/6283238927",
+   "lat": 35.689659,
+   "lon": 139.69868,
+   "kind": "office/company",
+   "name": "Keio Mall MALL Service Center",
+   "tags": {
+    "name": "Keio Mall MALL Service Center",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/5561328322",
+   "lat": 35.690532,
+   "lon": 139.693597,
+   "kind": "tourism/hotel",
+   "name": "keio plaza hotel",
+   "tags": {
+    "name": "keio plaza hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/10992452105",
+   "lat": 35.690142,
+   "lon": 139.699178,
+   "kind": "shop/department_store",
+   "name": "Keith Department",
+   "tags": {
+    "name": "Keith Department",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/13377837901",
+   "lat": 35.691669,
+   "lon": 139.687293,
+   "kind": "amenity/restaurant",
+   "name": "KHANA Indian Restaurant",
+   "tags": {
+    "name": "KHANA Indian Restaurant",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:30-14:30, 17:00-01:30"
+   }
+  },
+  {
+   "id": "way/1238390241",
+   "lat": 35.69265,
+   "lon": 139.702401,
+   "kind": "amenity/photo_booth",
+   "name": "Ki-Re-i",
+   "tags": {
+    "name": "Ki-Re-i",
+    "amenity": "photo_booth",
+    "website": "https://www.dnpphoto.jp/CGI/search/detail.cgi?seq=0523737"
+   }
+  },
+  {
+   "id": "node/2394954916",
+   "lat": 35.683856,
+   "lon": 139.683632,
+   "kind": "amenity/restaurant",
+   "name": "kikuya",
+   "tags": {
+    "name": "kikuya",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10177439762",
+   "lat": 35.690537,
+   "lon": 139.703179,
+   "kind": "shop/second_hand",
+   "name": "Kind",
+   "tags": {
+    "name": "Kind",
+    "shop": "second_hand"
+   }
+  },
+  {
+   "id": "node/2390973842",
+   "lat": 35.69418,
+   "lon": 139.694077,
+   "kind": "shop/copyshop",
+   "name": "Kinko's",
+   "tags": {
+    "name": "Kinko's",
+    "shop": "copyshop"
+   }
+  },
+  {
+   "id": "node/6056508985",
+   "lat": 35.688879,
+   "lon": 139.702146,
+   "kind": "amenity/restaurant",
+   "name": "Kirin City Restaurant",
+   "tags": {
+    "name": "Kirin City Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6056508986",
+   "lat": 35.690216,
+   "lon": 139.701507,
+   "kind": "amenity/restaurant",
+   "name": "KIRIN CITY Restaurant",
+   "tags": {
+    "name": "KIRIN CITY Restaurant",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5580334188",
+   "lat": 35.690667,
+   "lon": 139.689039,
+   "kind": "tourism/artwork",
+   "name": "Kizuna",
+   "tags": {
+    "name": "Kizuna",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6657572885",
+   "lat": 35.688937,
+   "lon": 139.697986,
+   "kind": "amenity/restaurant",
+   "name": "Koji Ara",
+   "tags": {
+    "name": "Koji Ara",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13584878997",
+   "lat": 35.692455,
+   "lon": 139.70241,
+   "kind": "shop/yes",
+   "name": "Komehyo",
+   "tags": {
+    "name": "Komehyo",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/13284323535",
+   "lat": 35.692865,
+   "lon": 139.699006,
+   "kind": "shop/second_hand",
+   "name": "KOMEHYO",
+   "tags": {
+    "name": "KOMEHYO",
+    "shop": "second_hand"
+   }
+  },
+  {
+   "id": "node/5896461385",
+   "lat": 35.688276,
+   "lon": 139.698978,
+   "kind": "shop/pawnbroker",
+   "name": "Komehyo Purchase Center",
+   "tags": {
+    "name": "Komehyo Purchase Center",
+    "shop": "pawnbroker",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "+81 3-5351-0488",
+    "website": "https://www.komehyo.co.jp/store/kc-shinjuku-south"
+   }
+  },
+  {
+   "id": "node/5982792687",
+   "lat": 35.69298,
+   "lon": 139.701569,
+   "kind": "amenity/restaurant",
+   "name": "Kouriou Ramen",
+   "tags": {
+    "name": "Kouriou Ramen",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7012865109",
+   "lat": 35.696066,
+   "lon": 139.692633,
+   "kind": "amenity/school",
+   "name": "KTCおおぞら高等学院 東京キャンパス",
+   "tags": {
+    "name": "KTCおおぞら高等学院 東京キャンパス",
+    "amenity": "school",
+    "website": "https://www.ktc-school.com/campus/shinjuku/"
+   }
+  },
+  {
+   "id": "node/6418076185",
+   "lat": 35.694648,
+   "lon": 139.702822,
+   "kind": "amenity/restaurant",
+   "name": "Kushikatsu Dengana",
+   "tags": {
+    "name": "Kushikatsu Dengana",
+    "amenity": "restaurant",
+    "addr:housenumber": "1",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Fr 17:00-05:00; Sa 13:00-05:00; Su 13:00-23:30",
+    "phone": "+81 3-3209-2011"
+   }
+  },
+  {
+   "id": "node/12706173478",
+   "lat": 35.687521,
+   "lon": 139.702558,
+   "kind": "amenity/restaurant",
+   "name": "Kyoto Kiyomizu Wagyu Yaero",
+   "tags": {
+    "name": "Kyoto Kiyomizu Wagyu Yaero",
+    "amenity": "restaurant",
+    "addr:housenumber": "2",
+    "addr:postcode": "151-0051",
+    "addr:city": "渋谷区",
+    "opening_hours": "Mo-Fr 11:00-17:00,Sa-Su 11:00-21:00",
+    "phone": "03-6273-1529",
+    "website": "https://www.google.com/search?q=%E6%96%B0%E5%AE%BF%E9%AB%98%E5%B3%B6%E5%B1%8B%E5%85%AB%E9%87%8D%E9%83%8E&rlz=1C5CHFA_enJP1141JP1144&oq=%E6%96%B0%E5%AE%BF%E9%AB%98%E5%B3%B6%E5%B1%8B%E5%85%AB%E9%87%8D%E"
+   }
+  },
+  {
+   "id": "node/4316519393",
+   "lat": 35.689733,
+   "lon": 139.694381,
+   "kind": "amenity/restaurant",
+   "name": "Kyubei Sushi at Keio Plaza Hotel",
+   "tags": {
+    "name": "Kyubei Sushi at Keio Plaza Hotel",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/2315770512",
+   "lat": 35.689227,
+   "lon": 139.70237,
+   "kind": "shop/outdoor",
+   "name": "L-Breath",
+   "tags": {
+    "name": "L-Breath",
+    "shop": "outdoor",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa,Su,PH 10:00-22:00"
+   }
+  },
+  {
+   "id": "node/1494170773",
+   "lat": 35.688683,
+   "lon": 139.697773,
+   "kind": "shop/electronics",
+   "name": "LABI",
+   "tags": {
+    "name": "LABI",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/1725346495",
+   "lat": 35.688522,
+   "lon": 139.697978,
+   "kind": "shop/computer",
+   "name": "LABI",
+   "tags": {
+    "name": "LABI",
+    "shop": "computer"
+   }
+  },
+  {
+   "id": "relation/16282074",
+   "lat": 35.691197,
+   "lon": 139.701564,
+   "kind": "shop/cosmetics",
+   "name": "Laline",
+   "tags": {
+    "name": "Laline",
+    "shop": "cosmetics",
+    "phone": "+81-3-6380-6381",
+    "website": "https://www.laline.jp"
+   }
+  },
+  {
+   "id": "node/5032182223",
+   "lat": 35.692522,
+   "lon": 139.699656,
+   "kind": "amenity/restaurant",
+   "name": "LaPausa",
+   "tags": {
+    "name": "LaPausa",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6283912726",
+   "lat": 35.688984,
+   "lon": 139.70208,
+   "kind": "amenity/cafe",
+   "name": "Le Café de Joël Robuchon",
+   "tags": {
+    "name": "Le Café de Joël Robuchon",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/6283912727",
+   "lat": 35.689011,
+   "lon": 139.702053,
+   "kind": "shop/bakery",
+   "name": "Le Pain de Joël Robuchon",
+   "tags": {
+    "name": "Le Pain de Joël Robuchon",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/3807698039",
+   "lat": 35.693144,
+   "lon": 139.694484,
+   "kind": "tourism/artwork",
+   "name": "Le Stelle di Tokyo",
+   "tags": {
+    "name": "Le Stelle di Tokyo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5533360934",
+   "lat": 35.692484,
+   "lon": 139.692321,
+   "kind": "tourism/artwork",
+   "name": "Le Stelle di Tokyo",
+   "tags": {
+    "name": "Le Stelle di Tokyo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5533360935",
+   "lat": 35.69276,
+   "lon": 139.694173,
+   "kind": "tourism/artwork",
+   "name": "Le Stelle di Tokyo",
+   "tags": {
+    "name": "Le Stelle di Tokyo",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/9203639186",
+   "lat": 35.692185,
+   "lon": 139.697292,
+   "kind": "amenity/prep_school",
+   "name": "LEC 東京リーガルマインド",
+   "tags": {
+    "name": "LEC 東京リーガルマインド",
+    "amenity": "prep_school"
+   }
+  },
+  {
+   "id": "node/13175577365",
+   "lat": 35.693789,
+   "lon": 139.702899,
+   "kind": "amenity/brothel",
+   "name": "Lemon girls",
+   "tags": {
+    "name": "Lemon girls",
+    "amenity": "brothel",
+    "opening_hours": "07:00-24:00",
+    "phone": "+81-3-5272-0013",
+    "website": "https://lemon-girls.com/top/"
+   }
+  },
+  {
+   "id": "node/13584615311",
+   "lat": 35.691633,
+   "lon": 139.70284,
+   "kind": "shop/clothes",
+   "name": "Levi's",
+   "tags": {
+    "name": "Levi's",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/4294054602",
+   "lat": 35.680122,
+   "lon": 139.686287,
+   "kind": "amenity/cafe",
+   "name": "LIBRE",
+   "tags": {
+    "name": "LIBRE",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/4527104489",
+   "lat": 35.686048,
+   "lon": 139.698492,
+   "kind": "amenity/restaurant",
+   "name": "Lima, vegan restaurant and store",
+   "tags": {
+    "name": "Lima, vegan restaurant and store",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5999384235",
+   "lat": 35.682234,
+   "lon": 139.696414,
+   "kind": "amenity/restaurant",
+   "name": "Lion Curry",
+   "tags": {
+    "name": "Lion Curry",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13464187301",
+   "lat": 35.694056,
+   "lon": 139.699136,
+   "kind": "amenity/bar",
+   "name": "Liquid Ruby",
+   "tags": {
+    "name": "Liquid Ruby",
+    "amenity": "bar",
+    "opening_hours": "Mo-Fr 18:00-02:00; Sa 18:00-01:00",
+    "phone": "03-6908-6664"
+   }
+  },
+  {
+   "id": "node/2401367158",
+   "lat": 35.694334,
+   "lon": 139.682101,
+   "kind": "amenity/cafe",
+   "name": "Live cafe 以心伝心",
+   "tags": {
+    "name": "Live cafe 以心伝心",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13627088759",
+   "lat": 35.691398,
+   "lon": 139.701184,
+   "kind": "shop/clothes",
+   "name": "Liz Lisa",
+   "tags": {
+    "name": "Liz Lisa",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/5731392521",
+   "lat": 35.683934,
+   "lon": 139.700231,
+   "kind": "tourism/apartment",
+   "name": "Location Shinjuku",
+   "tags": {
+    "name": "Location Shinjuku",
+    "tourism": "apartment"
+   }
+  },
+  {
+   "id": "node/6135309305",
+   "lat": 35.697677,
+   "lon": 139.683557,
+   "kind": "amenity/pub",
+   "name": "LODI",
+   "tags": {
+    "name": "LODI",
+    "amenity": "pub",
+    "website": "http://www.lodi-tokyo.com/"
+   }
+  },
+  {
+   "id": "node/7031929788",
+   "lat": 35.695867,
+   "lon": 139.701669,
+   "kind": "office/lawyer",
+   "name": "Loop heen en terug",
+   "tags": {
+    "name": "Loop heen en terug",
+    "office": "lawyer"
+   }
+  },
+  {
+   "id": "node/3807698033",
+   "lat": 35.692834,
+   "lon": 139.69426,
+   "kind": "tourism/artwork",
+   "name": "LOVE",
+   "tags": {
+    "name": "LOVE",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/13433413986",
+   "lat": 35.694277,
+   "lon": 139.702763,
+   "kind": "amenity/brothel",
+   "name": "Lovely Hand",
+   "tags": {
+    "name": "Lovely Hand",
+    "amenity": "brothel",
+    "opening_hours": "Mo-Su 10:00-05:00",
+    "phone": "＋81 80 4851 4400",
+    "contact:phone": "03-6457-6264",
+    "website": "https://lovely-hand.net/"
+   }
+  },
+  {
+   "id": "node/2212899177",
+   "lat": 35.687212,
+   "lon": 139.697524,
+   "kind": "amenity/pub",
+   "name": "LUCIAN",
+   "tags": {
+    "name": "LUCIAN",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13375198221",
+   "lat": 35.688622,
+   "lon": 139.6999,
+   "kind": "amenity/fast_food",
+   "name": "Luke's Lobster",
+   "tags": {
+    "name": "Luke's Lobster",
+    "amenity": "fast_food",
+    "opening_hours": "09:00-21:00"
+   }
+  },
+  {
+   "id": "node/7278447520",
+   "lat": 35.691961,
+   "lon": 139.703599,
+   "kind": "amenity/cafe",
+   "name": "LUKE'S LOBSTER",
+   "tags": {
+    "name": "LUKE'S LOBSTER",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/5999384234",
+   "lat": 35.683983,
+   "lon": 139.700529,
+   "kind": "amenity/cafe",
+   "name": "Lumba Lumba",
+   "tags": {
+    "name": "Lumba Lumba",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14197823936",
+   "lat": 35.688616,
+   "lon": 139.701203,
+   "kind": "amenity/events_venue",
+   "name": "LUMINE 0",
+   "tags": {
+    "name": "LUMINE 0",
+    "amenity": "events_venue",
+    "addr:housenumber": "55",
+    "addr:postcode": "151-0051",
+    "addr:city": "渋谷区",
+    "website": "https://www.lumine.ne.jp/luminezero/"
+   }
+  },
+  {
+   "id": "node/2389061724",
+   "lat": 35.689736,
+   "lon": 139.700582,
+   "kind": "shop/mall",
+   "name": "Lumine 2",
+   "tags": {
+    "name": "Lumine 2",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "node/7946442776",
+   "lat": 35.689609,
+   "lon": 139.685683,
+   "kind": "amenity/bar",
+   "name": "Lunette",
+   "tags": {
+    "name": "Lunette",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10925767788",
+   "lat": 35.691392,
+   "lon": 139.701815,
+   "kind": "shop/cosmetics",
+   "name": "Lush",
+   "tags": {
+    "name": "Lush",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/10804375005",
+   "lat": 35.693145,
+   "lon": 139.701273,
+   "kind": "shop/clothes",
+   "name": "MA*RS",
+   "tags": {
+    "name": "MA*RS",
+    "shop": "clothes",
+    "addr:housenumber": "6",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "website": "https://lilimpark.jp"
+   }
+  },
+  {
+   "id": "node/4881021421",
+   "lat": 35.691338,
+   "lon": 139.704391,
+   "kind": "shop/cosmetics",
+   "name": "MAC Cosmetics",
+   "tags": {
+    "name": "MAC Cosmetics",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "relation/16282077",
+   "lat": 35.691209,
+   "lon": 139.70148,
+   "kind": "shop/cosmetics",
+   "name": "MAC Cosmetics",
+   "tags": {
+    "name": "MAC Cosmetics",
+    "shop": "cosmetics",
+    "phone": "+81-3-5363-6000",
+    "website": "https://www.maccosmetics.jp"
+   }
+  },
+  {
+   "id": "node/7944299835",
+   "lat": 35.691874,
+   "lon": 139.686812,
+   "kind": "amenity/restaurant",
+   "name": "MAC丼丸",
+   "tags": {
+    "name": "MAC丼丸",
+    "amenity": "restaurant",
+    "addr:housenumber": "1",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 11:00-15:00",
+    "phone": "+81-3-6300-4298",
+    "website": "https://macdonmaru.com/"
+   }
+  },
+  {
+   "id": "node/10736188267",
+   "lat": 35.694723,
+   "lon": 139.702018,
+   "kind": "amenity/bar",
+   "name": "MAID in MA10",
+   "tags": {
+    "name": "MAID in MA10",
+    "amenity": "bar",
+    "addr:housenumber": "5",
+    "addr:postcode": "160-0021",
+    "addr:city": "新宿区"
+   }
+  },
+  {
+   "id": "node/7943582227",
+   "lat": 35.690623,
+   "lon": 139.684329,
+   "kind": "shop/clothes",
+   "name": "make-ai SHOWROOM",
+   "tags": {
+    "name": "make-ai SHOWROOM",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/11256948337",
+   "lat": 35.687133,
+   "lon": 139.703225,
+   "kind": "shop/sports",
+   "name": "Mammut",
+   "tags": {
+    "name": "Mammut",
+    "shop": "sports"
+   }
+  },
+  {
+   "id": "node/14134142128",
+   "lat": 35.689118,
+   "lon": 139.699119,
+   "kind": "amenity/restaurant",
+   "name": "Mango Tree Cafe",
+   "tags": {
+    "name": "Mango Tree Cafe",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14134142125",
+   "lat": 35.689449,
+   "lon": 139.697239,
+   "kind": "shop/camera",
+   "name": "Map Camera",
+   "tags": {
+    "name": "Map Camera",
+    "shop": "camera",
+    "addr:housenumber": "5",
+    "addr:postcode": "160-0023",
+    "addr:city": "新宿区",
+    "opening_hours": "11:00-19:00",
+    "phone": "+81 3 3342 3381",
+    "website": "https://www.mapcamera.com/html/shopinfo/shopinfo.html"
+   }
+  },
+  {
+   "id": "node/7013280050",
+   "lat": 35.696389,
+   "lon": 139.690977,
+   "kind": "amenity/restaurant",
+   "name": "MARGO 新宿グランドタワー店",
+   "tags": {
+    "name": "MARGO 新宿グランドタワー店",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/1933369878",
+   "lat": 35.691802,
+   "lon": 139.68839,
+   "kind": "shop/supermarket",
+   "name": "Maruetsu petit",
+   "tags": {
+    "name": "Maruetsu petit",
+    "shop": "supermarket"
+   }
+  },
+  {
+   "id": "node/4316501891",
+   "lat": 35.694514,
+   "lon": 139.698415,
+   "kind": "amenity/restaurant",
+   "name": "Marupin Yakitory",
+   "tags": {
+    "name": "Marupin Yakitory",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11953655925",
+   "lat": 35.696328,
+   "lon": 139.700696,
+   "kind": "amenity/studio",
+   "name": "MARZ",
+   "tags": {
+    "name": "MARZ",
+    "amenity": "studio"
+   }
+  },
+  {
+   "id": "node/13826549941",
+   "lat": 35.688718,
+   "lon": 139.702136,
+   "kind": "shop/deli",
+   "name": "Matcha Tokyo",
+   "tags": {
+    "name": "Matcha Tokyo",
+    "shop": "deli"
+   }
+  },
+  {
+   "id": "node/2199562136",
+   "lat": 35.683751,
+   "lon": 139.68982,
+   "kind": "shop/video",
+   "name": "MAX",
+   "tags": {
+    "name": "MAX",
+    "shop": "video"
+   }
+  },
+  {
+   "id": "node/7660008309",
+   "lat": 35.694021,
+   "lon": 139.697756,
+   "kind": "amenity/restaurant",
+   "name": "MEAT & WINE",
+   "tags": {
+    "name": "MEAT & WINE",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6011377090",
+   "lat": 35.690032,
+   "lon": 139.701985,
+   "kind": "shop/supermarket",
+   "name": "MEGAドン・キホーテ",
+   "tags": {
+    "name": "MEGAドン・キホーテ",
+    "shop": "supermarket",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/5211209422",
+   "lat": 35.691316,
+   "lon": 139.703457,
+   "kind": "amenity/ice_cream",
+   "name": "Menchie's",
+   "tags": {
+    "name": "Menchie's",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/4999012266",
+   "lat": 35.697493,
+   "lon": 139.693298,
+   "kind": "shop/car",
+   "name": "Mercedes-Benz",
+   "tags": {
+    "name": "Mercedes-Benz",
+    "shop": "car"
+   }
+  },
+  {
+   "id": "node/5532860840",
+   "lat": 35.69295,
+   "lon": 139.693633,
+   "kind": "tourism/artwork",
+   "name": "Meridiana",
+   "tags": {
+    "name": "Meridiana",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/6048659887",
+   "lat": 35.688279,
+   "lon": 139.702946,
+   "kind": "shop/sports",
+   "name": "Mic21",
+   "tags": {
+    "name": "Mic21",
+    "shop": "sports",
+    "addr:housenumber": "23",
+    "addr:postcode": "160-0022",
+    "addr:city": "新宿区",
+    "opening_hours": "Mo-Su 12:00-20:00",
+    "phone": "+81353638687",
+    "website": "https://www.mic21.com/"
+   }
+  },
+  {
+   "id": "node/13084246946",
+   "lat": 35.69456,
+   "lon": 139.702341,
+   "kind": "amenity/bar",
+   "name": "milkplanet",
+   "tags": {
+    "name": "milkplanet",
+    "amenity": "bar"
+   }
+  }
+ ]
+}
