@@ -5,14 +5,934 @@
   "lat": 35.89778,
   "lon": 14.5125
  },
- "radiusMeters": 1200,
- "limit": 300,
- "at": "2026-12-03T22:17:41.068Z",
+ "coverage": "city-bounds",
+ "adminLevel": null,
+ "boundary": {
+  "source": "Nominatim search, polygon_geojson",
+  "display": "Il-Belt Valletta, Reġjun Port, Malta",
+  "osm": "relation/7510580",
+  "at": "2026-12-04T07:39:27.991Z"
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     14.5055327,
+     35.8982698
+    ],
+    [
+     14.5060511,
+     35.8967207
+    ],
+    [
+     14.5062107,
+     35.8962801
+    ],
+    [
+     14.5064969,
+     35.896162
+    ],
+    [
+     14.5076297,
+     35.8956375
+    ],
+    [
+     14.5077733,
+     35.8955077
+    ],
+    [
+     14.5078311,
+     35.8954537
+    ],
+    [
+     14.5079244,
+     35.8953656
+    ],
+    [
+     14.5080524,
+     35.8952418
+    ],
+    [
+     14.5080984,
+     35.8952483
+    ],
+    [
+     14.5082093,
+     35.8952421
+    ],
+    [
+     14.5083253,
+     35.8951328
+    ],
+    [
+     14.5083056,
+     35.8945721
+    ],
+    [
+     14.5083855,
+     35.8938938
+    ],
+    [
+     14.5084785,
+     35.8937875
+    ],
+    [
+     14.508735,
+     35.8937015
+    ],
+    [
+     14.5088321,
+     35.8936817
+    ],
+    [
+     14.5090362,
+     35.8937278
+    ],
+    [
+     14.5095541,
+     35.8938489
+    ],
+    [
+     14.5101675,
+     35.8939374
+    ],
+    [
+     14.5104664,
+     35.8940046
+    ],
+    [
+     14.5106491,
+     35.8940717
+    ],
+    [
+     14.5107699,
+     35.894166
+    ],
+    [
+     14.5108332,
+     35.8941266
+    ],
+    [
+     14.5112116,
+     35.8938915
+    ],
+    [
+     14.511052,
+     35.8938381
+    ],
+    [
+     14.5106375,
+     35.8935513
+    ],
+    [
+     14.5110597,
+     35.8931489
+    ],
+    [
+     14.5113539,
+     35.8933095
+    ],
+    [
+     14.5116307,
+     35.8933558
+    ],
+    [
+     14.5123432,
+     35.8937131
+    ],
+    [
+     14.5124325,
+     35.8936376
+    ],
+    [
+     14.5124888,
+     35.8935949
+    ],
+    [
+     14.5127733,
+     35.8938426
+    ],
+    [
+     14.5128105,
+     35.8938125
+    ],
+    [
+     14.5128484,
+     35.8938422
+    ],
+    [
+     14.5128893,
+     35.8938451
+    ],
+    [
+     14.512884,
+     35.8938589
+    ],
+    [
+     14.5129873,
+     35.8939517
+    ],
+    [
+     14.5130658,
+     35.8940053
+    ],
+    [
+     14.513118,
+     35.8939887
+    ],
+    [
+     14.5131148,
+     35.8939708
+    ],
+    [
+     14.5131198,
+     35.8939646
+    ],
+    [
+     14.5131305,
+     35.8939612
+    ],
+    [
+     14.5131419,
+     35.8939642
+    ],
+    [
+     14.5131498,
+     35.8939713
+    ],
+    [
+     14.5132322,
+     35.8941182
+    ],
+    [
+     14.5132965,
+     35.8941948
+    ],
+    [
+     14.5135175,
+     35.8944599
+    ],
+    [
+     14.5135035,
+     35.8944665
+    ],
+    [
+     14.5135601,
+     35.8945643
+    ],
+    [
+     14.5137115,
+     35.8945947
+    ],
+    [
+     14.5138961,
+     35.8949569
+    ],
+    [
+     14.513903,
+     35.8952203
+    ],
+    [
+     14.5143781,
+     35.8959474
+    ],
+    [
+     14.5146455,
+     35.8961267
+    ],
+    [
+     14.5148635,
+     35.8962327
+    ],
+    [
+     14.5148737,
+     35.8962288
+    ],
+    [
+     14.5151979,
+     35.8963498
+    ],
+    [
+     14.5152209,
+     35.8963556
+    ],
+    [
+     14.5158945,
+     35.8965648
+    ],
+    [
+     14.5158935,
+     35.8965977
+    ],
+    [
+     14.5159166,
+     35.8965988
+    ],
+    [
+     14.5159569,
+     35.8966064
+    ],
+    [
+     14.5159643,
+     35.8965854
+    ],
+    [
+     14.5171471,
+     35.896837
+    ],
+    [
+     14.5171077,
+     35.8968682
+    ],
+    [
+     14.5171101,
+     35.8969381
+    ],
+    [
+     14.517624,
+     35.896943
+    ],
+    [
+     14.5177633,
+     35.896994
+    ],
+    [
+     14.5178002,
+     35.8970489
+    ],
+    [
+     14.5179148,
+     35.8970718
+    ],
+    [
+     14.5181477,
+     35.8970558
+    ],
+    [
+     14.5184404,
+     35.897124
+    ],
+    [
+     14.5184512,
+     35.8972046
+    ],
+    [
+     14.5183848,
+     35.8972902
+    ],
+    [
+     14.5184614,
+     35.8972803
+    ],
+    [
+     14.5184656,
+     35.8973112
+    ],
+    [
+     14.5185614,
+     35.8973776
+    ],
+    [
+     14.5185332,
+     35.8976031
+    ],
+    [
+     14.518436,
+     35.8976613
+    ],
+    [
+     14.5184516,
+     35.8978787
+    ],
+    [
+     14.5185007,
+     35.898017
+    ],
+    [
+     14.5186927,
+     35.8985185
+    ],
+    [
+     14.5186223,
+     35.8985681
+    ],
+    [
+     14.5185126,
+     35.8986453
+    ],
+    [
+     14.5186294,
+     35.899156
+    ],
+    [
+     14.518713,
+     35.8993624
+    ],
+    [
+     14.5187601,
+     35.8993568
+    ],
+    [
+     14.5188699,
+     35.899505
+    ],
+    [
+     14.5188435,
+     35.8996123
+    ],
+    [
+     14.5188652,
+     35.8996351
+    ],
+    [
+     14.51895,
+     35.8995686
+    ],
+    [
+     14.5190569,
+     35.8996535
+    ],
+    [
+     14.5192132,
+     35.900057
+    ],
+    [
+     14.5193098,
+     35.9000649
+    ],
+    [
+     14.5193203,
+     35.9000976
+    ],
+    [
+     14.5193928,
+     35.9003225
+    ],
+    [
+     14.5193957,
+     35.9003315
+    ],
+    [
+     14.5193905,
+     35.9003506
+    ],
+    [
+     14.5193757,
+     35.9003681
+    ],
+    [
+     14.5193524,
+     35.9003813
+    ],
+    [
+     14.5193182,
+     35.9003852
+    ],
+    [
+     14.5192784,
+     35.9004353
+    ],
+    [
+     14.5191761,
+     35.9005421
+    ],
+    [
+     14.5193082,
+     35.900542
+    ],
+    [
+     14.5193698,
+     35.9005749
+    ],
+    [
+     14.519466,
+     35.9007305
+    ],
+    [
+     14.5191731,
+     35.9009407
+    ],
+    [
+     14.519187,
+     35.901001
+    ],
+    [
+     14.5193474,
+     35.9009802
+    ],
+    [
+     14.5193753,
+     35.9010254
+    ],
+    [
+     14.5193533,
+     35.9011822
+    ],
+    [
+     14.5193753,
+     35.901271
+    ],
+    [
+     14.5195199,
+     35.9014037
+    ],
+    [
+     14.5194679,
+     35.9014888
+    ],
+    [
+     14.5198266,
+     35.9017862
+    ],
+    [
+     14.5199219,
+     35.9018132
+    ],
+    [
+     14.5199329,
+     35.902029
+    ],
+    [
+     14.5200236,
+     35.9020417
+    ],
+    [
+     14.5200445,
+     35.9020873
+    ],
+    [
+     14.5198702,
+     35.9021137
+    ],
+    [
+     14.5197559,
+     35.9021958
+    ],
+    [
+     14.5198195,
+     35.9022654
+    ],
+    [
+     14.5201316,
+     35.9022267
+    ],
+    [
+     14.5202437,
+     35.9022452
+    ],
+    [
+     14.5205009,
+     35.902482
+    ],
+    [
+     14.5205316,
+     35.9025317
+    ],
+    [
+     14.5205246,
+     35.9025669
+    ],
+    [
+     14.5205266,
+     35.9026021
+    ],
+    [
+     14.5205622,
+     35.9026293
+    ],
+    [
+     14.5206146,
+     35.9026518
+    ],
+    [
+     14.5206037,
+     35.9027262
+    ],
+    [
+     14.5206512,
+     35.902731
+    ],
+    [
+     14.5206265,
+     35.902932
+    ],
+    [
+     14.5205731,
+     35.902932
+    ],
+    [
+     14.5205672,
+     35.9029945
+    ],
+    [
+     14.5205078,
+     35.9030497
+    ],
+    [
+     14.5205039,
+     35.9030746
+    ],
+    [
+     14.5202109,
+     35.9032827
+    ],
+    [
+     14.5199256,
+     35.903362
+    ],
+    [
+     14.5193971,
+     35.9035094
+    ],
+    [
+     14.5188024,
+     35.9035423
+    ],
+    [
+     14.5181557,
+     35.903575
+    ],
+    [
+     14.5175138,
+     35.9034997
+    ],
+    [
+     14.5171482,
+     35.9033551
+    ],
+    [
+     14.5170892,
+     35.9033096
+    ],
+    [
+     14.5169929,
+     35.9032353
+    ],
+    [
+     14.516899,
+     35.9031369
+    ],
+    [
+     14.5168179,
+     35.9029858
+    ],
+    [
+     14.5168795,
+     35.9029289
+    ],
+    [
+     14.5166415,
+     35.9023208
+    ],
+    [
+     14.5165259,
+     35.9021603
+    ],
+    [
+     14.5165296,
+     35.9021403
+    ],
+    [
+     14.5164901,
+     35.9020884
+    ],
+    [
+     14.5165037,
+     35.9020595
+    ],
+    [
+     14.5164849,
+     35.9020472
+    ],
+    [
+     14.5164248,
+     35.9020072
+    ],
+    [
+     14.5163669,
+     35.9019696
+    ],
+    [
+     14.5163817,
+     35.9019606
+    ],
+    [
+     14.516374,
+     35.9019555
+    ],
+    [
+     14.5160502,
+     35.901742
+    ],
+    [
+     14.5159442,
+     35.9017292
+    ],
+    [
+     14.5156472,
+     35.9015803
+    ],
+    [
+     14.5155678,
+     35.9016164
+    ],
+    [
+     14.5153783,
+     35.9015665
+    ],
+    [
+     14.5153416,
+     35.9015414
+    ],
+    [
+     14.5152406,
+     35.9015604
+    ],
+    [
+     14.5151816,
+     35.901621
+    ],
+    [
+     14.5147144,
+     35.9018017
+    ],
+    [
+     14.514649,
+     35.9019007
+    ],
+    [
+     14.5144969,
+     35.9019594
+    ],
+    [
+     14.514216,
+     35.9024594
+    ],
+    [
+     14.5141016,
+     35.9026025
+    ],
+    [
+     14.5137666,
+     35.9026019
+    ],
+    [
+     14.5130575,
+     35.9024961
+    ],
+    [
+     14.5127678,
+     35.9024129
+    ],
+    [
+     14.5123566,
+     35.9022358
+    ],
+    [
+     14.5121783,
+     35.9020434
+    ],
+    [
+     14.5118455,
+     35.901749
+    ],
+    [
+     14.5117312,
+     35.901628
+    ],
+    [
+     14.5116839,
+     35.9016541
+    ],
+    [
+     14.5115542,
+     35.9015315
+    ],
+    [
+     14.5114809,
+     35.9014519
+    ],
+    [
+     14.5113313,
+     35.9012972
+    ],
+    [
+     14.5111858,
+     35.9011682
+    ],
+    [
+     14.510974,
+     35.9010075
+    ],
+    [
+     14.510947,
+     35.9010452
+    ],
+    [
+     14.5107109,
+     35.9011071
+    ],
+    [
+     14.5106557,
+     35.9011554
+    ],
+    [
+     14.5101515,
+     35.9007776
+    ],
+    [
+     14.5100306,
+     35.9005525
+    ],
+    [
+     14.5100044,
+     35.9005223
+    ],
+    [
+     14.510287,
+     35.9004784
+    ],
+    [
+     14.5102853,
+     35.9004503
+    ],
+    [
+     14.5102787,
+     35.9004204
+    ],
+    [
+     14.5099787,
+     35.9004635
+    ],
+    [
+     14.5099798,
+     35.9004386
+    ],
+    [
+     14.5099495,
+     35.9002529
+    ],
+    [
+     14.5099734,
+     35.9002394
+    ],
+    [
+     14.509961,
+     35.9002175
+    ],
+    [
+     14.5098486,
+     35.9001782
+    ],
+    [
+     14.5097228,
+     35.9001591
+    ],
+    [
+     14.5096124,
+     35.9001638
+    ],
+    [
+     14.5095345,
+     35.9001798
+    ],
+    [
+     14.5094683,
+     35.900209
+    ],
+    [
+     14.5093832,
+     35.9002637
+    ],
+    [
+     14.509283,
+     35.9003046
+    ],
+    [
+     14.5091598,
+     35.9003505
+    ],
+    [
+     14.5089461,
+     35.9004518
+    ],
+    [
+     14.5085645,
+     35.9005698
+    ],
+    [
+     14.508462,
+     35.9005413
+    ],
+    [
+     14.5083202,
+     35.9004811
+    ],
+    [
+     14.5082098,
+     35.9003822
+    ],
+    [
+     14.5081122,
+     35.9002382
+    ],
+    [
+     14.5078798,
+     35.9000339
+    ],
+    [
+     14.5073357,
+     35.8996141
+    ],
+    [
+     14.5066201,
+     35.8993392
+    ],
+    [
+     14.5061238,
+     35.8992425
+    ],
+    [
+     14.5060977,
+     35.8992374
+    ],
+    [
+     14.5059897,
+     35.8992159
+    ],
+    [
+     14.506093,
+     35.8990908
+    ],
+    [
+     14.5056448,
+     35.8987238
+    ],
+    [
+     14.5055327,
+     35.8982698
+    ]
+   ]
+  ]
+ },
+ "droppedOutside": 18,
+ "bounds": {
+  "south": 35.8931489,
+  "west": 14.5055327,
+  "north": 35.903575,
+  "east": 14.5206512
+ },
+ "radiusMeters": 0,
+ "tiles": 1,
+ "failedTiles": 0,
+ "at": "2026-12-04T07:41:43.923Z",
  "source": "OpenStreetMap via Overpass API",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
- "osmBase": "2026-12-03T22:16:06Z",
- "count": 300,
+ "osmBase": "2026-12-04T07:40:33Z",
+ "osmHost": "overpass-api.de",
+ "count": 555,
  "places": [
   {
    "id": "node/3354224388",
@@ -173,58 +1093,6 @@
    }
   },
   {
-   "id": "node/4263479289",
-   "lat": 35.888779,
-   "lon": 14.517216,
-   "kind": "amenity/restaurant",
-   "name": "AcquaBlu",
-   "tags": {
-    "name": "AcquaBlu",
-    "amenity": "restaurant",
-    "opening_hours": "Tu-Su 12:00-15:00; 18:00-22:30",
-    "phone": "+356 2180 7170"
-   }
-  },
-  {
-   "id": "node/2078576810",
-   "lat": 35.907558,
-   "lon": 14.51061,
-   "kind": "shop/sports",
-   "name": "Adidas",
-   "tags": {
-    "name": "Adidas",
-    "shop": "sports",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
-   }
-  },
-  {
-   "id": "way/372943056",
-   "lat": 35.89523,
-   "lon": 14.503521,
-   "kind": "office/government",
-   "name": "Administration and Staff - Inland Revenue Department",
-   "tags": {
-    "name": "Administration and Staff - Inland Revenue Department",
-    "office": "government",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/11005353462",
-   "lat": 35.907398,
-   "lon": 14.510684,
-   "kind": "shop/books",
-   "name": "Agenda Bookshop",
-   "tags": {
-    "name": "Agenda Bookshop",
-    "shop": "books",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
-   }
-  },
-  {
    "id": "node/3354224381",
    "lat": 35.89737,
    "lon": 14.511286,
@@ -255,20 +1123,6 @@
     "addr:city": "Il-Belt Valletta",
     "opening_hours": "Mo-Fr 08:00-13:00",
     "website": "https://landsregistry.mt/en/"
-   }
-  },
-  {
-   "id": "way/394289567",
-   "lat": 35.895658,
-   "lon": 14.505221,
-   "kind": "office/government",
-   "name": "Aġenzija tal-Welfare tal-Persuni li Jfittxu Ażil",
-   "tags": {
-    "name": "Aġenzija tal-Welfare tal-Persuni li Jfittxu Ażil",
-    "office": "government",
-    "addr:street": "Triq Francesco Buonamici",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -331,63 +1185,6 @@
    "tags": {
     "name": "Alcove Bed Valetta",
     "tourism": "hostel"
-   }
-  },
-  {
-   "id": "node/4261512689",
-   "lat": 35.888201,
-   "lon": 14.5177,
-   "kind": "amenity/restaurant",
-   "name": "Alice Springs Kiosk",
-   "tags": {
-    "name": "Alice Springs Kiosk",
-    "amenity": "restaurant",
-    "phone": "+356 2180 5904"
-   }
-  },
-  {
-   "id": "node/13167069241",
-   "lat": 35.894196,
-   "lon": 14.506191,
-   "kind": "tourism/artwork",
-   "name": "Aloisio Pisani",
-   "tags": {
-    "name": "Aloisio Pisani",
-    "tourism": "artwork"
-   }
-  },
-  {
-   "id": "node/6315718774",
-   "lat": 35.891687,
-   "lon": 14.508036,
-   "kind": "office/diplomatic",
-   "name": "Ambasciata d'Italia",
-   "tags": {
-    "name": "Ambasciata d'Italia",
-    "office": "diplomatic",
-    "addr:street": "Triq Vilhena",
-    "addr:housenumber": "5",
-    "addr:postcode": "FRN 1040",
-    "addr:city": "Il-Belt Valletta",
-    "opening_hours": "Mo 09:00-12:00; Tu 12:00-15:00; We 09:00-12:00; Th 09:00-12:00,13:00-15:00; Fr 09:00-12:00",
-    "phone": "+356 2123 3157",
-    "website": "https://amblavalletta.esteri.it/ambasciata_lavalletta/it/"
-   }
-  },
-  {
-   "id": "node/8975630166",
-   "lat": 35.88977,
-   "lon": 14.506476,
-   "kind": "office/diplomatic",
-   "name": "Ambaxxata tat-Turkija",
-   "tags": {
-    "name": "Ambaxxata tat-Turkija",
-    "office": "diplomatic",
-    "addr:street": "Pjazza Sir Luigi Preziosi",
-    "addr:housenumber": "35",
-    "addr:city": "Il-Furjana",
-    "contact:phone": "+356 2122 3424",
-    "contact:website": "https://valetta-be.mfa.gov.tr/"
    }
   },
   {
@@ -476,18 +1273,6 @@
    }
   },
   {
-   "id": "node/13071051202",
-   "lat": 35.89341,
-   "lon": 14.504425,
-   "kind": "amenity/restaurant",
-   "name": "Antiochia",
-   "tags": {
-    "name": "Antiochia",
-    "amenity": "restaurant",
-    "addr:street": "Triq Vincenzo Dimech"
-   }
-  },
-  {
    "id": "node/7800764385",
    "lat": 35.897083,
    "lon": 14.510837,
@@ -506,20 +1291,6 @@
    }
   },
   {
-   "id": "way/1430541351",
-   "lat": 35.895676,
-   "lon": 14.504679,
-   "kind": "office/government",
-   "name": "Arkivji tar-Reġistru Pubbliku",
-   "tags": {
-    "name": "Arkivji tar-Reġistru Pubbliku",
-    "office": "government",
-    "addr:street": "Triq Antonio Maurizio Valperga",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
    "id": "node/3257012705",
    "lat": 35.898515,
    "lon": 14.514341,
@@ -531,20 +1302,6 @@
    }
   },
   {
-   "id": "node/7139015370",
-   "lat": 35.888421,
-   "lon": 14.517264,
-   "kind": "amenity/restaurant",
-   "name": "AROY-D",
-   "tags": {
-    "name": "AROY-D",
-    "amenity": "restaurant",
-    "addr:street": "Triq Dingli Cornelio",
-    "addr:housenumber": "64",
-    "opening_hours": "Mo-Su 11:00-23:00"
-   }
-  },
-  {
    "id": "node/11591850632",
    "lat": 35.897389,
    "lon": 14.511041,
@@ -553,19 +1310,6 @@
    "tags": {
     "name": "Artisans Centre",
     "shop": "gift"
-   }
-  },
-  {
-   "id": "node/13071061501",
-   "lat": 35.893964,
-   "lon": 14.503854,
-   "kind": "amenity/language_school",
-   "name": "Ascencia Malta",
-   "tags": {
-    "name": "Ascencia Malta",
-    "amenity": "language_school",
-    "addr:street": "Triq Vincenzo Dimech",
-    "addr:housenumber": "23"
    }
   },
   {
@@ -589,55 +1333,6 @@
     "name": "Auberge d'Italie",
     "amenity": "public_building",
     "tourism": "attraction"
-   }
-  },
-  {
-   "id": "node/13245774332",
-   "lat": 35.889554,
-   "lon": 14.507437,
-   "kind": "office/company",
-   "name": "Augustea Maritime Transportation Limited",
-   "tags": {
-    "name": "Augustea Maritime Transportation Limited",
-    "office": "company",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "5-6 Upper",
-    "addr:postcode": "FRN 1914",
-    "addr:city": "Il-Furjana",
-    "opening_hours": "Mo-Fr 09:00-17:30",
-    "phone": "+356 2034 1882",
-    "website": "https://www.amtlaugustea.com"
-   }
-  },
-  {
-   "id": "way/932055659",
-   "lat": 35.898091,
-   "lon": 14.499634,
-   "kind": "office/diplomatic",
-   "name": "Australian High Commission",
-   "tags": {
-    "name": "Australian High Commission",
-    "office": "diplomatic",
-    "addr:street": "Triq ir-Rampa ta' Ta' Xbiex",
-    "opening_hours": "Mo-Fr 08:30-16:00",
-    "phone": "+356 2133 8201",
-    "website": "https://malta.embassy.gov.au/"
-   }
-  },
-  {
-   "id": "way/1443472569",
-   "lat": 35.890626,
-   "lon": 14.508315,
-   "kind": "office/government",
-   "name": "Awtorità Maltija tal-Komunikazzjoni",
-   "tags": {
-    "name": "Awtorità Maltija tal-Komunikazzjoni",
-    "office": "government",
-    "addr:street": "Xatt Pinto",
-    "addr:postcode": "FRN 1913",
-    "addr:city": "Il-Furjana",
-    "phone": "+356 2133 6840",
-    "website": "https://www.mca.org.mt/"
    }
   },
   {
@@ -669,20 +1364,6 @@
     "addr:postcode": "VLT 1144",
     "addr:city": "Il-Belt Valletta",
     "website": "https://babelvalletta.com/"
-   }
-  },
-  {
-   "id": "way/777674263",
-   "lat": 35.893528,
-   "lon": 14.504701,
-   "kind": "amenity/restaurant",
-   "name": "Balzunetta",
-   "tags": {
-    "name": "Balzunetta",
-    "amenity": "restaurant",
-    "addr:street": "Vincent Dimech Road",
-    "addr:postcode": "FRN 1900",
-    "website": "https://balzunetta.mt/"
    }
   },
   {
@@ -733,17 +1414,6 @@
    }
   },
   {
-   "id": "node/11623001269",
-   "lat": 35.907064,
-   "lon": 14.509146,
-   "kind": "amenity/bar",
-   "name": "Bar Queen Elizabeth II",
-   "tags": {
-    "name": "Bar Queen Elizabeth II",
-    "amenity": "bar"
-   }
-  },
-  {
    "id": "node/11924999145",
    "lat": 35.898245,
    "lon": 14.513192,
@@ -766,34 +1436,6 @@
    }
   },
   {
-   "id": "node/2078724118",
-   "lat": 35.907779,
-   "lon": 14.510387,
-   "kind": "shop/shoes",
-   "name": "Bata",
-   "tags": {
-    "name": "Bata",
-    "shop": "shoes",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema",
-    "opening_hours": "Mo-Sa 10:00-19:30; Su 11:00-18:00"
-   }
-  },
-  {
-   "id": "node/12927553058",
-   "lat": 35.893034,
-   "lon": 14.506932,
-   "kind": "office/insurance",
-   "name": "Bavaria Reinsurance Malta Limited",
-   "tags": {
-    "name": "Bavaria Reinsurance Malta Limited",
-    "office": "insurance",
-    "addr:street": "Triq Sant' Anna",
-    "addr:postcode": "FRN 9010",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
    "id": "node/7815132785",
    "lat": 35.897872,
    "lon": 14.515084,
@@ -805,18 +1447,6 @@
     "addr:street": "Triq San Pawl",
     "addr:housenumber": "240",
     "addr:city": "Il-Belt Valletta"
-   }
-  },
-  {
-   "id": "node/3583546190",
-   "lat": 35.895414,
-   "lon": 14.504165,
-   "kind": "amenity/cafe",
-   "name": "Belt is-Sebħ Canteen",
-   "tags": {
-    "name": "Belt is-Sebħ Canteen",
-    "amenity": "cafe",
-    "opening_hours": "06:30-16:00"
    }
   },
   {
@@ -842,21 +1472,6 @@
    }
   },
   {
-   "id": "node/6902621222",
-   "lat": 35.898227,
-   "lon": 14.499465,
-   "kind": "office/architect",
-   "name": "Bezzina and Cole",
-   "tags": {
-    "name": "Bezzina and Cole",
-    "office": "architect",
-    "addr:street": "Triq Sir Augustus Bartolo",
-    "addr:housenumber": "52",
-    "addr:postcode": "XBX 1099",
-    "addr:city": "Ta' Xbiex"
-   }
-  },
-  {
    "id": "node/11925000388",
    "lat": 35.898051,
    "lon": 14.513396,
@@ -865,23 +1480,6 @@
    "tags": {
     "name": "Bice Boutique",
     "shop": "clothes"
-   }
-  },
-  {
-   "id": "node/5484406423",
-   "lat": 35.889521,
-   "lon": 14.507397,
-   "kind": "amenity/restaurant",
-   "name": "Bistro 516",
-   "tags": {
-    "name": "Bistro 516",
-    "amenity": "restaurant",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "5",
-    "addr:postcode": "FRN 1914",
-    "addr:city": "Il-Furjana",
-    "phone": "+356 2124 1000",
-    "website": "https://bistro516malta.com/"
    }
   },
   {
@@ -907,17 +1505,6 @@
    }
   },
   {
-   "id": "way/615990025",
-   "lat": 35.897347,
-   "lon": 14.499829,
-   "kind": "amenity/restaurant",
-   "name": "Black Pearl",
-   "tags": {
-    "name": "Black Pearl",
-    "amenity": "restaurant"
-   }
-  },
-  {
    "id": "node/3257222382",
    "lat": 35.900432,
    "lon": 14.513961,
@@ -926,20 +1513,6 @@
    "tags": {
     "name": "Black Pig",
     "amenity": "restaurant"
-   }
-  },
-  {
-   "id": "node/10155239917",
-   "lat": 35.8913,
-   "lon": 14.523098,
-   "kind": "amenity/restaurant",
-   "name": "Blue House Bistro",
-   "tags": {
-    "name": "Blue House Bistro",
-    "amenity": "restaurant",
-    "addr:street": "Triq Pacifiku Scicluna",
-    "addr:housenumber": "5",
-    "opening_hours": "Tu-Sa 18:00-23:00"
    }
   },
   {
@@ -954,43 +1527,6 @@
     "addr:street": "Triq San Pawl",
     "addr:city": "Il-Belt Valletta",
     "opening_hours": "24/7"
-   }
-  },
-  {
-   "id": "node/12927553057",
-   "lat": 35.893027,
-   "lon": 14.506916,
-   "kind": "office/company",
-   "name": "BMW Malta Limited",
-   "tags": {
-    "name": "BMW Malta Limited",
-    "office": "company",
-    "addr:street": "Triq Sant' Anna",
-    "addr:postcode": "FRN 9010",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/12738833983",
-   "lat": 35.887688,
-   "lon": 14.516059,
-   "kind": "shop/convenience",
-   "name": "Bob Confectionary",
-   "tags": {
-    "name": "Bob Confectionary",
-    "shop": "convenience"
-   }
-  },
-  {
-   "id": "node/4520210790",
-   "lat": 35.9071,
-   "lon": 14.508295,
-   "kind": "shop/copyshop",
-   "name": "Bonavia Offset Printers",
-   "tags": {
-    "name": "Bonavia Offset Printers",
-    "shop": "copyshop",
-    "addr:street": "Ix-Xatt ta' Tigné"
    }
   },
   {
@@ -1069,17 +1605,6 @@
    }
   },
   {
-   "id": "node/13167075967",
-   "lat": 35.892804,
-   "lon": 14.503747,
-   "kind": "amenity/bar",
-   "name": "Bros Bar",
-   "tags": {
-    "name": "Bros Bar",
-    "amenity": "bar"
-   }
-  },
-  {
    "id": "node/13056666590",
    "lat": 35.894822,
    "lon": 14.508762,
@@ -1088,38 +1613,6 @@
    "tags": {
     "name": "Brother's Kiosk",
     "shop": "kiosk"
-   }
-  },
-  {
-   "id": "node/6216543988",
-   "lat": 35.907265,
-   "lon": 14.510494,
-   "kind": "amenity/pharmacy",
-   "name": "Brown's Pharmacy",
-   "tags": {
-    "name": "Brown's Pharmacy",
-    "amenity": "pharmacy",
-    "healthcare": "pharmacy",
-    "addr:street": "Pjazza Tigné",
-    "addr:housenumber": "22A",
-    "addr:city": "Tas-Sliema",
-    "opening_hours": "Mo-Sa 09:00-19:30",
-    "phone": "+35621313233",
-    "website": "https://www.brownspharmacy.eu"
-   }
-  },
-  {
-   "id": "node/8828041678",
-   "lat": 35.889437,
-   "lon": 14.507344,
-   "kind": "amenity/restaurant",
-   "name": "Browns Kitchen",
-   "tags": {
-    "name": "Browns Kitchen",
-    "amenity": "restaurant",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "4",
-    "website": "www.browns.com.mt"
    }
   },
   {
@@ -1338,30 +1831,6 @@
    "tags": {
     "name": "Cafes Malta",
     "amenity": "cafe"
-   }
-  },
-  {
-   "id": "node/11578546695",
-   "lat": 35.907829,
-   "lon": 14.510592,
-   "kind": "shop/clothes",
-   "name": "Calvin Klein",
-   "tags": {
-    "name": "Calvin Klein",
-    "shop": "clothes",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
-   }
-  },
-  {
-   "id": "node/13820873049",
-   "lat": 35.89232,
-   "lon": 14.506624,
-   "kind": "shop/tattoo",
-   "name": "Camoin Tattoo Studio",
-   "tags": {
-    "name": "Camoin Tattoo Studio",
-    "shop": "tattoo"
    }
   },
   {
@@ -1648,17 +2117,6 @@
    }
   },
   {
-   "id": "node/581132488",
-   "lat": 35.89273,
-   "lon": 14.501374,
-   "kind": "amenity/fire_station",
-   "name": "Ċentru tat-Tifi tan-Nar Furjana",
-   "tags": {
-    "name": "Ċentru tat-Tifi tan-Nar Furjana",
-    "amenity": "fire_station"
-   }
-  },
-  {
    "id": "node/2803079333",
    "lat": 35.897112,
    "lon": 14.512852,
@@ -1706,17 +2164,6 @@
    }
   },
   {
-   "id": "node/12433175815",
-   "lat": 35.890462,
-   "lon": 14.514198,
-   "kind": "tourism/artwork",
-   "name": "Charles Clews",
-   "tags": {
-    "name": "Charles Clews",
-    "tourism": "artwork"
-   }
-  },
-  {
    "id": "node/5084236525",
    "lat": 35.898658,
    "lon": 14.515013,
@@ -1727,21 +2174,6 @@
     "amenity": "pub",
     "addr:street": "Triq il-Merkanti",
     "addr:housenumber": "175"
-   }
-  },
-  {
-   "id": "node/7041397694",
-   "lat": 35.891111,
-   "lon": 14.504991,
-   "kind": "amenity/pharmacy",
-   "name": "Chemimart",
-   "tags": {
-    "name": "Chemimart",
-    "amenity": "pharmacy",
-    "healthcare": "pharmacy",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana",
-    "opening_hours": "Mo-Fr 09:00-13:00,16:00-19:00; Sa 09:00-13:00"
    }
   },
   {
@@ -1780,19 +2212,6 @@
    }
   },
   {
-   "id": "node/1276538673",
-   "lat": 35.891066,
-   "lon": 14.504924,
-   "kind": "amenity/fast_food",
-   "name": "Chick-King",
-   "tags": {
-    "name": "Chick-King",
-    "amenity": "fast_food",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
    "id": "node/4475397790",
    "lat": 35.896087,
    "lon": 14.512042,
@@ -1806,58 +2225,6 @@
     "opening_hours": "Mo-Sa 09:30-18:00",
     "phone": "+35627888668",
     "website": "https://www.chocolatedistrict.com/"
-   }
-  },
-  {
-   "id": "node/13021368234",
-   "lat": 35.907457,
-   "lon": 14.51075,
-   "kind": "amenity/fast_food",
-   "name": "Cinnabon",
-   "tags": {
-    "name": "Cinnabon",
-    "amenity": "fast_food",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
-   }
-  },
-  {
-   "id": "node/12925294278",
-   "lat": 35.891993,
-   "lon": 14.506152,
-   "kind": "office/insurance",
-   "name": "Citadel Health",
-   "tags": {
-    "name": "Citadel Health",
-    "office": "insurance",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/12925294279",
-   "lat": 35.892086,
-   "lon": 14.506284,
-   "kind": "office/insurance",
-   "name": "Citadel Insurance",
-   "tags": {
-    "name": "Citadel Insurance",
-    "office": "insurance",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/12925294277",
-   "lat": 35.891943,
-   "lon": 14.506079,
-   "kind": "office/insurance",
-   "name": "Citadel Life",
-   "tags": {
-    "name": "Citadel Life",
-    "office": "insurance",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -1891,18 +2258,6 @@
    "tags": {
     "name": "City Gate",
     "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/27462048",
-   "lat": 35.894127,
-   "lon": 14.507611,
-   "kind": "amenity/parking",
-   "name": "City Gate Car Park",
-   "tags": {
-    "name": "City Gate Car Park",
-    "amenity": "parking",
-    "website": "https://mcpcarparks.com.mt/about-us-2/"
    }
   },
   {
@@ -1967,61 +2322,6 @@
    }
   },
   {
-   "id": "node/12981977878",
-   "lat": 35.907083,
-   "lon": 14.508563,
-   "kind": "amenity/cafe",
-   "name": "Coffee Fellows",
-   "tags": {
-    "name": "Coffee Fellows",
-    "amenity": "cafe",
-    "opening_hours": "07:00-21:00; PH off",
-    "website": "https://coffeefellows.mt/"
-   }
-  },
-  {
-   "id": "node/6283098488",
-   "lat": 35.889098,
-   "lon": 14.515626,
-   "kind": "shop/convenience",
-   "name": "COL Confectionery",
-   "tags": {
-    "name": "COL Confectionery",
-    "shop": "convenience",
-    "addr:street": "Triq il-Vitorja",
-    "addr:housenumber": "115",
-    "opening_hours": "Mo-Sa 07:30-13:00,16:00-19:30; Su 08:00-12:00"
-   }
-  },
-  {
-   "id": "way/400118224",
-   "lat": 35.894915,
-   "lon": 14.504577,
-   "kind": "office/government",
-   "name": "Collection Unit",
-   "tags": {
-    "name": "Collection Unit",
-    "office": "government",
-    "addr:street": "Triq Francesco Buonamici",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/12927553059",
-   "lat": 35.893049,
-   "lon": 14.506957,
-   "kind": "office/insurance",
-   "name": "Collinson Insurance Solutions Europe Limited",
-   "tags": {
-    "name": "Collinson Insurance Solutions Europe Limited",
-    "office": "insurance",
-    "addr:street": "Triq Sant' Anna",
-    "addr:postcode": "FRN 9010",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
    "id": "node/11591859669",
    "lat": 35.897064,
    "lon": 14.510789,
@@ -2073,35 +2373,6 @@
    }
   },
   {
-   "id": "node/14409830483",
-   "lat": 35.895501,
-   "lon": 14.506913,
-   "kind": "amenity/restaurant",
-   "name": "Contessa Restaurant",
-   "tags": {
-    "name": "Contessa Restaurant",
-    "amenity": "restaurant",
-    "addr:street": "The Phoenicia Malta, The Mall",
-    "addr:postcode": "FRN 1478",
-    "addr:city": "Il-Furjana",
-    "website": "https://phoeniciamalta.com/restaurant-bars/contessa/"
-   }
-  },
-  {
-   "id": "way/372943041",
-   "lat": 35.895564,
-   "lon": 14.504751,
-   "kind": "office/government",
-   "name": "Continental Shelf Department",
-   "tags": {
-    "name": "Continental Shelf Department",
-    "office": "government",
-    "addr:street": "Triq Antonio Maurizio Valperga",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
    "id": "node/7140774986",
    "lat": 35.898869,
    "lon": 14.515666,
@@ -2135,30 +2406,6 @@
    }
   },
   {
-   "id": "node/10816243931",
-   "lat": 35.894561,
-   "lon": 14.507637,
-   "kind": "amenity/cafe",
-   "name": "Costa",
-   "tags": {
-    "name": "Costa",
-    "amenity": "cafe"
-   }
-  },
-  {
-   "id": "node/3138986653",
-   "lat": 35.907844,
-   "lon": 14.510339,
-   "kind": "amenity/cafe",
-   "name": "Costa",
-   "tags": {
-    "name": "Costa",
-    "amenity": "cafe",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
-   }
-  },
-  {
    "id": "node/3138986654",
    "lat": 35.89863,
    "lon": 14.512345,
@@ -2168,17 +2415,6 @@
     "name": "Costa",
     "amenity": "cafe",
     "opening_hours": "Mo-Fr 07:00-21:30; Sa 08:00-21:30; Su 09:00-21:30"
-   }
-  },
-  {
-   "id": "node/6283121891",
-   "lat": 35.887808,
-   "lon": 14.516983,
-   "kind": "shop/convenience",
-   "name": "Cosy Corner",
-   "tags": {
-    "name": "Cosy Corner",
-    "shop": "convenience"
    }
   },
   {
@@ -2217,17 +2453,6 @@
     "amenity": "restaurant",
     "addr:street": "49, Triq San Gwann, Il-Belt Valletta, Malta",
     "addr:housenumber": "49"
-   }
-  },
-  {
-   "id": "node/2954407814",
-   "lat": 35.892201,
-   "lon": 14.508907,
-   "kind": "amenity/cafe",
-   "name": "D-Coffee",
-   "tags": {
-    "name": "D-Coffee",
-    "amenity": "cafe"
    }
   },
   {
@@ -2299,17 +2524,6 @@
    }
   },
   {
-   "id": "node/12925294268",
-   "lat": 35.890427,
-   "lon": 14.504421,
-   "kind": "tourism/artwork",
-   "name": "Dante Alighieri",
-   "tags": {
-    "name": "Dante Alighieri",
-    "tourism": "artwork"
-   }
-  },
-  {
    "id": "node/6842509897",
    "lat": 35.89738,
    "lon": 14.509826,
@@ -2333,17 +2547,6 @@
     "name": "Dar il-Mediterran għall-Konferenzi",
     "amenity": "conference_centre",
     "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/348844628",
-   "lat": 35.891709,
-   "lon": 14.503355,
-   "kind": "amenity/social_facility",
-   "name": "Dar il-Mistrieħ",
-   "tags": {
-    "name": "Dar il-Mistrieħ",
-    "amenity": "social_facility"
    }
   },
   {
@@ -2371,31 +2574,6 @@
     "amenity": "cafe",
     "addr:street": "Triq it-Teatru l-Antik",
     "addr:city": "Il-Belt Valletta"
-   }
-  },
-  {
-   "id": "node/14323686711",
-   "lat": 35.891358,
-   "lon": 14.504806,
-   "kind": "amenity/restaurant",
-   "name": "De Vilhena",
-   "tags": {
-    "name": "De Vilhena",
-    "amenity": "restaurant"
-   }
-  },
-  {
-   "id": "way/400118226",
-   "lat": 35.894797,
-   "lon": 14.504163,
-   "kind": "office/government",
-   "name": "Debt Management Unit",
-   "tags": {
-    "name": "Debt Management Unit",
-    "office": "government",
-    "addr:street": "Triq Francesco Buonamici",
-    "addr:postcode": "FRN 1700",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -2449,35 +2627,6 @@
     "amenity": "restaurant",
     "addr:street": "Triq San Pawl",
     "addr:city": "Il-Belt Valletta"
-   }
-  },
-  {
-   "id": "node/7194831185",
-   "lat": 35.895804,
-   "lon": 14.504332,
-   "kind": "amenity/restaurant",
-   "name": "Dinner in the Sky",
-   "tags": {
-    "name": "Dinner in the Sky",
-    "amenity": "restaurant",
-    "addr:street": "Belt is-Sebh",
-    "addr:city": "Floriana",
-    "website": "https://dinnerintheskymalta.com/"
-   }
-  },
-  {
-   "id": "node/12927553048",
-   "lat": 35.892968,
-   "lon": 14.506991,
-   "kind": "office/government",
-   "name": "Dipartiment tat-Teżor",
-   "tags": {
-    "name": "Dipartiment tat-Teżor",
-    "office": "government",
-    "addr:street": "Triq Sant' Anna",
-    "addr:postcode": "FRN 9010",
-    "addr:city": "Il-Furjana",
-    "website": "https://treasury.gov.mt/en/"
    }
   },
   {
@@ -2573,28 +2722,6 @@
    }
   },
   {
-   "id": "node/12923178801",
-   "lat": 35.893398,
-   "lon": 14.50754,
-   "kind": "tourism/artwork",
-   "name": "Dun Karm Psaila",
-   "tags": {
-    "name": "Dun Karm Psaila",
-    "tourism": "artwork"
-   }
-  },
-  {
-   "id": "node/6318114533",
-   "lat": 35.906812,
-   "lon": 14.511569,
-   "kind": "shop/toys",
-   "name": "Early Learning Centre",
-   "tags": {
-    "name": "Early Learning Centre",
-    "shop": "toys"
-   }
-  },
-  {
    "id": "node/603577434",
    "lat": 35.898324,
    "lon": 14.513142,
@@ -2617,19 +2744,6 @@
     "addr:street": "Triq it-Teatru l-Antik",
     "addr:housenumber": "35",
     "addr:city": "Il-Belt Valletta"
-   }
-  },
-  {
-   "id": "node/13149308449",
-   "lat": 35.895995,
-   "lon": 14.505904,
-   "kind": "office/government",
-   "name": "eLearning Centre",
-   "tags": {
-    "name": "eLearning Centre",
-    "office": "government",
-    "addr:postcode": "FRN 1810",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -2706,17 +2820,6 @@
    }
   },
   {
-   "id": "way/755707355",
-   "lat": 35.897983,
-   "lon": 14.499266,
-   "kind": "office/diplomatic",
-   "name": "Embassy of Italy",
-   "tags": {
-    "name": "Embassy of Italy",
-    "office": "diplomatic"
-   }
-  },
-  {
    "id": "node/9510864846",
    "lat": 35.897321,
    "lon": 14.508879,
@@ -2727,35 +2830,6 @@
     "office": "diplomatic",
     "addr:street": "Triq l-Ordinanza",
     "phone": "+356 2122 3670"
-   }
-  },
-  {
-   "id": "node/13245774331",
-   "lat": 35.89017,
-   "lon": 14.507999,
-   "kind": "office/consulting",
-   "name": "EMD Malta",
-   "tags": {
-    "name": "EMD Malta",
-    "office": "consulting",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "13-16 Upper",
-    "addr:postcode": "FRN 1914",
-    "addr:city": "Il-Furjana",
-    "phone": "+356 2203 0000;+356 2123 7277"
-   }
-  },
-  {
-   "id": "node/12927553061",
-   "lat": 35.892909,
-   "lon": 14.507036,
-   "kind": "shop/travel_agency",
-   "name": "Emirates Holidays",
-   "tags": {
-    "name": "Emirates Holidays",
-    "shop": "travel_agency",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -2790,19 +2864,6 @@
     "name": "Epic",
     "shop": "mobile_phone",
     "addr:street": "Triq ir-Repubblika"
-   }
-  },
-  {
-   "id": "node/11410821469",
-   "lat": 35.9081,
-   "lon": 14.509101,
-   "kind": "tourism/apartment",
-   "name": "Eteer Building",
-   "tags": {
-    "name": "Eteer Building",
-    "tourism": "apartment",
-    "addr:street": "Triq Tigné",
-    "addr:housenumber": "#32 Flat #4"
    }
   },
   {
@@ -2841,35 +2902,6 @@
    }
   },
   {
-   "id": "node/12923178804",
-   "lat": 35.892094,
-   "lon": 14.505864,
-   "kind": "office/ngo",
-   "name": "Europa Donna Malta",
-   "tags": {
-    "name": "Europa Donna Malta",
-    "office": "ngo",
-    "addr:street": "Triq Sant' Anna",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/2078754741",
-   "lat": 35.907906,
-   "lon": 14.510357,
-   "kind": "shop/supermarket",
-   "name": "Eurospar",
-   "tags": {
-    "name": "Eurospar",
-    "shop": "supermarket",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema",
-    "opening_hours": "Mo-Su 09:30-20:00",
-    "phone": "+356 2226 8888",
-    "website": "https://spar.com.mt/"
-   }
-  },
-  {
    "id": "way/141054723",
    "lat": 35.900198,
    "lon": 14.518172,
@@ -2892,42 +2924,6 @@
    }
   },
   {
-   "id": "way/154326597",
-   "lat": 35.897774,
-   "lon": 14.504006,
-   "kind": "leisure/marina",
-   "name": "Excelsior Marina",
-   "tags": {
-    "name": "Excelsior Marina",
-    "leisure": "marina"
-   }
-  },
-  {
-   "id": "node/13245774333",
-   "lat": 35.88931,
-   "lon": 14.506933,
-   "kind": "office/company",
-   "name": "Exient",
-   "tags": {
-    "name": "Exient",
-    "office": "company",
-    "addr:street": "Triq il-Vittmi Furjaniżi tal-Gwerra",
-    "addr:city": "Il-Furjana",
-    "website": "https://exient.com/"
-   }
-  },
-  {
-   "id": "node/11591855287",
-   "lat": 35.892331,
-   "lon": 14.508956,
-   "kind": "tourism/information",
-   "name": "Explore Floriana",
-   "tags": {
-    "name": "Explore Floriana",
-    "tourism": "information"
-   }
-  },
-  {
    "id": "node/13104148865",
    "lat": 35.897622,
    "lon": 14.513397,
@@ -2938,17 +2934,6 @@
     "shop": "jewelry",
     "addr:street": "Triq il-Merkanti",
     "addr:city": "Il-Belt Valletta"
-   }
-  },
-  {
-   "id": "way/153030283",
-   "lat": 35.90776,
-   "lon": 14.510564,
-   "kind": "leisure/pitch",
-   "name": "F.C. Sliema Wanderers",
-   "tags": {
-    "name": "F.C. Sliema Wanderers",
-    "leisure": "pitch"
    }
   },
   {
@@ -3035,18 +3020,6 @@
    }
   },
   {
-   "id": "node/13243019048",
-   "lat": 35.892,
-   "lon": 14.504651,
-   "kind": "office/religion",
-   "name": "Fergħa Kooperaturi M.U.S.E.U.M. Irġiel",
-   "tags": {
-    "name": "Fergħa Kooperaturi M.U.S.E.U.M. Irġiel",
-    "office": "religion",
-    "opening_hours": "Mo-Tu,Th-Su off; We 17:30-18:30"
-   }
-  },
-  {
    "id": "node/14080888902",
    "lat": 35.898981,
    "lon": 14.511911,
@@ -3056,34 +3029,6 @@
     "name": "Five Beans Valetta",
     "amenity": "cafe",
     "opening_hours": "Mo-Fr 07:30-17:00; Sa 08:30-15:00"
-   }
-  },
-  {
-   "id": "node/13167075972",
-   "lat": 35.893111,
-   "lon": 14.504151,
-   "kind": "amenity/bar",
-   "name": "Floriana Ajax Bar",
-   "tags": {
-    "name": "Floriana Ajax Bar",
-    "amenity": "bar",
-    "addr:street": "Il-Mall",
-    "addr:housenumber": "20"
-   }
-  },
-  {
-   "id": "node/156496732",
-   "lat": 35.889932,
-   "lon": 14.504964,
-   "kind": "amenity/hospital",
-   "name": "Floriana Health Centre",
-   "tags": {
-    "name": "Floriana Health Centre",
-    "amenity": "hospital",
-    "healthcare": "hospital",
-    "addr:street": "Triq Franġisk Saver Fenech",
-    "addr:city": "Il-Furjana",
-    "opening_hours": "24/7"
    }
   },
   {
@@ -3111,40 +3056,6 @@
    }
   },
   {
-   "id": "way/551701982",
-   "lat": 35.902927,
-   "lon": 14.505163,
-   "kind": "tourism/attraction",
-   "name": "Fort Manoel",
-   "tags": {
-    "name": "Fort Manoel",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/339459510",
-   "lat": 35.906631,
-   "lon": 14.513302,
-   "kind": "tourism/attraction",
-   "name": "Fort Tigné",
-   "tags": {
-    "name": "Fort Tigné",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/54896162",
-   "lat": 35.89182,
-   "lon": 14.518206,
-   "kind": "tourism/museum",
-   "name": "Forti Sant'Anġlu",
-   "tags": {
-    "name": "Forti Sant'Anġlu",
-    "tourism": "museum",
-    "website": "https://heritagemalta.mt/explore/fort-st-angelo/"
-   }
-  },
-  {
    "id": "relation/7893491",
    "lat": 35.901978,
    "lon": 14.518627,
@@ -3164,19 +3075,6 @@
    "tags": {
     "name": "Forti Sant'Iermu - Mużew Nazzjonali tal-Gwerra",
     "shop": "ticket"
-   }
-  },
-  {
-   "id": "node/2078724128",
-   "lat": 35.907543,
-   "lon": 14.510485,
-   "kind": "shop/electronics",
-   "name": "Fotovision",
-   "tags": {
-    "name": "Fotovision",
-    "shop": "electronics",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
    }
   },
   {
@@ -3202,17 +3100,6 @@
    }
   },
   {
-   "id": "node/3344204793",
-   "lat": 35.90694,
-   "lon": 14.511698,
-   "kind": "amenity/restaurant",
-   "name": "Fratelli La Bufala",
-   "tags": {
-    "name": "Fratelli La Bufala",
-    "amenity": "restaurant"
-   }
-  },
-  {
    "id": "node/13659109405",
    "lat": 35.896691,
    "lon": 14.511944,
@@ -3220,59 +3107,6 @@
    "name": "Fred Perry",
    "tags": {
     "name": "Fred Perry",
-    "shop": "clothes"
-   }
-  },
-  {
-   "id": "node/13245774334",
-   "lat": 35.89096,
-   "lon": 14.509043,
-   "kind": "office/company",
-   "name": "Freight Systems",
-   "tags": {
-    "name": "Freight Systems",
-    "office": "company",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "Forni 2D",
-    "addr:postcode": "FRN 1913",
-    "addr:city": "Il-Furjana",
-    "phone": "+356 2782 5683",
-    "website": "http://www.freightsystems.com.mt"
-   }
-  },
-  {
-   "id": "node/13962405984",
-   "lat": 35.891817,
-   "lon": 14.505498,
-   "kind": "amenity/bar",
-   "name": "Fsobians Club",
-   "tags": {
-    "name": "Fsobians Club",
-    "amenity": "bar",
-    "addr:street": "Triq Sant' Anna",
-    "addr:housenumber": "11",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "node/5046622705",
-   "lat": 35.89247,
-   "lon": 14.501554,
-   "kind": "amenity/fuel",
-   "name": "Fuel Station tal-Pulizija",
-   "tags": {
-    "name": "Fuel Station tal-Pulizija",
-    "amenity": "fuel"
-   }
-  },
-  {
-   "id": "node/3344204794",
-   "lat": 35.907019,
-   "lon": 14.511781,
-   "kind": "shop/clothes",
-   "name": "Gagliardi",
-   "tags": {
-    "name": "Gagliardi",
     "shop": "clothes"
    }
   },
@@ -3318,62 +3152,6 @@
    "tags": {
     "name": "Gambit",
     "amenity": "restaurant"
-   }
-  },
-  {
-   "id": "way/339457756",
-   "lat": 35.908289,
-   "lon": 14.510838,
-   "kind": "tourism/attraction",
-   "name": "Garden Battery",
-   "tags": {
-    "name": "Garden Battery",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/339457757",
-   "lat": 35.908007,
-   "lon": 14.511405,
-   "kind": "tourism/attraction",
-   "name": "Garden Battery",
-   "tags": {
-    "name": "Garden Battery",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/339458184",
-   "lat": 35.908024,
-   "lon": 14.511261,
-   "kind": "tourism/attraction",
-   "name": "Garden Battery",
-   "tags": {
-    "name": "Garden Battery",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/690026148",
-   "lat": 35.907585,
-   "lon": 14.511885,
-   "kind": "tourism/attraction",
-   "name": "Garden Battery",
-   "tags": {
-    "name": "Garden Battery",
-    "tourism": "attraction"
-   }
-  },
-  {
-   "id": "way/154459148",
-   "lat": 35.890485,
-   "lon": 14.514157,
-   "kind": "leisure/park",
-   "name": "Gardjola Gardens",
-   "tags": {
-    "name": "Gardjola Gardens",
-    "leisure": "park",
-    "opening_hours": "Mo-Su 08:30-20:00; Jun-Sep Mo-Su 08:30-23:00"
    }
   },
   {
@@ -3446,78 +3224,6 @@
    "tags": {
     "name": "Givova",
     "shop": "sports"
-   }
-  },
-  {
-   "id": "node/13245774325",
-   "lat": 35.890995,
-   "lon": 14.509093,
-   "kind": "shop/gift",
-   "name": "Global Portier Malta",
-   "tags": {
-    "name": "Global Portier Malta",
-    "shop": "gift",
-    "addr:street": "Xatt Pinto",
-    "addr:housenumber": "Forni 1A",
-    "addr:postcode": "FRN 1913",
-    "addr:city": "Il-Furjana"
-   }
-  },
-  {
-   "id": "way/154334064",
-   "lat": 35.8916,
-   "lon": 14.508484,
-   "kind": "leisure/park",
-   "name": "Ġnien ir-Re Ġorġ V",
-   "tags": {
-    "name": "Ġnien ir-Re Ġorġ V",
-    "leisure": "park"
-   }
-  },
-  {
-   "id": "way/1443446115",
-   "lat": 35.890091,
-   "lon": 14.507295,
-   "kind": "leisure/park",
-   "name": "Ġnien is-Sur Luigi Preziosi",
-   "tags": {
-    "name": "Ġnien is-Sur Luigi Preziosi",
-    "leisure": "park"
-   }
-  },
-  {
-   "id": "way/1443446105",
-   "lat": 35.891591,
-   "lon": 14.502453,
-   "kind": "leisure/garden",
-   "name": "Ġnien San Filippu",
-   "tags": {
-    "name": "Ġnien San Filippu",
-    "leisure": "garden"
-   }
-  },
-  {
-   "id": "way/1443446114",
-   "lat": 35.888808,
-   "lon": 14.506191,
-   "kind": "leisure/park",
-   "name": "Ġnien Vilhena",
-   "tags": {
-    "name": "Ġnien Vilhena",
-    "leisure": "park"
-   }
-  },
-  {
-   "id": "node/13962405985",
-   "lat": 35.891263,
-   "lon": 14.505417,
-   "kind": "shop/convenience",
-   "name": "Golden Harvest",
-   "tags": {
-    "name": "Golden Harvest",
-    "shop": "convenience",
-    "addr:street": "Triq San Tumas",
-    "addr:city": "Il-Furjana"
    }
   },
   {
@@ -3613,38 +3319,6 @@
    }
   },
   {
-   "id": "node/4365936496",
-   "lat": 35.889937,
-   "lon": 14.515812,
-   "kind": "tourism/hotel",
-   "name": "Grand Harbour Vista",
-   "tags": {
-    "name": "Grand Harbour Vista",
-    "tourism": "hotel",
-    "addr:street": "Triq is-Sirena",
-    "addr:housenumber": "42",
-    "addr:postcode": "ISL 1461",
-    "opening_hours": "24/7",
-    "website": "https://facebook.com/GrandHarbourVista"
-   }
-  },
-  {
-   "id": "way/24050443",
-   "lat": 35.897497,
-   "lon": 14.50489,
-   "kind": "tourism/hotel",
-   "name": "Grand Hotel Excelsior",
-   "tags": {
-    "name": "Grand Hotel Excelsior",
-    "tourism": "hotel",
-    "addr:street": "Great Siege Road",
-    "addr:postcode": "FRN1810",
-    "addr:city": "Il-Furjana",
-    "phone": "+356 2125 0520",
-    "website": "https://www.excelsior.com.mt/"
-   }
-  },
-  {
    "id": "relation/4434917",
    "lat": 35.898605,
    "lon": 14.514109,
@@ -3706,17 +3380,6 @@
    }
   },
   {
-   "id": "way/138441493",
-   "lat": 35.890599,
-   "lon": 14.514499,
-   "kind": "leisure/pitch",
-   "name": "Grawnd Benny Casha",
-   "tags": {
-    "name": "Grawnd Benny Casha",
-    "leisure": "pitch"
-   }
-  },
-  {
    "id": "way/141054685",
    "lat": 35.898857,
    "lon": 14.514613,
@@ -3752,19 +3415,6 @@
    "tags": {
     "name": "gtg",
     "office": "lawyer"
-   }
-  },
-  {
-   "id": "node/11578549549",
-   "lat": 35.907361,
-   "lon": 14.510717,
-   "kind": "shop/clothes",
-   "name": "Guess",
-   "tags": {
-    "name": "Guess",
-    "shop": "clothes",
-    "addr:street": "Pjazza Tigné",
-    "addr:city": "Tas-Sliema"
    }
   },
   {
@@ -3820,35 +3470,6 @@
    }
   },
   {
-   "id": "node/934719775",
-   "lat": 35.897572,
-   "lon": 14.500097,
-   "kind": "amenity/restaurant",
-   "name": "Guze Brasserie",
-   "tags": {
-    "name": "Guze Brasserie",
-    "amenity": "restaurant"
-   }
-  },
-  {
-   "id": "node/12925294272",
-   "lat": 35.891413,
-   "lon": 14.505418,
-   "kind": "office/union",
-   "name": "GWU Voice of the Workers",
-   "tags": {
-    "name": "GWU Voice of the Workers",
-    "office": "union",
-    "addr:street": "Triq San Tumas",
-    "addr:housenumber": "69",
-    "addr:postcode": "FRN 1123",
-    "addr:city": "Il-Furjana",
-    "opening_hours": "Mo-Fr 08:00-17:00",
-    "phone": "+356 2590 5000",
-    "website": "https://www.uhm.mt"
-   }
-  },
-  {
    "id": "node/11581977818",
    "lat": 35.900539,
    "lon": 14.515585,
@@ -3857,6 +3478,4419 @@
    "tags": {
     "name": "Hair Beyond",
     "shop": "hairdresser"
+   }
+  },
+  {
+   "id": "node/6711972385",
+   "lat": 35.895166,
+   "lon": 14.513633,
+   "kind": "amenity/restaurant",
+   "name": "Harbour Club",
+   "tags": {
+    "name": "Harbour Club",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/243915139",
+   "lat": 35.897759,
+   "lon": 14.50782,
+   "kind": "leisure/park",
+   "name": "Hastings Garden",
+   "tags": {
+    "name": "Hastings Garden",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/2803079338",
+   "lat": 35.896585,
+   "lon": 14.512011,
+   "kind": "shop/convenience",
+   "name": "Holland & Barrett",
+   "tags": {
+    "name": "Holland & Barrett",
+    "shop": "convenience",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 09:30-14:00"
+   }
+  },
+  {
+   "id": "node/14384567703",
+   "lat": 35.897632,
+   "lon": 14.511954,
+   "kind": "amenity/pharmacy",
+   "name": "Honest Pharmacy",
+   "tags": {
+    "name": "Honest Pharmacy",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy"
+   }
+  },
+  {
+   "id": "node/11581992567",
+   "lat": 35.899846,
+   "lon": 14.513649,
+   "kind": "office/diplomatic",
+   "name": "Honorary Consulate of Canada",
+   "tags": {
+    "name": "Honorary Consulate of Canada",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/11582068798",
+   "lat": 35.900537,
+   "lon": 14.514384,
+   "kind": "office/diplomatic",
+   "name": "Honorary Consulate of Ecuador",
+   "tags": {
+    "name": "Honorary Consulate of Ecuador",
+    "office": "diplomatic",
+    "addr:street": "Triq il-Fran",
+    "addr:housenumber": "123",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+356 2125 1196"
+   }
+  },
+  {
+   "id": "way/553336257",
+   "lat": 35.898587,
+   "lon": 14.50886,
+   "kind": "tourism/hotel",
+   "name": "Hotel Osborne",
+   "tags": {
+    "name": "Hotel Osborne",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/2083627895",
+   "lat": 35.899307,
+   "lon": 14.514145,
+   "kind": "amenity/atm",
+   "name": "HSBC",
+   "tags": {
+    "name": "HSBC",
+    "amenity": "atm"
+   }
+  },
+  {
+   "id": "node/4857758427",
+   "lat": 35.897335,
+   "lon": 14.513124,
+   "kind": "amenity/bank",
+   "name": "HSBC",
+   "tags": {
+    "name": "HSBC",
+    "amenity": "bank",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "32",
+    "addr:postcode": "VLT 1173",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11591847576",
+   "lat": 35.896523,
+   "lon": 14.510773,
+   "kind": "shop/clothes",
+   "name": "Hugo",
+   "tags": {
+    "name": "Hugo",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13370339481",
+   "lat": 35.898632,
+   "lon": 14.508545,
+   "kind": "amenity/restaurant",
+   "name": "I Pupi",
+   "tags": {
+    "name": "I Pupi",
+    "amenity": "restaurant",
+    "addr:street": "Triq Nofs-in-Nhar / South Street",
+    "addr:housenumber": "37",
+    "phone": "+356 2123 1985",
+    "website": "https://ipupipizzeriamalta.com/"
+   }
+  },
+  {
+   "id": "node/7139729685",
+   "lat": 35.898754,
+   "lon": 14.512205,
+   "kind": "amenity/fast_food",
+   "name": "Il Boccone",
+   "tags": {
+    "name": "Il Boccone",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "relation/19656097",
+   "lat": 35.894926,
+   "lon": 14.511943,
+   "kind": "tourism/attraction",
+   "name": "Il-Barrakka ta Fuq",
+   "tags": {
+    "name": "Il-Barrakka ta Fuq",
+    "tourism": "attraction",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/7255703286",
+   "lat": 35.899424,
+   "lon": 14.516781,
+   "kind": "tourism/guest_house",
+   "name": "Il-Belt Valletta",
+   "tags": {
+    "name": "Il-Belt Valletta",
+    "tourism": "guest_house",
+    "addr:street": "Triq San Nikola",
+    "addr:housenumber": "45"
+   }
+  },
+  {
+   "id": "way/298475100",
+   "lat": 35.901234,
+   "lon": 14.512562,
+   "kind": "amenity/public_building",
+   "name": "Il-Berġa ta' Aragona",
+   "tags": {
+    "name": "Il-Berġa ta' Aragona",
+    "amenity": "public_building"
+   }
+  },
+  {
+   "id": "way/33506481",
+   "lat": 35.901531,
+   "lon": 14.514179,
+   "kind": "amenity/public_building",
+   "name": "Il-Berġa ta' Bavjera",
+   "tags": {
+    "name": "Il-Berġa ta' Bavjera",
+    "amenity": "public_building",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "relation/5760252",
+   "lat": 35.895904,
+   "lon": 14.511357,
+   "kind": "tourism/attraction",
+   "name": "Il-Berġa ta' Kastilja",
+   "tags": {
+    "name": "Il-Berġa ta' Kastilja",
+    "tourism": "attraction",
+    "office": "government",
+    "addr:street": "Pjazza Kastilja",
+    "addr:postcode": "VLT 1061",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "way/339474207",
+   "lat": 35.898219,
+   "lon": 14.513527,
+   "kind": "amenity/library",
+   "name": "Il-Biblioteka Nazzjonali",
+   "tags": {
+    "name": "Il-Biblioteka Nazzjonali",
+    "amenity": "library"
+   }
+  },
+  {
+   "id": "relation/21084402",
+   "lat": 35.896145,
+   "lon": 14.509781,
+   "kind": "office/government",
+   "name": "Il-Binja tal-Parlament",
+   "tags": {
+    "name": "Il-Binja tal-Parlament",
+    "office": "government",
+    "addr:street": "Triq ir-Repubblika"
+   }
+  },
+  {
+   "id": "way/31233185",
+   "lat": 35.89509,
+   "lon": 14.511696,
+   "kind": "amenity/stock_exchange",
+   "name": "Il-Borża ta' Malta",
+   "tags": {
+    "name": "Il-Borża ta' Malta",
+    "amenity": "stock_exchange",
+    "addr:street": "Pjazza Kastilja",
+    "website": "https://www.borzamalta.com.mt/"
+   }
+  },
+  {
+   "id": "way/561360523",
+   "lat": 35.899089,
+   "lon": 14.513626,
+   "kind": "amenity/fountain",
+   "name": "Il-Funtana ta' Misraħ San Ġorġ",
+   "tags": {
+    "name": "Il-Funtana ta' Misraħ San Ġorġ",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "way/561356942",
+   "lat": 35.895618,
+   "lon": 14.508275,
+   "kind": "amenity/fountain",
+   "name": "Il-Funtana tat-Tritoni",
+   "tags": {
+    "name": "Il-Funtana tat-Tritoni",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/7031634485",
+   "lat": 35.897143,
+   "lon": 14.513971,
+   "kind": "amenity/cafe",
+   "name": "Il-Ġifen Bar",
+   "tags": {
+    "name": "Il-Ġifen Bar",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/3354224387",
+   "lat": 35.896584,
+   "lon": 14.513139,
+   "kind": "shop/yes",
+   "name": "Il-Hanut L-Arka",
+   "tags": {
+    "name": "Il-Hanut L-Arka",
+    "shop": "yes",
+    "addr:street": "Triq San Pawl",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/3223357290",
+   "lat": 35.897808,
+   "lon": 14.516567,
+   "kind": "amenity/restaurant",
+   "name": "Il-Ħorża",
+   "tags": {
+    "name": "Il-Ħorża",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Fr 12:00-15:00,19:30-23:00; Sa 20:00-23:00; Su off"
+   }
+  },
+  {
+   "id": "way/31233248",
+   "lat": 35.900696,
+   "lon": 14.512013,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Katidral Anglikan ta' San Pawl",
+   "tags": {
+    "name": "Il-Katidral Anglikan ta' San Pawl",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/30382084",
+   "lat": 35.895809,
+   "lon": 14.510298,
+   "kind": "tourism/museum",
+   "name": "Il-Kavallier ta' San Ġakbu",
+   "tags": {
+    "name": "Il-Kavallier ta' San Ġakbu",
+    "tourism": "museum",
+    "addr:street": "Pjazza Kastilja",
+    "addr:postcode": "VLT 1060",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Tu-Su 09:00-21:00",
+    "phone": "+356 2122 3200",
+    "website": "https://stjamescavalier.com/"
+   }
+  },
+  {
+   "id": "way/33808115",
+   "lat": 35.897396,
+   "lon": 14.510724,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' San Franġisk t'Assisi",
+   "tags": {
+    "name": "Il-Knisja ta' San Franġisk t'Assisi",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/141054678",
+   "lat": 35.896668,
+   "lon": 14.511698,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' San Ġakbu",
+   "tags": {
+    "name": "Il-Knisja ta' San Ġakbu",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/33459935",
+   "lat": 35.897397,
+   "lon": 14.513855,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' San Pawl Nawfraġju",
+   "tags": {
+    "name": "Il-Knisja ta' San Pawl Nawfraġju",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/534789046",
+   "lat": 35.897475,
+   "lon": 14.515629,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' Sant' Ursula",
+   "tags": {
+    "name": "Il-Knisja ta' Sant' Ursula",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/33506205",
+   "lat": 35.896237,
+   "lon": 14.51104,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' Santa Katerina ta' Lixandra",
+   "tags": {
+    "name": "Il-Knisja ta' Santa Katerina ta' Lixandra",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/8379603355",
+   "lat": 35.896586,
+   "lon": 14.514185,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' Santa Luċija",
+   "tags": {
+    "name": "Il-Knisja ta' Santa Luċija",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/33808114",
+   "lat": 35.898701,
+   "lon": 14.510831,
+   "kind": "amenity/place_of_worship",
+   "name": "Il-Knisja ta' Santu Wistin",
+   "tags": {
+    "name": "Il-Knisja ta' Santu Wistin",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/2489082272",
+   "lat": 35.894319,
+   "lon": 14.511977,
+   "kind": "tourism/attraction",
+   "name": "Il-Lift tal-Barrakka",
+   "tags": {
+    "name": "Il-Lift tal-Barrakka",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/11761495669",
+   "lat": 35.898222,
+   "lon": 14.510646,
+   "kind": "shop/gift",
+   "name": "Il-Lokal",
+   "tags": {
+    "name": "Il-Lokal",
+    "shop": "gift",
+    "opening_hours": "Mo-Th 10:00-18:00; Sa 10:00-14:00"
+   }
+  },
+  {
+   "id": "way/400118196",
+   "lat": 35.897489,
+   "lon": 14.517551,
+   "kind": "tourism/attraction",
+   "name": "Il-Monument ta' Sir Alexander Ball",
+   "tags": {
+    "name": "Il-Monument ta' Sir Alexander Ball",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "way/141054675",
+   "lat": 35.898262,
+   "lon": 14.512013,
+   "kind": "amenity/courthouse",
+   "name": "Il-Qrati ta' Malta",
+   "tags": {
+    "name": "Il-Qrati ta' Malta",
+    "amenity": "courthouse",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/11591827318",
+   "lat": 35.897051,
+   "lon": 14.510045,
+   "kind": "amenity/restaurant",
+   "name": "Impasta",
+   "tags": {
+    "name": "Impasta",
+    "amenity": "restaurant",
+    "addr:street": "Triq Nofsinhar",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/7139807585",
+   "lat": 35.899339,
+   "lon": 14.512715,
+   "kind": "amenity/restaurant",
+   "name": "ImPizza",
+   "tags": {
+    "name": "ImPizza",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/6169957285",
+   "lat": 35.896977,
+   "lon": 14.513797,
+   "kind": "amenity/restaurant",
+   "name": "in.fame",
+   "tags": {
+    "name": "in.fame",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10743233383",
+   "lat": 35.896245,
+   "lon": 14.514132,
+   "kind": "tourism/hotel",
+   "name": "Iniala Harbour House",
+   "tags": {
+    "name": "Iniala Harbour House",
+    "tourism": "hotel",
+    "addr:street": "St. Barbara Bastion",
+    "addr:housenumber": "11",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://inialamalta.com/"
+   }
+  },
+  {
+   "id": "node/4771793421",
+   "lat": 35.898752,
+   "lon": 14.509587,
+   "kind": "tourism/artwork",
+   "name": "Ink City Tattoo Studio",
+   "tags": {
+    "name": "Ink City Tattoo Studio",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/369664724",
+   "lat": 35.895842,
+   "lon": 14.510845,
+   "kind": "amenity/restaurant",
+   "name": "Inspirations",
+   "tags": {
+    "name": "Inspirations",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10743233384",
+   "lat": 35.896215,
+   "lon": 14.514092,
+   "kind": "amenity/restaurant",
+   "name": "ION Harbour By Simon Rogan",
+   "tags": {
+    "name": "ION Harbour By Simon Rogan",
+    "amenity": "restaurant",
+    "addr:street": "St. Barbara Bastion",
+    "addr:housenumber": "11",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://inialamalta.com/dining/"
+   }
+  },
+  {
+   "id": "node/4171037836",
+   "lat": 35.898421,
+   "lon": 14.513325,
+   "kind": "tourism/artwork",
+   "name": "Ir-Reġina Viktorja",
+   "tags": {
+    "name": "Ir-Reġina Viktorja",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "way/31232775",
+   "lat": 35.897833,
+   "lon": 14.514534,
+   "kind": "amenity/food_court",
+   "name": "Is-Suq tal-Belt",
+   "tags": {
+    "name": "Is-Suq tal-Belt",
+    "amenity": "food_court",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+356 2210 3500",
+    "website": "https://issuqtalbelt.com"
+   }
+  },
+  {
+   "id": "node/11924969008",
+   "lat": 35.898915,
+   "lon": 14.511915,
+   "kind": "shop/bookmaker",
+   "name": "Izibet",
+   "tags": {
+    "name": "Izibet",
+    "shop": "bookmaker"
+   }
+  },
+  {
+   "id": "node/8938784217",
+   "lat": 35.898557,
+   "lon": 14.511194,
+   "kind": "amenity/restaurant",
+   "name": "J’Oli",
+   "tags": {
+    "name": "J’Oli",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5607816222",
+   "lat": 35.895663,
+   "lon": 14.513564,
+   "kind": "amenity/pub",
+   "name": "Jazz Bar",
+   "tags": {
+    "name": "Jazz Bar",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/13659030636",
+   "lat": 35.896597,
+   "lon": 14.512044,
+   "kind": "amenity/fast_food",
+   "name": "Jeff's Pasizzeria",
+   "tags": {
+    "name": "Jeff's Pasizzeria",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/11591827315",
+   "lat": 35.893946,
+   "lon": 14.512224,
+   "kind": "amenity/fast_food",
+   "name": "Jeff's Pastizzeria",
+   "tags": {
+    "name": "Jeff's Pastizzeria",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/6276977685",
+   "lat": 35.899567,
+   "lon": 14.516542,
+   "kind": "amenity/fast_food",
+   "name": "Jeff’s Pastizzeria",
+   "tags": {
+    "name": "Jeff’s Pastizzeria",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13659108067",
+   "lat": 35.896621,
+   "lon": 14.512094,
+   "kind": "shop/jewelry",
+   "name": "Jewel Box",
+   "tags": {
+    "name": "Jewel Box",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3354226097",
+   "lat": 35.899293,
+   "lon": 14.511211,
+   "kind": "shop/yes",
+   "name": "Joe Vincenti and Co (1911)",
+   "tags": {
+    "name": "Joe Vincenti and Co (1911)",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/11925011295",
+   "lat": 35.898033,
+   "lon": 14.512945,
+   "kind": "shop/jewelry",
+   "name": "Jos Debono",
+   "tags": {
+    "name": "Jos Debono",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/13633805699",
+   "lat": 35.896824,
+   "lon": 14.512142,
+   "kind": "shop/fashion_accessories",
+   "name": "Joseph Busuttil",
+   "tags": {
+    "name": "Joseph Busuttil",
+    "shop": "fashion_accessories"
+   }
+  },
+  {
+   "id": "node/11581997644",
+   "lat": 35.898756,
+   "lon": 14.515503,
+   "kind": "amenity/restaurant",
+   "name": "Kaiseki",
+   "tags": {
+    "name": "Kaiseki",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7925440794",
+   "lat": 35.899339,
+   "lon": 14.514501,
+   "kind": "office/trade_chamber",
+   "name": "Kamra tal-Kummerċ",
+   "tags": {
+    "name": "Kamra tal-Kummerċ",
+    "office": "trade_chamber",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "64",
+    "phone": "+356 2203 2000",
+    "website": "https://www.maltachamber.org.mt/"
+   }
+  },
+  {
+   "id": "node/12971074701",
+   "lat": 35.899403,
+   "lon": 14.512312,
+   "kind": "amenity/bar",
+   "name": "Kamy Cocktail Bar Valletta",
+   "tags": {
+    "name": "Kamy Cocktail Bar Valletta",
+    "amenity": "bar",
+    "opening_hours": "Mo-Sa 17:00-01:00; Su 17:00-01:30"
+   }
+  },
+  {
+   "id": "node/1428107654",
+   "lat": 35.89781,
+   "lon": 14.512176,
+   "kind": "amenity/restaurant",
+   "name": "Kantina",
+   "tags": {
+    "name": "Kantina",
+    "amenity": "restaurant",
+    "addr:street": "Triq San Ġwann",
+    "addr:housenumber": "103"
+   }
+  },
+  {
+   "id": "node/13111035336",
+   "lat": 35.900429,
+   "lon": 14.514886,
+   "kind": "amenity/restaurant",
+   "name": "Kennedy Bar and Bistro",
+   "tags": {
+    "name": "Kennedy Bar and Bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11924880704",
+   "lat": 35.897016,
+   "lon": 14.512381,
+   "kind": "shop/cosmetics",
+   "name": "KIKO Milano",
+   "tags": {
+    "name": "KIKO Milano",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/2471612970",
+   "lat": 35.897796,
+   "lon": 14.511716,
+   "kind": "amenity/restaurant",
+   "name": "King's Own Band Club Bar & Restaurant",
+   "tags": {
+    "name": "King's Own Band Club Bar & Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Triq Ir-Repubblika",
+    "addr:postcode": "VLT 1112",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11924992223",
+   "lat": 35.898382,
+   "lon": 14.512993,
+   "kind": "amenity/bar",
+   "name": "Kingsway",
+   "tags": {
+    "name": "Kingsway",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/12013063069",
+   "lat": 35.896102,
+   "lon": 14.512339,
+   "kind": "amenity/cafe",
+   "name": "Kir Royal Café",
+   "tags": {
+    "name": "Kir Royal Café",
+    "amenity": "cafe",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "337",
+    "addr:postcode": "VLT 1211",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 06:30-15:30"
+   }
+  },
+  {
+   "id": "node/3257012710",
+   "lat": 35.898648,
+   "lon": 14.514009,
+   "kind": "tourism/museum",
+   "name": "Kmamar tal-Istat",
+   "tags": {
+    "name": "Kmamar tal-Istat",
+    "tourism": "museum",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/10743321187",
+   "lat": 35.898006,
+   "lon": 14.516073,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja San Ġwann Battista",
+   "tags": {
+    "name": "Knisja San Ġwann Battista",
+    "amenity": "place_of_worship",
+    "addr:street": "Triq Sant' Orsola"
+   }
+  },
+  {
+   "id": "way/139435732",
+   "lat": 35.899526,
+   "lon": 14.51692,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja ta' San Nikola",
+   "tags": {
+    "name": "Knisja ta' San Nikola",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/198197956",
+   "lat": 35.896954,
+   "lon": 14.510785,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja ta' Santa Barbara",
+   "tags": {
+    "name": "Knisja ta' Santa Barbara",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/139515306",
+   "lat": 35.898074,
+   "lon": 14.516013,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja ta' Santu Rokku",
+   "tags": {
+    "name": "Knisja ta' Santu Rokku",
+    "amenity": "place_of_worship",
+    "addr:street": "Triq Sant' Orsola",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "way/139518739",
+   "lat": 35.898369,
+   "lon": 14.515288,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Ġiżwiti",
+   "tags": {
+    "name": "Knisja tal-Ġiżwiti",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/386907434",
+   "lat": 35.900332,
+   "lon": 14.517527,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Madalena",
+   "tags": {
+    "name": "Knisja tal-Madalena",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/55064408",
+   "lat": 35.896379,
+   "lon": 14.513408,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Madonna ta' Ġieżu",
+   "tags": {
+    "name": "Knisja tal-Madonna ta' Ġieżu",
+    "amenity": "place_of_worship",
+    "addr:street": "St. Ursula Street",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "way/139515342",
+   "lat": 35.895089,
+   "lon": 14.513285,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Madonna ta' Liesse",
+   "tags": {
+    "name": "Knisja tal-Madonna ta' Liesse",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/141054695",
+   "lat": 35.899533,
+   "lon": 14.516091,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Madonna ta' Portu Salvo u ta' San Duminku",
+   "tags": {
+    "name": "Knisja tal-Madonna ta' Portu Salvo u ta' San Duminku",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/139435728",
+   "lat": 35.901216,
+   "lon": 14.512918,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Madonna tal-Pilar",
+   "tags": {
+    "name": "Knisja tal-Madonna tal-Pilar",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/33504690",
+   "lat": 35.896007,
+   "lon": 14.510669,
+   "kind": "amenity/place_of_worship",
+   "name": "Knisja tal-Vittorja",
+   "tags": {
+    "name": "Knisja tal-Vittorja",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/11924999146",
+   "lat": 35.897782,
+   "lon": 14.512503,
+   "kind": "shop/ticket",
+   "name": "Kon-Katidral ta' San Ġwann",
+   "tags": {
+    "name": "Kon-Katidral ta' San Ġwann",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "way/23352829",
+   "lat": 35.897696,
+   "lon": 14.51264,
+   "kind": "amenity/place_of_worship",
+   "name": "Kon-Katidral ta' San Ġwann",
+   "tags": {
+    "name": "Kon-Katidral ta' San Ġwann",
+    "amenity": "place_of_worship",
+    "tourism": "attraction",
+    "addr:street": "Triq San Ġwann",
+    "addr:postcode": "VLT 10",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 09:30-16:30; Sa 09:30-12:30; Su,PH off",
+    "phone": "+356 2122 0536",
+    "website": "https://stjohnscocathedral.com/"
+   }
+  },
+  {
+   "id": "node/13236910655",
+   "lat": 35.898163,
+   "lon": 14.51114,
+   "kind": "office/government",
+   "name": "Kummissjoni tal-Liġijiet",
+   "tags": {
+    "name": "Kummissjoni tal-Liġijiet",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/3257222390",
+   "lat": 35.899186,
+   "lon": 14.512874,
+   "kind": "amenity/bar",
+   "name": "Kunċett Art Kafè",
+   "tags": {
+    "name": "Kunċett Art Kafè",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/1180009616",
+   "lat": 35.89922,
+   "lon": 14.510754,
+   "kind": "office/government",
+   "name": "Kunsill Konsultattiv tal-Bini u l-Kostruzzjoni",
+   "tags": {
+    "name": "Kunsill Konsultattiv tal-Bini u l-Kostruzzjoni",
+    "office": "government",
+    "addr:street": "Triq iż-Żekka",
+    "addr:housenumber": "36",
+    "addr:postcode": "VLT 1514",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 08:00-15:00",
+    "phone": "+356 2247 9300",
+    "website": "https://bca.gov.mt/the-building-and-construction-consultative-council/"
+   }
+  },
+  {
+   "id": "node/11930964669",
+   "lat": 35.899875,
+   "lon": 14.516988,
+   "kind": "amenity/pub",
+   "name": "Kween",
+   "tags": {
+    "name": "Kween",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/11924954278",
+   "lat": 35.899252,
+   "lon": 14.512806,
+   "kind": "shop/clothes",
+   "name": "Kyoto",
+   "tags": {
+    "name": "Kyoto",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13236910647",
+   "lat": 35.8958,
+   "lon": 14.509236,
+   "kind": "office/government",
+   "name": "L-Arkivji u l-Librerija tal-Parlament",
+   "tags": {
+    "name": "L-Arkivji u l-Librerija tal-Parlament",
+    "office": "government"
+   }
+  },
+  {
+   "id": "node/4344290326",
+   "lat": 35.899505,
+   "lon": 14.513961,
+   "kind": "amenity/police",
+   "name": "L-Għassa tal-Pulizija tal-Belt Valletta",
+   "tags": {
+    "name": "L-Għassa tal-Pulizija tal-Belt Valletta",
+    "amenity": "police",
+    "addr:street": "Triq l-Arċisqof",
+    "addr:housenumber": "111",
+    "addr:postcode": "VLT 1444",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/3466718967",
+   "lat": 35.896548,
+   "lon": 14.509544,
+   "kind": "amenity/cafe",
+   "name": "L'Accademia",
+   "tags": {
+    "name": "L'Accademia",
+    "amenity": "cafe",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 06:00-20:00; Sa,Su 06:00-15:00"
+   }
+  },
+  {
+   "id": "node/11924877239",
+   "lat": 35.897936,
+   "lon": 14.512176,
+   "kind": "shop/cosmetics",
+   "name": "L'Occitane",
+   "tags": {
+    "name": "L'Occitane",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/6720068487",
+   "lat": 35.897734,
+   "lon": 14.513513,
+   "kind": "amenity/bar",
+   "name": "La Bottega",
+   "tags": {
+    "name": "La Bottega",
+    "amenity": "bar",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/5328034194",
+   "lat": 35.89824,
+   "lon": 14.509959,
+   "kind": "tourism/hotel",
+   "name": "La Falconeria",
+   "tags": {
+    "name": "La Falconeria",
+    "tourism": "hotel",
+    "addr:street": "Triq Melita",
+    "addr:housenumber": "62",
+    "addr:postcode": "VLT1112",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+356 2247 6600",
+    "website": "https://www.lafalconeria.com"
+   }
+  },
+  {
+   "id": "node/381943829",
+   "lat": 35.899926,
+   "lon": 14.515392,
+   "kind": "amenity/restaurant",
+   "name": "La Giara",
+   "tags": {
+    "name": "La Giara",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4344290324",
+   "lat": 35.898226,
+   "lon": 14.514667,
+   "kind": "amenity/restaurant",
+   "name": "La Sfoglia",
+   "tags": {
+    "name": "La Sfoglia",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/7776173685",
+   "lat": 35.899862,
+   "lon": 14.51405,
+   "kind": "tourism/artwork",
+   "name": "lanterns",
+   "tags": {
+    "name": "lanterns",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/5041166921",
+   "lat": 35.897415,
+   "lon": 14.513245,
+   "kind": "amenity/restaurant",
+   "name": "LaPira Maltese Kitchen",
+   "tags": {
+    "name": "LaPira Maltese Kitchen",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "35",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 10:00-21:00; Sa 09:00-16:00; Su off",
+    "phone": "27220232",
+    "website": "http://www.facebook.com/lapiraValletta"
+   }
+  },
+  {
+   "id": "node/11329394599",
+   "lat": 35.893952,
+   "lon": 14.512987,
+   "kind": "amenity/ferry_terminal",
+   "name": "Lascaris",
+   "tags": {
+    "name": "Lascaris",
+    "amenity": "ferry_terminal",
+    "website": "https://www.vallettaferryservices.com/"
+   }
+  },
+  {
+   "id": "node/2615514519",
+   "lat": 35.894195,
+   "lon": 14.513296,
+   "kind": "amenity/ferry_terminal",
+   "name": "Lascaris",
+   "tags": {
+    "name": "Lascaris",
+    "amenity": "ferry_terminal",
+    "website": "https://www.vallettaferryservices.com/"
+   }
+  },
+  {
+   "id": "node/2269128025",
+   "lat": 35.894884,
+   "lon": 14.512782,
+   "kind": "tourism/museum",
+   "name": "Lascaris War Rooms",
+   "tags": {
+    "name": "Lascaris War Rooms",
+    "tourism": "museum",
+    "website": "https://www.lascariswarrooms.com/"
+   }
+  },
+  {
+   "id": "node/3354226098",
+   "lat": 35.899229,
+   "lon": 14.511846,
+   "kind": "amenity/restaurant",
+   "name": "Legligin",
+   "tags": {
+    "name": "Legligin",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/5413062560",
+   "lat": 35.894982,
+   "lon": 14.512413,
+   "kind": "tourism/artwork",
+   "name": "Les Gavroches (street urchins)",
+   "tags": {
+    "name": "Les Gavroches (street urchins)",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/8752395944",
+   "lat": 35.89679,
+   "lon": 14.512047,
+   "kind": "shop/clothes",
+   "name": "Levi's",
+   "tags": {
+    "name": "Levi's",
+    "shop": "clothes",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Sa 10:00-19:00"
+   }
+  },
+  {
+   "id": "node/4239783483",
+   "lat": 35.897027,
+   "lon": 14.510466,
+   "kind": "shop/clothes",
+   "name": "Linen and Co",
+   "tags": {
+    "name": "Linen and Co",
+    "shop": "clothes",
+    "addr:street": "Republic Street"
+   }
+  },
+  {
+   "id": "node/13827352001",
+   "lat": 35.896748,
+   "lon": 14.512911,
+   "kind": "shop/hairdresser",
+   "name": "Lo Stilista",
+   "tags": {
+    "name": "Lo Stilista",
+    "shop": "hairdresser",
+    "addr:street": "Triq San Ġwann",
+    "addr:housenumber": "117"
+   }
+  },
+  {
+   "id": "node/11581990594",
+   "lat": 35.899048,
+   "lon": 14.514368,
+   "kind": "shop/estate_agent",
+   "name": "Locations Valletta",
+   "tags": {
+    "name": "Locations Valletta",
+    "shop": "estate_agent",
+    "addr:housenumber": "126"
+   }
+  },
+  {
+   "id": "node/2804607439",
+   "lat": 35.898749,
+   "lon": 14.510357,
+   "kind": "shop/bakery",
+   "name": "Loe Frendo",
+   "tags": {
+    "name": "Loe Frendo",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/13207250443",
+   "lat": 35.899237,
+   "lon": 14.514246,
+   "kind": "amenity/bank",
+   "name": "Lombard Bank",
+   "tags": {
+    "name": "Lombard Bank",
+    "amenity": "bank"
+   }
+  },
+  {
+   "id": "node/13087423961",
+   "lat": 35.89629,
+   "lon": 14.513546,
+   "kind": "amenity/restaurant",
+   "name": "Lonzu",
+   "tags": {
+    "name": "Lonzu",
+    "amenity": "restaurant",
+    "addr:street": "St. Ursula Street",
+    "addr:housenumber": "255"
+   }
+  },
+  {
+   "id": "node/5107239721",
+   "lat": 35.897846,
+   "lon": 14.514162,
+   "kind": "amenity/cafe",
+   "name": "LOT61",
+   "tags": {
+    "name": "LOT61",
+    "amenity": "cafe",
+    "addr:street": "Triq it-Teatru l-Antik",
+    "addr:housenumber": "30",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 07:30-18:00; Sa,Su 08:00-18:00",
+    "website": "https://www.lotsixtyonecoffeemalta.com/"
+   }
+  },
+  {
+   "id": "way/27462446",
+   "lat": 35.897552,
+   "lon": 14.517577,
+   "kind": "leisure/park",
+   "name": "Lower Barracca Gardens",
+   "tags": {
+    "name": "Lower Barracca Gardens",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/4171056391",
+   "lat": 35.897438,
+   "lon": 14.517084,
+   "kind": "amenity/cafe",
+   "name": "Lower Barrakka Kiosk",
+   "tags": {
+    "name": "Lower Barrakka Kiosk",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/14330947130",
+   "lat": 35.897221,
+   "lon": 14.51355,
+   "kind": "amenity/cafe",
+   "name": "Lucentini",
+   "tags": {
+    "name": "Lucentini",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2471616059",
+   "lat": 35.896443,
+   "lon": 14.513591,
+   "kind": "tourism/hotel",
+   "name": "Luciano Al Porto Boutique",
+   "tags": {
+    "name": "Luciano Al Porto Boutique",
+    "tourism": "hotel",
+    "addr:street": "St. Ursula Street",
+    "addr:housenumber": "255",
+    "addr:postcode": "VLT 1111",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/2471616058",
+   "lat": 35.897004,
+   "lon": 14.512782,
+   "kind": "tourism/hotel",
+   "name": "Luciano Valletta Boutique",
+   "tags": {
+    "name": "Luciano Valletta Boutique",
+    "tourism": "hotel",
+    "addr:street": "Merchants Street",
+    "addr:housenumber": "21",
+    "addr:postcode": "VLT 1010",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/13907925395",
+   "lat": 35.900202,
+   "lon": 14.514493,
+   "kind": "amenity/restaurant",
+   "name": "M:UN",
+   "tags": {
+    "name": "M:UN",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11924948751",
+   "lat": 35.898917,
+   "lon": 14.513081,
+   "kind": "shop/department_store",
+   "name": "M&S Outlet",
+   "tags": {
+    "name": "M&S Outlet",
+    "shop": "department_store"
+   }
+  },
+  {
+   "id": "node/3257222386",
+   "lat": 35.899037,
+   "lon": 14.512685,
+   "kind": "shop/supermarket",
+   "name": "M&S Simply Food",
+   "tags": {
+    "name": "M&S Simply Food",
+    "shop": "supermarket",
+    "opening_hours": "Mo-Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/13111035335",
+   "lat": 35.900429,
+   "lon": 14.514886,
+   "kind": "amenity/bar",
+   "name": "Mae West",
+   "tags": {
+    "name": "Mae West",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/3653225905",
+   "lat": 35.897785,
+   "lon": 14.509704,
+   "kind": "amenity/cinema",
+   "name": "Malta 5D",
+   "tags": {
+    "name": "Malta 5D",
+    "amenity": "cinema",
+    "opening_hours": "Mo-Su 09:30-16:30"
+   }
+  },
+  {
+   "id": "node/3756907165",
+   "lat": 35.895962,
+   "lon": 14.512319,
+   "kind": "office/government",
+   "name": "Malta Council for the Voluntary Sector",
+   "tags": {
+    "name": "Malta Council for the Voluntary Sector",
+    "office": "government",
+    "addr:street": "Melita Street",
+    "addr:housenumber": "181",
+    "addr:postcode": "VLT1129",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11924976288",
+   "lat": 35.898788,
+   "lon": 14.512035,
+   "kind": "shop/gift",
+   "name": "Malta little pawprints",
+   "tags": {
+    "name": "Malta little pawprints",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/8748834668",
+   "lat": 35.895046,
+   "lon": 14.50876,
+   "kind": "shop/ticket",
+   "name": "Malta Public Transport",
+   "tags": {
+    "name": "Malta Public Transport",
+    "shop": "ticket",
+    "opening_hours": "Mo-Su 06:00-17:30",
+    "website": "https://www.publictransport.com.mt"
+   }
+  },
+  {
+   "id": "way/1334998906",
+   "lat": 35.895052,
+   "lon": 14.508726,
+   "kind": "office/government",
+   "name": "Malta Public Transport",
+   "tags": {
+    "name": "Malta Public Transport",
+    "office": "government",
+    "website": "https://www.publictransport.com.mt/"
+   }
+  },
+  {
+   "id": "node/13037926848",
+   "lat": 35.900164,
+   "lon": 14.515502,
+   "kind": "tourism/gallery",
+   "name": "Malta Society of Arts",
+   "tags": {
+    "name": "Malta Society of Arts",
+    "tourism": "gallery",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "219",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/13175530704",
+   "lat": 35.895299,
+   "lon": 14.511617,
+   "kind": "tourism/museum",
+   "name": "Malta Time-Gun Museum",
+   "tags": {
+    "name": "Malta Time-Gun Museum",
+    "tourism": "museum",
+    "addr:street": "Misraħ Kastilja",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://www.wirtartna.org/maltatimegunmuseum"
+   }
+  },
+  {
+   "id": "node/1276539018",
+   "lat": 35.896447,
+   "lon": 14.51151,
+   "kind": "tourism/information",
+   "name": "Malta Tourism Authority",
+   "tags": {
+    "name": "Malta Tourism Authority",
+    "tourism": "information",
+    "addr:housenumber": "229"
+   }
+  },
+  {
+   "id": "node/14380295387",
+   "lat": 35.897936,
+   "lon": 14.511666,
+   "kind": "amenity/restaurant",
+   "name": "Mama Misu",
+   "tags": {
+    "name": "Mama Misu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11924966160",
+   "lat": 35.89939,
+   "lon": 14.512829,
+   "kind": "amenity/restaurant",
+   "name": "Mamavon Bistro",
+   "tags": {
+    "name": "Mamavon Bistro",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13206778126",
+   "lat": 35.899331,
+   "lon": 14.51273,
+   "kind": "tourism/hotel",
+   "name": "Manoel Boutique Hotel",
+   "tags": {
+    "name": "Manoel Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11591816280",
+   "lat": 35.897193,
+   "lon": 14.50987,
+   "kind": "amenity/restaurant",
+   "name": "Manon",
+   "tags": {
+    "name": "Manon",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10751044505",
+   "lat": 35.897254,
+   "lon": 14.512248,
+   "kind": "amenity/cafe",
+   "name": "Manouche",
+   "tags": {
+    "name": "Manouche",
+    "amenity": "cafe",
+    "website": "https://manouche.com.mt/"
+   }
+  },
+  {
+   "id": "node/5535655221",
+   "lat": 35.901387,
+   "lon": 14.5152,
+   "kind": "amenity/bar",
+   "name": "Maori (Anshel Bar)",
+   "tags": {
+    "name": "Maori (Anshel Bar)",
+    "amenity": "bar",
+    "addr:street": "Triq il-Lanċa",
+    "addr:postcode": "VLT 1820",
+    "opening_hours": "\"variable\""
+   }
+  },
+  {
+   "id": "node/387211864",
+   "lat": 35.899277,
+   "lon": 14.514388,
+   "kind": "amenity/restaurant",
+   "name": "Margo's",
+   "tags": {
+    "name": "Margo's",
+    "amenity": "restaurant",
+    "addr:street": "Republic Street",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/14330947128",
+   "lat": 35.897411,
+   "lon": 14.513454,
+   "kind": "shop/gift",
+   "name": "Marquis de Vissac",
+   "tags": {
+    "name": "Marquis de Vissac",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/11925019174",
+   "lat": 35.898075,
+   "lon": 14.512907,
+   "kind": "amenity/fast_food",
+   "name": "Marrone",
+   "tags": {
+    "name": "Marrone",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/603570590",
+   "lat": 35.900439,
+   "lon": 14.50998,
+   "kind": "amenity/ferry_terminal",
+   "name": "Marsamxett Ferry Terminal",
+   "tags": {
+    "name": "Marsamxett Ferry Terminal",
+    "amenity": "ferry_terminal",
+    "website": "https://www.vallettaferryservices.com/index.html"
+   }
+  },
+  {
+   "id": "node/13071075773",
+   "lat": 35.898161,
+   "lon": 14.512797,
+   "kind": "shop/convenience",
+   "name": "Maypole Valletta",
+   "tags": {
+    "name": "Maypole Valletta",
+    "shop": "convenience",
+    "addr:street": "Triq Santa Luċija",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 07:00-18:00",
+    "phone": "+356 2258 1519",
+    "website": "https://www.maypole.com.mt/"
+   }
+  },
+  {
+   "id": "node/2804607440",
+   "lat": 35.900639,
+   "lon": 14.515485,
+   "kind": "shop/confectionery",
+   "name": "Mc Kay Confectionery",
+   "tags": {
+    "name": "Mc Kay Confectionery",
+    "shop": "confectionery",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/2471606988",
+   "lat": 35.897269,
+   "lon": 14.511099,
+   "kind": "amenity/fast_food",
+   "name": "McDonald's",
+   "tags": {
+    "name": "McDonald's",
+    "amenity": "fast_food",
+    "opening_hours": "Su-Th 07:00-23:00; Fr,Sa 07:00-24:00",
+    "website": "https://mcdonalds.com.mt/location/valletta/"
+   }
+  },
+  {
+   "id": "node/13659094995",
+   "lat": 35.896894,
+   "lon": 14.51223,
+   "kind": "shop/gift",
+   "name": "Mela Ta",
+   "tags": {
+    "name": "Mela Ta",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/11924987116",
+   "lat": 35.898817,
+   "lon": 14.511996,
+   "kind": "shop/books",
+   "name": "MELI",
+   "tags": {
+    "name": "MELI",
+    "shop": "books"
+   }
+  },
+  {
+   "id": "node/13856270457",
+   "lat": 35.897778,
+   "lon": 14.514716,
+   "kind": "amenity/fast_food",
+   "name": "Merkanti",
+   "tags": {
+    "name": "Merkanti",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/13909507410",
+   "lat": 35.89659,
+   "lon": 14.512853,
+   "kind": "amenity/cafe",
+   "name": "Mettelina Café / Cupcakes",
+   "tags": {
+    "name": "Mettelina Café / Cupcakes",
+    "amenity": "cafe",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "45",
+    "addr:postcode": "1210",
+    "website": "https://www.mettelina.com/"
+   }
+  },
+  {
+   "id": "node/13655881322",
+   "lat": 35.897826,
+   "lon": 14.51468,
+   "kind": "amenity/restaurant",
+   "name": "Mexican Delight",
+   "tags": {
+    "name": "Mexican Delight",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/14345137450",
+   "lat": 35.900179,
+   "lon": 14.510962,
+   "kind": "shop/hardware",
+   "name": "Miceli Ironmongery",
+   "tags": {
+    "name": "Miceli Ironmongery",
+    "shop": "hardware",
+    "addr:street": "Triq Santa Luċija",
+    "addr:housenumber": "90",
+    "addr:postcode": "VLT 1181",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/13104148866",
+   "lat": 35.897245,
+   "lon": 14.513065,
+   "kind": "shop/variety_store",
+   "name": "Mics&Co",
+   "tags": {
+    "name": "Mics&Co",
+    "shop": "variety_store",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/13277786180",
+   "lat": 35.895201,
+   "lon": 14.51189,
+   "kind": "office/government",
+   "name": "Migrants' Commission",
+   "tags": {
+    "name": "Migrants' Commission",
+    "office": "government",
+    "addr:street": "Pjazza Kastilja",
+    "addr:postcode": "VLT 1062",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/2471607174",
+   "lat": 35.896925,
+   "lon": 14.509513,
+   "kind": "amenity/restaurant",
+   "name": "Mina's",
+   "tags": {
+    "name": "Mina's",
+    "amenity": "restaurant",
+    "addr:street": "Ordinance Street",
+    "opening_hours": "Mo-Sa 09:30-21:00; Su 09:00-21:00"
+   }
+  },
+  {
+   "id": "node/11944658219",
+   "lat": 35.898017,
+   "lon": 14.513317,
+   "kind": "office/government",
+   "name": "Ministeru għall-Wirt Nazzjonali, l-Arti u l-Gvern Lokali",
+   "tags": {
+    "name": "Ministeru għall-Wirt Nazzjonali, l-Arti u l-Gvern Lokali",
+    "office": "government",
+    "website": "https://gvernlokali.gov.mt/il-ministeru/"
+   }
+  },
+  {
+   "id": "node/13104115562",
+   "lat": 35.896732,
+   "lon": 14.512265,
+   "kind": "office/government",
+   "name": "Ministeru tas-Saħħa",
+   "tags": {
+    "name": "Ministeru tas-Saħħa",
+    "office": "government",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "15",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11944658218",
+   "lat": 35.897933,
+   "lon": 14.51316,
+   "kind": "office/government",
+   "name": "Ministru għall-Ekonomija, Intrapriża u Proġetti Strateġiċi",
+   "tags": {
+    "name": "Ministru għall-Ekonomija, Intrapriża u Proġetti Strateġiċi",
+    "office": "government",
+    "website": "https://economy.gov.mt/ministry/"
+   }
+  },
+  {
+   "id": "node/13824816253",
+   "lat": 35.897086,
+   "lon": 14.511815,
+   "kind": "office/government",
+   "name": "Ministry for Foreign Affairs and Tourism - Consular Services Office",
+   "tags": {
+    "name": "Ministry for Foreign Affairs and Tourism - Consular Services Office",
+    "office": "government",
+    "addr:street": "Zachary Street",
+    "addr:housenumber": "18",
+    "opening_hours": "Mo-Fr 08:00-12:00,14:00-15:00; PH closed",
+    "phone": "+356 2204 0000",
+    "website": "https://consularplus.gov.mt"
+   }
+  },
+  {
+   "id": "node/13824906601",
+   "lat": 35.897074,
+   "lon": 14.511775,
+   "kind": "office/government",
+   "name": "Ministry of Foreign Affairs and Tourism",
+   "tags": {
+    "name": "Ministry of Foreign Affairs and Tourism",
+    "office": "government",
+    "addr:street": "Triq San Żakkarija",
+    "addr:housenumber": "18",
+    "addr:postcode": "VLT 1133",
+    "opening_hours": "Mo-Fr 08:00-12:00, 14:00-15:00",
+    "phone": "+356 2204 0000",
+    "website": "https://consularplus.gov.mt"
+   }
+  },
+  {
+   "id": "way/103079457",
+   "lat": 35.8997,
+   "lon": 14.510203,
+   "kind": "leisure/park",
+   "name": "Misraħ Mattia Preti",
+   "tags": {
+    "name": "Misraħ Mattia Preti",
+    "leisure": "park"
+   }
+  },
+  {
+   "id": "node/11924882472",
+   "lat": 35.896963,
+   "lon": 14.512797,
+   "kind": "shop/fashion_accessories",
+   "name": "Montblanc",
+   "tags": {
+    "name": "Montblanc",
+    "shop": "fashion_accessories",
+    "opening_hours": "Mo-Sa 09:30-19:00",
+    "phone": "+35622035104"
+   }
+  },
+  {
+   "id": "node/11924958373",
+   "lat": 35.899501,
+   "lon": 14.512729,
+   "kind": "amenity/fast_food",
+   "name": "Moo's Kebab",
+   "tags": {
+    "name": "Moo's Kebab",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/12006149669",
+   "lat": 35.899751,
+   "lon": 14.512345,
+   "kind": "amenity/bar",
+   "name": "Morels",
+   "tags": {
+    "name": "Morels",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/11591852277",
+   "lat": 35.897368,
+   "lon": 14.509749,
+   "kind": "shop/baby_goods",
+   "name": "Mothercare",
+   "tags": {
+    "name": "Mothercare",
+    "shop": "baby_goods",
+    "opening_hours": "Mo-Sa 09:30-19:00"
+   }
+  },
+  {
+   "id": "node/12013041569",
+   "lat": 35.89928,
+   "lon": 14.513027,
+   "kind": "office/ngo",
+   "name": "Moviment Graffitti",
+   "tags": {
+    "name": "Moviment Graffitti",
+    "office": "ngo",
+    "addr:street": "Triq id-Dejqa",
+    "addr:housenumber": "67",
+    "addr:postcode": "VLT 1436",
+    "addr:city": "Il-Belt Valletta",
+    "website": "http://www.movimentgraffitti.org"
+   }
+  },
+  {
+   "id": "node/5096996021",
+   "lat": 35.896515,
+   "lon": 14.511588,
+   "kind": "amenity/cafe",
+   "name": "Museum Cafe",
+   "tags": {
+    "name": "Museum Cafe",
+    "amenity": "cafe",
+    "addr:street": "Triq Melita",
+    "addr:housenumber": "24"
+   }
+  },
+  {
+   "id": "node/11591825368",
+   "lat": 35.897005,
+   "lon": 14.511152,
+   "kind": "shop/shoes",
+   "name": "Muy Collection",
+   "tags": {
+    "name": "Muy Collection",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/6220843187",
+   "lat": 35.896293,
+   "lon": 14.511262,
+   "kind": "tourism/museum",
+   "name": "MUŻA - Mużew Nazzjonali tal-Arti",
+   "tags": {
+    "name": "MUŻA - Mużew Nazzjonali tal-Arti",
+    "tourism": "museum",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Jan-Feb: Mo,We-Su 09:00-17:00, Tu off; Mar-Oct: Mo-Su 10:00-18:00; Nov-Dec: Mo-Su 09:00-17:00",
+    "website": "https://muza.mt/"
+   }
+  },
+  {
+   "id": "node/12072783669",
+   "lat": 35.896654,
+   "lon": 14.511235,
+   "kind": "amenity/restaurant",
+   "name": "MUŻA Restaurant",
+   "tags": {
+    "name": "MUŻA Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "opening_hours": "Su,We-Th 10:00-22:00; Fr-Sa 10:00-23:00; Mo-Tu 10:00-16:00",
+    "website": "https://muzarestaurant.com.mt/alacarte/"
+   }
+  },
+  {
+   "id": "node/5304879821",
+   "lat": 35.90197,
+   "lon": 14.518741,
+   "kind": "tourism/museum",
+   "name": "Mużew Nazzjonali tal-Gwerra",
+   "tags": {
+    "name": "Mużew Nazzjonali tal-Gwerra",
+    "tourism": "museum",
+    "opening_hours": "Mo-Su 10:00-18:00; Dec 24-Dec 25 off; Dec 31-Jan 01 off",
+    "website": "https://heritagemalta.mt/explore/fort-st-elmo-national-war-museum/"
+   }
+  },
+  {
+   "id": "node/301537797",
+   "lat": 35.900043,
+   "lon": 14.515192,
+   "kind": "tourism/museum",
+   "name": "Mużew tal-Ġugarelli",
+   "tags": {
+    "name": "Mużew tal-Ġugarelli",
+    "tourism": "museum",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "222",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/10284966810",
+   "lat": 35.898682,
+   "lon": 14.514688,
+   "kind": "tourism/museum",
+   "name": "Mużew tal-Posta ta' Malta",
+   "tags": {
+    "name": "Mużew tal-Posta ta' Malta",
+    "tourism": "museum",
+    "addr:street": "Triq l-Arċisqof",
+    "addr:housenumber": "135",
+    "addr:postcode": "VLT 1444",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 10:00-16:00; Sa 10:00-14:00; Su,PH OFF",
+    "website": "https://www.maltapostalmuseum.com/"
+   }
+  },
+  {
+   "id": "node/11924984647",
+   "lat": 35.898132,
+   "lon": 14.512841,
+   "kind": "shop/jewelry",
+   "name": "MVintage",
+   "tags": {
+    "name": "MVintage",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/14019645705",
+   "lat": 35.899081,
+   "lon": 14.51698,
+   "kind": "shop/convenience",
+   "name": "MyConvenience",
+   "tags": {
+    "name": "MyConvenience",
+    "shop": "convenience",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "182",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "website": "https://www.my.mt"
+   }
+  },
+  {
+   "id": "node/14019645706",
+   "lat": 35.899594,
+   "lon": 14.511476,
+   "kind": "shop/convenience",
+   "name": "MyConvenience",
+   "tags": {
+    "name": "MyConvenience",
+    "shop": "convenience",
+    "addr:street": "Triq Santa Luċija",
+    "addr:housenumber": "106",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Su 06:00-22:00",
+    "phone": "+356 2249 8100",
+    "website": "https://www.my.mt"
+   }
+  },
+  {
+   "id": "node/14142152103",
+   "lat": 35.900058,
+   "lon": 14.514518,
+   "kind": "tourism/museum",
+   "name": "Mysterium Fidei Monastery",
+   "tags": {
+    "name": "Mysterium Fidei Monastery",
+    "tourism": "museum",
+    "addr:street": "Triq Kristofru",
+    "website": "https://mysteriumfidei.mt/"
+   }
+  },
+  {
+   "id": "node/7140952333",
+   "lat": 35.900171,
+   "lon": 14.51441,
+   "kind": "amenity/restaurant",
+   "name": "N Japanese Bistrot",
+   "tags": {
+    "name": "N Japanese Bistrot",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10044817725",
+   "lat": 35.89804,
+   "lon": 14.51008,
+   "kind": "amenity/restaurant",
+   "name": "Naan Bar",
+   "tags": {
+    "name": "Naan Bar",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Fran",
+    "website": "https://www.naanbar.com/"
+   }
+  },
+  {
+   "id": "node/11591836500",
+   "lat": 35.896579,
+   "lon": 14.510968,
+   "kind": "shop/lottery",
+   "name": "National Lottery",
+   "tags": {
+    "name": "National Lottery",
+    "shop": "lottery",
+    "website": "https://www.lottery.mt"
+   }
+  },
+  {
+   "id": "node/11591853334",
+   "lat": 35.896336,
+   "lon": 14.511814,
+   "kind": "shop/lottery",
+   "name": "National Lottery",
+   "tags": {
+    "name": "National Lottery",
+    "shop": "lottery",
+    "website": "https://www.lottery.mt"
+   }
+  },
+  {
+   "id": "way/31233115",
+   "lat": 35.897513,
+   "lon": 14.511157,
+   "kind": "tourism/museum",
+   "name": "National Museum of Archaeology",
+   "tags": {
+    "name": "National Museum of Archaeology",
+    "tourism": "museum",
+    "website": "https://www.heritagemalta.org/"
+   }
+  },
+  {
+   "id": "relation/5760253",
+   "lat": 35.898291,
+   "lon": 14.509222,
+   "kind": "tourism/museum",
+   "name": "National Museum of Fine Arts",
+   "tags": {
+    "name": "National Museum of Fine Arts",
+    "tourism": "museum",
+    "website": "https://www.heritagemalta.org/"
+   }
+  },
+  {
+   "id": "node/11591817252",
+   "lat": 35.896568,
+   "lon": 14.510845,
+   "kind": "shop/clothes",
+   "name": "Next",
+   "tags": {
+    "name": "Next",
+    "shop": "clothes",
+    "opening_hours": "Mo-Sa 09:00-19:00"
+   }
+  },
+  {
+   "id": "node/4487387089",
+   "lat": 35.897616,
+   "lon": 14.513639,
+   "kind": "amenity/bar",
+   "name": "No. 43",
+   "tags": {
+    "name": "No. 43",
+    "amenity": "bar",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "43",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/5894376486",
+   "lat": 35.899332,
+   "lon": 14.51289,
+   "kind": "amenity/fast_food",
+   "name": "NomNom Pinseria",
+   "tags": {
+    "name": "NomNom Pinseria",
+    "amenity": "fast_food",
+    "addr:street": "Triq tat-Teatru l-Antik"
+   }
+  },
+  {
+   "id": "node/13207367825",
+   "lat": 35.900516,
+   "lon": 14.516105,
+   "kind": "amenity/restaurant",
+   "name": "Noni",
+   "tags": {
+    "name": "Noni",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3257222387",
+   "lat": 35.900357,
+   "lon": 14.513844,
+   "kind": "amenity/restaurant",
+   "name": "Omerta",
+   "tags": {
+    "name": "Omerta",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11591832559",
+   "lat": 35.8966,
+   "lon": 14.510998,
+   "kind": "shop/clothes",
+   "name": "orsay",
+   "tags": {
+    "name": "orsay",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10284642811",
+   "lat": 35.897509,
+   "lon": 14.510132,
+   "kind": "amenity/restaurant",
+   "name": "Ortygia Food Experience",
+   "tags": {
+    "name": "Ortygia Food Experience",
+    "amenity": "restaurant",
+    "addr:street": "Strait Street 8, Valletta VLT 1430, Strait St, Valletta, Malta",
+    "addr:housenumber": "8"
+   }
+  },
+  {
+   "id": "node/11925013208",
+   "lat": 35.898079,
+   "lon": 14.513118,
+   "kind": "office/notary",
+   "name": "Oscar Azzopardi, Paolo Carbonaro",
+   "tags": {
+    "name": "Oscar Azzopardi, Paolo Carbonaro",
+    "office": "notary"
+   }
+  },
+  {
+   "id": "node/7053281890",
+   "lat": 35.896977,
+   "lon": 14.51036,
+   "kind": "healthcare/optometrist",
+   "name": "OtticaRandazzo",
+   "tags": {
+    "name": "OtticaRandazzo",
+    "healthcare": "optometrist",
+    "opening_hours": "Mo-Su 09:00-19:30"
+   }
+  },
+  {
+   "id": "node/12972073501",
+   "lat": 35.898841,
+   "lon": 14.515291,
+   "kind": "amenity/bar",
+   "name": "Over Grain",
+   "tags": {
+    "name": "Over Grain",
+    "amenity": "bar",
+    "opening_hours": "Tu-Sa 18:30-24:00"
+   }
+  },
+  {
+   "id": "node/12990022138",
+   "lat": 35.899365,
+   "lon": 14.513189,
+   "kind": "amenity/bar",
+   "name": "Oxygen Bar and Lounge",
+   "tags": {
+    "name": "Oxygen Bar and Lounge",
+    "amenity": "bar",
+    "addr:street": "Triq id-Dejqa",
+    "addr:postcode": "VLT 1436",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11581998548",
+   "lat": 35.899258,
+   "lon": 14.51599,
+   "kind": "amenity/restaurant",
+   "name": "Oyster Grotto",
+   "tags": {
+    "name": "Oyster Grotto",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/9202591536",
+   "lat": 35.899099,
+   "lon": 14.5131,
+   "kind": "shop/clothes",
+   "name": "Pace's",
+   "tags": {
+    "name": "Pace's",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/10743437736",
+   "lat": 35.900614,
+   "lon": 14.514217,
+   "kind": "tourism/hotel",
+   "name": "Palais Le Brun",
+   "tags": {
+    "name": "Palais Le Brun",
+    "tourism": "hotel",
+    "addr:street": "Triq il-Fran",
+    "addr:housenumber": "101",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://www.palaislebrun.com/"
+   }
+  },
+  {
+   "id": "node/6621238959",
+   "lat": 35.897942,
+   "lon": 14.515969,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Consiglia",
+   "tags": {
+    "name": "Palazzo Consiglia",
+    "tourism": "hotel",
+    "addr:street": "Triq Saint Ursula",
+    "addr:housenumber": "102",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+35621244222",
+    "website": "http://palazzoconsiglia.com/"
+   }
+  },
+  {
+   "id": "node/10743483486",
+   "lat": 35.898229,
+   "lon": 14.515746,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Ignazio",
+   "tags": {
+    "name": "Palazzo Ignazio",
+    "tourism": "hotel",
+    "website": "https://www.palazzoignazio.com/"
+   }
+  },
+  {
+   "id": "node/8784711414",
+   "lat": 35.897408,
+   "lon": 14.51413,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Jean Parisot Boutique Suites",
+   "tags": {
+    "name": "Palazzo Jean Parisot Boutique Suites",
+    "tourism": "hotel",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "76",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://pjp.com.mt/"
+   }
+  },
+  {
+   "id": "node/5660926721",
+   "lat": 35.897946,
+   "lon": 14.515035,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Paolina Boutique Hotel",
+   "tags": {
+    "name": "Palazzo Paolina Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "101",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/4910243623",
+   "lat": 35.898778,
+   "lon": 14.512277,
+   "kind": "amenity/restaurant",
+   "name": "Palazzo Preca Restaurant",
+   "tags": {
+    "name": "Palazzo Preca Restaurant",
+    "amenity": "restaurant",
+    "addr:street": "Strait Street",
+    "addr:housenumber": "54",
+    "phone": "+356 2122 6777",
+    "website": "https://www.palazzoprecarestaurant.com/"
+   }
+  },
+  {
+   "id": "node/10743427758",
+   "lat": 35.896353,
+   "lon": 14.512779,
+   "kind": "tourism/hotel",
+   "name": "Palazzo Prince d'Orange",
+   "tags": {
+    "name": "Palazzo Prince d'Orange",
+    "tourism": "hotel",
+    "addr:street": "Triq San Pawl",
+    "addr:city": "Il-Belt Valletta",
+    "website": "http://palazzo-prince-dorange.valletta.hotels-mt.com/en/"
+   }
+  },
+  {
+   "id": "node/13827996642",
+   "lat": 35.89679,
+   "lon": 14.509678,
+   "kind": "amenity/restaurant",
+   "name": "Pamen",
+   "tags": {
+    "name": "Pamen",
+    "amenity": "restaurant",
+    "opening_hours": "Mo-Su 11:00-23:00"
+   }
+  },
+  {
+   "id": "node/11582186766",
+   "lat": 35.897426,
+   "lon": 14.511097,
+   "kind": "shop/jewelry",
+   "name": "Pandora",
+   "tags": {
+    "name": "Pandora",
+    "shop": "jewelry",
+    "addr:street": "Triq ir-Repubblika"
+   }
+  },
+  {
+   "id": "node/3257222388",
+   "lat": 35.899082,
+   "lon": 14.512769,
+   "kind": "amenity/restaurant",
+   "name": "Papannis",
+   "tags": {
+    "name": "Papannis",
+    "amenity": "restaurant",
+    "addr:street": "Triq id-Dejqa",
+    "addr:housenumber": "55"
+   }
+  },
+  {
+   "id": "node/6207291186",
+   "lat": 35.895563,
+   "lon": 14.511687,
+   "kind": "amenity/cafe",
+   "name": "Pascucci Café",
+   "tags": {
+    "name": "Pascucci Café",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/13655973245",
+   "lat": 35.897963,
+   "lon": 14.514534,
+   "kind": "amenity/restaurant",
+   "name": "Pasta Affair",
+   "tags": {
+    "name": "Pasta Affair",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7014676685",
+   "lat": 35.899431,
+   "lon": 14.512802,
+   "kind": "amenity/restaurant",
+   "name": "Pastaus",
+   "tags": {
+    "name": "Pastaus",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12430713251",
+   "lat": 35.900922,
+   "lon": 14.512385,
+   "kind": "tourism/artwork",
+   "name": "Patri Michael Xerri",
+   "tags": {
+    "name": "Patri Michael Xerri",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/10743338634",
+   "lat": 35.897903,
+   "lon": 14.51513,
+   "kind": "tourism/hotel",
+   "name": "Paulos Valletta",
+   "tags": {
+    "name": "Paulos Valletta",
+    "tourism": "hotel",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "237",
+    "addr:city": "Il-Belt Valletta",
+    "website": "http://paulosvalletta.com/"
+   }
+  },
+  {
+   "id": "node/3354224385",
+   "lat": 35.897368,
+   "lon": 14.513413,
+   "kind": "amenity/cafe",
+   "name": "Piadina Cafe",
+   "tags": {
+    "name": "Piadina Cafe",
+    "amenity": "cafe",
+    "addr:street": "Triq Santa Lucija",
+    "addr:housenumber": "24",
+    "addr:postcode": "VLT1186",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "07:30-16:00"
+   }
+  },
+  {
+   "id": "node/13104148867",
+   "lat": 35.89707,
+   "lon": 14.512733,
+   "kind": "shop/clothes",
+   "name": "Piccinino",
+   "tags": {
+    "name": "Piccinino",
+    "shop": "clothes",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/13207367826",
+   "lat": 35.90044,
+   "lon": 14.516171,
+   "kind": "shop/greengrocer",
+   "name": "PickQuick",
+   "tags": {
+    "name": "PickQuick",
+    "shop": "greengrocer"
+   }
+  },
+  {
+   "id": "node/13236910645",
+   "lat": 35.897516,
+   "lon": 14.509625,
+   "kind": "amenity/restaurant",
+   "name": "Pizza Hut",
+   "tags": {
+    "name": "Pizza Hut",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/348844634",
+   "lat": 35.900134,
+   "lon": 14.509404,
+   "kind": "amenity/restaurant",
+   "name": "Porticello",
+   "tags": {
+    "name": "Porticello",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11581992566",
+   "lat": 35.898209,
+   "lon": 14.513772,
+   "kind": "amenity/clinic",
+   "name": "Primary Health Care",
+   "tags": {
+    "name": "Primary Health Care",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "addr:street": "Triq it-Teatru l-Antik",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11925021276",
+   "lat": 35.898159,
+   "lon": 14.512819,
+   "kind": "shop/clothes",
+   "name": "Pull & Bear",
+   "tags": {
+    "name": "Pull & Bear",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/13236910654",
+   "lat": 35.898448,
+   "lon": 14.511709,
+   "kind": "amenity/courthouse",
+   "name": "Qorti tal-Familja",
+   "tags": {
+    "name": "Qorti tal-Familja",
+    "amenity": "courthouse",
+    "addr:street": "Triq id-Dejqa",
+    "addr:housenumber": "34"
+   }
+  },
+  {
+   "id": "node/13207250447",
+   "lat": 35.899765,
+   "lon": 14.515072,
+   "kind": "shop/jewelry",
+   "name": "R. Grech Jewelers",
+   "tags": {
+    "name": "R. Grech Jewelers",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/5424017061",
+   "lat": 35.896841,
+   "lon": 14.508908,
+   "kind": "amenity/restaurant",
+   "name": "Rampila Terrace",
+   "tags": {
+    "name": "Rampila Terrace",
+    "amenity": "restaurant",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Su 12:00-22:30",
+    "website": "https://www.rampila.com"
+   }
+  },
+  {
+   "id": "node/5097073246",
+   "lat": 35.89703,
+   "lon": 14.511615,
+   "kind": "amenity/cafe",
+   "name": "Reno's Caffe",
+   "tags": {
+    "name": "Reno's Caffe",
+    "amenity": "cafe",
+    "addr:street": "Triq San Żakkarija",
+    "addr:housenumber": "10"
+   }
+  },
+  {
+   "id": "node/10284643711",
+   "lat": 35.900028,
+   "lon": 14.512023,
+   "kind": "amenity/restaurant",
+   "name": "Risette",
+   "tags": {
+    "name": "Risette",
+    "amenity": "restaurant",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:housenumber": "81",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://www.risette.com.mt/"
+   }
+  },
+  {
+   "id": "node/13207250448",
+   "lat": 35.899916,
+   "lon": 14.515336,
+   "kind": "amenity/restaurant",
+   "name": "Ristorante Toscana",
+   "tags": {
+    "name": "Ristorante Toscana",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11581988198",
+   "lat": 35.900172,
+   "lon": 14.515947,
+   "kind": "shop/hairdresser",
+   "name": "Rita's Unisex Salon",
+   "tags": {
+    "name": "Rita's Unisex Salon",
+    "shop": "hairdresser",
+    "addr:street": "Triq San Nikola"
+   }
+  },
+  {
+   "id": "node/13207250441",
+   "lat": 35.899423,
+   "lon": 14.513426,
+   "kind": "amenity/bar",
+   "name": "Rocks",
+   "tags": {
+    "name": "Rocks",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/7947751767",
+   "lat": 35.897688,
+   "lon": 14.511843,
+   "kind": "shop/watches",
+   "name": "Rolex",
+   "tags": {
+    "name": "Rolex",
+    "shop": "watches",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "45",
+    "addr:postcode": "VLT 1113",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 09:30-13:30,14:30-19:00; Sa 09:30-13:30"
+   }
+  },
+  {
+   "id": "node/14330947129",
+   "lat": 35.897379,
+   "lon": 14.513492,
+   "kind": "amenity/ice_cream",
+   "name": "Roll & Chill",
+   "tags": {
+    "name": "Roll & Chill",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/7257553385",
+   "lat": 35.897556,
+   "lon": 14.510189,
+   "kind": "amenity/cafe",
+   "name": "Roots",
+   "tags": {
+    "name": "Roots",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/10743265637",
+   "lat": 35.898935,
+   "lon": 14.515365,
+   "kind": "tourism/hotel",
+   "name": "Rosselli - AX Privilege",
+   "tags": {
+    "name": "Rosselli - AX Privilege",
+    "tourism": "hotel",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "167",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://rossellimalta.com"
+   }
+  },
+  {
+   "id": "node/4446726489",
+   "lat": 35.89667,
+   "lon": 14.512859,
+   "kind": "amenity/bar",
+   "name": "Route 88",
+   "tags": {
+    "name": "Route 88",
+    "amenity": "bar",
+    "addr:street": "Triq San Gwann",
+    "addr:housenumber": "16"
+   }
+  },
+  {
+   "id": "node/1689078706",
+   "lat": 35.899775,
+   "lon": 14.512884,
+   "kind": "amenity/restaurant",
+   "name": "Rubino",
+   "tags": {
+    "name": "Rubino",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7835652685",
+   "lat": 35.899264,
+   "lon": 14.512078,
+   "kind": "amenity/restaurant",
+   "name": "Rubino",
+   "tags": {
+    "name": "Rubino",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13427401981",
+   "lat": 35.897489,
+   "lon": 14.510112,
+   "kind": "amenity/bar",
+   "name": "Rumi",
+   "tags": {
+    "name": "Rumi",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2803079339",
+   "lat": 35.897328,
+   "lon": 14.513204,
+   "kind": "amenity/community_centre",
+   "name": "Russian Cultural Centre",
+   "tags": {
+    "name": "Russian Cultural Centre",
+    "amenity": "community_centre",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "36",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Fr 10:00-13:00,15:00-18:00",
+    "phone": "21222030",
+    "website": "https://mlt.rs.gov.ru/ru"
+   }
+  },
+  {
+   "id": "node/13907925394",
+   "lat": 35.900269,
+   "lon": 14.514578,
+   "kind": "amenity/restaurant",
+   "name": "S:UN",
+   "tags": {
+    "name": "S:UN",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11582001581",
+   "lat": 35.898098,
+   "lon": 14.515302,
+   "kind": "tourism/artwork",
+   "name": "S. Luigi",
+   "tags": {
+    "name": "S. Luigi",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/1314014170",
+   "lat": 35.899514,
+   "lon": 14.512907,
+   "kind": "amenity/school",
+   "name": "Saint Albert the Great College",
+   "tags": {
+    "name": "Saint Albert the Great College",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "way/730422129",
+   "lat": 35.897624,
+   "lon": 14.509798,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint Andrew's Scots Church",
+   "tags": {
+    "name": "Saint Andrew's Scots Church",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "way/552448494",
+   "lat": 35.901884,
+   "lon": 14.519115,
+   "kind": "amenity/place_of_worship",
+   "name": "Saint Anne's Chapel",
+   "tags": {
+    "name": "Saint Anne's Chapel",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/1276538725",
+   "lat": 35.89928,
+   "lon": 14.51631,
+   "kind": "amenity/fast_food",
+   "name": "Saint Dominic's Snack Bar",
+   "tags": {
+    "name": "Saint Dominic's Snack Bar",
+    "amenity": "fast_food"
+   }
+  },
+  {
+   "id": "node/5056882129",
+   "lat": 35.899688,
+   "lon": 14.518592,
+   "kind": "amenity/fast_food",
+   "name": "Saint Elmo Bastion",
+   "tags": {
+    "name": "Saint Elmo Bastion",
+    "amenity": "fast_food",
+    "addr:street": "Mediterranean Street, Valletta",
+    "phone": "3560255524000",
+    "website": "https://www.themaltaexperience.com/"
+   }
+  },
+  {
+   "id": "node/13207250450",
+   "lat": 35.900065,
+   "lon": 14.515601,
+   "kind": "shop/jewelry",
+   "name": "Saint Elmo's Fire",
+   "tags": {
+    "name": "Saint Elmo's Fire",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/847656759",
+   "lat": 35.895925,
+   "lon": 14.510284,
+   "kind": "amenity/restaurant",
+   "name": "Saint James' Cavalier",
+   "tags": {
+    "name": "Saint James' Cavalier",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13206778132",
+   "lat": 35.898134,
+   "lon": 14.514613,
+   "kind": "shop/hardware",
+   "name": "Saint Louis Ironmongery",
+   "tags": {
+    "name": "Saint Louis Ironmongery",
+    "shop": "hardware",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "65",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/9397203717",
+   "lat": 35.901096,
+   "lon": 14.51487,
+   "kind": "amenity/restaurant",
+   "name": "Sally Port Pizzeria",
+   "tags": {
+    "name": "Sally Port Pizzeria",
+    "amenity": "restaurant",
+    "website": "https://www.sallyportpizzeria.com/"
+   }
+  },
+  {
+   "id": "node/2269127527",
+   "lat": 35.894602,
+   "lon": 14.512546,
+   "kind": "tourism/museum",
+   "name": "Saluting Battery",
+   "tags": {
+    "name": "Saluting Battery",
+    "tourism": "museum",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "website": "https://www.salutingbattery.com/"
+   }
+  },
+  {
+   "id": "node/2471403243",
+   "lat": 35.897436,
+   "lon": 14.511984,
+   "kind": "amenity/restaurant",
+   "name": "San Giovanni",
+   "tags": {
+    "name": "San Giovanni",
+    "amenity": "restaurant",
+    "addr:street": "St. John's Square",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+356 2122 4790"
+   }
+  },
+  {
+   "id": "way/33808113",
+   "lat": 35.900201,
+   "lon": 14.512303,
+   "kind": "amenity/place_of_worship",
+   "name": "Santwarju Bazilika tal-Madonna tal-Karmnu",
+   "tags": {
+    "name": "Santwarju Bazilika tal-Madonna tal-Karmnu",
+    "amenity": "place_of_worship"
+   }
+  },
+  {
+   "id": "node/7939256035",
+   "lat": 35.899289,
+   "lon": 14.513928,
+   "kind": "tourism/artwork",
+   "name": "Sette Giugno Monument",
+   "tags": {
+    "name": "Sette Giugno Monument",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3354226093",
+   "lat": 35.897811,
+   "lon": 14.509433,
+   "kind": "amenity/restaurant",
+   "name": "Si Mangia",
+   "tags": {
+    "name": "Si Mangia",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/908814599",
+   "lat": 35.900586,
+   "lon": 14.517581,
+   "kind": "amenity/school",
+   "name": "Skola Primarja Valletta",
+   "tags": {
+    "name": "Skola Primarja Valletta",
+    "amenity": "school"
+   }
+  },
+  {
+   "id": "node/13964436918",
+   "lat": 35.897935,
+   "lon": 14.51513,
+   "kind": "amenity/cafe",
+   "name": "Snug Café",
+   "tags": {
+    "name": "Snug Café",
+    "amenity": "cafe",
+    "opening_hours": "Mo-Su 06:30-17:00"
+   }
+  },
+  {
+   "id": "node/13207308890",
+   "lat": 35.900162,
+   "lon": 14.513743,
+   "kind": "amenity/arts_centre",
+   "name": "Soċjetà Dante Alighieri",
+   "tags": {
+    "name": "Soċjetà Dante Alighieri",
+    "amenity": "arts_centre",
+    "addr:street": "Triq il-Fran",
+    "addr:housenumber": "134"
+   }
+  },
+  {
+   "id": "node/13207177106",
+   "lat": 35.897627,
+   "lon": 14.511399,
+   "kind": "shop/optician",
+   "name": "Solaris",
+   "tags": {
+    "name": "Solaris",
+    "shop": "optician"
+   }
+  },
+  {
+   "id": "node/5920133785",
+   "lat": 35.898333,
+   "lon": 14.508821,
+   "kind": "amenity/restaurant",
+   "name": "Sotto Pizzeria",
+   "tags": {
+    "name": "Sotto Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Triq Nofs-in-Nhar"
+   }
+  },
+  {
+   "id": "node/4344290325",
+   "lat": 35.898363,
+   "lon": 14.514852,
+   "kind": "amenity/restaurant",
+   "name": "Soul Food",
+   "tags": {
+    "name": "Soul Food",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Su-Fr 11:00-18:30"
+   }
+  },
+  {
+   "id": "node/6112231486",
+   "lat": 35.896534,
+   "lon": 14.513848,
+   "kind": "amenity/community_centre",
+   "name": "Soup Kitchen OFM Valletta",
+   "tags": {
+    "name": "Soup Kitchen OFM Valletta",
+    "amenity": "community_centre",
+    "addr:street": "Triq Sant'Orsola",
+    "addr:housenumber": "40",
+    "addr:postcode": "VLT 1232",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "contact:phone": "+356 79227540"
+   }
+  },
+  {
+   "id": "node/7037041186",
+   "lat": 35.897216,
+   "lon": 14.509944,
+   "kind": "amenity/restaurant",
+   "name": "South Street Lounge",
+   "tags": {
+    "name": "South Street Lounge",
+    "amenity": "restaurant",
+    "addr:street": "Triq Nofsinhar",
+    "addr:housenumber": "11",
+    "addr:postcode": "VLT 1201",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Fr 07:00-23:00; Mo-Th 07:00-20:00; Sa 08:00-23:00",
+    "phone": "+356 2122 7780",
+    "website": "https://www.facebook.com/southstreetvalletta"
+   }
+  },
+  {
+   "id": "node/13633871045",
+   "lat": 35.897294,
+   "lon": 14.512154,
+   "kind": "shop/gift",
+   "name": "Souvenirs that don't suck",
+   "tags": {
+    "name": "Souvenirs that don't suck",
+    "shop": "gift"
+   }
+  },
+  {
+   "id": "node/10120472861",
+   "lat": 35.897832,
+   "lon": 14.514595,
+   "kind": "shop/convenience",
+   "name": "Spar",
+   "tags": {
+    "name": "Spar",
+    "shop": "convenience"
+   }
+  },
+  {
+   "id": "node/12772565323",
+   "lat": 35.897918,
+   "lon": 14.511871,
+   "kind": "shop/convenience",
+   "name": "Spar Express",
+   "tags": {
+    "name": "Spar Express",
+    "shop": "convenience",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "267",
+    "addr:postcode": "VLT 1112",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "24/7",
+    "phone": "+356 2226 8888",
+    "website": "https://spar.com.mt/"
+   }
+  },
+  {
+   "id": "node/11898372172",
+   "lat": 35.895609,
+   "lon": 14.510438,
+   "kind": "tourism/gallery",
+   "name": "Spazju Kreattiv",
+   "tags": {
+    "name": "Spazju Kreattiv",
+    "tourism": "gallery",
+    "addr:street": "Misraħ Kastilja",
+    "addr:postcode": "VLT 1030",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Tu-Fr 09:00-21:00; Sa-Su 10:00-21:00",
+    "phone": "+356 2122 3200",
+    "website": "https://kreattivita.org/en/"
+   }
+  },
+  {
+   "id": "way/348844629",
+   "lat": 35.900522,
+   "lon": 14.510907,
+   "kind": "leisure/playground",
+   "name": "Spazju Rikreattiv il-Mandraġġ",
+   "tags": {
+    "name": "Spazju Rikreattiv il-Mandraġġ",
+    "leisure": "playground"
+   }
+  },
+  {
+   "id": "node/11581989382",
+   "lat": 35.899573,
+   "lon": 14.514561,
+   "kind": "amenity/fast_food",
+   "name": "Sphinx",
+   "tags": {
+    "name": "Sphinx",
+    "amenity": "fast_food",
+    "addr:housenumber": "232"
+   }
+  },
+  {
+   "id": "node/11924915912",
+   "lat": 35.899398,
+   "lon": 14.512561,
+   "kind": "shop/pastry",
+   "name": "Sphinx",
+   "tags": {
+    "name": "Sphinx",
+    "shop": "pastry"
+   }
+  },
+  {
+   "id": "node/10284656109",
+   "lat": 35.897094,
+   "lon": 14.510571,
+   "kind": "amenity/cafe",
+   "name": "Starbucks",
+   "tags": {
+    "name": "Starbucks",
+    "amenity": "cafe",
+    "addr:street": "Republic Street",
+    "addr:housenumber": "300",
+    "opening_hours": "Mo-Su 07:30-22:00"
+   }
+  },
+  {
+   "id": "node/3466733239",
+   "lat": 35.898649,
+   "lon": 14.514214,
+   "kind": "tourism/artwork",
+   "name": "Statue of Neptune",
+   "tags": {
+    "name": "Statue of Neptune",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/11358148561",
+   "lat": 35.896536,
+   "lon": 14.513025,
+   "kind": "tourism/artwork",
+   "name": "Statue of St. Peter of Alcantara",
+   "tags": {
+    "name": "Statue of St. Peter of Alcantara",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3257222389",
+   "lat": 35.899029,
+   "lon": 14.512986,
+   "kind": "amenity/restaurant",
+   "name": "Str.eat",
+   "tags": {
+    "name": "Str.eat",
+    "amenity": "restaurant",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:00"
+   }
+  },
+  {
+   "id": "node/3354224391",
+   "lat": 35.898193,
+   "lon": 14.511443,
+   "kind": "amenity/restaurant",
+   "name": "Stretto",
+   "tags": {
+    "name": "Stretto",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13207250444",
+   "lat": 35.899348,
+   "lon": 14.514597,
+   "kind": "office/company",
+   "name": "Sullivan Shipping Agencies",
+   "tags": {
+    "name": "Sullivan Shipping Agencies",
+    "office": "company"
+   }
+  },
+  {
+   "id": "node/11582186767",
+   "lat": 35.897403,
+   "lon": 14.511064,
+   "kind": "shop/yes",
+   "name": "Sun Lab",
+   "tags": {
+    "name": "Sun Lab",
+    "shop": "yes",
+    "addr:street": "Triq ir-Repubblika"
+   }
+  },
+  {
+   "id": "node/10303491909",
+   "lat": 35.897208,
+   "lon": 14.51367,
+   "kind": "amenity/cafe",
+   "name": "Sunday In Scotland",
+   "tags": {
+    "name": "Sunday In Scotland",
+    "amenity": "cafe",
+    "addr:street": "Triq Santa Lucija",
+    "addr:housenumber": "173",
+    "addr:postcode": "VLT1187",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Su-Th 07:30-20:00; Fr-Sa 08:30-21:00",
+    "website": "https://sundayinscotland.com/"
+   }
+  },
+  {
+   "id": "node/11924948759",
+   "lat": 35.898227,
+   "lon": 14.512753,
+   "kind": "shop/jewelry",
+   "name": "Swarovski",
+   "tags": {
+    "name": "Swarovski",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/13926676101",
+   "lat": 35.899596,
+   "lon": 14.512501,
+   "kind": "amenity/bar",
+   "name": "Ta’ Lonza",
+   "tags": {
+    "name": "Ta’ Lonza",
+    "amenity": "bar",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/4344230293",
+   "lat": 35.899048,
+   "lon": 14.516384,
+   "kind": "amenity/restaurant",
+   "name": "Ta' Nenu",
+   "tags": {
+    "name": "Ta' Nenu",
+    "amenity": "restaurant",
+    "addr:street": "Triq San Duminku",
+    "addr:housenumber": "143",
+    "opening_hours": "12:00-14:30,18:00-22:30",
+    "phone": "+356 2258 1535"
+   }
+  },
+  {
+   "id": "node/13056666591",
+   "lat": 35.895208,
+   "lon": 14.508671,
+   "kind": "shop/kiosk",
+   "name": "Taj Mahal Indian Cuisine",
+   "tags": {
+    "name": "Taj Mahal Indian Cuisine",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/7142422399",
+   "lat": 35.894125,
+   "lon": 14.512547,
+   "kind": "amenity/bicycle_rental",
+   "name": "Tallinja Bike - Valletta Barrakka Lift",
+   "tags": {
+    "name": "Tallinja Bike - Valletta Barrakka Lift",
+    "amenity": "bicycle_rental",
+    "opening_hours": "24/7",
+    "website": "https://www.publictransport.com.mt/"
+   }
+  },
+  {
+   "id": "node/6199249847",
+   "lat": 35.895287,
+   "lon": 14.508878,
+   "kind": "amenity/bicycle_rental",
+   "name": "Tallinja Bike - Valletta Triton Fountain",
+   "tags": {
+    "name": "Tallinja Bike - Valletta Triton Fountain",
+    "amenity": "bicycle_rental",
+    "website": "https://www.publictransport.com.mt/en/tallinja-bike"
+   }
+  },
+  {
+   "id": "node/11924962570",
+   "lat": 35.899378,
+   "lon": 14.512261,
+   "kind": "shop/clothes",
+   "name": "Tango",
+   "tags": {
+    "name": "Tango",
+    "shop": "clothes"
+   }
+  },
+  {
+   "id": "node/6366690586",
+   "lat": 35.899311,
+   "lon": 14.512795,
+   "kind": "amenity/restaurant",
+   "name": "Taproom",
+   "tags": {
+    "name": "Taproom",
+    "amenity": "restaurant",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:housenumber": "53a",
+    "opening_hours": "12:00-01:00",
+    "website": "https://taproomvalletta.com/"
+   }
+  },
+  {
+   "id": "node/11582000510",
+   "lat": 35.899479,
+   "lon": 14.513834,
+   "kind": "amenity/restaurant",
+   "name": "Tas-Soli",
+   "tags": {
+    "name": "Tas-Soli",
+    "amenity": "restaurant",
+    "addr:street": "Triq l-Arċisqof",
+    "addr:housenumber": "33",
+    "addr:postcode": "VLT 1445",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "way/33458937",
+   "lat": 35.899765,
+   "lon": 14.512574,
+   "kind": "amenity/theatre",
+   "name": "Teatru Manoel",
+   "tags": {
+    "name": "Teatru Manoel",
+    "amenity": "theatre",
+    "addr:street": "Old Theatre Street",
+    "addr:housenumber": "115",
+    "addr:postcode": "VLT 1426",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+356 2124 6389",
+    "website": "https://www.teatrumanoel.com.mt/"
+   }
+  },
+  {
+   "id": "node/11924956234",
+   "lat": 35.899067,
+   "lon": 14.51295,
+   "kind": "amenity/restaurant",
+   "name": "Teftif",
+   "tags": {
+    "name": "Teftif",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7257539382",
+   "lat": 35.898739,
+   "lon": 14.512078,
+   "kind": "shop/fashion_accessories",
+   "name": "Tenda",
+   "tags": {
+    "name": "Tenda",
+    "shop": "fashion_accessories",
+    "addr:street": "Triq Santa Luċija",
+    "addr:housenumber": "49",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/9141501917",
+   "lat": 35.897226,
+   "lon": 14.512961,
+   "kind": "amenity/restaurant",
+   "name": "That’s Amore",
+   "tags": {
+    "name": "That’s Amore",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "phone": "+356 7951 0978"
+   }
+  },
+  {
+   "id": "node/10743471348",
+   "lat": 35.899936,
+   "lon": 14.514459,
+   "kind": "tourism/hotel",
+   "name": "The Barrister Hotel",
+   "tags": {
+    "name": "The Barrister Hotel",
+    "tourism": "hotel",
+    "addr:street": "Triq Kristofru",
+    "addr:housenumber": "57",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://www.thebarristerhotel.com/"
+   }
+  },
+  {
+   "id": "node/13207308891",
+   "lat": 35.898161,
+   "lon": 14.517835,
+   "kind": "amenity/restaurant",
+   "name": "The Bell",
+   "tags": {
+    "name": "The Bell",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13207177109",
+   "lat": 35.897968,
+   "lon": 14.511969,
+   "kind": "shop/cosmetics",
+   "name": "The Body Shop",
+   "tags": {
+    "name": "The Body Shop",
+    "shop": "cosmetics"
+   }
+  },
+  {
+   "id": "node/12990022140",
+   "lat": 35.899227,
+   "lon": 14.514208,
+   "kind": "shop/bakery",
+   "name": "The Cake Box",
+   "tags": {
+    "name": "The Cake Box",
+    "shop": "bakery"
+   }
+  },
+  {
+   "id": "node/10743359090",
+   "lat": 35.900245,
+   "lon": 14.513649,
+   "kind": "tourism/hotel",
+   "name": "The Coleridge Boutique Hotel",
+   "tags": {
+    "name": "The Coleridge Boutique Hotel",
+    "tourism": "hotel",
+    "addr:street": "Triq il-Fran",
+    "addr:housenumber": "92",
+    "addr:city": "Il-Belt Valletta",
+    "website": "http://www.thecoleridgehotel.com/"
+   }
+  },
+  {
+   "id": "node/10743419823",
+   "lat": 35.896745,
+   "lon": 14.512694,
+   "kind": "tourism/hotel",
+   "name": "The Cumberland Hotel by NEU Collective",
+   "tags": {
+    "name": "The Cumberland Hotel by NEU Collective",
+    "tourism": "hotel",
+    "addr:street": "Triq San Ġwann",
+    "website": "https://theneucollective.com/the-cumberland-hotel/"
+   }
+  },
+  {
+   "id": "node/11581930606",
+   "lat": 35.898777,
+   "lon": 14.512383,
+   "kind": "tourism/hotel",
+   "name": "The Embassy",
+   "tags": {
+    "name": "The Embassy",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "node/13236910651",
+   "lat": 35.898719,
+   "lon": 14.512429,
+   "kind": "amenity/restaurant",
+   "name": "The Embassy Rooftop",
+   "tags": {
+    "name": "The Embassy Rooftop",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/13655846818",
+   "lat": 35.897884,
+   "lon": 14.514619,
+   "kind": "amenity/restaurant",
+   "name": "The Everest",
+   "tags": {
+    "name": "The Everest",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/372943057",
+   "lat": 35.899546,
+   "lon": 14.509059,
+   "kind": "tourism/museum",
+   "name": "The Fortress Builders - Fortifications Interpretation Centre",
+   "tags": {
+    "name": "The Fortress Builders - Fortifications Interpretation Centre",
+    "tourism": "museum",
+    "phone": "+356 2122 8594",
+    "website": "https://heritagemalta.mt/explore/fortress-builders-interpretation-centre/"
+   }
+  },
+  {
+   "id": "node/13207157160",
+   "lat": 35.898517,
+   "lon": 14.512867,
+   "kind": "shop/jewelry",
+   "name": "The Gold Market",
+   "tags": {
+    "name": "The Gold Market",
+    "shop": "jewelry",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:housenumber": "257"
+   }
+  },
+  {
+   "id": "node/7925440793",
+   "lat": 35.89938,
+   "lon": 14.514565,
+   "kind": "office/diplomatic",
+   "name": "The Honorary Consulate General of the Republic of Korea",
+   "tags": {
+    "name": "The Honorary Consulate General of the Republic of Korea",
+    "office": "diplomatic"
+   }
+  },
+  {
+   "id": "node/13236910653",
+   "lat": 35.898606,
+   "lon": 14.511905,
+   "kind": "amenity/restaurant",
+   "name": "The Little Cucina",
+   "tags": {
+    "name": "The Little Cucina",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/3782157692",
+   "lat": 35.899761,
+   "lon": 14.518767,
+   "kind": "amenity/cinema",
+   "name": "The Malta Experience",
+   "tags": {
+    "name": "The Malta Experience",
+    "amenity": "cinema",
+    "website": "https://www.themaltaexperience.com/"
+   }
+  },
+  {
+   "id": "node/11944512969",
+   "lat": 35.896513,
+   "lon": 14.512998,
+   "kind": "shop/bakery",
+   "name": "The Masters",
+   "tags": {
+    "name": "The Masters",
+    "shop": "bakery",
+    "addr:street": "Triq San Pawl",
+    "addr:housenumber": "107"
+   }
+  },
+  {
+   "id": "node/7834571085",
+   "lat": 35.897264,
+   "lon": 14.509377,
+   "kind": "amenity/restaurant",
+   "name": "The Ordnance Pub",
+   "tags": {
+    "name": "The Ordnance Pub",
+    "amenity": "restaurant",
+    "addr:street": "Triq l-Ordinanza"
+   }
+  },
+  {
+   "id": "node/11581990593",
+   "lat": 35.898648,
+   "lon": 14.51473,
+   "kind": "amenity/pub",
+   "name": "The Pub",
+   "tags": {
+    "name": "The Pub",
+    "amenity": "pub",
+    "addr:housenumber": "136"
+   }
+  },
+  {
+   "id": "node/837638770",
+   "lat": 35.898667,
+   "lon": 14.514719,
+   "kind": "amenity/pub",
+   "name": "The Pub",
+   "tags": {
+    "name": "The Pub",
+    "amenity": "pub",
+    "addr:street": "Triq l-Arċisqof",
+    "addr:housenumber": "136"
+   }
+  },
+  {
+   "id": "node/13236910649",
+   "lat": 35.897586,
+   "lon": 14.509546,
+   "kind": "amenity/bar",
+   "name": "The Queen Victoria",
+   "tags": {
+    "name": "The Queen Victoria",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/2456287632",
+   "lat": 35.897932,
+   "lon": 14.510251,
+   "kind": "office/company",
+   "name": "The Rock Trading Ltd",
+   "tags": {
+    "name": "The Rock Trading Ltd",
+    "office": "company",
+    "addr:street": "Melita Street",
+    "addr:housenumber": "60/2",
+    "website": "https://therocktrading.com/"
+   }
+  },
+  {
+   "id": "node/14330947126",
+   "lat": 35.897389,
+   "lon": 14.513391,
+   "kind": "shop/e-cigarette",
+   "name": "The Shop",
+   "tags": {
+    "name": "The Shop",
+    "shop": "e-cigarette"
+   }
+  },
+  {
+   "id": "node/13207250449",
+   "lat": 35.900182,
+   "lon": 14.51557,
+   "kind": "shop/jewelry",
+   "name": "The Silversmith's Shop",
+   "tags": {
+    "name": "The Silversmith's Shop",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/14041079491",
+   "lat": 35.897695,
+   "lon": 14.514313,
+   "kind": "amenity/restaurant",
+   "name": "The Submarine",
+   "tags": {
+    "name": "The Submarine",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10284643710",
+   "lat": 35.900329,
+   "lon": 14.511777,
+   "kind": "amenity/restaurant",
+   "name": "The Undercroft Gourmet",
+   "tags": {
+    "name": "The Undercroft Gourmet",
+    "amenity": "restaurant",
+    "addr:street": "Old Theatre Street, Undercroft St. Paul's Cathedral Valletta Valletta, VLT 1472, Malta"
+   }
+  },
+  {
+   "id": "node/10743425855",
+   "lat": 35.900272,
+   "lon": 14.516784,
+   "kind": "tourism/hotel",
+   "name": "The Vincent Boutique Suites",
+   "tags": {
+    "name": "The Vincent Boutique Suites",
+    "tourism": "hotel",
+    "addr:street": "Triq l-Isptar",
+    "addr:housenumber": "84",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://thevincenthotelmalta.com/"
+   }
+  },
+  {
+   "id": "node/11944754669",
+   "lat": 35.898126,
+   "lon": 14.511078,
+   "kind": "shop/clothes",
+   "name": "The Vintage Collection",
+   "tags": {
+    "name": "The Vintage Collection",
+    "shop": "clothes",
+    "addr:street": "Triq id-Dejqa",
+    "addr:housenumber": "27",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Tu-Sa 11:00-17:00"
+   }
+  },
+  {
+   "id": "node/4473253195",
+   "lat": 35.899322,
+   "lon": 14.513099,
+   "kind": "amenity/bar",
+   "name": "Tico-Tico Bar",
+   "tags": {
+    "name": "Tico-Tico Bar",
+    "amenity": "bar",
+    "addr:street": "Triq id-Dejqa",
+    "addr:postcode": "VLT 1436",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/11591859569",
+   "lat": 35.897249,
+   "lon": 14.511062,
+   "kind": "amenity/ice_cream",
+   "name": "Tiffany's",
+   "tags": {
+    "name": "Tiffany's",
+    "amenity": "ice_cream",
+    "opening_hours": "Mo-Su 09:00-22:00"
+   }
+  },
+  {
+   "id": "node/11924948760",
+   "lat": 35.898175,
+   "lon": 14.513251,
+   "kind": "amenity/pub",
+   "name": "Tikka",
+   "tags": {
+    "name": "Tikka",
+    "amenity": "pub"
+   }
+  },
+  {
+   "id": "node/2471737885",
+   "lat": 35.896927,
+   "lon": 14.510265,
+   "kind": "shop/jewelry",
+   "name": "Timeless Treasures",
+   "tags": {
+    "name": "Timeless Treasures",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "id": "node/3354224378",
+   "lat": 35.89686,
+   "lon": 14.510049,
+   "kind": "shop/clothes",
+   "name": "Tommy Hilfiger",
+   "tags": {
+    "name": "Tommy Hilfiger",
+    "shop": "clothes",
+    "addr:street": "Triq ir-Repubblika",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/5804028342",
+   "lat": 35.896097,
+   "lon": 14.513424,
+   "kind": "amenity/restaurant",
+   "name": "Tony's Sicilia Bar",
+   "tags": {
+    "name": "Tony's Sicilia Bar",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/12990022139",
+   "lat": 35.899313,
+   "lon": 14.513081,
+   "kind": "amenity/restaurant",
+   "name": "Topo Gigio Pizzeria",
+   "tags": {
+    "name": "Topo Gigio Pizzeria",
+    "amenity": "restaurant",
+    "addr:street": "Triq id-Dejqa",
+    "addr:postcode": "VLT 1436",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/8748834669",
+   "lat": 35.894931,
+   "lon": 14.508769,
+   "kind": "shop/kiosk",
+   "name": "Tours & Information Center",
+   "tags": {
+    "name": "Tours & Information Center",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "id": "node/5101432121",
+   "lat": 35.897353,
+   "lon": 14.509926,
+   "kind": "amenity/bar",
+   "name": "Trabuxù",
+   "tags": {
+    "name": "Trabuxù",
+    "amenity": "bar",
+    "addr:street": "Strait Street",
+    "addr:housenumber": "2",
+    "addr:postcode": "VLT 1430",
+    "phone": "+356 21223036",
+    "website": "https://www.trabuxu.com.mt/"
+   }
+  },
+  {
+   "id": "node/3223357291",
+   "lat": 35.900387,
+   "lon": 14.516711,
+   "kind": "tourism/guest_house",
+   "name": "Trabuxù Rooms",
+   "tags": {
+    "name": "Trabuxù Rooms",
+    "tourism": "guest_house",
+    "website": "https://www.trabuxu.com.mt/bedrooms/"
+   }
+  },
+  {
+   "id": "node/5111037422",
+   "lat": 35.897856,
+   "lon": 14.510466,
+   "kind": "amenity/restaurant",
+   "name": "Trattoria da Pippo",
+   "tags": {
+    "name": "Trattoria da Pippo",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10994632205",
+   "lat": 35.896624,
+   "lon": 14.510567,
+   "kind": "amenity/restaurant",
+   "name": "Tribe",
+   "tags": {
+    "name": "Tribe",
+    "amenity": "restaurant",
+    "addr:street": "Triq Nofsinhar",
+    "addr:housenumber": "84",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "Mo-Sa 08:00-24:00; Su 08:00-15:00",
+    "website": "https://tribemalta.com/"
+   }
+  },
+  {
+   "id": "node/5095181824",
+   "lat": 35.898676,
+   "lon": 14.515043,
+   "kind": "amenity/restaurant",
+   "name": "Tuk tuk",
+   "tags": {
+    "name": "Tuk tuk",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Merkanti",
+    "addr:housenumber": "174",
+    "addr:postcode": "VLT 1174",
+    "opening_hours": "Mo-Sa 12:00-22:30,Su 18:30-22:30",
+    "website": "http://tuktuk.mt"
+   }
+  },
+  {
+   "id": "node/13206778128",
+   "lat": 35.898824,
+   "lon": 14.515314,
+   "kind": "amenity/bar",
+   "name": "Under Grain",
+   "tags": {
+    "name": "Under Grain",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "node/10284301909",
+   "lat": 35.897069,
+   "lon": 14.512659,
+   "kind": "tourism/museum",
+   "name": "Underground Valletta",
+   "tags": {
+    "name": "Underground Valletta",
+    "tourism": "museum",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://heritagemalta.mt/explore/underground-valletta/"
+   }
+  },
+  {
+   "id": "node/2845222287",
+   "lat": 35.898519,
+   "lon": 14.51559,
+   "kind": "amenity/university",
+   "name": "University of Malta (Valletta Campus)",
+   "tags": {
+    "name": "University of Malta (Valletta Campus)",
+    "amenity": "university"
+   }
+  },
+  {
+   "id": "node/3357361129",
+   "lat": 35.897365,
+   "lon": 14.518209,
+   "kind": "tourism/artwork",
+   "name": "Unknown Soldier",
+   "tags": {
+    "name": "Unknown Soldier",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": "node/3466677399",
+   "lat": 35.894727,
+   "lon": 14.511845,
+   "kind": "shop/kiosk",
+   "name": "Upper Barrakka Café",
+   "tags": {
+    "name": "Upper Barrakka Café",
+    "shop": "kiosk",
+    "addr:postcode": "VLT 1061",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "way/561351027",
+   "lat": 35.894954,
+   "lon": 14.512009,
+   "kind": "amenity/fountain",
+   "name": "Upper Barrakka Gardens",
+   "tags": {
+    "name": "Upper Barrakka Gardens",
+    "amenity": "fountain"
+   }
+  },
+  {
+   "id": "node/4437361510",
+   "lat": 35.89785,
+   "lon": 14.515336,
+   "kind": "shop/convenience",
+   "name": "Uptown Mini Market",
+   "tags": {
+    "name": "Uptown Mini Market",
+    "shop": "convenience",
+    "addr:street": "Archbishop Street;Triq l-Arċisqof",
+    "addr:housenumber": "12"
+   }
+  },
+  {
+   "id": "node/10743456004",
+   "lat": 35.897618,
+   "lon": 14.51538,
+   "kind": "tourism/hotel",
+   "name": "Ursulino Valletta",
+   "tags": {
+    "name": "Ursulino Valletta",
+    "tourism": "hotel",
+    "addr:street": "Triq Sant'Orsola",
+    "addr:city": "Il-Belt Valletta",
+    "website": "https://www.ursulinovalletta.com/"
+   }
+  },
+  {
+   "id": "node/2971228909",
+   "lat": 35.899217,
+   "lon": 14.512003,
+   "kind": "tourism/hotel",
+   "name": "V.B. Apartaments",
+   "tags": {
+    "name": "V.B. Apartaments",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "id": "way/697854496",
+   "lat": 35.894575,
+   "lon": 14.509497,
+   "kind": "amenity/bus_station",
+   "name": "Valletta Bus Terminal",
+   "tags": {
+    "name": "Valletta Bus Terminal",
+    "amenity": "bus_station"
+   }
+  },
+  {
+   "id": "node/10922202295",
+   "lat": 35.897241,
+   "lon": 14.512325,
+   "kind": "shop/glaziery",
+   "name": "Valletta Glass",
+   "tags": {
+    "name": "Valletta Glass",
+    "shop": "glaziery"
+   }
+  },
+  {
+   "id": "node/5643807921",
+   "lat": 35.897916,
+   "lon": 14.517554,
+   "kind": "amenity/restaurant",
+   "name": "Valletta Saint Paul’s A.F.T.",
+   "tags": {
+    "name": "Valletta Saint Paul’s A.F.T.",
+    "amenity": "restaurant",
+    "addr:street": "Triq il-Mediterran"
+   }
+  },
+  {
+   "id": "node/5641455921",
+   "lat": 35.897893,
+   "lon": 14.517501,
+   "kind": "amenity/restaurant",
+   "name": "Valletta San Pawl Boċċi Klabb",
+   "tags": {
+    "name": "Valletta San Pawl Boċċi Klabb",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "way/24412655",
+   "lat": 35.900852,
+   "lon": 14.510519,
+   "kind": "leisure/swimming_pool",
+   "name": "Valletta United Water Polo Club",
+   "tags": {
+    "name": "Valletta United Water Polo Club",
+    "leisure": "swimming_pool",
+    "website": "https://www.facebook.com/VallettaUnitedWpc"
+   }
+  },
+  {
+   "id": "node/13207308892",
+   "lat": 35.89462,
+   "lon": 14.513483,
+   "kind": "shop/ticket",
+   "name": "Valletta-Three Cities Ferry",
+   "tags": {
+    "name": "Valletta-Three Cities Ferry",
+    "shop": "ticket"
+   }
+  },
+  {
+   "id": "node/6288282710",
+   "lat": 35.896763,
+   "lon": 14.512783,
+   "kind": "shop/houseware",
+   "name": "Victor Galea Haberdashery",
+   "tags": {
+    "name": "Victor Galea Haberdashery",
+    "shop": "houseware"
+   }
+  },
+  {
+   "id": "way/400118202",
+   "lat": 35.895982,
+   "lon": 14.513644,
+   "kind": "tourism/attraction",
+   "name": "Victoria Gate",
+   "tags": {
+    "name": "Victoria Gate",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/13828303048",
+   "lat": 35.896721,
+   "lon": 14.512806,
+   "kind": "amenity/cafe",
+   "name": "Vino's Café Bar",
+   "tags": {
+    "name": "Vino's Café Bar",
+    "amenity": "cafe",
+    "addr:street": "Triq San Gwann",
+    "addr:housenumber": "19"
+   }
+  },
+  {
+   "id": "node/4584308624",
+   "lat": 35.898539,
+   "lon": 14.514859,
+   "kind": "amenity/cafe",
+   "name": "Vintage",
+   "tags": {
+    "name": "Vintage",
+    "amenity": "cafe"
+   }
+  },
+  {
+   "id": "node/2803684553",
+   "lat": 35.896485,
+   "lon": 14.509334,
+   "kind": "shop/electronics",
+   "name": "Visco",
+   "tags": {
+    "name": "Visco",
+    "shop": "electronics"
+   }
+  },
+  {
+   "id": "node/12343974301",
+   "lat": 35.895947,
+   "lon": 14.507779,
+   "kind": "tourism/information",
+   "name": "VisitMalta",
+   "tags": {
+    "name": "VisitMalta",
+    "tourism": "information",
+    "website": "https://www.visitmalta.com/en/info/tourist-information-offices/"
+   }
+  },
+  {
+   "id": "node/4713744599",
+   "lat": 35.897918,
+   "lon": 14.51401,
+   "kind": "amenity/bureau_de_change",
+   "name": "W&J Coppini & Co",
+   "tags": {
+    "name": "W&J Coppini & Co",
+    "amenity": "bureau_de_change",
+    "addr:street": "Triq il-Merkanti",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "id": "node/9202572187",
+   "lat": 35.899119,
+   "lon": 14.51308,
+   "kind": "amenity/restaurant",
+   "name": "Wagyu",
+   "tags": {
+    "name": "Wagyu",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/10293664209",
+   "lat": 35.90024,
+   "lon": 14.515884,
+   "kind": "amenity/restaurant",
+   "name": "White Bridge",
+   "tags": {
+    "name": "White Bridge",
+    "amenity": "restaurant",
+    "addr:street": "Triq ir-Repubblika"
+   }
+  },
+  {
+   "id": "node/6339873587",
+   "lat": 35.895824,
+   "lon": 14.508743,
+   "kind": "shop/ticket",
+   "name": "White Taxis Malta",
+   "tags": {
+    "name": "White Taxis Malta",
+    "shop": "ticket",
+    "addr:street": "Pjazza Tritoni"
+   }
+  },
+  {
+   "id": "node/11924959039",
+   "lat": 35.898988,
+   "lon": 14.512024,
+   "kind": "amenity/restaurant",
+   "name": "Whynot?",
+   "tags": {
+    "name": "Whynot?",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/7140045181",
+   "lat": 35.89917,
+   "lon": 14.511901,
+   "kind": "amenity/bar",
+   "name": "Wine O'Clock",
+   "tags": {
+    "name": "Wine O'Clock",
+    "amenity": "bar"
+   }
+  },
+  {
+   "id": "way/550913824",
+   "lat": 35.897664,
+   "lon": 14.518293,
+   "kind": "tourism/attraction",
+   "name": "World War II Siege Bell",
+   "tags": {
+    "name": "World War II Siege Bell",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": "node/3354224386",
+   "lat": 35.897203,
+   "lon": 14.513767,
+   "kind": "shop/yes",
+   "name": "Worldwide Co",
+   "tags": {
+    "name": "Worldwide Co",
+    "shop": "yes"
+   }
+  },
+  {
+   "id": "node/13089422191",
+   "lat": 35.897554,
+   "lon": 14.514425,
+   "kind": "amenity/restaurant",
+   "name": "Xemxi",
+   "tags": {
+    "name": "Xemxi",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/4262863432",
+   "lat": 35.898405,
+   "lon": 14.511609,
+   "kind": "amenity/bar",
+   "name": "Yard 32 Gin & Tapas Bar",
+   "tags": {
+    "name": "Yard 32 Gin & Tapas Bar",
+    "amenity": "bar",
+    "addr:street": "Triq id-Dejqa",
+    "addr:housenumber": "32",
+    "addr:city": "Il-Belt Valletta",
+    "opening_hours": "We-Su 18:30-18:00+"
+   }
+  },
+  {
+   "id": "node/11924937654",
+   "lat": 35.898272,
+   "lon": 14.512828,
+   "kind": "amenity/ice_cream",
+   "name": "yolē",
+   "tags": {
+    "name": "yolē",
+    "amenity": "ice_cream"
+   }
+  },
+  {
+   "id": "node/13647684959",
+   "lat": 35.897102,
+   "lon": 14.510098,
+   "kind": "amenity/restaurant",
+   "name": "Yum",
+   "tags": {
+    "name": "Yum",
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "id": "node/11591855290",
+   "lat": 35.896854,
+   "lon": 14.511275,
+   "kind": "shop/shoes",
+   "name": "Zak",
+   "tags": {
+    "name": "Zak",
+    "shop": "shoes"
+   }
+  },
+  {
+   "id": "node/5098681521",
+   "lat": 35.899578,
+   "lon": 14.511532,
+   "kind": "tourism/guest_house",
+   "name": "Żekka House",
+   "tags": {
+    "name": "Żekka House",
+    "tourism": "guest_house",
+    "addr:street": "Triq iż-Żekka",
+    "addr:housenumber": "42",
+    "addr:city": "Il-Belt Valletta"
+   }
+  },
+  {
+   "id": "node/6689722985",
+   "lat": 35.899822,
+   "lon": 14.512281,
+   "kind": "amenity/restaurant",
+   "name": "Zero Sei Trattoria Romana",
+   "tags": {
+    "name": "Zero Sei Trattoria Romana",
+    "amenity": "restaurant",
+    "addr:street": "Triq tat-Teatru l-Antik",
+    "addr:housenumber": "75",
+    "opening_hours": "Mo-Su 12:00-22:45",
+    "phone": "35621222010",
+    "website": "https://zeroseimalta.com/"
+   }
+  },
+  {
+   "id": "node/6791123485",
+   "lat": 35.900359,
+   "lon": 14.511758,
+   "kind": "amenity/restaurant",
+   "name": "Zizka Kitchen",
+   "tags": {
+    "name": "Zizka Kitchen",
+    "amenity": "restaurant"
    }
   }
  ]
