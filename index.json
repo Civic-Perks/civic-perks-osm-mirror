@@ -2089,11 +2089,17 @@
     },
     {
       "path": "osm/2026-12-04/luxembourg-city.json",
-      "day": "2026-12-03",
-      "count": 300,
-      "bytes": 94970,
-      "sha256": "f38400b794e2bf0ab488c85c8c4356c9f8e89bda2a884f8dbe9a44e12a7e85ae",
-      "at": "2026-12-03T22:13:34.621Z"
+      "day": "2026-12-04",
+      "bounds": {
+        "south": 49.5609875,
+        "west": 6.06917,
+        "north": 49.6548682,
+        "east": 6.2036491
+      },
+      "count": 4536,
+      "bytes": 1360962,
+      "sha256": "1d43cbe283f647b339237206908dffa060925aa949bbef78cd217ab3e55e53cf",
+      "at": "2026-12-04T08:03:17.629Z"
     },
     {
       "path": "osm/2026-12-04/madrid.json",
