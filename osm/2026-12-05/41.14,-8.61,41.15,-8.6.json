@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "source": "OpenStreetMap via Overpass",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "bounds": {
+    "south": 41.14,
+    "west": -8.61,
+    "north": 41.15,
+    "east": -8.6
+  },
+  "at": "2026-12-05T00:00:00.000Z",
+  "page": 1,
+  "count": 8,
+  "elements": [
+    {
+      "type": "node",
+      "id": 1216466497,
+      "lat": 41.1494,
+      "lon": -8.60056,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Farmácia Soeiro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4562423390,
+      "lat": 41.14256,
+      "lon": -8.60091,
+      "tags": {
+        "name": "Miradouro das Fontaínhas",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4610765978,
+      "lat": 41.14476,
+      "lon": -8.6007,
+      "tags": {
+        "name": "Auto Recto",
+        "shop": "car_parts"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4610766592,
+      "lat": 41.14488,
+      "lon": -8.60084,
+      "tags": {
+        "name": "Drogaria São Vítor",
+        "shop": "chemist"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6731317985,
+      "lat": 41.14671,
+      "lon": -8.60085,
+      "tags": {
+        "name": "Papelaria Belas Artes",
+        "shop": "stationery",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6742373885,
+      "lat": 41.14763,
+      "lon": -8.60059,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ruial Francesinhas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6820836786,
+      "lat": 41.14765,
+      "lon": -8.60054,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Ruial Francesinhas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7012745985,
+      "lat": 41.14686,
+      "lon": -8.60054,
+      "tags": {
+        "name": "Galeria de Arquitectura",
+        "tourism": "gallery"
+      }
+    }
+  ]
+}
