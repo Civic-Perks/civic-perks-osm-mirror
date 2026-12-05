@@ -1,0 +1,862 @@
+{
+  "version": 1,
+  "source": "OpenStreetMap via Overpass",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "bounds": {
+    "south": 41.14,
+    "west": -8.6,
+    "north": 41.15,
+    "east": -8.59
+  },
+  "at": "2026-12-05T00:00:00.000Z",
+  "page": 1,
+  "count": 80,
+  "elements": [
+    {
+      "type": "node",
+      "id": 2039795438,
+      "lat": 41.14702,
+      "lon": -8.59039,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Farmácia Cameira"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2039798686,
+      "lat": 41.14687,
+      "lon": -8.59002,
+      "tags": {
+        "name": "Padaria do Heroísmo",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2052851294,
+      "lat": 41.147,
+      "lon": -8.59052,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Café Roma",
+        "opening_hours": "Mo-Su 07:00-24:00",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053592541,
+      "lat": 41.14874,
+      "lon": -8.59792,
+      "tags": {
+        "name": "Kebell Men Care",
+        "opening_hours": "Mo-Sa 09:30-19:00; PH off",
+        "shop": "hairdresser",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053592544,
+      "lat": 41.14868,
+      "lon": -8.59803,
+      "tags": {
+        "name": "Òtica Visão Central",
+        "shop": "optician"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053593496,
+      "lat": 41.14858,
+      "lon": -8.59779,
+      "tags": {
+        "amenity": "post_office",
+        "brand": "CTT",
+        "name": "CTT Bonfim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053596504,
+      "lat": 41.14659,
+      "lon": -8.59593,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Caixa Geral de Depósitos",
+        "name": "Caixa Geral de Depósitos",
+        "opening_hours": "Mo-Fr 08:30-15:00; Sa,Su,PH off",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2053597019,
+      "lat": 41.14612,
+      "lon": -8.59669,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Confeitaria Chicana",
+        "opening_hours": "Su-Fr 07:00-19:30; Sa 07:00-19:00",
+        "shop": "confectionery",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2328343755,
+      "lat": 41.14676,
+      "lon": -8.5917,
+      "tags": {
+        "brand": "My Auchan",
+        "name": "My Auchan",
+        "opening_hours": "Mo-Su 08:00-13:00,15:00-20:00",
+        "shop": "convenience"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3112374282,
+      "lat": 41.14718,
+      "lon": -8.5967,
+      "tags": {
+        "name": "Jualis Guest House",
+        "tourism": "guest_house",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3485203633,
+      "lat": 41.14654,
+      "lon": -8.59678,
+      "tags": {
+        "name": "SEDE"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3651247727,
+      "lat": 41.14596,
+      "lon": -8.59631,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "portuguese",
+        "name": "Restaurante Snack-Bar Madureira's",
+        "wheelchair": "limited"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080896,
+      "lat": 41.14656,
+      "lon": -8.59677,
+      "tags": {
+        "name": "Hackapela"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080897,
+      "lat": 41.14655,
+      "lon": -8.59679,
+      "tags": {
+        "name": "Mercearia do Lado"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080900,
+      "lat": 41.14657,
+      "lon": -8.59677,
+      "tags": {
+        "name": "Panela do Vizinho"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080901,
+      "lat": 41.14659,
+      "lon": -8.59678,
+      "tags": {
+        "name": "Plano Terra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080903,
+      "lat": 41.14658,
+      "lon": -8.59679,
+      "tags": {
+        "name": "SUMO"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3896080904,
+      "lat": 41.14656,
+      "lon": -8.59679,
+      "tags": {
+        "name": "Viralata"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4465222167,
+      "lat": 41.14705,
+      "lon": -8.59653,
+      "tags": {
+        "name": "O2 Hostel",
+        "tourism": "hostel",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470178155,
+      "lat": 41.14698,
+      "lon": -8.59643,
+      "tags": {
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Nova Era",
+        "opening_hours": "09:00-00:00",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4470203688,
+      "lat": 41.14666,
+      "lon": -8.59602,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "regional",
+        "name": "Confeitaria Suzi Paula",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4568643740,
+      "lat": 41.14637,
+      "lon": -8.59283,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Padaria Molete",
+        "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 08:00-13:00",
+        "shop": "bakery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4613965191,
+      "lat": 41.14826,
+      "lon": -8.59885,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Novo Banco",
+        "name": "Novo Banco",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4613979992,
+      "lat": 41.14863,
+      "lon": -8.59773,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Banco CTT",
+        "name": "Banco CTT",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4614001789,
+      "lat": 41.14886,
+      "lon": -8.59747,
+      "tags": {
+        "name": "Suribachi (bio shop & restaurant)",
+        "name:pt": "Suribachi (bio shop & restaurant)",
+        "shop": "convenience"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4697733489,
+      "lat": 41.14821,
+      "lon": -8.59735,
+      "tags": {
+        "amenity": "cafe",
+        "cuisine": "coffee_shop;portuguese",
+        "name": "Mesa 325",
+        "opening_hours": "Mo-Fr 08:30-18:00; Sa 09:00-14:00",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4924022621,
+      "lat": 41.14962,
+      "lon": -8.59623,
+      "tags": {
+        "name": "Bonfim 234 Townhouse",
+        "name:en": "Bonfim 234 Townhouse",
+        "name:pt": "Bonfim 234 Townhouse",
+        "name:ru": "Bonfim 234 Townhouse",
+        "opening_hours": "24/7",
+        "tourism": "guest_house"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4995595521,
+      "lat": 41.14703,
+      "lon": -8.59032,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Testemunhas de Jeová"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5037579166,
+      "lat": 41.14895,
+      "lon": -8.59883,
+      "tags": {
+        "name": "Jocorum",
+        "shop": "tobacco"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5111919121,
+      "lat": 41.14635,
+      "lon": -8.59301,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Cozinha do Manel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5268328231,
+      "lat": 41.14217,
+      "lon": -8.59529,
+      "tags": {
+        "name": "Aos 150 Anos do Cemitério do Prado de Repouso",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5268328243,
+      "lat": 41.1413,
+      "lon": -8.5956,
+      "tags": {
+        "historic": "memorial",
+        "name": "Padre Baltazar Guedes",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5268340057,
+      "lat": 41.14577,
+      "lon": -8.59574,
+      "tags": {
+        "name": "Homenagem a Hermínio da Palma Inácio",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5268342230,
+      "lat": 41.14452,
+      "lon": -8.59043,
+      "tags": {
+        "name": "Universo (4+3)",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5280168728,
+      "lat": 41.14181,
+      "lon": -8.59349,
+      "tags": {
+        "name": "Miradouro do Prado do Repouso",
+        "tourism": "viewpoint"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5894318485,
+      "lat": 41.14583,
+      "lon": -8.59765,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Porto dos Gatos",
+        "opening_hours": "Mo-Fr 00:00-24:00; Sa-Su 13:00-20:00",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5937282427,
+      "lat": 41.14801,
+      "lon": -8.59141,
+      "tags": {
+        "amenity": "drinking_water",
+        "name": "Fontanário da Rua de Vera Cruz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6213724536,
+      "lat": 41.14592,
+      "lon": -8.59471,
+      "tags": {
+        "amenity": "studio",
+        "name": "Rádio Manobras"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6274719736,
+      "lat": 41.14631,
+      "lon": -8.59312,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Mesquita Central do Porto"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6509362456,
+      "lat": 41.14862,
+      "lon": -8.59857,
+      "tags": {
+        "amenity": "fountain",
+        "historic": "archaeological_site",
+        "name": "Arca de Água de Mijavelhas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6633356220,
+      "lat": 41.14502,
+      "lon": -8.59062,
+      "tags": {
+        "amenity": "fountain",
+        "historic": "stone",
+        "name": "Brasão da Fonte de São Domingos",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7012394685,
+      "lat": 41.14587,
+      "lon": -8.59828,
+      "tags": {
+        "name": "Galeria Lehmann + Silva",
+        "name:en": "Art Gallery Lehmann + Silva",
+        "tourism": "gallery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7012396885,
+      "lat": 41.14491,
+      "lon": -8.59854,
+      "tags": {
+        "name": "Galeria Senhora Presidenta",
+        "tourism": "gallery"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7077805385,
+      "lat": 41.14706,
+      "lon": -8.59542,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Igreja Messiânica Mundial de Portugal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695206,
+      "lat": 41.14417,
+      "lon": -8.59006,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Chafariz dos Passarinhos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695208,
+      "lat": 41.14349,
+      "lon": -8.59038,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Chafariz do Convento de São Bento de Avé-Maria"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695209,
+      "lat": 41.14225,
+      "lon": -8.59092,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fonte da Feira dos Carneiros"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695210,
+      "lat": 41.14283,
+      "lon": -8.59116,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Arca de Santo Isidro"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695211,
+      "lat": 41.14314,
+      "lon": -8.59048,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fonte da Rua Garrett"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695213,
+      "lat": 41.14334,
+      "lon": -8.59035,
+      "tags": {
+        "amenity": "fountain",
+        "name": "1ª Fonte da Arrábida"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695214,
+      "lat": 41.1438,
+      "lon": -8.59005,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fonte dos Ablativos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695215,
+      "lat": 41.1434,
+      "lon": -8.59012,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fonte do Campo Alegre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7086695218,
+      "lat": 41.14553,
+      "lon": -8.59165,
+      "tags": {
+        "amenity": "fountain",
+        "name": "Fonte da Sociedade Protectora dos Animais"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7811026385,
+      "lat": 41.14317,
+      "lon": -8.59816,
+      "tags": {
+        "amenity": "restaurant",
+        "name": "Ondo Korean Kitchen"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7838126055,
+      "lat": 41.14971,
+      "lon": -8.59828,
+      "tags": {
+        "amenity": "library",
+        "name": "Biblioteca Luiz de Mattos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488429,
+      "lat": 41.14868,
+      "lon": -8.59823,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Café Saudade"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488430,
+      "lat": 41.14872,
+      "lon": -8.59827,
+      "tags": {
+        "name": "Talho Primor",
+        "shop": "butcher"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488431,
+      "lat": 41.14881,
+      "lon": -8.59835,
+      "tags": {
+        "name": "Grupo APL",
+        "shop": "doityourself"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488433,
+      "lat": 41.14893,
+      "lon": -8.59846,
+      "tags": {
+        "name": "Salão Robson Silsan",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488434,
+      "lat": 41.14911,
+      "lon": -8.5986,
+      "tags": {
+        "name": "Optima Tours",
+        "shop": "travel_agency"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488435,
+      "lat": 41.14902,
+      "lon": -8.59853,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Presa Doce"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488436,
+      "lat": 41.14918,
+      "lon": -8.5986,
+      "tags": {
+        "name": "Fernanda Rua",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488437,
+      "lat": 41.14923,
+      "lon": -8.59857,
+      "tags": {
+        "name": "endesa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488438,
+      "lat": 41.14928,
+      "lon": -8.59854,
+      "tags": {
+        "name": "Iat",
+        "shop": "estate_agent"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488439,
+      "lat": 41.14976,
+      "lon": -8.59826,
+      "tags": {
+        "name": "Phone Clínica",
+        "shop": "mobile_phone"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488440,
+      "lat": 41.14992,
+      "lon": -8.59816,
+      "tags": {
+        "name": "Norsec",
+        "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-19:00",
+        "shop": "dry_cleaning"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488442,
+      "lat": 41.1489,
+      "lon": -8.59904,
+      "tags": {
+        "amenity": "pub",
+        "name": "Adega do Praxista",
+        "opening_hours": "Mo-Sa 05:45-18:00+",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488443,
+      "lat": 41.14876,
+      "lon": -8.59897,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Cafetaria Bom Porto"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488445,
+      "lat": 41.14861,
+      "lon": -8.59887,
+      "tags": {
+        "name": "Luar Protector Opticas",
+        "opening_hours": "Mo-Fr 10:00-19:00; Sa 10:00-13:00",
+        "shop": "optician"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488446,
+      "lat": 41.14845,
+      "lon": -8.5988,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Cafetaria Bem Bom 3",
+        "opening_hours": "Mo-Sa 07:00-24:00",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488447,
+      "lat": 41.14846,
+      "lon": -8.59901,
+      "tags": {
+        "name": "Paula Teixeira",
+        "shop": "hairdresser"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7844488448,
+      "lat": 41.14845,
+      "lon": -8.59894,
+      "tags": {
+        "name": "Grab & Go",
+        "opening_hours": "24/7",
+        "shop": "convenience",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8024456288,
+      "lat": 41.14842,
+      "lon": -8.59753,
+      "tags": {
+        "name": "Street art",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8049718485,
+      "lat": 41.14886,
+      "lon": -8.59343,
+      "tags": {
+        "name": "Mural do Porto",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8108057217,
+      "lat": 41.14212,
+      "lon": -8.59679,
+      "tags": {
+        "name": "Street art hazul",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8244708817,
+      "lat": 41.14576,
+      "lon": -8.59928,
+      "tags": {
+        "name": "Pastelaria Vale Doce",
+        "shop": "pastry"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8709452719,
+      "lat": 41.14998,
+      "lon": -8.5983,
+      "tags": {
+        "name": "Hazul",
+        "name:en": "Street art",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8709453620,
+      "lat": 41.14977,
+      "lon": -8.5984,
+      "tags": {
+        "name": "Stra",
+        "name:en": "Street art",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8709453721,
+      "lat": 41.14953,
+      "lon": -8.59948,
+      "tags": {
+        "name": "Godmess",
+        "name:en": "Street art",
+        "tourism": "artwork"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8836783775,
+      "lat": 41.1446,
+      "lon": -8.5984,
+      "tags": {
+        "name": "Gazete Azulejos"
+      }
+    }
+  ]
+}
